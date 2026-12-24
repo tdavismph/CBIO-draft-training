@@ -29,5 +29,5 @@ Manager lessons from Module 5 on are recorded in passages of two to five slides 
 1. `python3 tools/narr_passage.py prep <lesson> [...]` writes the passages to `.narr/passages/` and prints the list to send. Each item is a reference to a passage file, so the text arrives exactly as written.
 2. Add the list and a speech step as above, and run one take.
 3. When the run has finished, save its status. Then transcribe the recordings (`creative_transcribe_audio`, `connect_from` the speech step) and save that status too.
-4. `python3 tools/narr_passage.py fetch <speech status> <transcript status>` aligns each transcript with its script, cuts each passage in the pause between slides, saves `docs/audio/en/<lesson>/<slide>.mp3`, records each file in the manifest with a score for how closely the recording matches the script, and writes `qa/narration-heard.md`.
-5. The tool prints any cut where the pause is shorter than 0.3 seconds and any slide whose first or last words differ from the script. Listen to those.
+4. `python3 tools/narr_passage.py fetch <speech status> <transcript status>` aligns each transcript with its script, cuts each passage in the pause between slides, saves `docs/audio/en/<lesson>/<slide>.mp3`, and records each file in the manifest. The transcription step returns the script itself with a time for each word. It gives timings only and is not a check of what the voice said.
+5. The tool prints any cut where the pause is shorter than 0.3 seconds. Listen to those.

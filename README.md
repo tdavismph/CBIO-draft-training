@@ -47,7 +47,7 @@ Recorded narration: **38 of 79 lessons**.
 
 Narration follows the order in the brief: Level 1, every CHW lesson, Level 2 in module order, then Level 3. It stops when 50,000 ElevenLabs credits remain.
 
-No person has listened to the recorded voice, since the build environment cannot play audio. From Module 5 on, manager lessons were recorded in passages of two to five slides and cut into one file per slide in the pause between slides (`DECISIONS.md`, entry 37). Each of those recordings was transcribed and the transcript compared with the script. The result for every slide is in `qa/narration-heard.md`. Level 1 and CHW lessons were recorded slide by slide and were not transcribed.
+No person has listened to the recorded voice, since the build environment cannot play audio. From Module 5 on, manager lessons were recorded in passages of two to five slides and cut into one file per slide in the pause between slides (`DECISIONS.md`, entry 37). The cut points come from word timings supplied by the speech service. The length of the pause at each cut is recorded in the manifest (`pause_at_cut`), so the shortest can be listened to first. No recording has been checked against its script by ear or by an independent transcript.
 
 ## What was not built
 

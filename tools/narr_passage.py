@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """Narration in passages (used for Level 2 and Level 3 manager lessons; see DECISIONS.md, entry 37).
 
-The speech service is sent a passage of two to five slides. The recording is then transcribed, which gives the start and end
-time of every word, and the passage is cut in the pause between slides. The course still has one audio file per slide, named by
-lesson and slide. The transcript is also compared with the script, as a check that the voice read what was written.
+The speech service is sent a passage of two to five slides. The service's transcription step then returns the start and end time
+of every word, and the passage is cut in the pause between slides. The course still has one audio file per slide, named by lesson
+and slide. For a recording the service made itself, that step returns the script word for word, so it gives timings only. It is
+not a check that the voice read what was written.
 
   python3 tools/narr_passage.py prep <lesson> [...]     write the passages of each lesson's un-narrated slides to .narr/passages/
                                                          and print the list to send (each item is a reference to a passage file)
   python3 tools/narr_passage.py fetch <status.json> [...]  given the saved status of the speech run and of the transcription run:
                                                          match each take to its passage, align the transcript with the script,
                                                          cut at the slide boundaries, save docs/audio/en/<lesson>/<slide>.mp3,
-                                                         record each file in the manifest and write qa/narration-heard.md
+                                                         and record each file in the manifest
 """
 import json, os, re, sys, hashlib, subprocess, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -97,7 +98,7 @@ def fetch(files):
             if g not in trans and tok(SEP.join(p["text"] for p in idx[name]["pieces"]))[:40] == head:
                 trans[g] = t; break
     man = N.manifest()
-    man["note"] = "One file per slide, one take per slide. 'text' is the script sent to the voice. A file with 'passage' was recorded as part of a passage of several slides and cut at the pause between slides; 'heard' is how closely a transcript of the recording matches the script (1 = every word)."
+    man["note"] = "One file per slide, one take per slide. 'text' is the script sent to the voice. A file with 'passage' was recorded as part of a passage of several slides and cut at the pause between slides. The word timings used for the cut come from the speech service, which returns the script itself with a time for each word; that is not an independent check of what the voice said."
     saved, gaps, notes = 0, [], []
     for g, (name, url) in sorted(audio.items(), key=lambda x: x[1][0]):
         P = idx[name]; lid = P["lesson"]
@@ -140,6 +141,7 @@ def fetch(files):
         bounds = [0] + cuts + [len(W)]
         for i, p in enumerate(P["pieces"]):
             a, b = bounds[i], bounds[i + 1]
+            gap = None
             if a == 0: t0 = 0.0
             else:
                 gap = W[a]["start"] - W[a - 1]["end"]; gaps.append((round(gap, 2), lid, p["slide"]))
@@ -149,41 +151,22 @@ def fetch(files):
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ss", "%.3f" % t0, "-to", "%.3f" % t1,
                             "-af", "afade=t=in:d=0.03,afade=t=out:st=%.3f:d=0.05" % max(0, d - 0.05), "-ac", "1", "-ar", "24000", "-b:a", "32k", out], check=True)
             dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip() or 0)
-            pe, ph = tok(p["text"]), heard[a:b]
-            q = difflib.SequenceMatcher(None, pe, ph, autojunk=False)
-            diff = ["%s > %s" % (" ".join(pe[i1:i2]) or "(nothing)", " ".join(ph[j1:j2]) or "(nothing)") for op, i1, i2, j1, j2 in q.get_opcodes() if op != "equal"]
-            ratio = round(q.ratio(), 3)
-            if pe[:2] != ph[:2] or pe[-2:] != ph[-2:]: notes.append("%s %s: first or last words differ at the cut (script '%s ... %s', heard '%s ... %s')" % (lid, p["slide"], " ".join(pe[:3]), " ".join(pe[-3:]), " ".join(ph[:3]), " ".join(ph[-3:])))
-            man["files"]["%s/%s.mp3" % (lid, p["slide"])] = {"text": p["text"], "characters": len(p["text"]), "seconds": round(dur, 1), "date": datetime.date.today().isoformat(), "take": 1, "passage": name, "heard": ratio, "heard_differences": diff[:12]}
+            man["files"]["%s/%s.mp3" % (lid, p["slide"])] = {"text": p["text"], "characters": len(p["text"]), "seconds": round(dur, 1), "date": datetime.date.today().isoformat(), "take": 1, "passage": name}
+            if gap is not None: man["files"]["%s/%s.mp3" % (lid, p["slide"])]["pause_at_cut"] = round(gap, 2)
             saved += 1
     json.dump(man, open(N.MAN, "w", encoding="utf8"), ensure_ascii=False, indent=1)
     gaps.sort()
     print("%d takes matched; %d slide files saved; shortest pauses at a cut: %s" % (len(audio), saved, ", ".join("%s %s %.2fs" % (l, s, g) for g, l, s in gaps[:4]) or "none"))
     short = [x for x in gaps if x[0] < 0.3]
     if short: print("CHECK BY EAR (pause under 0.3 s): " + ", ".join("%s %s" % (l, s) for g, l, s in short))
-    for n in notes: print("CHECK: " + n)
     for lid in sorted({v["lesson"] for v in idx.values()}):
         ss = N.slides(lid); miss = [sid for sid, _ in ss if not os.path.exists(os.path.join(N.AUD, lid, sid + ".mp3"))]
         if miss and len(miss) < len(ss): print("still without audio in %s: %s" % (lid, ", ".join(miss)))
-
-
-def heard_report():
-    """Write qa/narration-heard.md: for each recorded slide that has a transcript check, how closely the recording matches the script."""
-    man = N.manifest(); rows = [(k, v) for k, v in sorted(man["files"].items()) if "heard" in v]
-    low = [(k, v) for k, v in rows if v["heard"] < 0.97]
-    L = ["# Narration checked against a transcript", "",
-         "Each passage recorded for Level 2 and Level 3 lessons was transcribed by a speech recognition model, and the transcript was compared with the script, slide by slide. A score of 1 means every word was heard as written. Numbers written as figures, and names, often lower the score without any fault in the recording. No person has listened to the recordings.", "",
-         "Slides checked: %d. Slides scoring under 0.97: %d." % (len(rows), len(low)), ""]
-    if low:
-        L += ["| File | Score | Script > heard |", "|---|---|---|"]
-        for k, v in low: L.append("| %s | %.2f | %s |" % (k, v["heard"], "; ".join(v.get("heard_differences", [])[:6]).replace("|", "/")))
-    open(os.path.join(N.ROOT, "qa", "narration-heard.md"), "w", encoding="utf8").write("\n".join(L) + "\n")
-    print("qa/narration-heard.md: %d slides checked, %d under 0.97" % (len(rows), len(low)))
 
 
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a and a[0] == "prep": prep(a[1:])
     elif a and a[0] == "sent": sent(a[1:])
-    elif a and a[0] == "fetch": fetch(a[1:]); heard_report()
+    elif a and a[0] == "fetch": fetch(a[1:])
     else: print(__doc__)
