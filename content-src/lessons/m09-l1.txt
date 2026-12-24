@@ -25,9 +25,9 @@ A baseline shows that most child deaths in an area are among babies in the first
 What should the program do with these two findings?
 MCQ[9.1]: The data point to newborn deaths. The community asks for an ambulance. What should the program do?
 + Treat both as real, and look for program priorities that answer both
-- Follow the data and set the community's request aside
-- Follow the community's request and set the data aside
-- Wait until the two lists agree
+- Follow the data, and set the community's request aside
+- Follow the community's request, and set the data aside
+- Wait to set priorities until the two lists agree
 ! CBIO joins the two lists. Neither one is set aside. An ambulance and newborn deaths may share a root: getting mothers and babies to care in time.
 
 == teach | What the team now knows
@@ -138,9 +138,9 @@ B: "We need an ambulance"
 ! The first list comes from counting. The second comes from asking and listening. Program priorities combine the two.
 MCQ[9.2]: An intervention acts on a main cause of death and the community wants it, but the program has no means to deliver it this year. What is the best course?
 + Plan it for a later year, or take it to a partner who can deliver it
-- Promise it anyway
-- Remove it from the list and say nothing
-- Start it in one village only, without a plan
+- Promise it to the community for this year, and look for the means
+- Remove it from the list of priorities, and say nothing more
+- Start it at once in one village, without a plan or staff
 ! It passes two of the three tests. Be honest about the third, and look for another route.
 ORDER[9.3]: Put these steps in order.
 1. Staff study the census and baseline tables and identify families at high risk
@@ -175,75 +175,75 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[9.1]: What are epidemiological priorities?
 + The most frequent, serious, readily preventable or treatable conditions in the community
-- The conditions the funder prefers
-- The conditions the staff find most interesting
-- Whatever the nearest hospital treats
+- The conditions that the project's funder has chosen to pay for in the community
+- The conditions that the staff know best and find the most interesting to work on
+- The conditions that the nearest hospital treats most often in its wards
 ! Frequent, serious, and something practical can be done. The baseline shows which conditions these are.
 MCQ[9.1]: According to Dr. Perry, what do communities most often ask for?
 + Better care for the sick: a doctor, an ambulance, a hospital
-- More surveys
-- Fewer home visits
-- A census every month
+- More surveys of what families know and do
+- Fewer home visits, and shorter ones
+- A census and a new map every month
 ! Requests for curative care are the most common. Some communities name other problems, such as alcohol.
 MCQ[9.1]: How are program priorities reached in CBIO?
 + By combining the priorities from the data with the community's own, together with the community
-- By the manager alone
-- By a vote of the staff
-- By copying the national plan
+- By the manager alone, from the data, before the findings are shown to anyone
+- By a vote of the staff and supervisors at the end of the baseline study
+- By copying the list of priorities in the national health plan
 ! They are a combination of the two lists. Dr. Perry says the process differs from program to program.
 MCQ[9.1]: Why choose only a small number of program priorities?
 + Because a program can only do so much with the people and means it has
-- Because communities have few problems
-- Because funders ask for short reports
-- Because the census is small
+- Because most communities have only a few health problems
+- Because funders ask for short reports with few indicators
+- Because a census can record only a few conditions
 ! A few priorities done well for every family achieve more than many done thinly.
 MCQ[9.1]: In Montero, Bolivia, children died in the second year of life almost as often as in the first, from diarrhea and malnutrition. What did the project do?
 + Worked on community water systems and tested water treatment in the home
-- Built a hospital
-- Stopped home visits
-- Changed the census form
+- Built a small hospital for children with diarrhea
+- Stopped home visits to children over one year old
+- Changed the census form to record each child's weight
 ! The local pattern of deaths set the priority. Epidemiological priorities differ from place to place.
 MCQ[9.2]: Which is one of the three tests this course uses for a possible intervention?
 + Can we deliver it to every family who needs it, with the people and means we have?
-- Is it new?
-- Was it used in another country?
-- Does it need a vehicle?
+- Is it a new approach that has not been used in this district before?
+- Was it used with success by a program in at least one other country?
+- Can it be delivered without a vehicle, a tablet or any printed material?
 ! The three tests: it acts on a main cause, we can deliver it, and the community wants or accepts it.
 MCQ[9.2]: Which groups does the manual expect most programs to begin with?
 + Children under two and women of childbearing age
-- Men over sixty
-- School teachers
-- Only families near the road
+- Men and women over sixty years of age
+- School teachers and their pupils
+- Families who live near the main road
 ! That is where most readily preventable deaths are found.
 MCQ[9.2]: The community asks for clean water. The manual suggests that water systems may best be:
 + Managed by another agency, working together with the health program
-- Refused, because water is not health
-- Built by the CHWs
-- Left until the project ends
+- Refused, because water is not a matter for a health program
+- Built by the CHWs and volunteers in their own communities
+- Left until the project's health targets have been reached
 ! Water, latrines and literacy can be handled by partners, who gain from a health program that knows the community and measures results.
 MCQ[9.3]: Why give the baseline findings back to the community?
 + It builds trust and starts the discussion from which solutions come
-- The law requires it everywhere
-- To fill the time before services begin
-- So that leaders can check the arithmetic
+- The law requires it in every country where projects work
+- It fills the time before services begin, and keeps staff busy
+- So that the leaders can check the arithmetic and sign the report
 ! The manual calls this an important step for trust and for the community's part in solving shared problems.
 MCQ[9.3]: Which is the clearest way to tell a community meeting that 30 percent of people are children under two?
 + "Of every ten people here, three are children under two"
-- "The proportion is zero point three"
-- "Thirty percent, with a margin of error"
-- Hand out the printed table
+- "The proportion of children under two is zero point three"
+- "Thirty percent are under two, with a margin of error"
+- Hand out the printed table of the census results
 ! The manual advises plain words, pictures and everyday objects.
 MCQ[9.3]: Which is the last of the six questions on the manual's planning chart?
 + How will we know that we are doing it?
-- How much will it cost?
-- Who is to blame?
-- Which funder will we ask?
+- How much will it cost us?
+- Who is to blame if it fails?
+- Which funder will we ask for it?
 ! The chart ends with how the action will be followed. This leads to indicators, the subject of the next lesson.
 MCQ[9.3]: Not everyone speaks in a large community meeting. What does the manual suggest?
 + Also meet smaller groups, such as leaders, women's groups and youth groups
-- Cancel the meeting
-- Ask people to write their views
-- Accept the views of those who spoke
+- Cancel the large meeting, and send a written report to each household
+- Ask people who did not speak to write their views and hand them in
+- Accept the views of those who spoke as the views of the community
 ! Smaller groups let more people speak, and existing gatherings can be used.
 
 == jobaid | Job aid

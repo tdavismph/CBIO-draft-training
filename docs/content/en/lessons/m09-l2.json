@@ -54,15 +54,15 @@
 "ok": true
 },
 {
-"t": "Yes. 250 is a large number",
+"t": "Yes. 250 children is a large number for one nurse in a year",
 "ok": false
 },
 {
-"t": "No. 250 is too few",
+"t": "No. 250 children in a whole year is too few for any area",
 "ok": false
 },
 {
-"t": "Yes, if it is more than the year before",
+"t": "Yes, as long as it is more than in the year before",
 "ok": false
 }
 ]
@@ -280,15 +280,15 @@
 "ok": true
 },
 {
-"t": "The program is a success",
+"t": "The program is a success, since more visits were made than planned",
 "ok": false
 },
 {
-"t": "The census was wrong",
+"t": "The census counted too many families with a child under two",
 "ok": false
 },
 {
-"t": "Coverage does not matter when visits are many",
+"t": "Coverage matters less when the number of visits is above the plan",
 "ok": false
 }
 ]
@@ -320,15 +320,15 @@
 "ok": true
 },
 {
-"t": "\"Number of mothers who attended: 320, which is good\"",
+"t": "\"Number of mothers who attended a session on diarrhea in the past six months: 320, which is a good result\"",
 "ok": false
 },
 {
-"t": "\"Many mothers attended sessions\"",
+"t": "\"Many mothers of children under two attended one or more sessions on diarrhea in the past six months\"",
 "ok": false
 },
 {
-"t": "\"Sessions on diarrhea were popular\"",
+"t": "\"Sessions on diarrhea were popular with mothers of children under two in all villages this half-year\"",
 "ok": false
 }
 ]
@@ -346,15 +346,15 @@
 "ok": true
 },
 {
-"t": "It has no percentage",
+"t": "It has no percentage, so it cannot be compared",
 "ok": false
 },
 {
-"t": "It is about women",
+"t": "It is about women only, and leaves out the newborn",
 "ok": false
 },
 {
-"t": "It is too short",
+"t": "It is too short to count as a complete indicator",
 "ok": false
 }
 ]
@@ -372,15 +372,15 @@
 "ok": true
 },
 {
-"t": "The vaccine was given twice",
+"t": "The vaccine was given twice to many children",
 "ok": false
 },
 {
-"t": "The census counted too many children",
+"t": "The census counted too many children of that age",
 "ok": false
 },
 {
-"t": "Nothing. Coverage can pass 100 percent",
+"t": "Nothing. Coverage can pass 100 percent in a good year",
 "ok": false
 }
 ]
@@ -480,7 +480,7 @@
 "ok": true
 },
 {
-"t": "The people who received the service",
+"t": "The people who did receive the service",
 "ok": false
 },
 {
@@ -488,7 +488,7 @@
 "ok": false
 },
 {
-"t": "The target for the year",
+"t": "The level the program aims for this year",
 "ok": false
 }
 ]
@@ -532,15 +532,15 @@
 "ok": true
 },
 {
-"t": "The name, the cost, and the date",
+"t": "The name of the indicator, its cost, and the date",
 "ok": false
 },
 {
-"t": "The village, the worker, and the month",
+"t": "The village, the health worker, and the month",
 "ok": false
 },
 {
-"t": "The target, the result, and the reason",
+"t": "The target, the result, and the reason for a gap",
 "ok": false
 }
 ]
@@ -574,15 +574,15 @@
 "ok": true
 },
 {
-"t": "\"Pregnant women who came to the clinic\"",
+"t": "\"Number of pregnant women who came to the clinic for a prenatal contact at any time in the past 12 months, as counted from the clinic register\"",
 "ok": false
 },
 {
-"t": "\"Women with good attendance\"",
+"t": "\"Percentage of pregnant women with good attendance at prenatal care, as judged by the nurse, among the women who are known to the health workers\"",
 "ok": false
 },
 {
-"t": "\"Antenatal visits: 412\"",
+"t": "\"Antenatal visits made at the clinic and at home in the past 12 months by all pregnant women in the program area, as a total: 412 visits\"",
 "ok": false
 }
 ]
@@ -600,15 +600,15 @@
 "ok": true
 },
 {
-"t": "The cause of each death",
+"t": "The cause of each death in the area, for the review",
 "ok": false
 },
 {
-"t": "The national rate",
+"t": "The national rate of coverage, for comparison",
 "ok": false
 },
 {
-"t": "The staff salaries",
+"t": "The staff who should be paid more for good results",
 "ok": false
 }
 ]
@@ -630,11 +630,11 @@
 "ok": false
 },
 {
-"t": "The baseline",
+"t": "The level measured before the program began",
 "ok": false
 },
 {
-"t": "The denominator",
+"t": "All the people who should receive a service",
 "ok": false
 }
 ]
@@ -730,15 +730,15 @@
 "ok": true
 },
 {
-"t": "Because mortality cannot be measured",
+"t": "Because mortality cannot be measured in a program area, so services and coverage take its place",
 "ok": false
 },
 {
-"t": "To make reports longer",
+"t": "Because funders judge a report by its length, and services and coverage add tables to it",
 "ok": false
 },
 {
-"t": "Because funders ignore mortality",
+"t": "Because funders and ministries ignore mortality, and ask only about services and coverage",
 "ok": false
 }
 ]
@@ -756,15 +756,15 @@
 "ok": true
 },
 {
-"t": "Data should not be collected",
+"t": "Data should not be collected by health workers at all, only by outside survey teams",
 "ok": false
 },
 {
-"t": "Only managers should see data",
+"t": "Only managers should see the data, so that health workers are not distracted by it",
 "ok": false
 },
 {
-"t": "Reports should be written before any service is given",
+"t": "A report on each service should be written and checked before the next service is given",
 "ok": false
 }
 ]

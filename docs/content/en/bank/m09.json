@@ -12,15 +12,15 @@
 "ok": true
 },
 {
-"t": "The conditions the funder prefers",
+"t": "The conditions that the project's funder has chosen to pay for in the community",
 "ok": false
 },
 {
-"t": "The conditions the staff find most interesting",
+"t": "The conditions that the staff know best and find the most interesting to work on",
 "ok": false
 },
 {
-"t": "Whatever the nearest hospital treats",
+"t": "The conditions that the nearest hospital treats most often in its wards",
 "ok": false
 }
 ],
@@ -43,15 +43,15 @@
 "ok": true
 },
 {
-"t": "More surveys",
+"t": "More surveys of what families know and do",
 "ok": false
 },
 {
-"t": "Fewer home visits",
+"t": "Fewer home visits, and shorter ones",
 "ok": false
 },
 {
-"t": "A census every month",
+"t": "A census and a new map every month",
 "ok": false
 }
 ],
@@ -74,15 +74,15 @@
 "ok": true
 },
 {
-"t": "By the manager alone",
+"t": "By the manager alone, from the data, before the findings are shown to anyone",
 "ok": false
 },
 {
-"t": "By a vote of the staff",
+"t": "By a vote of the staff and supervisors at the end of the baseline study",
 "ok": false
 },
 {
-"t": "By copying the national plan",
+"t": "By copying the list of priorities in the national health plan",
 "ok": false
 }
 ],
@@ -105,15 +105,15 @@
 "ok": true
 },
 {
-"t": "Because communities have few problems",
+"t": "Because most communities have only a few health problems",
 "ok": false
 },
 {
-"t": "Because funders ask for short reports",
+"t": "Because funders ask for short reports with few indicators",
 "ok": false
 },
 {
-"t": "Because the census is small",
+"t": "Because a census can record only a few conditions",
 "ok": false
 }
 ],
@@ -136,15 +136,15 @@
 "ok": true
 },
 {
-"t": "Built a hospital",
+"t": "Built a small hospital for children with diarrhea",
 "ok": false
 },
 {
-"t": "Stopped home visits",
+"t": "Stopped home visits to children over one year old",
 "ok": false
 },
 {
-"t": "Changed the census form",
+"t": "Changed the census form to record each child's weight",
 "ok": false
 }
 ],
@@ -167,15 +167,15 @@
 "ok": true
 },
 {
-"t": "Is it new?",
+"t": "Is it a new approach that has not been used in this district before?",
 "ok": false
 },
 {
-"t": "Was it used in another country?",
+"t": "Was it used with success by a program in at least one other country?",
 "ok": false
 },
 {
-"t": "Does it need a vehicle?",
+"t": "Can it be delivered without a vehicle, a tablet or any printed material?",
 "ok": false
 }
 ],
@@ -198,15 +198,15 @@
 "ok": true
 },
 {
-"t": "Men over sixty",
+"t": "Men and women over sixty years of age",
 "ok": false
 },
 {
-"t": "School teachers",
+"t": "School teachers and their pupils",
 "ok": false
 },
 {
-"t": "Only families near the road",
+"t": "Families who live near the main road",
 "ok": false
 }
 ],
@@ -229,15 +229,15 @@
 "ok": true
 },
 {
-"t": "Refused, because water is not health",
+"t": "Refused, because water is not a matter for a health program",
 "ok": false
 },
 {
-"t": "Built by the CHWs",
+"t": "Built by the CHWs and volunteers in their own communities",
 "ok": false
 },
 {
-"t": "Left until the project ends",
+"t": "Left until the project's health targets have been reached",
 "ok": false
 }
 ],
@@ -260,15 +260,15 @@
 "ok": true
 },
 {
-"t": "The law requires it everywhere",
+"t": "The law requires it in every country where projects work",
 "ok": false
 },
 {
-"t": "To fill the time before services begin",
+"t": "It fills the time before services begin, and keeps staff busy",
 "ok": false
 },
 {
-"t": "So that leaders can check the arithmetic",
+"t": "So that the leaders can check the arithmetic and sign the report",
 "ok": false
 }
 ],
@@ -291,15 +291,15 @@
 "ok": true
 },
 {
-"t": "\"The proportion is zero point three\"",
+"t": "\"The proportion of children under two is zero point three\"",
 "ok": false
 },
 {
-"t": "\"Thirty percent, with a margin of error\"",
+"t": "\"Thirty percent are under two, with a margin of error\"",
 "ok": false
 },
 {
-"t": "Hand out the printed table",
+"t": "Hand out the printed table of the census results",
 "ok": false
 }
 ],
@@ -322,15 +322,15 @@
 "ok": true
 },
 {
-"t": "How much will it cost?",
+"t": "How much will it cost us?",
 "ok": false
 },
 {
-"t": "Who is to blame?",
+"t": "Who is to blame if it fails?",
 "ok": false
 },
 {
-"t": "Which funder will we ask?",
+"t": "Which funder will we ask for it?",
 "ok": false
 }
 ],
@@ -353,15 +353,15 @@
 "ok": true
 },
 {
-"t": "Cancel the meeting",
+"t": "Cancel the large meeting, and send a written report to each household",
 "ok": false
 },
 {
-"t": "Ask people to write their views",
+"t": "Ask people who did not speak to write their views and hand them in",
 "ok": false
 },
 {
-"t": "Accept the views of those who spoke",
+"t": "Accept the views of those who spoke as the views of the community",
 "ok": false
 }
 ],
@@ -384,7 +384,7 @@
 "ok": true
 },
 {
-"t": "The people who received the service",
+"t": "The people who did receive the service",
 "ok": false
 },
 {
@@ -392,7 +392,7 @@
 "ok": false
 },
 {
-"t": "The target for the year",
+"t": "The level the program aims for this year",
 "ok": false
 }
 ],
@@ -446,15 +446,15 @@
 "ok": true
 },
 {
-"t": "The name, the cost, and the date",
+"t": "The name of the indicator, its cost, and the date",
 "ok": false
 },
 {
-"t": "The village, the worker, and the month",
+"t": "The village, the health worker, and the month",
 "ok": false
 },
 {
-"t": "The target, the result, and the reason",
+"t": "The target, the result, and the reason for a gap",
 "ok": false
 }
 ],
@@ -498,15 +498,15 @@
 "ok": true
 },
 {
-"t": "\"Pregnant women who came to the clinic\"",
+"t": "\"Number of pregnant women who came to the clinic for a prenatal contact at any time in the past 12 months, as counted from the clinic register\"",
 "ok": false
 },
 {
-"t": "\"Women with good attendance\"",
+"t": "\"Percentage of pregnant women with good attendance at prenatal care, as judged by the nurse, among the women who are known to the health workers\"",
 "ok": false
 },
 {
-"t": "\"Antenatal visits: 412\"",
+"t": "\"Antenatal visits made at the clinic and at home in the past 12 months by all pregnant women in the program area, as a total: 412 visits\"",
 "ok": false
 }
 ],
@@ -529,15 +529,15 @@
 "ok": true
 },
 {
-"t": "The cause of each death",
+"t": "The cause of each death in the area, for the review",
 "ok": false
 },
 {
-"t": "The national rate",
+"t": "The national rate of coverage, for comparison",
 "ok": false
 },
 {
-"t": "The staff salaries",
+"t": "The staff who should be paid more for good results",
 "ok": false
 }
 ],
@@ -564,11 +564,11 @@
 "ok": false
 },
 {
-"t": "The baseline",
+"t": "The level measured before the program began",
 "ok": false
 },
 {
-"t": "The denominator",
+"t": "All the people who should receive a service",
 "ok": false
 }
 ],
@@ -684,15 +684,15 @@
 "ok": true
 },
 {
-"t": "Because mortality cannot be measured",
+"t": "Because mortality cannot be measured in a program area, so services and coverage take its place",
 "ok": false
 },
 {
-"t": "To make reports longer",
+"t": "Because funders judge a report by its length, and services and coverage add tables to it",
 "ok": false
 },
 {
-"t": "Because funders ignore mortality",
+"t": "Because funders and ministries ignore mortality, and ask only about services and coverage",
 "ok": false
 }
 ],
@@ -715,15 +715,15 @@
 "ok": true
 },
 {
-"t": "Data should not be collected",
+"t": "Data should not be collected by health workers at all, only by outside survey teams",
 "ok": false
 },
 {
-"t": "Only managers should see data",
+"t": "Only managers should see the data, so that health workers are not distracted by it",
 "ok": false
 },
 {
-"t": "Reports should be written before any service is given",
+"t": "A report on each service should be written and checked before the next service is given",
 "ok": false
 }
 ],
@@ -746,15 +746,15 @@
 "ok": true
 },
 {
-"t": "The census only",
+"t": "The census and the yearly update of the census only",
 "ok": false
 },
 {
-"t": "The funder's report only",
+"t": "The yearly report to the funder, and nothing else",
 "ok": false
 },
 {
-"t": "Staff salaries",
+"t": "The salaries and stipends of the program's staff",
 "ok": false
 }
 ],
@@ -808,15 +808,15 @@
 "ok": true
 },
 {
-"t": "As a single word",
+"t": "As a single word or a short title, so that it is easy to remember",
 "ok": false
 },
 {
-"t": "As a question",
+"t": "As a question that the team will try to answer by the end of the year",
 "ok": false
 },
 {
-"t": "Without numbers, to stay flexible",
+"t": "As a sentence without numbers or dates, so that the plan stays flexible",
 "ok": false
 }
 ],
@@ -839,15 +839,15 @@
 "ok": true
 },
 {
-"t": "The staff's training dates",
+"t": "The dates of training for the program's staff and volunteers",
 "ok": false
 },
 {
-"t": "The program's budget",
+"t": "The program's budget for the year, by category and by funder",
 "ok": false
 },
 {
-"t": "The national health policy",
+"t": "The national health policy, as it applies to the community",
 "ok": false
 }
 ],
@@ -874,7 +874,7 @@
 "ok": false
 },
 {
-"t": "After five years",
+"t": "After five full years",
 "ok": false
 },
 {
@@ -932,15 +932,15 @@
 "ok": true
 },
 {
-"t": "The funder's payment schedule",
+"t": "The schedule of the payments that the funder makes to the program",
 "ok": false
 },
 {
-"t": "The list of deaths for the month",
+"t": "The list of the births and deaths registered during the month",
 "ok": false
 },
 {
-"t": "A summary of the census",
+"t": "A summary of the census for the worker's own communities",
 "ok": false
 }
 ],
@@ -963,15 +963,15 @@
 "ok": true
 },
 {
-"t": "The manager reads the plan aloud",
+"t": "The manager reads next year's plan aloud to the staff, and asks whether anyone has a question",
 "ok": false
 },
 {
-"t": "New staff are hired",
+"t": "New health workers and supervisors are interviewed and hired for the year that is about to begin",
 "ok": false
 },
 {
-"t": "The census is repeated",
+"t": "The census is repeated in every community, and the results are compared with the first one",
 "ok": false
 }
 ],
@@ -994,15 +994,15 @@
 "ok": true
 },
 {
-"t": "Weekdays",
+"t": "Weekdays, when adults are at work in the fields",
 "ok": false
 },
 {
-"t": "The dry season",
+"t": "The dry season, when roads and paths are open",
 "ok": false
 },
 {
-"t": "Months with thirty days",
+"t": "The first three months of the project's year",
 "ok": false
 }
 ],
@@ -1025,15 +1025,15 @@
 "ok": true
 },
 {
-"t": "Funds only",
+"t": "Funds only: what the funder and the organization give",
 "ok": false
 },
 {
-"t": "Vehicles only",
+"t": "Vehicles, tablets and other equipment the project owns",
 "ok": false
 },
 {
-"t": "Whatever the funder lists",
+"t": "Only those items that appear in the funder's budget",
 "ok": false
 }
 ],
@@ -1056,15 +1056,15 @@
 "ok": true
 },
 {
-"t": "A longer title",
+"t": "A longer title, and a full sentence",
 "ok": false
 },
 {
-"t": "The name of the funder",
+"t": "The name of the funder and partner",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Short objectives are best",
 "ok": false
 }
 ],
@@ -1087,15 +1087,15 @@
 "ok": true
 },
 {
-"t": "Too many people will do it",
+"t": "Too many people will take it up, and they will do it twice",
 "ok": false
 },
 {
-"t": "It will be finished early",
+"t": "It will be finished too early, before the others are ready",
 "ok": false
 },
 {
-"t": "None",
+"t": "None. A task that belongs to everyone is sure to be done",
 "ok": false
 }
 ],

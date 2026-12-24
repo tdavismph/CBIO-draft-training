@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "Enough goodwill",
+"t": "Enough goodwill among those who had agreed",
 "ok": false
 },
 {
-"t": "A larger meeting",
+"t": "A larger meeting, with more leaders present",
 "ok": false
 },
 {
-"t": "A second census",
+"t": "A second census, to find the newborns",
 "ok": false
 }
 ]
@@ -317,15 +317,15 @@
 "ok": true
 },
 {
-"t": "\"Improve the health of newborns\"",
+"t": "\"Improve the health of newborns in all communities of the program area by the end of the year\"",
 "ok": false
 },
 {
-"t": "\"Newborn care will be strengthened\"",
+"t": "\"Newborn care at home will be strengthened in all communities during the first twelve months\"",
 "ok": false
 },
 {
-"t": "\"CHWs should try to visit newborns\"",
+"t": "\"CHWs should try to visit as many newborns as they can at home, soon after the birth\"",
 "ok": false
 }
 ]
@@ -432,15 +432,15 @@
 "ok": true
 },
 {
-"t": "The census only",
+"t": "The census and the yearly update of the census only",
 "ok": false
 },
 {
-"t": "The funder's report only",
+"t": "The yearly report to the funder, and nothing else",
 "ok": false
 },
 {
-"t": "Staff salaries",
+"t": "The salaries and stipends of the program's staff",
 "ok": false
 }
 ]
@@ -484,15 +484,15 @@
 "ok": true
 },
 {
-"t": "As a single word",
+"t": "As a single word or a short title, so that it is easy to remember",
 "ok": false
 },
 {
-"t": "As a question",
+"t": "As a question that the team will try to answer by the end of the year",
 "ok": false
 },
 {
-"t": "Without numbers, to stay flexible",
+"t": "As a sentence without numbers or dates, so that the plan stays flexible",
 "ok": false
 }
 ]
@@ -510,15 +510,15 @@
 "ok": true
 },
 {
-"t": "The staff's training dates",
+"t": "The dates of training for the program's staff and volunteers",
 "ok": false
 },
 {
-"t": "The program's budget",
+"t": "The program's budget for the year, by category and by funder",
 "ok": false
 },
 {
-"t": "The national health policy",
+"t": "The national health policy, as it applies to the community",
 "ok": false
 }
 ]
@@ -540,7 +540,7 @@
 "ok": false
 },
 {
-"t": "After five years",
+"t": "After five full years",
 "ok": false
 },
 {
@@ -588,15 +588,15 @@
 "ok": true
 },
 {
-"t": "The funder's payment schedule",
+"t": "The schedule of the payments that the funder makes to the program",
 "ok": false
 },
 {
-"t": "The list of deaths for the month",
+"t": "The list of the births and deaths registered during the month",
 "ok": false
 },
 {
-"t": "A summary of the census",
+"t": "A summary of the census for the worker's own communities",
 "ok": false
 }
 ]
@@ -614,15 +614,15 @@
 "ok": true
 },
 {
-"t": "The manager reads the plan aloud",
+"t": "The manager reads next year's plan aloud to the staff, and asks whether anyone has a question",
 "ok": false
 },
 {
-"t": "New staff are hired",
+"t": "New health workers and supervisors are interviewed and hired for the year that is about to begin",
 "ok": false
 },
 {
-"t": "The census is repeated",
+"t": "The census is repeated in every community, and the results are compared with the first one",
 "ok": false
 }
 ]
@@ -640,15 +640,15 @@
 "ok": true
 },
 {
-"t": "Weekdays",
+"t": "Weekdays, when adults are at work in the fields",
 "ok": false
 },
 {
-"t": "The dry season",
+"t": "The dry season, when roads and paths are open",
 "ok": false
 },
 {
-"t": "Months with thirty days",
+"t": "The first three months of the project's year",
 "ok": false
 }
 ]
@@ -666,15 +666,15 @@
 "ok": true
 },
 {
-"t": "Funds only",
+"t": "Funds only: what the funder and the organization give",
 "ok": false
 },
 {
-"t": "Vehicles only",
+"t": "Vehicles, tablets and other equipment the project owns",
 "ok": false
 },
 {
-"t": "Whatever the funder lists",
+"t": "Only those items that appear in the funder's budget",
 "ok": false
 }
 ]
@@ -692,15 +692,15 @@
 "ok": true
 },
 {
-"t": "A longer title",
+"t": "A longer title, and a full sentence",
 "ok": false
 },
 {
-"t": "The name of the funder",
+"t": "The name of the funder and partner",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Short objectives are best",
 "ok": false
 }
 ]
@@ -718,15 +718,15 @@
 "ok": true
 },
 {
-"t": "Too many people will do it",
+"t": "Too many people will take it up, and they will do it twice",
 "ok": false
 },
 {
-"t": "It will be finished early",
+"t": "It will be finished too early, before the others are ready",
 "ok": false
 },
 {
-"t": "None",
+"t": "None. A task that belongs to everyone is sure to be done",
 "ok": false
 }
 ]

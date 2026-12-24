@@ -26,9 +26,9 @@ N: Try this first.
 A nurse reports with pride that two hundred and fifty children in her area were immunized last year. Is that a good result?
 MCQ[9.4]: A nurse reports that 250 children were immunized last year. Is that a good result?
 + It is impossible to say without knowing how many children there are
-- Yes. 250 is a large number
-- No. 250 is too few
-- Yes, if it is more than the year before
+- Yes. 250 children is a large number for one nurse in a year
+- No. 250 children in a whole year is too few for any area
+- Yes, as long as it is more than in the year before
 ! The manual asks: 250 immunized, out of what? If there are 250 children, it is every child. If there are 1,000, it is one child in four.
 
 == teach | A number needs a whole to stand against
@@ -114,9 +114,9 @@ C: Neonatal mortality rate
 ! Counts of work done are services provided. A share of those in need who were reached is coverage. A change in death or in health is impact.
 MCQ[9.5]: A team made 2,000 home visits this quarter, more than planned. Coverage of the families with a child under two was 55 percent. What does this show?
 + The work is being done, but it is not reaching all the families who need it
-- The program is a success
-- The census was wrong
-- Coverage does not matter when visits are many
+- The program is a success, since more visits were made than planned
+- The census counted too many families with a child under two
+- Coverage matters less when the number of visits is above the plan
 ! Services provided and coverage answer different questions. Some families are being visited often and others not at all.
 
 == practice | Practice: fix the indicator
@@ -124,21 +124,21 @@ V: icon | clipboard
 N: Each of these indicators has a fault. Choose the best repair.
 MCQ[9.4]: "Number of mothers who attended a session on diarrhea: 320." What is the best repair?
 + "Percentage of mothers of children under two who attended at least one session on diarrhea in the past six months"
-- "Number of mothers who attended: 320, which is good"
-- "Many mothers attended sessions"
-- "Sessions on diarrhea were popular"
+- "Number of mothers who attended a session on diarrhea in the past six months: 320, which is a good result"
+- "Many mothers of children under two attended one or more sessions on diarrhea in the past six months"
+- "Sessions on diarrhea were popular with mothers of children under two in all villages this half-year"
 ! The repair adds a denominator (mothers of children under two), an exact count (at least one session) and a period.
 MCQ[9.4]: "Percentage of women who received good prenatal care." What is the main fault?
 + "Good" is vague. Two people would count it differently
-- It has no percentage
-- It is about women
-- It is too short
+- It has no percentage, so it cannot be compared
+- It is about women only, and leaves out the newborn
+- It is too short to count as a complete indicator
 ! Replace the vague word with something that can be counted, such as at least three prenatal contacts before delivery.
 MCQ[9.4]: An indicator divides "children of any age who had measles vaccine" by "children 12 to 23 months". The result is 130 percent. What went wrong?
 + The numerator and the denominator describe different groups
-- The vaccine was given twice
-- The census counted too many children
-- Nothing. Coverage can pass 100 percent
+- The vaccine was given twice to many children
+- The census counted too many children of that age
+- Nothing. Coverage can pass 100 percent in a good year
 ! The children on top must be drawn from the same group as the children beneath.
 CALC[9.4]: A census lists 400 children aged 12 to 23 months. Their records show that 260 are fully immunized. What is the coverage?
 ? Coverage = 65 ~ 0.5 | percent
@@ -162,9 +162,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[9.4]: What is a denominator?
 + All the people who should have received the service
-- The people who received the service
+- The people who did receive the service
 - The number of staff
-- The target for the year
+- The level the program aims for this year
 ! The numerator is those reached. The denominator is everyone who should have been reached.
 MCQ[9.4]: In a CBIO program, where does the denominator for most coverage indicators come from?
 + The census
@@ -174,30 +174,30 @@ MCQ[9.4]: In a CBIO program, where does the denominator for most coverage indica
 ! The census counts everyone, so the program knows the whole group and not only those who came.
 MCQ[9.4]: The manual writes each indicator in three columns. What are they?
 + The indicator, the formula, and the source of the information
-- The name, the cost, and the date
-- The village, the worker, and the month
-- The target, the result, and the reason
+- The name of the indicator, its cost, and the date
+- The village, the health worker, and the month
+- The target, the result, and the reason for a gap
 ! Each indicator has a statement, a numerator over a denominator, and a named source for each number.
 CALC[9.4]: 225 of 300 children received all their immunizations. What is the coverage?
 ? Coverage = 75 ~ 0.5 | percent
 ! 225 / 300 x 100 = 75 percent. This is the manual's own example.
 MCQ[9.4]: Which indicator is written best?
 + "Percentage of pregnant women with at least three prenatal contacts before delivery, among all women who delivered in the past 12 months"
-- "Pregnant women who came to the clinic"
-- "Women with good attendance"
-- "Antenatal visits: 412"
+- "Number of pregnant women who came to the clinic for a prenatal contact at any time in the past 12 months, as counted from the clinic register"
+- "Percentage of pregnant women with good attendance at prenatal care, as judged by the nurse, among the women who are known to the health workers"
+- "Antenatal visits made at the clinic and at home in the past 12 months by all pregnant women in the program area, as a total: 412 visits"
 ! It says what is counted, among whom, and over what period, and it can be written as a numerator over a denominator.
 MCQ[9.4]: Besides a percentage, what else do coverage records give a CBIO team?
 + The names of those who have not been reached, for follow-up
-- The cause of each death
-- The national rate
-- The staff salaries
+- The cause of each death in the area, for the review
+- The national rate of coverage, for comparison
+- The staff who should be paid more for good results
 ! The manual notes that the same analysis shows who is missing, so that visits can be planned.
 MCQ[9.4]: What is a target?
 + The level the program aims to reach by a set date
 - The number of staff
-- The baseline
-- The denominator
+- The level measured before the program began
+- All the people who should receive a service
 ! An objective carries an indicator and a target, for example from 40 percent to 60 percent in twelve months.
 MCQ[9.5]: "Number of group sessions held" is an indicator of:
 + Services provided
@@ -219,15 +219,15 @@ MCQ[9.5]: "Infant mortality rate" is an indicator of:
 ! It shows whether health has changed.
 MCQ[9.5]: Why should a program document services provided and coverage as well as mortality?
 + A fall in deaths is more believable when the services and the rise in coverage are shown beside it
-- Because mortality cannot be measured
-- To make reports longer
-- Because funders ignore mortality
+- Because mortality cannot be measured in a program area, so services and coverage take its place
+- Because funders judge a report by its length, and services and coverage add tables to it
+- Because funders and ministries ignore mortality, and ask only about services and coverage
 ! Dr. Perry says plausibility is strengthened by measuring outputs and changes in coverage.
 MCQ[9.5]: The manual warns that data collection must not become "the tail that wags the dog". What does it mean?
 + Health workers should spend most of their time giving services, not reporting on them
-- Data should not be collected
-- Only managers should see data
-- Reports should be written before any service is given
+- Data should not be collected by health workers at all, only by outside survey teams
+- Only managers should see the data, so that health workers are not distracted by it
+- A report on each service should be written and checked before the next service is given
 ! Keep to a small set of indicators that the team will use.
 
 == jobaid | Job aid
