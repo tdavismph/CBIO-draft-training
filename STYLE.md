@@ -63,3 +63,28 @@ These rules apply to every lesson, quiz item, job aid and printable page. `qa/ch
 - Every item has one keyed answer, an explanation, and a competency identifier in square brackets, for example `MCQ[7.4]:`.
 - Wrong options are plausible mistakes a learner could make. No "all of the above".
 - Keep options about the same length.
+
+### Kinds of exercise
+
+The lesson files are plain text. `tools/build_lessons.py` reads these kinds. Each begins with its name and a competency in square brackets.
+
+| Kind | Lines that follow | Where it may be used |
+|---|---|---|
+| `MCQ` | `+ correct option`, `- wrong option`, `! explanation` | anywhere |
+| `BLANK` | `? A sentence with ___ where the learner types. = answer / other accepted answer :: why` (one or more) | anywhere |
+| `MATCH` | `left => right` (two or more pairs; no two right-hand sides the same) | anywhere |
+| `ORDER` | the steps, in the right order | anywhere |
+| `SORT` | `@ Group A | Group B`, then `A: item`, `B: item` | anywhere |
+| `CALC` | `? label = number ~ tolerance | unit` | anywhere |
+| `SCEN` | `# node: context :: who :: "words"`, `> choice -> node`, `# node (good): title :: text` | lessons |
+| `ASSIGN` | `min: words`, `= model answer`, `- rubric line` | lessons |
+| `FLIP` | `question => answer => note` (the learner marks herself) | practice slides only |
+| `POLL` | `- level => next step` (no competency; three or more levels) | practice slides only |
+| `BUDGET` | `target: 80 ~ 3`, `start: pop=36000`, `slider: key min max step`, `toggle: key`, `limit: key <= 15 :: text`, `model: key=value`, `! explanation` | practice slides only |
+
+- Fill in the blank: the heading is the question. Write the sentence so that one word or number completes it, and put units after the blank. The learner's answer is accepted in capitals or small letters, as a number or a number word, and with one wrong letter in a word of five letters or more. List other acceptable words after ` / `. Do not let the answer appear in the heading or the sentence. `qa/check_blanks.mjs` tests every blank.
+- Matching pairs: keep each side short, and make every right-hand side different.
+- Flip cards, self-check polls and budget sliders are not allowed in knowledge checks or tests, because a learner marks the first two herself and a budget exercise has more than one right answer.
+- Budget sliders show no money. Cost is a number where the example project is 100. The keys a slider may use are listed in `tools/build_lessons.py` (`BUDGET_KEYS`), and the model is `docs/budget.js`. `qa/check_budget.mjs` tests every exercise.
+- Each module ends with one set of flip cards ("Recall Module N") and one self-check poll, on a practice slide of its last manager lesson.
+- `qa/conv_list.py` lists a lesson's check items and tables. `tools/convert_items.py` turns listed multiple-choice items into blanks or matching pairs from a short specification. The specifications used on 25 December 2026 are kept in `qa/conversions/`.

@@ -20,7 +20,7 @@ To test: choose a role on the first screen (manager, nurse or supervisor, or CHW
 | Optional lesson on the values behind CBIO+ | 1 | `values`, with a faith section behind a button |
 | Unit tests | 7 | `content-src/tests/` |
 | Final assessment and DRAFT certificates (PDF made in the browser) | 1 | Module 20 |
-| Quiz, exercise and test items, each with a keyed answer and a competency | 1,333 | question banks in `docs/content/en/bank/` |
+| Quiz, exercise and test items, each with a keyed answer and a competency | 1,355 | question banks in `docs/content/en/bank/`. Manager and nurse lessons: 669 multiple choice, 117 fill in the blank, 44 sets of matching pairs, 76 calculations, 35 branching scenarios, 32 sorting, 13 ordering, 19 sets of flip cards, 19 self-check polls, 7 assignments, 3 budget slider exercises. CHW lessons: 179 multiple choice with pictures |
 | Competency framework | 142 competencies in three levels | `framework/` |
 | One-page lesson plans | 20 (Modules 1 to 20) | `plans/` |
 | Two-page job aids and team study guides | 20 of each | Materials page, `docs/print/` |

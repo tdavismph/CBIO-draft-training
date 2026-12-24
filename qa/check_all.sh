@@ -16,6 +16,8 @@ python3 qa/check_links.py > /tmp/links.txt 2>&1; L=$?
 qa/serve.sh node qa/run_clips.mjs 2>&1 | grep -E "^(PASS|FAIL)" > /tmp/clips.txt
 python3 tools/narration.py report | tail -1 > /tmp/audio.txt; python3 tools/narr_stale.py | tail -1 >> /tmp/audio.txt
 python3 qa/check_keys.py > /tmp/keys.txt 2>&1
+node qa/check_budget.mjs > /tmp/budget.txt 2>&1
+qa/serve.sh node qa/check_blanks.mjs > /tmp/blanks.txt 2>&1
 {
 echo "# Whole-course checks (Step 8)"
 echo
@@ -32,6 +34,8 @@ echo "| Reading level, money, em dash, Home Visit Register, source notes (\`qa/t
 echo "| Keyed answer and competency on every item; every competency has an item (\`qa/item-check.md\`) | $(tail -1 /tmp/items.txt) |"
 echo "| Files and internal links (\`qa/link-check.md\`) | $(tail -1 /tmp/links.txt) |"
 echo "| Site-visit clips: video loads, subtitles present, every question stop appears | $(grep -c '^PASS' /tmp/clips.txt) pass, $(grep -c '^FAIL' /tmp/clips.txt) fail |"
+echo "| Budget slider exercises: the course's budget model against the Budget Calculator, and each exercise (\`qa/budget-check.md\`) | $(grep 'calculator comparison' /tmp/budget.txt); $(tail -1 /tmp/budget.txt) |"
+echo "| Fill-in-the-blank items: accepted answers, answers given away, answers accepted by mistake (\`qa/blank-check.md\`) | $(grep 'blanks;' /tmp/blanks.txt) |"
 echo "| Recorded narration: slides still without audio; recordings whose slide text has changed since | $(head -1 /tmp/audio.txt); $(tail -1 /tmp/audio.txt) |"
 echo
 echo "## Length of the correct answer (\`qa/check_keys.py\`)"
