@@ -28,9 +28,9 @@ N: Try this first. A wrong answer costs nothing.
 You have downloaded the budget. At the top is a list of inputs: the population, the ratios and the length of the project. Lower down, each cost has a row with its price and its number of units. You learn that your project will have forty CHWs, not sixty. How should you change the spreadsheet?
 MCQ[5.6]: The project will have 40 CHWs, not 60. How should you change the spreadsheet?
 + Change the input at the top, such as households for each CHW, so that every row that depends on CHWs is updated
-- Type 40 over the number of units in the row for CHW stipends
-- Delete the row for CHW stipends
-- Lower the stipend until the total looks right
+- Type 40 over the number of units in the row for CHW stipends, and leave the other rows as they are
+- Delete the row for CHW stipends, and insert a new row with 40 units and the same unit cost
+- Leave 60 in the row, and lower the stipend until the total is what 40 CHWs would cost
 ! The number of CHWs feeds many rows: stipends, training, tablets, field kits and more. If you change the input at the top, all of them follow. If you type over one row, the others are left wrong.
 
 == teach | Download and save
@@ -172,39 +172,39 @@ MCQ[5.6]: What do the blue figures on the Budget sheet mean?
 ! Blue figures are inputs. Rows marked as calculated hold formulas and should not be typed over.
 MCQ[5.6]: How is the cost of one line worked out?
 + Unit cost, times number of units, times years
-- Unit cost plus years
-- Number of units divided by years
-- It is typed in by hand
+- Unit cost, plus number of units, plus years
+- Number of units, divided by the number of years
+- It is typed in by hand from the funder's own form
 ! Each line multiplies its price by its quantity and by the number of years. A line that comes once has one year.
 MCQ[5.6]: What is the Settings sheet for?
 + It records every setting chosen in the calculator on the day of the download
-- It holds the funder's signature
-- It recalculates the budget every month
-- It lists the names of the CHWs
+- It holds the funder's signature and the date on which the budget was approved
+- It recalculates the whole budget each month from the latest exchange rate
+- It lists the names of the CHWs and supervisors who are paid from the budget
 ! The Settings sheet is the record of your assumptions. Its values are fixed copies.
 MCQ[5.6]: You want fewer coordinators in the budget. What do you change?
 + The blue input for communities for each coordinator
-- The calculated row for coordinators
-- The subtotal for staff
-- The name of the scenario
+- The calculated row for the number of coordinators
+- The subtotal for staff at the foot of the category
+- The name of the scenario on the Settings sheet
 ! Change the input. The number of coordinators, and every line that depends on it, will follow.
 MCQ[5.6]: Where should a new row be inserted?
 + Between two existing lines of the category it belongs to
-- Below the total
-- On the Settings sheet
-- Above the heading
+- Below the grand total, at the foot of the sheet
+- On the Settings sheet, under the last setting
+- Above the heading of the first category
 ! Inside the category, the subtotal can include the new row. Check the subtotal's range afterwards.
 MCQ[5.6]: A line does not apply to your project. What is a sound way to remove it?
 + Set its unit cost to zero, or switch the item off in the calculator before downloading
-- Type zero over the total at the bottom
-- Delete the Settings sheet
-- Change its name to "not needed" and leave the cost
+- Type zero over the line's total, and over the grand total at the bottom
+- Delete the Settings sheet, so that the item is no longer listed in the file
+- Change the name of the line to "not needed", and leave its cost in the total
 ! A line set to zero stays visible and costs nothing. A reader can see that it was considered.
 MCQ[5.6]: Why save a copy with the date in its name?
 + So that you can show what changed and when
-- Because spreadsheets expire
-- So that the funder cannot open it
-- To make the file smaller
+- Because a spreadsheet stops working after a year
+- So that the funder cannot open an old version
+- To make the file smaller and quicker to send
 ! Budgets change many times. Dated copies let you answer questions about earlier versions.
 MCQ[5.5]: Which of these would you add to the downloaded budget, if your staff travel for supervision and training?
 + Per diems
@@ -214,15 +214,15 @@ MCQ[5.5]: Which of these would you add to the downloaded budget, if your staff t
 ! A per diem is a daily allowance for staff who travel. The calculator has no line for it, so you add one.
 MCQ[5.5]: What does a task budget for the census contain?
 + The enumerators, their training and their transport
-- Only the paint for house numbers
-- The salaries of all project staff
-- The cost of the final survey
+- Only the paint and brushes for the house numbers
+- The salaries of all project staff for the first year
+- The final survey, its interviewers and its analysis
 ! Each large task can have its own small budget. Its total comes into the main budget as one line.
 MCQ[5.6]: After the census, the real number of households is higher than the estimate. What do you do with the budget?
 + Enter the real number, see what changes, and discuss the result with the funder if needed
-- Leave the budget as it is until the project ends
-- Reduce the stipends until the total is unchanged
-- Remove the reserve
+- Leave the budget as it is until the project ends, and explain the difference in the final report
+- Enter the real number, and reduce the stipends until the total is the same as it was before
+- Keep the estimate in the budget, and pay for the extra households from the reserve
 ! The budget is a plan. Update it when you learn something real, and deal openly with what the change means.
 MCQ[5.6]: Spending on supervision travel is far below the plan after six months. What should a manager ask first?
 + Are supervision visits being made?

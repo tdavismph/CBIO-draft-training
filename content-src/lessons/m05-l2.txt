@@ -26,9 +26,9 @@ N: Try this before you open the calculator.
 A project is planned for thirty thousand people. The funder then asks for a plan for eighteen thousand people instead. That is four tenths fewer people. All the ratios and prices stay the same. What happens to the total budget?
 MCQ[5.3]: The population falls by four tenths. Ratios and prices stay the same. What happens to the total budget?
 + It falls by less than four tenths, because some costs do not shrink with the population
-- It falls by exactly four tenths
-- It falls by more than four tenths
-- It does not change
+- It falls by exactly four tenths, because every cost follows the population
+- It falls by more than four tenths, because small projects are cheaper to run
+- It does not change, because the budget is set by the staff and not the people
 ! In the calculator, the total falls by about three tenths. The project lead, the surveys, technical support, transport and the office are needed whatever the size of the area. So the cost for each person is higher in a smaller project.
 
 == teach | Open the calculator
@@ -99,9 +99,9 @@ CALC[5.3]: Scenario 2. Enter the eight settings. Read "Program shape" and "By ye
 ! The panel shows 8 CHWs, 1 coordinator, 93 volunteers and 8 Care Groups. Nearly six tenths of the two-year budget falls in the first year, because the census, training, equipment and baseline survey all come at the start.
 MCQ[5.3]: In the small pilot, staff takes about three tenths of the budget. In the example project it took nearly six tenths. Why is the share so different?
 + Surveys, technical support, transport and the office do not shrink with the project, so they take a larger share when the project is small
-- Staff are paid less in small projects
-- The calculator leaves out staff in small projects
-- Small projects need no supervision
+- Staff are paid less in small projects, and a pilot can use volunteers where a large project needs paid CHWs and supervisors
+- The calculator leaves some of the staff out of a small project, because it rounds each number of staff down to a whole person
+- Small projects need no supervisors or coordinators, because the manager can observe every CHW and every volunteer herself
 ! Some costs are much the same for eight communities as for sixty. In a small project they weigh more, and the cost for each person served is harder to bring down.
 
 == teach | Quality limits come before savings
@@ -161,15 +161,15 @@ V: icon | question
 N: Two questions about reading the calculator's results.
 MCQ[5.3]: The "By funder" panel shows support in kind as a note and does not add it to the total. Why?
 + No money changes hands for it, but everyone should be able to see it
-- It is a mistake in the calculator
-- Support in kind has no value
-- The government asked for it to be hidden
+- It is a mistake in the calculator, which should add it to the total
+- Support in kind has no value, and is shown only out of courtesy
+- The government asked for its share to be kept out of the total
 ! Government salaries, clinical care and medicines that the project uses without paying are real contributions. They are shown so that they are recognized, and kept out of the total because your organization does not pay them.
 MCQ[5.4]: A colleague proposes to save money by raising the households for each CHW from 100 to 300, with no other change. What must you check before you agree?
 + The CHW's workload: visits each month, travel time, and whether the pay fits the hours
-- Nothing. The calculator allows it
-- Only the color of the bars
-- Whether the reserve is still four percent
+- Nothing. The calculator accepts 300, so the ratio is within the limits
+- Only whether the bars for staff in the chart have turned a warning color
+- Only whether the reserve at the end of the budget is still four percent
 ! The calculator will accept the figure. It does not know your terrain. Work out the visits each month, as in Module 4, and make sure each woman still receives all of her visits.
 
 == whatif | What if?
@@ -184,9 +184,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass. You do not need the calculator for these. If you try again, you will see different questions.
 MCQ[5.3]: Which panel of the calculator should you read first?
 + Program shape, which lists the households and the staff at each level
-- Estimated impact
-- The exchange rate
-- The print button
+- Estimated impact, which shows the deaths averted by the project
+- The exchange rate, which sets the value of every line below it
+- The total at the bottom, which is what the funder will ask about
 ! If the people are wrong, every figure after them is wrong. Read "Program shape" first and compare it with your hand count.
 MCQ[5.3]: What does "Reset to defaults" do?
 + It returns every figure to the example
@@ -196,15 +196,15 @@ MCQ[5.3]: What does "Reset to defaults" do?
 ! Reset before each new scenario, so that a change left over from the last test does not affect the next.
 MCQ[5.3]: A project for 30,000 people is cut to 18,000 with the same ratios and prices. What happens to the cost for each person served?
 + It rises, because some costs do not shrink with the population
-- It falls
-- It stays the same
-- It becomes zero
+- It falls, because a smaller project has fewer staff to pay
+- It stays the same, because the ratios and prices did not change
+- It cannot be worked out until the census has been done
 ! Surveys, technical support, the project lead, transport and the office are needed whatever the size. Spread over fewer people, they cost more for each person.
 MCQ[5.3]: In a two-year pilot, about what share of the budget falls in the first year?
 + Nearly six tenths
-- One tenth
-- Exactly half
-- None of it
+- About one tenth
+- Exactly one half
+- About nine tenths
 ! The census, training, equipment and baseline survey all come in the first year.
 CALC[5.3]: A total of 400 units falls to 332 units after a change. What is the fall in percent?
 ? Fall in the total = 17 ~ 0.5 | percent
@@ -214,9 +214,9 @@ CALC[5.3]: In a budget of 250 units, 145 units are for staff. What share is staf
 ! 145 / 250 = 0.58. Times 100 = 58 percent.
 MCQ[5.4]: Why does raising the women for each volunteer from 9 to 15 save so little?
 + Volunteers are not paid, so fewer volunteers saves only some training, materials and promoters
-- Because volunteers' salaries are fixed by law
-- Because the calculator ignores volunteers
-- Because fifteen is below the limit
+- Volunteers' stipends are fixed by law, so they cannot fall when the number changes
+- The calculator leaves volunteers out of the total, so changing them has no effect
+- Fifteen is still below the limit, and savings begin only above the limit
 ! The saving is about 4 percent of the total. The cost is a harder job for every volunteer.
 MCQ[5.4]: Which change breaks a quality limit?
 + Twenty households for each Care Group Volunteer
@@ -227,20 +227,20 @@ MCQ[5.4]: Which change breaks a quality limit?
 MCQ[5.4]: Funding covers four fifths of your plan. Which is the soundest first step?
 + Plan for a smaller area and keep the ratios inside their limits
 - Remove the surveys and the registration of deaths
-- Cut the project from five years to one
-- Stop supervision visits
+- Cut the length of the project from five years to one
+- Stop the supervisors' visits and keep the same area
 ! Serve a smaller area well. The other choices save little or remove what makes the method work.
 MCQ[5.4]: Switching off surveys and formative research saves about 1 percent. What does the project lose?
 + The means of knowing whether families changed their practices, and why
-- Nothing of value
-- Its CHWs
-- Its census
+- Nothing of value, since the registers already show it
+- Its CHWs, who are paid from the line for surveys
+- Its census, which is part of the baseline survey
 ! The baseline and final surveys show change. Formative research shows what stands in the way of a behavior. Both are small in the budget and large in value.
 MCQ[5.4]: When you present a reduced plan to a funder, what should you show?
 + The full plan and the reduced plan side by side, with what the reduced plan leaves out
-- Only the reduced plan
-- Only the cost for each person
-- The plan with the example prices unchanged
+- Only the reduced plan, so that the funder is not confused by two totals
+- Only the cost for each person served, which is the figure funders compare
+- The reduced plan with the calculator's example prices left as they are
 ! A funder who sees both can choose. A funder who sees only the smaller plan may expect the results of the larger one.
 
 == jobaid | Job aid

@@ -371,15 +371,15 @@
 "ok": true
 },
 {
-"t": "A second census every month",
+"t": "A second census every month, a vehicle for each supervisor, and a larger office",
 "ok": false
 },
 {
-"t": "Salaries for Care Group Volunteers",
+"t": "Salaries for Care Group Volunteers, uniforms, and a bonus for each birth reported",
 "ok": false
 },
 {
-"t": "Nothing. The budget is complete",
+"t": "Nothing. Salaries, stipends, tablets, census and training make a complete budget",
 "ok": false
 }
 ]
@@ -459,7 +459,7 @@
 "ok": true
 },
 {
-"t": "Equipment",
+"t": "Equipment: tablets and motorbikes",
 "ok": false
 },
 {
@@ -511,15 +511,15 @@
 "ok": true
 },
 {
-"t": "Salaries are highest in the first year",
+"t": "Salaries and stipends are highest in the first year and fall in each later year",
 "ok": false
 },
 {
-"t": "The reserve is spent in the first year",
+"t": "The whole reserve for the project is set aside and spent in the first year",
 "ok": false
 },
 {
-"t": "Health committees meet only in the first year",
+"t": "Health committees meet, and must be paid for, only in the first year",
 "ok": false
 }
 ]
@@ -537,15 +537,15 @@
 "ok": true
 },
 {
-"t": "As part of your organization's column",
+"t": "As a line in your own organization's column, added to the total",
 "ok": false
 },
 {
-"t": "It cannot be shown",
+"t": "It cannot be shown, since the project does not pay it",
 "ok": false
 },
 {
-"t": "As a loan to be repaid",
+"t": "As a loan from the government, to be repaid at the end",
 "ok": false
 }
 ]
@@ -563,15 +563,15 @@
 "ok": true
 },
 {
-"t": "A bonus for the manager",
+"t": "A bonus for the manager and staff if the targets are met",
 "ok": false
 },
 {
-"t": "Paying Care Group Volunteers",
+"t": "Stipends for Care Group Volunteers in the final year",
 "ok": false
 },
 {
-"t": "The cost of the census",
+"t": "The cost of the census, if the first estimate was too low",
 "ok": false
 }
 ]
@@ -637,15 +637,15 @@
 "ok": true
 },
 {
-"t": "Trust the calculator, because tools do not make mistakes",
+"t": "Trust the calculator's figure of 24, because a tool does not make mistakes",
 "ok": false
 },
 {
-"t": "Use the smaller number, because it costs less",
+"t": "Use the smaller of the two numbers, because it will cost the project less",
 "ok": false
 },
 {
-"t": "Average the two numbers",
+"t": "Average the two numbers, and enter 30 CHWs in the budget lines",
 "ok": false
 }
 ]
@@ -663,15 +663,15 @@
 "ok": true
 },
 {
-"t": "Salaries",
+"t": "Salaries and stipends for the paid staff",
 "ok": false
 },
 {
-"t": "Tablets",
+"t": "Tablets and the cost of the first census",
 "ok": false
 },
 {
-"t": "The manager's office",
+"t": "Rent and running costs of the office",
 "ok": false
 }
 ]
@@ -689,15 +689,15 @@
 "ok": true
 },
 {
-"t": "Interview only the families who come to the clinic",
+"t": "Do it at the clinic, and interview only the families who come there",
 "ok": false
 },
 {
-"t": "Ask only community leaders",
+"t": "Do it at a meeting, and ask the community leaders to answer for all",
 "ok": false
 },
 {
-"t": "Skip the baseline and survey only at the end",
+"t": "Skip the baseline, and survey every household once at the end",
 "ok": false
 }
 ]

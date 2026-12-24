@@ -56,15 +56,15 @@
 "ok": true
 },
 {
-"t": "Type 40 over the number of units in the row for CHW stipends",
+"t": "Type 40 over the number of units in the row for CHW stipends, and leave the other rows as they are",
 "ok": false
 },
 {
-"t": "Delete the row for CHW stipends",
+"t": "Delete the row for CHW stipends, and insert a new row with 40 units and the same unit cost",
 "ok": false
 },
 {
-"t": "Lower the stipend until the total looks right",
+"t": "Leave 60 in the row, and lower the stipend until the total is what 40 CHWs would cost",
 "ok": false
 }
 ]
@@ -377,15 +377,15 @@
 "ok": true
 },
 {
-"t": "Unit cost plus years",
+"t": "Unit cost, plus number of units, plus years",
 "ok": false
 },
 {
-"t": "Number of units divided by years",
+"t": "Number of units, divided by the number of years",
 "ok": false
 },
 {
-"t": "It is typed in by hand",
+"t": "It is typed in by hand from the funder's own form",
 "ok": false
 }
 ]
@@ -403,15 +403,15 @@
 "ok": true
 },
 {
-"t": "It holds the funder's signature",
+"t": "It holds the funder's signature and the date on which the budget was approved",
 "ok": false
 },
 {
-"t": "It recalculates the budget every month",
+"t": "It recalculates the whole budget each month from the latest exchange rate",
 "ok": false
 },
 {
-"t": "It lists the names of the CHWs",
+"t": "It lists the names of the CHWs and supervisors who are paid from the budget",
 "ok": false
 }
 ]
@@ -429,15 +429,15 @@
 "ok": true
 },
 {
-"t": "The calculated row for coordinators",
+"t": "The calculated row for the number of coordinators",
 "ok": false
 },
 {
-"t": "The subtotal for staff",
+"t": "The subtotal for staff at the foot of the category",
 "ok": false
 },
 {
-"t": "The name of the scenario",
+"t": "The name of the scenario on the Settings sheet",
 "ok": false
 }
 ]
@@ -455,15 +455,15 @@
 "ok": true
 },
 {
-"t": "Below the total",
+"t": "Below the grand total, at the foot of the sheet",
 "ok": false
 },
 {
-"t": "On the Settings sheet",
+"t": "On the Settings sheet, under the last setting",
 "ok": false
 },
 {
-"t": "Above the heading",
+"t": "Above the heading of the first category",
 "ok": false
 }
 ]
@@ -481,15 +481,15 @@
 "ok": true
 },
 {
-"t": "Type zero over the total at the bottom",
+"t": "Type zero over the line's total, and over the grand total at the bottom",
 "ok": false
 },
 {
-"t": "Delete the Settings sheet",
+"t": "Delete the Settings sheet, so that the item is no longer listed in the file",
 "ok": false
 },
 {
-"t": "Change its name to \"not needed\" and leave the cost",
+"t": "Change the name of the line to \"not needed\", and leave its cost in the total",
 "ok": false
 }
 ]
@@ -507,15 +507,15 @@
 "ok": true
 },
 {
-"t": "Because spreadsheets expire",
+"t": "Because a spreadsheet stops working after a year",
 "ok": false
 },
 {
-"t": "So that the funder cannot open it",
+"t": "So that the funder cannot open an old version",
 "ok": false
 },
 {
-"t": "To make the file smaller",
+"t": "To make the file smaller and quicker to send",
 "ok": false
 }
 ]
@@ -559,15 +559,15 @@
 "ok": true
 },
 {
-"t": "Only the paint for house numbers",
+"t": "Only the paint and brushes for the house numbers",
 "ok": false
 },
 {
-"t": "The salaries of all project staff",
+"t": "The salaries of all project staff for the first year",
 "ok": false
 },
 {
-"t": "The cost of the final survey",
+"t": "The final survey, its interviewers and its analysis",
 "ok": false
 }
 ]
@@ -585,15 +585,15 @@
 "ok": true
 },
 {
-"t": "Leave the budget as it is until the project ends",
+"t": "Leave the budget as it is until the project ends, and explain the difference in the final report",
 "ok": false
 },
 {
-"t": "Reduce the stipends until the total is unchanged",
+"t": "Enter the real number, and reduce the stipends until the total is the same as it was before",
 "ok": false
 },
 {
-"t": "Remove the reserve",
+"t": "Keep the estimate in the budget, and pay for the extra households from the reserve",
 "ok": false
 }
 ]

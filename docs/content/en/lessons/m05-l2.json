@@ -54,15 +54,15 @@
 "ok": true
 },
 {
-"t": "It falls by exactly four tenths",
+"t": "It falls by exactly four tenths, because every cost follows the population",
 "ok": false
 },
 {
-"t": "It falls by more than four tenths",
+"t": "It falls by more than four tenths, because small projects are cheaper to run",
 "ok": false
 },
 {
-"t": "It does not change",
+"t": "It does not change, because the budget is set by the staff and not the people",
 "ok": false
 }
 ]
@@ -221,15 +221,15 @@
 "ok": true
 },
 {
-"t": "Staff are paid less in small projects",
+"t": "Staff are paid less in small projects, and a pilot can use volunteers where a large project needs paid CHWs and supervisors",
 "ok": false
 },
 {
-"t": "The calculator leaves out staff in small projects",
+"t": "The calculator leaves some of the staff out of a small project, because it rounds each number of staff down to a whole person",
 "ok": false
 },
 {
-"t": "Small projects need no supervision",
+"t": "Small projects need no supervisors or coordinators, because the manager can observe every CHW and every volunteer herself",
 "ok": false
 }
 ]
@@ -429,15 +429,15 @@
 "ok": true
 },
 {
-"t": "It is a mistake in the calculator",
+"t": "It is a mistake in the calculator, which should add it to the total",
 "ok": false
 },
 {
-"t": "Support in kind has no value",
+"t": "Support in kind has no value, and is shown only out of courtesy",
 "ok": false
 },
 {
-"t": "The government asked for it to be hidden",
+"t": "The government asked for its share to be kept out of the total",
 "ok": false
 }
 ]
@@ -455,15 +455,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The calculator allows it",
+"t": "Nothing. The calculator accepts 300, so the ratio is within the limits",
 "ok": false
 },
 {
-"t": "Only the color of the bars",
+"t": "Only whether the bars for staff in the chart have turned a warning color",
 "ok": false
 },
 {
-"t": "Whether the reserve is still four percent",
+"t": "Only whether the reserve at the end of the budget is still four percent",
 "ok": false
 }
 ]
@@ -521,15 +521,15 @@
 "ok": true
 },
 {
-"t": "Estimated impact",
+"t": "Estimated impact, which shows the deaths averted by the project",
 "ok": false
 },
 {
-"t": "The exchange rate",
+"t": "The exchange rate, which sets the value of every line below it",
 "ok": false
 },
 {
-"t": "The print button",
+"t": "The total at the bottom, which is what the funder will ask about",
 "ok": false
 }
 ]
@@ -573,15 +573,15 @@
 "ok": true
 },
 {
-"t": "It falls",
+"t": "It falls, because a smaller project has fewer staff to pay",
 "ok": false
 },
 {
-"t": "It stays the same",
+"t": "It stays the same, because the ratios and prices did not change",
 "ok": false
 },
 {
-"t": "It becomes zero",
+"t": "It cannot be worked out until the census has been done",
 "ok": false
 }
 ]
@@ -599,15 +599,15 @@
 "ok": true
 },
 {
-"t": "One tenth",
+"t": "About one tenth",
 "ok": false
 },
 {
-"t": "Exactly half",
+"t": "Exactly one half",
 "ok": false
 },
 {
-"t": "None of it",
+"t": "About nine tenths",
 "ok": false
 }
 ]
@@ -657,15 +657,15 @@
 "ok": true
 },
 {
-"t": "Because volunteers' salaries are fixed by law",
+"t": "Volunteers' stipends are fixed by law, so they cannot fall when the number changes",
 "ok": false
 },
 {
-"t": "Because the calculator ignores volunteers",
+"t": "The calculator leaves volunteers out of the total, so changing them has no effect",
 "ok": false
 },
 {
-"t": "Because fifteen is below the limit",
+"t": "Fifteen is still below the limit, and savings begin only above the limit",
 "ok": false
 }
 ]
@@ -713,11 +713,11 @@
 "ok": false
 },
 {
-"t": "Cut the project from five years to one",
+"t": "Cut the length of the project from five years to one",
 "ok": false
 },
 {
-"t": "Stop supervision visits",
+"t": "Stop the supervisors' visits and keep the same area",
 "ok": false
 }
 ]
@@ -735,15 +735,15 @@
 "ok": true
 },
 {
-"t": "Nothing of value",
+"t": "Nothing of value, since the registers already show it",
 "ok": false
 },
 {
-"t": "Its CHWs",
+"t": "Its CHWs, who are paid from the line for surveys",
 "ok": false
 },
 {
-"t": "Its census",
+"t": "Its census, which is part of the baseline survey",
 "ok": false
 }
 ]
@@ -761,15 +761,15 @@
 "ok": true
 },
 {
-"t": "Only the reduced plan",
+"t": "Only the reduced plan, so that the funder is not confused by two totals",
 "ok": false
 },
 {
-"t": "Only the cost for each person",
+"t": "Only the cost for each person served, which is the figure funders compare",
 "ok": false
 },
 {
-"t": "The plan with the example prices unchanged",
+"t": "The reduced plan with the calculator's example prices left as they are",
 "ok": false
 }
 ]

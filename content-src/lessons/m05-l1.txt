@@ -150,9 +150,9 @@ V: icon | question
 N: A colleague shows you her first budget. Read the list and decide what is missing.
 MCQ[5.5]: A first budget lists salaries, stipends, tablets, the census and first training. The project will measure change in behaviors and will run for four years. Which important items are missing?
 + Baseline and final surveys, formative research, supervision travel, refresher training and a reserve
-- A second census every month
-- Salaries for Care Group Volunteers
-- Nothing. The budget is complete
+- A second census every month, a vehicle for each supervisor, and a larger office
+- Salaries for Care Group Volunteers, uniforms, and a bonus for each birth reported
+- Nothing. Salaries, stipends, tablets, census and training make a complete budget
 ! A project that will measure change needs surveys at the start and the end. It needs formative research, travel for supervision, training that is repeated, and a reserve for price rises and exchange-rate losses. Care Group Volunteers are not paid.
 MCQ[5.1]: Your funder offers the same amount in each of three years. Why is that a problem for a new CBIO+ project?
 + The first year carries the set-up, so it needs more than a later year
@@ -172,7 +172,7 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[5.1]: Which category is the largest in a CBIO+ budget?
 + Staff: salaries and stipends
-- Equipment
+- Equipment: tablets and motorbikes
 - The census
 - Surveys
 ! Staff is always the largest category. In the calculator's example it is nearly six tenths of the budget.
@@ -184,21 +184,21 @@ MCQ[5.1]: Which of these is a ratio that the calculator asks for?
 ! The calculator uses ratios such as households for each CHW and enrolled women for each volunteer to work out the number of staff.
 MCQ[5.1]: Why is the first year of a project larger than a later year?
 + The census, first training, equipment and baseline survey fall in the first year
-- Salaries are highest in the first year
-- The reserve is spent in the first year
-- Health committees meet only in the first year
+- Salaries and stipends are highest in the first year and fall in each later year
+- The whole reserve for the project is set aside and spent in the first year
+- Health committees meet, and must be paid for, only in the first year
 ! Costs that come once are placed in the first year. Costs that return every year are spread evenly.
 MCQ[5.1]: The government pays the salary of a nurse who supervises your CHWs. How does the calculator show this?
 + As support in kind: a note that is not added to the total
-- As part of your organization's column
-- It cannot be shown
-- As a loan to be repaid
+- As a line in your own organization's column, added to the total
+- It cannot be shown, since the project does not pay it
+- As a loan from the government, to be repaid at the end
 ! Support in kind is shown so that everyone can see it. It is not added to the total, because no money changes hands.
 MCQ[5.1]: What is the reserve at the end of the budget for?
 + Costs you cannot foresee, and losses when currencies are exchanged
-- A bonus for the manager
-- Paying Care Group Volunteers
-- The cost of the census
+- A bonus for the manager and staff if the targets are met
+- Stipends for Care Group Volunteers in the final year
+- The cost of the census, if the first estimate was too low
 ! The reserve, or contingency, covers surprises and exchange-rate losses. Set it higher where prices or the currency are unstable.
 CALC[5.2]: An area has 24,000 people, 5 people in a household, and one CHW for every 100 households. How many CHWs?
 ? Community Health Workers = 48 ~ 0.5 | CHWs
@@ -211,21 +211,21 @@ CALC[5.2]: A project expects 1,848 enrolled women, with 9 women for each volunte
 ! 1,848 / 9 = 205.3, rounded up to 206 volunteers. 206 / 10 = 20.6, rounded up to 21 groups.
 MCQ[5.2]: Your hand count gives 36 CHWs and the calculator shows 24. What do you do first?
 + Check which ratio was entered differently, such as households for each CHW
-- Trust the calculator, because tools do not make mistakes
-- Use the smaller number, because it costs less
-- Average the two numbers
+- Trust the calculator's figure of 24, because a tool does not make mistakes
+- Use the smaller of the two numbers, because it will cost the project less
+- Average the two numbers, and enter 30 CHWs in the budget lines
 ! When the two counts differ, a ratio was usually entered differently. Find it before you use either number.
 MCQ[5.5]: Which of these is often left out of a first budget?
 + The final survey and continuing formative research
-- Salaries
-- Tablets
-- The manager's office
+- Salaries and stipends for the paid staff
+- Tablets and the cost of the first census
+- Rent and running costs of the office
 ! Surveys and research at the start are remembered. The ones that come later are often forgotten, and they are costly.
 MCQ[5.5]: How can a KPC survey be made smaller?
 + Do it after the census, and choose households at random from the census list
-- Interview only the families who come to the clinic
-- Ask only community leaders
-- Skip the baseline and survey only at the end
+- Do it at the clinic, and interview only the families who come there
+- Do it at a meeting, and ask the community leaders to answer for all
+- Skip the baseline, and survey every household once at the end
 ! A simple random sample drawn from a complete list needs fewer households than other methods. The census provides the list.
 MCQ[5.5]: Your grant arrives in one currency and you pay staff in another. What should the budget include?
 + A reserve for exchange-rate losses
