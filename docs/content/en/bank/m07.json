@@ -308,5 +308,336 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "What is a locator?",
+"why": "The manual calls the house number a locator: a standard address that lets anyone find the house.",
+"opts": [
+{
+"t": "A standard address for a house, created where none exists",
+"ok": true
+},
+{
+"t": "A person who looks for missing families",
+"ok": false
+},
+{
+"t": "A tool for measuring distance",
+"ok": false
+},
+{
+"t": "A kind of tablet",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "When should houses be numbered?",
+"why": "Numbering before the census keeps teams from giving the same number to different houses.",
+"opts": [
+{
+"t": "Before the census, when the map is made",
+"ok": true
+},
+{
+"t": "A year after the census",
+"ok": false
+},
+{
+"t": "Only when a family asks",
+"ok": false
+},
+{
+"t": "After the first home visits",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "What is the test for one household?",
+"why": "The manual defines the family as those household members who share food from the same pot.",
+"opts": [
+{
+"t": "The people who share food from the same pot",
+"ok": true
+},
+{
+"t": "The people who sleep under one roof",
+"ok": false
+},
+{
+"t": "The people with the same family name",
+"ok": false
+},
+{
+"t": "The people who own the land",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "One family lives in three small buildings around a yard and has one kitchen. How many house numbers?",
+"why": "One pot, one household, one number. Put it on the main building.",
+"opts": [
+{
+"t": "One",
+"ok": true
+},
+{
+"t": "Three",
+"ok": false
+},
+{
+"t": "Two",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Who agrees the order in which houses are numbered?",
+"why": "The manual says houses are numbered in agreement with local leaders, following an agreed sequence.",
+"opts": [
+{
+"t": "The program together with the local leaders",
+"ok": true
+},
+{
+"t": "Each team for itself",
+"ok": false
+},
+{
+"t": "The paint supplier",
+"ok": false
+},
+{
+"t": "Nobody. Numbers are given at random",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "What must be done at each house before a number is put on it?",
+"why": "The manual says: always seek informed consent and permission to number the house.",
+"opts": [
+{
+"t": "Explain what the number is for and ask permission",
+"ok": true
+},
+{
+"t": "Count the animals",
+"ok": false
+},
+{
+"t": "Take a photograph of the family",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Which are the two ways of marking a number that the manual describes?",
+"why": "Paint with a stencil keeps numbers uniform. Painted metal plates have worked very well and last longer.",
+"opts": [
+{
+"t": "Paint with a stencil, or a locally made painted metal plate",
+"ok": true
+},
+{
+"t": "Chalk, or a paper label",
+"ok": false
+},
+{
+"t": "A flag, or a stone",
+"ok": false
+},
+{
+"t": "A carved post, or a rope",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "An empty plot lies between two houses. What does the team do?",
+"why": "Empty plots are shown on the map so that the gap is understood. They get no number.",
+"opts": [
+{
+"t": "Draws it on the map and gives it no number",
+"ok": true
+},
+{
+"t": "Gives it the next number",
+"ok": false
+},
+{
+"t": "Ignores it",
+"ok": false
+},
+{
+"t": "Asks the neighbors to build on it",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "When the census is recorded in the CBIO-MCH-Register, how is each house identified?",
+"why": "The census team stands at the door and records the location. It also describes how to find the house.",
+"opts": [
+{
+"t": "By its location, recorded at the door, with a description of how to find it",
+"ok": true
+},
+{
+"t": "By the color of its roof",
+"ok": false
+},
+{
+"t": "By the name of the nearest shop",
+"ok": false
+},
+{
+"t": "It is not identified",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Why keep the house number separate from the Care Group code?",
+"why": "The house number says where a family lives. The Care Group code says who is responsible for a woman, and that can change.",
+"opts": [
+{
+"t": "The house number stays the same when volunteers or groups change. The code does not",
+"ok": true
+},
+{
+"t": "They are the same thing",
+"ok": false
+},
+{
+"t": "The house number is secret",
+"ok": false
+},
+{
+"t": "Care Group codes are only for men",
+"ok": false
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"7.2"
+],
+"q": "A team has the range 201 to 400. It has numbered houses up to 268. Its part of the map shows 81 houses still to number. What will the last number be?",
+"why": "268 + 81 = 349. This is inside the team's range, which ends at 400.",
+"fields": [
+{
+"label": "Last number",
+"ans": 349.0,
+"tol": 0.5,
+"unit": "house number"
+}
+],
+"lesson": "m07-l2",
+"paths": [
+"M",
+"N"
+]
 }
 ]

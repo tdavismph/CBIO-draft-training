@@ -1,0 +1,242 @@
+comps: 7.2
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5 (pp. 30 to 34): the locator; numbering with local leaders in an agreed sequence; the cases to discuss beforehand; paint with a stencil or painted metal plaques; consent to number a house; one folder and number for each family, with a letter where several families share a house; the family as those who share food from the same pot; the rule for who counts as a resident.
+source: Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: number before the census to avoid duplication; in blocks begin in the south and go clockwise; where homes are dispersed begin in the south and zigzag from south to north and west to east; one team member paints the number in a visible place while the other interviews.
+source: CBIO+ Project Budget Calculator: one can of paint for about 20 households; paint and mapping guides set to zero when each house gets its number from a GPS point, as in the CBIO+ Registers.
+source: CBIO+ MCH Register user manual (version 0.57), section 7.1: the census pair records the location of each house at its door and describes how to find it.
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 5: the Care Group code for each woman.
+unverified: The competency framework cites a BRAC field guide for numbering. It was not available, and nothing in this lesson comes from it.
+unverified: The suggested answers to the five cases the manual says to discuss beforehand (empty buildings, temporary shelters, empty plots, several families in one building, new houses between numbered ones) were written for this lesson. The manual lists the cases and gives a rule only for several families in one building.
+unverified: The lesson says a project that uses the Register may still paint or post numbers so that families and workers can see them. The Budget Calculator says paint can be set to zero when GPS points are used. Whether Register projects number houses visibly is for review.
+unverified: The household test is the manual's (those who share food from the same pot). The examples sorted in the practice were written for this lesson.
+
+== intro | Welcome and recap
+V: icon | guide
+* Last lesson: the map
+* This lesson: a number for every house
+* The order in which houses are numbered
+* What counts as one household
+N: In the last lesson you learned what the map is for, what it shows, and how it is drawn with the community.
+A map shows where the houses are. To record a family, find it again next month, and be sure it was not counted twice, each house needs a name of its own. In most villages houses have no address. So the program gives each one a number.
+In this lesson you will learn why houses are numbered and in what order. You will learn how the number is put on the house, and why permission is asked first. You will meet the cases that cause trouble, such as two families under one roof. And you will learn the test for what counts as one household.
+This lesson is for managers, nurses and supervisors. CHWs have their own lesson on the map and the numbers.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A census team comes to a large house. Inside live an old couple, their married son with his wife and two children, and a second son with his wife and a baby. The old couple and the first son's family cook and eat together. The second son's family cooks for itself at its own fire. How many households should the team record?
+MCQ[7.2]: Three couples live under one roof. Two of them cook and eat together. The third cooks for itself. How many households?
++ Two
+- One, because there is one roof
+- Three, because there are three couples
+- It does not matter
+! The test is the cooking pot. People who share food from the same pot are one household. The old couple and the first son's family are one. The second son's family is another. Both get the same house number, with a letter to tell them apart.
+
+== teach | Why every house gets a number
+V: steps | To find the family again ; To make sure no house is missed and none is counted twice ; To link the map, the census record and the visit list ; To let any worker or supervisor find the house
+* The number is the family's address in the program
+* Map, record and wall carry the same number
+* Numbering comes before the census
+N: The manual calls the number a locator. A locator is a standard address. Where houses have no address, one has to be created.
+The number does four jobs.
+It lets a worker find the family again. A CHW may visit the same home eleven times over two and a half years.
+It makes sure that no house is missed and none is counted twice. When numbers run in order, a gap or a repeat can be seen at once.
+It links three things: the house on the map, the family's record in the census, and the line on a worker's visit list. All three carry the same number.
+And it lets another person find the house. A supervisor doing a spot check, or a new CHW taking over an area, can go straight to house forty-two.
+The trainer's guide says numbering should be done before the census, at the time the map is made. If each census team numbers as it goes, two teams may give the same number to different houses.
+A number is not a mark against a family. Some people fear that a numbered house will be taxed or watched. The next slides show how to answer that fear.
+
+== teach | The order of the numbers
+V: icon | map ; road
+| Where houses are | Where to begin | How to go on |
+| In blocks | At the south of the block | Clockwise around the block |
+| Scattered | At the south of the area | In a zigzag from south to north, and from west to east |
+N: Numbers follow an order that everyone can learn. Then a person who knows one house can guess where the next one is.
+The trainer's guide gives two rules.
+Where houses stand in blocks, as in a town, begin at the south of the block and go clockwise around it. Clockwise means in the direction the hands of a clock move.
+Where houses are scattered, as in most villages, begin in the south of the area. Go across it in a zigzag, from south to north and from west to east, as if you were reading lines on a page.
+These are the guide's rules. Your project may choose others. What matters is that one order is agreed with the local leaders and that every team uses it. The manual says houses are numbered in agreement and in collaboration with local leaders, following an agreed sequence.
+Give each team its own range of numbers before it starts, for example one to two hundred for the first team and two hundred and one to four hundred for the second. Then no two teams can use the same number, even if they never meet.
+Write the numbers on the map as they are given. The map then shows the order, and a house that was passed over stands out.
+
+== teach | Putting the number on the house
+V: icon | house ; handshake
+* Ask permission first, at every house
+* Paint with a stencil, or a small painted plate
+* In a place that can be seen and will last
+N: How is the number put on the house?
+First, ask. The manual is plain: always seek informed consent and permission to number the house. Informed consent means that the family agrees after it has understood what is being done and why. Explain that the number helps health workers find the home, that every house in the village is getting one, and that the leaders have agreed. Say that it has nothing to do with taxes or with the police.
+If a family refuses, do not paint. Write the number on the map and in the record, and note that the house itself is not marked.
+Second, mark it clearly. The manual describes two ways. One is paint and a brush, with a stencil so that all the numbers look the same. A stencil is a sheet with the shapes of the numbers cut out. The other is a small metal plate, made locally and painted. The manual reports very good experience with these plates. They can be made to look pleasant and to suit the local style.
+Third, choose the place. The number should be easy to see from the path and sheltered from rain. Beside the door is usual. Ask the family where they would like it.
+The guide describes the team at work. While one member talks with the family, the other marks the number.
+A mapping team can number about thirty houses in a day, as a planning figure.
+
+== teach | One house, one household?
+V: icon | family ; house
+* A household: the people who share food from the same pot
+* Several households in one house: the same number, with a letter
+* Ask who eats together. Do not guess from the building
+N: A house and a household are not the same thing.
+The house is the building. The household is the group of people the program will serve together. The manual gives the test. A family is those members of a household who share food from the same pot.
+The family may be large: parents, children, grandparents and cousins. It may be small: a mother and her child. The test is the same.
+So ask. Who cooks and eats together here? Do not decide from the look of the building.
+When more than one family lives in one house, the manual gives a rule. Each family has its own record. They carry the same house number, and a letter or a second number tells them apart. House sixty-one with two families becomes sixty-one A and sixty-one B.
+The opposite also happens. One family may live in several small buildings around a yard: one for sleeping, one for cooking, one for the grandparents. They share one pot. That is one household with one number. Put the number on the main building.
+Why does this matter? Many of the program's figures are counted by household. If two families are recorded as one, a pregnant woman in the second family may never appear on a visit list. If one family is recorded as two, the count of households is too high.
+Apply the test the same way everywhere. Train every team with the same examples.
+
+== teach | Five cases to settle beforehand
+V: steps | Buildings that are closed or empty ; Temporary shelters ; Empty plots ; Several families in one building ; New houses built between numbered ones
+* The manual says: discuss each before you start
+* Decide one rule for each, with the leaders
+* Write the rules on one page for every team
+N: The manual lists cases that cause trouble, and says each should be discussed before numbering begins. It gives a rule for one of them. For the others, here are sensible rules to start from. Decide your own with the leaders.
+One. A building that is closed or empty. Draw it on the map and mark it as empty. Give it a number if a family is likely to return or move in. Ask the neighbors.
+Two. A temporary shelter, for example one used by workers who come for the harvest. Draw it. Whether its people are counted depends on your rule about who is a resident, which the next lesson covers.
+Three. An empty plot. Draw it on the map. Give it no number.
+Four. Several families in one building. This is the case the manual settles: the same number, with a letter for each family.
+Five. A new house built later between two numbered ones. If house forty and house forty-one already exist, a new house between them cannot be forty and a half. One way is to give it the number of the nearest house with a letter. Another is to give it the next unused number and show clearly on the map where it stands. Choose one way and keep to it.
+Put the rules on a single page. Give the page to every team, and go through it in training with real examples from the area.
+
+== teach | Numbers when the census is on a tablet
+V: icon | phone ; map
+* The Register records the location of each house at its door
+* The team also describes how to find the house
+* A visible number still helps families and workers
+N: Some projects record the census on a tablet, in the CBIO-MCH-Register. This changes how a house is identified.
+The census team stands at the door and records the location of the house. The tablet uses its position from satellites to do this. The team also writes a short description of how to find the house, so that another worker could find it. For example: the blue door behind the mill.
+The house then appears on each worker's map. A worker can tap a house on the map to see whose it is and how to reach it.
+With this method, the Budget Calculator allows the cost of paint and of mapping guides to be set to zero, because each house takes its identity from its recorded position.
+Should such a project still put a number on each house? The sources do not say. There are reasons to consider it. A visible number lets a family say which house is theirs. It lets a worker be sure she is at the right door when the tablet's position is not exact. And it still works when a tablet has no power. This is a question for your project to decide. It is marked for review in this course.
+Whichever way you choose, the household test does not change. The tablet records a building. Only a question at the door can tell you how many households live in it.
+
+== teach | Numbers for women in Care Groups
+V: icon | volunteer ; register
+* A second kind of number, used in Care Groups
+* It shows the promoter, the group, the volunteer and the woman
+* It does not replace the house number
+N: If your project uses Care Groups, you will meet a second kind of number. It is taught in Module 15, and it is useful to know now that it exists.
+The Care Group manual gives each enrolled woman a code in four parts. The first part is the number of the promoter. The second is the number of the Care Group. The third is a letter for the Care Group Volunteer. The fourth is the woman's own number within that volunteer's group. A code might read seven, six, A, one. That means promoter seven, Care Group six, volunteer A, woman one.
+This code says who is responsible for the woman. The house number says where she lives. A project that uses both keeps them side by side in its records.
+The house number does not change when a volunteer is replaced or groups are redrawn. The Care Group code does. That is one reason to keep the two apart.
+Do not invent more numbers than you need. Every extra code is something a worker must copy correctly, and each copy is a chance for a mistake. Module 3 warned about collecting more than you use. The same applies to numbers.
+
+== practice | Practice: one household or two?
+V: icon | question
+N: Sort each case. Is it one household, or more than one? Use the test of the cooking pot.
+SORT[7.2]: One household, or more than one?
+@ One household | More than one household
+A: Parents, four children and a grandmother who all eat from one pot
+A: A family living in three small buildings around one yard, with one kitchen
+A: A widow and her adult daughter who cook together
+B: Two brothers' families in one long house, each with its own cooking fire
+B: A landlord's family, and a tenant family that cooks for itself in a rented room
+B: Two co-wives who each cook for their own children in separate kitchens
+! People who share food from the same pot are one household, however many buildings they use. Families that cook for themselves are separate households, even under one roof. Each gets its own record. Those in one building share a house number with a different letter.
+MCQ[7.2]: House 61 holds two households. How are they recorded?
++ As 61A and 61B, each with its own record
+- As 61 and 62
+- As one record numbered 61
+- Only the larger family is recorded
+! Families in one building carry the same house number, with a letter or second number to tell them apart.
+
+== practice | Practice: the order and the rules
+V: icon | question
+N: Three more questions.
+MCQ[7.2]: Houses in your area are scattered over hillsides. Following the trainer's guide, where does numbering begin and how does it go on?
++ In the south, then in a zigzag from south to north and from west to east
+- In the center, then outward in circles
+- At the chief's house, then by rank
+- Wherever each team likes
+! For scattered houses the guide says to begin in the south and zigzag from south to north and west to east. For blocks, begin in the south and go clockwise.
+MCQ[7.2]: A family does not want a number painted on its house. What does the team do?
++ Does not paint. It records the number on the map and in the record, and notes that the house is not marked
+- Paints the number while the family is away
+- Leaves the house out of the census
+- Reports the family to the chief for punishment
+! Consent is asked at every house. The house still has a number in the records. Only the mark on the wall is left off.
+MCQ[7.2]: Why give each team its own range of numbers before it starts?
++ So that two teams cannot give the same number to different houses
+- So that teams can compete
+- To use more paint
+- It is not useful
+! With separate ranges, numbers cannot be repeated, even when teams work far apart.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three problems that arise with numbers.
+W: What if people fear the numbers are for taxes? || Ask the leaders to explain the numbers at the assembly before any are painted. At each door, say what the number is for and that every house is getting one. Do not paint without the family's agreement.
+W: What if a painted number wears off? || CHWs check the numbers on their rounds and tell the supervisor. Repaint with the family's agreement. A small metal plate lasts longer than paint.
+W: What if two teams have used the same number? || Stop and check both houses against the map. Keep the number for the house that fits the order. Give the other a new number, correct its record and the map on the same day, and find out how the ranges were mixed up.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[7.2]: What is a locator?
++ A standard address for a house, created where none exists
+- A person who looks for missing families
+- A tool for measuring distance
+- A kind of tablet
+! The manual calls the house number a locator: a standard address that lets anyone find the house.
+MCQ[7.2]: When should houses be numbered?
++ Before the census, when the map is made
+- A year after the census
+- Only when a family asks
+- After the first home visits
+! Numbering before the census keeps teams from giving the same number to different houses.
+MCQ[7.2]: What is the test for one household?
++ The people who share food from the same pot
+- The people who sleep under one roof
+- The people with the same family name
+- The people who own the land
+! The manual defines the family as those household members who share food from the same pot.
+MCQ[7.2]: One family lives in three small buildings around a yard and has one kitchen. How many house numbers?
++ One
+- Three
+- Two
+- None
+! One pot, one household, one number. Put it on the main building.
+MCQ[7.2]: Who agrees the order in which houses are numbered?
++ The program together with the local leaders
+- Each team for itself
+- The paint supplier
+- Nobody. Numbers are given at random
+! The manual says houses are numbered in agreement with local leaders, following an agreed sequence.
+MCQ[7.2]: What must be done at each house before a number is put on it?
++ Explain what the number is for and ask permission
+- Count the animals
+- Take a photograph of the family
+- Nothing
+! The manual says: always seek informed consent and permission to number the house.
+MCQ[7.2]: Which are the two ways of marking a number that the manual describes?
++ Paint with a stencil, or a locally made painted metal plate
+- Chalk, or a paper label
+- A flag, or a stone
+- A carved post, or a rope
+! Paint with a stencil keeps numbers uniform. Painted metal plates have worked very well and last longer.
+MCQ[7.2]: An empty plot lies between two houses. What does the team do?
++ Draws it on the map and gives it no number
+- Gives it the next number
+- Ignores it
+- Asks the neighbors to build on it
+! Empty plots are shown on the map so that the gap is understood. They get no number.
+MCQ[7.2]: When the census is recorded in the CBIO-MCH-Register, how is each house identified?
++ By its location, recorded at the door, with a description of how to find it
+- By the color of its roof
+- By the name of the nearest shop
+- It is not identified
+! The census team stands at the door and records the location. It also describes how to find the house.
+MCQ[7.2]: Why keep the house number separate from the Care Group code?
++ The house number stays the same when volunteers or groups change. The code does not
+- They are the same thing
+- The house number is secret
+- Care Group codes are only for men
+! The house number says where a family lives. The Care Group code says who is responsible for a woman, and that can change.
+CALC[7.2]: A team has the range 201 to 400. It has numbered houses up to 268. Its part of the map shows 81 houses still to number. What will the last number be?
+? Last number = 349 ~ 0.5 | house number
+! 268 + 81 = 349. This is inside the team's range, which ends at 400.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 7 has the two rules for the order of numbers, the household test, and the five cases to settle beforehand.
+In the next lesson you will learn what the census covers, what its form asks, and how the interview is carried out.
