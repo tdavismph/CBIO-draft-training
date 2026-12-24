@@ -23,9 +23,9 @@ N: Try this first.
 A project with Care Groups will close in one year. Which step is most likely to help the groups continue?
 MCQ[15.11]: A project will close in a year. Which step is most likely to help its Care Groups continue?
 + Having government health workers lead some Care Groups now, alongside the project's CHWs
-- Paying volunteers a bonus in the final month
-- Telling the volunteers on the last day
-- Doubling the number of lessons
+- Paying each volunteer a bonus in the final month, to thank her and keep her at work
+- Telling the volunteers on the last day, so that they do not lose heart before the end
+- Doubling the number of lessons in the final year, so that everything has been taught
 ! What the health service has already done alongside the project, it can go on doing. A bonus ends with the project.
 
 == teach | What can last
@@ -109,15 +109,15 @@ B: Reports of births and deaths are received and used
 ! Parts that depend only on families and volunteers are the most likely to last. The others last only if someone takes them up.
 MCQ[15.11]: Which condition is most often missing when Care Groups fade after a project?
 + A person in the health service with time to support the groups
-- Volunteers willing to continue
-- Mothers willing to listen
-- Flip charts
+- Volunteers who are willing to go on with the visits
+- Mothers who are willing to go on attending the lessons
+- Flip charts and picture pages for the remaining lessons
 ! Governments have found it hard to give a worker's time to this.
 MCQ[15.11]: Why do Care Groups renew themselves?
 + Women join when they become pregnant and leave as their children grow
-- Volunteers are replaced each year by the project
-- The government appoints new members
-- They do not
+- The project replaces every volunteer at the end of each year
+- The government appoints new members when old ones leave
+- They do not. The same women stay until the project ends
 ! The group does not depend on one set of mothers.
 
 == practice | Practice: the last two years
@@ -146,27 +146,27 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[15.11]: Which three kinds of thing can last after a project, according to the manual?
 + Practices in the home, changes in the community, and activities
-- Vehicles, offices and salaries
-- Reports, budgets and audits
-- Nothing can last
+- The vehicles, the offices and the salaries of staff
+- The reports, the budgets and the yearly audits
+- Nothing at all can last once the funding has ended
 ! If the practices continue, the main purpose has been met.
 MCQ[15.11]: What did the follow-up studies in Mozambique find?
 + Most volunteers were still visiting mothers at least monthly, years after the projects ended
-- All groups had stopped within a month
-- Volunteers were being paid by the government
-- The practices had been forgotten
+- All the groups had stopped meeting within a month of the projects' end
+- Most volunteers were being paid by the government to go on visiting mothers
+- The practices taught had been forgotten, though the groups still met each month
 ! Tom Davis reports 93 percent still visiting.
 MCQ[15.11]: What happened in Burundi when Ministry staff and community health workers led Care Groups?
 + Results were similar to those in areas led by project staff
-- The groups failed at once
-- Volunteers refused to attend
-- It was never tried
+- The groups stopped meeting within months
+- Volunteers would not attend their meetings
+- Coverage was much lower than in project areas
 ! The organization had first built up the district health office.
 MCQ[15.11]: What does the Rwanda case show?
 + Well-organized groups can still fade when policy changes around them
-- Associations always last
-- Selling bed nets is the answer
-- Care Groups cannot work in Rwanda
+- Associations of volunteers always last once they are registered
+- Selling bed nets is the way to pay for Care Groups everywhere
+- Care Groups do not suit Rwanda, and should not have been tried
 ! About one in nine associations was still active six years later.
 MCQ[15.11]: Which of these helps Care Groups continue?
 + Light work for volunteers
@@ -176,45 +176,45 @@ MCQ[15.11]: Which of these helps Care Groups continue?
 ! Tired volunteers stop.
 MCQ[15.11]: What should volunteers be told at the start?
 + That the project will train them and will then leave
-- That the project is permanent
-- That they will be hired later
-- Nothing about the future
+- That the project will stay as long as they work
+- That the best of them will be hired later
+- Nothing about what happens when it ends
 ! Honesty at the start prevents disappointment at the end.
 MCQ[15.11]: What does a Ministry of Health need in order to support Care Groups?
 + A person with time for it: a new post, or part of a community health worker's time
-- A new hospital
-- A vehicle for each volunteer
+- A new hospital or health center in each district that has Care Groups
+- A bicycle or a motorbike for each volunteer and each health worker
 - Nothing
 ! This is the condition most often missing.
 MCQ[15.11]: How can a savings group help?
 + It gives women a further reason to keep meeting, beside the Care Group
-- It replaces the health lesson
-- It pays the volunteers a salary
-- It cannot help
+- It takes the place of the health lesson when the project ends
+- It pays each volunteer a salary from the members' savings
+- It cannot help. Savings and health should be kept apart
 ! Keep the two separate, each with its own time and rules.
 MCQ[15.11]: Why train experienced volunteers to train new ones?
 + So that a group can replace a member without outside help
-- To reduce the number of volunteers
-- To end the meetings
-- To replace the CHW at once
+- To reduce the number of volunteers in each group
+- So that the group's meetings can come to an end
+- So that the CHW can be replaced at once
 ! The manual suggests this for the second half of a project.
 MCQ[15.11]: When should government health workers begin to lead Care Groups, if they are to take them over?
 + From the middle of the project, alongside the project's CHWs
-- On the last day
-- A year after the project ends
-- Never
+- On the last day of the project, at the closing ceremony
+- A year after the project ends, once the groups have settled
+- Only when the Ministry creates new posts for the purpose
 ! What they have done alongside the project, they can go on doing.
 MCQ[15.11]: What should happen in each community at the end of a project?
 + A public ceremony, and a clear word on who the volunteers now turn to
 - Nothing
-- The registers are burned
-- The volunteers are dismissed
+- The registers are collected and destroyed, to protect privacy
+- The volunteers are thanked and told that their work has ended
 ! Celebrate what was achieved, and say what happens next.
 MCQ[15.11]: A government worker can lead a group once a month and not twice. What should the project do?
 + Accept a monthly meeting. A lighter program that lasts is better than a full one that stops
-- Insist on twice a month
-- Give up on the handover
-- Pay the worker a top-up
+- Insist on twice a month. The criteria should not be weakened for a handover
+- Give up on the handover. A worker with so little time cannot lead a group
+- Pay the worker a top-up for the second meeting from the project's last funds
 ! Adjust the program to what the health service can carry.
 
 == jobaid | Job aid

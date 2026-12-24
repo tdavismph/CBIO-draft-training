@@ -8,5 +8,5 @@ Method: `python3 qa/keys_show.py content-src/lessons/<lesson>.txt full` lists th
 | Modules 1 to 4 (Level 1) | done |
 | Module 5 | done |
 | Modules 6 to 10, 13, 14, 17, 18, 19 (all of Level 2) | done |
-| Modules 11 and 12, and Module 15 lessons 1 to 5 | done |
-| Module 15 lessons 6 to 8, Module 16 (rest of Level 3) | not started |
+| Modules 11, 12 and 15, and Module 16 lesson 1 | done |
+| Module 16 lessons 2 to 5 (rest of Level 3) | not started |

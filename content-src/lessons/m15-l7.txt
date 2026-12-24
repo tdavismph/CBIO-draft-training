@@ -153,9 +153,9 @@ MCQ[15.10]: Which volunteer most needs a visit from the CHW?
 ! Read across the lines. Three crosses in a row, with no dot, means her neighbors have had no lesson for six weeks.
 MCQ[15.10]: What must the CHW do about the "D" beside volunteer G at lesson 8?
 + Report the death the same day, so that it is entered in the death register and followed up
-- Nothing. It is recorded
-- Wait for the monthly report
-- Ask G to forget it
+- Nothing more. It is recorded in the Care Group register, which is enough
+- Wait for the monthly report, where deaths are added up for the supervisor
+- Ask G to speak of it to no one, to protect the family's privacy
 ! Vital events from the Care Group feed the registers of Module 13.
 
 == practice | Practice: read the report
@@ -175,15 +175,15 @@ CALC[15.10]: Work out coverage of neighbors in the second cycle for each group.
 ! 99 / 110 = 90 percent. 91 / 140 = 65 percent.
 MCQ[15.10]: In Group 4.2, nearly every volunteer attends, yet only 65 percent of neighbors are reached. What should the supervisor look at first?
 + The volunteers' own registers: whether a few volunteers reach hardly anyone, or all reach about two thirds, and how many neighbors each has
-- The attendance of volunteers
-- The CHW's handwriting
-- The number of births
+- The attendance of the volunteers at each meeting: who came, who was seen at home, and who was missed altogether
+- The CHW's own register: whether it is neat and complete, and whether each column has been added up correctly
+- The number of births and pregnancies reported by the group, compared with what is expected for its size
 ! Volunteers come to the meeting and the lesson is not arriving in the homes. With 140 neighbors for 12 volunteers, some may have too many, or be too far.
 MCQ[15.10]: A volunteer's register shows all 14 of her neighbors reached at every lesson for a year, with no birth, no pregnancy and no absence. What should the CHW do?
 + Go with her on her visits, and ask a few neighbors, kindly, when they were last seen
-- Praise her as the best volunteer
+- Praise her before the group as its best volunteer, and ask the others to follow her
 - Nothing
-- Report her to the leaders
+- Report her to the leaders for a false register, and ask for a new volunteer to be chosen
 ! A register with no gaps at all is unusual. Check with care, and without accusing. She may need help to report honestly.
 
 == whatif | What if?
@@ -207,15 +207,15 @@ CALC[15.10]: Attendance was 80 percent at the first meeting of the month and 60 
 ! (80 + 60) / 2 = 70 percent.
 MCQ[15.10]: Who keeps the Care Group register?
 + The CHW, who fills it at each meeting
-- The health center
-- The funder
-- Each neighbor
+- The nurse at the health center
+- The supervisor, at the office
+- Each neighbor, for herself
 ! Each volunteer keeps, or reports aloud, a similar register for her own neighbors.
 MCQ[15.10]: In the register, what does a dot mean?
 + The person missed the meeting and was seen at home instead
-- She was absent and not seen
-- She gave birth
-- She left the program
+- The person was absent from the meeting and was not seen at all
+- The person gave birth in the two weeks before the meeting
+- The person has moved away or has left the program
 ! A tick or a dot counts as reached. A cross does not.
 MCQ[15.10]: Which level of attendance at Care Group meetings is a sign of a problem?
 + Below 70 percent
@@ -231,21 +231,21 @@ MCQ[15.10]: What share of neighbors should be reached each month, at the least?
 ! The aim is every household. Eighty is the floor.
 MCQ[15.10]: A volunteer reaches 9 of her 10 neighbors at every lesson, and it is always the same one who is missed. What does this show?
 + One woman has never been reached. Read across the lines, not only the totals
-- Her coverage is 90 percent and nothing more need be done
-- The register is wrong
-- The neighbor should be removed from the list
+- Her coverage is 90 percent, above the target, and nothing more need be done
+- The register is wrong. No volunteer misses the same neighbor each time
+- The neighbor does not wish to take part, and should be taken off the list
 ! A good total can hide a family the program has never met.
 MCQ[15.10]: Two groups have about the same number of neighbors. One reports four births in a month and the other reports none for three months. What is the most likely explanation?
 + Pregnancies and births are being missed in the second group
-- No babies are born there
-- The first group is inventing births
-- Births are not the program's concern
+- Fewer babies are born in the second group
+- The first group is inventing births to please
+- Births vary, so no conclusion can be drawn
 ! Pregnant women and newborns are those the program most needs to reach.
 MCQ[15.10]: Why does the manual advise keeping registers simple?
 + Extra columns take time from the meeting and invite guesses
-- Paper is scarce
-- Volunteers dislike numbers
-- Supervisors cannot read
+- Paper is scarce and costly for a program
+- Volunteers dislike numbers and long forms
+- Supervisors have no time to read them
 ! Collect only what you will use.
 MCQ[15.10]: A figure in a report is low. What does it tell the supervisor?
 + Where to look. She must go and ask to learn why
@@ -255,9 +255,9 @@ MCQ[15.10]: A figure in a report is low. What does it tell the supervisor?
 ! Ask in the place before deciding. Then act, and look again next month.
 MCQ[15.10]: Coverage is worked out by dividing the neighbors reached by which number?
 + The neighbors registered, on an up-to-date list
-- The neighbors reached last month
-- The number of volunteers
-- The population of the district
+- The neighbors reached in the month before
+- The number of volunteers in the Care Group
+- The population of the whole program area
 ! If the list is out of date, the figure misleads in one direction or the other.
 
 == jobaid | Job aid

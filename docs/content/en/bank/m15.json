@@ -2465,11 +2465,11 @@
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The funder's own officer",
 "ok": false
 },
 {
-"t": "No one",
+"t": "No one. They are unpaid",
 "ok": false
 }
 ],
@@ -2492,15 +2492,15 @@
 "ok": true
 },
 {
-"t": "Corrects each mistake as it happens",
+"t": "Corrects each mistake kindly, as soon as it happens",
 "ok": false
 },
 {
-"t": "Takes over the lesson",
+"t": "Takes over the lesson if the volunteer loses her place",
 "ok": false
 },
 {
-"t": "Talks with the neighbors",
+"t": "Talks quietly with the neighbors about the volunteer",
 "ok": false
 }
 ],
@@ -2523,15 +2523,15 @@
 "ok": true
 },
 {
-"t": "With the score",
+"t": "With the score, as a percentage",
 "ok": false
 },
 {
-"t": "With the worst mistake",
+"t": "With the most serious mistake",
 "ok": false
 },
 {
-"t": "With a warning",
+"t": "With a word of warning",
 "ok": false
 }
 ],
@@ -2554,7 +2554,7 @@
 "ok": true
 },
 {
-"t": "Each volunteer's attitude",
+"t": "The attitude of each of the five volunteers, and whether they should be replaced",
 "ok": false
 },
 {
@@ -2562,7 +2562,7 @@
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. One line of the checklist does not matter if the total score is high",
 "ok": false
 }
 ],
@@ -2585,15 +2585,15 @@
 "ok": true
 },
 {
-"t": "Training the whole group again",
+"t": "Training the whole group again on the full lesson, so that she is not singled out",
 "ok": false
 },
 {
-"t": "Changing the checklist",
+"t": "Changing the checklist, since a score as low as that shows the form is too hard",
 "ok": false
 },
 {
-"t": "Asking her neighbors to choose someone else at once",
+"t": "Asking her neighbors to choose another volunteer in her place at once",
 "ok": false
 }
 ],
@@ -2616,15 +2616,15 @@
 "ok": true
 },
 {
-"t": "It is the cheapest form to print",
+"t": "It is the cheapest form to print and to carry, and can be used without any training",
 "ok": false
 },
 {
-"t": "Volunteers cannot be spoken to",
+"t": "Volunteers cannot be spoken to about their work, so a form must speak in their place",
 "ok": false
 },
 {
-"t": "It replaces the register",
+"t": "It takes the place of the register, so that nothing else need be kept for a volunteer",
 "ok": false
 }
 ],
@@ -2647,15 +2647,15 @@
 "ok": true
 },
 {
-"t": "That she should be replaced",
+"t": "That her neighbors should choose another",
 "ok": false
 },
 {
-"t": "That she cannot teach",
+"t": "That she is not able to teach a lesson",
 "ok": false
 },
 {
-"t": "That the checklist is wrong",
+"t": "That the checklist is too hard for her",
 "ok": false
 }
 ],
@@ -2678,15 +2678,15 @@
 "ok": true
 },
 {
-"t": "How to make the volunteer feel her mistakes",
+"t": "How to make the volunteer feel the weight of each mistake, so that she will not repeat any of them",
 "ok": false
 },
 {
-"t": "Whether to tell the neighbors",
+"t": "Whether to tell the neighbors and the leaders the score, so that they know how their volunteer is doing",
 "ok": false
 },
 {
-"t": "Nothing. She reads the form aloud",
+"t": "Nothing. She reads the form aloud from top to bottom, line by line, and gives the score at the end",
 "ok": false
 }
 ],
@@ -2772,15 +2772,15 @@
 "ok": true
 },
 {
-"t": "The health center",
+"t": "The nurse at the health center",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The supervisor, at the office",
 "ok": false
 },
 {
-"t": "Each neighbor",
+"t": "Each neighbor, for herself",
 "ok": false
 }
 ],
@@ -2803,15 +2803,15 @@
 "ok": true
 },
 {
-"t": "She was absent and not seen",
+"t": "The person was absent from the meeting and was not seen at all",
 "ok": false
 },
 {
-"t": "She gave birth",
+"t": "The person gave birth in the two weeks before the meeting",
 "ok": false
 },
 {
-"t": "She left the program",
+"t": "The person has moved away or has left the program",
 "ok": false
 }
 ],
@@ -2896,15 +2896,15 @@
 "ok": true
 },
 {
-"t": "Her coverage is 90 percent and nothing more need be done",
+"t": "Her coverage is 90 percent, above the target, and nothing more need be done",
 "ok": false
 },
 {
-"t": "The register is wrong",
+"t": "The register is wrong. No volunteer misses the same neighbor each time",
 "ok": false
 },
 {
-"t": "The neighbor should be removed from the list",
+"t": "The neighbor does not wish to take part, and should be taken off the list",
 "ok": false
 }
 ],
@@ -2927,15 +2927,15 @@
 "ok": true
 },
 {
-"t": "No babies are born there",
+"t": "Fewer babies are born in the second group",
 "ok": false
 },
 {
-"t": "The first group is inventing births",
+"t": "The first group is inventing births to please",
 "ok": false
 },
 {
-"t": "Births are not the program's concern",
+"t": "Births vary, so no conclusion can be drawn",
 "ok": false
 }
 ],
@@ -2958,15 +2958,15 @@
 "ok": true
 },
 {
-"t": "Paper is scarce",
+"t": "Paper is scarce and costly for a program",
 "ok": false
 },
 {
-"t": "Volunteers dislike numbers",
+"t": "Volunteers dislike numbers and long forms",
 "ok": false
 },
 {
-"t": "Supervisors cannot read",
+"t": "Supervisors have no time to read them",
 "ok": false
 }
 ],
@@ -3020,15 +3020,15 @@
 "ok": true
 },
 {
-"t": "The neighbors reached last month",
+"t": "The neighbors reached in the month before",
 "ok": false
 },
 {
-"t": "The number of volunteers",
+"t": "The number of volunteers in the Care Group",
 "ok": false
 },
 {
-"t": "The population of the district",
+"t": "The population of the whole program area",
 "ok": false
 }
 ],
@@ -3051,15 +3051,15 @@
 "ok": true
 },
 {
-"t": "Vehicles, offices and salaries",
+"t": "The vehicles, the offices and the salaries of staff",
 "ok": false
 },
 {
-"t": "Reports, budgets and audits",
+"t": "The reports, the budgets and the yearly audits",
 "ok": false
 },
 {
-"t": "Nothing can last",
+"t": "Nothing at all can last once the funding has ended",
 "ok": false
 }
 ],
@@ -3082,15 +3082,15 @@
 "ok": true
 },
 {
-"t": "All groups had stopped within a month",
+"t": "All the groups had stopped meeting within a month of the projects' end",
 "ok": false
 },
 {
-"t": "Volunteers were being paid by the government",
+"t": "Most volunteers were being paid by the government to go on visiting mothers",
 "ok": false
 },
 {
-"t": "The practices had been forgotten",
+"t": "The practices taught had been forgotten, though the groups still met each month",
 "ok": false
 }
 ],
@@ -3113,15 +3113,15 @@
 "ok": true
 },
 {
-"t": "The groups failed at once",
+"t": "The groups stopped meeting within months",
 "ok": false
 },
 {
-"t": "Volunteers refused to attend",
+"t": "Volunteers would not attend their meetings",
 "ok": false
 },
 {
-"t": "It was never tried",
+"t": "Coverage was much lower than in project areas",
 "ok": false
 }
 ],
@@ -3144,15 +3144,15 @@
 "ok": true
 },
 {
-"t": "Associations always last",
+"t": "Associations of volunteers always last once they are registered",
 "ok": false
 },
 {
-"t": "Selling bed nets is the answer",
+"t": "Selling bed nets is the way to pay for Care Groups everywhere",
 "ok": false
 },
 {
-"t": "Care Groups cannot work in Rwanda",
+"t": "Care Groups do not suit Rwanda, and should not have been tried",
 "ok": false
 }
 ],
@@ -3206,15 +3206,15 @@
 "ok": true
 },
 {
-"t": "That the project is permanent",
+"t": "That the project will stay as long as they work",
 "ok": false
 },
 {
-"t": "That they will be hired later",
+"t": "That the best of them will be hired later",
 "ok": false
 },
 {
-"t": "Nothing about the future",
+"t": "Nothing about what happens when it ends",
 "ok": false
 }
 ],
@@ -3237,11 +3237,11 @@
 "ok": true
 },
 {
-"t": "A new hospital",
+"t": "A new hospital or health center in each district that has Care Groups",
 "ok": false
 },
 {
-"t": "A vehicle for each volunteer",
+"t": "A bicycle or a motorbike for each volunteer and each health worker",
 "ok": false
 },
 {
@@ -3268,15 +3268,15 @@
 "ok": true
 },
 {
-"t": "It replaces the health lesson",
+"t": "It takes the place of the health lesson when the project ends",
 "ok": false
 },
 {
-"t": "It pays the volunteers a salary",
+"t": "It pays each volunteer a salary from the members' savings",
 "ok": false
 },
 {
-"t": "It cannot help",
+"t": "It cannot help. Savings and health should be kept apart",
 "ok": false
 }
 ],
@@ -3299,15 +3299,15 @@
 "ok": true
 },
 {
-"t": "To reduce the number of volunteers",
+"t": "To reduce the number of volunteers in each group",
 "ok": false
 },
 {
-"t": "To end the meetings",
+"t": "So that the group's meetings can come to an end",
 "ok": false
 },
 {
-"t": "To replace the CHW at once",
+"t": "So that the CHW can be replaced at once",
 "ok": false
 }
 ],
@@ -3330,15 +3330,15 @@
 "ok": true
 },
 {
-"t": "On the last day",
+"t": "On the last day of the project, at the closing ceremony",
 "ok": false
 },
 {
-"t": "A year after the project ends",
+"t": "A year after the project ends, once the groups have settled",
 "ok": false
 },
 {
-"t": "Never",
+"t": "Only when the Ministry creates new posts for the purpose",
 "ok": false
 }
 ],
@@ -3365,11 +3365,11 @@
 "ok": false
 },
 {
-"t": "The registers are burned",
+"t": "The registers are collected and destroyed, to protect privacy",
 "ok": false
 },
 {
-"t": "The volunteers are dismissed",
+"t": "The volunteers are thanked and told that their work has ended",
 "ok": false
 }
 ],
@@ -3392,15 +3392,15 @@
 "ok": true
 },
 {
-"t": "Insist on twice a month",
+"t": "Insist on twice a month. The criteria should not be weakened for a handover",
 "ok": false
 },
 {
-"t": "Give up on the handover",
+"t": "Give up on the handover. A worker with so little time cannot lead a group",
 "ok": false
 },
 {
-"t": "Pay the worker a top-up",
+"t": "Pay the worker a top-up for the second meeting from the project's last funds",
 "ok": false
 }
 ],

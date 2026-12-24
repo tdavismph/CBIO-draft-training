@@ -183,50 +183,50 @@ MCQ[15.9]: What score should each worker reach?
 MCQ[15.9]: Who observes the volunteers?
 + The CHW who leads their Care Group
 - The neighbors
-- The funder
-- No one
+- The funder's own officer
+- No one. They are unpaid
 ! One volunteer from each group in each cycle, and every volunteer at least once in six months.
 MCQ[15.9]: What does the observer do during the meeting?
 + Sits to one side, marks the checklist, and does not interrupt
-- Corrects each mistake as it happens
-- Takes over the lesson
-- Talks with the neighbors
+- Corrects each mistake kindly, as soon as it happens
+- Takes over the lesson if the volunteer loses her place
+- Talks quietly with the neighbors about the volunteer
 ! Feedback comes afterward, in private.
 MCQ[15.9]: How does feedback begin?
 + With what went well, point by point
-- With the score
-- With the worst mistake
-- With a warning
+- With the score, as a percentage
+- With the most serious mistake
+- With a word of warning
 ! Then the volunteer's own view, then each line marked no, then one agreed next step.
 MCQ[15.9]: Five of six volunteers in a Care Group did not ask about barriers. What should the supervisor look at?
 + How the CHW leads that part in her own meetings, and how the lesson plan presents it
-- Each volunteer's attitude
+- The attitude of each of the five volunteers, and whether they should be replaced
 - The neighbors
-- Nothing
+- Nothing. One line of the checklist does not matter if the total score is high
 ! When nearly everyone misses the same line, the cause lies in how it was taught.
 MCQ[15.9]: One volunteer scores 45 percent. The other eleven in her group score above 80. What fits?
 + Coaching for her, and a quiet question about what is making the work hard
-- Training the whole group again
-- Changing the checklist
-- Asking her neighbors to choose someone else at once
+- Training the whole group again on the full lesson, so that she is not singled out
+- Changing the checklist, since a score as low as that shows the form is too hard
+- Asking her neighbors to choose another volunteer in her place at once
 ! One low score among good ones is a matter for one volunteer.
 MCQ[15.9]: Why is the checklist the main tool for supervising volunteers?
 + They are not employees, and the checklist encourages, monitors and improves without orders
-- It is the cheapest form to print
-- Volunteers cannot be spoken to
-- It replaces the register
+- It is the cheapest form to print and to carry, and can be used without any training
+- Volunteers cannot be spoken to about their work, so a form must speak in their place
+- It takes the place of the register, so that nothing else need be kept for a volunteer
 ! Its purpose is improvement, not passing or failing anyone.
 MCQ[15.9]: A volunteer has one low score, on a day when her child was ill. What should the CHW conclude?
 + Nothing yet. One score is one day. Observe again
-- That she should be replaced
-- That she cannot teach
-- That the checklist is wrong
+- That her neighbors should choose another
+- That she is not able to teach a lesson
+- That the checklist is too hard for her
 ! Look at two or three observations before drawing a conclusion.
 MCQ[15.9]: What does the CHW decide before giving feedback?
 + Which positives to name, which lines marked no matter most, and what next step she hopes the volunteer will choose
-- How to make the volunteer feel her mistakes
-- Whether to tell the neighbors
-- Nothing. She reads the form aloud
+- How to make the volunteer feel the weight of each mistake, so that she will not repeat any of them
+- Whether to tell the neighbors and the leaders the score, so that they know how their volunteer is doing
+- Nothing. She reads the form aloud from top to bottom, line by line, and gives the score at the end
 ! Plan the feedback from the checklist.
 
 == jobaid | Job aid

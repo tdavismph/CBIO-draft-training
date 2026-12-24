@@ -26,9 +26,9 @@ N: Try this first.
 A woman begins to bleed heavily two hours after giving birth at home. The family waits until morning to look for a vehicle. She dies on the road. Which was the first thing that went wrong?
 MCQ[16.2]: A woman bleeds heavily after a home birth. The family waits until morning to find a vehicle. She dies on the road. What went wrong first?
 + The family did not recognize, or did not act on, a danger sign
-- The hospital gave poor care
-- The road was too long
-- Nothing could have been done
+- The hospital gave poor care when she arrived there
+- The road to the hospital was too long for any vehicle
+- Nothing. Bleeding after birth cannot be treated
 ! Several things failed. The first was the delay at home. Transport was the next. Looking at each delay shows where to act.
 
 == teach | The deaths we want to prevent
@@ -121,15 +121,15 @@ C: The nurse on duty had no medicine to stop bleeding
 ! Delays at home call for teaching and birth plans. Delays on the road call for transport or a closer center. Delays at the facility call for staff, supplies and respect.
 MCQ[16.1]: A woman dies of an infection 20 days after giving birth. Is this a maternal death?
 + Yes. It is within 42 days and the cause is related to the birth
-- No. She had already given birth
-- No. Only deaths during labor count
-- Only if she died in a facility
+- No. She had already given birth, so the pregnancy was over
+- No. Only deaths during labor and the birth itself are counted
+- Only if she died in a health facility, where the cause is recorded
 ! A maternal death is counted during pregnancy and up to 42 days after its end.
 MCQ[16.1]: Why should every woman give birth where skilled help is at hand?
 + The main causes of death cannot be predicted well, and can kill within hours
-- Because home is always dirty
-- Because traditional birth attendants are not kind
-- It is not necessary
+- A home is always dirty, and infection is the only cause that matters
+- Traditional birth attendants are not kind, and women fear to call them
+- It is not necessary for healthy women, who can be told apart in advance
 ! Any birth can go wrong, and there is no time for a long journey.
 
 == practice | Practice: three accounts
@@ -158,14 +158,14 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[16.1]: What is a maternal death?
 + The death of a woman while pregnant or within 42 days of the end of the pregnancy, from a cause related to it
-- Any death of a woman who has children
-- A death during labor only
-- The death of a woman in a road accident while pregnant
+- The death, from any cause and at any time, of a woman who has given birth to one or more children
+- The death of a woman during labor or the birth itself, and not in pregnancy or in the weeks after it
+- The death of a woman from any cause at all while she is pregnant, including an accident on the road
 ! Accidents are not counted. The cause must be related to the pregnancy or made worse by it.
 MCQ[16.1]: What is a newborn death?
 + The death of a baby in the first 28 days of life
-- The death of a child under five
-- A baby born with no sign of life
+- The death of a child under five years
+- A baby who is born with no sign of life
 - The death of a baby in the first year
 ! A baby born with no sign of life is a stillbirth.
 MCQ[16.1]: What is the maternal mortality ratio?
@@ -188,15 +188,15 @@ MCQ[16.1]: Which cause of newborn death does it name first?
 ! Failure to breathe at birth comes first in the document's list. Then the problems of babies born too early.
 MCQ[16.1]: When do most deaths of mothers and newborns happen?
 + During the birth and in the hours and days after it
-- In the third month of pregnancy
-- A year after the birth
-- At any time, equally
+- In the first three months of the pregnancy
+- In the second half of the year after the birth
+- At any time, equally, from early pregnancy on
 ! That is why the place of birth and who is present matter.
 MCQ[16.2]: What are the four delays?
 + Recognizing the danger, deciding to seek help, reaching the facility, and receiving good care
-- Planning, budgeting, hiring and reporting
-- Census, mapping, numbering and visiting
-- Pregnancy, labor, birth and feeding
+- Planning the center, budgeting for it, hiring its staff, and reporting on it
+- Mapping the area, numbering the houses, taking the census, and visiting homes
+- Becoming pregnant, going into labor, giving birth, and feeding the baby
 ! Each delay calls for a different action.
 MCQ[16.2]: A woman reaches a health post in good time and waits three hours because no one is on duty. Which delay is this?
 + The fourth: receiving care
@@ -212,21 +212,21 @@ MCQ[16.2]: Deaths marked on a map are mostly on the road between the villages an
 ! Deaths at home point to the first two delays. Deaths in a facility point to the fourth.
 MCQ[16.2]: In the Guatemala study, who mostly decided where a woman gave birth?
 + Several people, with the husband and the traditional birth attendant counting most
-- The woman alone
-- The nurse
-- The mayor
+- The woman, by herself, some weeks before the birth
+- The nurse at the health post, at the antenatal visit
+- The leaders of the community, by local custom
 ! A plan that speaks only to pregnant women misses the people who decide.
 MCQ[16.2]: A project area has two maternal deaths in a year. How should the team learn about causes?
 + Study each death closely, and add district and national figures
-- Wait ten years for more deaths
-- Assume the cause is the same for all
-- Ignore maternal deaths
+- Wait ten years, until there are more deaths
+- Assume that the cause is the same for both
+- Leave maternal deaths out, as too few to study
 ! Two deaths show no pattern in numbers. Each account still shows the delays.
 MCQ[16.2]: A program builds a well-equipped center and does nothing about the first three delays. What is likely?
 + Few women come, and those in danger arrive too late
-- Deaths end at once
-- The center is too busy
-- Home births stop
+- Deaths of mothers end almost at once
+- The center has too many women to serve
+- Home births stop within the first year
 ! All four delays must be answered.
 
 == jobaid | Job aid

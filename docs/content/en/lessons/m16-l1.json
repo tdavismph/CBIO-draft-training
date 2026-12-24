@@ -54,15 +54,15 @@
 "ok": true
 },
 {
-"t": "The hospital gave poor care",
+"t": "The hospital gave poor care when she arrived there",
 "ok": false
 },
 {
-"t": "The road was too long",
+"t": "The road to the hospital was too long for any vehicle",
 "ok": false
 },
 {
-"t": "Nothing could have been done",
+"t": "Nothing. Bleeding after birth cannot be treated",
 "ok": false
 }
 ]
@@ -261,15 +261,15 @@
 "ok": true
 },
 {
-"t": "No. She had already given birth",
+"t": "No. She had already given birth, so the pregnancy was over",
 "ok": false
 },
 {
-"t": "No. Only deaths during labor count",
+"t": "No. Only deaths during labor and the birth itself are counted",
 "ok": false
 },
 {
-"t": "Only if she died in a facility",
+"t": "Only if she died in a health facility, where the cause is recorded",
 "ok": false
 }
 ]
@@ -287,15 +287,15 @@
 "ok": true
 },
 {
-"t": "Because home is always dirty",
+"t": "A home is always dirty, and infection is the only cause that matters",
 "ok": false
 },
 {
-"t": "Because traditional birth attendants are not kind",
+"t": "Traditional birth attendants are not kind, and women fear to call them",
 "ok": false
 },
 {
-"t": "It is not necessary",
+"t": "It is not necessary for healthy women, who can be told apart in advance",
 "ok": false
 }
 ]
@@ -427,15 +427,15 @@
 "ok": true
 },
 {
-"t": "Any death of a woman who has children",
+"t": "The death, from any cause and at any time, of a woman who has given birth to one or more children",
 "ok": false
 },
 {
-"t": "A death during labor only",
+"t": "The death of a woman during labor or the birth itself, and not in pregnancy or in the weeks after it",
 "ok": false
 },
 {
-"t": "The death of a woman in a road accident while pregnant",
+"t": "The death of a woman from any cause at all while she is pregnant, including an accident on the road",
 "ok": false
 }
 ]
@@ -453,11 +453,11 @@
 "ok": true
 },
 {
-"t": "The death of a child under five",
+"t": "The death of a child under five years",
 "ok": false
 },
 {
-"t": "A baby born with no sign of life",
+"t": "A baby who is born with no sign of life",
 "ok": false
 },
 {
@@ -557,15 +557,15 @@
 "ok": true
 },
 {
-"t": "In the third month of pregnancy",
+"t": "In the first three months of the pregnancy",
 "ok": false
 },
 {
-"t": "A year after the birth",
+"t": "In the second half of the year after the birth",
 "ok": false
 },
 {
-"t": "At any time, equally",
+"t": "At any time, equally, from early pregnancy on",
 "ok": false
 }
 ]
@@ -583,15 +583,15 @@
 "ok": true
 },
 {
-"t": "Planning, budgeting, hiring and reporting",
+"t": "Planning the center, budgeting for it, hiring its staff, and reporting on it",
 "ok": false
 },
 {
-"t": "Census, mapping, numbering and visiting",
+"t": "Mapping the area, numbering the houses, taking the census, and visiting homes",
 "ok": false
 },
 {
-"t": "Pregnancy, labor, birth and feeding",
+"t": "Becoming pregnant, going into labor, giving birth, and feeding the baby",
 "ok": false
 }
 ]
@@ -661,15 +661,15 @@
 "ok": true
 },
 {
-"t": "The woman alone",
+"t": "The woman, by herself, some weeks before the birth",
 "ok": false
 },
 {
-"t": "The nurse",
+"t": "The nurse at the health post, at the antenatal visit",
 "ok": false
 },
 {
-"t": "The mayor",
+"t": "The leaders of the community, by local custom",
 "ok": false
 }
 ]
@@ -687,15 +687,15 @@
 "ok": true
 },
 {
-"t": "Wait ten years for more deaths",
+"t": "Wait ten years, until there are more deaths",
 "ok": false
 },
 {
-"t": "Assume the cause is the same for all",
+"t": "Assume that the cause is the same for both",
 "ok": false
 },
 {
-"t": "Ignore maternal deaths",
+"t": "Leave maternal deaths out, as too few to study",
 "ok": false
 }
 ]
@@ -713,15 +713,15 @@
 "ok": true
 },
 {
-"t": "Deaths end at once",
+"t": "Deaths of mothers end almost at once",
 "ok": false
 },
 {
-"t": "The center is too busy",
+"t": "The center has too many women to serve",
 "ok": false
 },
 {
-"t": "Home births stop",
+"t": "Home births stop within the first year",
 "ok": false
 }
 ]

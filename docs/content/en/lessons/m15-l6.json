@@ -592,11 +592,11 @@
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The funder's own officer",
 "ok": false
 },
 {
-"t": "No one",
+"t": "No one. They are unpaid",
 "ok": false
 }
 ]
@@ -614,15 +614,15 @@
 "ok": true
 },
 {
-"t": "Corrects each mistake as it happens",
+"t": "Corrects each mistake kindly, as soon as it happens",
 "ok": false
 },
 {
-"t": "Takes over the lesson",
+"t": "Takes over the lesson if the volunteer loses her place",
 "ok": false
 },
 {
-"t": "Talks with the neighbors",
+"t": "Talks quietly with the neighbors about the volunteer",
 "ok": false
 }
 ]
@@ -640,15 +640,15 @@
 "ok": true
 },
 {
-"t": "With the score",
+"t": "With the score, as a percentage",
 "ok": false
 },
 {
-"t": "With the worst mistake",
+"t": "With the most serious mistake",
 "ok": false
 },
 {
-"t": "With a warning",
+"t": "With a word of warning",
 "ok": false
 }
 ]
@@ -666,7 +666,7 @@
 "ok": true
 },
 {
-"t": "Each volunteer's attitude",
+"t": "The attitude of each of the five volunteers, and whether they should be replaced",
 "ok": false
 },
 {
@@ -674,7 +674,7 @@
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. One line of the checklist does not matter if the total score is high",
 "ok": false
 }
 ]
@@ -692,15 +692,15 @@
 "ok": true
 },
 {
-"t": "Training the whole group again",
+"t": "Training the whole group again on the full lesson, so that she is not singled out",
 "ok": false
 },
 {
-"t": "Changing the checklist",
+"t": "Changing the checklist, since a score as low as that shows the form is too hard",
 "ok": false
 },
 {
-"t": "Asking her neighbors to choose someone else at once",
+"t": "Asking her neighbors to choose another volunteer in her place at once",
 "ok": false
 }
 ]
@@ -718,15 +718,15 @@
 "ok": true
 },
 {
-"t": "It is the cheapest form to print",
+"t": "It is the cheapest form to print and to carry, and can be used without any training",
 "ok": false
 },
 {
-"t": "Volunteers cannot be spoken to",
+"t": "Volunteers cannot be spoken to about their work, so a form must speak in their place",
 "ok": false
 },
 {
-"t": "It replaces the register",
+"t": "It takes the place of the register, so that nothing else need be kept for a volunteer",
 "ok": false
 }
 ]
@@ -744,15 +744,15 @@
 "ok": true
 },
 {
-"t": "That she should be replaced",
+"t": "That her neighbors should choose another",
 "ok": false
 },
 {
-"t": "That she cannot teach",
+"t": "That she is not able to teach a lesson",
 "ok": false
 },
 {
-"t": "That the checklist is wrong",
+"t": "That the checklist is too hard for her",
 "ok": false
 }
 ]
@@ -770,15 +770,15 @@
 "ok": true
 },
 {
-"t": "How to make the volunteer feel her mistakes",
+"t": "How to make the volunteer feel the weight of each mistake, so that she will not repeat any of them",
 "ok": false
 },
 {
-"t": "Whether to tell the neighbors",
+"t": "Whether to tell the neighbors and the leaders the score, so that they know how their volunteer is doing",
 "ok": false
 },
 {
-"t": "Nothing. She reads the form aloud",
+"t": "Nothing. She reads the form aloud from top to bottom, line by line, and gives the score at the end",
 "ok": false
 }
 ]

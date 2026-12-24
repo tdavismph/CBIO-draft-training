@@ -403,15 +403,15 @@
 "ok": true
 },
 {
-"t": "Nothing. It is recorded",
+"t": "Nothing more. It is recorded in the Care Group register, which is enough",
 "ok": false
 },
 {
-"t": "Wait for the monthly report",
+"t": "Wait for the monthly report, where deaths are added up for the supervisor",
 "ok": false
 },
 {
-"t": "Ask G to forget it",
+"t": "Ask G to speak of it to no one, to protect the family's privacy",
 "ok": false
 }
 ]
@@ -530,15 +530,15 @@
 "ok": true
 },
 {
-"t": "The attendance of volunteers",
+"t": "The attendance of the volunteers at each meeting: who came, who was seen at home, and who was missed altogether",
 "ok": false
 },
 {
-"t": "The CHW's handwriting",
+"t": "The CHW's own register: whether it is neat and complete, and whether each column has been added up correctly",
 "ok": false
 },
 {
-"t": "The number of births",
+"t": "The number of births and pregnancies reported by the group, compared with what is expected for its size",
 "ok": false
 }
 ]
@@ -556,7 +556,7 @@
 "ok": true
 },
 {
-"t": "Praise her as the best volunteer",
+"t": "Praise her before the group as its best volunteer, and ask the others to follow her",
 "ok": false
 },
 {
@@ -564,7 +564,7 @@
 "ok": false
 },
 {
-"t": "Report her to the leaders",
+"t": "Report her to the leaders for a false register, and ask for a new volunteer to be chosen",
 "ok": false
 }
 ]
@@ -712,15 +712,15 @@
 "ok": true
 },
 {
-"t": "The health center",
+"t": "The nurse at the health center",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The supervisor, at the office",
 "ok": false
 },
 {
-"t": "Each neighbor",
+"t": "Each neighbor, for herself",
 "ok": false
 }
 ]
@@ -738,15 +738,15 @@
 "ok": true
 },
 {
-"t": "She was absent and not seen",
+"t": "The person was absent from the meeting and was not seen at all",
 "ok": false
 },
 {
-"t": "She gave birth",
+"t": "The person gave birth in the two weeks before the meeting",
 "ok": false
 },
 {
-"t": "She left the program",
+"t": "The person has moved away or has left the program",
 "ok": false
 }
 ]
@@ -816,15 +816,15 @@
 "ok": true
 },
 {
-"t": "Her coverage is 90 percent and nothing more need be done",
+"t": "Her coverage is 90 percent, above the target, and nothing more need be done",
 "ok": false
 },
 {
-"t": "The register is wrong",
+"t": "The register is wrong. No volunteer misses the same neighbor each time",
 "ok": false
 },
 {
-"t": "The neighbor should be removed from the list",
+"t": "The neighbor does not wish to take part, and should be taken off the list",
 "ok": false
 }
 ]
@@ -842,15 +842,15 @@
 "ok": true
 },
 {
-"t": "No babies are born there",
+"t": "Fewer babies are born in the second group",
 "ok": false
 },
 {
-"t": "The first group is inventing births",
+"t": "The first group is inventing births to please",
 "ok": false
 },
 {
-"t": "Births are not the program's concern",
+"t": "Births vary, so no conclusion can be drawn",
 "ok": false
 }
 ]
@@ -868,15 +868,15 @@
 "ok": true
 },
 {
-"t": "Paper is scarce",
+"t": "Paper is scarce and costly for a program",
 "ok": false
 },
 {
-"t": "Volunteers dislike numbers",
+"t": "Volunteers dislike numbers and long forms",
 "ok": false
 },
 {
-"t": "Supervisors cannot read",
+"t": "Supervisors have no time to read them",
 "ok": false
 }
 ]
@@ -920,15 +920,15 @@
 "ok": true
 },
 {
-"t": "The neighbors reached last month",
+"t": "The neighbors reached in the month before",
 "ok": false
 },
 {
-"t": "The number of volunteers",
+"t": "The number of volunteers in the Care Group",
 "ok": false
 },
 {
-"t": "The population of the district",
+"t": "The population of the whole program area",
 "ok": false
 }
 ]

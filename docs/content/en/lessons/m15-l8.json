@@ -51,15 +51,15 @@
 "ok": true
 },
 {
-"t": "Paying volunteers a bonus in the final month",
+"t": "Paying each volunteer a bonus in the final month, to thank her and keep her at work",
 "ok": false
 },
 {
-"t": "Telling the volunteers on the last day",
+"t": "Telling the volunteers on the last day, so that they do not lose heart before the end",
 "ok": false
 },
 {
-"t": "Doubling the number of lessons",
+"t": "Doubling the number of lessons in the final year, so that everything has been taught",
 "ok": false
 }
 ]
@@ -243,15 +243,15 @@
 "ok": true
 },
 {
-"t": "Volunteers willing to continue",
+"t": "Volunteers who are willing to go on with the visits",
 "ok": false
 },
 {
-"t": "Mothers willing to listen",
+"t": "Mothers who are willing to go on attending the lessons",
 "ok": false
 },
 {
-"t": "Flip charts",
+"t": "Flip charts and picture pages for the remaining lessons",
 "ok": false
 }
 ]
@@ -269,15 +269,15 @@
 "ok": true
 },
 {
-"t": "Volunteers are replaced each year by the project",
+"t": "The project replaces every volunteer at the end of each year",
 "ok": false
 },
 {
-"t": "The government appoints new members",
+"t": "The government appoints new members when old ones leave",
 "ok": false
 },
 {
-"t": "They do not",
+"t": "They do not. The same women stay until the project ends",
 "ok": false
 }
 ]
@@ -409,15 +409,15 @@
 "ok": true
 },
 {
-"t": "Vehicles, offices and salaries",
+"t": "The vehicles, the offices and the salaries of staff",
 "ok": false
 },
 {
-"t": "Reports, budgets and audits",
+"t": "The reports, the budgets and the yearly audits",
 "ok": false
 },
 {
-"t": "Nothing can last",
+"t": "Nothing at all can last once the funding has ended",
 "ok": false
 }
 ]
@@ -435,15 +435,15 @@
 "ok": true
 },
 {
-"t": "All groups had stopped within a month",
+"t": "All the groups had stopped meeting within a month of the projects' end",
 "ok": false
 },
 {
-"t": "Volunteers were being paid by the government",
+"t": "Most volunteers were being paid by the government to go on visiting mothers",
 "ok": false
 },
 {
-"t": "The practices had been forgotten",
+"t": "The practices taught had been forgotten, though the groups still met each month",
 "ok": false
 }
 ]
@@ -461,15 +461,15 @@
 "ok": true
 },
 {
-"t": "The groups failed at once",
+"t": "The groups stopped meeting within months",
 "ok": false
 },
 {
-"t": "Volunteers refused to attend",
+"t": "Volunteers would not attend their meetings",
 "ok": false
 },
 {
-"t": "It was never tried",
+"t": "Coverage was much lower than in project areas",
 "ok": false
 }
 ]
@@ -487,15 +487,15 @@
 "ok": true
 },
 {
-"t": "Associations always last",
+"t": "Associations of volunteers always last once they are registered",
 "ok": false
 },
 {
-"t": "Selling bed nets is the answer",
+"t": "Selling bed nets is the way to pay for Care Groups everywhere",
 "ok": false
 },
 {
-"t": "Care Groups cannot work in Rwanda",
+"t": "Care Groups do not suit Rwanda, and should not have been tried",
 "ok": false
 }
 ]
@@ -539,15 +539,15 @@
 "ok": true
 },
 {
-"t": "That the project is permanent",
+"t": "That the project will stay as long as they work",
 "ok": false
 },
 {
-"t": "That they will be hired later",
+"t": "That the best of them will be hired later",
 "ok": false
 },
 {
-"t": "Nothing about the future",
+"t": "Nothing about what happens when it ends",
 "ok": false
 }
 ]
@@ -565,11 +565,11 @@
 "ok": true
 },
 {
-"t": "A new hospital",
+"t": "A new hospital or health center in each district that has Care Groups",
 "ok": false
 },
 {
-"t": "A vehicle for each volunteer",
+"t": "A bicycle or a motorbike for each volunteer and each health worker",
 "ok": false
 },
 {
@@ -591,15 +591,15 @@
 "ok": true
 },
 {
-"t": "It replaces the health lesson",
+"t": "It takes the place of the health lesson when the project ends",
 "ok": false
 },
 {
-"t": "It pays the volunteers a salary",
+"t": "It pays each volunteer a salary from the members' savings",
 "ok": false
 },
 {
-"t": "It cannot help",
+"t": "It cannot help. Savings and health should be kept apart",
 "ok": false
 }
 ]
@@ -617,15 +617,15 @@
 "ok": true
 },
 {
-"t": "To reduce the number of volunteers",
+"t": "To reduce the number of volunteers in each group",
 "ok": false
 },
 {
-"t": "To end the meetings",
+"t": "So that the group's meetings can come to an end",
 "ok": false
 },
 {
-"t": "To replace the CHW at once",
+"t": "So that the CHW can be replaced at once",
 "ok": false
 }
 ]
@@ -643,15 +643,15 @@
 "ok": true
 },
 {
-"t": "On the last day",
+"t": "On the last day of the project, at the closing ceremony",
 "ok": false
 },
 {
-"t": "A year after the project ends",
+"t": "A year after the project ends, once the groups have settled",
 "ok": false
 },
 {
-"t": "Never",
+"t": "Only when the Ministry creates new posts for the purpose",
 "ok": false
 }
 ]
@@ -673,11 +673,11 @@
 "ok": false
 },
 {
-"t": "The registers are burned",
+"t": "The registers are collected and destroyed, to protect privacy",
 "ok": false
 },
 {
-"t": "The volunteers are dismissed",
+"t": "The volunteers are thanked and told that their work has ended",
 "ok": false
 }
 ]
@@ -695,15 +695,15 @@
 "ok": true
 },
 {
-"t": "Insist on twice a month",
+"t": "Insist on twice a month. The criteria should not be weakened for a handover",
 "ok": false
 },
 {
-"t": "Give up on the handover",
+"t": "Give up on the handover. A worker with so little time cannot lead a group",
 "ok": false
 },
 {
-"t": "Pay the worker a top-up",
+"t": "Pay the worker a top-up for the second meeting from the project's last funds",
 "ok": false
 }
 ]
