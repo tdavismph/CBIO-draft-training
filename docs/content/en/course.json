@@ -1363,7 +1363,21 @@
 "built": true,
 "slides": 13,
 "words": 827,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13"
+],
 "bankModule": 15
 },
 {
@@ -1376,7 +1390,21 @@
 "built": true,
 "slides": 13,
 "words": 868,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13"
+],
 "bankModule": 15
 },
 {
@@ -1389,7 +1417,21 @@
 "built": true,
 "slides": 13,
 "words": 948,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13"
+],
 "bankModule": 15
 }
 ]
@@ -1487,7 +1529,21 @@
 "built": true,
 "slides": 13,
 "words": 949,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13"
+],
 "bankModule": 16
 }
 ]
@@ -2160,6 +2216,13 @@
 "loadFail": "This page could not be loaded. Check your connection and try again.",
 "listenQ": "Listen"
 },
+"values": {
+"id": "values",
+"title": "Optional lesson: the values behind CBIO+",
+"built": true,
+"slides": 12,
+"audio": []
+},
 "checklists": [
 {
 "id": "A",
@@ -2214,5 +2277,5 @@
 ]
 }
 ],
-"version": "759d385604"
+"version": "3e5c6b9081"
 }

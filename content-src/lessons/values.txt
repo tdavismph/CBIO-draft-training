@@ -1,0 +1,153 @@
+title: Optional lesson: the values behind CBIO+
+comps:
+source: Davis TP Jr. The Values Behind CBIO+ (essay, 8 December 2026; project document): the seven values; what they ask of a practitioner; the belief that preventable deaths of children and mothers will end; the faith section; the essay's own list of points to verify.
+source: CBIO Lecture Transcripts, as cited in the essay: Lecture 01 (Henry Perry: the meaning of "census" and "impact-oriented"; partnership of trust; epidemiological and community priorities), Lecture 03 (Ari Johnson: the moral mandate of health care), Lecture 05 (humility; project data that differed from official records), Lecture 08 (few programs measure deaths; reaching every home limits capture of benefits by the better-off), Lecture 09 (principles to adapt; caution about cause).
+source: Figures on child deaths as given in the essay from the United Nations Inter-agency Group for Child Mortality Estimation, Levels and Trends in Child Mortality, Report 2025.
+unverified: This lesson shortens the essay. It leaves out the essay's sections on forecasts about artificial intelligence, on the Believe in Zero campaign, and on the Moon landing, and most of its figures. Whether to include them, and the lesson itself, are for CBIO-IGH to decide (open item 2 of the handover note).
+unverified: The world figures (about 13.0 million deaths of children under five in 1990 and 4.9 million in 2024; a rate of about 94 falling to about 37 for every 1,000 live births) are taken from the essay and were not checked against the report.
+unverified: The essay's own notes say that the results reported by lecture speakers have not been checked against published papers. This lesson states none of them as figures.
+unverified: Faith content. The essay quotes Isaiah 65:20 and names the King James Version, but the wording it gives is that of a modern translation. This lesson gives the verse in paraphrase and does not quote it. A reviewer should choose the translation and the wording. The reading of the passage is the one the essay presents as held by many Christians, and the essay asks for it to be reviewed.
+unverified: The questions for reflection were written for this lesson. Nothing in this lesson is scored.
+
+== intro | Welcome
+V: icon | heart
+* An optional lesson. Nothing here is scored
+* Why a method needs stated values
+* Seven values
+* What they ask of you
+N: Welcome. This lesson is optional, and nothing in it is scored.
+CBIO plus is usually taught as a set of procedures: a census of every household, a schedule of home visits, a register of births and deaths, a review of each death, Care Groups, a birthing center. Each one takes staff time. Each one can be cut when a budget tightens.
+Programs keep them when the people who run the program hold the convictions that produced them. A manager who believes that the families who never come to the clinic are the program's responsibility will protect the census. A manager who sees the census as a donor's requirement will let it lapse.
+This lesson states those convictions. It follows an essay by Tom Davis, which names seven values built into the method.
+
+== teach | Value one: every household counts
+V: icon | houses ; map
+* Most services count the people who arrive
+* The census makes a program answerable for everyone
+* The families hardest to reach count first
+N: The first value is that every household counts, and the families hardest to reach count first.
+Most health services count the people who arrive. A clinic knows how many children it vaccinated. It does not know how many children in its area were never brought in, or how many women gave birth at home and died there.
+In the lecture series, Dr. Ari Johnson calls this a passive mandate. The system treats its responsibility as beginning when a patient walks through the door. He argues that this fails the very patients a program should care about most.
+The census turns this around. Before services begin, the program visits and lists every household in a defined area. From that day it is answerable for a known population. Every family missing from the service records can be seen as a gap.
+Dr. Perry has kept the word "census" in the name for this reason. To him it means that the program involves every household.
+This matters for survival because risk gathers among the families least likely to seek care: the remote hamlet, the widow's household, the very young mother, the family that distrusts the clinic. A program that serves those who come reaches the better-off first.
+So fairness in CBIO plus is something you can check. Which households were not visited last month?
+
+== teach | Value two: measure what matters, including deaths
+V: icon | chart ; register
+* Coverage is necessary, and it is not enough
+* Count deaths, look at each one, and report what you find
+* Be honest about what the numbers show
+N: The second value is to measure what matters, including deaths, and to report what you find.
+"Impact-oriented" commits a program to measure the health of a defined population, and to find out whether it has improved. Where many children and mothers die, the central question is whether the program is reducing those deaths.
+Many programs stop at coverage. Coverage is needed. But a program can raise coverage and leave deaths unchanged, if its services miss the children most likely to die. Dr. Perry says that in nearly fifty years of work he has seen few programs go beyond coverage to measure deaths seriously.
+CBIO plus counts deaths at the start and throughout, and examines each one with the family, as you learned in Modules 8, 13 and 18.
+This can be uncomfortable. A team in Kenya found a death rate in its area three times the figure in official records. Officials at first did not believe it. A program that counts every household finds deaths that facility records miss.
+The same value asks for honesty about what the numbers show. A fall in deaths does not by itself prove that the program caused it.
+And measurement serves the workers. A health worker who can say that no child in her area died of diarrhea this year has evidence that her visits matter.
+
+== teach | Value three: seek change that is large and lasts
+V: icon | down ; family
+* Not a small gain that fades when funding ends
+* Many causes at once, chosen from local data
+* Change lodged in people who stay
+N: The third value is to seek a change in survival that is large and that lasts.
+A program can aim at two kinds of result. One is a small gain: coverage of one service rises a little during the grant and drifts back afterward. The other is a change in the level of deaths itself, large enough that a community's experience of birth and early childhood is different from what it was ten years before.
+CBIO plus aims at the second. Module 2 gave the evidence, from Bolivia, Guatemala, Mozambique and elsewhere.
+The essay gives three reasons why such change is possible and tends to last.
+The program addresses many causes of death at once, and chooses them from local data. A program for one disease removes one cause while children go on dying of the others.
+The change is lodged in people who stay. Mothers who know the signs of pneumonia. Volunteers who live next door. A birthing center the community helped to build. Health staff who have accepted responsibility for a known population.
+And the program keeps measuring. Because every death is registered, a reversal is seen within months, while it can still be corrected.
+Lasting change is not guaranteed. War, epidemics and the loss of funding have undone gains in many countries. The claim is narrower: a program built this way produces larger changes, and changes that are harder to undo.
+
+== teach | Value four: prevention and treatment in one system
+V: icon | clinic ; houses
+* A prevented illness produces no patient to count
+* The readily preventable or treatable come first
+* Staff are assigned to a population, and leave the facility
+N: The fourth value is that prevention and treatment belong in one system, and that prevention deserves a larger share of that system's people and effort than it usually receives.
+Health systems spend most of their staff time on people who arrive sick. Prevention receives less, because a prevented illness produces no patient to count.
+CBIO plus does not set one against the other. Its working rule comes from Dr. John Wyon: a population's priorities are its most frequent, serious, and readily preventable or treatable conditions. Both words carry weight. A child with pneumonia needs medicine today. The household needs to know the danger signs before the next child falls ill.
+Home visits carry both kinds of work.
+This is where CBIO plus differs from relying on volunteers alone. Care Groups by themselves change practices in the home at little cost. But they leave the health system as it was: the same staff in the same facilities, waiting for patients. CBIO plus changes the system too. Paid staff are assigned to a defined population, leave the facility on a schedule, and answer for the births and deaths in their area. The birthing center adds skilled care at birth, close to home.
+The result is one arrangement, in which the household, the volunteer, the home visitor, the birthing center and the hospital each have a part.
+
+== teach | Value five: communities as partners
+V: icon | handshake ; group
+* A long partnership of trust
+* The community's priorities shape the plan
+* Professionals learn first
+N: The fifth value is that communities are partners, whose priorities shape the program.
+Dr. Perry names the overarching goal of CBIO as a long-term partnership of trust between a health program and a community. He adds that this is hard for programs with outside funding, which is usually short and narrow.
+Partnership has a particular meaning in the method. Priorities come from two sources: what the data show, and what the community says matters most. The two lists often differ, and the team must plan for both. A community that asked for help with water and received only a vaccination campaign has been told that its judgment does not count.
+This asks something of professionals. Dr. Johnson says that those who want to reach the people health systems miss must learn first from patients and community members, who are the experts on the obstacles they face. A physician in Guatemala says that many who trained in medical schools lack humility, and that humility is what lets a team understand the people it serves.
+Respect extends to local practice. In the Casas Maternas, the traditional birth attendant comes with the woman and takes part in the birth.
+And partnership changes the people in it. Women who served as volunteers and health workers gained standing, and a voice in matters beyond health.
+
+== teach | Value six: learn locally, adapt, and use resources with care
+V: cycle | Diagnose ; Treat ; Examine again
+* Treat the community as a clinician treats a patient
+* Principles stay. Procedures fit the place
+* What is spent on a low priority is taken from a child at higher risk
+N: The sixth value is to learn from local evidence, to adapt, and to use resources with care.
+CBIO plus treats a community as a good clinician treats a patient. Diagnose first. Treat according to the diagnosis. Then examine again. Dr. Perry uses this comparison, and stresses that the treatment can change. In one program in Bolivia, when child deaths had fallen very low, the team made a new diagnosis and turned to other problems.
+Because priorities come from local data, no two programs are the same. Dr. Perry calls CBIO a set of principles that guides the work and has to be adapted to local conditions. So being faithful to the method means keeping the principles: every household, measured outcomes, local priorities, partnership. The procedures are fitted to the place.
+Careful use of resources follows from the same reasoning. What a poor community has for health is limited. Staff time spent on a low priority is taken from a child at higher risk. Care Groups, working through volunteers who each visit a few neighbors, are one way of reaching every household with little. The Budget Calculator of Module 5 exists so that managers can see what a plan requires before they commit to it.
+
+== teach | Value seven: persist
+V: icon | calendar ; road
+* Every result in this course took years
+* Keep the register and the reviews going when attention has moved on
+* A rise in deaths is a problem to study, not a reason to stop
+N: The seventh value is to persist: through slow progress and setbacks, long enough to see the change through.
+Every result described in this course took years. Dr. Perry recalls that when his team began routine home visits in Bolivia in the early 1980s, many people found the idea laughable, because of the staff time it needed. Its value has been shown over the forty years since.
+The partnership of trust that he names as the goal cannot be built within one grant.
+In practice, persisting means keeping the register up to date and continuing to review deaths after the baseline, when donors' attention has moved on. It means going back to the households that turned away the first visit. It means treating a rise in deaths as a problem to study, and not as a reason to stop.
+Persistence rests on a belief about where the work leads. The essay states it plainly: the deaths of young children and mothers from preventable causes will end.
+There are grounds for that belief. In 1990 about thirteen million children died before the age of five. In 2024 the number was about five million, although more children were being born. Some countries now lose about two children in a thousand. Nothing in biology prevents a child in a poor country from surviving as well.
+The decline is not automatic. It has slowed in recent years. It came from particular actions, delivered to households. Where those actions reach every household, deaths go on falling.
+
+== teach | What these values ask of you
+V: steps | Accept responsibility for people you have not met ; Count deaths, and look at each one ; Hold your program to a change in survival ; Move effort toward prevention and the household, and keep treatment at hand ; Treat the community's priorities as binding ; Let local evidence overrule your assumptions ; Keep going
+* Seven obligations that ordinary programs do not impose
+* A team that believes deaths can end works differently
+N: What do these values ask of a person who takes up CBIO plus? The essay lists seven obligations that ordinary programs do not impose.
+You accept responsibility for people you have not met. Once the census is done, every household in the area is yours, including those that never come to the clinic.
+You agree to count deaths, and to look at each one. This is harder than counting vaccinations. It means sitting with a grieving family, and then telling your own team where the system failed.
+You hold your program to a change in survival. Activities and coverage are steps toward it.
+You move staff time toward prevention and toward the household, and you keep treatment at hand for the child who is sick today.
+You treat the community's priorities as binding on your plan, and you stay long enough to earn trust.
+You let local evidence overrule your assumptions.
+And you keep going, when progress is slow, when a review shows a failure, and when the people who funded the start have moved on.
+The essay also explains why belief matters. People attempt a hard task, and keep at it, when they believe it can be done. A team that sees child deaths as a permanent fact of poor communities will not give its time to the hardest parts of the method. A team that believes those deaths can end will.
+The end of preventable child death will come community by community, where someone knows every household, counts every death, and accepts none of them as inevitable.
+
+== whatif | For reflection
+V: icon | question
+N: Here are four questions to think about, alone or with your team. They are not scored, and nothing you think or write is collected.
+W: Which of the seven values does your organization already hold most firmly? || Name one thing you do that shows it. A value is real when it can be seen in how staff spend their time.
+W: Which value would be the first to give way if your budget were cut by a third? || That is the one to speak about with your team and your board now, before the cut comes.
+W: Do you believe that preventable child deaths can end in the communities you serve? || Notice your honest answer. Then ask what would have to be true for it to happen there, and which of those things is within your reach.
+W: Who in your area is least likely to be reached by any service? || The first value says those families count first. What would it take to visit them on a schedule?
+
+== jobaid | The seven values
+V: icon | book
+| | Value |
+| 1 | Every household counts, and the families hardest to reach count first |
+| 2 | Measure what matters, including deaths, and report what you find |
+| 3 | Seek a change in survival that is large and lasts |
+| 4 | Prevention and treatment in one system, with more for prevention |
+| 5 | Communities are partners whose priorities shape the program |
+| 6 | Learn from local evidence, adapt, and use resources with care |
+| 7 | Persist |
+N: These are the seven values. You may wish to keep the list where your team meets.
+The essay behind this lesson, "The Values Behind CBIO plus", gives the full argument and its sources.
+For learners who wish it, there is a short section on faith below. It is optional, like all faith content in this course.
+
+== faith | Faith content
+N: The essay behind this lesson includes a section for readers who are people of faith.
+In the book of Isaiah, chapter 65, verse 20, the prophet describes a time when early death has ended. In plain words: no infant will live only a few days, no old person will fail to live out a full span of years, and a person who dies at a hundred will be thought to have died young.
+The verse belongs to a passage, verses 17 to 25, that begins with God creating new heavens and a new earth, and goes on to describe ordinary life. People build houses and live in them. They plant vineyards and eat the fruit. They do not labor in vain, or bear children for calamity.
+In this picture people still die. The verse does not say that death is ended. It says that death no longer comes early. For that reason, the essay notes, many Christians read the passage as a promise about life on this earth. The book of Isaiah is also part of the Jewish scriptures, and many Jewish readers find in it the same picture of what God intends for children and for the old.
+For a person of faith, then, a program that drives child deaths toward zero is working in the direction that God has said history will go. Those who pray that God's will be done on earth have reason to work toward it now.
+Readers of other faiths, and of none, reach the same hope by other roads. The lesson above gives the evidence that all can share.

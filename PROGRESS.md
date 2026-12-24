@@ -245,6 +245,6 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut7
 
 | Piece | Status | Note |
 |---|---|---|
-| Optional lesson: the values behind CBIO+ | not started |  |
+| Optional lesson: the values behind CBIO+ | checked | built from the essay; includes a faith section; not scored |
 | Six role-play kits (printable) | done | six kits written: first community meeting, census interview, home visit, verbal autopsy, leading a Care Group lesson, supervision feedback. Untested with learners. |
 | Eight virtual site visit clips | not started |  |

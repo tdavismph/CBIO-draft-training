@@ -82,6 +82,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | m19-l2 | std | 1842 | 5.4 | 9.0 | ok |
 | m20-c1 | chw | 303 | 1.5 | 5.5 | ok |
 | m20-l1 | std | 598 | 4.8 | 9.0 | ok |
+| values | std | 2039 | 6.8 | 9.0 | ok |
 
 ## Tests, printable pages and interface text
 
@@ -95,6 +96,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | docs/content/en/tests/ut4.json | ok |
 | docs/content/en/tests/ut5.json | ok |
 | docs/content/en/tests/ut6.json | ok |
+| docs/content/en/tests/ut7.json | ok |
 | docs/print/checklists.html | ok |
 | docs/print/jobaid-m01.html | ok |
 | docs/print/jobaid-m02.html | ok |
@@ -111,6 +113,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | docs/print/jobaid-m13.html | ok |
 | docs/print/jobaid-m14.html | ok |
 | docs/print/jobaid-m15.html | ok |
+| docs/print/jobaid-m16.html | ok |
 | docs/print/jobaid-m17.html | ok |
 | docs/print/jobaid-m18.html | ok |
 | docs/print/jobaid-m19.html | ok |
@@ -136,9 +139,10 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | docs/print/study-m13.html | ok |
 | docs/print/study-m14.html | ok |
 | docs/print/study-m15.html | ok |
+| docs/print/study-m16.html | ok |
 | docs/print/study-m17.html | ok |
 | docs/print/study-m18.html | ok |
 | docs/print/study-m19.html | ok |
 | docs/print/study-m20.html | ok |
 
-78 lessons checked; 0 files with a problem.
+79 lessons checked; 0 files with a problem.
