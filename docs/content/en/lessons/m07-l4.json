@@ -1,0 +1,747 @@
+{
+"id": "m07-l4",
+"comps": [
+"7.7",
+"7.8",
+"7.9"
+],
+"sources": [
+"CBIO+ MCH Register user manual (version 0.57, 16 December 2026): \"Trying it with example data\"; sections 3.1, 7.1, 7.2, 7.4 and 7.5 (the census pair's screens, the steps at a door, the census form, call-backs, the map, the boundary, Neighbor Groups); adding a household later.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5 (pp. 30 to 36): the census team and its roles; the planning table; training topics; review of all forms by the supervisor each day; tabulation by hand in teams; the age groups; the yearly roll call that updates the family card.",
+"Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: one supervisor for every two teams; returning the information to the community.",
+"Example work plan for a 24-month CBIO+ maternal and child health project (CBIO-MCH-Register repository): 2,400 households, 12 enumerators in 6 pairs, about 10 households a day for each enumerator, six weeks with the baseline survey.",
+"CBIO+ Project Budget Calculator: census enumeration planned at 10 households for each person-day.",
+"CBIO Lecture Transcripts, Lecture 05, 34:15 (KIKOP, Kenya): families who move in and out; newcomers registered after six months.",
+"Tom Davis's notes of the meeting of 20 November 2026: how often to sweep for households missing from the census is not yet decided."
+],
+"unverified": [
+"The planning rule (households, divided by enumerators times ten, gives working days; then add days for call-backs) uses the example work plan's figure of 10 households a day for each enumerator. Real speed depends on distance and on the length of the form. Test it in a few households first.",
+"The share of days to add for call-backs (about one day in five) was chosen for the exercise. No source gives a figure.",
+"The statement that families who leave are marked as moved and their records kept was written for this lesson. The sources read do not describe how departures are recorded.",
+"How often to look for households missing from the census has not been decided for this course. The lesson reports the manual's yearly roll call and says each project must set its own interval.",
+"The practice in the Register's example data was written from the user manual. The Register changes often, and the names of buttons may differ from those given here.",
+"The advice to revisit a few households chosen at random is drawn from the manual's general guidance on spot checks in chapter 9. The manual does not describe this check for the census."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Last lesson: scope, form and interview",
+"This lesson: the census on a tablet, planning, checking and updating",
+"Practice in the Register with example data",
+"A plan for your own census"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "In the last lesson you compared two scopes for the census, learned what the form asks, and followed the interview step by step.\nThis lesson has four parts. First, you will see how a census is recorded in the CBIO-MCH-Register, and you will try it yourself with example data. Second, you will plan a census: how many people, for how many days. Third, you will learn how the work is checked while it is under way and how the results are added up and returned to the community. Fourth, you will learn how a census is kept up to date, because a list of households begins to age on the day it is finished.\nThe Register is one tool. The same steps apply to a census on paper, and the lesson says where the two differ."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"7.8"
+],
+"q": "2,400 households, 12 enumerators, about 10 households a day for each. How many working days?",
+"why": "12 enumerators x 10 households = 120 households a day. 2,400 / 120 = 20 working days. Return visits, training and any survey interviews come on top of this.",
+"fields": [
+{
+"label": "Working days",
+"ans": 20.0,
+"tol": 0.5,
+"unit": "days"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA project has two thousand four hundred households to visit. It has twelve enumerators. An enumerator is a person who goes from house to house to collect the census. Each one can complete about ten households in a day. How many working days will the house-to-house visits take, before any return visits?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "The Register and the census",
+"points": [
+"A tablet or phone app that holds the census, the map, visits and reports",
+"Census teams have their own screens",
+"It works without a connection once it has been opened"
+],
+"visual": {
+"type": "icon",
+"args": [
+"phone ; map"
+]
+},
+"links": [
+{
+"t": "Open the Register with example data",
+"u": "https://tdavismph.github.io/CBIO-MCH-Register/#demo"
+}
+],
+"nar": "The CBIO-MCH-Register is an app for a tablet or phone. It holds the census, the map, the home visits, referrals and reports of a maternal and child health project. This course uses it for its examples. A project may use another tool, or paper.\nIn the Register, the census is done by census pairs. A pair is two people who go from house to house together. They sign in to their own screens, which have four parts: Census, Call-backs, Census map and Settings.\nBefore the pairs begin, the supervisor or the administrator sets the boundary of the project area on the map. This is done by walking along the edge with the tablet and marking points, or by touching the map.\nThe Register can be tried with example data. The button on this slide opens it. The example is an invented program in Kenya with eight CHWs, ninety-six volunteers and nine hundred and sixty households. A selector at the top of the screen lets you look at the Register as different users, including a census pair. Nothing you enter in example mode is kept or sent anywhere, and the example is rebuilt each time the Register starts.\nLater in this lesson you will use the example to record a household."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "At the door, on the tablet",
+"points": [
+"The location is recorded at the door, not from the path",
+"Every door gets an entry, even when nobody is home",
+"Houses to revisit appear under Call-backs"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Start a new household ; Stand at the door and record the location ; Describe how to find the house ; Tap what you found at the door ; Explain the program and record the household's answer ; Fill in the census form ; Save"
+]
+},
+"nar": "Here is what a census pair does at each house, following the Register's manual.\nThe pair taps Start a new household. One of them stands at the door and taps to record the location of the house. Standing at the door matters. A location recorded from the path may fall on the neighbor's house.\nThe pair then describes in a few words how to find the house, so that another worker could find it.\nNext, under the heading At the door, the pair taps what it found. You met this list in the last lesson: an adult is home and can talk, an adult is home and cannot talk now, the only adult is too ill, there is no language in common, only children are home, nobody is home, the family refuses, or the building is empty or is not a home.\nWhere an adult can talk, the pair explains the program and records the household's answer: yes, census only, or no.\nFor yes or census only, the census form opens. The pair fills it in and taps Save.\nEvery door gets an entry, whatever was found there. Houses that must be visited again are listed on the Call-backs screen, so none is forgotten.\nThe pair visits every house in its block, one after another, in the agreed order."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "The form on the tablet",
+"points": [
+"Four short parts",
+"The mother may decline to give a phone number",
+"The same form is used later for a new household"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Village, head of household, people of all ages, women aged 15 to 49, distance to the health facility ; Add each pregnant woman and each child under two, with short questions on risk ; Births and deaths in the last five years ; With her agreement, the mother's phone number and how she prefers to be contacted ; Save"
+]
+},
+"nar": "The census form in the Register has four short parts.\nFirst, the household. The pair enters the village, the name of the head of the household, the number of people of all ages, the number of women aged fifteen to forty-nine, and whether the health facility is more than one hour away.\nSecond, the people to enroll. The pair taps to add each pregnant woman and each child under twenty-four months, and answers a few short questions on risk for each one.\nThird, births and deaths in the last five years: children born alive, stillbirths, women who died in pregnancy, in childbirth or within six weeks after, and each child born alive who has died. Module 8 teaches how these answers are used.\nFourth, contact. When the household has agreed, the mother or main caregiver is asked two separate things. May the program have a phone number, and whose phone is it? And how does she prefer to be contacted, and in which language? She may say no to either. If she gives a number, read it back to her.\nThen the pair taps Save.\nThe same form is used later. When a new family arrives, a CHW or volunteer opens the form from her own screens and records the household in the same way.\nPractise before the census. The exercise later in this lesson uses the example data, where mistakes cost nothing."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Plan the census",
+"visual": {
+"type": "formula",
+"args": [
+"Households, divided by enumerators times households a day, gives working days. Then add days for return visits"
+]
+},
+"table": [
+[
+"To plan",
+"Example"
+],
+[
+"Households to visit",
+"2,400"
+],
+[
+"Enumerators",
+"12, in 6 pairs"
+],
+[
+"Households a day for each enumerator",
+"About 10"
+],
+[
+"Working days for first visits",
+"20"
+],
+[
+"Days added for return visits",
+"About 4"
+],
+[
+"Supervisors",
+"1 for every 2 teams"
+]
+],
+"nar": "A census needs a plan. The manual gives a table of what to work out. Here are its main lines.\nHow many households are to be visited? Before the census you have an estimate, from the map.\nHow long does one interview take, and how many households can one enumerator complete in a day? The example work plan for a small project uses about ten households a day for each enumerator. Your figure depends on the length of your form and the distance between houses. Find it by trying the form in a few households.\nHow many enumerators do you have? Divide the households by the number completed in a day by all enumerators together. That gives the working days for first visits.\nThen add time. Add days for return visits to houses where nobody was home. Add the days of training. If a baseline survey is done at the same time, add its interviews. In the example work plan, twenty days of first visits become six weeks in all.\nThe manual lists the team: a coordinator who leads the whole census, supervisors who organize the teams and look after the quality of the data, the data collectors, and one person for supplies. The trainer's guide advises one supervisor for every two teams.\nSet the dates with the local leaders. They know when people are at home and when they are in the fields. Tell families beforehand, with the leaders' approval, so that someone is at home.\nBegin the census straight after the training. The manual warns that people forget what they learned if days pass."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Train the teams",
+"points": [
+"Every team learns the same rules with the same examples",
+"Practise the hard questions: births and deaths",
+"End with real households, then begin at once"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Roles of each person ; Why the census is done ; Greeting, manners and confidence ; The form, question by question ; The household test, the resident rule and the problems at the door ; Practice in pairs, then in a few real households"
+]
+},
+"nar": "What should the training cover? The manual gives three subjects. This course adds practice.\nThe first is roles. Each person knows what he or she is responsible for.\nThe second is purpose. Teams learn the basics of CBIO plus, and above all why the census is done. A team member who understands the purpose can explain it at the door.\nThe third is communication. The manual asks for training in proper greetings and manners, so that families are not afraid, and in recording answers that are accurate, readable and complete. Teams must be able to say that answers are kept in confidence and are used only for planning health work.\nThen go through the form question by question. Agree the exact words for each question in the local language.\nTeach the rules from the last two lessons with real examples: the cooking-pot test for a household, the rule for who is a resident, the calendar of local events, and what to do at each kind of closed door.\nGive time to the questions about births and deaths. Let each person practise asking them, and practise what to do when a mother weeps.\nEnd with practice: first in pairs, with one person playing the family, and then in a few real households that have agreed to help. The materials for this module include a role play for this purpose."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Check the work every day",
+"points": [
+"Mistakes are cheapest to correct on the day they are made",
+"Every building on the map is accounted for",
+"Check the team's count against the expected number"
+],
+"visual": {
+"type": "steps",
+"args": [
+"The supervisor reviews every form the same day ; Gaps and mistakes are corrected at once, by returning to the house ; Call-backs are counted and closed ; The map is compared with the records ; A few households are visited again as a check"
+]
+},
+"nar": "A census is checked while it is under way, not at the end.\nThe manual gives the main rule. The supervisor reviews all forms by the end of each day. Mistakes are corrected at once. A form that is incomplete is finished by going back to the house. In this way one supervisor can follow several teams and be sure the data are complete each evening.\nLook at four things each day.\nOne. The forms themselves. Is every line filled in? Do ages fit dates of birth? Is the number of women and children listed possible for the size of the household?\nTwo. The call-backs. How many houses are waiting for a return visit? The number should fall, not grow.\nThree. The map. Does every building in the area covered today have an entry? The Register lists buildings inside the boundary that have no census record, and it warns when a house is recorded outside the boundary.\nFour. The totals. Does the number of households recorded so far fit what the map led you to expect? A team that finishes its area with far fewer households than expected has probably missed some.\nA supervisor can also return to a few households chosen at random and ask two or three questions again. This shows whether the interviews are really being held at the door.\nPraise good work in front of the team. Correct mistakes in private, the same day."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Add up, and give the results back",
+"points": [
+"Count households, people, pregnant women and young children",
+"A full census gives the population by age and sex",
+"The results go back to the community first"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; group"
+]
+},
+"nar": "When the last call-back is closed, add up the results.\nWith paper forms, the manual describes how. The same people who collected the data do the counting, in pairs. One reads out and the other makes tick marks on a large table. Each pair counts the area it covered and presents its totals to the others. The coordinator then joins the totals for the whole area. This should take a day or two. The manual gives a reason for having the collectors do the counting. They then see and value what their work has produced.\nA full census is counted by age and sex. The manual uses small age groups for children under five, such as birth to thirty days, one to eleven months, and each year after that, and wider groups for older people.\nWith the Register, the totals are worked out by the app and shown in its reports.\nAt the least you should now know these numbers: the households in each community, the people, the women of childbearing age, the pregnant women, and the children under two. Go back to Modules 4 and 5 and replace your estimates with them. The staffing structure and the budget will change.\nIn projects that use Care Groups, the census also shows which households each volunteer will serve. In the Register, the administrator has the app propose groups of neighboring households from their locations, and then adjusts them.\nThen give the results back. Present them to the health committee and the assembly before anyone else. The trainer's guide calls this one of the most important steps for keeping trust."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "Keep the census up to date",
+"points": [
+"A census begins to age on the day it is finished",
+"Workers update it as part of their visits",
+"Decide how often to go around every house again"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Births, deaths and pregnancies: recorded as they happen ; New households: added by the CHW or volunteer ; Families who leave: marked as moved ; New houses: added to the map ; A full round of every house at a set interval"
+]
+},
+"nar": "A census begins to age on the day it is finished. Babies are born. People die. Families arrive and leave. New houses are built.\nMost of this is caught by the routine work. Births, deaths and new pregnancies are recorded as they happen, by CHWs and volunteers on their rounds. Later modules teach this.\nNew households are added by the worker for that area. In the Register, a CHW or volunteer opens the census form and records the household. A household added by a volunteer waits for her CHW to confirm it. On paper, the CHW fills in a new family record and the supervisor adds the house to the map.\nDecide when a newcomer becomes a resident. Families who stay a few weeks and move on are hard to follow. The Kenya project was advised to register new families once they had stayed six months.\nFamilies who leave are marked as having moved. They are not deleted, because their earlier records are still needed.\nSome changes are missed by routine work. A family may settle at the edge of the area, far from any volunteer. So the whole area is gone over again from time to time. The manual describes a yearly roll call, in which every family card is brought up to date.\nHow often should this be done? This course has not settled the question, and it is marked for review. A sensible starting point is once a year. Where many families move, consider doing it more often. Set the interval in your plan, and keep to it."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: record a household in the example data",
+"acts": [
+{
+"type": "assign",
+"comp": [
+"7.7"
+],
+"q": "Write a short note on what you did in the Register's example data and what you saw.",
+"why": "",
+"model": "A good note says that the learner looked at the Register as a census pair, started a new household, recorded a location and described how to find the house, chose what was found at the door, recorded the household's agreement, and filled in the form with the number of people, one pregnant woman and one child under two. It says that the house then appeared on the Census map. It says that a second house, entered as nobody home, appeared under Call-backs. It names at least one point to stress in training, for example standing at the door when recording the location, asking for agreement before any question, checking the form before saving, or closing every call-back.",
+"rubric": [
+"I looked at the Register as a census pair",
+"I recorded a location and a description of how to find the house",
+"I recorded what was found at the door and the household's answer",
+"I added a pregnant woman and a child under two",
+"I found the house on the Census map",
+"I entered a house with nobody home and found it under Call-backs",
+"I named a point to stress when training census pairs"
+],
+"min": 50
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"phone ; clipboard"
+]
+},
+"links": [
+{
+"t": "Open the Register with example data",
+"u": "https://tdavismph.github.io/CBIO-MCH-Register/#demo"
+}
+],
+"nar": "This practice uses the Register's example data. Nothing you enter is kept. If you cannot open the Register now, read the steps and return to them later.\nOpen the Register with the button on this slide. Use the selector at the top to look at it as a census pair. Start a new household. Record its location. In example mode the app does not read where you really are. Under At the door, choose that an adult is home and can talk. Record that the household agrees. Fill in the form for an invented family of six people, with one pregnant woman and one child of ten months. Save.\nThen look at the Census map and find the house you added. Start a second household, choose nobody home, save, and look at the Call-backs screen.\nWhen you have finished, write a short note in the box: what you entered, what you saw on the map and under Call-backs, and one thing you would explain carefully to a census pair in training. Then compare your note with the model answer."
+},
+{
+"id": "s12",
+"sec": "practice",
+"title": "Practice: plan and check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"7.8"
+],
+"q": "A project has 3,600 households and 18 enumerators working in 9 pairs. Each enumerator completes about 10 households a day. Add one extra day for every five working days, for return visits.",
+"paths": [
+"M"
+],
+"why": "18 x 10 = 180 households a day. 3,600 / 180 = 20 working days. One extra day for every five gives 4 days. Nine pairs at one supervisor for every two is 4.5, rounded up to 5.",
+"fields": [
+{
+"label": "Working days for first visits",
+"ans": 20.0,
+"tol": 0.5,
+"unit": "days"
+},
+{
+"label": "Days added for return visits",
+"ans": 4.0,
+"tol": 0.5,
+"unit": "days"
+},
+{
+"label": "Supervisors, at one for every two pairs",
+"ans": 5.0,
+"tol": 0.5,
+"unit": "supervisors"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "After four days, one pair has recorded 31 households in an area where the map shows about 60 buildings. The other pairs have recorded about 80 each. What should the supervisor do first?",
+"paths": [
+"M"
+],
+"why": "A count far below what the map suggests usually means houses were missed or call-backs were not made. Walk the area with the map the same week.",
+"opts": [
+{
+"t": "Go to that area with the pair and the map, and see which buildings have no entry and why",
+"ok": true
+},
+{
+"t": "Praise the pair for working carefully",
+"ok": false
+},
+{
+"t": "Move the pair to an easier area",
+"ok": false
+},
+{
+"t": "Wait until the end of the census",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "This practice is for managers. Plan a census, then judge what a supervisor finds."
+},
+{
+"id": "s13",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a tablet has no signal?",
+"a": "The Register works without a connection once it has been opened, and sends its records when a connection returns. Charge every tablet each night and carry paper forms as a reserve."
+},
+{
+"q": "What if the recorded location of a house is wrong?",
+"a": "Tell the administrator. A wrong location will send later visitors to the wrong door and may trigger warnings at visits. Record locations standing at the door, and correct mistakes the same day."
+},
+{
+"q": "What if a pair works alone to go faster?",
+"a": "Do not allow it. Two people check each other, and one can speak with the family while the other records. A person alone at a door, asking about deaths, is also in a harder position."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three problems that arise when a census is recorded on tablets."
+},
+{
+"id": "s14",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Where should the census pair stand when it records the location of a house?",
+"why": "A location recorded from the path may fall on a neighbor's house.",
+"opts": [
+{
+"t": "At the door of the house",
+"ok": true
+},
+{
+"t": "On the nearest road",
+"ok": false
+},
+{
+"t": "At the edge of the village",
+"ok": false
+},
+{
+"t": "Anywhere in the block",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "In the Register, where are houses listed that must be visited again?",
+"why": "Every door gets an entry. Houses to revisit are kept on the Call-backs screen until they are closed.",
+"opts": [
+{
+"t": "Under Call-backs",
+"ok": true
+},
+{
+"t": "Under Settings",
+"ok": false
+},
+{
+"t": "They are not listed",
+"ok": false
+},
+{
+"t": "On the last page of the report",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "What happens to what you enter in the Register's example data?",
+"why": "Example records are rebuilt each time the Register starts. It is a safe place to practise.",
+"opts": [
+{
+"t": "Nothing is kept or sent anywhere",
+"ok": true
+},
+{
+"t": "It is added to a real project",
+"ok": false
+},
+{
+"t": "It is sent to the Ministry of Health",
+"ok": false
+},
+{
+"t": "It is printed",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "The mother is asked for a phone number. What is true?",
+"why": "The number is given with her permission. She is also asked how she prefers to be contacted.",
+"opts": [
+{
+"t": "She may decline, and if she gives one it is read back to her",
+"ok": true
+},
+{
+"t": "She must give one",
+"ok": false
+},
+{
+"t": "The number is taken from a neighbor if she refuses",
+"ok": false
+},
+{
+"t": "Only her husband may answer",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"7.8"
+],
+"q": "A census of 1,800 households uses 10 enumerators, each completing about 10 households a day. How many working days for first visits?",
+"paths": [
+"M"
+],
+"why": "10 x 10 = 100 households a day. 1,800 / 100 = 18 working days.",
+"fields": [
+{
+"label": "Working days",
+"ans": 18.0,
+"tol": 0.5,
+"unit": "days"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "When should the census begin?",
+"paths": [
+"M"
+],
+"why": "The manual warns that people forget parts of the training as time passes.",
+"opts": [
+{
+"t": "Straight after the training",
+"ok": true
+},
+{
+"t": "A month after the training",
+"ok": false
+},
+{
+"t": "Before the training",
+"ok": false
+},
+{
+"t": "Whenever each team is ready",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "With whom are the dates of the census set?",
+"paths": [
+"M"
+],
+"why": "Leaders know the seasons and the working days. Families are told beforehand, with the leaders' approval.",
+"opts": [
+{
+"t": "With the local leaders, who know when people are at home",
+"ok": true
+},
+{
+"t": "With the funder only",
+"ok": false
+},
+{
+"t": "With the tablet supplier",
+"ok": false
+},
+{
+"t": "With nobody",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "When does the supervisor review the census forms?",
+"why": "Mistakes are cheapest to correct on the day they are made. Incomplete forms are finished by returning to the house.",
+"opts": [
+{
+"t": "By the end of each day",
+"ok": true
+},
+{
+"t": "Once, at the end of the census",
+"ok": false
+},
+{
+"t": "Only when a team asks",
+"ok": false
+},
+{
+"t": "Never",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "Who should count the results of a census taken on paper?",
+"why": "The manual says collectors should count their own area, so that they see and value what their work produced.",
+"opts": [
+{
+"t": "The people who collected the data, working in pairs",
+"ok": true
+},
+{
+"t": "An outside company",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "Only the coordinator",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "Who adds a household that arrives after the census?",
+"why": "New households are added as part of routine work, and the map is updated.",
+"opts": [
+{
+"t": "The CHW or volunteer for that area, using the census form",
+"ok": true
+},
+{
+"t": "Nobody. It waits for the next project",
+"ok": false
+},
+{
+"t": "The district health officer",
+"ok": false
+},
+{
+"t": "The family itself",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "A family moves out of the area. What happens to its record?",
+"why": "Earlier records are still needed for the figures. The household is marked as having left.",
+"opts": [
+{
+"t": "It is marked as moved and kept",
+"ok": true
+},
+{
+"t": "It is deleted",
+"ok": false
+},
+{
+"t": "It is given to the next family in the house",
+"ok": false
+},
+{
+"t": "It is sent to the family",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "What does the manual describe for bringing every family's record up to date?",
+"why": "The manual describes updating the family card each year. This course has not fixed how often to go around every house, and each project sets its own interval.",
+"opts": [
+{
+"t": "A yearly roll call",
+"ok": true
+},
+{
+"t": "A new project every year",
+"ok": false
+},
+{
+"t": "A census every week",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "To whom are the results of the census presented first?",
+"why": "Returning what was collected is one of the most important steps for keeping trust.",
+"opts": [
+{
+"t": "The health committee and the community",
+"ok": true
+},
+{
+"t": "A newspaper",
+"ok": false
+},
+{
+"t": "Other organizations",
+"ok": false
+},
+{
+"t": "Nobody",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s15",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 7 has the steps at the door on a tablet, the planning table, the daily checks and the ways a census is kept up to date.\nYou have finished the lessons of Module 7. Next comes unit test 2, which covers Modules 5 to 7. After that, Module 8 uses the census to work out a starting death rate."
+}
+],
+"module": 7,
+"title": "The census in the CBIO-MCH-Register, checks and updates",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2402
+}

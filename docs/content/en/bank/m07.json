@@ -1011,5 +1011,398 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Where should the census pair stand when it records the location of a house?",
+"why": "A location recorded from the path may fall on a neighbor's house.",
+"opts": [
+{
+"t": "At the door of the house",
+"ok": true
+},
+{
+"t": "On the nearest road",
+"ok": false
+},
+{
+"t": "At the edge of the village",
+"ok": false
+},
+{
+"t": "Anywhere in the block",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "In the Register, where are houses listed that must be visited again?",
+"why": "Every door gets an entry. Houses to revisit are kept on the Call-backs screen until they are closed.",
+"opts": [
+{
+"t": "Under Call-backs",
+"ok": true
+},
+{
+"t": "Under Settings",
+"ok": false
+},
+{
+"t": "They are not listed",
+"ok": false
+},
+{
+"t": "On the last page of the report",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "What happens to what you enter in the Register's example data?",
+"why": "Example records are rebuilt each time the Register starts. It is a safe place to practise.",
+"opts": [
+{
+"t": "Nothing is kept or sent anywhere",
+"ok": true
+},
+{
+"t": "It is added to a real project",
+"ok": false
+},
+{
+"t": "It is sent to the Ministry of Health",
+"ok": false
+},
+{
+"t": "It is printed",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "The mother is asked for a phone number. What is true?",
+"why": "The number is given with her permission. She is also asked how she prefers to be contacted.",
+"opts": [
+{
+"t": "She may decline, and if she gives one it is read back to her",
+"ok": true
+},
+{
+"t": "She must give one",
+"ok": false
+},
+{
+"t": "The number is taken from a neighbor if she refuses",
+"ok": false
+},
+{
+"t": "Only her husband may answer",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"7.8"
+],
+"q": "A census of 1,800 households uses 10 enumerators, each completing about 10 households a day. How many working days for first visits?",
+"paths": [
+"M",
+"N"
+],
+"why": "10 x 10 = 100 households a day. 1,800 / 100 = 18 working days.",
+"fields": [
+{
+"label": "Working days",
+"ans": 18.0,
+"tol": 0.5,
+"unit": "days"
+}
+],
+"lesson": "m07-l4"
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "When should the census begin?",
+"paths": [
+"M",
+"N"
+],
+"why": "The manual warns that people forget parts of the training as time passes.",
+"opts": [
+{
+"t": "Straight after the training",
+"ok": true
+},
+{
+"t": "A month after the training",
+"ok": false
+},
+{
+"t": "Before the training",
+"ok": false
+},
+{
+"t": "Whenever each team is ready",
+"ok": false
+}
+],
+"lesson": "m07-l4"
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "With whom are the dates of the census set?",
+"paths": [
+"M",
+"N"
+],
+"why": "Leaders know the seasons and the working days. Families are told beforehand, with the leaders' approval.",
+"opts": [
+{
+"t": "With the local leaders, who know when people are at home",
+"ok": true
+},
+{
+"t": "With the funder only",
+"ok": false
+},
+{
+"t": "With the tablet supplier",
+"ok": false
+},
+{
+"t": "With nobody",
+"ok": false
+}
+],
+"lesson": "m07-l4"
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "When does the supervisor review the census forms?",
+"why": "Mistakes are cheapest to correct on the day they are made. Incomplete forms are finished by returning to the house.",
+"opts": [
+{
+"t": "By the end of each day",
+"ok": true
+},
+{
+"t": "Once, at the end of the census",
+"ok": false
+},
+{
+"t": "Only when a team asks",
+"ok": false
+},
+{
+"t": "Never",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.8"
+],
+"q": "Who should count the results of a census taken on paper?",
+"why": "The manual says collectors should count their own area, so that they see and value what their work produced.",
+"opts": [
+{
+"t": "The people who collected the data, working in pairs",
+"ok": true
+},
+{
+"t": "An outside company",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "Only the coordinator",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "Who adds a household that arrives after the census?",
+"why": "New households are added as part of routine work, and the map is updated.",
+"opts": [
+{
+"t": "The CHW or volunteer for that area, using the census form",
+"ok": true
+},
+{
+"t": "Nobody. It waits for the next project",
+"ok": false
+},
+{
+"t": "The district health officer",
+"ok": false
+},
+{
+"t": "The family itself",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "A family moves out of the area. What happens to its record?",
+"why": "Earlier records are still needed for the figures. The household is marked as having left.",
+"opts": [
+{
+"t": "It is marked as moved and kept",
+"ok": true
+},
+{
+"t": "It is deleted",
+"ok": false
+},
+{
+"t": "It is given to the next family in the house",
+"ok": false
+},
+{
+"t": "It is sent to the family",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "What does the manual describe for bringing every family's record up to date?",
+"why": "The manual describes updating the family card each year. This course has not fixed how often to go around every house, and each project sets its own interval.",
+"opts": [
+{
+"t": "A yearly roll call",
+"ok": true
+},
+{
+"t": "A new project every year",
+"ok": false
+},
+{
+"t": "A census every week",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.9"
+],
+"q": "To whom are the results of the census presented first?",
+"why": "Returning what was collected is one of the most important steps for keeping trust.",
+"opts": [
+{
+"t": "The health committee and the community",
+"ok": true
+},
+{
+"t": "A newspaper",
+"ok": false
+},
+{
+"t": "Other organizations",
+"ok": false
+},
+{
+"t": "Nobody",
+"ok": false
+}
+],
+"lesson": "m07-l4",
+"paths": [
+"M",
+"N"
+]
 }
 ]
