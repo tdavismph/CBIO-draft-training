@@ -25,9 +25,9 @@ N: Try this first. A wrong answer costs nothing.
 A new project has funding for five years. The manager wants to show progress quickly. In the first month she sends twelve enumerators into the villages with tablets. They knock on doors and begin to ask how many people live in each house, how many children have died, and whether anyone is pregnant. No meeting has been held with the village leaders. What is likely to happen?
 MCQ[6.1]: Enumerators begin a census with no meeting with village leaders. What is likely to happen?
 + Many families refuse or give wrong answers, rumors spread, and the leaders turn against the project
-- The census goes faster, because meetings waste time
-- Families answer fully, because the questions are about health
-- The leaders are grateful not to be disturbed
+- The census goes faster and is more complete, because the time that meetings take is spent at the houses
+- Families answer fully and truthfully, because the questions are about the health of their own children
+- The leaders are grateful not to be called to meetings, and give the project their support afterward
 ! A stranger who asks about deaths and pregnancies has not earned an answer. Families protect themselves by refusing or by giving safe answers. Leaders who were not asked feel passed over. The census is then wrong, and the damage lasts.
 
 == teach | Why trust comes first
@@ -168,9 +168,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[6.1]: What is the first step of the CBIO cycle?
 + Building a relationship of trust between the program and the community
-- The census
-- Home visits
-- The baseline survey
+- Carrying out the census of every household in the area
+- Beginning regular home visits to mothers and children
+- Measuring the baseline with a survey of households
 ! Trust comes first. The census is the second step, and it gives true numbers only where trust exists.
 MCQ[6.1]: According to the CBIO manual, at whose pace is trust built?
 + At the pace of the community leaders
@@ -180,9 +180,9 @@ MCQ[6.1]: According to the CBIO manual, at whose pace is trust built?
 ! The manual speaks of patient, respectful dialogue at the pace of the community leaders. It can take several months or longer.
 MCQ[6.1]: Why is a census taken without trust likely to be wrong?
 + Families refuse or give safe answers to people they do not trust
-- Enumerators cannot count without a meeting
-- Tablets do not work in villages
-- Leaders change the numbers afterwards
+- Enumerators cannot count households until a meeting has been held
+- Tablets and registers cannot be used where leaders have not agreed
+- Leaders who were not consulted change the numbers afterwards
 ! Questions about deaths and pregnancies are answered truthfully only for people a family trusts.
 MCQ[6.1]: What does the Kenya team say about promises?
 + Do not promise what you cannot give
@@ -192,27 +192,27 @@ MCQ[6.1]: What does the Kenya team say about promises?
 ! A broken promise is remembered and repeated for years.
 MCQ[6.1]: How does the Kenya team use community assemblies?
 + It takes part in the assemblies the community already holds
-- It replaces them with project meetings
-- It avoids them
-- It pays people to attend them
+- It replaces them with meetings that the project calls and leads
+- It avoids them, and meets each family at home instead
+- It calls extra assemblies, and pays people who attend
 ! The team joins the community's own meetings instead of calling people to the project's meetings.
 MCQ[6.1]: A woman in a project village is bleeding heavily after giving birth at night. The project has no emergency service. What does this lesson advise?
 + Do what you can to help the family reach care, even though it is outside the plan
-- Explain that the project only does prevention
-- Record the event for the next report and take no action
-- Wait for the supervisor's monthly visit
+- Explain to the family that the project does prevention only, and cannot help
+- Record the event for the next report, and take no other action that night
+- Tell the family to wait, and raise it at the supervisor's monthly visit
 ! Helping in a crisis is not written in the method, and it is critical to trust. Know the nearest facility and how to reach it.
 MCQ[6.1]: Most program staff cannot live in the villages. What practical meaning does Dr. Perry give to "live with the people"?
 + Recruit and support people who already live there, such as CHWs, volunteers and leaders
-- Visit once a year
-- Send messages by radio
-- Hire nurses from the city to move to each village
+- Visit each village for a week once a year, and sleep in a family's home
+- Send health messages by radio in the local language every evening
+- Hire nurses from the city, and require them to move to the villages
 ! People who already live in the community are trusted and will stay. The project's task is to train, support and encourage them.
 MCQ[6.2]: What does the audience and actor chart record for each person or group?
 + Their interests, what they could offer, and how they might help or hinder the work
-- Their age and the size of their house
-- Their salary
-- Their score on a test
+- Their age, the size of their house, and the number of their children
+- Their salary, their schooling and the post that they hold at present
+- Their score on a test of what they know about health and the project
 ! The chart helps you understand each person's concern before you speak with them.
 MCQ[6.2]: Who should hear about the project before a public meeting is held?
 + The community's leaders, in private
@@ -222,9 +222,9 @@ MCQ[6.2]: Who should hear about the project before a public meeting is held?
 ! A leader who first hears of the project in front of his people has been shown disrespect.
 MCQ[6.2]: The manual warns about the people who come forward first. What is the warning?
 + They are not always the right people to work with
-- They should be put in charge at once
-- They should be sent away
-- They are always the poorest
+- They should be put in charge of the work at once
+- They should be thanked and then sent away
+- They are always the poorest in the community
 ! Take time to learn who truly speaks for the community.
 MCQ[6.2]: What is the one rule about households in this lesson?
 + No household is visited before its leaders have been asked

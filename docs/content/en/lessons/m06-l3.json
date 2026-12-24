@@ -56,15 +56,15 @@
 "ok": true
 },
 {
-"t": "Publish the figures in a newspaper",
+"t": "Publish the project's figures in a newspaper, so that the public can judge between the two",
 "ok": false
 },
 {
-"t": "Stop registering deaths, to avoid conflict",
+"t": "Stop registering newborn deaths, to avoid a conflict with the district that could end the project",
 "ok": false
 },
 {
-"t": "Lower the figures to match the district's records",
+"t": "Lower the project's figures to match the district's records, since the district is the authority",
 "ok": false
 }
 ]
@@ -300,15 +300,15 @@
 "ok": true
 },
 {
-"t": "Send the final report when the project ends",
+"t": "Carry out the work as planned, keep careful records, and send the Ministry a full final report with all the data when the project ends",
 "ok": false
 },
 {
-"t": "Hand over every decision",
+"t": "Hand every decision to the district health officer, from the choice of communities to the content of each home visit and each report",
 "ok": false
 },
 {
-"t": "Ask for a signature and nothing more",
+"t": "Ask the district health officer to sign the agreement before the work begins, and do not take up the time of Ministry staff after that",
 "ok": false
 }
 ]
@@ -453,15 +453,15 @@
 "ok": true
 },
 {
-"t": "After the census",
+"t": "After the census, when there are figures to show",
 "ok": false
 },
 {
-"t": "When the first report is ready",
+"t": "When the first yearly report is ready to send",
 "ok": false
 },
 {
-"t": "When the grant ends",
+"t": "When the grant ends and the work is handed over",
 "ok": false
 }
 ]
@@ -479,15 +479,15 @@
 "ok": true
 },
 {
-"t": "It will pay all the costs",
+"t": "It will pay all the costs of the project from its own budget",
 "ok": false
 },
 {
-"t": "It will do the census for you",
+"t": "It will carry out the census and the mapping in place of the project",
 "ok": false
 },
 {
-"t": "It is required by the funder only",
+"t": "It is required by the funder, and has no other use for the project",
 "ok": false
 }
 ]
@@ -505,15 +505,15 @@
 "ok": true
 },
 {
-"t": "Only a letter from your funder",
+"t": "Only a letter from your funder, to show that the money is certain",
 "ok": false
 },
 {
-"t": "A finished agreement to sign",
+"t": "A finished agreement for the officer to sign at the first meeting",
 "ok": false
 },
 {
-"t": "Nothing. Listen only",
+"t": "Nothing at all. At a first meeting the project should only listen",
 "ok": false
 }
 ]
@@ -531,15 +531,15 @@
 "ok": true
 },
 {
-"t": "The price of tablets",
+"t": "The price and the make of the tablets",
 "ok": false
 },
 {
-"t": "The names of all households",
+"t": "The names of all heads of household",
 "ok": false
 },
 {
-"t": "The date of the final party",
+"t": "The date of the closing ceremony",
 "ok": false
 }
 ]
@@ -557,15 +557,15 @@
 "ok": true
 },
 {
-"t": "It stopped counting deaths",
+"t": "It stopped counting deaths until the Ministry agreed",
 "ok": false
 },
 {
-"t": "It changed its figures",
+"t": "It changed its figures to match the Ministry's own",
 "ok": false
 },
 {
-"t": "It complained to the funder",
+"t": "It asked the funder to speak to the Ministry for it",
 "ok": false
 }
 ]
@@ -583,15 +583,15 @@
 "ok": true
 },
 {
-"t": "Nets should not be given out",
+"t": "Nets should not be given out until a census has been checked by the government",
 "ok": false
 },
 {
-"t": "A census is only for the project's own use",
+"t": "A census is for the project's own use, and is of no help to a government team",
 "ok": false
 },
 {
-"t": "Government teams should be kept away from project data",
+"t": "Government teams should be kept away from project data, which they may misuse",
 "ok": false
 }
 ]
@@ -641,15 +641,15 @@
 "ok": true
 },
 {
-"t": "Councils may not support health projects",
+"t": "Councils are not allowed to support health projects",
 "ok": false
 },
 {
-"t": "It is too generous",
+"t": "It is too generous, and the council will regret it",
 "ok": false
 },
 {
-"t": "Nothing is wrong with it",
+"t": "Nothing is wrong. A short agreement is the best kind",
 "ok": false
 }
 ]
@@ -670,15 +670,15 @@
 "ok": true
 },
 {
-"t": "The cost will double",
+"t": "The cost may double if the official is promoted",
 "ok": false
 },
 {
-"t": "The official will ask for the data",
+"t": "The official may ask to see the project's data",
 "ok": false
 },
 {
-"t": "There is no risk",
+"t": "There is no risk when an official gives his word",
 "ok": false
 }
 ]
@@ -699,15 +699,15 @@
 "ok": true
 },
 {
-"t": "Accept it, because it saves money",
+"t": "Accept it, because it saves the project money",
 "ok": false
 },
 {
-"t": "Accept it for the first year only",
+"t": "Accept it, but for the first year of the center only",
 "ok": false
 },
 {
-"t": "Charge only women from other villages",
+"t": "Accept it, but charge only women from other villages",
 "ok": false
 }
 ]
@@ -728,15 +728,15 @@
 "ok": true
 },
 {
-"t": "To make the budget look larger",
+"t": "To make the budget look larger to funders, who prefer to support large projects",
 "ok": false
 },
 {
-"t": "Because the funder forbids anything else",
+"t": "Because the funder requires every partner to be named, and forbids any other way",
 "ok": false
 },
 {
-"t": "It should not be shown",
+"t": "It should not be shown, because only money that changes hands belongs in a report",
 "ok": false
 }
 ]

@@ -27,9 +27,9 @@ N: Try this first.
 A project has registered every birth and death for a year. It finds that many more newborn babies are dying than the district's records show. The manager takes the figures to the district health officer. The officer does not believe them. What should the manager do?
 MCQ[6.4]: The district health officer does not believe the project's figures on newborn deaths. What should the manager do?
 + Invite district staff to come from door to door with the project and see how deaths are found and reviewed
-- Publish the figures in a newspaper
-- Stop registering deaths, to avoid conflict
-- Lower the figures to match the district's records
+- Publish the project's figures in a newspaper, so that the public can judge between the two
+- Stop registering newborn deaths, to avoid a conflict with the district that could end the project
+- Lower the project's figures to match the district's records, since the district is the authority
 ! This happened in Kenya. The project took Ministry of Health staff with it from house to house, and they saw for themselves. Figures that a partner has helped to collect are figures the partner believes.
 
 == teach | Why the Ministry of Health comes first
@@ -145,9 +145,9 @@ B: The color of the CHWs' shirts
 ! Area, referral, the scope of CHWs' work, data and review dates decide how the two sides work together. They are agreed first.
 MCQ[6.4]: What does it mean to "involve" the Ministry of Health?
 + Meet before the work begins, agree who does what, share information regularly, and invite its staff into training, field work and reviews
-- Send the final report when the project ends
-- Hand over every decision
-- Ask for a signature and nothing more
+- Carry out the work as planned, keep careful records, and send the Ministry a full final report with all the data when the project ends
+- Hand every decision to the district health officer, from the choice of communities to the content of each home visit and each report
+- Ask the district health officer to sign the agreement before the work begins, and do not take up the time of Ministry staff after that
 ! Involvement is continuous and practical. It is neither a report at the end nor a handing over of control.
 
 == practice | Practice: judge an offer
@@ -178,39 +178,39 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[6.4]: When should the Ministry of Health first be involved?
 + From the first day, before field work begins
-- After the census
-- When the first report is ready
-- When the grant ends
+- After the census, when there are figures to show
+- When the first yearly report is ready to send
+- When the grant ends and the work is handed over
 ! The Kenya team's advice is to involve the government at every step from day one.
 MCQ[6.4]: Which is a reason to involve the Ministry of Health from the start?
 + It is the most likely body to carry the work on when the project ends
-- It will pay all the costs
-- It will do the census for you
-- It is required by the funder only
+- It will pay all the costs of the project from its own budget
+- It will carry out the census and the mapping in place of the project
+- It is required by the funder, and has no other use for the project
 ! The health service receives referrals, sets the rules for CHWs, can use the data, and is the most likely long-term home for the work.
 MCQ[6.4]: What should you bring to the first meeting with the district health office?
 + Health figures for the area, a map of services and distances, and a clear proposal
-- Only a letter from your funder
-- A finished agreement to sign
-- Nothing. Listen only
+- Only a letter from your funder, to show that the money is certain
+- A finished agreement for the officer to sign at the first meeting
+- Nothing at all. At a first meeting the project should only listen
 ! The manual advises showing the health situation in simple figures, the service network and access, and the proposed approach. Then ask for the officer's views.
 MCQ[6.4]: Which point belongs in the first agreement with the Ministry of Health?
 + Where sick children and women in danger are referred
-- The price of tablets
-- The names of all households
-- The date of the final party
+- The price and the make of the tablets
+- The names of all heads of household
+- The date of the closing ceremony
 ! Referral must be agreed before the first home visit, or the first sick child found has nowhere to go.
 MCQ[6.4]: In Kenya, how did the project answer the Ministry's doubt about its mortality figures?
 + It took Ministry staff from door to door to see for themselves
-- It stopped counting deaths
-- It changed its figures
-- It complained to the funder
+- It stopped counting deaths until the Ministry agreed
+- It changed its figures to match the Ministry's own
+- It asked the funder to speak to the Ministry for it
 ! Figures that a partner has helped to collect are figures the partner believes.
 MCQ[6.4]: What does the account of mosquito nets in Liberia show?
 + Census data shared with a government team can be used at once, and wins support
-- Nets should not be given out
-- A census is only for the project's own use
-- Government teams should be kept away from project data
+- Nets should not be given out until a census has been checked by the government
+- A census is for the project's own use, and is of no help to a government team
+- Government teams should be kept away from project data, which they may misuse
 ! With the Ministry team's consent, nets went first to households where children slept without one. The Ministry's program later adopted the method.
 MCQ[6.5|M]: Which contribution is it fair to ask of a village?
 + Volunteers, and labor for a few days on a shared task
@@ -220,27 +220,27 @@ MCQ[6.5|M]: Which contribution is it fair to ask of a village?
 ! Each partner gives what it is able to give. A community gives people and occasional labor. No arrangement may put a charge between a poor family and care.
 MCQ[6.5|M]: "The council will support the project." What is wrong with this as an agreement?
 + It is not specific: it does not say what, how much, or for how long
-- Councils may not support health projects
-- It is too generous
-- Nothing is wrong with it
+- Councils are not allowed to support health projects
+- It is too generous, and the council will regret it
+- Nothing is wrong. A short agreement is the best kind
 ! A contribution should be written down with what is given, how often, and for how long.
 MCQ[6.5|M]: A yearly cost is covered by a promise from one official. What is the risk?
 + The promise may end when the official moves
-- The cost will double
-- The official will ask for the data
-- There is no risk
+- The cost may double if the official is promoted
+- The official may ask to see the project's data
+- There is no risk when an official gives his word
 ! Costs that return every year should rest with a body that has a yearly budget, and be written into it.
 MCQ[6.5|M]: An arrangement saves the project money by charging each woman who gives birth at the center. What should the manager do?
 + Refuse it, because it keeps the poorest women away
-- Accept it, because it saves money
-- Accept it for the first year only
-- Charge only women from other villages
+- Accept it, because it saves the project money
+- Accept it, but for the first year of the center only
+- Accept it, but charge only women from other villages
 ! An arrangement that puts a barrier between the poorest families and care should be refused, however much it saves.
 MCQ[6.5|M]: Why show each partner's contribution in reports, even when no money changes hands?
 + So that it is recognized, and so that everyone knows what would be lost if it stopped
-- To make the budget look larger
-- Because the funder forbids anything else
-- It should not be shown
+- To make the budget look larger to funders, who prefer to support large projects
+- Because the funder requires every partner to be named, and forbids any other way
+- It should not be shown, because only money that changes hands belongs in a report
 ! Recognition keeps partners giving. It also shows what the project depends on.
 
 == jobaid | Job aid

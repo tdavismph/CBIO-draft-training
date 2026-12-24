@@ -26,9 +26,9 @@ N: Try this first, using what you learned in the last lesson.
 The leaders of a village have agreed that you may speak at their next assembly. About eighty people will be there. You will have a few minutes. What do you think is the most important thing to do in those minutes?
 MCQ[6.3]: You have a few minutes at a village assembly. What matters most?
 + Say plainly what you propose, what you will ask of the community, and what you can and cannot offer, then listen to questions
-- Describe every form and register in detail
-- List the achievements of your organization in other countries
-- Promise benefits that will make people agree
+- Describe each form and register in detail, so that the community knows exactly what data will be collected and who will see it
+- List what your organization has achieved in other countries, so that the community knows it can trust you with its families
+- Promise the benefits that people most want to hear, so that they agree today, and settle the details with the leaders afterward
 ! People decide whether to work with you from what you propose, what it asks of them, and whether you are honest about its limits. Detail can come later. Promises you cannot keep will be remembered.
 
 == teach | Prepare the meeting with the leaders
@@ -161,27 +161,27 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[6.3]: Who should call the first public meeting?
 + The community's leaders, with the project as their guest
-- The project manager
-- The funder
-- The enumerators
+- The project manager, with the leaders as guests
+- The funder, with the project and the leaders as guests
+- The enumerators, on the first day of the census
 ! The meeting is prepared with the leaders, and the invitation goes out in their name. Where the community holds assemblies, ask to speak at one.
 MCQ[6.3]: Why visit the meeting place before the day?
 + To check seats, space for pictures, and electricity if it is needed
-- To choose the best seat for yourself
-- To count the houses nearby
-- It is not necessary
+- To choose where you and the leaders will sit and stand
+- To count the houses nearby, and to begin drawing the map
+- It is not necessary, since the leaders arrange the place
 ! The manual lists these checks and says one person should be responsible for the arrangements.
 MCQ[6.3]: Only men attend the assembly. What should you do?
 + Ask the leaders how women can be reached, and meet them where they already gather
-- Treat the community as having agreed
-- Cancel the project
-- Ask the men to answer for the women
+- Treat the community as having agreed, since the men speak for their families
+- Cancel the work there, and choose a community where women attend
+- Ask the men to tell the women, and to answer on their behalf
 ! The project concerns mothers and young children. Women must be heard before the community can be said to agree.
 MCQ[6.3]: A mother asks whether the project will bring medicines. It will not. What do you say?
 + That it will not, what the project does do, and what you will raise with the health service
-- That medicines will come soon
-- That the question is not relevant
-- Nothing
+- That medicines will come soon, once the census has been completed
+- That the question is for the health service, and not for this meeting
+- Nothing about medicines, and go on to describe the home visits
 ! Promise only what you can give. An unwelcome true answer protects the relationship.
 MCQ[6.3]: When should the question of pay for volunteers be settled?
 + Before any announcement is made
@@ -191,21 +191,21 @@ MCQ[6.3]: When should the question of pay for volunteers be settled?
 ! False hopes about pay cause lasting friction and volunteers leave. Decide first, then say it clearly.
 MCQ[6.3]: Someone asks a question you cannot answer. What is the best reply?
 + "I do not know yet. I will find out and come back with the answer."
-- A confident guess
-- "That is not important."
-- Silence
+- A confident guess, so that people do not lose trust in you
+- "That is not important for the work we propose to do here."
+- "Your leaders know the answer. Please ask them afterwards."
 ! An honest "I do not know yet", followed by a real answer later, builds trust.
 MCQ[6.3]: Which of these is a good reason to choose a community as one of the first sites?
 + It has clear leadership and a history of working together
-- It is the hardest to reach
-- Its leaders are in conflict
-- It has the fewest young children
+- It is the hardest to reach and has had no project before
+- Its leaders are in conflict, and a project may unite them
+- It has the fewest young children, so the work is lighter
 ! First sites should give the approach its best chance: many families at risk, clear leadership, volunteers available and easy access for frequent visits.
 MCQ[6.8]: What is the last step before entering a household?
 + Asking permission, and accepting a no
-- Opening the register
-- Counting the children
-- Taking a photograph
+- Opening the register at the right page
+- Counting the children in the yard
+- Taking a photograph of the house
 ! Greet, give your name, say who you work with and why you have come, then ask. A family may decline.
 MCQ[6.8]: A family refuses the visit. What should the worker do?
 + Thank them, leave, and tell the supervisor
@@ -215,9 +215,9 @@ MCQ[6.8]: A family refuses the visit. What should the worker do?
 ! Do not argue or press. A family that refuses today may agree later. A family that was pressed will warn others.
 MCQ[6.9]: How should a five-minute talk to an assembly end?
 + With the question "Do you want to work with us?", and time to listen
-- With a list of forms
-- With a promise of gifts
-- With the history of the organization
+- With a list of the forms and registers the project will use
+- With a promise of gifts for the families who take part
+- With the history of the organization and of its funders
 ! The answer has to come from the community. End with the question and stop speaking.
 MCQ[6.9]: Which belongs in a five-minute talk to an assembly?
 + What the project cannot offer

@@ -56,15 +56,15 @@
 "ok": true
 },
 {
-"t": "Describe every form and register in detail",
+"t": "Describe each form and register in detail, so that the community knows exactly what data will be collected and who will see it",
 "ok": false
 },
 {
-"t": "List the achievements of your organization in other countries",
+"t": "List what your organization has achieved in other countries, so that the community knows it can trust you with its families",
 "ok": false
 },
 {
-"t": "Promise benefits that will make people agree",
+"t": "Promise the benefits that people most want to hear, so that they agree today, and settle the details with the leaders afterward",
 "ok": false
 }
 ]
@@ -386,15 +386,15 @@
 "ok": true
 },
 {
-"t": "The project manager",
+"t": "The project manager, with the leaders as guests",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The funder, with the project and the leaders as guests",
 "ok": false
 },
 {
-"t": "The enumerators",
+"t": "The enumerators, on the first day of the census",
 "ok": false
 }
 ]
@@ -412,15 +412,15 @@
 "ok": true
 },
 {
-"t": "To choose the best seat for yourself",
+"t": "To choose where you and the leaders will sit and stand",
 "ok": false
 },
 {
-"t": "To count the houses nearby",
+"t": "To count the houses nearby, and to begin drawing the map",
 "ok": false
 },
 {
-"t": "It is not necessary",
+"t": "It is not necessary, since the leaders arrange the place",
 "ok": false
 }
 ]
@@ -438,15 +438,15 @@
 "ok": true
 },
 {
-"t": "Treat the community as having agreed",
+"t": "Treat the community as having agreed, since the men speak for their families",
 "ok": false
 },
 {
-"t": "Cancel the project",
+"t": "Cancel the work there, and choose a community where women attend",
 "ok": false
 },
 {
-"t": "Ask the men to answer for the women",
+"t": "Ask the men to tell the women, and to answer on their behalf",
 "ok": false
 }
 ]
@@ -464,15 +464,15 @@
 "ok": true
 },
 {
-"t": "That medicines will come soon",
+"t": "That medicines will come soon, once the census has been completed",
 "ok": false
 },
 {
-"t": "That the question is not relevant",
+"t": "That the question is for the health service, and not for this meeting",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing about medicines, and go on to describe the home visits",
 "ok": false
 }
 ]
@@ -516,15 +516,15 @@
 "ok": true
 },
 {
-"t": "A confident guess",
+"t": "A confident guess, so that people do not lose trust in you",
 "ok": false
 },
 {
-"t": "\"That is not important.\"",
+"t": "\"That is not important for the work we propose to do here.\"",
 "ok": false
 },
 {
-"t": "Silence",
+"t": "\"Your leaders know the answer. Please ask them afterwards.\"",
 "ok": false
 }
 ]
@@ -542,15 +542,15 @@
 "ok": true
 },
 {
-"t": "It is the hardest to reach",
+"t": "It is the hardest to reach and has had no project before",
 "ok": false
 },
 {
-"t": "Its leaders are in conflict",
+"t": "Its leaders are in conflict, and a project may unite them",
 "ok": false
 },
 {
-"t": "It has the fewest young children",
+"t": "It has the fewest young children, so the work is lighter",
 "ok": false
 }
 ]
@@ -568,15 +568,15 @@
 "ok": true
 },
 {
-"t": "Opening the register",
+"t": "Opening the register at the right page",
 "ok": false
 },
 {
-"t": "Counting the children",
+"t": "Counting the children in the yard",
 "ok": false
 },
 {
-"t": "Taking a photograph",
+"t": "Taking a photograph of the house",
 "ok": false
 }
 ]
@@ -620,15 +620,15 @@
 "ok": true
 },
 {
-"t": "With a list of forms",
+"t": "With a list of the forms and registers the project will use",
 "ok": false
 },
 {
-"t": "With a promise of gifts",
+"t": "With a promise of gifts for the families who take part",
 "ok": false
 },
 {
-"t": "With the history of the organization",
+"t": "With the history of the organization and of its funders",
 "ok": false
 }
 ]

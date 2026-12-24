@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "The census goes faster, because meetings waste time",
+"t": "The census goes faster and is more complete, because the time that meetings take is spent at the houses",
 "ok": false
 },
 {
-"t": "Families answer fully, because the questions are about health",
+"t": "Families answer fully and truthfully, because the questions are about the health of their own children",
 "ok": false
 },
 {
-"t": "The leaders are grateful not to be disturbed",
+"t": "The leaders are grateful not to be called to meetings, and give the project their support afterward",
 "ok": false
 }
 ]
@@ -442,15 +442,15 @@
 "ok": true
 },
 {
-"t": "The census",
+"t": "Carrying out the census of every household in the area",
 "ok": false
 },
 {
-"t": "Home visits",
+"t": "Beginning regular home visits to mothers and children",
 "ok": false
 },
 {
-"t": "The baseline survey",
+"t": "Measuring the baseline with a survey of households",
 "ok": false
 }
 ]
@@ -494,15 +494,15 @@
 "ok": true
 },
 {
-"t": "Enumerators cannot count without a meeting",
+"t": "Enumerators cannot count households until a meeting has been held",
 "ok": false
 },
 {
-"t": "Tablets do not work in villages",
+"t": "Tablets and registers cannot be used where leaders have not agreed",
 "ok": false
 },
 {
-"t": "Leaders change the numbers afterwards",
+"t": "Leaders who were not consulted change the numbers afterwards",
 "ok": false
 }
 ]
@@ -546,15 +546,15 @@
 "ok": true
 },
 {
-"t": "It replaces them with project meetings",
+"t": "It replaces them with meetings that the project calls and leads",
 "ok": false
 },
 {
-"t": "It avoids them",
+"t": "It avoids them, and meets each family at home instead",
 "ok": false
 },
 {
-"t": "It pays people to attend them",
+"t": "It calls extra assemblies, and pays people who attend",
 "ok": false
 }
 ]
@@ -572,15 +572,15 @@
 "ok": true
 },
 {
-"t": "Explain that the project only does prevention",
+"t": "Explain to the family that the project does prevention only, and cannot help",
 "ok": false
 },
 {
-"t": "Record the event for the next report and take no action",
+"t": "Record the event for the next report, and take no other action that night",
 "ok": false
 },
 {
-"t": "Wait for the supervisor's monthly visit",
+"t": "Tell the family to wait, and raise it at the supervisor's monthly visit",
 "ok": false
 }
 ]
@@ -598,15 +598,15 @@
 "ok": true
 },
 {
-"t": "Visit once a year",
+"t": "Visit each village for a week once a year, and sleep in a family's home",
 "ok": false
 },
 {
-"t": "Send messages by radio",
+"t": "Send health messages by radio in the local language every evening",
 "ok": false
 },
 {
-"t": "Hire nurses from the city to move to each village",
+"t": "Hire nurses from the city, and require them to move to the villages",
 "ok": false
 }
 ]
@@ -624,15 +624,15 @@
 "ok": true
 },
 {
-"t": "Their age and the size of their house",
+"t": "Their age, the size of their house, and the number of their children",
 "ok": false
 },
 {
-"t": "Their salary",
+"t": "Their salary, their schooling and the post that they hold at present",
 "ok": false
 },
 {
-"t": "Their score on a test",
+"t": "Their score on a test of what they know about health and the project",
 "ok": false
 }
 ]
@@ -676,15 +676,15 @@
 "ok": true
 },
 {
-"t": "They should be put in charge at once",
+"t": "They should be put in charge of the work at once",
 "ok": false
 },
 {
-"t": "They should be sent away",
+"t": "They should be thanked and then sent away",
 "ok": false
 },
 {
-"t": "They are always the poorest",
+"t": "They are always the poorest in the community",
 "ok": false
 }
 ]

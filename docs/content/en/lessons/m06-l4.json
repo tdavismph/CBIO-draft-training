@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "Begin work at once, without anything in writing",
+"t": "Respect his view, and begin work at once on his word, without anything in writing between the two sides",
 "ok": false
 },
 {
-"t": "Refuse to work in that community",
+"t": "Tell him that the project cannot work without a signed agreement, and move to another community",
 "ok": false
 },
 {
-"t": "Write the agreement alone and ask him to sign it the same day",
+"t": "Write the agreement yourself that evening, and ask him to sign it the next day before work begins",
 "ok": false
 }
 ]
@@ -277,15 +277,15 @@
 "ok": true
 },
 {
-"t": "In the manager's office, with one witness",
+"t": "In the manager's office, with one witness from each side",
 "ok": false
 },
 {
-"t": "By post",
+"t": "By post, with each side signing its own copy at home",
 "ok": false
 },
 {
-"t": "By the project staff on behalf of the leaders",
+"t": "By the project staff, signing on behalf of the leaders",
 "ok": false
 }
 ]
@@ -317,15 +317,15 @@
 "ok": true
 },
 {
-"t": "Accept, to save time",
+"t": "Accept his offer, to save time, and ask the leaders to confirm the five members he has picked at their next meeting",
 "ok": false
 },
 {
-"t": "Appoint the members yourself",
+"t": "Thank him, and appoint the five members yourself from among the people you met at the assembly and at the first visits",
 "ok": false
 },
 {
-"t": "Work without a committee",
+"t": "Thank him, and work in this village without a committee until the community asks for one of its own accord",
 "ok": false
 }
 ]
@@ -343,15 +343,15 @@
 "ok": true
 },
 {
-"t": "The meetings are too short",
+"t": "The meetings are too short for members to read the reports",
 "ok": false
 },
 {
-"t": "The members want to be paid",
+"t": "The members want to be paid for each meeting they attend",
 "ok": false
 },
 {
-"t": "The reports contain too few figures",
+"t": "The reports contain too few figures to hold their interest",
 "ok": false
 }
 ]
@@ -409,15 +409,15 @@
 "ok": true
 },
 {
-"t": "With the first home visit",
+"t": "With the first home visit by a trained health worker in each community",
 "ok": false
 },
 {
-"t": "With a party",
+"t": "With a celebration for the whole community, paid for by the program",
 "ok": false
 },
 {
-"t": "With the arrival of the tablets",
+"t": "With the arrival of the tablets and registers for the census teams",
 "ok": false
 }
 ]
@@ -435,15 +435,15 @@
 "ok": true
 },
 {
-"t": "Only the program",
+"t": "Only the program, which can show it to the funder",
 "ok": false
 },
 {
-"t": "Only the funder",
+"t": "Only the funder, which requires one for every project",
 "ok": false
 },
 {
-"t": "Nobody. It is a formality",
+"t": "Nobody. It is a formality that custom asks for",
 "ok": false
 }
 ]
@@ -461,15 +461,15 @@
 "ok": true
 },
 {
-"t": "The results of the census",
+"t": "The results of the census in each village",
 "ok": false
 },
 {
-"t": "The names of pregnant women",
+"t": "The names of the women who are pregnant",
 "ok": false
 },
 {
-"t": "The project's budget in full",
+"t": "The project's budget, line by line, in full",
 "ok": false
 }
 ]
@@ -487,15 +487,15 @@
 "ok": true
 },
 {
-"t": "For ever",
+"t": "For ever, with no end date",
 "ok": false
 },
 {
-"t": "One week",
+"t": "One week, renewed each week",
 "ok": false
 },
 {
-"t": "Until the manager leaves",
+"t": "Until the manager leaves her post",
 "ok": false
 }
 ]
@@ -617,15 +617,15 @@
 "ok": true
 },
 {
-"t": "Treating sick children",
+"t": "Treating sick children who are brought to a member's house",
 "ok": false
 },
 {
-"t": "Paying the CHWs",
+"t": "Paying the CHWs and volunteers from funds the committee holds",
 "ok": false
 },
 {
-"t": "Entering the census in the register",
+"t": "Entering the census forms in the register after each day's work",
 "ok": false
 }
 ]
@@ -669,11 +669,11 @@
 "ok": true
 },
 {
-"t": "The supervisor alone",
+"t": "The supervisor, from her own knowledge",
 "ok": false
 },
 {
-"t": "The first people to offer",
+"t": "The first people who offer themselves",
 "ok": false
 },
 {
