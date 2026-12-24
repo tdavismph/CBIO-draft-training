@@ -733,5 +733,749 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "About how much time should a volunteer's work take?",
+"why": "At eight hours or more, Dr. Perry says, it is right to pay.",
+"opts": [
+{
+"t": "About three to four hours a week",
+"ok": true
+},
+{
+"t": "Twenty hours a week",
+"ok": false
+},
+{
+"t": "One hour a year",
+"ok": false
+},
+{
+"t": "Every morning",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which of these is the volunteer's task?",
+"why": "She teaches, visits and reports. She does not treat.",
+"opts": [
+{
+"t": "Reporting pregnancies, births and deaths among her neighbors",
+"ok": true
+},
+{
+"t": "Treating children with pneumonia",
+"ok": false
+},
+{
+"t": "Writing the lessons",
+"ok": false
+},
+{
+"t": "Paying the CHW",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Who leads the Care Group meeting?",
+"why": "She teaches the lesson, has volunteers practise, and records what they report.",
+"opts": [
+{
+"t": "The CHW, called the promoter in the manual",
+"ok": true
+},
+{
+"t": "A volunteer chosen by lot",
+"ok": false
+},
+{
+"t": "The coordinator",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Who teaches each new lesson to the CHWs?",
+"why": "The lesson passes down the cascade: supervisor, CHW, volunteer, household.",
+"opts": [
+{
+"t": "The supervisor",
+"ok": true
+},
+{
+"t": "The volunteers",
+"ok": false
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "No one",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which three feelings keep volunteers at work, according to the manual?",
+"why": "A program can provide each of these, or neglect it.",
+"opts": [
+{
+"t": "Connected, valued and effective",
+"ok": true
+},
+{
+"t": "Tired, busy and paid",
+"ok": false
+},
+{
+"t": "Feared, watched and ranked",
+"ok": false
+},
+{
+"t": "Rich, famous and promoted",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Why does a Care Group program not pay its volunteers?",
+"why": "Where it was tried in one project, it brought jealousy and was stopped.",
+"opts": [
+{
+"t": "The work is small, payment cannot be kept up, and paying some divides neighbors",
+"ok": true
+},
+{
+"t": "Volunteers do not deserve it",
+"ok": false
+},
+{
+"t": "It is against the law everywhere",
+"ok": false
+},
+{
+"t": "CHWs object",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which form of recognition passes the manual's test?",
+"why": "Free or very cheap, for the group, and able to go on for years.",
+"opts": [
+{
+"t": "A certificate given each year at a community celebration",
+"ok": true
+},
+{
+"t": "A motorbike for the best volunteer",
+"ok": false
+},
+{
+"t": "A monthly cash prize",
+"ok": false
+},
+{
+"t": "A trip abroad",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "How does a program help volunteers feel effective?",
+"why": "People keep doing what they can see is working.",
+"opts": [
+{
+"t": "It shows them their results: scores, coverage and stories of children helped",
+"ok": true
+},
+{
+"t": "It hides the data from them",
+"ok": false
+},
+{
+"t": "It tells them to work harder",
+"ok": false
+},
+{
+"t": "It compares them with paid staff",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Why should volunteers practise the behaviors themselves?",
+"why": "In Guatemala, exclusive breastfeeding took hold after a promoter had done it herself.",
+"opts": [
+{
+"t": "A volunteer who has done it is convinced, and is believed by her neighbors",
+"ok": true
+},
+{
+"t": "To fill the register",
+"ok": false
+},
+{
+"t": "Because supervisors inspect their homes",
+"ok": false
+},
+{
+"t": "It is not important",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "A volunteer's hours have grown to nine a week. What should the program do?",
+"why": "The program has broken its side of the agreement. Make the work small again.",
+"opts": [
+{
+"t": "Reduce her tasks to what was agreed",
+"ok": true
+},
+{
+"t": "Thank her for the extra effort",
+"ok": false
+},
+{
+"t": "Add a supervisor to check her hours",
+"ok": false
+},
+{
+"t": "Replace her",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "What standing do volunteers report gaining?",
+"why": "In one study, every volunteer asked said she had gained the respect of other women.",
+"opts": [
+{
+"t": "The respect of other women, and often of husbands and leaders",
+"ok": true
+},
+{
+"t": "A salary",
+"ok": false
+},
+{
+"t": "A government post",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which is the better kind of recognition?",
+"why": "Prizes for a few make the others ask why not them.",
+"opts": [
+{
+"t": "Of the whole Care Group",
+"ok": true
+},
+{
+"t": "Of one \"best\" volunteer, with a prize",
+"ok": false
+},
+{
+"t": "Of the CHW only",
+"ok": false
+},
+{
+"t": "None at all",
+"ok": false
+}
+],
+"lesson": "m15-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "How long should a Care Group meeting last?",
+"why": "The eight parts are timed to fit.",
+"opts": [
+{
+"t": "Two hours or less",
+"ok": true
+},
+{
+"t": "Four hours",
+"ok": false
+},
+{
+"t": "A full day",
+"ok": false
+},
+{
+"t": "As long as the CHW needs",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is reported in part three of the meeting?",
+"why": "This is where the registers are filled.",
+"opts": [
+{
+"t": "Attendance, new pregnancies, births and deaths, and how the last lesson went",
+"ok": true
+},
+{
+"t": "The CHW's salary",
+"ok": false
+},
+{
+"t": "The price of soap",
+"ok": false
+},
+{
+"t": "The weather",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What happens in the part called \"practice and coach\"?",
+"why": "No volunteer should leave without having taught the lesson once.",
+"opts": [
+{
+"t": "Each volunteer practises teaching the lesson, and the CHW coaches",
+"ok": true
+},
+{
+"t": "The CHW repeats the story",
+"ok": false
+},
+{
+"t": "Volunteers take a written test",
+"ok": false
+},
+{
+"t": "The supervisor gives a speech",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "Why does the meeting begin with a game or a song?",
+"why": "The lesson depends on the women speaking.",
+"opts": [
+{
+"t": "It helps the women relax, so that they speak freely",
+"ok": true
+},
+{
+"t": "To fill time",
+"ok": false
+},
+{
+"t": "To test their memory",
+"ok": false
+},
+{
+"t": "Because the manual likes music",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In the story and pictures, what does the CHW ask first?",
+"why": "Learn what families do now, before telling them anything.",
+"opts": [
+{
+"t": "What the women see, and what mothers here do now",
+"ok": true
+},
+{
+"t": "Whether they have memorised the messages",
+"ok": false
+},
+{
+"t": "Who has not done the last behavior, by name",
+"ok": false
+},
+{
+"t": "Nothing. She explains each picture",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "Which part is most often skipped, and most separates a Care Group lesson from a health talk?",
+"why": "Knowing is not doing. The group looks for answers to what makes the behavior hard.",
+"opts": [
+{
+"t": "The discussion of barriers and solutions",
+"ok": true
+},
+{
+"t": "The attendance",
+"ok": false
+},
+{
+"t": "The story",
+"ok": false
+},
+{
+"t": "The objectives",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "How does the meeting end?",
+"why": "A commitment made in front of friends is more often kept.",
+"opts": [
+{
+"t": "Each woman says what she will try before the next meeting",
+"ok": true
+},
+{
+"t": "With a test",
+"ok": false
+},
+{
+"t": "With \"any questions?\"",
+"ok": false
+},
+{
+"t": "With the CHW's summary only",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "How does the volunteer's meeting with her neighbors differ from the Care Group meeting?",
+"why": "The lesson is the same. The volunteer's meeting may be shorter.",
+"opts": [
+{
+"t": "It has the same parts, and in place of practising to teach, neighbors tell each other the main messages",
+"ok": true
+},
+{
+"t": "It is a different lesson",
+"ok": false
+},
+{
+"t": "It has no activity",
+"ok": false
+},
+{
+"t": "It lasts four hours",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "How often is a new lesson taught, in the cycle the manual recommends?",
+"why": "Monthly is possible. Every two weeks is recommended.",
+"opts": [
+{
+"t": "Every two weeks",
+"ok": true
+},
+{
+"t": "Every day",
+"ok": false
+},
+{
+"t": "Once a year",
+"ok": false
+},
+{
+"t": "Every six months",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "Where do the lessons of a Care Group program come from?",
+"why": "A short list of behaviors most likely to prevent deaths here, each built on real barriers.",
+"opts": [
+{
+"t": "From the program's priorities, and from what is known to stop families doing each behavior",
+"ok": true
+},
+{
+"t": "From a general health textbook",
+"ok": false
+},
+{
+"t": "From whatever the CHW prefers",
+"ok": false
+},
+{
+"t": "From the funder's newsletter",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "Which objective is written as the manual asks?",
+"why": "The objective is a behavior that can be seen.",
+"opts": [
+{
+"t": "\"By the next meeting, each mother will have a place to wash hands beside where she cooks.\"",
+"ok": true
+},
+{
+"t": "\"Mothers will understand hygiene.\"",
+"ok": false
+},
+{
+"t": "\"We will talk about germs.\"",
+"ok": false
+},
+{
+"t": "\"Hygiene is important.\"",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In the activity, who mixes the oral rehydration solution?",
+"why": "People learn a behavior by doing it.",
+"opts": [
+{
+"t": "The women themselves, with things from their own homes where possible",
+"ok": true
+},
+{
+"t": "The CHW only, while the others watch",
+"ok": false
+},
+{
+"t": "The supervisor",
+"ok": false
+},
+{
+"t": "No one. It is described",
+"ok": false
+}
+],
+"lesson": "m15-l4",
+"paths": [
+"M",
+"N"
+]
 }
 ]

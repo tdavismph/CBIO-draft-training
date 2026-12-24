@@ -1277,7 +1277,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 12,
+"words": 1210,
+"audio": [],
+"bankModule": 15
 },
 {
 "id": "m15-l4",
@@ -1287,7 +1291,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 12,
+"words": 1214,
+"audio": [],
+"bankModule": 15
 },
 {
 "id": "m15-l5",
@@ -2121,5 +2129,5 @@
 ]
 }
 ],
-"version": "4fe70c37e2"
+"version": "9a5c6c8ae3"
 }

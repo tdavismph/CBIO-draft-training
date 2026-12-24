@@ -1,0 +1,222 @@
+comps: 15.7
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 8 with Handouts 2, 4 and 5 (modules and lessons; the eight parts of a lesson and the time for each; the flip chart; what differs between a Care Group meeting and a neighbor group meeting) and Lesson 10 (the schedule of meetings at each level). Lesson 4 (formative research) as listed in its contents.
+source: CBIO Lecture Transcripts, Lecture 10, 16:25 to 20:35 (Ann Carubo, Kenya: practical lessons; volunteers see that each has done what was taught) and 35:37 (Henry Perry: volunteers meet every two weeks and learn from one another's successes and failures).
+source: Lessons m11-l4 (bridges and activities) and m14-l1 (the steps of a home visit) of this course.
+unverified: The manual was read through a reading tool, in parts and in paraphrase. To check against Lesson 8, Handout 2: the eight parts and their minutes (5, 5, 5, 30, 15 to 30, 15, 20, 10), the total of two hours or less, and the example of 5 modules and 22 lessons.
+unverified: The six short titles used for the parts in the CHW lessons of this course ("greet and sing", and so on) are this course's own. This lesson uses the manual's eight parts.
+unverified: The sample lesson on handwashing and the checklist of what makes a good lesson were written for this lesson. The Curamericas Guatemala manual of Care Group lessons (2014, Spanish), cited in the library's Guatemala report, was not read.
+unverified: The cases in the practice and the knowledge check are invented.
+
+== intro | Welcome back
+V: icon | guide
+* Modules and lessons
+* The eight parts of a meeting
+* The same lesson, taught twice
+* What makes a lesson change behavior
+N: Welcome back. This lesson goes inside the Care Group meeting.
+A Care Group meeting is not a talk. It has eight parts, in a set order, and each part is there for a reason. The same eight parts are used twice: once when the CHW teaches her volunteers, and again when each volunteer teaches her neighbors.
+You will learn the parts and their order, how lessons are grouped into modules, and what separates a lesson that changes behavior from one that only informs.
+Role-play kit 5, on the Materials page, lets a team rehearse a full lesson.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A CHW has two hours with her volunteers. She explains the new lesson carefully for an hour and forty minutes, and answers questions for twenty. What is missing?
+MCQ[15.7]: A CHW explains the lesson for 100 minutes and answers questions for 20. What is missing?
++ The volunteers never practised teaching it, and no one discussed what makes the behavior hard
+- Nothing. It was thorough
+- A written test
+- A longer explanation
+! In two weeks each volunteer must teach this lesson herself. She needs to have done it once, with coaching.
+
+== teach | Modules and lessons
+V: steps | A module: one theme, such as newborn care ; Each module has several lessons ; One lesson at each meeting, every two weeks ; Staff are trained before each module ; The whole set takes one to two years
+| Example | |
+| Modules | 4 to 6 |
+| Lessons in a module | About 4 to 7 |
+| One lesson every two weeks | About two lessons a month |
+| 22 lessons | About 44 weeks, and more with holidays and harvest |
+* Choose the lessons from your priorities
+* Build each lesson on what stops families
+N: The content of a Care Group program is arranged in modules. A module is a set of lessons on one theme: pregnancy and birth, the newborn, feeding, diarrhea and hygiene, illness and danger signs.
+The manual describes programs with four to six modules, each with several lessons. One lesson is taught at each meeting. With a meeting every two weeks, a program of twenty-two lessons takes about forty-four weeks, and in practice longer. Allow for holidays, planting and harvest.
+Before each new module, staff are trained in it. The manual suggests several days, about every three months, for groups of no more than twenty-five.
+Which lessons? They come from your priorities, set in Module 9, and from the behaviors that go with them. A Care Group curriculum is not a general course in health. It is the short list of behaviors most likely to prevent deaths where you work.
+And each lesson should be built on what actually stops families, which you learned to study in Module 11. If mothers do not wash hands because they forget, the lesson is about a handwashing place by the cooking stones. It is not a lecture on germs.
+The lesson is carried by a flip chart: large pictures, with a story. A lesson plan for the CHW goes with it.
+
+== teach | The eight parts: opening
+V: steps | 1. Lesson objectives (5 minutes) ; 2. Game or song (5 minutes) ; 3. Attendance, vital events and troubleshooting (5 minutes)
+* The objective is a behavior
+* A game or song makes it safe to speak
+* Births, deaths and pregnancies are reported here
+N: The manual sets out eight parts, and gives each a time. Together they take two hours or less. The first three open the meeting.
+One. The objectives, five minutes. The CHW says what the lesson is for. The objective is a behavior: by the next meeting, each mother will have set up a place to wash hands beside where she cooks. There may also be something to know and something to believe.
+Two. A game or a song, five minutes. This is not decoration. Women who have laughed together speak more freely afterward, and the lesson depends on their speaking.
+Three. Attendance, vital events and troubleshooting, five minutes. The CHW marks who is present. Each volunteer reports any new pregnancy, birth or death among her neighbors. Then the CHW asks about the last lesson. Did you teach it? What went wrong? Did your neighbors try the behavior?
+That last question matters more than it seems. It tells the volunteers that the last lesson was not finished when the meeting ended. Dr. Perry has watched this many times. The volunteers meet every two weeks, hear what happened to each other, and learn from one another's successes and failures.
+
+== teach | The eight parts: the lesson
+V: steps | 4. The story and pictures (30 minutes) ; 5. Activity: do the behavior (15 to 30 minutes) ; 6. Discuss barriers and solutions (15 minutes)
+* Ask what families do now, before telling them what to do
+* Practise the behavior with real things
+* "What would make this hard in your home?"
+N: The next three parts are the heart of the lesson.
+Four. The story and the pictures, thirty minutes. The CHW tells the flip chart story. It usually has two characters: one who does the behavior and one who does not. She asks questions as she goes. What do you see in this picture? What do mothers here do? The aim is to learn what the women do now, before telling them anything.
+Five. The activity, fifteen to thirty minutes. The women do the behavior, with real things, brought from their own homes where possible. They build a tippy tap. They mix oral rehydration solution. They hold a doll in the position for breastfeeding. In Kenya, a colleague describes lessons as practical in just this way. Some behaviors cannot be shown, such as going to the health center. Then the women act out the scene.
+Six. Barriers and solutions, fifteen minutes. The CHW asks each woman to imagine doing this at home. What would make it hard? A husband who objects. No soap. No time in the morning. The group then looks for answers together. Often another woman has already solved the same problem.
+This sixth part is the one most often skipped by a CHW who is short of time. It is also the one that most separates a Care Group lesson from a health talk.
+
+== teach | The eight parts: practice and commitment
+V: steps | 7. Practice and coach (20 minutes) ; 8. Request a commitment (10 minutes)
+| | In the Care Group meeting | In the volunteer's meeting with neighbors |
+| Part 3 | Volunteers report vital events and troubles in teaching | Neighbors say how the last behavior went |
+| Part 7 | Each volunteer practises teaching. The CHW coaches | Neighbors tell each other the main messages |
+| Part 8 | Volunteers commit to try the behavior and to teach it | Neighbors commit to try the behavior, or a first step |
+N: The last two parts turn the lesson into action.
+Seven. Practice and coaching, twenty minutes. In the Care Group meeting, every volunteer practises teaching the lesson. They work in pairs with the flip chart, one as volunteer and one as neighbor, and then change places. The CHW walks among them and coaches. No volunteer should leave without having taught the lesson once.
+Eight. The commitment, ten minutes. The CHW asks each woman what she will do before the next meeting. It can be the whole behavior, or a first step. "I will ask my husband to buy soap on market day." Each says it aloud, in whatever way fits local custom. A commitment made in front of friends is more often kept.
+The same eight parts are used when the volunteer meets her neighbors. Two things change. In part three, neighbors do not report on teaching. They say how the last behavior went. In part seven, they do not practise teaching. They tell each other the main messages, so that each has said them once.
+The volunteer's meeting may be shorter. It is never a different lesson.
+
+== teach | The schedule, and what makes a lesson work
+V: steps | Before each module: staff are trained ; Every two weeks: the supervisor reviews the next lesson with CHWs ; Then each CHW teaches her Care Groups ; Then each volunteer teaches her neighbors ; At the next meeting: what happened?
+| A lesson that changes behavior | A lesson that only informs |
+| Names one behavior | Covers a whole subject |
+| Asks what families do now | Tells them what they should do |
+| Has the women do it | Describes it |
+| Discusses what makes it hard | Assumes knowing is enough |
+| Ends with a commitment | Ends with "any questions?" |
+N: Put the meetings in a row and you have the rhythm of the program.
+Before each module, staff are trained. Every two weeks, the supervisor goes through the next lesson with her CHWs, for about half a day. In the following days each CHW teaches it to her Care Groups, two hours each, in the volunteers' own villages. Then each volunteer teaches her neighbors. At the next Care Group meeting, the cycle begins again with a question: what happened?
+A program may choose a monthly cycle. The manual recommends every two weeks.
+What makes a lesson work? Compare two.
+One names a single behavior. The other covers a whole subject.
+One asks what families do now. The other tells them what they should do.
+One has the women do the thing. The other describes it.
+One discusses what makes it hard. The other assumes that knowing is enough.
+One ends with each woman saying what she will try. The other ends with "any questions?"
+When you review a draft lesson, or observe a meeting, look for these five things.
+
+== practice | Practice: the order of a meeting
+V: icon | question
+N: Put the eight parts of a Care Group meeting in order.
+ORDER[15.7]: Put the eight parts of a Care Group meeting in order.
+1. Lesson objectives
+2. Game or song
+3. Attendance, vital events and troubleshooting
+4. The story and pictures
+5. Activity: do the behavior
+6. Discuss barriers and solutions
+7. Practice and coach
+8. Request a commitment
+! Open, teach, practise, commit. The whole meeting takes two hours or less.
+MATCH[15.7]: Match each part to its purpose.
+Game or song => Makes it easier for women to speak
+Attendance, vital events and troubleshooting => Records who came, and births, deaths and pregnancies
+Discuss barriers and solutions => Finds what would make the behavior hard at home
+Practice and coach => Each volunteer teaches the lesson once before she leaves
+Request a commitment => Each woman says what she will try
+! Each part is there for a reason. Skipping one weakens the lesson.
+
+== practice | Practice: observing a meeting
+V: scene | caregroup
+N: You supervise a CHW. You sit in on her Care Group meeting. Choose what you say afterward.
+SCEN[15.7]: After the meeting
+# start: The CHW took attendance and vital events, told the story well, and showed how to mix oral rehydration solution herself while the volunteers watched. She ran short of time, skipped barriers and practice, and closed with "any questions?" The meeting lasted two and a half hours. :: The CHW :: "It went well, I think. They listened closely. Only the time was a problem."
+> "The story was clear and they were with you. Two things for next time: let them mix the solution themselves, and keep time for each one to practise teaching. Where could we find twenty minutes?" -> coach
+> "It was fine. Just try to be quicker." -> fine
+# fine (bad): Nothing changes :: At the next meeting the story again takes an hour. The volunteers have still never taught the lesson. In the villages, several of them simply tell their neighbors to "use the packet".
+# coach: She looks at her plan. The story took an hour because she explained each picture at length. :: The CHW :: "If I shorten the story, they may not understand it all."
+> "Ask what they see in each picture and let them tell it. That is quicker, and you learn what they already do. Then they mix, they discuss what is hard at home, they practise in pairs, and each says what she will do." -> good
+> "Then keep the story as it is, and drop the song and the attendance." -> drop
+# drop (bad): The wrong parts are cut :: Without attendance and vital events, two births go unrecorded. The meeting is still a talk, only shorter.
+# good (good): A meeting with all eight parts :: At the next meeting the story takes twenty-five minutes. Every volunteer mixes the solution, names what would be hard at home, teaches the lesson to a partner, and says what she will do. The meeting ends in under two hours.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if only half the volunteers come? || Hold the meeting for those present, and find out why the others did not come. Visit them, or have them join another of your groups that week, so that their neighbors still receive the lesson. Attendance below seventy in a hundred is a signal to look for a cause.
+W: What if the volunteers say their neighbors did not try the last behavior? || That is what part three is for. Ask what stood in the way. Bring the answer to your supervisor. The next lesson may need to return to it.
+W: What if the flip charts have not arrived? || Teach with real objects and a story told aloud. Do not skip the meeting. Tell your supervisor the same day.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[15.7]: How long should a Care Group meeting last?
++ Two hours or less
+- Four hours
+- A full day
+- As long as the CHW needs
+! The eight parts are timed to fit.
+MCQ[15.7]: What is reported in part three of the meeting?
++ Attendance, new pregnancies, births and deaths, and how the last lesson went
+- The CHW's salary
+- The price of soap
+- The weather
+! This is where the registers are filled.
+MCQ[15.7]: What happens in the part called "practice and coach"?
++ Each volunteer practises teaching the lesson, and the CHW coaches
+- The CHW repeats the story
+- Volunteers take a written test
+- The supervisor gives a speech
+! No volunteer should leave without having taught the lesson once.
+MCQ[15.7]: Why does the meeting begin with a game or a song?
++ It helps the women relax, so that they speak freely
+- To fill time
+- To test their memory
+- Because the manual likes music
+! The lesson depends on the women speaking.
+MCQ[15.7]: In the story and pictures, what does the CHW ask first?
++ What the women see, and what mothers here do now
+- Whether they have memorised the messages
+- Who has not done the last behavior, by name
+- Nothing. She explains each picture
+! Learn what families do now, before telling them anything.
+MCQ[15.7]: Which part is most often skipped, and most separates a Care Group lesson from a health talk?
++ The discussion of barriers and solutions
+- The attendance
+- The story
+- The objectives
+! Knowing is not doing. The group looks for answers to what makes the behavior hard.
+MCQ[15.7]: How does the meeting end?
++ Each woman says what she will try before the next meeting
+- With a test
+- With "any questions?"
+- With the CHW's summary only
+! A commitment made in front of friends is more often kept.
+MCQ[15.7]: How does the volunteer's meeting with her neighbors differ from the Care Group meeting?
++ It has the same parts, and in place of practising to teach, neighbors tell each other the main messages
+- It is a different lesson
+- It has no activity
+- It lasts four hours
+! The lesson is the same. The volunteer's meeting may be shorter.
+MCQ[15.7]: How often is a new lesson taught, in the cycle the manual recommends?
++ Every two weeks
+- Every day
+- Once a year
+- Every six months
+! Monthly is possible. Every two weeks is recommended.
+MCQ[15.7]: Where do the lessons of a Care Group program come from?
++ From the program's priorities, and from what is known to stop families doing each behavior
+- From a general health textbook
+- From whatever the CHW prefers
+- From the funder's newsletter
+! A short list of behaviors most likely to prevent deaths here, each built on real barriers.
+MCQ[15.7]: Which objective is written as the manual asks?
++ "By the next meeting, each mother will have a place to wash hands beside where she cooks."
+- "Mothers will understand hygiene."
+- "We will talk about germs."
+- "Hygiene is important."
+! The objective is a behavior that can be seen.
+MCQ[15.7]: In the activity, who mixes the oral rehydration solution?
++ The women themselves, with things from their own homes where possible
+- The CHW only, while the others watch
+- The supervisor
+- No one. It is described
+! People learn a behavior by doing it.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has the eight parts of a meeting with their times, and the five signs of a lesson that changes behavior.
+In the next lesson you will follow the volunteer to her neighbors' homes.

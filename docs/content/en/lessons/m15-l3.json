@@ -1,0 +1,749 @@
+{
+"id": "m15-l3",
+"comps": [
+"15.6"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 6 with Handouts 1 and 2 (roles and responsibilities of the volunteer, promoter, supervisor and coordinator) and Lesson 7 with Handout 3 (what motivates volunteers; low-cost recognition; incentives to avoid). Lesson 3, Handout 3 (volunteers try the behaviors first).",
+"CBIO Lecture Transcripts, Lecture 10, 10:35 to 20:35 and 29:45 to 45:12 (Henry Perry, Alma Dominguez, Ann Carubo, Tom Davis): what volunteers gain; women who had not left their homes; volunteers caring for one another; not overworking volunteers; why volunteers are not paid; an attempt to pay volunteers that failed. Lecture 04, 23:45: three to four hours a week.",
+"Lesson m04-l1 of this course."
+],
+"unverified": [
+"The manual was read through a reading tool, in parts and in paraphrase. The lists of duties are the manual's guidelines, shortened. The manual says each program writes its own job descriptions.",
+"The manual gives two different figures for how often a promoter observes volunteers: at least one volunteer from each Care Group every month (Lesson 3) or every two weeks (Lesson 15), and each volunteer at least once a quarter (Lesson 6). This lesson says \"a volunteer from each group at each cycle, and every volunteer at least twice a year\", following Module 17 of this course. For review.",
+"The three motivators (feeling connected, valued and effective) are attributed in the manual to McCurley and Lynch. The original was not read.",
+"The statement that one project tried paying volunteers and closed the scheme is as told by Tom Davis in Lecture 10. The cases in the practice are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Who does what",
+"Why volunteers are not paid",
+"What keeps them at work: connected, valued, effective",
+"Recognition that can be kept up"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. You have the numbers and the groups. This lesson is about the people.\nFirst, each role: the volunteer, the CHW who leads the Care Group, the supervisor and the coordinator. What does each one do, and to whom does she answer?\nThen the question every manager asks. Why would a woman do this work for years without pay? The answer is not that she should be grateful. There are three things that keep volunteers at work, and each of them is something a program can provide or neglect."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which is most likely to keep volunteers at work over three years?",
+"why": "Feeling known, valued and effective lasts. A payment that cannot be repeated disappoints, and a prize for one sets the others against her.",
+"opts": [
+{
+"t": "A CHW who knows each volunteer by name, praises specific things she did, and shows the group its results",
+"ok": true
+},
+{
+"t": "A cash payment once, in the first year",
+"ok": false
+},
+{
+"t": "An expensive gift for the best volunteer",
+"ok": false
+},
+{
+"t": "A rule that volunteers who stop must return their materials",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA program wants to thank its volunteers. It has a small budget. Which choice is most likely to keep volunteers at work over three years?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "The Care Group Volunteer",
+"points": [
+"About three to four hours a week",
+"She is not a small CHW: she does not treat, weigh or keep the census"
+],
+"visual": {
+"type": "icon",
+"args": [
+"volunteer"
+]
+},
+"table": [
+[
+"The volunteer",
+""
+],
+[
+"Is",
+"A woman of the community, chosen by her neighbors, not paid"
+],
+[
+"Serves",
+"Her own 8 to 15 nearby households"
+],
+[
+"Each cycle",
+"Attends the Care Group meeting, then teaches the lesson to her neighbors, in a group or at home"
+],
+[
+"Reports",
+"Pregnancies, births and deaths, and who was reached"
+],
+[
+"Also",
+"Practises the behaviors herself"
+]
+],
+"nar": "The Care Group Volunteer is a woman of the community, chosen by her neighbors. She is not paid.\nIn each cycle she does four things. She attends the Care Group meeting. She passes the lesson to her neighbors, in a small meeting, at their homes, or both. She visits each of them at least once a month. And she reports what she has seen: pregnancies, births, deaths, and which neighbors she reached.\nShe also practises the behaviors herself. The manual tells of a project in Guatemala where exclusive breastfeeding only took hold after a promoter had done it with her own baby and become convinced.\nAll of this should come to about three or four hours a week. Dr. Perry puts the line clearly: at eight hours or more, it is right to pay.\nKeep the role within its limits. A volunteer is not a small CHW. She does not treat illness, and she does not keep the census. When a program adds task after task because the volunteers are there, the hours grow, and the volunteers leave or ask for pay.\nThe women she serves are not staff of any kind. They are the people the program exists for."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The CHW, the supervisor and the coordinator",
+"visual": {
+"type": "cascade",
+"args": [
+"Coordinator: plans, trains, reports ; Supervisor: 4 to 6 CHWs ; CHW or promoter: her Care Groups ; Volunteers ; Households"
+]
+},
+"table": [
+[
+"Role",
+"Main duties"
+],
+[
+"CHW or promoter (paid)",
+"Leads each Care Group meeting. Observes volunteers at work and coaches them. Records what they report. Works with local leaders"
+],
+[
+"Supervisor (paid)",
+"Teaches each new lesson to the CHWs. Observes them. Checks and gathers their reports. Sees to supplies"
+],
+[
+"Coordinator or manager (paid)",
+"Plans. Arranges the writing of lessons and training. Supervises the supervisors. Reports results"
+]
+],
+"nar": "Above the volunteer are three paid roles.\nThe CHW, whom the manual calls the promoter, leads the Care Group. Every two weeks she teaches the new lesson to her volunteers and has each of them practise it. She records the births, deaths and pregnancies they report, and their attendance. Between meetings she goes out with volunteers, watches them teach, and coaches them. This course asks her to see a volunteer from each group at each cycle, and every volunteer at least twice a year. She also keeps in touch with local leaders and the health facility.\nThe supervisor is responsible for a set of CHWs, four to six in the manual. She teaches them each new lesson before they teach it. She observes them leading their groups. She collects and checks their reports, and sees that they have their materials.\nThe coordinator, or the manager in a small project, plans the work, arranges for lessons to be written and for staff to be trained, supervises the supervisors at least monthly, and reports results.\nThe manual offers these as guidelines. Each program writes its own job descriptions.\nNotice the direction of support. Each level exists to make the level below it succeed. The households are at the bottom of the diagram, and they are the point of it."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Why volunteers are not paid",
+"points": [
+"The work is small enough to be given freely",
+"Payment cannot be kept up after a project",
+"Paying some sets neighbors against them",
+"What is given freely is trusted"
+],
+"visual": {
+"type": "icon",
+"args": [
+"handshake"
+]
+},
+"nar": "Should volunteers be paid? In a Care Group program, no. There are four reasons.\nThe work is small. Ten or twelve neighbors, a meeting every two weeks, three or four hours a week. That is what the criteria protect. It is help that a woman can give her neighbors alongside her own life.\nPayment cannot be kept up. A project ends. A district health office cannot pay two hundred volunteers. Volunteers who were never paid can go on. In Mozambique, most were still visiting years after the projects closed.\nPayment divides. Tom Davis describes one project that tried paying volunteers. Jealousy and suspicion grew among the women they served, and the scheme was closed.\nAnd what is given freely is trusted. A neighbor who visits because she cares is heard differently from one who is paid to come.\nThis does not mean volunteers get nothing. It means that what they get must be something that can last.\nIt also places a duty on the program. If the work grows to eight hours a week or more, the program has broken its side of the agreement. The answer then is to make the work smaller, not to ask for more goodwill."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "What keeps volunteers at work",
+"visual": {
+"type": "steps",
+"args": [
+"Connected: she belongs to a group that meets, laughs and helps one another ; Valued: staff know her name, and thank her for specific things ; Effective: she sees that her work changes something"
+]
+},
+"table": [
+[
+"Feeling",
+"What the program does"
+],
+[
+"Connected",
+"Regular meetings that are enjoyable. Time for volunteers to share successes and troubles"
+],
+[
+"Valued",
+"The CHW knows each by name and visits her. Praise for a specific act, in front of others"
+],
+[
+"Effective",
+"Scores from checklists, results from registers and surveys, shown to the group"
+]
+],
+"nar": "The manual names three things that keep volunteers at work.\nThe first is feeling connected. A volunteer belongs to a group that meets every two weeks. The women share what worked and what did not, and they come to care for one another. In Guatemala, a colleague recalls that many women had hardly left their homes before the groups began. The meeting became a place of their own. In Kenya, when the lesson is on kitchen gardens, the volunteers see to it that each of them has one.\nThe second is feeling valued. The CHW knows each volunteer by name. She visits her. She praises a specific thing: not \"good work\", but \"you waited for her mother-in-law to join before you began, and that changed the visit\".\nThe third is feeling effective. People keep doing what they can see is working. Show volunteers their results: the checklist scores, the rise in mothers who breastfeed only, the children who were referred in time and lived.\nThere is a fourth gain, which the program does not give and should not spoil. Volunteers gain standing. In one study, every volunteer asked said she had gained the respect of other women, and most said the same of their husbands and community leaders."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Recognition that can be kept up",
+"points": [
+"Free, or very cheap",
+"For the group more than for one person",
+"Something that could go on after the project"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Can be kept up: A certificate each year, A celebration with the community, Care Group of the month, A badge or a bag for her materials, A visit from a respected guest",
+"",
+"Leads to trouble: Cash, Costly gifts, Prizes for a few, Anything the Ministry could not continue"
+]
+},
+"nar": "How should a program thank its volunteers? The manual gives a simple test. Could this go on for years, at almost no cost?\nThings that pass the test. A certificate each year, given at a celebration in front of the community. Naming a Care Group of the month. Asking volunteers to tell their successes at a meeting of leaders. A visit from a respected guest: a district health officer, a pastor or an imam, a chief. Tools for the work: a register, a set of pictures, a bag to carry them, a badge that shows who she is.\nThings that fail it. Cash. Costly gifts. Prizes for a few individuals, which make the others ask why not them. The manual calls costly rewards a trap: once given, they are expected, and the program cannot stop.\nPrefer recognition of the whole group to rewards for one person.\nListen as well. A program that asks volunteers what troubles them, and acts on it, is showing respect of the most practical kind.\nAnd link them to the health service. A volunteer whom the nurse greets by name, and whose referrals are taken seriously, knows that her work counts."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: who does what?",
+"acts": [
+{
+"type": "match",
+"comp": [
+"15.6"
+],
+"q": "Match each duty to the role.",
+"why": "Each level supports the one below it.",
+"pairs": [
+[
+"Teaches the lesson to her own 8 to 15 neighbors",
+"Care Group Volunteer"
+],
+[
+"Leads the Care Group meeting every two weeks",
+"CHW or promoter"
+],
+[
+"Teaches each new lesson to the CHWs and checks their reports",
+"Supervisor"
+],
+[
+"Plans the program and arranges training",
+"Coordinator or manager"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "A program asks its volunteers also to weigh children monthly, sell soap, and gather data for a survey. Their hours rise to ten a week. What is likely to happen?",
+"why": "Keep the volunteer's role small. If the work grows, make it smaller again.",
+"opts": [
+{
+"t": "Volunteers leave or ask for pay, because the work has become a job",
+"ok": true
+},
+{
+"t": "Volunteers become more motivated",
+"ok": false
+},
+{
+"t": "Nothing changes",
+"ok": false
+},
+{
+"t": "Coverage rises",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which praise is most likely to make a volunteer feel valued?",
+"why": "Specific praise for a real act. Comparing volunteers sets them against one another.",
+"opts": [
+{
+"t": "\"You asked the grandmother to sit with us, and she agreed to try. That was well done.\"",
+"ok": true
+},
+{
+"t": "\"Good work, everyone.\"",
+"ok": false
+},
+{
+"t": "\"You are our best volunteer. The others should copy you.\"",
+"ok": false
+},
+{
+"t": "\"Here is your attendance score.\"",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Match each duty to the role."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: a request for pay",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"15.6"
+],
+"q": "\"We should be paid\"",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "The group has worked well for a year. Lately two volunteers have missed meetings.",
+"who": "A volunteer",
+"say": "\"The CHW is paid. We do the visiting. We think we should be paid too.\"",
+"ch": [
+[
+"\"Thank you for saying it plainly. Tell me first how much time the work is taking now, and what has become hard.\"",
+"listen"
+],
+[
+"\"That is not possible. You agreed to be volunteers.\"",
+"refuse"
+]
+]
+},
+"refuse": {
+"id": "refuse",
+"end": "bad",
+"title": "The meeting ends in silence",
+"text": "Nothing has been learned about what changed. Three more volunteers stop coming the following month."
+},
+"listen": {
+"id": "listen",
+"ctx": "They tell you that since the survey, each of them has been asked to list every child's weight, and meetings now last three hours. It comes to about nine hours a week.",
+"who": "The volunteer",
+"say": "\"So you see. It is a job now.\"",
+"ch": [
+[
+"\"You are right that it has grown beyond what was agreed. I will take the weighing lists back to the staff, and meetings will return to two hours. And I would like the district nurse to come and present your certificates in front of the village.\"",
+"good"
+],
+[
+"\"I will ask the office for a small payment for each of you this year.\"",
+"cash"
+]
+]
+},
+"cash": {
+"id": "cash",
+"end": "bad",
+"title": "A promise for one year",
+"text": "The payment arrives once. Next year there is no budget. Neighbors now call the volunteers \"the paid ones\". When the money stops, most of them stop too."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "The work is made small again",
+"text": "The extra tasks go back to paid staff. Meetings return to two hours. At the ceremony the nurse thanks each volunteer by name and shows the village how many more newborns were visited this year. The two who had been missing return."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"caregroup"
+]
+},
+"nar": "You supervise CHWs. At a Care Group meeting a volunteer speaks for the others. Choose what you say."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if another organization nearby pays its volunteers?",
+"a": "Explain openly how your work differs: a few neighbors, a few hours, and meant to last. Meet the other organization and the health office to agree a common approach if you can. Do not start a bidding contest."
+},
+{
+"q": "What if a volunteer's husband objects to her work?",
+"a": "Visit the family with the CHW, and a leader if that helps. Explain the work and its small hours. Invite husbands to the yearly celebration. Respect from husbands is one of the things volunteers report gaining."
+},
+{
+"q": "What if a volunteer wants to stop?",
+"a": "Thank her, in front of her group. Ask what led to it, since the answer may show a problem. Then ask her neighbors to choose another."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "About how much time should a volunteer's work take?",
+"why": "At eight hours or more, Dr. Perry says, it is right to pay.",
+"opts": [
+{
+"t": "About three to four hours a week",
+"ok": true
+},
+{
+"t": "Twenty hours a week",
+"ok": false
+},
+{
+"t": "One hour a year",
+"ok": false
+},
+{
+"t": "Every morning",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which of these is the volunteer's task?",
+"why": "She teaches, visits and reports. She does not treat.",
+"opts": [
+{
+"t": "Reporting pregnancies, births and deaths among her neighbors",
+"ok": true
+},
+{
+"t": "Treating children with pneumonia",
+"ok": false
+},
+{
+"t": "Writing the lessons",
+"ok": false
+},
+{
+"t": "Paying the CHW",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Who leads the Care Group meeting?",
+"why": "She teaches the lesson, has volunteers practise, and records what they report.",
+"opts": [
+{
+"t": "The CHW, called the promoter in the manual",
+"ok": true
+},
+{
+"t": "A volunteer chosen by lot",
+"ok": false
+},
+{
+"t": "The coordinator",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Who teaches each new lesson to the CHWs?",
+"why": "The lesson passes down the cascade: supervisor, CHW, volunteer, household.",
+"opts": [
+{
+"t": "The supervisor",
+"ok": true
+},
+{
+"t": "The volunteers",
+"ok": false
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "No one",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which three feelings keep volunteers at work, according to the manual?",
+"why": "A program can provide each of these, or neglect it.",
+"opts": [
+{
+"t": "Connected, valued and effective",
+"ok": true
+},
+{
+"t": "Tired, busy and paid",
+"ok": false
+},
+{
+"t": "Feared, watched and ranked",
+"ok": false
+},
+{
+"t": "Rich, famous and promoted",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Why does a Care Group program not pay its volunteers?",
+"why": "Where it was tried in one project, it brought jealousy and was stopped.",
+"opts": [
+{
+"t": "The work is small, payment cannot be kept up, and paying some divides neighbors",
+"ok": true
+},
+{
+"t": "Volunteers do not deserve it",
+"ok": false
+},
+{
+"t": "It is against the law everywhere",
+"ok": false
+},
+{
+"t": "CHWs object",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which form of recognition passes the manual's test?",
+"why": "Free or very cheap, for the group, and able to go on for years.",
+"opts": [
+{
+"t": "A certificate given each year at a community celebration",
+"ok": true
+},
+{
+"t": "A motorbike for the best volunteer",
+"ok": false
+},
+{
+"t": "A monthly cash prize",
+"ok": false
+},
+{
+"t": "A trip abroad",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "How does a program help volunteers feel effective?",
+"why": "People keep doing what they can see is working.",
+"opts": [
+{
+"t": "It shows them their results: scores, coverage and stories of children helped",
+"ok": true
+},
+{
+"t": "It hides the data from them",
+"ok": false
+},
+{
+"t": "It tells them to work harder",
+"ok": false
+},
+{
+"t": "It compares them with paid staff",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Why should volunteers practise the behaviors themselves?",
+"why": "In Guatemala, exclusive breastfeeding took hold after a promoter had done it herself.",
+"opts": [
+{
+"t": "A volunteer who has done it is convinced, and is believed by her neighbors",
+"ok": true
+},
+{
+"t": "To fill the register",
+"ok": false
+},
+{
+"t": "Because supervisors inspect their homes",
+"ok": false
+},
+{
+"t": "It is not important",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "A volunteer's hours have grown to nine a week. What should the program do?",
+"why": "The program has broken its side of the agreement. Make the work small again.",
+"opts": [
+{
+"t": "Reduce her tasks to what was agreed",
+"ok": true
+},
+{
+"t": "Thank her for the extra effort",
+"ok": false
+},
+{
+"t": "Add a supervisor to check her hours",
+"ok": false
+},
+{
+"t": "Replace her",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "What standing do volunteers report gaining?",
+"why": "In one study, every volunteer asked said she had gained the respect of other women.",
+"opts": [
+{
+"t": "The respect of other women, and often of husbands and leaders",
+"ok": true
+},
+{
+"t": "A salary",
+"ok": false
+},
+{
+"t": "A government post",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.6"
+],
+"q": "Which is the better kind of recognition?",
+"why": "Prizes for a few make the others ask why not them.",
+"opts": [
+{
+"t": "Of the whole Care Group",
+"ok": true
+},
+{
+"t": "Of one \"best\" volunteer, with a prize",
+"ok": false
+},
+{
+"t": "Of the CHW only",
+"ok": false
+},
+{
+"t": "None at all",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 15 has a summary of each role and a list of ways to recognize volunteers.\nIn the next lesson you will look inside a Care Group meeting, step by step."
+}
+],
+"module": 15,
+"title": "Roles, and what keeps volunteers motivated",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1210
+}
