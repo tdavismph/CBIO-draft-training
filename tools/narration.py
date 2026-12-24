@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Narration helper (Step 7a).
 
-  python3 tools/narration.py todo <lesson>            print the text to narrate for each slide that has no audio file yet
+  python3 tools/narration.py todo <lesson> [--json]   print the text to narrate for each slide that has no audio file yet
   python3 tools/narration.py fetch <lesson> <status.json> [...]
                                                       read saved ElevenLabs run-status results, match each finished take to its
                                                       slide by its text, download it, re-encode it (mono, 24 kHz, 32 kbps MP3)
@@ -44,7 +44,12 @@ def manifest():
         return {"voice": VOICE, "note": "One file per slide, one take per slide. 'text' is the script sent to the voice.", "files": {}}
 
 
-def todo(lid):
+def todo(lid, as_json=False):
+    if as_json:  # the list of scripts, ready to pass to the speech flow
+        items = [{"text": t} for sid, t in slides(lid) if not os.path.exists(os.path.join(AUD, lid, sid + ".mp3"))]
+        print("%s: %d slides, %d characters" % (lid, len(items), sum(len(i["text"]) for i in items)))
+        print(json.dumps(items, ensure_ascii=False))
+        return
     n = 0
     for sid, t in slides(lid):
         if os.path.exists(os.path.join(AUD, lid, sid + ".mp3")):
@@ -119,7 +124,7 @@ def report():
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a and a[0] == "todo":
-        todo(a[1])
+        todo(a[1], "--json" in a)
     elif a and a[0] == "fetch":
         fetch(a[1], a[2:])
     elif a and a[0] == "report":
