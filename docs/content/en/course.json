@@ -1497,7 +1497,21 @@
 "built": true,
 "slides": 13,
 "words": 856,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13"
+],
 "bankModule": 18
 }
 ]
@@ -1578,7 +1592,13 @@
 "built": true,
 "slides": 5,
 "words": 303,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05"
+],
 "bankModule": 20
 }
 ]
@@ -2053,5 +2073,5 @@
 ]
 }
 ],
-"version": "c72a276d40"
+"version": "382db9e0c6"
 }

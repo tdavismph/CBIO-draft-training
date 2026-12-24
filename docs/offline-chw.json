@@ -1,5 +1,5 @@
 {
-"version": "c72a276d40",
+"version": "382db9e0c6",
 "files": [
 "./",
 "index.html",
@@ -166,6 +166,24 @@
 "audio/en/m14-c3/s12.mp3",
 "audio/en/m14-c3/s13.mp3",
 "content/en/lessons/m18-c1.json",
-"content/en/lessons/m20-c1.json"
+"audio/en/m18-c1/s01.mp3",
+"audio/en/m18-c1/s02.mp3",
+"audio/en/m18-c1/s03.mp3",
+"audio/en/m18-c1/s04.mp3",
+"audio/en/m18-c1/s05.mp3",
+"audio/en/m18-c1/s06.mp3",
+"audio/en/m18-c1/s07.mp3",
+"audio/en/m18-c1/s08.mp3",
+"audio/en/m18-c1/s09.mp3",
+"audio/en/m18-c1/s10.mp3",
+"audio/en/m18-c1/s11.mp3",
+"audio/en/m18-c1/s12.mp3",
+"audio/en/m18-c1/s13.mp3",
+"content/en/lessons/m20-c1.json",
+"audio/en/m20-c1/s01.mp3",
+"audio/en/m20-c1/s02.mp3",
+"audio/en/m20-c1/s03.mp3",
+"audio/en/m20-c1/s04.mp3",
+"audio/en/m20-c1/s05.mp3"
 ]
 }
