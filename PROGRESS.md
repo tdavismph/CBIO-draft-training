@@ -150,9 +150,9 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 |---|---|---|---|---|
 | m14-l1 | The routine home visit system | M N | checked | none |
 | m14-l2 | Priority contact with high-risk households | M N | checked | none |
-| m14-c1 | The steps of a home visit | C | not started | none |
-| m14-c2 | Danger signs and referral | C | not started | none |
-| m14-c3 | Your due list in the register | C | not started | none |
+| m14-c1 | The steps of a home visit | C | checked | none |
+| m14-c2 | Danger signs and referral | C | checked | none |
+| m14-c3 | Your due list in the register | C | checked | none |
 
 ### Module 17: Supervision (Level 2)
 

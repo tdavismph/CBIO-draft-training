@@ -1,0 +1,470 @@
+{
+"id": "m14-c2",
+"comps": [
+"14.5"
+],
+"sources": [
+"CBIO+ MCH Register, source code read on 24 December 2026: the lists of danger signs for the child, the newborn, the pregnant woman and the mother after birth; counselling pages (\"go to the health facility at once, by day or night\"). User manual version 0.57, sections 4.3, 4.5, 4.10 and 4.11: what to do when a danger sign is found; counting breaths for one full minute and the cut-offs for fast breathing; sunken eyes and the skin pinch with diarrhea, and ORS in small sips; swelling of both feet; follow-up of a referral; \"volunteers and CHWs do not treat: they assess, refer and counsel\".",
+"Lesson m14-l2 of this course."
+],
+"unverified": [
+"The danger signs are those in the CBIO-MCH-Register as built in December 2026, put into simple words for this lesson. They must be checked against each country's Ministry of Health guidelines, which come first.",
+"The lesson names the signs to know by heart and says that the register lists the rest (fever for seven days or more, blood in the stool, diarrhea for fourteen days or more). The choice of which to name was made for this lesson.",
+"The steps for helping a family to go (who goes, how they travel, who stays with the other children) were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Danger signs.",
+"nar": "Hello again. I am your guide.\nToday's lesson can save a life.\nA danger sign tells you that a mother or a child may die without help today. You will learn the signs. You will learn what to do when you see one.\nYou do not give medicine. Your work is to find the danger early, and to help the family get to the health facility fast.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A baby is five days old. He has not fed since the morning. What should the family do?",
+"why": "A new baby who stops feeding is in danger. Go now.",
+"opts": [
+{
+"t": "Go to the health facility now",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Wait and see tomorrow",
+"ok": false,
+"icon": "calendar"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A new baby has stopped feeding.",
+"nar": "First, try a question. It is fine to get it wrong.\nA baby is five days old. He has not fed since the morning. What should the family do? Tap one answer.\nThe first answer is: go to the health facility now. The second answer is: wait and see tomorrow."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Danger signs in a child",
+"visual": {
+"type": "icon",
+"args": [
+"baby ; warning"
+]
+},
+"cap": "Cannot drink. Vomits everything. Fits. Very sleepy. Fast breathing.",
+"nar": "Here are the danger signs in a child. Learn them by heart.\nThe child cannot drink or breastfeed.\nThe child vomits everything.\nThe child has fits.\nThe child is very sleepy, or you cannot wake the child.\nThe child breathes fast, or breathing is hard.\nThe chest pulls in with each breath.\nBoth feet are swollen.\nYour register lists a few more. It asks you about each one at every visit.\nIf you see any one of these signs, the child must go to the health facility now."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Counting breaths",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; baby"
+]
+},
+"cap": "Count for one full minute.",
+"nar": "How do you know if a child breathes fast? You count.\nWait until the child is calm. Watch the chest or the belly. Count each breath for one full minute. Your register has a counter to help you.\nFor a baby under two months, sixty breaths or more is fast.\nFor a baby from two months up to one year, fifty or more is fast.\nFor a child from one year to four years, forty or more is fast.\nYour register tells you if the number is fast. Fast breathing is a danger sign."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "A child with diarrhea",
+"visual": {
+"type": "icon",
+"args": [
+"water ; baby"
+]
+},
+"cap": "Sunken eyes. Skin that goes back slowly.",
+"nar": "When a child has diarrhea, the body loses water. Look for two signs.\nOne. The eyes are sunken. Ask the mother: do the eyes look different from usual?\nTwo. Pinch the skin of the belly gently, and let go. If the skin goes back slowly, that is a sign.\nIf you see one of these signs, the child must go to the health facility now.\nTell the mother to give the child small sips of rehydration drink now, and on the way."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A child has diarrhea. Her eyes are sunken. What do you tell the mother?",
+"why": "Sunken eyes with diarrhea is a danger sign. Go now, and keep giving small sips.",
+"opts": [
+{
+"t": "Go to the health facility now, and give small sips on the way",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Stop giving her drinks",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Wait for three days",
+"ok": false,
+"icon": "calendar"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Diarrhea and sunken eyes.",
+"nar": "Here is a question.\nA child has diarrhea. Her eyes are sunken. What do you tell the mother? Tap one answer.\nThe first answer is: stop giving her drinks. The second answer is: go to the health facility now, and give small sips on the way. The third answer is: wait for three days."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Danger signs in a new baby",
+"visual": {
+"type": "icon",
+"args": [
+"baby ; heart"
+]
+},
+"cap": "Not feeding. Hot or cold. Fits. Fast breathing. Not moving.",
+"nar": "A new baby can get very sick in a few hours. Here are the danger signs.\nThe baby is not feeding well, or has stopped feeding.\nThe baby feels hot, or feels cold.\nThe baby has fits.\nThe baby breathes fast. Sixty or more in one minute.\nThe baby moves only when you touch him, or does not move.\nThe palms of the hands or the bottoms of the feet are yellow.\nThe cord is red, or has pus.\nAny one of these signs means: go now."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Danger signs in a mother",
+"visual": {
+"type": "icon",
+"args": [
+"pregnant ; mother"
+]
+},
+"cap": "Bleeding. Bad headache. Fits. Fever. Swelling. Baby not moving.",
+"nar": "A pregnant woman is in danger if she has any of these signs.\nBleeding.\nA very bad headache, or she cannot see clearly.\nFits.\nFever.\nSwelling of the face or the hands.\nThe baby inside moves less, or does not move.\nHer waters have broken.\nVery bad pain in the belly.\nAfter the birth, a mother is in danger if she bleeds a lot, has fever, has a discharge that smells bad, or has a very bad headache or fits.\nTeach every pregnant woman and her family these signs before the birth."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "What you do",
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; phone"
+]
+},
+"cap": "Stop. Say it plainly. Help them go. Tell your supervisor. Go back.",
+"nar": "When you find a danger sign, here is what you do.\nStop the visit. Do not teach your lesson.\nTell the family plainly: this is a danger sign. You must go to the health facility now.\nHelp them to go. Ask: who will go with her? How will you get there? Who will stay with the other children?\nTell your supervisor.\nRecord it in your register. The register keeps the name at the top of your list.\nGo back the same day or the next day. Did they go? What did the health worker say?"
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "You find a danger sign. The family says: we will go tomorrow. What do you do?",
+"why": "Tomorrow may be too late. Find out what is stopping them, and help.",
+"opts": [
+{
+"t": "Ask what is stopping them, and help them to go now",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Agree, and leave",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Write it down, and go to your next visit",
+"ok": false,
+"icon": "register"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Do you give medicine to a sick child?",
+"why": "You find the danger and help the family to go. The health facility gives the care.",
+"opts": [
+{
+"t": "No. You help the family get to the health facility",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Yes, always",
+"ok": false,
+"icon": "check"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The family wants to wait.",
+"nar": "Here are two questions.\nYou find a danger sign. The family says: we will go tomorrow. What do you do? Tap one answer.\nThe first answer is: agree, and leave. The second answer is: write it down, and go to your next visit. The third answer is: ask what is stopping them, and help them to go now."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if you are not sure it is a danger sign?",
+"a": "Tell your supervisor now. If you cannot reach her, send the family to the health facility. It is better to go and find that all is well."
+},
+{
+"q": "What if the family did not go?",
+"a": "Ask why. Listen. Help with what is stopping them. Tell your supervisor the same day."
+},
+{
+"q": "What if the child comes home and is still sick?",
+"a": "Check the danger signs again. If you see one, the child must go back. Tell your supervisor."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Which of these is a danger sign in a child?",
+"why": "A child who cannot drink or breastfeed must go to the health facility now.",
+"opts": [
+{
+"t": "The child cannot drink or breastfeed",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "The child plays and eats well",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "The child cries when hungry",
+"ok": false,
+"icon": "baby"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "For how long do you count a child's breaths?",
+"why": "Count for one full minute, when the child is calm.",
+"opts": [
+{
+"t": "One full minute",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "A few breaths only",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A new baby feels cold and does not want to feed. What is this?",
+"why": "Feeling cold and not feeding are danger signs in a new baby.",
+"opts": [
+{
+"t": "A danger sign. Go now",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "Normal for a new baby",
+"ok": false,
+"icon": "check"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A pregnant woman has a very bad headache and cannot see clearly. What should she do?",
+"why": "A very bad headache with trouble seeing is a danger sign in pregnancy.",
+"opts": [
+{
+"t": "Go to the health facility now",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Rest at home for a week",
+"ok": false,
+"icon": "bed"
+},
+{
+"t": "Drink more water and wait",
+"ok": false,
+"icon": "water"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "What do you do with your lesson when you find a danger sign?",
+"why": "A danger sign comes first.",
+"opts": [
+{
+"t": "Stop. The lesson waits for another day",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Teach it quickly first",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "After you send a family to the health facility, what do you do?",
+"why": "Go back soon. If they did not go, find out why and help.",
+"opts": [
+{
+"t": "Go back the same day or the next day to see what happened",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "Wait for your next scheduled visit",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "When do you teach a pregnant woman the danger signs?",
+"why": "Teach her and her family before the birth, so that they know when to go.",
+"opts": [
+{
+"t": "Before the birth",
+"ok": true,
+"icon": "pregnant"
+},
+{
+"t": "When the child is two years old",
+"ok": false,
+"icon": "baby"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. Learn the danger signs by heart. When you see one, stop, and help the family go now. Then go back to see what happened.\nYour supervisor has a page with all the danger signs. Ask to see it.\nIn your next lesson, you will learn how your register tells you whom to visit."
+}
+],
+"module": 14,
+"title": "Danger signs and referral",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 879
+}

@@ -1,0 +1,159 @@
+comps: 14.1, 14.2, 14.6, 14.7
+source: CBIO+ Learning Activities page (project document), activity 4, "Steps of a home visit" (the eight steps; danger signs come before teaching) and activity 1, "Amina's baby is drinking water" (talking with the mother-in-law; no water before six months).
+source: Handover note of 22 December 2026, as recorded in the task brief: 11 scheduled CHW home visits of 60 minutes each.
+source: CBIO+ MCH Register user manual (version 0.57), "Who uses it" and sections 4.2 and 4.3: the volunteer's monthly visit; the CHW's scheduled visits; the visit form; counselling pages; what happens when a danger sign is tapped.
+source: Lesson m14-l1 of this course.
+unverified: The course teaches eleven scheduled visits. The Register's Kenya set-up schedules ten. The lesson says "eleven" and tells the CHW that her register shows when each is due.
+unverified: The lesson describes the steps with a register on a phone or tablet. A project on paper needs its own version, which the supervisor would show.
+unverified: The words suggested for speaking with a grandmother are adapted from the Amina scenario.
+
+== intro | Welcome
+V: icon | guide
+C: The steps of a home visit.
+N: Hello again. I am your guide.
+The home visit is the center of your work. In a home, you can see how a mother and her child are doing. You can teach. You can find a child in danger.
+Today you will learn the steps of a home visit. They are the same at every visit. When you know them well, you can give your mind to the family.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: What do you do first?
+N: First, try a question. It is fine to get it wrong.
+You arrive at a home for a visit. What do you do first? Tap one answer.
+The first answer is: begin the lesson at once. The second answer is: greet the family and say why you have come.
+MCQ[14.2]: You arrive at a home for a visit. What do you do first?
++ {handshake} Greet the family and say why you have come
+- {book} Begin the lesson at once
+! Greet the family first. Say why you have come today.
+
+== teach | Your visits
+V: icon | calendar ; mother ; baby
+C: Eleven visits, from pregnancy to two years.
+N: You visit each mother eleven times. Each visit takes about one hour.
+The visits begin when she is pregnant. They go on until her child is two years old.
+Many visits come close together when the baby is new. That is when a baby is in the most danger.
+Your register shows you when each visit is due.
+Your volunteers also visit each home every month. Their visits are short. Yours are longer.
+
+== teach | Steps one and two
+V: icon | handshake ; talk
+C: One: greet. Two: ask about last time.
+N: Step one. Greet the family. Say why you have come today.
+Step two. Open the family's page in your register. Ask about last time.
+At the last visit, the family agreed to try one small thing. Ask how it went.
+If they did it, praise them. If they did not, ask what made it hard. Do not scold.
+Tap the answer in your register.
+
+== teach | Step three: check for danger
+V: icon | warning ; heart
+C: Three: check for danger signs first.
+N: Step three. Check for danger signs.
+Your register shows the signs to ask about. Go through them one by one.
+Do this before you teach. Why? Because a sick mother or child must get help first. A lesson can wait. A danger sign cannot.
+If you find a danger sign, stop. Help the family go to the health facility now.
+You will learn the danger signs in your next lesson.
+
+== practice | Check what you heard
+V: icon | question
+C: You find a danger sign.
+N: Here is a question.
+You find a danger sign before you teach your lesson. What do you do? Tap one answer.
+The first answer is: help the family go to the health facility now. The second answer is: teach the lesson first. The third answer is: come back next week.
+MCQ[14.2]: You find a danger sign before you teach your lesson. What do you do?
++ {clinic} Help the family go to the health facility now
+- {book} Teach the lesson first
+- {calendar} Come back next week
+! A danger sign comes first. The lesson waits for another day.
+
+== teach | Steps four and five
+V: icon | flipchart ; listen
+C: Four: teach. Five: ask what is hard.
+N: Step four. Teach the lesson for this visit. Your register shows you which one. Use the picture page. Ask the family what they see in the picture.
+Step five. Ask what could make this hard to do.
+A mother may say: I have no soap. Or: my husband will not agree. Or: I have no time.
+Listen. Then look for an answer together. The best answers often come from the family.
+
+== teach | Step six: one small action
+V: icon | check ; family
+C: Six: agree on one small thing to try.
+N: Step six. Agree on one small thing the family will try before your next visit.
+Only one. A family that is asked to change five things will change none.
+Ask: who decides this in your home? Often it is not the mother alone. It may be her husband, or the grandmother.
+If the grandmother decides, talk with her too. Thank her for caring for the child. Ask what she has seen. Tell her why you ask for this change. Ask for her help.
+Never tell an elder that her ways are wrong. She will stop listening.
+Tap the action in your register, so that you can ask about it next time.
+
+== teach | Steps seven and eight
+V: icon | register ; calendar
+C: Seven: close the visit. Eight: say when you will come back.
+N: Step seven. Close the visit in your register. Check that every question has an answer. When you save, the register sets the day of your next visit.
+Step eight. Tell the family when you will come back. Thank them. Say goodbye.
+That is the whole visit. Greet. Ask about last time. Check for danger. Teach. Ask what is hard. Agree on one thing. Close. Say when you will return.
+
+== practice | Check what you heard
+V: icon | question
+C: The grandmother gives the baby water.
+N: Here are two questions.
+A baby is four months old. The grandmother says: I give him water, as we always did. What do you do? Tap one answer.
+The first answer is: tell her that her ways are wrong. The second answer is: say nothing. The third answer is: thank her for her care, tell her why breast milk alone is best, and ask for her help.
+MCQ[14.6]: The grandmother says: I give him water, as we always did. What do you do?
++ {handshake} Thank her for her care, tell her why breast milk alone is best, and ask for her help
+- {cross} Tell her that her ways are wrong
+- {road} Say nothing
+! Thank her and explain. A baby needs only breast milk for six months. When she feels respected, she can become your helper.
+MCQ[14.6]: How many new things do you ask a family to try at one visit?
++ {check} One small thing
+- {group} Five things
+! One small thing. Then you ask about it at the next visit.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if the mother is not at home? || Ask the family or the volunteer when she will be home. Come back at that time. Do not do the visit with someone else in her place.
+W: What if the family did not do what they agreed last time? || Do not scold. Ask what made it hard. Choose something smaller, or talk with the person who decides.
+W: What if the mother asks you something you do not know? || Say: I do not know. I will ask and tell you next time. Then ask your supervisor.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[14.1]: How many times do you visit each mother?
++ {calendar} Eleven times, from pregnancy until the child is two
+- {cross} One time only
+- {clinic} Only when the child is sick
+! Eleven visits, each about one hour.
+MCQ[14.1]: When do many of your visits come close together?
++ {baby} When the baby is new
+- {family} When the child starts school
+! A new baby is in the most danger, so you visit often in the first days.
+MCQ[14.2]: What do you ask about at the start of each visit?
++ {talk} The one small thing the family agreed to try last time
+- {money} How much the family earns
+! Ask how it went. Praise them if they did it.
+MCQ[14.2]: Do you check for danger signs before or after you teach?
++ {warning} Before
+- {book} After
+! Before. A sick mother or child must get help first.
+MCQ[14.2]: What is the last thing you do at a visit?
++ {calendar} Tell the family when you will come back, and say goodbye
+- {book} Teach a second lesson
+! Close the visit, say when you will return, and say goodbye.
+MCQ[14.6]: A mother says she cannot do what you ask. What do you do?
++ {listen} Ask what makes it hard, and look for an answer together
+- {cross} Tell her she must
+- {road} Leave
+! Listen first. The best answers often come from the family.
+MCQ[14.6]: Who do you talk with about a new action?
++ {family} The mother, and the person who decides in the home
+- {mother} Only the mother, always
+! The husband or the grandmother often decides. Talk with them too.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember the eight steps. Greet. Ask about last time. Check for danger. Teach. Ask what is hard. Agree on one thing. Close. Say when you will return.
+Your team can practise a home visit together. Ask your supervisor.
+In your next lesson, you will learn the danger signs.

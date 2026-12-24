@@ -1,0 +1,178 @@
+comps: 14.5
+source: CBIO+ MCH Register, source code read on 24 December 2026: the lists of danger signs for the child, the newborn, the pregnant woman and the mother after birth; counselling pages ("go to the health facility at once, by day or night"). User manual version 0.57, sections 4.3, 4.5, 4.10 and 4.11: what to do when a danger sign is found; counting breaths for one full minute and the cut-offs for fast breathing; sunken eyes and the skin pinch with diarrhea, and ORS in small sips; swelling of both feet; follow-up of a referral; "volunteers and CHWs do not treat: they assess, refer and counsel".
+source: Lesson m14-l2 of this course.
+unverified: The danger signs are those in the CBIO-MCH-Register as built in December 2026, put into simple words for this lesson. They must be checked against each country's Ministry of Health guidelines, which come first.
+unverified: The lesson names the signs to know by heart and says that the register lists the rest (fever for seven days or more, blood in the stool, diarrhea for fourteen days or more). The choice of which to name was made for this lesson.
+unverified: The steps for helping a family to go (who goes, how they travel, who stays with the other children) were written for this lesson.
+
+== intro | Welcome
+V: icon | guide
+C: Danger signs.
+N: Hello again. I am your guide.
+Today's lesson can save a life.
+A danger sign tells you that a mother or a child may die without help today. You will learn the signs. You will learn what to do when you see one.
+You do not give medicine. Your work is to find the danger early, and to help the family get to the health facility fast.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: A new baby has stopped feeding.
+N: First, try a question. It is fine to get it wrong.
+A baby is five days old. He has not fed since the morning. What should the family do? Tap one answer.
+The first answer is: go to the health facility now. The second answer is: wait and see tomorrow.
+MCQ[14.5]: A baby is five days old. He has not fed since the morning. What should the family do?
++ {clinic} Go to the health facility now
+- {calendar} Wait and see tomorrow
+! A new baby who stops feeding is in danger. Go now.
+
+== teach | Danger signs in a child
+V: icon | baby ; warning
+C: Cannot drink. Vomits everything. Fits. Very sleepy. Fast breathing.
+N: Here are the danger signs in a child. Learn them by heart.
+The child cannot drink or breastfeed.
+The child vomits everything.
+The child has fits.
+The child is very sleepy, or you cannot wake the child.
+The child breathes fast, or breathing is hard.
+The chest pulls in with each breath.
+Both feet are swollen.
+Your register lists a few more. It asks you about each one at every visit.
+If you see any one of these signs, the child must go to the health facility now.
+
+== teach | Counting breaths
+V: icon | listen ; baby
+C: Count for one full minute.
+N: How do you know if a child breathes fast? You count.
+Wait until the child is calm. Watch the chest or the belly. Count each breath for one full minute. Your register has a counter to help you.
+For a baby under two months, sixty breaths or more is fast.
+For a baby from two months up to one year, fifty or more is fast.
+For a child from one year to four years, forty or more is fast.
+Your register tells you if the number is fast. Fast breathing is a danger sign.
+
+== teach | A child with diarrhea
+V: icon | water ; baby
+C: Sunken eyes. Skin that goes back slowly.
+N: When a child has diarrhea, the body loses water. Look for two signs.
+One. The eyes are sunken. Ask the mother: do the eyes look different from usual?
+Two. Pinch the skin of the belly gently, and let go. If the skin goes back slowly, that is a sign.
+If you see one of these signs, the child must go to the health facility now.
+Tell the mother to give the child small sips of rehydration drink now, and on the way.
+
+== practice | Check what you heard
+V: icon | question
+C: Diarrhea and sunken eyes.
+N: Here is a question.
+A child has diarrhea. Her eyes are sunken. What do you tell the mother? Tap one answer.
+The first answer is: stop giving her drinks. The second answer is: go to the health facility now, and give small sips on the way. The third answer is: wait for three days.
+MCQ[14.5]: A child has diarrhea. Her eyes are sunken. What do you tell the mother?
++ {clinic} Go to the health facility now, and give small sips on the way
+- {cross} Stop giving her drinks
+- {calendar} Wait for three days
+! Sunken eyes with diarrhea is a danger sign. Go now, and keep giving small sips.
+
+== teach | Danger signs in a new baby
+V: icon | baby ; heart
+C: Not feeding. Hot or cold. Fits. Fast breathing. Not moving.
+N: A new baby can get very sick in a few hours. Here are the danger signs.
+The baby is not feeding well, or has stopped feeding.
+The baby feels hot, or feels cold.
+The baby has fits.
+The baby breathes fast. Sixty or more in one minute.
+The baby moves only when you touch him, or does not move.
+The palms of the hands or the bottoms of the feet are yellow.
+The cord is red, or has pus.
+Any one of these signs means: go now.
+
+== teach | Danger signs in a mother
+V: icon | pregnant ; mother
+C: Bleeding. Bad headache. Fits. Fever. Swelling. Baby not moving.
+N: A pregnant woman is in danger if she has any of these signs.
+Bleeding.
+A very bad headache, or she cannot see clearly.
+Fits.
+Fever.
+Swelling of the face or the hands.
+The baby inside moves less, or does not move.
+Her waters have broken.
+Very bad pain in the belly.
+After the birth, a mother is in danger if she bleeds a lot, has fever, has a discharge that smells bad, or has a very bad headache or fits.
+Teach every pregnant woman and her family these signs before the birth.
+
+== teach | What you do
+V: icon | clinic ; phone
+C: Stop. Say it plainly. Help them go. Tell your supervisor. Go back.
+N: When you find a danger sign, here is what you do.
+Stop the visit. Do not teach your lesson.
+Tell the family plainly: this is a danger sign. You must go to the health facility now.
+Help them to go. Ask: who will go with her? How will you get there? Who will stay with the other children?
+Tell your supervisor.
+Record it in your register. The register keeps the name at the top of your list.
+Go back the same day or the next day. Did they go? What did the health worker say?
+
+== practice | Check what you heard
+V: icon | question
+C: The family wants to wait.
+N: Here are two questions.
+You find a danger sign. The family says: we will go tomorrow. What do you do? Tap one answer.
+The first answer is: agree, and leave. The second answer is: write it down, and go to your next visit. The third answer is: ask what is stopping them, and help them to go now.
+MCQ[14.5]: You find a danger sign. The family says: we will go tomorrow. What do you do?
++ {handshake} Ask what is stopping them, and help them to go now
+- {cross} Agree, and leave
+- {register} Write it down, and go to your next visit
+! Tomorrow may be too late. Find out what is stopping them, and help.
+MCQ[14.5]: Do you give medicine to a sick child?
++ {clinic} No. You help the family get to the health facility
+- {check} Yes, always
+! You find the danger and help the family to go. The health facility gives the care.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if you are not sure it is a danger sign? || Tell your supervisor now. If you cannot reach her, send the family to the health facility. It is better to go and find that all is well.
+W: What if the family did not go? || Ask why. Listen. Help with what is stopping them. Tell your supervisor the same day.
+W: What if the child comes home and is still sick? || Check the danger signs again. If you see one, the child must go back. Tell your supervisor.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[14.5]: Which of these is a danger sign in a child?
++ {warning} The child cannot drink or breastfeed
+- {check} The child plays and eats well
+- {baby} The child cries when hungry
+! A child who cannot drink or breastfeed must go to the health facility now.
+MCQ[14.5]: For how long do you count a child's breaths?
++ {calendar} One full minute
+- {cross} A few breaths only
+! Count for one full minute, when the child is calm.
+MCQ[14.5]: A new baby feels cold and does not want to feed. What is this?
++ {warning} A danger sign. Go now
+- {check} Normal for a new baby
+! Feeling cold and not feeding are danger signs in a new baby.
+MCQ[14.5]: A pregnant woman has a very bad headache and cannot see clearly. What should she do?
++ {clinic} Go to the health facility now
+- {bed} Rest at home for a week
+- {water} Drink more water and wait
+! A very bad headache with trouble seeing is a danger sign in pregnancy.
+MCQ[14.5]: What do you do with your lesson when you find a danger sign?
++ {cross} Stop. The lesson waits for another day
+- {book} Teach it quickly first
+! A danger sign comes first.
+MCQ[14.5]: After you send a family to the health facility, what do you do?
++ {road} Go back the same day or the next day to see what happened
+- {calendar} Wait for your next scheduled visit
+! Go back soon. If they did not go, find out why and help.
+MCQ[14.5]: When do you teach a pregnant woman the danger signs?
++ {pregnant} Before the birth
+- {baby} When the child is two years old
+! Teach her and her family before the birth, so that they know when to go.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. Learn the danger signs by heart. When you see one, stop, and help the family go now. Then go back to see what happened.
+Your supervisor has a page with all the danger signs. Ask to see it.
+In your next lesson, you will learn how your register tells you whom to visit.

@@ -1,0 +1,475 @@
+{
+"id": "m14-c1",
+"comps": [
+"14.1",
+"14.2",
+"14.6",
+"14.7"
+],
+"sources": [
+"CBIO+ Learning Activities page (project document), activity 4, \"Steps of a home visit\" (the eight steps; danger signs come before teaching) and activity 1, \"Amina's baby is drinking water\" (talking with the mother-in-law; no water before six months).",
+"Handover note of 22 December 2026, as recorded in the task brief: 11 scheduled CHW home visits of 60 minutes each.",
+"CBIO+ MCH Register user manual (version 0.57), \"Who uses it\" and sections 4.2 and 4.3: the volunteer's monthly visit; the CHW's scheduled visits; the visit form; counselling pages; what happens when a danger sign is tapped.",
+"Lesson m14-l1 of this course."
+],
+"unverified": [
+"The course teaches eleven scheduled visits. The Register's Kenya set-up schedules ten. The lesson says \"eleven\" and tells the CHW that her register shows when each is due.",
+"The lesson describes the steps with a register on a phone or tablet. A project on paper needs its own version, which the supervisor would show.",
+"The words suggested for speaking with a grandmother are adapted from the Amina scenario."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "The steps of a home visit.",
+"nar": "Hello again. I am your guide.\nThe home visit is the center of your work. In a home, you can see how a mother and her child are doing. You can teach. You can find a child in danger.\nToday you will learn the steps of a home visit. They are the same at every visit. When you know them well, you can give your mind to the family.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "You arrive at a home for a visit. What do you do first?",
+"why": "Greet the family first. Say why you have come today.",
+"opts": [
+{
+"t": "Greet the family and say why you have come",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Begin the lesson at once",
+"ok": false,
+"icon": "book"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "What do you do first?",
+"nar": "First, try a question. It is fine to get it wrong.\nYou arrive at a home for a visit. What do you do first? Tap one answer.\nThe first answer is: begin the lesson at once. The second answer is: greet the family and say why you have come."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Your visits",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; mother ; baby"
+]
+},
+"cap": "Eleven visits, from pregnancy to two years.",
+"nar": "You visit each mother eleven times. Each visit takes about one hour.\nThe visits begin when she is pregnant. They go on until her child is two years old.\nMany visits come close together when the baby is new. That is when a baby is in the most danger.\nYour register shows you when each visit is due.\nYour volunteers also visit each home every month. Their visits are short. Yours are longer."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Steps one and two",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; talk"
+]
+},
+"cap": "One: greet. Two: ask about last time.",
+"nar": "Step one. Greet the family. Say why you have come today.\nStep two. Open the family's page in your register. Ask about last time.\nAt the last visit, the family agreed to try one small thing. Ask how it went.\nIf they did it, praise them. If they did not, ask what made it hard. Do not scold.\nTap the answer in your register."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Step three: check for danger",
+"visual": {
+"type": "icon",
+"args": [
+"warning ; heart"
+]
+},
+"cap": "Three: check for danger signs first.",
+"nar": "Step three. Check for danger signs.\nYour register shows the signs to ask about. Go through them one by one.\nDo this before you teach. Why? Because a sick mother or child must get help first. A lesson can wait. A danger sign cannot.\nIf you find a danger sign, stop. Help the family go to the health facility now.\nYou will learn the danger signs in your next lesson."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "You find a danger sign before you teach your lesson. What do you do?",
+"why": "A danger sign comes first. The lesson waits for another day.",
+"opts": [
+{
+"t": "Help the family go to the health facility now",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Teach the lesson first",
+"ok": false,
+"icon": "book"
+},
+{
+"t": "Come back next week",
+"ok": false,
+"icon": "calendar"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "You find a danger sign.",
+"nar": "Here is a question.\nYou find a danger sign before you teach your lesson. What do you do? Tap one answer.\nThe first answer is: help the family go to the health facility now. The second answer is: teach the lesson first. The third answer is: come back next week."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Steps four and five",
+"visual": {
+"type": "icon",
+"args": [
+"flipchart ; listen"
+]
+},
+"cap": "Four: teach. Five: ask what is hard.",
+"nar": "Step four. Teach the lesson for this visit. Your register shows you which one. Use the picture page. Ask the family what they see in the picture.\nStep five. Ask what could make this hard to do.\nA mother may say: I have no soap. Or: my husband will not agree. Or: I have no time.\nListen. Then look for an answer together. The best answers often come from the family."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Step six: one small action",
+"visual": {
+"type": "icon",
+"args": [
+"check ; family"
+]
+},
+"cap": "Six: agree on one small thing to try.",
+"nar": "Step six. Agree on one small thing the family will try before your next visit.\nOnly one. A family that is asked to change five things will change none.\nAsk: who decides this in your home? Often it is not the mother alone. It may be her husband, or the grandmother.\nIf the grandmother decides, talk with her too. Thank her for caring for the child. Ask what she has seen. Tell her why you ask for this change. Ask for her help.\nNever tell an elder that her ways are wrong. She will stop listening.\nTap the action in your register, so that you can ask about it next time."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Steps seven and eight",
+"visual": {
+"type": "icon",
+"args": [
+"register ; calendar"
+]
+},
+"cap": "Seven: close the visit. Eight: say when you will come back.",
+"nar": "Step seven. Close the visit in your register. Check that every question has an answer. When you save, the register sets the day of your next visit.\nStep eight. Tell the family when you will come back. Thank them. Say goodbye.\nThat is the whole visit. Greet. Ask about last time. Check for danger. Teach. Ask what is hard. Agree on one thing. Close. Say when you will return."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "The grandmother says: I give him water, as we always did. What do you do?",
+"why": "Thank her and explain. A baby needs only breast milk for six months. When she feels respected, she can become your helper.",
+"opts": [
+{
+"t": "Thank her for her care, tell her why breast milk alone is best, and ask for her help",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell her that her ways are wrong",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Say nothing",
+"ok": false,
+"icon": "road"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "How many new things do you ask a family to try at one visit?",
+"why": "One small thing. Then you ask about it at the next visit.",
+"opts": [
+{
+"t": "One small thing",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Five things",
+"ok": false,
+"icon": "group"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The grandmother gives the baby water.",
+"nar": "Here are two questions.\nA baby is four months old. The grandmother says: I give him water, as we always did. What do you do? Tap one answer.\nThe first answer is: tell her that her ways are wrong. The second answer is: say nothing. The third answer is: thank her for her care, tell her why breast milk alone is best, and ask for her help."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the mother is not at home?",
+"a": "Ask the family or the volunteer when she will be home. Come back at that time. Do not do the visit with someone else in her place."
+},
+{
+"q": "What if the family did not do what they agreed last time?",
+"a": "Do not scold. Ask what made it hard. Choose something smaller, or talk with the person who decides."
+},
+{
+"q": "What if the mother asks you something you do not know?",
+"a": "Say: I do not know. I will ask and tell you next time. Then ask your supervisor."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "How many times do you visit each mother?",
+"why": "Eleven visits, each about one hour.",
+"opts": [
+{
+"t": "Eleven times, from pregnancy until the child is two",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "One time only",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Only when the child is sick",
+"ok": false,
+"icon": "clinic"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "When do many of your visits come close together?",
+"why": "A new baby is in the most danger, so you visit often in the first days.",
+"opts": [
+{
+"t": "When the baby is new",
+"ok": true,
+"icon": "baby"
+},
+{
+"t": "When the child starts school",
+"ok": false,
+"icon": "family"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "What do you ask about at the start of each visit?",
+"why": "Ask how it went. Praise them if they did it.",
+"opts": [
+{
+"t": "The one small thing the family agreed to try last time",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "How much the family earns",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "Do you check for danger signs before or after you teach?",
+"why": "Before. A sick mother or child must get help first.",
+"opts": [
+{
+"t": "Before",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "After",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "What is the last thing you do at a visit?",
+"why": "Close the visit, say when you will return, and say goodbye.",
+"opts": [
+{
+"t": "Tell the family when you will come back, and say goodbye",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Teach a second lesson",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "A mother says she cannot do what you ask. What do you do?",
+"why": "Listen first. The best answers often come from the family.",
+"opts": [
+{
+"t": "Ask what makes it hard, and look for an answer together",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Tell her she must",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Leave",
+"ok": false,
+"icon": "road"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "Who do you talk with about a new action?",
+"why": "The husband or the grandmother often decides. Talk with them too.",
+"opts": [
+{
+"t": "The mother, and the person who decides in the home",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "Only the mother, always",
+"ok": false,
+"icon": "mother"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember the eight steps. Greet. Ask about last time. Check for danger. Teach. Ask what is hard. Agree on one thing. Close. Say when you will return.\nYour team can practise a home visit together. Ask your supervisor.\nIn your next lesson, you will learn the danger signs."
+}
+],
+"module": 14,
+"title": "The steps of a home visit",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 797
+}

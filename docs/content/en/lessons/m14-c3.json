@@ -1,0 +1,464 @@
+{
+"id": "m14-c3",
+"comps": [
+"14.3",
+"14.4"
+],
+"sources": [
+"CBIO+ MCH Register user manual (version 0.57), sections 4.1, 4.2, 4.3 and 5.1: the Due list opens first; each card is one woman or child; red, amber and green cards; one blue button on each card; reminders by text or call; requests for support from volunteers; referrals not yet completed; deaths that need a verbal autopsy; the order of the CHW's list.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapters 6 and 7: families at high risk are visited first and more often.",
+"Lesson m14-l2 of this course."
+],
+"unverified": [
+"The lesson describes the Register's list. A project on paper would make a list each week with the supervisor. The lesson says so in one sentence.",
+"The order taught (a danger sign reported today, then a new baby, then a referral not finished, then a late visit, then other visits) was set out for this course from the Register's colors and the description of the CHW's list.",
+"The list of families who need the CHW most combines the 2005 manual's criteria with the Register's flags, in simple words.",
+"The manual gives an overdue vaccine as the example of an amber card. That a missed antenatal check is also amber is inferred from the list of reminders. The advice for a tablet that does not work was written for this lesson.",
+"Button names follow the manual of 16 December 2026 and may change."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Your list of visits.",
+"nar": "Hello again. I am your guide.\nEach morning you ask: whom do I visit today? Whom do I visit first?\nYour register helps you. It keeps a list of every mother and child who needs you now. It is called the Due list.\nToday you will learn how to read your list, and how to choose who comes first.\nIf your project uses paper, you and your supervisor make this list together each week. The order is the same.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "You have two visits today. Whom do you visit first?",
+"why": "The baby born yesterday. The first days of life are the most dangerous.",
+"opts": [
+{
+"t": "The baby born yesterday",
+"ok": true,
+"icon": "baby"
+},
+{
+"t": "The child of nine months",
+"ok": false,
+"icon": "family"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who comes first?",
+"nar": "First, try a question. It is fine to get it wrong.\nYou have two visits today. One is a child of nine months. One is a baby born yesterday. Whom do you visit first? Tap one answer.\nThe first answer is: the child of nine months. The second answer is: the baby born yesterday."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Your list",
+"visual": {
+"type": "icon",
+"args": [
+"register ; phone"
+]
+},
+"cap": "One card for each mother or child.",
+"nar": "When you open your register, your list comes first.\nEach card on the list is one mother or one child.\nEach card tells you why that person is on your list. A visit is due. A vaccine is late. A referral is not finished.\nEach card has one blue button. The button is your next step. Often it says: Start visit.\nThe cards have three colors. Red, amber and green."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Red cards",
+"visual": {
+"type": "icon",
+"args": [
+"warning ; baby"
+]
+},
+"cap": "Red means urgent. Go first.",
+"nar": "Red means urgent. Go to these first.\nA card is red when a mother or child was sent to the health facility, and we do not yet know what happened.\nA card is red when a baby is in the first week of life.\nDo not leave a red card for tomorrow.\nAnd one thing comes even before the red cards. If a volunteer or a family tells you today that someone has a danger sign, go there now."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Amber and green cards",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; check"
+]
+},
+"cap": "Amber needs care soon. Green is due now.",
+"nar": "Amber means: this needs your care soon.\nA card is amber when a vaccine is late. Or when a pregnant woman has missed her check at the health facility.\nFor some amber cards, the blue button says: Text or call. You can remind the mother by phone. If she has no phone, remind her at your next visit.\nGreen means: a visit is due now.\nA green card is still important. If you leave it too long, the visit will be late."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "What does a red card mean?",
+"why": "Red means urgent. Go to these first.",
+"opts": [
+{
+"t": "Urgent, go first",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "This can wait a month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "The visit is finished",
+"ok": false,
+"icon": "check"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "What does red mean?",
+"nar": "Here is a question.\nWhat does a red card mean? Tap one answer.\nThe first answer is: urgent, go first. The second answer is: this can wait a month. The third answer is: the visit is finished."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Who needs you most",
+"visual": {
+"type": "icon",
+"args": [
+"family ; heart"
+]
+},
+"cap": "New babies. Small babies. Mothers near birth. Children with no vaccine.",
+"nar": "Some mothers and children need you more than others.\nA new baby in the first week.\nA baby who was born small.\nA woman who is close to giving birth.\nA child who has had no vaccine.\nA child whose arm measure is small.\nA family that has lost a child or a mother.\nAnd the homes that are far away, or very poor.\nVisit them first, and visit them more often.\nBe careful with the homes that are far. It is easy to leave them for another day. But they are often the ones who need you most."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Plan your day",
+"visual": {
+"type": "icon",
+"args": [
+"map ; road"
+]
+},
+"cap": "Start at the top of the list.",
+"nar": "Here is how to plan your day.\nStart at the top of your list. The register puts the most urgent cards first.\nFirst, any danger sign you hear about today.\nThen new babies in their first week.\nThen a mother or child who was sent to the health facility, if you have no news.\nThen visits that are late.\nThen the other visits that are due.\nAfter that, look at your map. Plan a path that lets you reach them.\nDo not choose your visits by which homes are near. Choose by who needs you most."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Other things on your list",
+"visual": {
+"type": "icon",
+"args": [
+"volunteer ; talk"
+]
+},
+"cap": "Your volunteers may ask for your help.",
+"nar": "Your list has other things too.\nA volunteer may ask for your help with a family. Her request comes to your list. Go with her, or go for her.\nWhen a child or a mother has died, the list reminds you of the talk with the family that comes later.\nThe list also reminds you to record your Care Group meetings.\nLook at your whole list each morning. Look again before you go home."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "You have three things to do. Whom do you see first?",
+"why": "Fits are a danger sign. Go now. Next, find out about the child you sent to the health facility.",
+"opts": [
+{
+"t": "A child with fits, reported to you just now",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "A visit at nine months that is due this week",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "A child you sent to the health facility three days ago",
+"ok": false,
+"icon": "clinic"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which homes are easy to leave for another day, but often need you most?",
+"why": "Do not choose by which homes are near. Choose by who needs you most.",
+"opts": [
+{
+"t": "The homes that are far away",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "The homes next to yours",
+"ok": false,
+"icon": "houses"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Three visits. Who is first?",
+"nar": "Here are two questions.\nYou have three things to do. Whom do you see first? Tap one answer.\nThe first answer is: a visit at nine months that is due this week. The second answer is: a child you sent to the health facility three days ago. The third answer is: a child with fits, reported to you just now."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if you have more visits than you can do in a day?",
+"a": "Do the red cards first. Then tell your supervisor. Do not make the visits shorter. She will help you plan."
+},
+{
+"q": "What if a family on your list has moved away?",
+"a": "Ask the neighbors and your volunteer where they went. Tell your supervisor, so that the record can be changed."
+},
+{
+"q": "What if your tablet does not work?",
+"a": "Use paper for the day. Visit the urgent families from memory. Tell your supervisor, and put the visits in the register when the tablet works again."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "What is on each card of your list?",
+"why": "Each card is one mother or one child, and says why she or he is on your list.",
+"opts": [
+{
+"t": "One mother or one child who needs you",
+"ok": true,
+"icon": "mother"
+},
+{
+"t": "The price of medicine",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "A baby is in the first week of life. What color is the card?",
+"why": "Red. A new baby is urgent.",
+"opts": [
+{
+"t": "Red",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "Green",
+"ok": false,
+"icon": "check"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "A vaccine is late. What can you do from the card?",
+"why": "The blue button lets you send a text or make a call. If she has no phone, remind her at your next visit.",
+"opts": [
+{
+"t": "Text or call the mother to remind her",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Take the child off your list",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "Where do you start each morning?",
+"why": "Start at the top. The most urgent cards come first.",
+"opts": [
+{
+"t": "At the top of your list",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "At the home nearest to yours",
+"ok": false,
+"icon": "houses"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which of these needs you most?",
+"why": "A small baby needs warmth, feeding and more visits.",
+"opts": [
+{
+"t": "A baby who was born small",
+"ok": true,
+"icon": "baby"
+},
+{
+"t": "A healthy child of four years",
+"ok": false,
+"icon": "family"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A family lost a baby last year. The mother is pregnant again. What do you do?",
+"why": "This family needs you more. Visit early and often.",
+"opts": [
+{
+"t": "Visit her early and often",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Visit her like any other family",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "You cannot finish your list today. What do you do?",
+"why": "Do the urgent visits. Then ask your supervisor to help you plan.",
+"opts": [
+{
+"t": "Do the red cards, and tell your supervisor",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Make every visit very short",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. Red cards come first. A danger sign reported today comes before everything. And do not choose by which homes are near.\nYour supervisor will go through your list with you on your own tablet."
+}
+],
+"module": 14,
+"title": "Your due list in the register",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 823
+}

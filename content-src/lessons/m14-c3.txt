@@ -1,0 +1,170 @@
+comps: 14.3, 14.4
+source: CBIO+ MCH Register user manual (version 0.57), sections 4.1, 4.2, 4.3 and 5.1: the Due list opens first; each card is one woman or child; red, amber and green cards; one blue button on each card; reminders by text or call; requests for support from volunteers; referrals not yet completed; deaths that need a verbal autopsy; the order of the CHW's list.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapters 6 and 7: families at high risk are visited first and more often.
+source: Lesson m14-l2 of this course.
+unverified: The lesson describes the Register's list. A project on paper would make a list each week with the supervisor. The lesson says so in one sentence.
+unverified: The order taught (a danger sign reported today, then a new baby, then a referral not finished, then a late visit, then other visits) was set out for this course from the Register's colors and the description of the CHW's list.
+unverified: The list of families who need the CHW most combines the 2005 manual's criteria with the Register's flags, in simple words.
+unverified: The manual gives an overdue vaccine as the example of an amber card. That a missed antenatal check is also amber is inferred from the list of reminders. The advice for a tablet that does not work was written for this lesson.
+unverified: Button names follow the manual of 16 December 2026 and may change.
+
+== intro | Welcome
+V: icon | guide
+C: Your list of visits.
+N: Hello again. I am your guide.
+Each morning you ask: whom do I visit today? Whom do I visit first?
+Your register helps you. It keeps a list of every mother and child who needs you now. It is called the Due list.
+Today you will learn how to read your list, and how to choose who comes first.
+If your project uses paper, you and your supervisor make this list together each week. The order is the same.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Who comes first?
+N: First, try a question. It is fine to get it wrong.
+You have two visits today. One is a child of nine months. One is a baby born yesterday. Whom do you visit first? Tap one answer.
+The first answer is: the child of nine months. The second answer is: the baby born yesterday.
+MCQ[14.4]: You have two visits today. Whom do you visit first?
++ {baby} The baby born yesterday
+- {family} The child of nine months
+! The baby born yesterday. The first days of life are the most dangerous.
+
+== teach | Your list
+V: icon | register ; phone
+C: One card for each mother or child.
+N: When you open your register, your list comes first.
+Each card on the list is one mother or one child.
+Each card tells you why that person is on your list. A visit is due. A vaccine is late. A referral is not finished.
+Each card has one blue button. The button is your next step. Often it says: Start visit.
+The cards have three colors. Red, amber and green.
+
+== teach | Red cards
+V: icon | warning ; baby
+C: Red means urgent. Go first.
+N: Red means urgent. Go to these first.
+A card is red when a mother or child was sent to the health facility, and we do not yet know what happened.
+A card is red when a baby is in the first week of life.
+Do not leave a red card for tomorrow.
+And one thing comes even before the red cards. If a volunteer or a family tells you today that someone has a danger sign, go there now.
+
+== teach | Amber and green cards
+V: icon | calendar ; check
+C: Amber needs care soon. Green is due now.
+N: Amber means: this needs your care soon.
+A card is amber when a vaccine is late. Or when a pregnant woman has missed her check at the health facility.
+For some amber cards, the blue button says: Text or call. You can remind the mother by phone. If she has no phone, remind her at your next visit.
+Green means: a visit is due now.
+A green card is still important. If you leave it too long, the visit will be late.
+
+== practice | Check what you heard
+V: icon | question
+C: What does red mean?
+N: Here is a question.
+What does a red card mean? Tap one answer.
+The first answer is: urgent, go first. The second answer is: this can wait a month. The third answer is: the visit is finished.
+MCQ[14.4]: What does a red card mean?
++ {warning} Urgent, go first
+- {calendar} This can wait a month
+- {check} The visit is finished
+! Red means urgent. Go to these first.
+
+== teach | Who needs you most
+V: icon | family ; heart
+C: New babies. Small babies. Mothers near birth. Children with no vaccine.
+N: Some mothers and children need you more than others.
+A new baby in the first week.
+A baby who was born small.
+A woman who is close to giving birth.
+A child who has had no vaccine.
+A child whose arm measure is small.
+A family that has lost a child or a mother.
+And the homes that are far away, or very poor.
+Visit them first, and visit them more often.
+Be careful with the homes that are far. It is easy to leave them for another day. But they are often the ones who need you most.
+
+== teach | Plan your day
+V: icon | map ; road
+C: Start at the top of the list.
+N: Here is how to plan your day.
+Start at the top of your list. The register puts the most urgent cards first.
+First, any danger sign you hear about today.
+Then new babies in their first week.
+Then a mother or child who was sent to the health facility, if you have no news.
+Then visits that are late.
+Then the other visits that are due.
+After that, look at your map. Plan a path that lets you reach them.
+Do not choose your visits by which homes are near. Choose by who needs you most.
+
+== teach | Other things on your list
+V: icon | volunteer ; talk
+C: Your volunteers may ask for your help.
+N: Your list has other things too.
+A volunteer may ask for your help with a family. Her request comes to your list. Go with her, or go for her.
+When a child or a mother has died, the list reminds you of the talk with the family that comes later.
+The list also reminds you to record your Care Group meetings.
+Look at your whole list each morning. Look again before you go home.
+
+== practice | Check what you heard
+V: icon | question
+C: Three visits. Who is first?
+N: Here are two questions.
+You have three things to do. Whom do you see first? Tap one answer.
+The first answer is: a visit at nine months that is due this week. The second answer is: a child you sent to the health facility three days ago. The third answer is: a child with fits, reported to you just now.
+MCQ[14.4]: You have three things to do. Whom do you see first?
++ {warning} A child with fits, reported to you just now
+- {calendar} A visit at nine months that is due this week
+- {clinic} A child you sent to the health facility three days ago
+! Fits are a danger sign. Go now. Next, find out about the child you sent to the health facility.
+MCQ[14.3]: Which homes are easy to leave for another day, but often need you most?
++ {road} The homes that are far away
+- {houses} The homes next to yours
+! Do not choose by which homes are near. Choose by who needs you most.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if you have more visits than you can do in a day? || Do the red cards first. Then tell your supervisor. Do not make the visits shorter. She will help you plan.
+W: What if a family on your list has moved away? || Ask the neighbors and your volunteer where they went. Tell your supervisor, so that the record can be changed.
+W: What if your tablet does not work? || Use paper for the day. Visit the urgent families from memory. Tell your supervisor, and put the visits in the register when the tablet works again.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[14.4]: What is on each card of your list?
++ {mother} One mother or one child who needs you
+- {money} The price of medicine
+! Each card is one mother or one child, and says why she or he is on your list.
+MCQ[14.4]: A baby is in the first week of life. What color is the card?
++ {warning} Red
+- {check} Green
+! Red. A new baby is urgent.
+MCQ[14.4]: A vaccine is late. What can you do from the card?
++ {phone} Text or call the mother to remind her
+- {cross} Take the child off your list
+! The blue button lets you send a text or make a call. If she has no phone, remind her at your next visit.
+MCQ[14.4]: Where do you start each morning?
++ {register} At the top of your list
+- {houses} At the home nearest to yours
+! Start at the top. The most urgent cards come first.
+MCQ[14.3]: Which of these needs you most?
++ {baby} A baby who was born small
+- {family} A healthy child of four years
+! A small baby needs warmth, feeding and more visits.
+MCQ[14.3]: A family lost a baby last year. The mother is pregnant again. What do you do?
++ {heart} Visit her early and often
+- {calendar} Visit her like any other family
+! This family needs you more. Visit early and often.
+MCQ[14.4]: You cannot finish your list today. What do you do?
++ {phone} Do the red cards, and tell your supervisor
+- {cross} Make every visit very short
+! Do the urgent visits. Then ask your supervisor to help you plan.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. Red cards come first. A danger sign reported today comes before everything. And do not choose by which homes are near.
+Your supervisor will go through your list with you on your own tablet.
