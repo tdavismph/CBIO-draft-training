@@ -1,0 +1,151 @@
+title: Unit test 3: Modules 8 to 10
+draw: 10
+comps: 8.3, 8.4, 8.7, 9.1, 9.2, 9.4, 10.3, 10.4, 10.6, 10.7
+source: The lessons of Modules 8 to 10 and the sources listed in them. Every case in this test was written for the course.
+unverified: The cases are invented. The keyed answers apply what the lessons teach. The answers on what a baseline justifies saying (8.7), on the three tests for an intervention (9.2) and on comparing two survey results (10.6) rest on lessons whose reasoning is marked for review.
+
+== intro | Unit test 3
+N: This test covers Modules 8 to 10. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases.
+
+== check | Cases
+N: Read each case and choose or work out the best answer.
+CALC[8.3|M]: A census records 750 live births in the past 12 months. Households reported 21 deaths before 28 days of age, 24 more deaths before the first birthday, and 15 deaths at ages 1 to 4.
+? Neonatal mortality rate = 28 ~ 0.5 | per 1,000 live births
+? Infant mortality rate = 60 ~ 0.5 | per 1,000 live births
+? Under-five mortality rate = 80 ~ 0.5 | per 1,000 live births
+! Neonatal: 21 / 750 x 1,000 = 28. Infant: (21 + 24) / 750 x 1,000 = 60. Under five: (21 + 24 + 15) / 750 x 1,000 = 80.
+
+CALC[8.3|M]: Zone A has 200 live births and 22 deaths under five. Zone B has 600 live births and 42 deaths under five. What is the under-five mortality rate for the two zones together?
+? Under-five mortality rate = 80 ~ 0.5 | per 1,000 live births
+! Add the deaths: 22 + 42 = 64. Add the births: 200 + 600 = 800. 64 / 800 x 1,000 = 80. Averaging the two zone rates (110 and 70) would give 90, which is wrong.
+
+CALC[8.4|M]: A project area has 18,000 people. The birth rate is 35 for every 1,000 people. The under-five mortality rate is 100 for every 1,000 live births.
+? Births expected in one year = 630 ~ 1 | births
+? Deaths under five expected in one year = 63 ~ 0.5 | deaths
+! Births: 18,000 x 35 / 1,000 = 630. Deaths: 630 x 100 / 1,000 = 63, a little more than one each week.
+
+CALC[8.4|M]: An area expects 800 births a year. The national maternal mortality ratio is 250 for every 100,000 live births. How many deaths of mothers should the team expect in a year?
+? Deaths of mothers expected in one year = 2 ~ 0.1 | deaths
+! 800 x 250 / 100,000 = 2. With so few, no trend can be judged in one year, and each death is reviewed.
+
+MCQ[8.7|M]: Your baseline found 12 child deaths among 150 births in one village and 9 among 150 in the next. A leader asks you to announce which village is worse. What do you say?
++ The numbers are too small to compare. Here is the pattern for the whole area
+- The first village is worse, by 20 points
+- The second village is worse
+- Both villages are the worst in the district
+! One or two deaths would reverse the order. Report the whole area and the pattern by age.
+
+MCQ[8.7|M]: After one year of registration your rate is 62. The recalled baseline was 88. A journalist asks whether the project has cut child deaths by 30 percent. Which answer is most accurate?
++ "The rate is lower, which is encouraging. The two figures were measured differently and the numbers are small, so we will know more after another year or two."
+- "Yes. We cut child deaths by 30 percent."
+- "No. Nothing has changed."
+- "The baseline was a mistake."
+! Give both figures and how each was measured. Check for missed deaths. One year does not carry a claim of cause.
+
+MCQ[9.1]: The baseline shows that most child deaths follow diarrhea between 6 and 24 months of age. The community's first request is a new classroom. What should the team do?
++ Acknowledge the request and carry it to those who can act on it, and agree health priorities with the community that include diarrhea
+- Build the classroom with health funds
+- Tell the community that a classroom is not a health matter and move on
+- Wait until the community asks for something about health
+! Both lists are real. Say plainly what a health program can do, pass on what it cannot, and seek priorities that the data and the community support.
+
+MCQ[9.1]: Women in a group discussion name violence in the home as their greatest health concern. It does not appear in the mortality data. How should the team treat it?
++ As a real community priority, to be acknowledged and weighed with the data
+- As a mistake, because it is not in the data
+- As a matter for the police only
+- As a reason to cancel the baseline
+! The manual tells staff to acknowledge and accept local priorities and to balance them with the data and other demands.
+
+MCQ[9.1]: A team has listed eleven program priorities for its first year. What is the best advice?
++ Choose a small number that the team can deliver to every family who needs them
+- Keep all eleven, to satisfy everyone
+- Let each CHW choose her own
+- Choose the eleven cheapest
+! Dr. Perry speaks of a small number of program priorities, because a program can only do so much.
+
+MCQ[9.2]: Three interventions are proposed. Which is the strongest first choice?
++ Home visits to every newborn in the first days: newborn deaths are the main cause here, the CHWs can do it, and families welcome it
+- A surgical unit: wanted by leaders, but beyond the program's means
+- A campaign on a rare disease: easy to deliver, but not a cause of death here
+- A new uniform for CHWs
+! The first passes all three tests: it acts on a main cause, it can be delivered, and it is wanted.
+
+MCQ[9.2]: An intervention acts on a main cause of death and can be delivered, but families are suspicious of it. What should the team do first?
++ Explain it, listen to the concerns, and work with leaders before starting
+- Start at once, since the data support it
+- Abandon it
+- Offer payment to families who accept
+! The third test is whether the community wants it or accepts it once explained. Acceptance is built, not assumed.
+
+MCQ[9.4]: Which indicator is complete?
++ "Percentage of children 12 to 23 months who are fully immunized, from the child's card, among all children 12 to 23 months in the census"
+- "Children immunized this year: 410"
+- "Good immunization coverage in all villages"
+- "Percentage of children who are healthy"
+! It says what is counted, among whom, and where each number comes from.
+
+CALC[9.4]: The census lists 240 pregnant women who delivered in the past 12 months. Records show that 156 of them had at least three prenatal contacts before delivery. What is the coverage?
+? Coverage = 65 ~ 0.5 | percent
+! 156 / 240 x 100 = 65 percent. And 84 women were missed.
+
+MCQ[9.4]: A report says that coverage of vitamin A is 118 percent. What is the most likely cause?
++ The children counted on top are not all from the group counted beneath
+- The CHWs worked very hard
+- Children were given extra doses
+- Coverage above 100 percent is normal
+! The numerator and the denominator must describe the same group. Check the age group and whether the census is up to date.
+
+MCQ[10.3|M]: Your key indicator is exclusive breastfeeding. You plan to interview 100 mothers of children under two, drawn at random. What is the problem?
++ Only about a quarter will have an infant under six months, so the result will rest on too few answers
+- 100 is too many
+- Mothers of children under two cannot answer
+- There is no problem
+! Draw enough infants under six months for that indicator. The census list lets you sample that age group directly.
+
+MCQ[10.3|M]: Which group is asked about how diarrhea was treated?
++ Mothers of children who had diarrhea in the past two weeks
+- All mothers in the sample
+- Mothers of newborns only
+- Fathers
+! Only those children needed the care. The question is skipped for the rest.
+
+CALC[10.4|M]: You need 110 interviews. An interview takes 50 minutes and travel between chosen houses takes 25 minutes. Interviewers can spend five hours a day in the field. You have six interviewers, working alone.
+? Interviews by one interviewer in a day = 4 ~ 0 | interviews
+? Interviewer-days, rounded up = 28 ~ 0 | interviewer-days
+? Days in the field, rounded up = 5 ~ 0 | days
+! 300 minutes / 75 = 4 a day. 110 / 4 = 27.5, so 28 interviewer-days. 28 / 6 = 4.7, so 5 days, plus a spare day.
+
+MCQ[10.4|M]: Your field test shows that interviews take 80 minutes, twice what you planned. What should you do first?
++ Shorten the questionnaire to the questions that feed your indicators
+- Halve the sample
+- Tell interviewers to hurry
+- Skip the training to save days
+! A long questionnaire lowers the quality of answers and doubles the days. Remove questions that feed no indicator.
+
+MCQ[10.6|M]: A survey reports that 48 percent of mothers know two newborn danger signs, with a 95 percent range from 38 to 58. What is the best statement?
++ "About half of mothers know two danger signs. The true figure is very likely between 38 and 58 percent."
+- "Exactly 48 percent of mothers know two danger signs."
+- "Between 38 and 58 mothers were asked."
+- "The survey is unreliable and should be ignored."
+! The percentage is an estimate from a sample. The range shows how far it may be from the truth.
+
+MCQ[10.6|M]: A baseline shows 52 percent (range 42 to 62). A later survey shows 60 percent (range 50 to 70). What can the manager report?
++ The ranges overlap, so a change cannot yet be claimed
+- A rise of exactly 8 points
+- A fall
+- Proof that the program works
+! By the cautious rule, overlapping ranges mean the difference may be chance.
+
+MCQ[10.7|M]: A KPC shows: immunization 93 percent; mosquito net use by children 35 percent in an area where malaria is a leading cause of death; reported hand-washing 80 percent. Where should effort go first?
++ Mosquito net use: the gap is wide and it is tied to a main cause of death
+- Immunization, because it is the best result
+- Hand-washing, because 80 is not 100
+- All three equally
+! Protect what is high. Act where the gap is wide and tied to deaths. Treat reported hand-washing with care.
+
+MCQ[10.7|M]: Net use is low and the team does not know why. Two other behaviors are also low. What is the best next step?
++ Choose net use for a short study of the reasons now, and study the others later if needed
+- Start studies on all three at once
+- Teach families about nets without finding the reason
+- Repeat the KPC
+! Studies of barriers are chosen carefully and done from time to time, not all at the start.

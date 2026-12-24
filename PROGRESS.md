@@ -121,7 +121,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 10: KPC survey (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut3: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut3: checked.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|

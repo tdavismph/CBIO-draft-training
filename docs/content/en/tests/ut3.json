@@ -1,0 +1,592 @@
+{
+"id": "ut3",
+"title": "Unit test: baseline, priorities and the KPC survey",
+"draw": 10,
+"items": [
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "A census records 750 live births in the past 12 months. Households reported 21 deaths before 28 days of age, 24 more deaths before the first birthday, and 15 deaths at ages 1 to 4.",
+"paths": [
+"M"
+],
+"why": "Neonatal: 21 / 750 x 1,000 = 28. Infant: (21 + 24) / 750 x 1,000 = 60. Under five: (21 + 24 + 15) / 750 x 1,000 = 80.",
+"fields": [
+{
+"label": "Neonatal mortality rate",
+"ans": 28.0,
+"tol": 0.5,
+"unit": "per 1,000 live births"
+},
+{
+"label": "Infant mortality rate",
+"ans": 60.0,
+"tol": 0.5,
+"unit": "per 1,000 live births"
+},
+{
+"label": "Under-five mortality rate",
+"ans": 80.0,
+"tol": 0.5,
+"unit": "per 1,000 live births"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "Zone A has 200 live births and 22 deaths under five. Zone B has 600 live births and 42 deaths under five. What is the under-five mortality rate for the two zones together?",
+"paths": [
+"M"
+],
+"why": "Add the deaths: 22 + 42 = 64. Add the births: 200 + 600 = 800. 64 / 800 x 1,000 = 80. Averaging the two zone rates (110 and 70) would give 90, which is wrong.",
+"fields": [
+{
+"label": "Under-five mortality rate",
+"ans": 80.0,
+"tol": 0.5,
+"unit": "per 1,000 live births"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "A project area has 18,000 people. The birth rate is 35 for every 1,000 people. The under-five mortality rate is 100 for every 1,000 live births.",
+"paths": [
+"M"
+],
+"why": "Births: 18,000 x 35 / 1,000 = 630. Deaths: 630 x 100 / 1,000 = 63, a little more than one each week.",
+"fields": [
+{
+"label": "Births expected in one year",
+"ans": 630.0,
+"tol": 1.0,
+"unit": "births"
+},
+{
+"label": "Deaths under five expected in one year",
+"ans": 63.0,
+"tol": 0.5,
+"unit": "deaths"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "An area expects 800 births a year. The national maternal mortality ratio is 250 for every 100,000 live births. How many deaths of mothers should the team expect in a year?",
+"paths": [
+"M"
+],
+"why": "800 x 250 / 100,000 = 2. With so few, no trend can be judged in one year, and each death is reviewed.",
+"fields": [
+{
+"label": "Deaths of mothers expected in one year",
+"ans": 2.0,
+"tol": 0.1,
+"unit": "deaths"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Your baseline found 12 child deaths among 150 births in one village and 9 among 150 in the next. A leader asks you to announce which village is worse. What do you say?",
+"paths": [
+"M"
+],
+"why": "One or two deaths would reverse the order. Report the whole area and the pattern by age.",
+"opts": [
+{
+"t": "The numbers are too small to compare. Here is the pattern for the whole area",
+"ok": true
+},
+{
+"t": "The first village is worse, by 20 points",
+"ok": false
+},
+{
+"t": "The second village is worse",
+"ok": false
+},
+{
+"t": "Both villages are the worst in the district",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "After one year of registration your rate is 62. The recalled baseline was 88. A journalist asks whether the project has cut child deaths by 30 percent. Which answer is most accurate?",
+"paths": [
+"M"
+],
+"why": "Give both figures and how each was measured. Check for missed deaths. One year does not carry a claim of cause.",
+"opts": [
+{
+"t": "\"The rate is lower, which is encouraging. The two figures were measured differently and the numbers are small, so we will know more after another year or two.\"",
+"ok": true
+},
+{
+"t": "\"Yes. We cut child deaths by 30 percent.\"",
+"ok": false
+},
+{
+"t": "\"No. Nothing has changed.\"",
+"ok": false
+},
+{
+"t": "\"The baseline was a mistake.\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "The baseline shows that most child deaths follow diarrhea between 6 and 24 months of age. The community's first request is a new classroom. What should the team do?",
+"why": "Both lists are real. Say plainly what a health program can do, pass on what it cannot, and seek priorities that the data and the community support.",
+"opts": [
+{
+"t": "Acknowledge the request and carry it to those who can act on it, and agree health priorities with the community that include diarrhea",
+"ok": true
+},
+{
+"t": "Build the classroom with health funds",
+"ok": false
+},
+{
+"t": "Tell the community that a classroom is not a health matter and move on",
+"ok": false
+},
+{
+"t": "Wait until the community asks for something about health",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "Women in a group discussion name violence in the home as their greatest health concern. It does not appear in the mortality data. How should the team treat it?",
+"why": "The manual tells staff to acknowledge and accept local priorities and to balance them with the data and other demands.",
+"opts": [
+{
+"t": "As a real community priority, to be acknowledged and weighed with the data",
+"ok": true
+},
+{
+"t": "As a mistake, because it is not in the data",
+"ok": false
+},
+{
+"t": "As a matter for the police only",
+"ok": false
+},
+{
+"t": "As a reason to cancel the baseline",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.1"
+],
+"q": "A team has listed eleven program priorities for its first year. What is the best advice?",
+"why": "Dr. Perry speaks of a small number of program priorities, because a program can only do so much.",
+"opts": [
+{
+"t": "Choose a small number that the team can deliver to every family who needs them",
+"ok": true
+},
+{
+"t": "Keep all eleven, to satisfy everyone",
+"ok": false
+},
+{
+"t": "Let each CHW choose her own",
+"ok": false
+},
+{
+"t": "Choose the eleven cheapest",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "Three interventions are proposed. Which is the strongest first choice?",
+"why": "The first passes all three tests: it acts on a main cause, it can be delivered, and it is wanted.",
+"opts": [
+{
+"t": "Home visits to every newborn in the first days: newborn deaths are the main cause here, the CHWs can do it, and families welcome it",
+"ok": true
+},
+{
+"t": "A surgical unit: wanted by leaders, but beyond the program's means",
+"ok": false
+},
+{
+"t": "A campaign on a rare disease: easy to deliver, but not a cause of death here",
+"ok": false
+},
+{
+"t": "A new uniform for CHWs",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.2"
+],
+"q": "An intervention acts on a main cause of death and can be delivered, but families are suspicious of it. What should the team do first?",
+"why": "The third test is whether the community wants it or accepts it once explained. Acceptance is built, not assumed.",
+"opts": [
+{
+"t": "Explain it, listen to the concerns, and work with leaders before starting",
+"ok": true
+},
+{
+"t": "Start at once, since the data support it",
+"ok": false
+},
+{
+"t": "Abandon it",
+"ok": false
+},
+{
+"t": "Offer payment to families who accept",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "Which indicator is complete?",
+"why": "It says what is counted, among whom, and where each number comes from.",
+"opts": [
+{
+"t": "\"Percentage of children 12 to 23 months who are fully immunized, from the child's card, among all children 12 to 23 months in the census\"",
+"ok": true
+},
+{
+"t": "\"Children immunized this year: 410\"",
+"ok": false
+},
+{
+"t": "\"Good immunization coverage in all villages\"",
+"ok": false
+},
+{
+"t": "\"Percentage of children who are healthy\"",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"9.4"
+],
+"q": "The census lists 240 pregnant women who delivered in the past 12 months. Records show that 156 of them had at least three prenatal contacts before delivery. What is the coverage?",
+"why": "156 / 240 x 100 = 65 percent. And 84 women were missed.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 65.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "A report says that coverage of vitamin A is 118 percent. What is the most likely cause?",
+"why": "The numerator and the denominator must describe the same group. Check the age group and whether the census is up to date.",
+"opts": [
+{
+"t": "The children counted on top are not all from the group counted beneath",
+"ok": true
+},
+{
+"t": "The CHWs worked very hard",
+"ok": false
+},
+{
+"t": "Children were given extra doses",
+"ok": false
+},
+{
+"t": "Coverage above 100 percent is normal",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "Your key indicator is exclusive breastfeeding. You plan to interview 100 mothers of children under two, drawn at random. What is the problem?",
+"paths": [
+"M"
+],
+"why": "Draw enough infants under six months for that indicator. The census list lets you sample that age group directly.",
+"opts": [
+{
+"t": "Only about a quarter will have an infant under six months, so the result will rest on too few answers",
+"ok": true
+},
+{
+"t": "100 is too many",
+"ok": false
+},
+{
+"t": "Mothers of children under two cannot answer",
+"ok": false
+},
+{
+"t": "There is no problem",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "Which group is asked about how diarrhea was treated?",
+"paths": [
+"M"
+],
+"why": "Only those children needed the care. The question is skipped for the rest.",
+"opts": [
+{
+"t": "Mothers of children who had diarrhea in the past two weeks",
+"ok": true
+},
+{
+"t": "All mothers in the sample",
+"ok": false
+},
+{
+"t": "Mothers of newborns only",
+"ok": false
+},
+{
+"t": "Fathers",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "You need 110 interviews. An interview takes 50 minutes and travel between chosen houses takes 25 minutes. Interviewers can spend five hours a day in the field. You have six interviewers, working alone.",
+"paths": [
+"M"
+],
+"why": "300 minutes / 75 = 4 a day. 110 / 4 = 27.5, so 28 interviewer-days. 28 / 6 = 4.7, so 5 days, plus a spare day.",
+"fields": [
+{
+"label": "Interviews by one interviewer in a day",
+"ans": 4.0,
+"tol": 0.0,
+"unit": "interviews"
+},
+{
+"label": "Interviewer-days, rounded up",
+"ans": 28.0,
+"tol": 0.0,
+"unit": "interviewer-days"
+},
+{
+"label": "Days in the field, rounded up",
+"ans": 5.0,
+"tol": 0.0,
+"unit": "days"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Your field test shows that interviews take 80 minutes, twice what you planned. What should you do first?",
+"paths": [
+"M"
+],
+"why": "A long questionnaire lowers the quality of answers and doubles the days. Remove questions that feed no indicator.",
+"opts": [
+{
+"t": "Shorten the questionnaire to the questions that feed your indicators",
+"ok": true
+},
+{
+"t": "Halve the sample",
+"ok": false
+},
+{
+"t": "Tell interviewers to hurry",
+"ok": false
+},
+{
+"t": "Skip the training to save days",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "A survey reports that 48 percent of mothers know two newborn danger signs, with a 95 percent range from 38 to 58. What is the best statement?",
+"paths": [
+"M"
+],
+"why": "The percentage is an estimate from a sample. The range shows how far it may be from the truth.",
+"opts": [
+{
+"t": "\"About half of mothers know two danger signs. The true figure is very likely between 38 and 58 percent.\"",
+"ok": true
+},
+{
+"t": "\"Exactly 48 percent of mothers know two danger signs.\"",
+"ok": false
+},
+{
+"t": "\"Between 38 and 58 mothers were asked.\"",
+"ok": false
+},
+{
+"t": "\"The survey is unreliable and should be ignored.\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "A baseline shows 52 percent (range 42 to 62). A later survey shows 60 percent (range 50 to 70). What can the manager report?",
+"paths": [
+"M"
+],
+"why": "By the cautious rule, overlapping ranges mean the difference may be chance.",
+"opts": [
+{
+"t": "The ranges overlap, so a change cannot yet be claimed",
+"ok": true
+},
+{
+"t": "A rise of exactly 8 points",
+"ok": false
+},
+{
+"t": "A fall",
+"ok": false
+},
+{
+"t": "Proof that the program works",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "A KPC shows: immunization 93 percent; mosquito net use by children 35 percent in an area where malaria is a leading cause of death; reported hand-washing 80 percent. Where should effort go first?",
+"paths": [
+"M"
+],
+"why": "Protect what is high. Act where the gap is wide and tied to deaths. Treat reported hand-washing with care.",
+"opts": [
+{
+"t": "Mosquito net use: the gap is wide and it is tied to a main cause of death",
+"ok": true
+},
+{
+"t": "Immunization, because it is the best result",
+"ok": false
+},
+{
+"t": "Hand-washing, because 80 is not 100",
+"ok": false
+},
+{
+"t": "All three equally",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "Net use is low and the team does not know why. Two other behaviors are also low. What is the best next step?",
+"paths": [
+"M"
+],
+"why": "Studies of barriers are chosen carefully and done from time to time, not all at the start.",
+"opts": [
+{
+"t": "Choose net use for a short study of the reasons now, and study the others later if needed",
+"ok": true
+},
+{
+"t": "Start studies on all three at once",
+"ok": false
+},
+{
+"t": "Teach families about nets without finding the reason",
+"ok": false
+},
+{
+"t": "Repeat the KPC",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Modules 8 to 10. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}

@@ -1407,7 +1407,7 @@
 9,
 10
 ],
-"built": false
+"built": true
 },
 "ut4": {
 "title": "Unit test: vital events and home visits",
@@ -1488,6 +1488,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m10.html",
+"title": "Job aid, Module 10: The KPC survey",
+"kind": "jobaid"
+},
+{
 "file": "roleplay-1-first-community-meeting.html",
 "title": "Role-play kit 1: The first community meeting",
 "kind": "roleplay"
@@ -1540,6 +1545,11 @@
 {
 "file": "study-m09.html",
 "title": "Team study guide, Module 9: From findings to a plan",
+"kind": "study"
+},
+{
+"file": "study-m10.html",
+"title": "Team study guide, Module 10: The KPC survey",
 "kind": "study"
 }
 ],
@@ -1759,5 +1769,5 @@
 ]
 }
 ],
-"version": "85e3150fb7"
+"version": "4b543b0d26"
 }
