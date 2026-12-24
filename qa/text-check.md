@@ -24,6 +24,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 |---|---|
 | docs/content/en/course.json | ok |
 | docs/content/en/glossary.json | ok |
+| docs/content/en/tests/ut1.json | ok |
 | docs/print/jobaid-m01.html | ok |
 | docs/print/jobaid-m02.html | ok |
 | docs/print/jobaid-m03.html | ok |

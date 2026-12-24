@@ -1,0 +1,516 @@
+{
+"id": "ut1",
+"title": "Level 1 unit test: introduction to CBIO+",
+"draw": 10,
+"items": [
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "A district report says: \"Our 40 health workers saw 9,600 patients this year. Stock-outs fell. Patient satisfaction was high.\" A visitor asks how many children in the district died this year, and how many households no worker reached. Nobody knows. What does this tell you about the program?",
+"why": "A program that uses the CBIO method knows every household and registers every death. Counting patients seen is useful, but it cannot show who was missed or whether fewer children are dying.",
+"opts": [
+{
+"t": "It is a typical CHW program: it counts the services it gives, but it does not know the whole population or the deaths in it",
+"ok": true
+},
+{
+"t": "It is a CBIO+ program, because it has health workers in the community",
+"ok": false
+},
+{
+"t": "It is a CBIO+ program, because patient satisfaction is an impact measure",
+"ok": false
+},
+{
+"t": "It is failing, because 9,600 patients is too few",
+"ok": false
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"1.7"
+],
+"q": "A manager lists what her program does. Sort each item: does it belong to the CBIO method, or is it common to most CHW programs?",
+"why": "The census, the review of deaths and the yearly change of plan from local data are what make a program census-based and impact-oriented. Treating the sick, counting services and training are found in most programs.",
+"cats": [
+"Belongs to the CBIO method",
+"Common to most CHW programs"
+],
+"items": [
+[
+"A census of every household, kept up to date",
+0
+],
+[
+"A review of every child death, to learn its cause",
+0
+],
+[
+"A plan that is changed each year from local data on deaths",
+0
+],
+[
+"Treatment of sick children who are brought to the worker",
+1
+],
+[
+"A monthly count of the services delivered",
+1
+],
+[
+"Training for health workers",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "Your program registers every death. Under-five mortality in your area fell from 96 to 64 per 1,000 live births in three years. In the same years, a measles vaccination campaign covered the whole country, and the national rate fell from 90 to 78. How should your report describe the result?",
+"why": "The area fell by 32 points and the country by 12. Part of the fall would have happened anyway. A fair report gives the fall, compares it with the national trend, names the other cause, and shows the coverage changes that could explain the rest.",
+"opts": [
+{
+"t": "Mortality fell by a third, faster than the national fall. The campaign explains part of it. Coverage changes in our area are consistent with the program explaining more",
+"ok": true
+},
+{
+"t": "The program reduced child deaths by a third",
+"ok": false
+},
+{
+"t": "The fall was caused by the campaign, so the program had no effect",
+"ok": false
+},
+{
+"t": "No statement can be made until a randomized trial is done",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "A program reports that maternal deaths fell from 4 in one year to 1 in the next, in an area with about 900 births a year. The director wants to announce that maternal mortality fell by 75 percent. What do you advise?",
+"why": "With so few deaths, the count can change a great deal from year to year by chance. Each death is still reviewed, and the count is followed over a longer period before a trend is claimed.",
+"opts": [
+{
+"t": "Do not announce a percentage. The numbers are too small for one year to show a trend. Report the deaths, review each one, and follow the count over several years",
+"ok": true
+},
+{
+"t": "Announce it. A fall from 4 to 1 is a fall of 75 percent",
+"ok": false
+},
+{
+"t": "Announce it, but only to funders",
+"ok": false
+},
+{
+"t": "Stop counting maternal deaths, because the numbers are too small to be useful",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "Your board asks why the project spends staff time registering births and deaths when a coverage survey every two years would be simpler. Which answer uses the evidence best?",
+"paths": [
+"M"
+],
+"why": "Coverage shows who was reached with a service. Only a count of deaths in the whole population shows the result for health, and each death reviewed teaches the program something it can act on. Registration does take time, and the answer should not pretend it is free.",
+"opts": [
+{
+"t": "Registering deaths shows whether fewer people are dying, shows which families are missed, and lets us learn from each death. Coverage alone cannot show these",
+"ok": true
+},
+{
+"t": "Registering deaths is required by every funder",
+"ok": false
+},
+{
+"t": "Coverage surveys are never accurate",
+"ok": false
+},
+{
+"t": "Registration costs nothing, because volunteers do it",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "A partner argues against measuring mortality in a new project of 3,000 people that will run for two years. Which part of the partner's argument is sound?",
+"paths": [
+"M"
+],
+"why": "The argument about small numbers and a short period is sound. A small project can still register and review every death to learn from it, and report coverage, without claiming a change in rates.",
+"opts": [
+{
+"t": "In so small a population and so short a time, a change in mortality rates may be impossible to show",
+"ok": true
+},
+{
+"t": "Deaths should never be counted, because families find it upsetting",
+"ok": false
+},
+{
+"t": "Mortality can only be measured by national surveys",
+"ok": false
+},
+{
+"t": "Counting deaths means the project is doing research, not service",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.2"
+],
+"q": "An organization has a grant of 18 months to work with families who move with their herds through three districts. It asks whether to use CBIO+. What do you advise?",
+"paths": [
+"M"
+],
+"why": "CBIO+ needs a defined and fairly stable population and a commitment of at least five years. This case has neither.",
+"opts": [
+{
+"t": "CBIO+ fits badly here: the time is short and the population is not stable. Suggest a different approach, or a settled area and a longer commitment",
+"ok": true
+},
+{
+"t": "CBIO+ fits well, because herding families are poor",
+"ok": false
+},
+{
+"t": "CBIO+ fits well if the census is repeated every month",
+"ok": false
+},
+{
+"t": "CBIO+ fits well if volunteers are paid",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.2"
+],
+"q": "A church health program has worked for twelve years in 14 isolated villages, two hours' walk from the nearest clinic. It has secure funds for six more years, and the district health office wants to work with it. Many mothers and babies there die at home. Does CBIO+ fit?",
+"paths": [
+"M"
+],
+"why": "All four conditions are met, and isolated communities where families are missed are where the approach fits best.",
+"opts": [
+{
+"t": "Yes. The population is defined and stable, the commitment is long, funding is secure and the government service is involved",
+"ok": true
+},
+{
+"t": "No. The villages are too isolated",
+"ok": false
+},
+{
+"t": "No. CBIO+ is only for places with no government health service",
+"ok": false
+},
+{
+"t": "Only if the program first builds a hospital",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "A district health officer tells you: \"Visiting every home is too intrusive. Families will not accept it.\" Which reply is best?",
+"paths": [
+"M"
+],
+"why": "The answer to this objection is permission, experience from projects where visits built trust, and a small beginning that lets you check it locally. Visits are never forced.",
+"opts": [
+{
+"t": "Visits are made with the family's permission. In practice families use them to raise their own concerns, and regular visits build trust. We would begin in a few communities and listen to what families say",
+"ok": true
+},
+{
+"t": "Families have no choice, because the census is compulsory",
+"ok": false
+},
+{
+"t": "You are right. We will visit only the families who come to the clinic",
+"ok": false
+},
+{
+"t": "Intrusion is a small price for good data",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.5"
+],
+"q": "Six months after the start, you visit a CHW. She spends three days each week filling in forms. She has not seen her supervisor for two months. On the office wall there are no figures for this year. Which warning signs do you see, and what comes first?",
+"paths": [
+"M"
+],
+"why": "Staff should spend the least time collecting data and the most time using it. Forms that take three days a week, no supervision and no posted results are warning signs for the manager, not faults of the CHW.",
+"opts": [
+{
+"t": "Too much data collected and too little used, and weak supervision. Cut the forms to what is used, and restart supervision visits",
+"ok": true
+},
+{
+"t": "No warning signs. Careful records show a strong project",
+"ok": false
+},
+{
+"t": "The CHW is lazy. Replace her",
+"ok": false
+},
+{
+"t": "The project needs more forms, so that the office has figures to post",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "An organization has run Care Groups well for six years. It has funding for 18 months only, with a chance of more later. It wants to add the CBIO method. Which sequence fits best, and what does it give up?",
+"paths": [
+"M"
+],
+"why": "With short, uncertain funding and a team that knows Care Groups, starting with Care Groups shows results soonest. The trade-off is that households outside the groups are not listed and priorities are not yet set from a full local picture.",
+"opts": [
+{
+"t": "Care Groups first. It reaches households quickly with what the team knows. It gives up the full census and community diagnosis at the start, so it acts without the whole picture until those are added",
+"ok": true
+},
+{
+"t": "Foundation first. With 18 months, spend a year on the census and diagnosis",
+"ok": false
+},
+{
+"t": "All together. Short funding means everything must start at once",
+"ok": false
+},
+{
+"t": "None. CBIO cannot be added to Care Groups",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A team new to both CBIO and Care Groups has secure funding for seven years in an area where little is known about causes of death. A manager proposes starting everything in month one. What is the main risk, and what would you suggest?",
+"paths": [
+"M"
+],
+"why": "Starting all parts together suits an experienced team with a partner who has done it before. A new team with long, secure funding can learn one system at a time and plan from its own data.",
+"opts": [
+{
+"t": "The load on staff and managers is heaviest when everything starts together. With long funding and a new team, build the foundation first and add Care Groups after",
+"ok": true
+},
+{
+"t": "There is no risk. Starting everything together is always best",
+"ok": false
+},
+{
+"t": "The risk is that the census will find too many households. Skip the census",
+"ok": false
+},
+{
+"t": "The risk is that funders will lose interest. Start with a birthing center",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "A project area has 20,000 people, with 5 people in each household. One CHW serves 100 households. One supervisor supports 8 CHWs. Work out the structure.",
+"why": "20,000 / 5 = 4,000 households. 4,000 / 100 = 40 CHWs. 40 / 8 = 5 supervisors.",
+"fields": [
+{
+"label": "Households",
+"ans": 4000.0,
+"tol": 0.5,
+"unit": "households"
+},
+{
+"label": "Community Health Workers",
+"ans": 40.0,
+"tol": 0.5,
+"unit": "CHWs"
+},
+{
+"label": "Supervisors",
+"ans": 5.0,
+"tol": 0.5,
+"unit": "supervisors"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "After the census, a project has 1,430 enrolled women. Each Care Group Volunteer serves 10 women. Each Care Group has 12 volunteers. Round up at each step.",
+"why": "1,430 / 10 = 143 volunteers. 143 / 12 = 11.9, rounded up to 12 Care Groups.",
+"fields": [
+{
+"label": "Care Group Volunteers",
+"ans": 143.0,
+"tol": 0.5,
+"unit": "volunteers"
+},
+{
+"label": "Care Groups",
+"ans": 12.0,
+"tol": 0.5,
+"unit": "groups"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "Your plan gives each Care Group Volunteer 12 households. In one valley, homes are so far apart that a volunteer would need two hours to reach her furthest household. What do you change?",
+"why": "The limit of fifteen households is not the only test. The furthest home should be about 45 minutes' walk away. Where homes are scattered, each volunteer serves fewer households.",
+"opts": [
+{
+"t": "Choose more volunteers in that valley, each serving fewer households within about 45 minutes' walk",
+"ok": true
+},
+{
+"t": "Nothing. Twelve households is within the limit of fifteen",
+"ok": false
+},
+{
+"t": "Ask the furthest families to move closer",
+"ok": false
+},
+{
+"t": "Drop the valley from the project",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "A supervisor supports ten CHWs. In the dry season she reaches all of them each month. In the rains, rivers cut off four of them for three months. What is the best plan?",
+"why": "Terrain and season change what a ratio can deliver. The structure is adjusted so that each worker is still supported, and so that households are still reached.",
+"opts": [
+{
+"t": "Plan for the rains: visit those four CHWs more just before and after, agree how they will send reports and ask for help, and consider a second supervisor or fewer CHWs for each",
+"ok": true
+},
+{
+"t": "Accept that those four CHWs work without support for three months each year",
+"ok": false
+},
+{
+"t": "Move the four CHWs to other communities for the rainy season",
+"ok": false
+},
+{
+"t": "Stop home visits in those communities during the rains",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "A project wants every newborn visited at home three times in the first week, with a check for danger signs and a written record. It plans to give this task to Care Group Volunteers, who now work about three hours a week. What do you advise?",
+"paths": [
+"M"
+],
+"why": "Visits that need a danger-sign check and a record are skilled work that takes many hours. That belongs to a paid worker. The volunteer's part is small and important: telling the CHW about the birth straight away.",
+"opts": [
+{
+"t": "Give the task to paid CHWs. Volunteers can report each birth quickly so that the CHW visits in time",
+"ok": true
+},
+{
+"t": "Give it to the volunteers. They live closest",
+"ok": false
+},
+{
+"t": "Give it to the health committee",
+"ok": false
+},
+{
+"t": "Drop the visits, because nobody has time",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "In a town project, volunteers will each visit 15 households, measure blood pressure, counsel and refer. The work is expected to take eight to ten hours a week. How should the role be treated?",
+"paths": [
+"M"
+],
+"why": "When work reaches eight hours a week or more, it is appropriate to pay. If the project cannot pay, it should make the job small enough to fit a few hours a week.",
+"opts": [
+{
+"t": "As paid work, with a stipend or salary, or the task should be made smaller",
+"ok": true
+},
+{
+"t": "As volunteer work, because the workers are called volunteers",
+"ok": false
+},
+{
+"t": "As volunteer work, because town projects have more volunteers",
+"ok": false
+},
+{
+"t": "As work for the supervisor",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Modules 1 to 4. Each question is a short case from the field. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}
