@@ -1,0 +1,155 @@
+"""Course structure: the single list of modules and lessons.
+
+Used by build_lessons.py (to write docs/content/en/course.json) and by
+progress.py (to write PROGRESS.md). Paths: M manager, N nurse or supervisor,
+C community health worker. kind: std (standard), data (data lesson), chw.
+"""
+
+LEVELS = {
+    1: "Introduction to CBIO+",
+    2: "Implementing CBIO+",
+    3: "Add-on modules",
+}
+
+# (number, title, short title, level, optional key or None, paths, unit test id after module or None)
+MODULES = [
+    (0, "Start here: choose your role and add-on modules", "Start here", 1, None, "MNC", None),
+    (1, "What CBIO+ is and how it differs from other community health approaches", "What CBIO+ is", 1, None, "MNC", None),
+    (2, "The evidence for CBIO+", "The evidence", 1, None, "MN", None),
+    (3, "Deciding whether CBIO+ fits your setting, what you need to start, and how to phase it", "Fit, needs and phasing", 1, None, "M", None),
+    (4, "Staffing configurations: nurses, CHWs, promoters and Care Group Volunteers", "Staffing", 1, None, "MNC", "ut1"),
+    (5, "Budgeting with the CBIO+ Budget Calculator", "Budgeting", 2, None, "M", None),
+    (6, "Community entry: trust, first meetings, partnerships, agreements and health committees", "Community entry", 2, None, "MNC", None),
+    (7, "Mapping, household numbering and the census, on paper and in an app", "Mapping and census", 2, None, "MNC", "ut2"),
+    (8, "The retrospective mortality study and baseline child mortality rates", "Baseline mortality", 2, None, "M", None),
+    (9, "Choosing the first interventions, setting indicators and writing the implementation plan", "Interventions and plan", 2, None, "MN", None),
+    (10, "The KPC survey on the priority intervention areas", "KPC survey", 2, None, "M", "ut3"),
+    (11, "Barrier Analysis on key life-saving behaviors", "Barrier Analysis", 3, "ba", "MN", None),
+    (12, "Positive Deviance Inquiry", "Positive Deviance Inquiry", 3, "pdi", "M", None),
+    (13, "The vital events registry and verbal autopsy", "Vital events", 2, None, "MNC", None),
+    (14, "Routine home visitation and priority contact with high-risk households", "Home visits", 2, None, "MNC", "ut4"),
+    (15, "Setting up and using Care Groups", "Care Groups", 3, "cg", "MNC", "ut6"),
+    (16, "Setting up and using community birthing centers", "Birthing centers", 3, "cbc", "MNC", "ut7"),
+    (17, "Supervision and quality assurance", "Supervision", 2, None, "MN", None),
+    (18, "Reviewing vital events and coverage data and changing the approach", "Data review", 2, None, "MNC", None),
+    (19, "Sustainability, handover to the MOH, data protection and the final evaluation", "Sustainability", 2, None, "M", "ut5"),
+    (20, "Final assessment and certificate", "Final assessment", 2, None, "MNC", None),
+]
+
+# (lesson id, module, title, paths, kind)
+LESSONS = [
+    ("m01-l1", 1, "What CBIO is", "MN", "std"),
+    ("m01-l2", 1, "What CBIO+ adds: Care Groups and community birthing centers", "MN", "std"),
+    ("m01-l3", 1, "How CBIO+ differs from other approaches", "MN", "std"),
+    ("m01-c1", 1, "What CBIO+ is", "C", "chw"),
+    ("m02-l1", 2, "What CBIO and CBIO+ projects have achieved", "MN", "std"),
+    ("m02-l2", 2, "Programs at scale, and how to judge the evidence", "MN", "std"),
+    ("m03-l1", 3, "Does CBIO+ fit your setting?", "M", "std"),
+    ("m03-l2", 3, "What you need to start", "M", "std"),
+    ("m03-l3", 3, "How to phase a CBIO+ project", "M", "std"),
+    ("m04-l1", 4, "Who does what: the roles in a CBIO+ project", "MN", "std"),
+    ("m04-l2", 4, "Building a staffing structure for a population", "MN", "std"),
+    ("m04-c1", 4, "Your team: who supports you and whom you support", "C", "chw"),
+    ("m05-l1", 5, "What drives the cost of a CBIO+ project", "M", "data"),
+    ("m05-l2", 5, "Three scenarios in the Budget Calculator", "M", "data"),
+    ("m05-l3", 5, "From the calculator to a line-item budget", "M", "data"),
+    ("m06-l1", 6, "Building trust before the work begins", "MN", "std"),
+    ("m06-l2", 6, "First meetings with community leaders and members", "MN", "std"),
+    ("m06-l3", 6, "Working with the Ministry of Health, partnerships and cost-sharing", "MN", "std"),
+    ("m06-l4", 6, "Written agreements and health committees", "MN", "std"),
+    ("m06-c1", 6, "Entering a community with respect", "C", "chw"),
+    ("m07-l1", 7, "Mapping the project area", "MN", "std"),
+    ("m07-l2", 7, "Numbering households", "MN", "std"),
+    ("m07-l3", 7, "The census: scope, forms and the interview", "MN", "std"),
+    ("m07-l4", 7, "The census in the CBIO-MCH-Register, checks and updates", "MN", "std"),
+    ("m07-c1", 7, "Drawing the map and numbering houses", "C", "chw"),
+    ("m07-c2", 7, "The census interview", "C", "chw"),
+    ("m07-c3", 7, "Recording the census in the register on your phone", "C", "chw"),
+    ("m08-l1", 8, "Why count deaths, and the retrospective mortality study", "M", "data"),
+    ("m08-l2", 8, "Calculating baseline child mortality rates by hand", "M", "data"),
+    ("m08-l3", 8, "Using the rates: expected deaths and what the baseline can show", "M", "data"),
+    ("m09-l1", 9, "Choosing the first interventions", "MN", "std"),
+    ("m09-l2", 9, "Setting indicators", "MN", "std"),
+    ("m09-l3", 9, "Writing the implementation plan", "MN", "std"),
+    ("m10-l1", 10, "What a KPC survey is and when to do it", "M", "data"),
+    ("m10-l2", 10, "Sampling and the questionnaire", "M", "data"),
+    ("m10-l3", 10, "Planning and budgeting a KPC survey", "M", "data"),
+    ("m10-l4", 10, "Reading KPC results and using them", "M", "data"),
+    ("m11-l1", 11, "What Barrier Analysis is and when to use it", "MN", "std"),
+    ("m11-l2", 11, "The behavior statement and the questionnaire", "MN", "std"),
+    ("m11-l3", 11, "Interviewing and coding responses", "MN", "std"),
+    ("m11-l4", 11, "Finding significant determinants and using the results", "MN", "std"),
+    ("m12-l1", 12, "Positive Deviance Inquiry", "M", "std"),
+    ("m13-l1", 13, "The vital events registry: births, deaths and pregnancies", "MN", "std"),
+    ("m13-l2", 13, "Finding and reporting every vital event", "MN", "std"),
+    ("m13-l3", 13, "Verbal autopsy: learning from each death", "MN", "std"),
+    ("m13-c1", 13, "Reporting pregnancies, births and deaths", "C", "chw"),
+    ("m13-c2", 13, "When a family has lost a child or a mother", "C", "chw"),
+    ("m14-l1", 14, "The routine home visit system", "MN", "std"),
+    ("m14-l2", 14, "Priority contact with high-risk households", "MN", "std"),
+    ("m14-c1", 14, "The steps of a home visit", "C", "chw"),
+    ("m14-c2", 14, "Danger signs and referral", "C", "chw"),
+    ("m14-c3", 14, "Your due list in the register", "C", "chw"),
+    ("m15-l1", 15, "What a Care Group is, and the Care Group criteria", "MN", "std"),
+    ("m15-l2", 15, "Forming groups and the numbering system", "MN", "std"),
+    ("m15-l3", 15, "Roles, and what keeps volunteers motivated", "MN", "std"),
+    ("m15-l4", 15, "Lesson design and Care Group meetings", "MN", "std"),
+    ("m15-l5", 15, "Home visits by Care Group Volunteers", "MN", "std"),
+    ("m15-l6", 15, "Supervision and quality checklists", "MN", "std"),
+    ("m15-l7", 15, "Registers and reports", "MN", "std"),
+    ("m15-l8", 15, "Sustaining Care Groups", "MN", "std"),
+    ("m15-c1", 15, "What a Care Group is and your part in it", "C", "chw"),
+    ("m15-c2", 15, "Leading a Care Group lesson", "C", "chw"),
+    ("m15-c3", 15, "Supporting your Care Group Volunteers", "C", "chw"),
+    ("m16-l1", 16, "Maternal and newborn deaths and their local causes", "MN", "std"),
+    ("m16-l2", 16, "Respectful maternity care", "MN", "std"),
+    ("m16-l3", 16, "Assessing the local situation", "MN", "std"),
+    ("m16-l4", 16, "Models: the Casa Materna and upgrading a Ministry of Health clinic", "MN", "std"),
+    ("m16-l5", 16, "Partnerships and a local plan", "MN", "std"),
+    ("m16-c1", 16, "Helping every woman reach a safe place to give birth", "C", "chw"),
+    ("m17-l1", 17, "Supportive supervision", "MN", "std"),
+    ("m17-l2", 17, "Quality checklists: scoring and feedback", "MN", "std"),
+    ("m18-l1", 18, "Reviewing births and deaths: the mortality review meeting", "MN", "data"),
+    ("m18-l2", 18, "Reading coverage data and deciding what to change", "MN", "data"),
+    ("m18-c1", 18, "Using your own numbers", "C", "chw"),
+    ("m19-l1", 19, "Sustainability and handover to the Ministry of Health", "M", "std"),
+    ("m19-l2", 19, "Data protection and the final evaluation", "M", "std"),
+    ("m20-l1", 20, "Final assessment for managers, nurses and supervisors", "MN", "std"),
+    ("m20-c1", 20, "Final check for CHWs", "C", "chw"),
+]
+
+EXTRAS = [
+    ("values", "Optional lesson: the values behind CBIO+"),
+    ("roleplay", "Six role-play kits (printable)"),
+    ("clips", "Eight virtual site visit clips"),
+]
+
+UNIT_TESTS = {
+    "ut1": ("Level 1 unit test: introduction to CBIO+", [1, 2, 3, 4]),
+    "ut2": ("Unit test: starting up (budget, community entry, mapping and census)", [5, 6, 7]),
+    "ut3": ("Unit test: baseline, priorities and the KPC survey", [8, 9, 10]),
+    "ut4": ("Unit test: vital events and home visits", [13, 14]),
+    "ut5": ("Unit test: quality, data review and sustainability", [17, 18, 19]),
+    "ut6": ("Unit test: Care Groups", [15]),
+    "ut7": ("Unit test: community birthing centers", [16]),
+}
+
+STEPS = [
+    ("step0", "Step 0. Checks"),
+    ("step1", "Step 1. Source index"),
+    ("step2", "Step 2. Competency framework and assessment plan"),
+    ("step3", "Step 3. Transcript and activity mapping"),
+    ("step4", "Step 4. Glossary, lesson template and style sheet"),
+    ("step5", "Step 5. Lesson player and course shell"),
+    ("step6", "Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW)"),
+    ("step7", "Step 7. All modules"),
+    ("step7a", "Step 7a. Narration"),
+    ("step7b", "Step 7b. Eight virtual site visit clips"),
+    ("step8", "Step 8. Checks on the whole course"),
+    ("step9", "Step 9. Hand over"),
+]
+
+if __name__ == "__main__":
+    mn = [l for l in LESSONS if l[4] != "chw"]
+    ch = [l for l in LESSONS if l[4] == "chw"]
+    print(len(mn), "manager and nurse lessons;", len(ch), "CHW lessons")

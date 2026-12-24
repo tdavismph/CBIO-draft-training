@@ -1,0 +1,10 @@
+{
+ "step0": {
+  "status": "done",
+  "note": "see first message; Drive via connector only"
+ },
+ "step1": {
+  "status": "in progress",
+  "note": "index written; reading continues module by module"
+ }
+}
