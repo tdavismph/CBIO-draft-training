@@ -212,7 +212,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 15: Care Groups (Level 3, optional)
 
-Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut6: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut6: checked.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|

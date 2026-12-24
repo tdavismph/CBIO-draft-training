@@ -393,5 +393,8 @@
   "jobaid": "done",
   "guide": "done",
   "bank": "done"
+ },
+ "ut6": {
+  "status": "checked"
  }
 }
