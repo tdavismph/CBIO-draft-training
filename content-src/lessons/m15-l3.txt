@@ -23,9 +23,9 @@ N: Try this first.
 A program wants to thank its volunteers. It has a small budget. Which choice is most likely to keep volunteers at work over three years?
 MCQ[15.6]: Which is most likely to keep volunteers at work over three years?
 + A CHW who knows each volunteer by name, praises specific things she did, and shows the group its results
-- A cash payment once, in the first year
-- An expensive gift for the best volunteer
-- A rule that volunteers who stop must return their materials
+- A cash payment to every volunteer, made once, at the end of her first year of work
+- An expensive gift each year for the one volunteer with the best results in the group
+- A rule that a volunteer who stops must return her materials and name her replacement
 ! Feeling known, valued and effective lasts. A payment that cannot be repeated disappoints, and a prize for one sets the others against her.
 
 == teach | The Care Group Volunteer
@@ -107,15 +107,15 @@ Plans the program and arranges training => Coordinator or manager
 ! Each level supports the one below it.
 MCQ[15.6]: A program asks its volunteers also to weigh children monthly, sell soap, and gather data for a survey. Their hours rise to ten a week. What is likely to happen?
 + Volunteers leave or ask for pay, because the work has become a job
-- Volunteers become more motivated
-- Nothing changes
-- Coverage rises
+- Volunteers become more motivated, because they are trusted with more
+- Nothing changes, because the tasks are spread through the month
+- Coverage of home visits rises, because volunteers are at each home more often
 ! Keep the volunteer's role small. If the work grows, make it smaller again.
 MCQ[15.6]: Which praise is most likely to make a volunteer feel valued?
 + "You asked the grandmother to sit with us, and she agreed to try. That was well done."
-- "Good work, everyone."
-- "You are our best volunteer. The others should copy you."
-- "Here is your attendance score."
+- "Good work, everyone. You are all doing very well, and I am proud of this group."
+- "You are our best volunteer. The others should watch you and copy what you do."
+- "Here is your attendance score for the quarter. It is higher than the group's average."
 ! Specific praise for a real act. Comparing volunteers sets them against one another.
 
 == practice | Practice: a request for pay
@@ -144,21 +144,21 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[15.6]: About how much time should a volunteer's work take?
 + About three to four hours a week
-- Twenty hours a week
-- One hour a year
-- Every morning
+- About twenty hours a week
+- About one hour a month
+- Every morning of the week
 ! At eight hours or more, Dr. Perry says, it is right to pay.
 MCQ[15.6]: Which of these is the volunteer's task?
 + Reporting pregnancies, births and deaths among her neighbors
-- Treating children with pneumonia
-- Writing the lessons
-- Paying the CHW
+- Treating children with pneumonia among her neighbors
+- Writing the lessons that the Care Group will learn
+- Collecting fees from her neighbors for the CHW
 ! She teaches, visits and reports. She does not treat.
 MCQ[15.6]: Who leads the Care Group meeting?
 + The CHW, called the promoter in the manual
-- A volunteer chosen by lot
-- The coordinator
-- The funder
+- A volunteer, chosen by lot
+- The program's coordinator
+- A member of the committee
 ! She teaches the lesson, has volunteers practise, and records what they report.
 MCQ[15.6]: Who teaches each new lesson to the CHWs?
 + The supervisor
@@ -174,27 +174,27 @@ MCQ[15.6]: Which three feelings keep volunteers at work, according to the manual
 ! A program can provide each of these, or neglect it.
 MCQ[15.6]: Why does a Care Group program not pay its volunteers?
 + The work is small, payment cannot be kept up, and paying some divides neighbors
-- Volunteers do not deserve it
-- It is against the law everywhere
-- CHWs object
+- Volunteers have not been trained, so their work does not deserve pay
+- Paying a volunteer is against the labor law in most countries
+- CHWs object, since payment would make volunteers their equals
 ! Where it was tried in one project, it brought jealousy and was stopped.
 MCQ[15.6]: Which form of recognition passes the manual's test?
 + A certificate given each year at a community celebration
-- A motorbike for the best volunteer
-- A monthly cash prize
-- A trip abroad
+- A motorbike each year for the best volunteer
+- A cash prize each month for the best group
+- A trip abroad for one volunteer in each area
 ! Free or very cheap, for the group, and able to go on for years.
 MCQ[15.6]: How does a program help volunteers feel effective?
 + It shows them their results: scores, coverage and stories of children helped
-- It hides the data from them
-- It tells them to work harder
-- It compares them with paid staff
+- It keeps the data from them, so that low figures do not discourage
+- It tells them at each meeting to work harder and reach more homes
+- It compares their results with those of the paid staff each month
 ! People keep doing what they can see is working.
 MCQ[15.6]: Why should volunteers practise the behaviors themselves?
 + A volunteer who has done it is convinced, and is believed by her neighbors
-- To fill the register
-- Because supervisors inspect their homes
-- It is not important
+- So that her own household can be entered in the register
+- Because supervisors inspect each volunteer's home once a year
+- It is not important. What matters is how well she teaches
 ! In Guatemala, exclusive breastfeeding took hold after a promoter had done it herself.
 MCQ[15.6]: A volunteer's hours have grown to nine a week. What should the program do?
 + Reduce her tasks to what was agreed
@@ -204,9 +204,9 @@ MCQ[15.6]: A volunteer's hours have grown to nine a week. What should the progra
 ! The program has broken its side of the agreement. Make the work small again.
 MCQ[15.6]: What standing do volunteers report gaining?
 + The respect of other women, and often of husbands and leaders
-- A salary
-- A government post
-- None
+- A salary from the program
+- A post with the government
+- None, since they are unpaid
 ! In one study, every volunteer asked said she had gained the respect of other women.
 MCQ[15.6]: Which is the better kind of recognition?
 + Of the whole Care Group

@@ -117,15 +117,15 @@ CALC[15.4]: 2,160 women. 12 for each volunteer. 12 volunteers in a group. 2 grou
 ! 2,160 / 12 = 180 volunteers. 180 / 12 = 15 groups. 15 / 2 = 7.5, so 8 CHWs. 8 / 5 = 1.6, so 2 supervisors. Round up each time.
 MCQ[15.4]: A plan gives 90 volunteers and 5 Care Groups. What is wrong?
 + 90 divided by 5 is 18 volunteers in a group, which is above 16. At least 6 groups are needed
-- Nothing
-- There are too many groups
-- Volunteers should be divided by households
+- Nothing is wrong. 90 divided by 5 is 18 volunteers in a group, and 18 is within the limit
+- There are too many groups. Ninety volunteers should form 3 groups of 30, to save the CHWs' time
+- The division is the wrong one. Volunteers should be divided by households, not by groups
 ! Check every result against the criteria: 6 to 16 volunteers in a group.
 MCQ[15.4]: A full-time promoter does nothing but lead Care Groups. A CHW also makes home visits and keeps registers. How many groups should each lead?
 + The promoter five to nine. The CHW no more than about two
-- Both nine
-- Both one
-- The CHW more than the promoter
+- Both of them nine, the upper limit
+- Both of them one, to protect quality
+- The CHW nine. The promoter about two
 ! Each group meets every two weeks, and a volunteer from each should be observed. That takes time the CHW also needs for her visits.
 
 == practice | Practice: the numbers
@@ -133,9 +133,9 @@ V: icon | clipboard
 N: Use the numbering system.
 MCQ[15.5]: What does the number 5.3.B.9 mean?
 + The ninth neighbor of volunteer B, in the third Care Group of CHW number 5
-- The fifth neighbor of the third volunteer
-- Household 9 in village 5
-- CHW B's ninth group
+- The fifth neighbor of the third volunteer, in Care Group B, village 9
+- Household 9 of village 5, in the third Care Group, with volunteer B
+- The ninth Care Group of CHW B, under supervisor 5, in the third area
 ! CHW, group, volunteer letter, neighbor number.
 MCQ[15.5]: CHW number 2 forms her fourth Care Group. Its sixth volunteer has eight neighbors. What are their numbers?
 + 2.4.F.1 to 2.4.F.8
@@ -145,15 +145,15 @@ MCQ[15.5]: CHW number 2 forms her fourth Care Group. Its sixth volunteer has eig
 ! The sixth letter is F. Volunteers take letters and neighbors take numbers.
 MCQ[15.5]: A report shows low coverage for 7.1.C. Whom does the supervisor ask first?
 + CHW number 7, about volunteer C in her first group
-- CHW number 1
-- Volunteer 7
-- The third supervisor
+- CHW number 1, about volunteer C in group 7
+- Volunteer 7, about neighbor C in group 1
+- Supervisor C, about CHW 1 in area 7
 ! The number leads straight to the CHW, the group and the volunteer.
 MCQ[15.5]: Volunteer 4.2.A now has 19 neighbors. What should happen?
 + Her set is divided, and the neighbors on one side choose a new volunteer, who takes the next free letter in group 4.2
-- She is paid for the extra work
-- Four neighbors are dropped
-- Nothing, until next year
+- She keeps all nineteen, and is paid a small sum for each neighbor above the limit of fifteen
+- The four neighbors who joined last are taken off her register and are no longer visited
+- Nothing changes until the yearly review, when all the sets in group 4.2 are counted again
 ! Fifteen is the ceiling. The new volunteer joins the same Care Group if it has room.
 
 == whatif | What if?
@@ -180,27 +180,27 @@ CALC[15.4]: 26 Care Groups, with full-time promoters who each lead 8. How many p
 ! 26 / 8 = 3.25, so 4.
 MCQ[15.4]: Why is each result rounded up?
 + Part of a volunteer or part of a group does not exist, and rounding down would leave women without one
-- To make the budget larger
-- Because the manual prefers even numbers
-- It should be rounded down
+- A larger number makes the budget larger, which leaves room for costs not yet foreseen
+- The manual prefers whole and even numbers, which are easier to enter in the registers
+- It should not be. A result is rounded down, so that no group is planned with too few
 ! Rounding down breaks the ceiling for someone.
 MCQ[15.4]: In an area of scattered homes, a volunteer can reach only seven households within 45 minutes' walk. What should the plan do?
 + Give her seven, and plan more volunteers and smaller groups
-- Give her fifteen anyway
-- Leave the far homes out
-- Ask her to use a vehicle
+- Give her fifteen, as for every other volunteer
+- Give her seven, and leave the far homes out
+- Give her fifteen, and ask her to use a bicycle
 ! Fifteen is a ceiling, not a target. Distance decides.
 MCQ[15.4]: How does the manual form a neighbor group of ten?
 + Eleven women who live close together meet, and choose one of themselves as volunteer
-- The office appoints a volunteer and assigns ten households
-- Ten volunteers each choose a friend
-- The CHW chooses her relatives
+- The office appoints a volunteer and assigns her the ten nearest households
+- Ten women are named by the leaders, and choose a friend as volunteer
+- The CHW chooses a volunteer, who then chooses ten of her relatives
 ! The volunteer is one of the neighbors, chosen by them.
 MCQ[15.5]: In the number 6.2.H.4, what is "H"?
 + The volunteer's letter within her Care Group
-- The household
-- The health center
-- The district
+- The household's letter
+- The health center's letter
+- The letter of the district
 ! CHW 6, her second group, volunteer H, neighbor 4.
 MCQ[15.5]: Which is the number of a Care Group?
 + 3.5
@@ -210,21 +210,21 @@ MCQ[15.5]: Which is the number of a Care Group?
 ! CHW number and group number. Adding a letter names a volunteer. Adding a number names a neighbor.
 MCQ[15.5]: A volunteer leaves and a new one is chosen for the same neighbors. What number does the new volunteer take?
 + The same letter and register as the volunteer she replaces
-- A number from another group
-- No number
-- The CHW's number
+- A new letter and register in another group
+- No number until she has served for a year
+- The CHW's own number, with a new letter
 ! Her neighbors' numbers then stay the same.
 MCQ[15.5]: Why does this course suggest writing the census household number beside the Care Group number?
 + So that the volunteer's register can be matched with the census and the other registers
-- To make the register longer
-- Because the manual requires it
-- To replace the Care Group number
+- So that the register is longer, and holds more about each household
+- Because the Care Groups manual requires both numbers on every page
+- So that the census number can replace the Care Group number in time
 ! The Care Group number shows who serves the household. The census number shows which household it is.
 MCQ[15.5]: What is the main use of the numbering system?
 + Any report can be traced to a CHW, a group, a volunteer and her households
-- It ranks volunteers by merit
-- It replaces names in conversation
-- It sets the order of speaking in meetings
+- It ranks the volunteers of each group in order of merit
+- It replaces the women's names in meetings and reports
+- It sets the order in which volunteers speak at meetings
 ! When coverage is low somewhere, the number shows where.
 
 == jobaid | Job aid

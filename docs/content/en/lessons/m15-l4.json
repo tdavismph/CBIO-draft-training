@@ -51,15 +51,15 @@
 "ok": true
 },
 {
-"t": "Nothing. It was thorough",
+"t": "Nothing. The lesson was thorough, and the volunteers had time to ask questions",
 "ok": false
 },
 {
-"t": "A written test",
+"t": "A written test at the end, to show what each volunteer had understood",
 "ok": false
 },
 {
-"t": "A longer explanation",
+"t": "A longer explanation, since 100 minutes is short for a whole lesson",
 "ok": false
 }
 ]
@@ -423,15 +423,15 @@
 "ok": true
 },
 {
-"t": "The CHW's salary",
+"t": "The CHW's hours, visits and travel for the past two weeks",
 "ok": false
 },
 {
-"t": "The price of soap",
+"t": "The price of soap and other goods at the nearest market",
 "ok": false
 },
 {
-"t": "The weather",
+"t": "The weather, the state of the paths, and the harvest",
 "ok": false
 }
 ]
@@ -449,15 +449,15 @@
 "ok": true
 },
 {
-"t": "The CHW repeats the story",
+"t": "The CHW tells the story again, and the volunteers listen",
 "ok": false
 },
 {
-"t": "Volunteers take a written test",
+"t": "Each volunteer takes a short written test on the lesson",
 "ok": false
 },
 {
-"t": "The supervisor gives a speech",
+"t": "The supervisor speaks to the group about its results",
 "ok": false
 }
 ]
@@ -475,15 +475,15 @@
 "ok": true
 },
 {
-"t": "To fill time",
+"t": "It fills the time while late members arrive",
 "ok": false
 },
 {
-"t": "To test their memory",
+"t": "It tests what they remember of the last lesson",
 "ok": false
 },
 {
-"t": "Because the manual likes music",
+"t": "It pleases the leaders, who value the songs",
 "ok": false
 }
 ]
@@ -527,15 +527,15 @@
 "ok": true
 },
 {
-"t": "The attendance",
+"t": "The taking of attendance",
 "ok": false
 },
 {
-"t": "The story",
+"t": "The story with its pictures",
 "ok": false
 },
 {
-"t": "The objectives",
+"t": "The reading of the objectives",
 "ok": false
 }
 ]
@@ -553,15 +553,15 @@
 "ok": true
 },
 {
-"t": "With a test",
+"t": "With a short test on what was taught in the lesson",
 "ok": false
 },
 {
-"t": "With \"any questions?\"",
+"t": "With the CHW asking whether anyone has a question",
 "ok": false
 },
 {
-"t": "With the CHW's summary only",
+"t": "With the CHW's summary of the lesson and nothing more",
 "ok": false
 }
 ]
@@ -579,15 +579,15 @@
 "ok": true
 },
 {
-"t": "It is a different lesson",
+"t": "It is a different lesson, chosen by the volunteer to suit her own neighbors, and has only three of the parts",
 "ok": false
 },
 {
-"t": "It has no activity",
+"t": "It has the same parts except the activity and the commitment, which are kept for the Care Group meeting",
 "ok": false
 },
 {
-"t": "It lasts four hours",
+"t": "It has the same parts and lasts twice as long, about four hours, since neighbors have not heard the lesson",
 "ok": false
 }
 ]
@@ -631,15 +631,15 @@
 "ok": true
 },
 {
-"t": "From a general health textbook",
+"t": "From a general health textbook, taken chapter by chapter in the order in which it is printed",
 "ok": false
 },
 {
-"t": "From whatever the CHW prefers",
+"t": "From whatever each CHW prefers and knows best, so that she can teach it with confidence",
 "ok": false
 },
 {
-"t": "From the funder's newsletter",
+"t": "From the funder's list of messages, which is the same for every program that it supports",
 "ok": false
 }
 ]
@@ -657,15 +657,15 @@
 "ok": true
 },
 {
-"t": "\"Mothers will understand hygiene.\"",
+"t": "\"By the next meeting, each mother will understand why hygiene matters in the home.\"",
 "ok": false
 },
 {
-"t": "\"We will talk about germs.\"",
+"t": "\"At this meeting we will talk about germs and how they pass from hand to mouth.\"",
 "ok": false
 },
 {
-"t": "\"Hygiene is important.\"",
+"t": "\"Hygiene is important for every family, and above all for the youngest children.\"",
 "ok": false
 }
 ]
@@ -683,15 +683,15 @@
 "ok": true
 },
 {
-"t": "The CHW only, while the others watch",
+"t": "The CHW only, while the others watch closely",
 "ok": false
 },
 {
-"t": "The supervisor",
+"t": "The supervisor, who brings the packets and water",
 "ok": false
 },
 {
-"t": "No one. It is described",
+"t": "No one. It is described, and shown in a picture",
 "ok": false
 }
 ]

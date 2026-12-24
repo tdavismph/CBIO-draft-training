@@ -1003,15 +1003,15 @@
 "ok": true
 },
 {
-"t": "To make the budget larger",
+"t": "A larger number makes the budget larger, which leaves room for costs not yet foreseen",
 "ok": false
 },
 {
-"t": "Because the manual prefers even numbers",
+"t": "The manual prefers whole and even numbers, which are easier to enter in the registers",
 "ok": false
 },
 {
-"t": "It should be rounded down",
+"t": "It should not be. A result is rounded down, so that no group is planned with too few",
 "ok": false
 }
 ],
@@ -1034,15 +1034,15 @@
 "ok": true
 },
 {
-"t": "Give her fifteen anyway",
+"t": "Give her fifteen, as for every other volunteer",
 "ok": false
 },
 {
-"t": "Leave the far homes out",
+"t": "Give her seven, and leave the far homes out",
 "ok": false
 },
 {
-"t": "Ask her to use a vehicle",
+"t": "Give her fifteen, and ask her to use a bicycle",
 "ok": false
 }
 ],
@@ -1065,15 +1065,15 @@
 "ok": true
 },
 {
-"t": "The office appoints a volunteer and assigns ten households",
+"t": "The office appoints a volunteer and assigns her the ten nearest households",
 "ok": false
 },
 {
-"t": "Ten volunteers each choose a friend",
+"t": "Ten women are named by the leaders, and choose a friend as volunteer",
 "ok": false
 },
 {
-"t": "The CHW chooses her relatives",
+"t": "The CHW chooses a volunteer, who then chooses ten of her relatives",
 "ok": false
 }
 ],
@@ -1096,15 +1096,15 @@
 "ok": true
 },
 {
-"t": "The household",
+"t": "The household's letter",
 "ok": false
 },
 {
-"t": "The health center",
+"t": "The health center's letter",
 "ok": false
 },
 {
-"t": "The district",
+"t": "The letter of the district",
 "ok": false
 }
 ],
@@ -1158,15 +1158,15 @@
 "ok": true
 },
 {
-"t": "A number from another group",
+"t": "A new letter and register in another group",
 "ok": false
 },
 {
-"t": "No number",
+"t": "No number until she has served for a year",
 "ok": false
 },
 {
-"t": "The CHW's number",
+"t": "The CHW's own number, with a new letter",
 "ok": false
 }
 ],
@@ -1189,15 +1189,15 @@
 "ok": true
 },
 {
-"t": "To make the register longer",
+"t": "So that the register is longer, and holds more about each household",
 "ok": false
 },
 {
-"t": "Because the manual requires it",
+"t": "Because the Care Groups manual requires both numbers on every page",
 "ok": false
 },
 {
-"t": "To replace the Care Group number",
+"t": "So that the census number can replace the Care Group number in time",
 "ok": false
 }
 ],
@@ -1220,15 +1220,15 @@
 "ok": true
 },
 {
-"t": "It ranks volunteers by merit",
+"t": "It ranks the volunteers of each group in order of merit",
 "ok": false
 },
 {
-"t": "It replaces names in conversation",
+"t": "It replaces the women's names in meetings and reports",
 "ok": false
 },
 {
-"t": "It sets the order of speaking in meetings",
+"t": "It sets the order in which volunteers speak at meetings",
 "ok": false
 }
 ],
@@ -1251,15 +1251,15 @@
 "ok": true
 },
 {
-"t": "Twenty hours a week",
+"t": "About twenty hours a week",
 "ok": false
 },
 {
-"t": "One hour a year",
+"t": "About one hour a month",
 "ok": false
 },
 {
-"t": "Every morning",
+"t": "Every morning of the week",
 "ok": false
 }
 ],
@@ -1282,15 +1282,15 @@
 "ok": true
 },
 {
-"t": "Treating children with pneumonia",
+"t": "Treating children with pneumonia among her neighbors",
 "ok": false
 },
 {
-"t": "Writing the lessons",
+"t": "Writing the lessons that the Care Group will learn",
 "ok": false
 },
 {
-"t": "Paying the CHW",
+"t": "Collecting fees from her neighbors for the CHW",
 "ok": false
 }
 ],
@@ -1313,15 +1313,15 @@
 "ok": true
 },
 {
-"t": "A volunteer chosen by lot",
+"t": "A volunteer, chosen by lot",
 "ok": false
 },
 {
-"t": "The coordinator",
+"t": "The program's coordinator",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "A member of the committee",
 "ok": false
 }
 ],
@@ -1406,15 +1406,15 @@
 "ok": true
 },
 {
-"t": "Volunteers do not deserve it",
+"t": "Volunteers have not been trained, so their work does not deserve pay",
 "ok": false
 },
 {
-"t": "It is against the law everywhere",
+"t": "Paying a volunteer is against the labor law in most countries",
 "ok": false
 },
 {
-"t": "CHWs object",
+"t": "CHWs object, since payment would make volunteers their equals",
 "ok": false
 }
 ],
@@ -1437,15 +1437,15 @@
 "ok": true
 },
 {
-"t": "A motorbike for the best volunteer",
+"t": "A motorbike each year for the best volunteer",
 "ok": false
 },
 {
-"t": "A monthly cash prize",
+"t": "A cash prize each month for the best group",
 "ok": false
 },
 {
-"t": "A trip abroad",
+"t": "A trip abroad for one volunteer in each area",
 "ok": false
 }
 ],
@@ -1468,15 +1468,15 @@
 "ok": true
 },
 {
-"t": "It hides the data from them",
+"t": "It keeps the data from them, so that low figures do not discourage",
 "ok": false
 },
 {
-"t": "It tells them to work harder",
+"t": "It tells them at each meeting to work harder and reach more homes",
 "ok": false
 },
 {
-"t": "It compares them with paid staff",
+"t": "It compares their results with those of the paid staff each month",
 "ok": false
 }
 ],
@@ -1499,15 +1499,15 @@
 "ok": true
 },
 {
-"t": "To fill the register",
+"t": "So that her own household can be entered in the register",
 "ok": false
 },
 {
-"t": "Because supervisors inspect their homes",
+"t": "Because supervisors inspect each volunteer's home once a year",
 "ok": false
 },
 {
-"t": "It is not important",
+"t": "It is not important. What matters is how well she teaches",
 "ok": false
 }
 ],
@@ -1561,15 +1561,15 @@
 "ok": true
 },
 {
-"t": "A salary",
+"t": "A salary from the program",
 "ok": false
 },
 {
-"t": "A government post",
+"t": "A post with the government",
 "ok": false
 },
 {
-"t": "None",
+"t": "None, since they are unpaid",
 "ok": false
 }
 ],
@@ -1654,15 +1654,15 @@
 "ok": true
 },
 {
-"t": "The CHW's salary",
+"t": "The CHW's hours, visits and travel for the past two weeks",
 "ok": false
 },
 {
-"t": "The price of soap",
+"t": "The price of soap and other goods at the nearest market",
 "ok": false
 },
 {
-"t": "The weather",
+"t": "The weather, the state of the paths, and the harvest",
 "ok": false
 }
 ],
@@ -1685,15 +1685,15 @@
 "ok": true
 },
 {
-"t": "The CHW repeats the story",
+"t": "The CHW tells the story again, and the volunteers listen",
 "ok": false
 },
 {
-"t": "Volunteers take a written test",
+"t": "Each volunteer takes a short written test on the lesson",
 "ok": false
 },
 {
-"t": "The supervisor gives a speech",
+"t": "The supervisor speaks to the group about its results",
 "ok": false
 }
 ],
@@ -1716,15 +1716,15 @@
 "ok": true
 },
 {
-"t": "To fill time",
+"t": "It fills the time while late members arrive",
 "ok": false
 },
 {
-"t": "To test their memory",
+"t": "It tests what they remember of the last lesson",
 "ok": false
 },
 {
-"t": "Because the manual likes music",
+"t": "It pleases the leaders, who value the songs",
 "ok": false
 }
 ],
@@ -1778,15 +1778,15 @@
 "ok": true
 },
 {
-"t": "The attendance",
+"t": "The taking of attendance",
 "ok": false
 },
 {
-"t": "The story",
+"t": "The story with its pictures",
 "ok": false
 },
 {
-"t": "The objectives",
+"t": "The reading of the objectives",
 "ok": false
 }
 ],
@@ -1809,15 +1809,15 @@
 "ok": true
 },
 {
-"t": "With a test",
+"t": "With a short test on what was taught in the lesson",
 "ok": false
 },
 {
-"t": "With \"any questions?\"",
+"t": "With the CHW asking whether anyone has a question",
 "ok": false
 },
 {
-"t": "With the CHW's summary only",
+"t": "With the CHW's summary of the lesson and nothing more",
 "ok": false
 }
 ],
@@ -1840,15 +1840,15 @@
 "ok": true
 },
 {
-"t": "It is a different lesson",
+"t": "It is a different lesson, chosen by the volunteer to suit her own neighbors, and has only three of the parts",
 "ok": false
 },
 {
-"t": "It has no activity",
+"t": "It has the same parts except the activity and the commitment, which are kept for the Care Group meeting",
 "ok": false
 },
 {
-"t": "It lasts four hours",
+"t": "It has the same parts and lasts twice as long, about four hours, since neighbors have not heard the lesson",
 "ok": false
 }
 ],
@@ -1902,15 +1902,15 @@
 "ok": true
 },
 {
-"t": "From a general health textbook",
+"t": "From a general health textbook, taken chapter by chapter in the order in which it is printed",
 "ok": false
 },
 {
-"t": "From whatever the CHW prefers",
+"t": "From whatever each CHW prefers and knows best, so that she can teach it with confidence",
 "ok": false
 },
 {
-"t": "From the funder's newsletter",
+"t": "From the funder's list of messages, which is the same for every program that it supports",
 "ok": false
 }
 ],
@@ -1933,15 +1933,15 @@
 "ok": true
 },
 {
-"t": "\"Mothers will understand hygiene.\"",
+"t": "\"By the next meeting, each mother will understand why hygiene matters in the home.\"",
 "ok": false
 },
 {
-"t": "\"We will talk about germs.\"",
+"t": "\"At this meeting we will talk about germs and how they pass from hand to mouth.\"",
 "ok": false
 },
 {
-"t": "\"Hygiene is important.\"",
+"t": "\"Hygiene is important for every family, and above all for the youngest children.\"",
 "ok": false
 }
 ],
@@ -1964,15 +1964,15 @@
 "ok": true
 },
 {
-"t": "The CHW only, while the others watch",
+"t": "The CHW only, while the others watch closely",
 "ok": false
 },
 {
-"t": "The supervisor",
+"t": "The supervisor, who brings the packets and water",
 "ok": false
 },
 {
-"t": "No one. It is described",
+"t": "No one. It is described, and shown in a picture",
 "ok": false
 }
 ],
@@ -2026,15 +2026,15 @@
 "ok": true
 },
 {
-"t": "Meetings are too expensive",
+"t": "Meetings cost a program more than visits to each home do",
 "ok": false
 },
 {
-"t": "Volunteers dislike meetings",
+"t": "Volunteers dislike leading meetings and prefer to visit homes",
 "ok": false
 },
 {
-"t": "Neighbors refuse to attend",
+"t": "Most neighbors refuse to attend any meeting with a volunteer",
 "ok": false
 }
 ],
@@ -2057,15 +2057,15 @@
 "ok": true
 },
 {
-"t": "It is the same visit",
+"t": "It is the same visit with the same purpose. The volunteer makes it in the months when the CHW cannot, and records it in the same register",
 "ok": false
 },
 {
-"t": "It is longer and includes treatment",
+"t": "It is longer and includes treatment of common illness. The CHW's is short, and is made only to check the volunteer's records and to teach",
 "ok": false
 },
 {
-"t": "It replaces the health center",
+"t": "It is weekly, and takes the place of visits to the health center. The CHW's is yearly, and is made to update the census and the registers",
 "ok": false
 }
 ],
@@ -2088,15 +2088,15 @@
 "ok": true
 },
 {
-"t": "Those who live nearest",
+"t": "Those who live nearest to her, then those further away",
 "ok": false
 },
 {
-"t": "Her relatives",
+"t": "Her own relatives, then her friends, then the others",
 "ok": false
 },
 {
-"t": "Those who attended every meeting",
+"t": "Those who have attended every meeting, as a reward",
 "ok": false
 }
 ],
@@ -2119,15 +2119,15 @@
 "ok": true
 },
 {
-"t": "All the lessons of the year",
+"t": "All the lessons of the year, so that any question can be answered",
 "ok": false
 },
 {
-"t": "A questionnaire of fifty questions",
+"t": "A questionnaire of fifty questions on what the family knows and does",
 "ok": false
 },
 {
-"t": "Medicines",
+"t": "Medicines for fever and diarrhea, in case a child is found to be ill",
 "ok": false
 }
 ],
@@ -2150,15 +2150,15 @@
 "ok": true
 },
 {
-"t": "Telling her the rule firmly",
+"t": "Telling the mother the rule firmly, and explaining what will happen to her child if she does not follow it",
 "ok": false
 },
 {
-"t": "Offering a gift if she agrees",
+"t": "Offering the mother a small gift if she agrees to do the behavior, and a larger one when she has done it",
 "ok": false
 },
 {
-"t": "Asking the husband to order it",
+"t": "Finding out who decides in the home, and asking the husband or the mother-in-law to order her to do it",
 "ok": false
 }
 ],
@@ -2181,15 +2181,15 @@
 "ok": true
 },
 {
-"t": "\"I will always be clean.\"",
+"t": "\"I will always keep myself and my children clean from now on.\"",
 "ok": false
 },
 {
-"t": "\"I will follow all the lessons.\"",
+"t": "\"I will follow all the lessons that you have taught us this year.\"",
 "ok": false
 },
 {
-"t": "\"I will try to do better.\"",
+"t": "\"I will try to do better with washing hands before I next see you.\"",
 "ok": false
 }
 ],
@@ -2243,15 +2243,15 @@
 "ok": true
 },
 {
-"t": "To have more people to count",
+"t": "So that more people are counted as reached by the visit",
 "ok": false
 },
 {
-"t": "Because the mother cannot speak for herself",
+"t": "Because a mother may not speak with a visitor on her own",
 "ok": false
 },
 {
-"t": "It is not useful",
+"t": "It is not useful. The lesson is meant for the mother alone",
 "ok": false
 }
 ],
@@ -2274,15 +2274,15 @@
 "ok": true
 },
 {
-"t": "To examine the child and treat",
+"t": "To count the breaths, decide whether it is pneumonia, and treat the child",
 "ok": false
 },
 {
-"t": "To wait for the next meeting",
+"t": "To note it in her register, and to report it at the next Care Group meeting",
 "ok": false
 },
 {
-"t": "To advise rest",
+"t": "To advise the mother to let the child rest, and to return the next day",
 "ok": false
 }
 ],
@@ -2305,15 +2305,15 @@
 "ok": true
 },
 {
-"t": "The family's income",
+"t": "The family's income and what it spent this month",
 "ok": false
 },
 {
-"t": "The neighbors' behavior",
+"t": "What the neighbors are doing about the last lesson",
 "ok": false
 },
 {
-"t": "Nothing else",
+"t": "Nothing else. The visit is for the lesson only",
 "ok": false
 }
 ],
@@ -2336,15 +2336,15 @@
 "ok": true
 },
 {
-"t": "She makes the visits for them",
+"t": "She makes the hardest visits for them, and tells each volunteer afterward what was agreed",
 "ok": false
 },
 {
-"t": "She forbids visits",
+"t": "She tells them to hold meetings only, and to leave home visits to her own scheduled round",
 "ok": false
 },
 {
-"t": "She asks for written reports of each conversation",
+"t": "She asks each volunteer for a written report of every conversation, and reads them each week",
 "ok": false
 }
 ],

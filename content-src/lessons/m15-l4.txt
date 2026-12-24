@@ -24,9 +24,9 @@ N: Try this first.
 A CHW has two hours with her volunteers. She explains the new lesson carefully for an hour and forty minutes, and answers questions for twenty. What is missing?
 MCQ[15.7]: A CHW explains the lesson for 100 minutes and answers questions for 20. What is missing?
 + The volunteers never practised teaching it, and no one discussed what makes the behavior hard
-- Nothing. It was thorough
-- A written test
-- A longer explanation
+- Nothing. The lesson was thorough, and the volunteers had time to ask questions
+- A written test at the end, to show what each volunteer had understood
+- A longer explanation, since 100 minutes is short for a whole lesson
 ! In two weeks each volunteer must teach this lesson herself. She needs to have done it once, with coaching.
 
 == teach | Modules and lessons
@@ -151,21 +151,21 @@ MCQ[15.7]: How long should a Care Group meeting last?
 ! The eight parts are timed to fit.
 MCQ[15.7]: What is reported in part three of the meeting?
 + Attendance, new pregnancies, births and deaths, and how the last lesson went
-- The CHW's salary
-- The price of soap
-- The weather
+- The CHW's hours, visits and travel for the past two weeks
+- The price of soap and other goods at the nearest market
+- The weather, the state of the paths, and the harvest
 ! This is where the registers are filled.
 MCQ[15.7]: What happens in the part called "practice and coach"?
 + Each volunteer practises teaching the lesson, and the CHW coaches
-- The CHW repeats the story
-- Volunteers take a written test
-- The supervisor gives a speech
+- The CHW tells the story again, and the volunteers listen
+- Each volunteer takes a short written test on the lesson
+- The supervisor speaks to the group about its results
 ! No volunteer should leave without having taught the lesson once.
 MCQ[15.7]: Why does the meeting begin with a game or a song?
 + It helps the women relax, so that they speak freely
-- To fill time
-- To test their memory
-- Because the manual likes music
+- It fills the time while late members arrive
+- It tests what they remember of the last lesson
+- It pleases the leaders, who value the songs
 ! The lesson depends on the women speaking.
 MCQ[15.7]: In the story and pictures, what does the CHW ask first?
 + What the women see, and what mothers here do now
@@ -175,21 +175,21 @@ MCQ[15.7]: In the story and pictures, what does the CHW ask first?
 ! Learn what families do now, before telling them anything.
 MCQ[15.7]: Which part is most often skipped, and most separates a Care Group lesson from a health talk?
 + The discussion of barriers and solutions
-- The attendance
-- The story
-- The objectives
+- The taking of attendance
+- The story with its pictures
+- The reading of the objectives
 ! Knowing is not doing. The group looks for answers to what makes the behavior hard.
 MCQ[15.7]: How does the meeting end?
 + Each woman says what she will try before the next meeting
-- With a test
-- With "any questions?"
-- With the CHW's summary only
+- With a short test on what was taught in the lesson
+- With the CHW asking whether anyone has a question
+- With the CHW's summary of the lesson and nothing more
 ! A commitment made in front of friends is more often kept.
 MCQ[15.7]: How does the volunteer's meeting with her neighbors differ from the Care Group meeting?
 + It has the same parts, and in place of practising to teach, neighbors tell each other the main messages
-- It is a different lesson
-- It has no activity
-- It lasts four hours
+- It is a different lesson, chosen by the volunteer to suit her own neighbors, and has only three of the parts
+- It has the same parts except the activity and the commitment, which are kept for the Care Group meeting
+- It has the same parts and lasts twice as long, about four hours, since neighbors have not heard the lesson
 ! The lesson is the same. The volunteer's meeting may be shorter.
 MCQ[15.7]: How often is a new lesson taught, in the cycle the manual recommends?
 + Every two weeks
@@ -199,21 +199,21 @@ MCQ[15.7]: How often is a new lesson taught, in the cycle the manual recommends?
 ! Monthly is possible. Every two weeks is recommended.
 MCQ[15.7]: Where do the lessons of a Care Group program come from?
 + From the program's priorities, and from what is known to stop families doing each behavior
-- From a general health textbook
-- From whatever the CHW prefers
-- From the funder's newsletter
+- From a general health textbook, taken chapter by chapter in the order in which it is printed
+- From whatever each CHW prefers and knows best, so that she can teach it with confidence
+- From the funder's list of messages, which is the same for every program that it supports
 ! A short list of behaviors most likely to prevent deaths here, each built on real barriers.
 MCQ[15.7]: Which objective is written as the manual asks?
 + "By the next meeting, each mother will have a place to wash hands beside where she cooks."
-- "Mothers will understand hygiene."
-- "We will talk about germs."
-- "Hygiene is important."
+- "By the next meeting, each mother will understand why hygiene matters in the home."
+- "At this meeting we will talk about germs and how they pass from hand to mouth."
+- "Hygiene is important for every family, and above all for the youngest children."
 ! The objective is a behavior that can be seen.
 MCQ[15.7]: In the activity, who mixes the oral rehydration solution?
 + The women themselves, with things from their own homes where possible
-- The CHW only, while the others watch
-- The supervisor
-- No one. It is described
+- The CHW only, while the others watch closely
+- The supervisor, who brings the packets and water
+- No one. It is described, and shown in a picture
 ! People learn a behavior by doing it.
 
 == jobaid | Job aid

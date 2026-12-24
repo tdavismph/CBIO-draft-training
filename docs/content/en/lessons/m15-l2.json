@@ -249,15 +249,15 @@
 "ok": true
 },
 {
-"t": "Nothing",
+"t": "Nothing is wrong. 90 divided by 5 is 18 volunteers in a group, and 18 is within the limit",
 "ok": false
 },
 {
-"t": "There are too many groups",
+"t": "There are too many groups. Ninety volunteers should form 3 groups of 30, to save the CHWs' time",
 "ok": false
 },
 {
-"t": "Volunteers should be divided by households",
+"t": "The division is the wrong one. Volunteers should be divided by households, not by groups",
 "ok": false
 }
 ]
@@ -275,15 +275,15 @@
 "ok": true
 },
 {
-"t": "Both nine",
+"t": "Both of them nine, the upper limit",
 "ok": false
 },
 {
-"t": "Both one",
+"t": "Both of them one, to protect quality",
 "ok": false
 },
 {
-"t": "The CHW more than the promoter",
+"t": "The CHW nine. The promoter about two",
 "ok": false
 }
 ]
@@ -315,15 +315,15 @@
 "ok": true
 },
 {
-"t": "The fifth neighbor of the third volunteer",
+"t": "The fifth neighbor of the third volunteer, in Care Group B, village 9",
 "ok": false
 },
 {
-"t": "Household 9 in village 5",
+"t": "Household 9 of village 5, in the third Care Group, with volunteer B",
 "ok": false
 },
 {
-"t": "CHW B's ninth group",
+"t": "The ninth Care Group of CHW B, under supervisor 5, in the third area",
 "ok": false
 }
 ]
@@ -367,15 +367,15 @@
 "ok": true
 },
 {
-"t": "CHW number 1",
+"t": "CHW number 1, about volunteer C in group 7",
 "ok": false
 },
 {
-"t": "Volunteer 7",
+"t": "Volunteer 7, about neighbor C in group 1",
 "ok": false
 },
 {
-"t": "The third supervisor",
+"t": "Supervisor C, about CHW 1 in area 7",
 "ok": false
 }
 ]
@@ -393,15 +393,15 @@
 "ok": true
 },
 {
-"t": "She is paid for the extra work",
+"t": "She keeps all nineteen, and is paid a small sum for each neighbor above the limit of fifteen",
 "ok": false
 },
 {
-"t": "Four neighbors are dropped",
+"t": "The four neighbors who joined last are taken off her register and are no longer visited",
 "ok": false
 },
 {
-"t": "Nothing, until next year",
+"t": "Nothing changes until the yearly review, when all the sets in group 4.2 are counted again",
 "ok": false
 }
 ]
@@ -523,15 +523,15 @@
 "ok": true
 },
 {
-"t": "To make the budget larger",
+"t": "A larger number makes the budget larger, which leaves room for costs not yet foreseen",
 "ok": false
 },
 {
-"t": "Because the manual prefers even numbers",
+"t": "The manual prefers whole and even numbers, which are easier to enter in the registers",
 "ok": false
 },
 {
-"t": "It should be rounded down",
+"t": "It should not be. A result is rounded down, so that no group is planned with too few",
 "ok": false
 }
 ]
@@ -549,15 +549,15 @@
 "ok": true
 },
 {
-"t": "Give her fifteen anyway",
+"t": "Give her fifteen, as for every other volunteer",
 "ok": false
 },
 {
-"t": "Leave the far homes out",
+"t": "Give her seven, and leave the far homes out",
 "ok": false
 },
 {
-"t": "Ask her to use a vehicle",
+"t": "Give her fifteen, and ask her to use a bicycle",
 "ok": false
 }
 ]
@@ -575,15 +575,15 @@
 "ok": true
 },
 {
-"t": "The office appoints a volunteer and assigns ten households",
+"t": "The office appoints a volunteer and assigns her the ten nearest households",
 "ok": false
 },
 {
-"t": "Ten volunteers each choose a friend",
+"t": "Ten women are named by the leaders, and choose a friend as volunteer",
 "ok": false
 },
 {
-"t": "The CHW chooses her relatives",
+"t": "The CHW chooses a volunteer, who then chooses ten of her relatives",
 "ok": false
 }
 ]
@@ -601,15 +601,15 @@
 "ok": true
 },
 {
-"t": "The household",
+"t": "The household's letter",
 "ok": false
 },
 {
-"t": "The health center",
+"t": "The health center's letter",
 "ok": false
 },
 {
-"t": "The district",
+"t": "The letter of the district",
 "ok": false
 }
 ]
@@ -653,15 +653,15 @@
 "ok": true
 },
 {
-"t": "A number from another group",
+"t": "A new letter and register in another group",
 "ok": false
 },
 {
-"t": "No number",
+"t": "No number until she has served for a year",
 "ok": false
 },
 {
-"t": "The CHW's number",
+"t": "The CHW's own number, with a new letter",
 "ok": false
 }
 ]
@@ -679,15 +679,15 @@
 "ok": true
 },
 {
-"t": "To make the register longer",
+"t": "So that the register is longer, and holds more about each household",
 "ok": false
 },
 {
-"t": "Because the manual requires it",
+"t": "Because the Care Groups manual requires both numbers on every page",
 "ok": false
 },
 {
-"t": "To replace the Care Group number",
+"t": "So that the census number can replace the Care Group number in time",
 "ok": false
 }
 ]
@@ -705,15 +705,15 @@
 "ok": true
 },
 {
-"t": "It ranks volunteers by merit",
+"t": "It ranks the volunteers of each group in order of merit",
 "ok": false
 },
 {
-"t": "It replaces names in conversation",
+"t": "It replaces the women's names in meetings and reports",
 "ok": false
 },
 {
-"t": "It sets the order of speaking in meetings",
+"t": "It sets the order in which volunteers speak at meetings",
 "ok": false
 }
 ]

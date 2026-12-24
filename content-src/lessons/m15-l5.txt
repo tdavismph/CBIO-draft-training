@@ -23,9 +23,9 @@ N: Try this first.
 A volunteer has twelve neighbors. Nine came to her group meeting this week. She has time for four home visits before the next Care Group meeting. Whom should she visit first?
 MCQ[15.8]: Nine of twelve neighbors came to the meeting. The volunteer has time for four home visits. Whom should she visit first?
 + The three who missed the meeting, and then a pregnant woman or a mother with a newborn
-- The four who live nearest
-- Her four closest friends
-- The four who spoke most at the meeting
+- The four neighbors who live nearest to her own home, to save her time
+- Her four closest friends, since they are the most likely to listen to her
+- The four who spoke most at the meeting, to thank them and build on it
 ! First make sure that no one misses the lesson. Then go where the risk is greatest.
 
 == teach | Why visit homes
@@ -127,9 +127,9 @@ MCQ[15.8]: The lesson needs the grandmother's agreement, and she is at the marke
 ! The person who decides needs to hear. Visit when she is there.
 MCQ[15.8]: On a visit, the volunteer sees that a baby of two weeks is not feeding and feels hot. What does she do?
 + Tells the family to go to the health facility at once, and tells the CHW the same day
-- Finishes the lesson first
-- Gives the baby medicine
-- Returns next month to check
+- Finishes the lesson first, and then advises the family to see the nurse
+- Gives the baby a medicine for fever, and returns the next day to check
+- Tells the mother to feed more often, and returns next week to check
 ! A volunteer does not treat. She sends the family for care and reports.
 
 == practice | Practice: a home visit
@@ -164,39 +164,39 @@ MCQ[15.8]: How often should each neighbor be seen at home by her volunteer?
 ! Programs differ in how they combine meetings and visits. Contact at least monthly is the rule.
 MCQ[15.8]: Why does the manual say that group meetings alone are not enough?
 + Few families take up a new practice without follow-up in their own home
-- Meetings are too expensive
-- Volunteers dislike meetings
-- Neighbors refuse to attend
+- Meetings cost a program more than visits to each home do
+- Volunteers dislike leading meetings and prefer to visit homes
+- Most neighbors refuse to attend any meeting with a volunteer
 ! At home the lesson meets the family's real conditions and the people who decide.
 MCQ[15.8]: How does the volunteer's visit differ from the CHW's scheduled visit?
 + It is monthly, short, and follows up the lesson. The CHW's is at set times, longer, and includes checking danger signs and recording in the register
-- It is the same visit
-- It is longer and includes treatment
-- It replaces the health center
+- It is the same visit with the same purpose. The volunteer makes it in the months when the CHW cannot, and records it in the same register
+- It is longer and includes treatment of common illness. The CHW's is short, and is made only to check the volunteer's records and to teach
+- It is weekly, and takes the place of visits to the health center. The CHW's is yearly, and is made to update the census and the registers
 ! The two support each other.
 MCQ[15.8]: Which neighbors should a volunteer visit first in a cycle?
 + Those who missed the meeting, then pregnant women and mothers of newborns
-- Those who live nearest
-- Her relatives
-- Those who attended every meeting
+- Those who live nearest to her, then those further away
+- Her own relatives, then her friends, then the others
+- Those who have attended every meeting, as a reward
 ! No one should miss the lesson, and timing matters most around birth.
 MCQ[15.8]: What should a volunteer bring to a home visit?
 + The latest lesson, and often only the part this family has not yet managed
-- All the lessons of the year
-- A questionnaire of fifty questions
-- Medicines
+- All the lessons of the year, so that any question can be answered
+- A questionnaire of fifty questions on what the family knows and does
+- Medicines for fever and diarrhea, in case a child is found to be ill
 ! A visit is not a second full meeting.
 MCQ[15.8]: What is "negotiating a behavior"?
 + Finding the obstacle with the mother, offering a few ways around it, and letting her choose one to try
-- Telling her the rule firmly
-- Offering a gift if she agrees
-- Asking the husband to order it
+- Telling the mother the rule firmly, and explaining what will happen to her child if she does not follow it
+- Offering the mother a small gift if she agrees to do the behavior, and a larger one when she has done it
+- Finding out who decides in the home, and asking the husband or the mother-in-law to order her to do it
 ! She chooses, says it aloud, and the volunteer comes back to ask how it went.
 MCQ[15.8]: Which commitment is most likely to be kept?
 + "I will put a piece of soap in a tin by the cooking stones today."
-- "I will always be clean."
-- "I will follow all the lessons."
-- "I will try to do better."
+- "I will always keep myself and my children clean from now on."
+- "I will follow all the lessons that you have taught us this year."
+- "I will try to do better with washing hands before I next see you."
 ! One step, chosen by her, small enough to do this week.
 MCQ[15.8]: A mother has not tried the last behavior. What does the volunteer do first?
 + Asks what stood in the way, and listens
@@ -206,27 +206,27 @@ MCQ[15.8]: A mother has not tried the last behavior. What does the volunteer do 
 ! Find the obstacle before offering a way around it.
 MCQ[15.8]: Why visit when the mother-in-law or the husband is at home?
 + They often decide, and the obstacle may be theirs to remove
-- To have more people to count
-- Because the mother cannot speak for herself
-- It is not useful
+- So that more people are counted as reached by the visit
+- Because a mother may not speak with a visitor on her own
+- It is not useful. The lesson is meant for the mother alone
 ! Drawing in the people who decide is one of the aims of the visit.
 MCQ[15.8]: A volunteer sees a child breathing fast. What is her role?
 + To tell the family to go to the health facility at once and to inform the CHW
-- To examine the child and treat
-- To wait for the next meeting
-- To advise rest
+- To count the breaths, decide whether it is pneumonia, and treat the child
+- To note it in her register, and to report it at the next Care Group meeting
+- To advise the mother to let the child rest, and to return the next day
 ! She notices and sends for care. She does not treat.
 MCQ[15.8]: What does the volunteer ask about at every visit, besides the lesson?
 + The health of mother and children, and any new pregnancy or birth
-- The family's income
-- The neighbors' behavior
-- Nothing else
+- The family's income and what it spent this month
+- What the neighbors are doing about the last lesson
+- Nothing else. The visit is for the lesson only
 ! She is the one who notices first. She reports at the next Care Group meeting, or the same day if it is urgent.
 MCQ[15.8]: How does the CHW help her volunteers with their visits?
 + She helps each plan whom to visit first, and goes with them from time to time to watch and coach
-- She makes the visits for them
-- She forbids visits
-- She asks for written reports of each conversation
+- She makes the hardest visits for them, and tells each volunteer afterward what was agreed
+- She tells them to hold meetings only, and to leave home visits to her own scheduled round
+- She asks each volunteer for a written report of every conversation, and reads them each week
 ! Planning at the meeting, and coaching in the field.
 
 == jobaid | Job aid

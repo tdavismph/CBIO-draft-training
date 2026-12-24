@@ -51,15 +51,15 @@
 "ok": true
 },
 {
-"t": "A cash payment once, in the first year",
+"t": "A cash payment to every volunteer, made once, at the end of her first year of work",
 "ok": false
 },
 {
-"t": "An expensive gift for the best volunteer",
+"t": "An expensive gift each year for the one volunteer with the best results in the group",
 "ok": false
 },
 {
-"t": "A rule that volunteers who stop must return their materials",
+"t": "A rule that a volunteer who stops must return her materials and name her replacement",
 "ok": false
 }
 ]
@@ -256,15 +256,15 @@
 "ok": true
 },
 {
-"t": "Volunteers become more motivated",
+"t": "Volunteers become more motivated, because they are trusted with more",
 "ok": false
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes, because the tasks are spread through the month",
 "ok": false
 },
 {
-"t": "Coverage rises",
+"t": "Coverage of home visits rises, because volunteers are at each home more often",
 "ok": false
 }
 ]
@@ -282,15 +282,15 @@
 "ok": true
 },
 {
-"t": "\"Good work, everyone.\"",
+"t": "\"Good work, everyone. You are all doing very well, and I am proud of this group.\"",
 "ok": false
 },
 {
-"t": "\"You are our best volunteer. The others should copy you.\"",
+"t": "\"You are our best volunteer. The others should watch you and copy what you do.\"",
 "ok": false
 },
 {
-"t": "\"Here is your attendance score.\"",
+"t": "\"Here is your attendance score for the quarter. It is higher than the group's average.\"",
 "ok": false
 }
 ]
@@ -422,15 +422,15 @@
 "ok": true
 },
 {
-"t": "Twenty hours a week",
+"t": "About twenty hours a week",
 "ok": false
 },
 {
-"t": "One hour a year",
+"t": "About one hour a month",
 "ok": false
 },
 {
-"t": "Every morning",
+"t": "Every morning of the week",
 "ok": false
 }
 ]
@@ -448,15 +448,15 @@
 "ok": true
 },
 {
-"t": "Treating children with pneumonia",
+"t": "Treating children with pneumonia among her neighbors",
 "ok": false
 },
 {
-"t": "Writing the lessons",
+"t": "Writing the lessons that the Care Group will learn",
 "ok": false
 },
 {
-"t": "Paying the CHW",
+"t": "Collecting fees from her neighbors for the CHW",
 "ok": false
 }
 ]
@@ -474,15 +474,15 @@
 "ok": true
 },
 {
-"t": "A volunteer chosen by lot",
+"t": "A volunteer, chosen by lot",
 "ok": false
 },
 {
-"t": "The coordinator",
+"t": "The program's coordinator",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "A member of the committee",
 "ok": false
 }
 ]
@@ -552,15 +552,15 @@
 "ok": true
 },
 {
-"t": "Volunteers do not deserve it",
+"t": "Volunteers have not been trained, so their work does not deserve pay",
 "ok": false
 },
 {
-"t": "It is against the law everywhere",
+"t": "Paying a volunteer is against the labor law in most countries",
 "ok": false
 },
 {
-"t": "CHWs object",
+"t": "CHWs object, since payment would make volunteers their equals",
 "ok": false
 }
 ]
@@ -578,15 +578,15 @@
 "ok": true
 },
 {
-"t": "A motorbike for the best volunteer",
+"t": "A motorbike each year for the best volunteer",
 "ok": false
 },
 {
-"t": "A monthly cash prize",
+"t": "A cash prize each month for the best group",
 "ok": false
 },
 {
-"t": "A trip abroad",
+"t": "A trip abroad for one volunteer in each area",
 "ok": false
 }
 ]
@@ -604,15 +604,15 @@
 "ok": true
 },
 {
-"t": "It hides the data from them",
+"t": "It keeps the data from them, so that low figures do not discourage",
 "ok": false
 },
 {
-"t": "It tells them to work harder",
+"t": "It tells them at each meeting to work harder and reach more homes",
 "ok": false
 },
 {
-"t": "It compares them with paid staff",
+"t": "It compares their results with those of the paid staff each month",
 "ok": false
 }
 ]
@@ -630,15 +630,15 @@
 "ok": true
 },
 {
-"t": "To fill the register",
+"t": "So that her own household can be entered in the register",
 "ok": false
 },
 {
-"t": "Because supervisors inspect their homes",
+"t": "Because supervisors inspect each volunteer's home once a year",
 "ok": false
 },
 {
-"t": "It is not important",
+"t": "It is not important. What matters is how well she teaches",
 "ok": false
 }
 ]
@@ -682,15 +682,15 @@
 "ok": true
 },
 {
-"t": "A salary",
+"t": "A salary from the program",
 "ok": false
 },
 {
-"t": "A government post",
+"t": "A post with the government",
 "ok": false
 },
 {
-"t": "None",
+"t": "None, since they are unpaid",
 "ok": false
 }
 ]
