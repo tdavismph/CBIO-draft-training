@@ -172,9 +172,9 @@ CALC[7.8|M]: A project has 3,600 households and 18 enumerators working in 9 pair
 ! 18 x 10 = 180 households a day. 3,600 / 180 = 20 working days. One extra day for every five gives 4 days. Nine pairs at one supervisor for every two is 4.5, rounded up to 5.
 MCQ[7.8|M]: After four days, one pair has recorded 31 households in an area where the map shows about 60 buildings. The other pairs have recorded about 80 each. What should the supervisor do first?
 + Go to that area with the pair and the map, and see which buildings have no entry and why
-- Praise the pair for working carefully
-- Move the pair to an easier area
-- Wait until the end of the census
+- Praise the pair for working more carefully than the other pairs
+- Move the pair to an easier area, and give theirs to a faster pair
+- Wait until the end of the census, and count the gaps then
 ! A count far below what the map suggests usually means houses were missed or call-backs were not made. Walk the area with the map the same week.
 
 == whatif | What if?
@@ -222,9 +222,9 @@ MCQ[7.8|M]: When should the census begin?
 ! The manual warns that people forget parts of the training as time passes.
 MCQ[7.8|M]: With whom are the dates of the census set?
 + With the local leaders, who know when people are at home
-- With the funder only
-- With the tablet supplier
-- With nobody
+- With the funder, who knows when the report is due
+- With the supplier, who knows when tablets arrive
+- With nobody. The manager sets them from the plan
 ! Leaders know the seasons and the working days. Families are told beforehand, with the leaders' approval.
 MCQ[7.8]: When does the supervisor review the census forms?
 + By the end of each day
@@ -234,15 +234,15 @@ MCQ[7.8]: When does the supervisor review the census forms?
 ! Mistakes are cheapest to correct on the day they are made. Incomplete forms are finished by returning to the house.
 MCQ[7.8]: Who should count the results of a census taken on paper?
 + The people who collected the data, working in pairs
-- An outside company
-- The funder
-- Only the coordinator
+- An outside company with trained clerks
+- The funder's own monitoring officer
+- The coordinator, working alone
 ! The manual says collectors should count their own area, so that they see and value what their work produced.
 MCQ[7.9]: Who adds a household that arrives after the census?
 + The CHW or volunteer for that area, using the census form
-- Nobody. It waits for the next project
-- The district health officer
-- The family itself
+- Nobody. It waits for the yearly update
+- The district health officer, at his office
+- The family itself, by coming to the office
 ! New households are added as part of routine work, and the map is updated.
 MCQ[7.9]: A family moves out of the area. What happens to its record?
 + It is marked as moved and kept
@@ -258,9 +258,9 @@ MCQ[7.9]: What does the manual describe for bringing every family's record up to
 ! The manual describes updating the family card each year. This course has not fixed how often to go around every house, and each project sets its own interval.
 MCQ[7.9]: To whom are the results of the census presented first?
 + The health committee and the community
-- A newspaper
-- Other organizations
-- Nobody
+- A newspaper, and the local radio
+- Other organizations in the district
+- The funder, in the yearly report
 ! Returning what was collected is one of the most important steps for keeping trust.
 
 == jobaid | Job aid

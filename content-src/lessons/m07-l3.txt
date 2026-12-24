@@ -27,9 +27,9 @@ N: Try this first.
 A project will work only with pregnant women and children under two. To save time, the manager proposes that the census teams skip every house where the neighbors say there is no pregnant woman and no small child. What is wrong with this?
 MCQ[7.3]: A manager proposes to skip houses that neighbors say have no pregnant woman or small child. What is wrong?
 + Neighbors can be mistaken, early pregnancies are not known, and the project loses its count of all households and people
-- Nothing. It saves time
-- Those houses should be visited only at night
-- The neighbors should be paid for the information
+- Nothing is wrong. Neighbors know one another's families, and skipping those houses saves the teams many days
+- Those houses should be visited, but only in the evening, when the adults who can answer are back from the fields
+- Neighbors should be paid a small sum for what they tell the teams, so that they take care to give correct answers
 ! A census goes to every door. A woman may be pregnant and not yet have told anyone. A baby may have arrived last week. And without a count of every household and every person, the project has no totals to measure against. A census can ask less at some houses. It cannot skip them.
 
 == teach | The census in five tasks
@@ -184,27 +184,27 @@ MCQ[7.3]: What do the two census scopes have in common?
 ! The scopes differ in whom they list by name. Neither skips a house.
 MCQ[7.3]: What does listing every member of every household allow that the narrower scope does not?
 + Serving any age group later, without going back to every house
-- Enrolling pregnant women
-- Counting households
-- Asking about deaths
+- Enrolling pregnant women and children under two
+- Counting the households and the people in the area
+- Asking each household about deaths in the past year
 ! With every person listed, the project has totals for any group and can follow people of any age.
 MCQ[7.3]: What is the main advantage of listing only pregnant women and children under two?
 + A much shorter interview at each house
-- It needs no map
-- It needs no consent
-- It finds more deaths
+- It needs no map or house numbers
+- It needs no consent from families
+- It finds more deaths of children
 ! The narrower scope is quicker. It still counts the people in every household and asks about births and deaths.
 MCQ[7.4]: Which of these does every census form record?
 + Where the house is, and the head of the household
-- The family's income
-- The weight of each child
-- The family's religion
+- The income of the family in the past year
+- The weight and height of each young child
+- The religion and the language of the family
 ! Every form begins with the location of the house and the head of the household.
 MCQ[7.4]: On the Register's census form, which people are added one by one?
 + Each pregnant woman and each child under 24 months
-- Every adult
-- Only the head of the household
-- Nobody
+- Every adult man and woman in the house
+- The head of the household, and nobody else
+- Nobody. Only totals are entered on the form
 ! The form counts all the people in the household and lists pregnant women and children under two.
 MCQ[7.4]: A mother does not know her child's date of birth and has no card. What does the team use?
 + A calendar of local events that people remember
@@ -214,15 +214,15 @@ MCQ[7.4]: A mother does not know her child's date of birth and has no card. What
 ! Asking whether the child was born before or after known events narrows the date.
 MCQ[7.5]: What must happen before the first census question is asked?
 + The purpose is explained and the household is asked whether it agrees
-- The house is photographed
-- The children are weighed
-- The form is signed by the chief
+- The house is photographed, and its number is checked against the map
+- The children of the household are weighed, and their ages are noted
+- The form for the household is signed by the chief or a village leader
 ! Informed consent comes first. A family may agree, agree to the census only, or decline.
 MCQ[7.5]: Whom should the team interview?
 + The head of the family, or another adult who can give reliable information
-- The oldest child
-- A neighbor
-- Whoever answers the door, even a small child
+- The oldest child who is at home, since children know who lives there
+- A neighbor who knows the family well and is willing to answer
+- Whoever comes to the door first, even if it is a small child
 ! Speak with an adult who knows the household. If none is there, return.
 MCQ[7.5]: When should the form be checked for gaps and mistakes?
 + Before the team leaves the house
@@ -232,21 +232,21 @@ MCQ[7.5]: When should the form be checked for gaps and mistakes?
 ! Checking at the door lets the team ask again at once.
 MCQ[7.6]: The team finds only a ten-year-old at home. What does it do?
 + Asks when an adult will be back, and returns then
-- Interviews the child
+- Interviews the child, and checks later
 - Fills in the form from what it can see
-- Records a refusal
+- Records a refusal, and goes on to the next
 ! A child is not interviewed. The house is noted for a call-back.
 MCQ[7.6]: A baby was born, cried, and died within the hour. How is this recorded?
 + As a live birth and a death
-- As a stillbirth
+- As a stillbirth only
 - It is not recorded
 - As a miscarriage
 ! A baby who showed any sign of life was born alive. The birth and the death are both counted.
 MCQ[7.6]: How should a refusal be handled?
 + Thank the family, record the refusal, and tell the supervisor
-- Return every day until they agree
-- Fill in the form from the neighbors' account
-- Leave the house off the map
+- Return every day until the family agrees
+- Fill in the form from what the neighbors say
+- Take the house off the map and the lists
 ! A refusal is recorded so that the house is accounted for. A leader or committee member may speak with the family later.
 
 == jobaid | Job aid

@@ -329,15 +329,15 @@
 "ok": true
 },
 {
-"t": "Praise the pair for working carefully",
+"t": "Praise the pair for working more carefully than the other pairs",
 "ok": false
 },
 {
-"t": "Move the pair to an easier area",
+"t": "Move the pair to an easier area, and give theirs to a faster pair",
 "ok": false
 },
 {
-"t": "Wait until the end of the census",
+"t": "Wait until the end of the census, and count the gaps then",
 "ok": false
 }
 ]
@@ -550,15 +550,15 @@
 "ok": true
 },
 {
-"t": "With the funder only",
+"t": "With the funder, who knows when the report is due",
 "ok": false
 },
 {
-"t": "With the tablet supplier",
+"t": "With the supplier, who knows when tablets arrive",
 "ok": false
 },
 {
-"t": "With nobody",
+"t": "With nobody. The manager sets them from the plan",
 "ok": false
 }
 ]
@@ -602,15 +602,15 @@
 "ok": true
 },
 {
-"t": "An outside company",
+"t": "An outside company with trained clerks",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The funder's own monitoring officer",
 "ok": false
 },
 {
-"t": "Only the coordinator",
+"t": "The coordinator, working alone",
 "ok": false
 }
 ]
@@ -628,15 +628,15 @@
 "ok": true
 },
 {
-"t": "Nobody. It waits for the next project",
+"t": "Nobody. It waits for the yearly update",
 "ok": false
 },
 {
-"t": "The district health officer",
+"t": "The district health officer, at his office",
 "ok": false
 },
 {
-"t": "The family itself",
+"t": "The family itself, by coming to the office",
 "ok": false
 }
 ]
@@ -706,15 +706,15 @@
 "ok": true
 },
 {
-"t": "A newspaper",
+"t": "A newspaper, and the local radio",
 "ok": false
 },
 {
-"t": "Other organizations",
+"t": "Other organizations in the district",
 "ok": false
 },
 {
-"t": "Nobody",
+"t": "The funder, in the yearly report",
 "ok": false
 }
 ]

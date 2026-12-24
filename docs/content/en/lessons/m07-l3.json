@@ -57,15 +57,15 @@
 "ok": true
 },
 {
-"t": "Nothing. It saves time",
+"t": "Nothing is wrong. Neighbors know one another's families, and skipping those houses saves the teams many days",
 "ok": false
 },
 {
-"t": "Those houses should be visited only at night",
+"t": "Those houses should be visited, but only in the evening, when the adults who can answer are back from the fields",
 "ok": false
 },
 {
-"t": "The neighbors should be paid for the information",
+"t": "Neighbors should be paid a small sum for what they tell the teams, so that they take care to give correct answers",
 "ok": false
 }
 ]
@@ -449,15 +449,15 @@
 "ok": true
 },
 {
-"t": "Enrolling pregnant women",
+"t": "Enrolling pregnant women and children under two",
 "ok": false
 },
 {
-"t": "Counting households",
+"t": "Counting the households and the people in the area",
 "ok": false
 },
 {
-"t": "Asking about deaths",
+"t": "Asking each household about deaths in the past year",
 "ok": false
 }
 ]
@@ -475,15 +475,15 @@
 "ok": true
 },
 {
-"t": "It needs no map",
+"t": "It needs no map or house numbers",
 "ok": false
 },
 {
-"t": "It needs no consent",
+"t": "It needs no consent from families",
 "ok": false
 },
 {
-"t": "It finds more deaths",
+"t": "It finds more deaths of children",
 "ok": false
 }
 ]
@@ -501,15 +501,15 @@
 "ok": true
 },
 {
-"t": "The family's income",
+"t": "The income of the family in the past year",
 "ok": false
 },
 {
-"t": "The weight of each child",
+"t": "The weight and height of each young child",
 "ok": false
 },
 {
-"t": "The family's religion",
+"t": "The religion and the language of the family",
 "ok": false
 }
 ]
@@ -527,15 +527,15 @@
 "ok": true
 },
 {
-"t": "Every adult",
+"t": "Every adult man and woman in the house",
 "ok": false
 },
 {
-"t": "Only the head of the household",
+"t": "The head of the household, and nobody else",
 "ok": false
 },
 {
-"t": "Nobody",
+"t": "Nobody. Only totals are entered on the form",
 "ok": false
 }
 ]
@@ -579,15 +579,15 @@
 "ok": true
 },
 {
-"t": "The house is photographed",
+"t": "The house is photographed, and its number is checked against the map",
 "ok": false
 },
 {
-"t": "The children are weighed",
+"t": "The children of the household are weighed, and their ages are noted",
 "ok": false
 },
 {
-"t": "The form is signed by the chief",
+"t": "The form for the household is signed by the chief or a village leader",
 "ok": false
 }
 ]
@@ -605,15 +605,15 @@
 "ok": true
 },
 {
-"t": "The oldest child",
+"t": "The oldest child who is at home, since children know who lives there",
 "ok": false
 },
 {
-"t": "A neighbor",
+"t": "A neighbor who knows the family well and is willing to answer",
 "ok": false
 },
 {
-"t": "Whoever answers the door, even a small child",
+"t": "Whoever comes to the door first, even if it is a small child",
 "ok": false
 }
 ]
@@ -657,7 +657,7 @@
 "ok": true
 },
 {
-"t": "Interviews the child",
+"t": "Interviews the child, and checks later",
 "ok": false
 },
 {
@@ -665,7 +665,7 @@
 "ok": false
 },
 {
-"t": "Records a refusal",
+"t": "Records a refusal, and goes on to the next",
 "ok": false
 }
 ]
@@ -683,7 +683,7 @@
 "ok": true
 },
 {
-"t": "As a stillbirth",
+"t": "As a stillbirth only",
 "ok": false
 },
 {
@@ -709,15 +709,15 @@
 "ok": true
 },
 {
-"t": "Return every day until they agree",
+"t": "Return every day until the family agrees",
 "ok": false
 },
 {
-"t": "Fill in the form from the neighbors' account",
+"t": "Fill in the form from what the neighbors say",
 "ok": false
 },
 {
-"t": "Leave the house off the map",
+"t": "Take the house off the map and the lists",
 "ok": false
 }
 ]

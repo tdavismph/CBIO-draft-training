@@ -302,15 +302,15 @@
 "ok": true
 },
 {
-"t": "In the center, then outward in circles",
+"t": "In the center of the area, then outward in widening circles",
 "ok": false
 },
 {
-"t": "At the chief's house, then by rank",
+"t": "At the chief's house, then in the order of each family's rank",
 "ok": false
 },
 {
-"t": "Wherever each team likes",
+"t": "Wherever each team likes, in the order that it walks the paths",
 "ok": false
 }
 ]
@@ -328,15 +328,15 @@
 "ok": true
 },
 {
-"t": "Paints the number while the family is away",
+"t": "Paints the number later, when the family is away, so that every house in the area is marked in the same way",
 "ok": false
 },
 {
-"t": "Leaves the house out of the census",
+"t": "Does not paint. It leaves the house off the map and out of the census, since the family has refused the project",
 "ok": false
 },
 {
-"t": "Reports the family to the chief for punishment",
+"t": "Does not paint. It reports the family to the chief, who agreed to the numbering and can order them to accept it",
 "ok": false
 }
 ]
@@ -354,15 +354,15 @@
 "ok": true
 },
 {
-"t": "So that teams can compete",
+"t": "So that teams can compete to finish their range first",
 "ok": false
 },
 {
-"t": "To use more paint",
+"t": "So that each team can use its own color of paint",
 "ok": false
 },
 {
-"t": "It is not useful",
+"t": "It is not useful. Teams should number as they go",
 "ok": false
 }
 ]
@@ -420,15 +420,15 @@
 "ok": true
 },
 {
-"t": "A person who looks for missing families",
+"t": "A member of staff who looks for families that are missing",
 "ok": false
 },
 {
-"t": "A tool for measuring distance",
+"t": "A tool on the tablet for measuring distances",
 "ok": false
 },
 {
-"t": "A kind of tablet",
+"t": "A kind of tablet used by census teams",
 "ok": false
 }
 ]
@@ -446,15 +446,15 @@
 "ok": true
 },
 {
-"t": "A year after the census",
+"t": "A year after the census is done",
 "ok": false
 },
 {
-"t": "Only when a family asks",
+"t": "Only when a family asks for one",
 "ok": false
 },
 {
-"t": "After the first home visits",
+"t": "After the first round of home visits",
 "ok": false
 }
 ]
@@ -550,15 +550,15 @@
 "ok": true
 },
 {
-"t": "Count the animals",
+"t": "Count the people and animals at the house",
 "ok": false
 },
 {
-"t": "Take a photograph of the family",
+"t": "Take a photograph of the family at the door",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing, since the leaders have already agreed",
 "ok": false
 }
 ]
@@ -576,15 +576,15 @@
 "ok": true
 },
 {
-"t": "Chalk, or a paper label",
+"t": "Chalk on the door, or a paper label under the roof",
 "ok": false
 },
 {
-"t": "A flag, or a stone",
+"t": "A small colored flag, or a numbered stone by the path",
 "ok": false
 },
 {
-"t": "A carved post, or a rope",
+"t": "A carved wooden post, or a tag tied on with a rope",
 "ok": false
 }
 ]
@@ -602,15 +602,15 @@
 "ok": true
 },
 {
-"t": "Gives it the next number",
+"t": "Gives it the next number in the range",
 "ok": false
 },
 {
-"t": "Ignores it",
+"t": "Leaves it off the map, as nobody lives there",
 "ok": false
 },
 {
-"t": "Asks the neighbors to build on it",
+"t": "Gives it the number of the house beside it",
 "ok": false
 }
 ]
@@ -628,15 +628,15 @@
 "ok": true
 },
 {
-"t": "By the color of its roof",
+"t": "By the color of its roof and walls, as chosen from a list on the tablet",
 "ok": false
 },
 {
-"t": "By the name of the nearest shop",
+"t": "By the name of the nearest shop or school, typed in by the census team",
 "ok": false
 },
 {
-"t": "It is not identified",
+"t": "By the name of the head of the household only, with no record of the place",
 "ok": false
 }
 ]
@@ -654,15 +654,15 @@
 "ok": true
 },
 {
-"t": "They are the same thing",
+"t": "They are the same thing under two names, and writing both is a check on errors",
 "ok": false
 },
 {
-"t": "The house number is secret",
+"t": "The house number is secret, and the Care Group code is the one shown to volunteers",
 "ok": false
 },
 {
-"t": "Care Group codes are only for men",
+"t": "A Care Group code is given only to women, and a house number only to the men",
 "ok": false
 }
 ]

@@ -145,21 +145,21 @@ V: icon | question
 N: Three more questions.
 MCQ[7.2]: Houses in your area are scattered over hillsides. Following the trainer's guide, where does numbering begin and how does it go on?
 + In the south, then in a zigzag from south to north and from west to east
-- In the center, then outward in circles
-- At the chief's house, then by rank
-- Wherever each team likes
+- In the center of the area, then outward in widening circles
+- At the chief's house, then in the order of each family's rank
+- Wherever each team likes, in the order that it walks the paths
 ! For scattered houses the guide says to begin in the south and zigzag from south to north and west to east. For blocks, begin in the south and go clockwise.
 MCQ[7.2]: A family does not want a number painted on its house. What does the team do?
 + Does not paint. It records the number on the map and in the record, and notes that the house is not marked
-- Paints the number while the family is away
-- Leaves the house out of the census
-- Reports the family to the chief for punishment
+- Paints the number later, when the family is away, so that every house in the area is marked in the same way
+- Does not paint. It leaves the house off the map and out of the census, since the family has refused the project
+- Does not paint. It reports the family to the chief, who agreed to the numbering and can order them to accept it
 ! Consent is asked at every house. The house still has a number in the records. Only the mark on the wall is left off.
 MCQ[7.2]: Why give each team its own range of numbers before it starts?
 + So that two teams cannot give the same number to different houses
-- So that teams can compete
-- To use more paint
-- It is not useful
+- So that teams can compete to finish their range first
+- So that each team can use its own color of paint
+- It is not useful. Teams should number as they go
 ! With separate ranges, numbers cannot be repeated, even when teams work far apart.
 
 == whatif | What if?
@@ -174,15 +174,15 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[7.2]: What is a locator?
 + A standard address for a house, created where none exists
-- A person who looks for missing families
-- A tool for measuring distance
-- A kind of tablet
+- A member of staff who looks for families that are missing
+- A tool on the tablet for measuring distances
+- A kind of tablet used by census teams
 ! The manual calls the house number a locator: a standard address that lets anyone find the house.
 MCQ[7.2]: When should houses be numbered?
 + Before the census, when the map is made
-- A year after the census
-- Only when a family asks
-- After the first home visits
+- A year after the census is done
+- Only when a family asks for one
+- After the first round of home visits
 ! Numbering before the census keeps teams from giving the same number to different houses.
 MCQ[7.2]: What is the test for one household?
 + The people who share food from the same pot
@@ -204,33 +204,33 @@ MCQ[7.2]: Who agrees the order in which houses are numbered?
 ! The manual says houses are numbered in agreement with local leaders, following an agreed sequence.
 MCQ[7.2]: What must be done at each house before a number is put on it?
 + Explain what the number is for and ask permission
-- Count the animals
-- Take a photograph of the family
-- Nothing
+- Count the people and animals at the house
+- Take a photograph of the family at the door
+- Nothing, since the leaders have already agreed
 ! The manual says: always seek informed consent and permission to number the house.
 MCQ[7.2]: Which are the two ways of marking a number that the manual describes?
 + Paint with a stencil, or a locally made painted metal plate
-- Chalk, or a paper label
-- A flag, or a stone
-- A carved post, or a rope
+- Chalk on the door, or a paper label under the roof
+- A small colored flag, or a numbered stone by the path
+- A carved wooden post, or a tag tied on with a rope
 ! Paint with a stencil keeps numbers uniform. Painted metal plates have worked very well and last longer.
 MCQ[7.2]: An empty plot lies between two houses. What does the team do?
 + Draws it on the map and gives it no number
-- Gives it the next number
-- Ignores it
-- Asks the neighbors to build on it
+- Gives it the next number in the range
+- Leaves it off the map, as nobody lives there
+- Gives it the number of the house beside it
 ! Empty plots are shown on the map so that the gap is understood. They get no number.
 MCQ[7.2]: When the census is recorded in the CBIO-MCH-Register, how is each house identified?
 + By its location, recorded at the door, with a description of how to find it
-- By the color of its roof
-- By the name of the nearest shop
-- It is not identified
+- By the color of its roof and walls, as chosen from a list on the tablet
+- By the name of the nearest shop or school, typed in by the census team
+- By the name of the head of the household only, with no record of the place
 ! The census team stands at the door and records the location. It also describes how to find the house.
 MCQ[7.2]: Why keep the house number separate from the Care Group code?
 + The house number stays the same when volunteers or groups change. The code does not
-- They are the same thing
-- The house number is secret
-- Care Group codes are only for men
+- They are the same thing under two names, and writing both is a check on errors
+- The house number is secret, and the Care Group code is the one shown to volunteers
+- A Care Group code is given only to women, and a house number only to the men
 ! The house number says where a family lives. The Care Group code says who is responsible for a woman, and that can change.
 CALC[7.2]: A team has the range 201 to 400. It has numbered houses up to 268. Its part of the map shows 81 houses still to number. What will the last number be?
 ? Last number = 349 ~ 0.5 | house number

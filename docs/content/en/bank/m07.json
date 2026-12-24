@@ -606,15 +606,15 @@
 "ok": true
 },
 {
-"t": "It records each family's income",
+"t": "It records the income of each family in the program area",
 "ok": false
 },
 {
-"t": "It replaces the census",
+"t": "It replaces the census of households in the program area",
 "ok": false
 },
 {
-"t": "It shows which families are ill",
+"t": "It shows which families in the program area have someone ill",
 "ok": false
 }
 ],
@@ -668,15 +668,15 @@
 "ok": true
 },
 {
-"t": "The manager alone, from satellite pictures",
+"t": "The manager, working alone from satellite pictures and old maps",
 "ok": false
 },
 {
-"t": "A map company in the capital",
+"t": "A map company in the capital, under a contract with the project",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The district office, from the maps that it already holds",
 "ok": false
 }
 ],
@@ -699,15 +699,15 @@
 "ok": true
 },
 {
-"t": "Guesswork, memory and hope",
+"t": "What the team remembers, what it guesses, and what it hopes",
 "ok": false
 },
 {
-"t": "The budget, the timeline and the staff list",
+"t": "The project's budget, its timeline and its list of staff",
 "ok": false
 },
 {
-"t": "Satellite pictures only",
+"t": "Satellite pictures, printed at three different scales",
 "ok": false
 }
 ],
@@ -761,15 +761,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The census will find it",
+"t": "Nothing follows. The census teams will find it when they reach that part",
 "ok": false
 },
 {
-"t": "It will be visited twice",
+"t": "It is likely to be counted twice, once by each of two census teams",
 "ok": false
 },
 {
-"t": "The family will be asked to move",
+"t": "The family must come to the office to be added to the register",
 "ok": false
 }
 ],
@@ -792,15 +792,15 @@
 "ok": true
 },
 {
-"t": "By whichever team gets there first",
+"t": "By whichever census team reaches the house first, on the day",
 "ok": false
 },
 {
-"t": "By asking the family what it prefers, case by case",
+"t": "By asking each family at the edge which side it would prefer",
 "ok": false
 },
 {
-"t": "By leaving it off the map without telling anyone",
+"t": "By leaving it off the map, since doubtful houses cause errors",
 "ok": false
 }
 ],
@@ -823,15 +823,15 @@
 "ok": true
 },
 {
-"t": "It deletes the house",
+"t": "It deletes the record of the house from the tablet",
 "ok": false
 },
 {
-"t": "It moves the boundary",
+"t": "It moves the boundary outward to take the house in",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "It saves the record, and gives no sign of any kind",
 "ok": false
 }
 ],
@@ -854,15 +854,15 @@
 "ok": true
 },
 {
-"t": "It is thrown away",
+"t": "It is thrown away, since the census records now hold every house",
 "ok": false
 },
 {
-"t": "It is locked in the office",
+"t": "It is locked in the office as it stands, as a record of the first sketch",
 "ok": false
 },
 {
-"t": "It is sold",
+"t": "It is sent to the funder with the report, and no copy is kept",
 "ok": false
 }
 ],
@@ -916,15 +916,15 @@
 "ok": true
 },
 {
-"t": "A person who looks for missing families",
+"t": "A member of staff who looks for families that are missing",
 "ok": false
 },
 {
-"t": "A tool for measuring distance",
+"t": "A tool on the tablet for measuring distances",
 "ok": false
 },
 {
-"t": "A kind of tablet",
+"t": "A kind of tablet used by census teams",
 "ok": false
 }
 ],
@@ -947,15 +947,15 @@
 "ok": true
 },
 {
-"t": "A year after the census",
+"t": "A year after the census is done",
 "ok": false
 },
 {
-"t": "Only when a family asks",
+"t": "Only when a family asks for one",
 "ok": false
 },
 {
-"t": "After the first home visits",
+"t": "After the first round of home visits",
 "ok": false
 }
 ],
@@ -1071,15 +1071,15 @@
 "ok": true
 },
 {
-"t": "Count the animals",
+"t": "Count the people and animals at the house",
 "ok": false
 },
 {
-"t": "Take a photograph of the family",
+"t": "Take a photograph of the family at the door",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing, since the leaders have already agreed",
 "ok": false
 }
 ],
@@ -1102,15 +1102,15 @@
 "ok": true
 },
 {
-"t": "Chalk, or a paper label",
+"t": "Chalk on the door, or a paper label under the roof",
 "ok": false
 },
 {
-"t": "A flag, or a stone",
+"t": "A small colored flag, or a numbered stone by the path",
 "ok": false
 },
 {
-"t": "A carved post, or a rope",
+"t": "A carved wooden post, or a tag tied on with a rope",
 "ok": false
 }
 ],
@@ -1133,15 +1133,15 @@
 "ok": true
 },
 {
-"t": "Gives it the next number",
+"t": "Gives it the next number in the range",
 "ok": false
 },
 {
-"t": "Ignores it",
+"t": "Leaves it off the map, as nobody lives there",
 "ok": false
 },
 {
-"t": "Asks the neighbors to build on it",
+"t": "Gives it the number of the house beside it",
 "ok": false
 }
 ],
@@ -1164,15 +1164,15 @@
 "ok": true
 },
 {
-"t": "By the color of its roof",
+"t": "By the color of its roof and walls, as chosen from a list on the tablet",
 "ok": false
 },
 {
-"t": "By the name of the nearest shop",
+"t": "By the name of the nearest shop or school, typed in by the census team",
 "ok": false
 },
 {
-"t": "It is not identified",
+"t": "By the name of the head of the household only, with no record of the place",
 "ok": false
 }
 ],
@@ -1195,15 +1195,15 @@
 "ok": true
 },
 {
-"t": "They are the same thing",
+"t": "They are the same thing under two names, and writing both is a check on errors",
 "ok": false
 },
 {
-"t": "The house number is secret",
+"t": "The house number is secret, and the Care Group code is the one shown to volunteers",
 "ok": false
 },
 {
-"t": "Care Group codes are only for men",
+"t": "A Care Group code is given only to women, and a house number only to the men",
 "ok": false
 }
 ],
@@ -1278,15 +1278,15 @@
 "ok": true
 },
 {
-"t": "Enrolling pregnant women",
+"t": "Enrolling pregnant women and children under two",
 "ok": false
 },
 {
-"t": "Counting households",
+"t": "Counting the households and the people in the area",
 "ok": false
 },
 {
-"t": "Asking about deaths",
+"t": "Asking each household about deaths in the past year",
 "ok": false
 }
 ],
@@ -1309,15 +1309,15 @@
 "ok": true
 },
 {
-"t": "It needs no map",
+"t": "It needs no map or house numbers",
 "ok": false
 },
 {
-"t": "It needs no consent",
+"t": "It needs no consent from families",
 "ok": false
 },
 {
-"t": "It finds more deaths",
+"t": "It finds more deaths of children",
 "ok": false
 }
 ],
@@ -1340,15 +1340,15 @@
 "ok": true
 },
 {
-"t": "The family's income",
+"t": "The income of the family in the past year",
 "ok": false
 },
 {
-"t": "The weight of each child",
+"t": "The weight and height of each young child",
 "ok": false
 },
 {
-"t": "The family's religion",
+"t": "The religion and the language of the family",
 "ok": false
 }
 ],
@@ -1371,15 +1371,15 @@
 "ok": true
 },
 {
-"t": "Every adult",
+"t": "Every adult man and woman in the house",
 "ok": false
 },
 {
-"t": "Only the head of the household",
+"t": "The head of the household, and nobody else",
 "ok": false
 },
 {
-"t": "Nobody",
+"t": "Nobody. Only totals are entered on the form",
 "ok": false
 }
 ],
@@ -1433,15 +1433,15 @@
 "ok": true
 },
 {
-"t": "The house is photographed",
+"t": "The house is photographed, and its number is checked against the map",
 "ok": false
 },
 {
-"t": "The children are weighed",
+"t": "The children of the household are weighed, and their ages are noted",
 "ok": false
 },
 {
-"t": "The form is signed by the chief",
+"t": "The form for the household is signed by the chief or a village leader",
 "ok": false
 }
 ],
@@ -1464,15 +1464,15 @@
 "ok": true
 },
 {
-"t": "The oldest child",
+"t": "The oldest child who is at home, since children know who lives there",
 "ok": false
 },
 {
-"t": "A neighbor",
+"t": "A neighbor who knows the family well and is willing to answer",
 "ok": false
 },
 {
-"t": "Whoever answers the door, even a small child",
+"t": "Whoever comes to the door first, even if it is a small child",
 "ok": false
 }
 ],
@@ -1526,7 +1526,7 @@
 "ok": true
 },
 {
-"t": "Interviews the child",
+"t": "Interviews the child, and checks later",
 "ok": false
 },
 {
@@ -1534,7 +1534,7 @@
 "ok": false
 },
 {
-"t": "Records a refusal",
+"t": "Records a refusal, and goes on to the next",
 "ok": false
 }
 ],
@@ -1557,7 +1557,7 @@
 "ok": true
 },
 {
-"t": "As a stillbirth",
+"t": "As a stillbirth only",
 "ok": false
 },
 {
@@ -1588,15 +1588,15 @@
 "ok": true
 },
 {
-"t": "Return every day until they agree",
+"t": "Return every day until the family agrees",
 "ok": false
 },
 {
-"t": "Fill in the form from the neighbors' account",
+"t": "Fill in the form from what the neighbors say",
 "ok": false
 },
 {
-"t": "Leave the house off the map",
+"t": "Take the house off the map and the lists",
 "ok": false
 }
 ],
@@ -1799,15 +1799,15 @@
 "ok": true
 },
 {
-"t": "With the funder only",
+"t": "With the funder, who knows when the report is due",
 "ok": false
 },
 {
-"t": "With the tablet supplier",
+"t": "With the supplier, who knows when tablets arrive",
 "ok": false
 },
 {
-"t": "With nobody",
+"t": "With nobody. The manager sets them from the plan",
 "ok": false
 }
 ],
@@ -1857,15 +1857,15 @@
 "ok": true
 },
 {
-"t": "An outside company",
+"t": "An outside company with trained clerks",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The funder's own monitoring officer",
 "ok": false
 },
 {
-"t": "Only the coordinator",
+"t": "The coordinator, working alone",
 "ok": false
 }
 ],
@@ -1888,15 +1888,15 @@
 "ok": true
 },
 {
-"t": "Nobody. It waits for the next project",
+"t": "Nobody. It waits for the yearly update",
 "ok": false
 },
 {
-"t": "The district health officer",
+"t": "The district health officer, at his office",
 "ok": false
 },
 {
-"t": "The family itself",
+"t": "The family itself, by coming to the office",
 "ok": false
 }
 ],
@@ -1981,15 +1981,15 @@
 "ok": true
 },
 {
-"t": "A newspaper",
+"t": "A newspaper, and the local radio",
 "ok": false
 },
 {
-"t": "Other organizations",
+"t": "Other organizations in the district",
 "ok": false
 },
 {
-"t": "Nobody",
+"t": "The funder, in the yearly report",
 "ok": false
 }
 ],

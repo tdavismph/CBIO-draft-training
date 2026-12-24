@@ -52,15 +52,15 @@
 "ok": true
 },
 {
-"t": "Satellite pictures are always out of date by ten years",
+"t": "Satellite pictures are always about ten years out of date, so every house built since then will be missing from the map",
 "ok": false
 },
 {
-"t": "Tablets cannot show maps",
+"t": "A picture cannot be loaded on the tablets that the census teams use, so the teams would have to work without any map",
 "ok": false
 },
 {
-"t": "There is no weakness",
+"t": "There is no weakness. A picture from above is more exact than a sketch, and saves the team the work of walking the area",
 "ok": false
 }
 ]
@@ -381,15 +381,15 @@
 "ok": true
 },
 {
-"t": "It records each family's income",
+"t": "It records the income of each family in the program area",
 "ok": false
 },
 {
-"t": "It replaces the census",
+"t": "It replaces the census of households in the program area",
 "ok": false
 },
 {
-"t": "It shows which families are ill",
+"t": "It shows which families in the program area have someone ill",
 "ok": false
 }
 ]
@@ -433,15 +433,15 @@
 "ok": true
 },
 {
-"t": "The manager alone, from satellite pictures",
+"t": "The manager, working alone from satellite pictures and old maps",
 "ok": false
 },
 {
-"t": "A map company in the capital",
+"t": "A map company in the capital, under a contract with the project",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The district office, from the maps that it already holds",
 "ok": false
 }
 ]
@@ -459,15 +459,15 @@
 "ok": true
 },
 {
-"t": "Guesswork, memory and hope",
+"t": "What the team remembers, what it guesses, and what it hopes",
 "ok": false
 },
 {
-"t": "The budget, the timeline and the staff list",
+"t": "The project's budget, its timeline and its list of staff",
 "ok": false
 },
 {
-"t": "Satellite pictures only",
+"t": "Satellite pictures, printed at three different scales",
 "ok": false
 }
 ]
@@ -511,15 +511,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The census will find it",
+"t": "Nothing follows. The census teams will find it when they reach that part",
 "ok": false
 },
 {
-"t": "It will be visited twice",
+"t": "It is likely to be counted twice, once by each of two census teams",
 "ok": false
 },
 {
-"t": "The family will be asked to move",
+"t": "The family must come to the office to be added to the register",
 "ok": false
 }
 ]
@@ -537,15 +537,15 @@
 "ok": true
 },
 {
-"t": "By whichever team gets there first",
+"t": "By whichever census team reaches the house first, on the day",
 "ok": false
 },
 {
-"t": "By asking the family what it prefers, case by case",
+"t": "By asking each family at the edge which side it would prefer",
 "ok": false
 },
 {
-"t": "By leaving it off the map without telling anyone",
+"t": "By leaving it off the map, since doubtful houses cause errors",
 "ok": false
 }
 ]
@@ -563,15 +563,15 @@
 "ok": true
 },
 {
-"t": "It deletes the house",
+"t": "It deletes the record of the house from the tablet",
 "ok": false
 },
 {
-"t": "It moves the boundary",
+"t": "It moves the boundary outward to take the house in",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "It saves the record, and gives no sign of any kind",
 "ok": false
 }
 ]
@@ -589,15 +589,15 @@
 "ok": true
 },
 {
-"t": "It is thrown away",
+"t": "It is thrown away, since the census records now hold every house",
 "ok": false
 },
 {
-"t": "It is locked in the office",
+"t": "It is locked in the office as it stands, as a record of the first sketch",
 "ok": false
 },
 {
-"t": "It is sold",
+"t": "It is sent to the funder with the report, and no copy is kept",
 "ok": false
 }
 ]
