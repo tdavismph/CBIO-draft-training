@@ -1,0 +1,273 @@
+comps: 18.4, 18.6
+source: CBIO+ MCH Register user manual (version 0.57), sections 4.7, 5.7 and 10: the reports (coverage and practices for the period beside the previous period and the baseline; worker activity; referrals by outcome and the reasons families gave; the comparison of survey results with home-visit records); the Indicators page with numerators and denominators; "My results"; the note that with about 10 households one family changes a percentage by about 10 points; the monthly file prepared for the national DHIS2 system.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Share the information" (pp. 67 to 69): monthly meetings of health workers; quarterly meetings of supervisors and facility staff, with a review of all referrals; quarterly community meetings and the table of decisions taken by communities. "Only collect what you use and use what you collect." Chapter 6, "Presentation of quantitative results" (plain words, pictures, the scoreboard). "Evaluate and plan annually" (the yearly evaluation workshop).
+source: CBIO Lecture Transcripts, Lecture 05, 29:37 to 34:00 (KIKOP, Kenya): data that the Ministry of Health can verify for itself.
+source: Lessons m09-l2 (indicators), m10-l4 (reading survey results) and m14-l2 (coverage of visits) of this course.
+unverified: The dashboard in this lesson is a simplified table with invented figures. The Register's own screens differ and change often. The lesson teaches a way of reading that applies to any table of indicators by area.
+unverified: The four questions for reading a dashboard (level, direction, place, numbers behind it) and the five steps from a figure to an action were written for this lesson.
+unverified: The guidance on what to give the Ministry of Health (full tables with numerators, denominators and method; figures in the Ministry's own format; an invitation to check) draws on the Kenya example and the Register's export. It was written for this lesson.
+unverified: The lesson calls the national health information system "DHIS2" because the Register manual names it. Countries use different systems.
+
+== intro | Welcome back
+V: icon | guide
+* Coverage: who is being reached
+* Reading a table of indicators by area
+* From a figure to an action
+* Sharing results with the community and the health service
+N: Welcome back. In the last lesson you reviewed deaths. Deaths are the final measure, and they are few. A program cannot wait for them to learn whether it is working.
+Coverage comes sooner. Every month the records show how many newborns were visited in time, how many referrals were completed, how many children are immunized. These figures move within weeks of a change in the work.
+This lesson teaches you to read a table of coverage indicators, to find the indicator and the area that need action, and to move from a figure to a decision. Then it turns to sharing results, in plain terms, with the community and with the Ministry of Health.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A program's report shows that eighty-two percent of newborns were visited at home within two days of birth. The target is eighty percent. Is there anything more to look at?
+MCQ[18.4]: Newborn visits within two days stand at 82 percent, above the target of 80. Is there more to look at?
++ Yes. The figure for each area, and the direction since last quarter
+- No. The target is met
+- Only the budget
+- Only next year's target
+! A program-wide figure can hide an area in trouble, and a figure above target can still be falling.
+
+== teach | What the reports show
+V: icon | chart ; register
+* Each indicator for this period
+* Beside the last period, and beside the baseline
+* For the whole program, and for each area
+* With its numerator and its denominator
+N: A program that keeps good records can produce a table of indicators at any time. Some people call this table a dashboard, after the panel of dials in a vehicle.
+The CBIO-MCH-Register makes several reports from what workers record. One shows each coverage indicator for the period, beside the figure for the previous period and the baseline. One shows each worker's visits as a share of those expected. One shows referrals by their outcome, with the reasons families gave for not going. And a separate page lists every indicator with its numerator and its denominator.
+A project on paper can build the same table by hand each quarter, from the supervisors' monthly summaries. It takes longer, and it can be done.
+Whatever the tool, the table has the same four features. It shows each indicator for this period. It sets it beside an earlier period and the baseline. It breaks it down by area. And it shows the numbers behind each percentage.
+The manual gives a rule for what goes into such a table. Only collect what you use, and use what you collect. If a figure is never looked at, stop gathering it.
+
+== teach | Four questions for any indicator
+V: steps | Level: where does it stand against the target? ; Direction: is it rising or falling? ; Place: which areas are above, and which below? ; Numbers: how many people is this?
+* A good level can hide a falling trend
+* A good total can hide a weak area
+* A percentage from ten families moves ten points with one family
+N: Ask four questions of every indicator.
+Level. Where does it stand against the target, and against the baseline?
+Direction. Is it rising or falling since the last period? An indicator at eighty-two percent that stood at ninety last quarter needs more attention than one at seventy that stood at fifty.
+Place. Which areas are above, and which are below? You met this in Module 14. A program-wide figure of seventy-six percent hid an area at forty-nine.
+Numbers. How many people is this? The Register's manual warns its own users about small numbers. A volunteer has about ten households. One family changes her percentage by about ten points, so small differences mean nothing. The same holds for a CHW's area in a single month. Look at the count as well as the percentage, and take a quarter in place of a month where the counts are small.
+The four questions take a minute for each indicator. Asked in the same order every time, they keep a team from two common mistakes: celebrating a figure that is slipping, and alarming everyone over a difference that is chance.
+
+== teach | Reading a table by area
+V: icon | chart
+| Indicator | Target | Area A | Area B | Area C | All | Last quarter |
+| Newborns visited within 2 days | 80 | 90 | 88 | 62 | 82 | 80 |
+| Referrals completed | 80 | 85 | 55 | 82 | 73 | 81 |
+| Scheduled visits made on time | 80 | 86 | 84 | 70 | 81 | 79 |
+| Children 12 to 23 months fully immunized | 90 | 91 | 89 | 90 | 90 | 88 |
+* Read each row against its target
+* Then read down each column
+* A weak row is an indicator in trouble. A weak column is an area in trouble
+N: Here is a table for one quarter, with invented figures. It has four indicators, a target for each, three areas, the program total, and last quarter's total.
+Read across each row first.
+Newborn visits. The total is eighty-two, above the target and up from eighty. But Area C is at sixty-two.
+Referrals completed. The total is seventy-three, below the target and down from eighty-one. Area B is at fifty-five.
+Scheduled visits on time. The total is eighty-one. Area C is at seventy.
+Immunization. All areas are near ninety.
+Now read down each column. Area A is strong on every line. Area B is strong except on referrals. Area C is weak on newborn visits and on scheduled visits, and fine on the others.
+Two problems stand out, and they are of different kinds.
+Area C is weak on the two indicators that depend on the CHW reaching homes in time. That points to the worker or her load: too many households, distance, illness, or births reported late.
+Area B is weak on one indicator only, referrals completed, and the program total has fallen with it. That points to something outside the worker: the health facility that Area B uses, or the road to it.
+A weak column is an area in trouble. A weak cell in an otherwise strong column is a particular obstacle.
+
+== teach | From a figure to an action
+V: steps | 1. Name the gap: which indicator, where, how many people ; 2. Ask why: the records, the workers, the families ; 3. Decide what will change ; 4. Name who, and by when ; 5. Look again next period
+* The records give names as well as percentages
+* The workers usually know why
+* Do not decide in the office alone
+N: A figure does not say why. Five steps take you from a figure to an action.
+One. Name the gap. Which indicator, in which area, and how many people? In Area B, fifty-five percent of referrals were completed. Of how many? If it is eleven of twenty, nine families were sent for care and did not go.
+Two. Ask why. Begin with the records. The Register lists the reasons families gave for not going. Then ask the workers. The CHW of Area B almost certainly knows. Then, where it is needed, ask some of the families.
+Three. Decide what will change. The action must fit the reason, as in the last lesson. If families say that the facility turned them away, the action lies with the facility and the district. If they say the river was high, it lies with a community transport plan.
+Four. Name who will do it, and by when.
+Five. Look again next period. Did the figure move?
+Two cautions.
+Do not decide in the office alone. A manager who reads fifty-five percent and orders the CHW to try harder has skipped step two.
+And remember that home-visit records are made by the workers themselves. The Register sets them beside the KPC survey for that reason. Where the two disagree widely, find out why before you trust either.
+
+== teach | A rhythm of review
+V: cycle | Each month: CHWs and supervisors ; Each quarter: supervisors and facility staff ; Each quarter: the community ; Each year: the whole team
+| Meeting | Who | What |
+| Monthly | CHWs and their supervisors | The month's work, referrals, any deaths, problems met, next month's plan |
+| Quarterly | Supervisors and health facility staff | Reports, and every referral: is the system working? |
+| Quarterly | Community leaders and members, health staff, volunteers | Results, problems, successes. Community solutions |
+| Yearly | All staff and volunteers | Every objective and indicator. Next year's plan |
+N: Data are used in meetings. The 2005 manual sets out a rhythm of four.
+Each month, CHWs meet their supervisors. They go over the month's work. They assess their own performance against the community's figures and their own objectives. They review the referral of difficult cases, and any death. They solve common problems and settle next month's plan.
+Each quarter, supervisors meet the staff of the health facilities. They review the reports, and every referral. Is the referral system working? Are families arriving? Is word coming back?
+Each quarter, after that meeting, the results go to the community. The manual asks for community leaders and members, local health staff, program staff and volunteers. The program reports its activities, its problems and its successes, and asks the community for its view and its solutions.
+Each year, the whole team holds the evaluation workshop from Module 9. It goes through every objective and indicator, and plans the next year.
+Notice how the meetings feed one another. A problem with referrals seen in the monthly meeting goes to the quarterly meeting with the facility. What cannot be solved there goes to the community, or to the district.
+CHWs and volunteers also see their own figures. The Register shows each one her own results. Their lesson in this module is about that.
+
+== teach | Sharing results with the community
+V: icon | flipchart ; group
+* Plain words: "of every ten newborns, eight were visited in the first two days"
+* A few results, with pictures
+* Problems as well as successes
+* Ask the community what it would do
+N: The manual treats sharing results with the community as part of the work, and gives guidance for it.
+Use plain words. Of every ten newborn babies, eight were visited in the first two days. Six months ago it was five.
+Show a few results, with simple pictures. Update the community scoreboard from Module 9.
+Report problems as well as successes. A program that brings only good news is not believed for long.
+Then ask. The manual gives an example. If moving very sick patients is a problem, invite community members to suggest local solutions. Its table of decisions taken by communities shows what can come of this. In one community, weight gain was poor in one child in ten, and there was only one CHW. The community decided to continue the weighing, to have a second CHW assigned, and to elect new members to its health committee. In another, there was no transport for emergencies in childbirth. The community set up a transportation committee.
+Write down what each community decides, and bring it to the next meeting.
+Never show a figure that could identify a family. In a small village, "one mother died after childbirth" may point to one household. Speak of totals for the whole area, and ask the family's leave before any account is told.
+
+== teach | Sharing results with the health service
+V: icon | clinic ; handshake
+* The full table: numerators, denominators, and how they were counted
+* Figures in the Ministry's own format
+* An invitation to check
+* Problems in facilities are raised with respect, and with cases
+N: The Ministry of Health needs a different report.
+Give the full table, with numerators, denominators and the method. Health officers read figures every day and will ask how each was counted.
+Give figures in the Ministry's own format where you can. The CBIO-MCH-Register prepares a monthly file for the national health information system. It does not send the file by itself. Someone must pass it on.
+Invite the Ministry to check. You heard in Module 8 what the KIKOP project in Kenya did when officials doubted its figures. It took Ministry staff door to door. A member of the project put it this way: that is the power of CBIO, verifiable data. Data that others can check are data that others will use.
+Raise problems in the health facilities with respect, and with cases. "Four children with diarrhea reached a health post that had no salts" is harder to dismiss than "supplies are poor".
+Share what works, too. A district office that sees newborn visits rise in your area may ask how it was done. That question is the beginning of handing the work over, which is the subject of Module 19.
+
+== practice | Practice: read the table
+V: icon | chart
+| Indicator | Target | North | South | East | All | Last quarter |
+| Pregnant women with a birth plan | 70 | 74 | 71 | 72 | 72 | 60 |
+| Newborns visited within 2 days | 80 | 84 | 52 | 83 | 74 | 76 |
+| Referrals completed | 80 | 82 | 80 | 84 | 82 | 80 |
+| Scheduled visits made on time | 80 | 85 | 58 | 86 | 77 | 79 |
+N: Here is another program's table for one quarter, with invented figures. Read it and answer.
+MCQ[18.4]: Which area needs action first?
++ South
+- North
+- East
+- None
+! South is far below target on newborn visits and on scheduled visits. The other two areas are above target on every line.
+MCQ[18.4]: South is weak on newborn visits and on scheduled visits, and at target on referrals and birth plans. What does this pattern suggest?
++ The CHW in South is not reaching homes in time: look at her load, distance, health, and how births are reported
+- The health facility in South is turning families away
+- Families in South refuse birth plans
+- The census in South is wrong
+! Both weak indicators depend on visits being made on time. Referrals, once made, are completed.
+MCQ[18.4]: Which indicator shows the clearest improvement for the whole program?
++ Pregnant women with a birth plan, up from 60 to 72
+- Newborns visited within 2 days
+- Scheduled visits made on time
+- None improved
+! Read the last two columns. Birth plans rose by 12 points and are above target in every area.
+CALC[18.4]: In South, 13 of 25 newborns were visited within two days. What is the percentage?
+? Newborns visited within two days, South = 52 ~ 0.5 | percent
+! 13 / 25 = 0.52. Times 100 = 52 percent. Twelve newborns were visited late or not at all.
+
+== practice | Practice: sharing results
+V: icon | flipchart
+N: Three questions on sharing results.
+MCQ[18.6]: Which is the best way to tell a community meeting that 74 percent of newborns were visited within two days?
++ "Of every four newborn babies, three were visited in the first two days. One was not. We want to reach that one."
+- "Coverage of early postnatal home visits was 74 percent against a target of 80."
+- "We did not reach the target."
+- Hand out the printed table
+! Plain words, the whole picture, and what comes next.
+MCQ[18.6]: At a quarterly community meeting, the program has a problem to report: families in two villages cannot reach the health center at night. What does the manual advise?
++ Present the problem and invite the community to suggest local solutions
+- Leave it out, and report successes only
+- Announce the program's own solution and close the meeting
+- Report it to the district office and say nothing to the community
+! Communities often see solutions that staff do not. Record what they decide.
+MCQ[18.6]: The district health officer doubts the program's figures. What is the best response?
++ Give the numerators, denominators and method, and invite district staff to check in the field
+- Insist that the figures are correct
+- Stop sharing figures with the district
+- Change the figures to match the district's
+! Data that others can verify for themselves win trust.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if every indicator is above target? || Look at direction and at each area all the same. Then ask whether the targets are too low, and whether the records are too kind. Compare with the survey.
+W: What if an area's figures jump from 50 to 95 percent in one quarter? || Be pleased, and check. Was there a real change, such as a new CHW? Or has recording changed? Visit some families and ask.
+W: What if the community meeting is poorly attended? || Go to where people already gather: the market, places of worship, women's groups. Shorten the report. Ask leaders what day and hour suit people.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[18.4]: Which four questions does this lesson ask of every indicator?
++ Level, direction, place, and the numbers behind it
+- Cost, staff, vehicles and fuel
+- Who, what, where and when
+- Baseline, midline, endline and target
+! Where it stands, which way it is moving, which areas, and how many people.
+MCQ[18.4]: An indicator stands at 82 percent, above target. Last quarter it was 91. What should the team do?
++ Find out why it is falling, before it drops below target
+- Nothing. It is above target
+- Raise the target
+- Stop measuring it
+! Direction matters as well as level.
+MCQ[18.4]: A volunteer's coverage moves from 70 to 80 percent in a month. She has ten households. What does this mean?
++ One family changed. The difference is too small to mean anything
+- A large improvement
+- A recording error
+- She has gained two households
+! With about ten households, one family changes the percentage by about ten points.
+MCQ[18.4]: An area is weak on one indicator only, referrals completed, and strong on all others. Where is the cause most likely to lie?
++ In a particular obstacle, such as the health facility that area uses or the way to it
+- In the CHW's effort
+- In the census
+- In the weather
+! A weak column is an area in trouble. One weak cell in a strong column is a particular obstacle.
+MCQ[18.4]: After finding a gap, what comes before deciding what to change?
++ Asking why: the records, the workers, and where needed the families
+- Writing to the funder
+- Changing the target
+- Replacing the CHW
+! A figure does not say why. The workers usually know.
+MCQ[18.4]: What is the manual's rule about collecting data?
++ Only collect what you use, and use what you collect
+- Collect everything, in case it is useful
+- Collect nothing
+- Collect only what the funder asks for
+! If a figure is never looked at, stop gathering it.
+MCQ[18.4]: Why does the Register set home-visit records beside the KPC survey?
++ The records are made by the workers themselves, and the survey is an independent check
+- To make the reports longer
+- Because surveys are always wrong
+- To replace the census
+! Where the two disagree widely, find out why.
+MCQ[18.6]: According to the manual, who attends the quarterly community meeting?
++ Community leaders and members, local health staff, program staff and volunteers
+- Program staff only
+- The funder only
+- Children under five
+! Everyone with a part in the solutions.
+MCQ[18.6]: What should a program report to the community?
++ Its activities, its problems and its successes
+- Successes only
+- Problems only
+- Nothing until the final evaluation
+! A program that brings only good news is not believed for long.
+MCQ[18.6]: What must never be shown at a community meeting?
++ A figure or an account that could identify a family, without its leave
+- A bar chart
+- A percentage
+- The scoreboard
+! In a small village, one death may point to one household.
+MCQ[18.6]: What does the health service need that a community meeting does not?
++ Numerators, denominators and the method behind each figure
+- Songs
+- Drawings only
+- Nothing
+! Health officers will ask how each figure was counted.
+MCQ[18.6]: What does the Register do with the monthly figures for the national health information system?
++ It prepares a file. Someone must pass it on
+- It sends them by itself
+- Nothing
+- It prints them for each family
+! The Reports page prepares a monthly file. It does not send data by itself.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 18 has the four questions for an indicator, the five steps from a figure to an action, the rhythm of meetings, and the points for sharing results.
+This is the end of Module 18 for managers and nurses. In Module 19, managers look ahead to the end of the project.

@@ -1,0 +1,164 @@
+comps: 18.7
+source: CBIO+ MCH Register user manual (version 0.57), sections 4.7 and 5.7: "My results" shows a volunteer the share of her monthly home visits that were made and the percentage of her households following each practice; it shows a CHW the percentage of scheduled visits made on time and the coverage of each practice beside its baseline; with about 10 households, one family changes a percentage by about 10 points; scores from observations; where visits were recorded. Section 8.2: spot checks.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Monthly health worker meetings": workers assess their own performance from community health statistics and their monthly objectives.
+source: Lessons m18-l2 and m17-l2 of this course.
+unverified: The steps for using one's own numbers (look, ask which and why, choose one thing, tell the supervisor, look again) were written for this lesson.
+unverified: The lesson describes the Register's "My results" page. A project on paper would give each CHW her figures at the monthly meeting. The lesson says so in one sentence.
+unverified: The advice on looking at numbers with volunteers (praise first, never shame, one family changes a small number a great deal) applies the Register manual's note and Module 17. Its wording was written for this lesson.
+unverified: The rule never to record a visit that was not made is stated plainly for CHWs here. The Register manual describes spot checks and does not state the rule in these words.
+
+== intro | Welcome
+V: icon | guide
+C: Your own numbers.
+N: Hello again. I am your guide.
+Every visit you record becomes part of a number. How many visits you made. How many were on time. How many families are doing what you teach.
+These numbers are yours. They can show you where your work is going well, and where a family is being missed.
+Today you will learn how to look at your own numbers, and how to choose one thing to do differently.
+If your project uses paper, your supervisor will bring your numbers to the monthly meeting.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Six of ten visits were on time.
+N: First, try a question. It is fine to get it wrong.
+Your numbers show that six of your ten visits last month were on time. What do you do? Tap one answer.
+The first answer is: hide the number from your supervisor. The second answer is: look at which visits were late, and ask why.
+MCQ[18.7]: Six of your ten visits last month were on time. What do you do?
++ {listen} Look at which visits were late, and ask why
+- {cross} Hide the number from your supervisor
+! Look at which visits were late, and ask why. A number is there to help you, not to shame you.
+
+== teach | Where to find your numbers
+V: icon | register ; chart
+C: Open My results.
+N: In your register, there is a page called My results.
+It shows three things.
+One. Your visits. How many of your visits were made on time.
+Two. Your families. How many of your families are doing each thing you teach. For example, how many mothers give only breast milk to a young baby.
+Three. Your scores. Each time your supervisor watches you work, the score is kept here.
+Look at this page once a month.
+
+== teach | How to read a number
+V: icon | chart ; family
+C: Out of ten families, how many?
+N: A number in your register is a part of a whole.
+Eight of ten visits on time. That means: you had ten visits to make, and eight were on time. Two were late.
+Seven of ten families have a place to wash hands. That means: three families do not have one yet.
+So each number tells you two things. How many you reached. And how many are still waiting.
+Then look at last month. Is the number going up, or going down?
+
+== teach | Numbers are to help
+V: icon | handshake ; heart
+C: A low number is a question, not a shame.
+N: Some workers are afraid of their numbers. Do not be.
+A low number is not a shame. It is a question. It asks: what is making this hard?
+Maybe some homes are very far. Maybe you were sick. Maybe births were told to you late.
+Your supervisor looks at your numbers to help you. She cannot help if she does not know.
+So never hide a number. And never write down a visit that you did not make. A false number helps no one. It hides a family that needs you.
+
+== practice | Check what you heard
+V: icon | question
+C: Seven of ten families.
+N: Here is a question.
+Seven of your ten families have a place to wash hands. What does this tell you? Tap one answer.
+The first answer is: three families do not have one yet. The second answer is: all families have one. The third answer is: nothing.
+MCQ[18.7]: Seven of your ten families have a place to wash hands. What does this tell you?
++ {family} Three families do not have one yet
+- {check} All families have one
+- {cross} Nothing
+! Seven have one. Three are still waiting. Those three are your work.
+
+== teach | Ask which, and ask why
+V: icon | question ; map
+C: Which visits were late? Why?
+N: When a number is low, ask two things.
+Which ones? Which visits were late? Which families do not yet do this?
+Why? Look for what they have in common.
+Are the late visits all in the far part of your area? Then distance is the reason.
+Are they all visits to new babies? Then you are hearing about births too late. Ask your volunteers to tell you the same day.
+Are the families who do not wash hands all without soap? Then the lesson is not the problem. Soap is.
+When you know which and why, you know what to do.
+
+== teach | Choose one thing
+V: icon | check ; calendar
+C: One thing to do differently this month.
+N: Now choose one thing to do differently this month. Only one.
+For example: I will visit the far homes first each week. Or: I will ask each volunteer to tell me about a birth the same day.
+Tell your supervisor what you chose. Ask for her help if you need it.
+Next month, look at your numbers again. Did the number move?
+If it moved, keep going. If it did not, ask again why, and try another way.
+
+== teach | Your volunteers' numbers
+V: icon | volunteer ; group
+C: Look at numbers with your volunteers, kindly.
+N: You can also see how your volunteers are doing.
+Look at their numbers with them, one by one. Begin with what is going well.
+A volunteer has only about ten families. So one family changes her number a lot. If she goes from seven to eight, that is one family. Do not make much of a small change.
+Never read out one volunteer's low number in front of the others.
+Ask her the same two things. Which families? Why? Then help her choose one thing to try.
+
+== practice | Check what you heard
+V: icon | question
+C: The late visits are all far away.
+N: Here are two questions.
+Your late visits are all in the far part of your area. What do you choose to do? Tap one answer.
+The first answer is: stop visiting the far homes. The second answer is: write that the visits were on time. The third answer is: visit the far homes first each week, and tell your supervisor.
+MCQ[18.7]: Your late visits are all in the far part of your area. What do you choose to do?
++ {road} Visit the far homes first each week, and tell your supervisor
+- {cross} Stop visiting the far homes
+- {register} Write that the visits were on time
+! Go to the far homes first. Tell your supervisor, so that she can help with the distance.
+MCQ[18.7]: How many things do you choose to do differently in a month?
++ {check} One thing
+- {group} Ten things
+! One thing. Then look at your numbers again next month.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if your numbers are low because you have too many families? || Tell your supervisor. Show her the numbers. Do not make your visits shorter. She will look for a way to share the work.
+W: What if a volunteer's numbers look too good? || Visit two or three of her families with her. Ask how the visits are going. If something is wrong, talk with her alone, and tell your supervisor.
+W: What if you do not understand a number? || Ask your supervisor to explain it. It is good to ask.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[18.7]: How often do you look at your numbers?
++ {calendar} Once a month
+- {cross} Never
+! Look once a month, and compare with last month.
+MCQ[18.7]: Eight of ten visits were on time. How many were late?
++ {check} Two
+- {cross} Eight
+- {family} Ten
+! Ten visits, eight on time. Two were late.
+MCQ[18.7]: What is a low number?
++ {question} A question: what is making this hard?
+- {warning} A shame to hide
+! A low number asks a question. It helps you find who is being missed.
+MCQ[18.7]: Do you ever write down a visit you did not make?
++ {cross} No, never
+- {check} Yes, to make the number look good
+! Never. A false number hides a family that needs you.
+MCQ[18.7]: When a number is low, what two things do you ask?
++ {question} Which ones, and why
+- {money} How much, and who pays
+! Which visits or families, and why. Then you know what to do.
+MCQ[18.7]: A volunteer's number goes from seven to eight of ten families. What does this mean?
++ {family} One family changed. It is a small change
+- {chart} A very big change
+! With ten families, one family changes the number a lot.
+MCQ[18.7]: You chose one thing to do differently. What do you do next month?
++ {chart} Look at your numbers again, to see if they moved
+- {cross} Forget about it
+! Look again. If the number moved, keep going. If not, try another way.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. Look at your numbers once a month. Ask which, and ask why. Then choose one thing to do differently.
+Your supervisor will look at your numbers with you at your next meeting.

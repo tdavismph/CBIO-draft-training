@@ -1,0 +1,467 @@
+{
+"id": "m18-c1",
+"comps": [
+"18.7"
+],
+"sources": [
+"CBIO+ MCH Register user manual (version 0.57), sections 4.7 and 5.7: \"My results\" shows a volunteer the share of her monthly home visits that were made and the percentage of her households following each practice; it shows a CHW the percentage of scheduled visits made on time and the coverage of each practice beside its baseline; with about 10 households, one family changes a percentage by about 10 points; scores from observations; where visits were recorded. Section 8.2: spot checks.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, \"Monthly health worker meetings\": workers assess their own performance from community health statistics and their monthly objectives.",
+"Lessons m18-l2 and m17-l2 of this course."
+],
+"unverified": [
+"The steps for using one's own numbers (look, ask which and why, choose one thing, tell the supervisor, look again) were written for this lesson.",
+"The lesson describes the Register's \"My results\" page. A project on paper would give each CHW her figures at the monthly meeting. The lesson says so in one sentence.",
+"The advice on looking at numbers with volunteers (praise first, never shame, one family changes a small number a great deal) applies the Register manual's note and Module 17. Its wording was written for this lesson.",
+"The rule never to record a visit that was not made is stated plainly for CHWs here. The Register manual describes spot checks and does not state the rule in these words."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Your own numbers.",
+"nar": "Hello again. I am your guide.\nEvery visit you record becomes part of a number. How many visits you made. How many were on time. How many families are doing what you teach.\nThese numbers are yours. They can show you where your work is going well, and where a family is being missed.\nToday you will learn how to look at your own numbers, and how to choose one thing to do differently.\nIf your project uses paper, your supervisor will bring your numbers to the monthly meeting.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "Six of your ten visits last month were on time. What do you do?",
+"why": "Look at which visits were late, and ask why. A number is there to help you, not to shame you.",
+"opts": [
+{
+"t": "Look at which visits were late, and ask why",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Hide the number from your supervisor",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Six of ten visits were on time.",
+"nar": "First, try a question. It is fine to get it wrong.\nYour numbers show that six of your ten visits last month were on time. What do you do? Tap one answer.\nThe first answer is: hide the number from your supervisor. The second answer is: look at which visits were late, and ask why."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Where to find your numbers",
+"visual": {
+"type": "icon",
+"args": [
+"register ; chart"
+]
+},
+"cap": "Open My results.",
+"nar": "In your register, there is a page called My results.\nIt shows three things.\nOne. Your visits. How many of your visits were made on time.\nTwo. Your families. How many of your families are doing each thing you teach. For example, how many mothers give only breast milk to a young baby.\nThree. Your scores. Each time your supervisor watches you work, the score is kept here.\nLook at this page once a month."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "How to read a number",
+"visual": {
+"type": "icon",
+"args": [
+"chart ; family"
+]
+},
+"cap": "Out of ten families, how many?",
+"nar": "A number in your register is a part of a whole.\nEight of ten visits on time. That means: you had ten visits to make, and eight were on time. Two were late.\nSeven of ten families have a place to wash hands. That means: three families do not have one yet.\nSo each number tells you two things. How many you reached. And how many are still waiting.\nThen look at last month. Is the number going up, or going down?"
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Numbers are to help",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; heart"
+]
+},
+"cap": "A low number is a question, not a shame.",
+"nar": "Some workers are afraid of their numbers. Do not be.\nA low number is not a shame. It is a question. It asks: what is making this hard?\nMaybe some homes are very far. Maybe you were sick. Maybe births were told to you late.\nYour supervisor looks at your numbers to help you. She cannot help if she does not know.\nSo never hide a number. And never write down a visit that you did not make. A false number helps no one. It hides a family that needs you."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "Seven of your ten families have a place to wash hands. What does this tell you?",
+"why": "Seven have one. Three are still waiting. Those three are your work.",
+"opts": [
+{
+"t": "Three families do not have one yet",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "All families have one",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Seven of ten families.",
+"nar": "Here is a question.\nSeven of your ten families have a place to wash hands. What does this tell you? Tap one answer.\nThe first answer is: three families do not have one yet. The second answer is: all families have one. The third answer is: nothing."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Ask which, and ask why",
+"visual": {
+"type": "icon",
+"args": [
+"question ; map"
+]
+},
+"cap": "Which visits were late? Why?",
+"nar": "When a number is low, ask two things.\nWhich ones? Which visits were late? Which families do not yet do this?\nWhy? Look for what they have in common.\nAre the late visits all in the far part of your area? Then distance is the reason.\nAre they all visits to new babies? Then you are hearing about births too late. Ask your volunteers to tell you the same day.\nAre the families who do not wash hands all without soap? Then the lesson is not the problem. Soap is.\nWhen you know which and why, you know what to do."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Choose one thing",
+"visual": {
+"type": "icon",
+"args": [
+"check ; calendar"
+]
+},
+"cap": "One thing to do differently this month.",
+"nar": "Now choose one thing to do differently this month. Only one.\nFor example: I will visit the far homes first each week. Or: I will ask each volunteer to tell me about a birth the same day.\nTell your supervisor what you chose. Ask for her help if you need it.\nNext month, look at your numbers again. Did the number move?\nIf it moved, keep going. If it did not, ask again why, and try another way."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Your volunteers' numbers",
+"visual": {
+"type": "icon",
+"args": [
+"volunteer ; group"
+]
+},
+"cap": "Look at numbers with your volunteers, kindly.",
+"nar": "You can also see how your volunteers are doing.\nLook at their numbers with them, one by one. Begin with what is going well.\nA volunteer has only about ten families. So one family changes her number a lot. If she goes from seven to eight, that is one family. Do not make much of a small change.\nNever read out one volunteer's low number in front of the others.\nAsk her the same two things. Which families? Why? Then help her choose one thing to try."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "Your late visits are all in the far part of your area. What do you choose to do?",
+"why": "Go to the far homes first. Tell your supervisor, so that she can help with the distance.",
+"opts": [
+{
+"t": "Visit the far homes first each week, and tell your supervisor",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "Stop visiting the far homes",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Write that the visits were on time",
+"ok": false,
+"icon": "register"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "How many things do you choose to do differently in a month?",
+"why": "One thing. Then look at your numbers again next month.",
+"opts": [
+{
+"t": "One thing",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Ten things",
+"ok": false,
+"icon": "group"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The late visits are all far away.",
+"nar": "Here are two questions.\nYour late visits are all in the far part of your area. What do you choose to do? Tap one answer.\nThe first answer is: stop visiting the far homes. The second answer is: write that the visits were on time. The third answer is: visit the far homes first each week, and tell your supervisor."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if your numbers are low because you have too many families?",
+"a": "Tell your supervisor. Show her the numbers. Do not make your visits shorter. She will look for a way to share the work."
+},
+{
+"q": "What if a volunteer's numbers look too good?",
+"a": "Visit two or three of her families with her. Ask how the visits are going. If something is wrong, talk with her alone, and tell your supervisor."
+},
+{
+"q": "What if you do not understand a number?",
+"a": "Ask your supervisor to explain it. It is good to ask."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "How often do you look at your numbers?",
+"why": "Look once a month, and compare with last month.",
+"opts": [
+{
+"t": "Once a month",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "Eight of ten visits were on time. How many were late?",
+"why": "Ten visits, eight on time. Two were late.",
+"opts": [
+{
+"t": "Two",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Eight",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Ten",
+"ok": false,
+"icon": "family"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "What is a low number?",
+"why": "A low number asks a question. It helps you find who is being missed.",
+"opts": [
+{
+"t": "A question: what is making this hard?",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "A shame to hide",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "Do you ever write down a visit you did not make?",
+"why": "Never. A false number hides a family that needs you.",
+"opts": [
+{
+"t": "No, never",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Yes, to make the number look good",
+"ok": false,
+"icon": "check"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "When a number is low, what two things do you ask?",
+"why": "Which visits or families, and why. Then you know what to do.",
+"opts": [
+{
+"t": "Which ones, and why",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "How much, and who pays",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "A volunteer's number goes from seven to eight of ten families. What does this mean?",
+"why": "With ten families, one family changes the number a lot.",
+"opts": [
+{
+"t": "One family changed. It is a small change",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "A very big change",
+"ok": false,
+"icon": "chart"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "You chose one thing to do differently. What do you do next month?",
+"why": "Look again. If the number moved, keep going. If not, try another way.",
+"opts": [
+{
+"t": "Look at your numbers again, to see if they moved",
+"ok": true,
+"icon": "chart"
+},
+{
+"t": "Forget about it",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. Look at your numbers once a month. Ask which, and ask why. Then choose one thing to do differently.\nYour supervisor will look at your numbers with you at your next meeting."
+}
+],
+"module": 18,
+"title": "Using your own numbers",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 856
+}

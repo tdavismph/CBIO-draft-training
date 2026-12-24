@@ -1,0 +1,919 @@
+[
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "How often do you look at your numbers?",
+"why": "Look once a month, and compare with last month.",
+"opts": [
+{
+"t": "Once a month",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "Eight of ten visits were on time. How many were late?",
+"why": "Ten visits, eight on time. Two were late.",
+"opts": [
+{
+"t": "Two",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Eight",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Ten",
+"ok": false,
+"icon": "family"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "What is a low number?",
+"why": "A low number asks a question. It helps you find who is being missed.",
+"opts": [
+{
+"t": "A question: what is making this hard?",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "A shame to hide",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "Do you ever write down a visit you did not make?",
+"why": "Never. A false number hides a family that needs you.",
+"opts": [
+{
+"t": "No, never",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Yes, to make the number look good",
+"ok": false,
+"icon": "check"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "When a number is low, what two things do you ask?",
+"why": "Which visits or families, and why. Then you know what to do.",
+"opts": [
+{
+"t": "Which ones, and why",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "How much, and who pays",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "A volunteer's number goes from seven to eight of ten families. What does this mean?",
+"why": "With ten families, one family changes the number a lot.",
+"opts": [
+{
+"t": "One family changed. It is a small change",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "A very big change",
+"ok": false,
+"icon": "chart"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.7"
+],
+"q": "You chose one thing to do differently. What do you do next month?",
+"why": "Look again. If the number moved, keep going. If not, try another way.",
+"opts": [
+{
+"t": "Look at your numbers again, to see if they moved",
+"ok": true,
+"icon": "chart"
+},
+{
+"t": "Forget about it",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m18-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "What is the purpose of the mortality review meeting?",
+"why": "The manual's purpose is to determine the factors that contribute to deaths and to identify actions.",
+"opts": [
+{
+"t": "To find what contributes to deaths and to decide on actions that may prevent others",
+"ok": true
+},
+{
+"t": "To decide who is to blame",
+"ok": false
+},
+{
+"t": "To fill in the death register",
+"ok": false
+},
+{
+"t": "To report to the funder",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "Who should attend?",
+"why": "Those who can act on the findings need to be in the room.",
+"opts": [
+{
+"t": "CHWs, supervisors and health facility staff, with volunteers and community leaders encouraged to come",
+"ok": true
+},
+{
+"t": "The manager alone",
+"ok": false
+},
+{
+"t": "Only doctors",
+"ok": false
+},
+{
+"t": "Only the families concerned",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "How often is the meeting held?",
+"why": "Often enough to review every death and every verbal autopsy with care.",
+"opts": [
+{
+"t": "Every three, six or twelve months, depending on the number of deaths",
+"ok": true
+},
+{
+"t": "Every day",
+"ok": false
+},
+{
+"t": "Once, at the end of the project",
+"ok": false
+},
+{
+"t": "Only after a mother dies",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "Which is the last of the manual's five steps?",
+"why": "The meeting ends with a plan: what will change, who, and by when.",
+"opts": [
+{
+"t": "Create a work plan for corrective action",
+"ok": true
+},
+{
+"t": "Count the deaths by cause",
+"ok": false
+},
+{
+"t": "Choose cases to study",
+"ok": false
+},
+{
+"t": "Draw conclusions",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "Which sources does the meeting use?",
+"why": "The manual lists the death register, verbal autopsy forms, family health records and clinical records.",
+"opts": [
+{
+"t": "The death register, the verbal autopsy forms and health records",
+"ok": true
+},
+{
+"t": "Newspaper reports",
+"ok": false
+},
+{
+"t": "The project budget",
+"ok": false
+},
+{
+"t": "The census map only",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "When reading a table of deaths by age and cause, what should you read first?",
+"why": "Totals show which ages and which causes account for most deaths.",
+"opts": [
+{
+"t": "The totals for each row and each column",
+"ok": true
+},
+{
+"t": "The smallest cell",
+"ok": false
+},
+{
+"t": "The footnotes",
+"ok": false
+},
+{
+"t": "The title only",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "How many findings should the team try to state from one table?",
+"why": "A team with two clear findings will act.",
+"opts": [
+{
+"t": "Two clear ones",
+"ok": true
+},
+{
+"t": "As many as possible",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "One for each cell",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "Accounts show that families knew the danger but had no transport at night. Which action fits?",
+"why": "The action must fit the blockage. These families had already recognized the danger and decided to go.",
+"opts": [
+{
+"t": "A community transport plan with named owners",
+"ok": true
+},
+{
+"t": "A new lesson on danger signs",
+"ok": false
+},
+{
+"t": "A stricter talk with mothers",
+"ok": false
+},
+{
+"t": "A longer census",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "A blockage is found in the health facility. What should the team do?",
+"why": "Some blockages are for others to remove. The team's task is to make them known.",
+"opts": [
+{
+"t": "Take the finding, with the cases, to the district health office",
+"ok": true
+},
+{
+"t": "Ignore it, since it is not the project's",
+"ok": false
+},
+{
+"t": "Blame the nurse in the meeting",
+"ok": false
+},
+{
+"t": "Tell families to use another facility",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "What is the first item at the next review?",
+"why": "A plan that is not checked is soon forgotten.",
+"opts": [
+{
+"t": "What became of the last plan",
+"ok": true
+},
+{
+"t": "The budget",
+"ok": false
+},
+{
+"t": "The names of new staff",
+"ok": false
+},
+{
+"t": "The date of the next meeting",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "A program that visits every home has no sampling error. Why must it still be careful with its rates?",
+"why": "Dr. Perry distinguishes sampling error from the instability of small numbers.",
+"opts": [
+{
+"t": "Small numbers are unstable. A few deaths more or fewer by chance move the rate",
+"ok": true
+},
+{
+"t": "Its staff cannot count",
+"ok": false
+},
+{
+"t": "Rates are never useful",
+"ok": false
+},
+{
+"t": "Its homes change every day",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "What can a small program do to judge change more safely?",
+"why": "In Guatemala two years were set against two years. In Bolivia two areas were combined.",
+"opts": [
+{
+"t": "Combine several years or areas, and look for a trend that lasts",
+"ok": true
+},
+{
+"t": "Report each month's rate",
+"ok": false
+},
+{
+"t": "Compare one village with another",
+"ok": false
+},
+{
+"t": "Stop measuring deaths",
+"ok": false
+}
+],
+"lesson": "m18-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "Which four questions does this lesson ask of every indicator?",
+"why": "Where it stands, which way it is moving, which areas, and how many people.",
+"opts": [
+{
+"t": "Level, direction, place, and the numbers behind it",
+"ok": true
+},
+{
+"t": "Cost, staff, vehicles and fuel",
+"ok": false
+},
+{
+"t": "Who, what, where and when",
+"ok": false
+},
+{
+"t": "Baseline, midline, endline and target",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "An indicator stands at 82 percent, above target. Last quarter it was 91. What should the team do?",
+"why": "Direction matters as well as level.",
+"opts": [
+{
+"t": "Find out why it is falling, before it drops below target",
+"ok": true
+},
+{
+"t": "Nothing. It is above target",
+"ok": false
+},
+{
+"t": "Raise the target",
+"ok": false
+},
+{
+"t": "Stop measuring it",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "A volunteer's coverage moves from 70 to 80 percent in a month. She has ten households. What does this mean?",
+"why": "With about ten households, one family changes the percentage by about ten points.",
+"opts": [
+{
+"t": "One family changed. The difference is too small to mean anything",
+"ok": true
+},
+{
+"t": "A large improvement",
+"ok": false
+},
+{
+"t": "A recording error",
+"ok": false
+},
+{
+"t": "She has gained two households",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "An area is weak on one indicator only, referrals completed, and strong on all others. Where is the cause most likely to lie?",
+"why": "A weak column is an area in trouble. One weak cell in a strong column is a particular obstacle.",
+"opts": [
+{
+"t": "In a particular obstacle, such as the health facility that area uses or the way to it",
+"ok": true
+},
+{
+"t": "In the CHW's effort",
+"ok": false
+},
+{
+"t": "In the census",
+"ok": false
+},
+{
+"t": "In the weather",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "After finding a gap, what comes before deciding what to change?",
+"why": "A figure does not say why. The workers usually know.",
+"opts": [
+{
+"t": "Asking why: the records, the workers, and where needed the families",
+"ok": true
+},
+{
+"t": "Writing to the funder",
+"ok": false
+},
+{
+"t": "Changing the target",
+"ok": false
+},
+{
+"t": "Replacing the CHW",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "What is the manual's rule about collecting data?",
+"why": "If a figure is never looked at, stop gathering it.",
+"opts": [
+{
+"t": "Only collect what you use, and use what you collect",
+"ok": true
+},
+{
+"t": "Collect everything, in case it is useful",
+"ok": false
+},
+{
+"t": "Collect nothing",
+"ok": false
+},
+{
+"t": "Collect only what the funder asks for",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "Why does the Register set home-visit records beside the KPC survey?",
+"why": "Where the two disagree widely, find out why.",
+"opts": [
+{
+"t": "The records are made by the workers themselves, and the survey is an independent check",
+"ok": true
+},
+{
+"t": "To make the reports longer",
+"ok": false
+},
+{
+"t": "Because surveys are always wrong",
+"ok": false
+},
+{
+"t": "To replace the census",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.6"
+],
+"q": "According to the manual, who attends the quarterly community meeting?",
+"why": "Everyone with a part in the solutions.",
+"opts": [
+{
+"t": "Community leaders and members, local health staff, program staff and volunteers",
+"ok": true
+},
+{
+"t": "Program staff only",
+"ok": false
+},
+{
+"t": "The funder only",
+"ok": false
+},
+{
+"t": "Children under five",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.6"
+],
+"q": "What should a program report to the community?",
+"why": "A program that brings only good news is not believed for long.",
+"opts": [
+{
+"t": "Its activities, its problems and its successes",
+"ok": true
+},
+{
+"t": "Successes only",
+"ok": false
+},
+{
+"t": "Problems only",
+"ok": false
+},
+{
+"t": "Nothing until the final evaluation",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.6"
+],
+"q": "What must never be shown at a community meeting?",
+"why": "In a small village, one death may point to one household.",
+"opts": [
+{
+"t": "A figure or an account that could identify a family, without its leave",
+"ok": true
+},
+{
+"t": "A bar chart",
+"ok": false
+},
+{
+"t": "A percentage",
+"ok": false
+},
+{
+"t": "The scoreboard",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.6"
+],
+"q": "What does the health service need that a community meeting does not?",
+"why": "Health officers will ask how each figure was counted.",
+"opts": [
+{
+"t": "Numerators, denominators and the method behind each figure",
+"ok": true
+},
+{
+"t": "Songs",
+"ok": false
+},
+{
+"t": "Drawings only",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.6"
+],
+"q": "What does the Register do with the monthly figures for the national health information system?",
+"why": "The Reports page prepares a monthly file. It does not send data by itself.",
+"opts": [
+{
+"t": "It prepares a file. Someone must pass it on",
+"ok": true
+},
+{
+"t": "It sends them by itself",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "It prints them for each family",
+"ok": false
+}
+],
+"lesson": "m18-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]

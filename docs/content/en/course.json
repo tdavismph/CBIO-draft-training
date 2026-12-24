@@ -1467,7 +1467,11 @@
 "N"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 15,
+"words": 1913,
+"audio": [],
+"bankModule": 18
 },
 {
 "id": "m18-l2",
@@ -1477,7 +1481,11 @@
 "N"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1687,
+"audio": [],
+"bankModule": 18
 },
 {
 "id": "m18-c1",
@@ -1486,7 +1494,11 @@
 "C"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 13,
+"words": 856,
+"audio": [],
+"bankModule": 18
 }
 ]
 },
@@ -1990,5 +2002,5 @@
 ]
 }
 ],
-"version": "70f59eef68"
+"version": "81c87c8297"
 }

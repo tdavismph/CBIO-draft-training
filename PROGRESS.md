@@ -169,9 +169,9 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m18-l1 | Reviewing births and deaths: the mortality review meeting | M N | not started | none |
-| m18-l2 | Reading coverage data and deciding what to change | M N | not started | none |
-| m18-c1 | Using your own numbers | C | not started | none |
+| m18-l1 | Reviewing births and deaths: the mortality review meeting | M N | checked | none |
+| m18-l2 | Reading coverage data and deciding what to change | M N | checked | none |
+| m18-c1 | Using your own numbers | C | checked | none |
 
 ### Module 19: Sustainability (Level 2)
 

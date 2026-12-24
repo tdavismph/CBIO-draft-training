@@ -1,0 +1,904 @@
+{
+"id": "m18-l1",
+"comps": [
+"18.1",
+"18.2",
+"18.3",
+"18.5"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, \"Mortality assessment\" (pp. 79 to 81): how often the meetings are held; who attends; the sources of data; the purpose; the five steps of analysis; blockages on the road to survival in the family, the community and the health system; the plan of action. \"Share the information\" (pp. 67 to 69): monthly meetings of health workers discuss deaths; quarterly community meetings; the table of decisions taken by communities.",
+"CBIO Lecture Transcripts, Lecture 12, 11:25 to 13:35 and 21:16 (Henry Perry): no sampling error when every home is visited, but small numbers are unstable; 40 deaths give a range of about one third either way; a rate from fewer than 30 deaths should not be calculated; combining years. Lecture 15, 08:00: rates may appear to rise as registration improves. Lecture 09, 00:04 to 02:57: a fall in mortality does not by itself prove the program caused it.",
+"CBIO+ MCH Register user manual (version 0.57), section 10, report 3 (deaths by age group, with the suspected cause, the delays found in verbal autopsies and the place of death) and \"Lives saved, measured\" (the range for chance).",
+"Curamericas Child and Maternal Verbal Autopsy Forms (the interviewer relates each account at the mortality review session). Lessons m13-l3 and m08-l2 of this course."
+],
+"unverified": [
+"The table of 24 deaths, the tally of delays and the case used in the practice are invented for teaching.",
+"The four parts of an action (what, who, by when, how it will be checked) and the rule that the action must fit the blockage were written for this lesson from the manual's \"work plan for corrective actions\" and its table of community decisions.",
+"The rules for the meeting's conduct (no blame of families or workers; accounts told without names when community members are present; what is said stays in the room) were written for this lesson. The manual encourages community leaders and members to attend and does not discuss confidentiality.",
+"The statement that a change is more believable when it lasts over years, fits the action taken, and appears in several areas is the course's summary of Dr. Perry's cautions.",
+"The manual's diagram shows seven blockages. The verbal autopsy forms and the Register use four delays and a question on care after treatment. The lesson uses the four delays and says that the manual's diagram divides the road further."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"points": [
+"Registers and interviews have gathered the facts",
+"Now the team looks at them together",
+"This lesson: the meeting that reviews deaths",
+"Next: coverage data, and what to change"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 18.\nBy now your program holds a great deal of information. The registers record each birth and each death. For each death of a child or a mother, a family has given its account. Visit records show who was seen.\nInformation in a register saves no one. It must be looked at, by the people who can act on it.\nThis module is about looking and acting. It has two lessons for managers and for nurses and supervisors. This one covers the meeting at which the team reviews deaths. The next covers coverage data. CHWs have a lesson of their own on using their own numbers.\nThis lesson asks you to read a table of deaths, to move from a finding to a change in the program, and to judge whether a change in the numbers is real.\nIt deals with deaths. Take it at your own pace."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "Of 24 child deaths in a year, 14 were in the first month of life. Where should the team look first?",
+"why": "More than half the deaths fall in one month of life. The pattern points to pregnancy, birth and the first week.",
+"opts": [
+{
+"t": "At care around birth and in the first days: who attended, when the first visit was made, and what the families' accounts say",
+"ok": true
+},
+{
+"t": "At the feeding of children aged two to four",
+"ok": false
+},
+{
+"t": "At school attendance",
+"ok": false
+},
+{
+"t": "Nowhere. The numbers are too small to mean anything",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nIn one year, a program records twenty-four deaths of children under five. Fourteen were in the first month of life. Where should the team look first?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "The mortality review meeting",
+"points": [
+"All recent deaths, and every verbal autopsy",
+"Time for discussion, conclusions and a plan",
+"Monthly meetings also speak of each death"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Who: CHWs, supervisors, facility staff. Volunteers and community leaders are encouraged ; When: every three, six or twelve months, by the number of deaths ; With: the death register, the verbal autopsy forms, health records ; For: to find what contributes to deaths, and to act"
+]
+},
+"nar": "The 2005 manual calls it a mortality assessment meeting. This course calls it the mortality review meeting.\nIts purpose, in the manual's words, is to determine the factors that contribute to deaths, and to identify actions that may reduce preventable deaths in the future.\nWho attends? CHWs, their supervisors, and the staff of the health facility who took part in the verbal autopsies or reviewed them. The manual adds that volunteers, community leaders and community members may wish to take part, and should be actively encouraged.\nHow often? Often enough to review every recent death and every verbal autopsy with care. The manual gives a range from once a quarter to once a year, depending on the size of the program and the number of deaths.\nWhat is on the table? The death register. The verbal autopsy forms. The health records of the families concerned. And any clinical records from the facility.\nDeaths are not left until this meeting. The manual expects the monthly meeting of health workers to discuss any death of a newborn, an infant, a child or a mother that month. The review meeting then looks at all the deaths of the period together, which is how patterns are seen.\nThe verbal autopsy form tells the interviewer to be ready to relate the whole account at this meeting. She speaks for the family."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Five steps",
+"points": [
+"First the pattern, then the cases",
+"Each case is told by the person who held the interview",
+"The meeting ends with a plan"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Count the deaths by cause, by age and by sex ; 2. Choose the deaths that might have been prevented ; 3. Study those, case by case ; 4. Draw conclusions and recommendations ; 5. Write a plan for what will change"
+]
+},
+"nar": "The manual sets out five steps for the meeting.\nOne. Analyze the deaths by cause, and by age and sex. This gives the pattern.\nTwo. Select the deaths that may have been preventable.\nThree. Analyze those cases one by one, using the verbal autopsy, the family's health record and anything else that is known.\nFour. Form conclusions and recommendations.\nFive. Create a work plan for corrective action.\nThe order matters. The team begins with the whole picture, so that it knows which kinds of death are most common. Then it goes down into single cases, where the reasons are found. Then it comes back up to decide what to change.\nIn a small program every death can be studied. In a large one, the manual allows the team to choose. Choose the deaths from the most common causes and ages, and those where the account suggests that something could have gone differently.\nA meeting that stops at step four has failed. Recommendations that no one is named to carry out are wishes."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Reading a table of deaths",
+"points": [
+"Read the totals first: across, then down",
+"Find the largest cell",
+"State two findings in plain words"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"Age at death",
+"Pneumonia",
+"Diarrhea",
+"Malaria",
+"Problems at or soon after birth",
+"Other or unknown",
+"All"
+],
+[
+"Under 1 month",
+"2",
+"0",
+"0",
+"10",
+"2",
+"14"
+],
+[
+"1 to 11 months",
+"3",
+"2",
+"0",
+"0",
+"0",
+"5"
+],
+[
+"1 to 4 years",
+"1",
+"1",
+"2",
+"0",
+"1",
+"5"
+],
+[
+"All",
+"6",
+"3",
+"2",
+"10",
+"3",
+"24"
+]
+],
+"nar": "Step one produces a table. This one uses invented figures for one year in a program area. The rows are ages at death. The columns are suspected causes.\nHere is how to read any such table.\nRead the totals first. Look down the last column. Fourteen of the twenty-four deaths were in the first month of life. Five were between one and eleven months, and five between one and four years.\nThen look along the bottom row. Ten deaths were from problems at or soon after birth. Six were from pneumonia. Three were from diarrhea, and two from malaria.\nThen find the largest cell inside the table. It is ten: babies under one month who died of problems at or soon after birth.\nNow say what you see, in plain words. Finding one: more than half of the children who died were less than a month old, and most of them died of problems around birth. Finding two: after the first month, pneumonia was the leading cause.\nTwo findings are enough. A team that leaves the meeting with two clear findings will act. A team that leaves with fifteen will not.\nRemember what these causes are. They are suspected causes, judged from families' accounts. They are good enough to show a pattern.\nThe CBIO-MCH-Register produces this table in its mortality report, with the place of death and the delays found."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Blockages on the road to survival",
+"points": [
+"The table shows what children died of",
+"The delays show why help came too late",
+"Blockages lie in the family, in the community and in the health system"
+],
+"visual": {
+"type": "bars",
+"args": [
+"Recognizing the problem = 9 ; Deciding to seek care = 11 ; Reaching a facility = 6 ; Receiving care at the facility = 4",
+"of 20 deaths with a verbal autopsy (invented figures)"
+]
+},
+"nar": "The table shows what children died of. It does not show why help came too late. For that, the team turns to the verbal autopsies.\nThe manual speaks of blockages on the road to survival, and says they may lie in three places.\nIn the family and the home. Danger signs were not recognized. The family was misinformed about what to do. Or it did not seek care because of barriers it saw in the way.\nIn the community. There was no way to carry a sick person to care.\nIn the health system. The health worker or volunteer did not give support. The facility did not diagnose or treat the illness properly. Staff or equipment were lacking. The referral failed.\nThe manual's diagram divides the road further, with separate blockages at the family, the neighbors, the local healer, the CHW, the local facility and the hospital. The verbal autopsy forms in this course gather them into four delays, which you learned in Module 13.\nTo see the pattern, tally the delays across all the accounts. In the chart, with invented figures, twenty deaths had a verbal autopsy. A delay in deciding to seek care was found in eleven. A delay in recognizing the problem was found in nine. One death can show several delays.\nNow the team knows where the road is most often blocked. Here it is at the point of decision.\nNotice that the list includes the program's own workers. The review looks at what the CHW did, and what the facility did, as honestly as at what the family did."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "From a finding to a change",
+"visual": {
+"type": "steps",
+"args": [
+"The finding: what we saw ; The blockage: where the road was closed ; The action: what will change ; Who, and by when ; How we will know it was done, and whether it helped"
+]
+},
+"table": [
+[
+"Finding",
+"Action that fits",
+"Action that does not fit"
+],
+[
+"Families waited for the husband or an elder to decide",
+"Teach danger signs to husbands and elders. Help each family agree beforehand who may decide",
+"Teach mothers the danger signs again"
+],
+[
+"No transport at night",
+"A community transport plan, with named owners",
+"A poster about danger signs"
+],
+[
+"The facility had no staff at night",
+"Take the finding to the district health office, with the cases",
+"Tell families to hurry"
+]
+],
+"nar": "Steps four and five turn findings into change. This course suggests writing each action in four parts: what will change, who will do it, by when, and how the team will know.\nThe first rule is that the action must fit the blockage.\nSuppose the accounts show that families recognized the danger and then waited a day for the husband or a grandparent to agree. Teaching mothers the danger signs again will change nothing. The mothers already knew. The action that fits is to reach the people who decide, and to help each family agree beforehand who may decide when the husband is away.\nSuppose the blockage was transport at night. The manual gives a real example from a community meeting. The problem was that there was no transport for emergencies in childbirth. The community decided that birth attendants would identify women with danger signs, and that a transportation committee would provide the means to move them.\nSuppose the blockage was in the health facility. The team cannot fix that alone. It takes the finding, with the cases, to the district health office.\nThe second rule is to look at the program's own part. If three accounts show that the first newborn visit came on day five, the finding is about the program.\nThe third rule is to check. At the next review, the first question is what became of the last plan.\nFindings also go back to the community, at the quarterly meeting the manual describes. Communities often see solutions that staff do not."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Real change, or chance?",
+"points": [
+"When every home is visited, there is no sampling error",
+"Small numbers are still unstable",
+"Under about 30 deaths, do not work out a rate",
+"Combine years or areas, and look for a trend that lasts"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; question"
+]
+},
+"nar": "Each year the team will work out death rates and compare them with the year before. When is a change real?\nDr. Perry makes a careful distinction. A program that visits every home is not taking a sample. It is counting everything, so there is no error from sampling. But there is still the instability of small numbers. A handful of deaths more or fewer, by chance alone, moves the rate.\nHe gives two figures. With forty deaths, the true rate could be about a third higher or a third lower than the one you measured. And as a rule of thumb, it does not make sense to work out a rate from fewer than thirty deaths.\nSo what can a small program do?\nCombine years. In Guatemala, the team compared the first two years of a project together with the last two years together. In Bolivia, two small areas were joined to make one large enough to study.\nLook for a trend that lasts. A rate that falls three years running is harder to put down to chance than one good year.\nRemember the early rise. In Guatemala, the rate seemed to go up at first, because more deaths were being found. A rise at the start may be good news about registration.\nAsk whether the change fits what was done. If the program worked on newborn care and newborn deaths fell while others did not, the case is stronger.\nAnd keep Dr. Perry's last caution. Even a real fall is not proof that the program caused it. Show the services given and the rise in coverage alongside."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "How the meeting is held",
+"points": [
+"No blame: of families, or of workers",
+"Accounts are told with respect, and without names where outsiders are present",
+"Everyone who can act is in the room",
+"What will change is written down before the meeting ends"
+],
+"visual": {
+"type": "icon",
+"args": [
+"group ; handshake"
+]
+},
+"nar": "A review of deaths can do harm if it is held badly. Four rules protect it. They were written for this course.\nNo blame. The purpose is to find what can change, not who was at fault. If a CHW fears that a death in her area will be held against her, she will stop reporting deaths. Then the program is blind.\nRespect for the families. Each account is the story of a family's worst days. Where community members are present, tell the accounts without names. What is said in the meeting stays there.\nThe right people. The manual wants health facility staff in the room, because some blockages are theirs to remove. It wants community leaders encouraged to come, because others are theirs.\nA written plan. Before the meeting ends, each action is written down with a name and a date.\nClose the meeting with what has improved. The people in the room have just spent hours on the deaths of children they knew. They need to hear that the work is saving others."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: read the table",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "Which age group had the most deaths?",
+"why": "Read the last column first. The largest number is 13.",
+"opts": [
+{
+"t": "1 to 11 months, with 13",
+"ok": true
+},
+{
+"t": "Under 1 month, with 6",
+"ok": false
+},
+{
+"t": "1 to 4 years, with 11",
+"ok": false
+},
+{
+"t": "All groups were equal",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "Which two findings best sum up this table?",
+"why": "Read the bottom row and the last column. This program's pattern differs from the one in the lesson, and so will its priorities.",
+"opts": [
+{
+"t": "Diarrhea is the leading cause, with 11 of 30 deaths, and most deaths come after the first month of life",
+"ok": true
+},
+{
+"t": "Newborn deaths are the main problem, and malaria is rare",
+"ok": false
+},
+{
+"t": "Pneumonia causes most deaths, and children over one are safe",
+"ok": false
+},
+{
+"t": "Nothing can be said from 30 deaths",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"18.2"
+],
+"q": "What percentage of the 30 deaths were from diarrhea? Give a whole number.",
+"why": "11 / 30 = 0.367. Times 100 = 37 percent.",
+"fields": [
+{
+"label": "Deaths from diarrhea",
+"ans": 37.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"Age at death",
+"Pneumonia",
+"Diarrhea",
+"Malaria",
+"Problems at or soon after birth",
+"Other or unknown",
+"All"
+],
+[
+"Under 1 month",
+"1",
+"0",
+"0",
+"4",
+"1",
+"6"
+],
+[
+"1 to 11 months",
+"5",
+"6",
+"1",
+"0",
+"1",
+"13"
+],
+[
+"1 to 4 years",
+"1",
+"5",
+"4",
+"0",
+"1",
+"11"
+],
+[
+"All",
+"7",
+"11",
+"5",
+"4",
+"3",
+"30"
+]
+],
+"nar": "Here is a different program's table for one year, with invented figures. Read it and answer."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: from finding to change",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"18.3"
+],
+"q": "The review meeting",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You have presented the table and the tally of delays. A supervisor speaks first.",
+"who": "Supervisor",
+"say": "\"These mothers were careless. We have taught about diarrhea for a year.\"",
+"ch": [
+[
+"\"Let us not speak of blame. Seven mothers gave less fluid. That is what they have always been taught at home. Who teaches them that, and have we reached those people?\"",
+"cause"
+],
+[
+"\"You are right. We will tell the CHWs to be stricter with mothers.\"",
+"blame"
+]
+]
+},
+"blame": {
+"id": "blame",
+"end": "bad",
+"title": "Nothing changes, and CHWs stop reporting",
+"text": "Mothers are scolded at the next visits. Grandmothers go on advising less fluid. CHWs learn that a death in their area brings trouble, and two deaths next quarter are not reported."
+},
+"cause": {
+"id": "cause",
+"ctx": "The CHWs say that grandmothers advise withholding fluids, and that they have never taught grandmothers. Then the nurse raises the salts.",
+"who": "Nurse from the health post",
+"say": "\"We had no salts for three months. It was not our fault.\"",
+"ch": [
+[
+"\"No one is at fault here. Let us write two actions: lessons that include grandmothers, and a way to tell the district at once when salts run low. Who will do each, and by when?\"",
+"plan"
+],
+[
+"\"The supply is the Ministry's problem. Let us keep to what we can do.\"",
+"skip"
+]
+]
+},
+"skip": {
+"id": "skip",
+"end": "bad",
+"title": "Half the finding is left on the table",
+"text": "Four children reached a health post that had no salts. If the team does not carry that to the district office with the cases, no one will. The blockage in the health system stays."
+},
+"plan": {
+"id": "plan",
+"end": "good",
+"title": "Two actions, each with a name and a date",
+"text": "The supervisor will add grandmothers to the diarrhea lesson by next month, and will check it with the checklist. The nurse and the manager will take the four cases to the district office this week, and the nurse will send word when stock falls below one month. At the next review, the first item is what became of both."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"review"
+]
+},
+"nar": "You are leading a mortality review. Eleven children died of diarrhea this year. Nine verbal autopsies were held. In seven of them, the mother gave less fluid when the diarrhea began, and went for care only when the child was very weak. In four, the health post had no rehydration salts. Choose what you do."
+},
+{
+"id": "s12",
+"sec": "practice",
+"title": "Practice: real, or chance?",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "A program of 6,000 people recorded 9 child deaths last year and 6 this year. The manager wants to report that child deaths fell by a third. What is the best advice?",
+"why": "Three deaths fewer can be chance. Dr. Perry's rule of thumb is not to work out a rate from fewer than 30 deaths.",
+"opts": [
+{
+"t": "The numbers are too small. Report the counts, combine several years, and wait for a trend",
+"ok": true
+},
+{
+"t": "Report it. A third is a large fall",
+"ok": false
+},
+{
+"t": "Report that deaths fell by exactly 33.3 percent",
+"ok": false
+},
+{
+"t": "Hide last year's figure",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "In its first year of registration, a program's child death rate is 70. In the second year it is 85. Registration was known to be weak at the start. What is the most likely explanation?",
+"why": "In Guatemala the rate seemed to rise at first for this reason. Check how many events the second look finds.",
+"opts": [
+{
+"t": "More deaths are being found as registration improves",
+"ok": true
+},
+{
+"t": "The program is harming children",
+"ok": false
+},
+{
+"t": "The census was wrong",
+"ok": false
+},
+{
+"t": "Chance alone",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Two questions on judging a change."
+},
+{
+"id": "s13",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a CHW is afraid to attend, because the child who died was in her area?",
+"a": "Speak with her beforehand. Tell her that the review looks for what can change, and that her knowledge of the family is needed. In the meeting, stop any word of blame at once."
+},
+{
+"q": "What if no verbal autopsy was done for some deaths?",
+"a": "Count them, and ask why. Use what the register and the CHW know. Then fix the cause, so that next time every death has its interview."
+},
+{
+"q": "What if the same finding returns at every review?",
+"a": "The action did not fit, or it was not carried out. Ask which. Bring in the people who can remove that blockage, and try a different action."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s14",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "What is the purpose of the mortality review meeting?",
+"why": "The manual's purpose is to determine the factors that contribute to deaths and to identify actions.",
+"opts": [
+{
+"t": "To find what contributes to deaths and to decide on actions that may prevent others",
+"ok": true
+},
+{
+"t": "To decide who is to blame",
+"ok": false
+},
+{
+"t": "To fill in the death register",
+"ok": false
+},
+{
+"t": "To report to the funder",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "Who should attend?",
+"why": "Those who can act on the findings need to be in the room.",
+"opts": [
+{
+"t": "CHWs, supervisors and health facility staff, with volunteers and community leaders encouraged to come",
+"ok": true
+},
+{
+"t": "The manager alone",
+"ok": false
+},
+{
+"t": "Only doctors",
+"ok": false
+},
+{
+"t": "Only the families concerned",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "How often is the meeting held?",
+"why": "Often enough to review every death and every verbal autopsy with care.",
+"opts": [
+{
+"t": "Every three, six or twelve months, depending on the number of deaths",
+"ok": true
+},
+{
+"t": "Every day",
+"ok": false
+},
+{
+"t": "Once, at the end of the project",
+"ok": false
+},
+{
+"t": "Only after a mother dies",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "Which is the last of the manual's five steps?",
+"why": "The meeting ends with a plan: what will change, who, and by when.",
+"opts": [
+{
+"t": "Create a work plan for corrective action",
+"ok": true
+},
+{
+"t": "Count the deaths by cause",
+"ok": false
+},
+{
+"t": "Choose cases to study",
+"ok": false
+},
+{
+"t": "Draw conclusions",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.1"
+],
+"q": "Which sources does the meeting use?",
+"why": "The manual lists the death register, verbal autopsy forms, family health records and clinical records.",
+"opts": [
+{
+"t": "The death register, the verbal autopsy forms and health records",
+"ok": true
+},
+{
+"t": "Newspaper reports",
+"ok": false
+},
+{
+"t": "The project budget",
+"ok": false
+},
+{
+"t": "The census map only",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "When reading a table of deaths by age and cause, what should you read first?",
+"why": "Totals show which ages and which causes account for most deaths.",
+"opts": [
+{
+"t": "The totals for each row and each column",
+"ok": true
+},
+{
+"t": "The smallest cell",
+"ok": false
+},
+{
+"t": "The footnotes",
+"ok": false
+},
+{
+"t": "The title only",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "How many findings should the team try to state from one table?",
+"why": "A team with two clear findings will act.",
+"opts": [
+{
+"t": "Two clear ones",
+"ok": true
+},
+{
+"t": "As many as possible",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "One for each cell",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "Accounts show that families knew the danger but had no transport at night. Which action fits?",
+"why": "The action must fit the blockage. These families had already recognized the danger and decided to go.",
+"opts": [
+{
+"t": "A community transport plan with named owners",
+"ok": true
+},
+{
+"t": "A new lesson on danger signs",
+"ok": false
+},
+{
+"t": "A stricter talk with mothers",
+"ok": false
+},
+{
+"t": "A longer census",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "A blockage is found in the health facility. What should the team do?",
+"why": "Some blockages are for others to remove. The team's task is to make them known.",
+"opts": [
+{
+"t": "Take the finding, with the cases, to the district health office",
+"ok": true
+},
+{
+"t": "Ignore it, since it is not the project's",
+"ok": false
+},
+{
+"t": "Blame the nurse in the meeting",
+"ok": false
+},
+{
+"t": "Tell families to use another facility",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "What is the first item at the next review?",
+"why": "A plan that is not checked is soon forgotten.",
+"opts": [
+{
+"t": "What became of the last plan",
+"ok": true
+},
+{
+"t": "The budget",
+"ok": false
+},
+{
+"t": "The names of new staff",
+"ok": false
+},
+{
+"t": "The date of the next meeting",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "A program that visits every home has no sampling error. Why must it still be careful with its rates?",
+"why": "Dr. Perry distinguishes sampling error from the instability of small numbers.",
+"opts": [
+{
+"t": "Small numbers are unstable. A few deaths more or fewer by chance move the rate",
+"ok": true
+},
+{
+"t": "Its staff cannot count",
+"ok": false
+},
+{
+"t": "Rates are never useful",
+"ok": false
+},
+{
+"t": "Its homes change every day",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "What can a small program do to judge change more safely?",
+"why": "In Guatemala two years were set against two years. In Bolivia two areas were combined.",
+"opts": [
+{
+"t": "Combine several years or areas, and look for a trend that lasts",
+"ok": true
+},
+{
+"t": "Report each month's rate",
+"ok": false
+},
+{
+"t": "Compare one village with another",
+"ok": false
+},
+{
+"t": "Stop measuring deaths",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s15",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 18 has the five steps of the review, the way to read a table of deaths, the four parts of an action, and the cautions about small numbers.\nIn the next lesson you will read coverage data, and share results with the community and the health service."
+}
+],
+"module": 18,
+"title": "Reviewing births and deaths: the mortality review meeting",
+"paths": [
+"M",
+"N"
+],
+"kind": "data",
+"words": 1913
+}
