@@ -18,8 +18,8 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 7. All modules | done | all 21 modules built and checked: 61 manager and nurse lessons, 17 CHW lessons, 7 unit tests, the final assessment, plans, job aids, study guides, six role-play kits and the supervised practice checklists. The optional values lesson is tracked below |
 | Step 7a. Narration | done | all 79 lessons have recorded narration, one file per slide. Level 1 and CHW lessons were recorded slide by slide; manager lessons from Module 5 on were recorded in passages and cut at the pauses (DECISIONS 37 and 38). No recording has been listened to. Credits used: see tools/narration-runs.md |
 | Step 7b. Eight virtual site visit clips | done | eight clips built (tools/build_clips.py); each is 2 to 3 minutes, about 5 to 6 MB |
-| Step 8. Checks on the whole course | done | whole-course checks pass (qa/whole-course-check.md). Independent review of five random lessons done; findings and fixes in qa/independent-review.md. Checks are rerun after each later change |
-| Step 9. Hand over | in progress | README.md and REVIEW-NEEDED.md written; they are updated as narration and clips proceed |
+| Step 8. Checks on the whole course | done | whole-course checks pass with all narration and clips (qa/whole-course-check.md). Independent review of five random lessons done; findings and fixes in qa/independent-review.md. Wrong answers rewritten in the unit tests and in Modules 1 to 4 (DECISIONS 39) |
+| Step 9. Hand over | done | README.md (test link, what was built, what was not), REVIEW-NEEDED.md (grouped by module, with the five things most in need of review) and the final message. GitHub Pages could not be confirmed from the build environment |
 
 ## Lessons
 

@@ -21,3 +21,5 @@ Flow `lQylyqydu4v3THbSjv1g`: Module 5, cut and saved.
 Flow `rsK3zhAs7x5B3Tw8JH7m`: stills and narration for the eight site-visit clips, all fetched and assembled.
 
 Credits read at 20:20 UTC, after every run above except the last three had been charged: 286,125 of 610,000 used. The last three runs cost about 71,700. About 252,000 remain, well above the 50,000 at which narration must stop.
+
+Final reading at the end of narration and clips: 357,876 of 610,000 used; 252,124 remain.

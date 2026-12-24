@@ -497,11 +497,11 @@
  },
  "step8": {
   "status": "done",
-  "note": "whole-course checks pass (qa/whole-course-check.md). Independent review of five random lessons done; findings and fixes in qa/independent-review.md. Checks are rerun after each later change"
+  "note": "whole-course checks pass with all narration and clips (qa/whole-course-check.md). Independent review of five random lessons done; findings and fixes in qa/independent-review.md. Wrong answers rewritten in the unit tests and in Modules 1 to 4 (DECISIONS 39)"
  },
  "step9": {
-  "status": "in progress",
-  "note": "README.md and REVIEW-NEEDED.md written; they are updated as narration and clips proceed"
+  "status": "done",
+  "note": "README.md (test link, what was built, what was not), REVIEW-NEEDED.md (grouped by module, with the five things most in need of review) and the final message. GitHub Pages could not be confirmed from the build environment"
  },
  "clips": {
   "status": "done",

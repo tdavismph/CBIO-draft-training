@@ -45,13 +45,15 @@ Recorded narration: **79 of 79 lessons**.
 - Without recorded audio (the text is shown, and a button reads it with the device's own voice): none.
 <!-- narration:end -->
 
-Narration follows the order in the brief: Level 1, every CHW lesson, Level 2 in module order, then Level 3. It stops when 50,000 ElevenLabs credits remain.
+Narration followed the order in the brief: Level 1, every CHW lesson, Level 2 in module order, then Level 3. The recordings run to about 15.7 hours in 1,026 files. When narration and the clips were finished, 357,876 of the account's 610,000 ElevenLabs credits had been used and 252,124 remained, so the limit of 50,000 was not reached.
 
 No person has listened to the recorded voice, since the build environment cannot play audio. From Module 5 on, manager lessons were recorded in passages of two to five slides and cut into one file per slide in the pause between slides (`DECISIONS.md`, entry 37). The cut points come from word timings supplied by the speech service. The length of the pause at each cut is recorded in the manifest (`pause_at_cut`), so the shortest can be listened to first. No recording has been checked against its script by ear or by an independent transcript.
 
 ## What was not built
 
-- **Narration for the lessons listed above as without recorded audio.**
+- **A listening check of the narration and a viewing check of the clips.** The build environment cannot play sound or video.
+- **An edit of the quiz answers in Modules 5 to 19 and in the CHW lessons**, so that the correct answer cannot be found by its length. This was done for the unit tests and for Modules 1 to 4 (`DECISIONS.md`, entry 39).
+- **A check of every lesson against its sources by a second reader.** Five lessons drawn at random were checked, and each had errors, which were corrected.
 - Left out of this run, as the brief directs: the French version, generated video, the dashboard and organization report, sending completion records to any service, and changes to any other repository.
 - Marking of assignments by a person. Assignments are self-checked against a model answer.
 - Adaptation for cardiometabolic disease projects. No Ghana material was supplied.
