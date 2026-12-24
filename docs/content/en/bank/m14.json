@@ -1,0 +1,374 @@
+[
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "Over what period do the CHW's scheduled visits run?",
+"why": "The schedule follows mother and child through pregnancy, birth and the first two years.",
+"opts": [
+{
+"t": "From pregnancy until the child's second birthday",
+"ok": true
+},
+{
+"t": "From birth to the first birthday",
+"ok": false
+},
+{
+"t": "From the census to the end of the project",
+"ok": false
+},
+{
+"t": "Only during pregnancy",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "Why do three scheduled visits fall in the first week of life?",
+"why": "The schedule puts visits where the risk is highest.",
+"opts": [
+{
+"t": "Most deaths of mothers and newborn babies happen in the first days",
+"ok": true
+},
+{
+"t": "Families have more time then",
+"ok": false
+},
+{
+"t": "The CHW is paid more for those visits",
+"ok": false
+},
+{
+"t": "To finish the schedule quickly",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "How does the volunteer's home visit differ from the CHW's scheduled visit?",
+"why": "Volunteers visit monthly and hold a group session. CHWs make the scheduled visits and follow up referrals.",
+"opts": [
+{
+"t": "It is every month and short. The CHW's visits are fewer and about an hour each",
+"ok": true
+},
+{
+"t": "It is yearly",
+"ok": false
+},
+{
+"t": "It replaces the CHW's visits",
+"ok": false
+},
+{
+"t": "It is only for sick children",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "Which step comes straight after asking how last visit's action went?",
+"why": "Danger signs are checked before any teaching.",
+"opts": [
+{
+"t": "Checking for danger signs",
+"ok": true
+},
+{
+"t": "Teaching the lesson",
+"ok": false
+},
+{
+"t": "Saying goodbye",
+"ok": false
+},
+{
+"t": "Agreeing on a new action",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "What does closing the visit in the register do?",
+"why": "Each visit closes by fixing the next one.",
+"opts": [
+{
+"t": "It sets the date of the next visit",
+"ok": true
+},
+{
+"t": "It deletes the family's record",
+"ok": false
+},
+{
+"t": "It sends a bill",
+"ok": false
+},
+{
+"t": "It ends the family's enrolment",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "Why does each visit begin by asking about the action agreed last time?",
+"why": "Looking back at step two and forward at step six joins the visits together.",
+"opts": [
+{
+"t": "It links the visits into one continuing conversation, and shows the family that the promise mattered",
+"ok": true
+},
+{
+"t": "To fill time",
+"ok": false
+},
+{
+"t": "To find fault",
+"ok": false
+},
+{
+"t": "Because the form is long",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "A mother agrees with the CHW at every visit, but nothing changes. What should the CHW ask herself first?",
+"why": "The mother often does not decide alone. Include the person who does.",
+"opts": [
+{
+"t": "Who in this home decides, and have I spoken with that person?",
+"ok": true
+},
+{
+"t": "Is this mother lazy?",
+"ok": false
+},
+{
+"t": "Should I stop visiting?",
+"ok": false
+},
+{
+"t": "Should I speak more loudly?",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "A grandmother says that her way raised strong children. What is the best reply?",
+"why": "Respect keeps her open to the message. Dismissing her experience closes the conversation.",
+"opts": [
+{
+"t": "Thank her for her care, ask what she has noticed, explain the reason for the advice, and ask for her help",
+"ok": true
+},
+{
+"t": "Tell her that science has proved her wrong",
+"ok": false
+},
+{
+"t": "Ignore her and speak only to the mother",
+"ok": false
+},
+{
+"t": "Agree with her to avoid a quarrel",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "How many new actions should a family be asked to try at one visit?",
+"why": "One small action that the family agrees to is more likely to be done, and can be checked at the next visit.",
+"opts": [
+{
+"t": "One small action",
+"ok": true
+},
+{
+"t": "As many as possible",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "A different one for each family member",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "Which of these must be in place before the first visit?",
+"why": "Schedule, transport, guides, supplies, links with the facility, and records.",
+"opts": [
+{
+"t": "Links with the health facility for referrals",
+"ok": true
+},
+{
+"t": "A new building",
+"ok": false
+},
+{
+"t": "A vehicle for every family",
+"ok": false
+},
+{
+"t": "A second census",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "A CHW's load of scheduled visits is far more than she can make. What is the right response?",
+"why": "Shorter visits and skipped families remove the benefit. Fit the number of workers to the number of households.",
+"opts": [
+{
+"t": "Add a CHW or reduce her area",
+"ok": true
+},
+{
+"t": "Shorten each visit to ten minutes",
+"ok": false
+},
+{
+"t": "Skip the visits in the first week of life",
+"ok": false
+},
+{
+"t": "Visit only families near the road",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "Programs often report two supply problems at start-up. Which are they?",
+"why": "Plan transport for supervision, and order tablets or forms early.",
+"opts": [
+{
+"t": "Supervisors have no transport, and registers and forms arrive after training has started",
+"ok": true
+},
+{
+"t": "Too many vehicles, and too many forms",
+"ok": false
+},
+{
+"t": "Families refuse all visits",
+"ok": false
+},
+{
+"t": "The census is finished too early",
+"ok": false
+}
+],
+"lesson": "m14-l1",
+"paths": [
+"M",
+"N"
+]
+}
+]

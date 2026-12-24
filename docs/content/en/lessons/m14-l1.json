@@ -1,0 +1,752 @@
+{
+"id": "m14-l1",
+"comps": [
+"14.1",
+"14.2",
+"14.6",
+"14.8"
+],
+"sources": [
+"Handover note of 22 December 2026, as recorded in the task brief: 11 scheduled CHW home visits of 60 minutes each. CBIO+ Budget Calculator: eleven scheduled visits of 60 minutes for each mother, from the second three months of pregnancy to the child's second birthday.",
+"CBIO+ Learning Activities page (project document), activity 4, \"Steps of a home visit\" (the eight steps and why danger signs come early) and activity 1, \"Amina's baby is drinking water\" (the scenario with the mother-in-law, and its explanations); activity 9 (common problems at start-up).",
+"CBIO+ MCH Register user manual (version 0.57), \"Who uses it\" and sections 4.1 to 4.5 and 5.1: the volunteer's monthly visit; the CHW's scheduled visits at 2 points in pregnancy, day 1 to 2, day 3, day 7, 6 weeks, 14 weeks, 6, 9 and 18 months; the visit form; counselling pages; referrals and counter-referrals; the supervisor's checklist. Register counselling pages (source file pages.js): most deaths of mothers and newborns happen in the first days.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 7, \"Home Visitation\" (pp. 47 to 48): the visitor's roles and protocol; how often to visit. CBIO Lecture Transcripts, Lecture 01, 22:09 (Henry Perry): routine systematic home visitation.",
+"Decision 12 of this course (DECISIONS.md): the course teaches eleven visits and notes that the Register's Kenya configuration schedules ten."
+],
+"unverified": [
+"No document read lists the times of all eleven visits. The lesson gives the ten points in the Register's Kenya configuration and says that the course's standard is eleven. The timing of the eleventh visit, and whether the Register will be changed to match, need a decision.",
+"The estimate of a CHW's scheduled visits in a month (households x 11 / 30 months) was derived for this course and already appears in Module 4. It assumes that families enter and leave the schedule evenly.",
+"The six parts of setting up a visit system (schedule, transport, guides, supplies, referral links, records) follow the wording of competency 14.8, which cites Ira Stollak's comment on the outline. The text of that comment was not re-read. The detail under each heading was written for this lesson.",
+"The five points on counselling by negotiation were drawn from the Amina scenario for this lesson. The scenario's health content (no water before six months) is from the Learning Activities page."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"points": [
+"The census found every family",
+"The registers follow every birth and death",
+"Now: the visit that reaches each home",
+"This lesson: the schedule, the steps, and the set-up"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 14.\nEverything so far has prepared for this. The census found every family. The registers follow every pregnancy, birth and death. Now the program goes to each home, on a schedule, and keeps going.\nDr. Perry recalls that when his team began in Bolivia in the early nineteen eighties, people thought routine home visits to every family were a laughable idea, because of the work involved. Forty years on, he says, the value of reaching every home has been shown again and again.\nThis module has two lessons for managers and for nurses and supervisors. This one covers the visit schedule, the steps of a visit, how to counsel a family, and how to set the system up. The next covers families at high risk, danger signs, and how to find who is being missed.\nCHWs have three lessons of their own."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "A CHW arrives to teach about feeding. The baby is breathing very fast. What does she do first?",
+"why": "Danger signs come before teaching. A sick child is referred before any time is spent on a lesson.",
+"opts": [
+{
+"t": "Check for danger signs, and refer the baby at once",
+"ok": true
+},
+{
+"t": "Teach the feeding lesson as planned, then mention the breathing",
+"ok": false
+},
+{
+"t": "Come back next week to see whether it has passed",
+"ok": false
+},
+{
+"t": "Fill in the visit form and leave",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA CHW arrives for a scheduled visit. Her plan is to teach about feeding. The baby is breathing very fast. What should she do first?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why the home visit",
+"points": [
+"The fullest way to understand a family's needs",
+"Also the way that takes the most work",
+"So it is aimed at those who need it most"
+],
+"visual": {
+"type": "steps",
+"args": [
+"It reaches the families who never come to the clinic ; The worker sees the home as it is ; The whole household can take part ; News of pregnancies, births and deaths is gathered ; Trust grows with each visit"
+]
+},
+"nar": "The 2005 manual names three ways to reach people: home visits, group meetings, and Care Groups.\nIt says that the home visit gives the greatest opportunity to understand what a family needs and to respond to it. In the home, the worker can teach, check for illness, and refer. She sees the home as it is: where water is kept, where the baby sleeps, who is present. And she meets the people who make the decisions.\nThe manual describes the visitor as wearing many hats. She is a problem solver, a friend, and a source of support. Through all of these she follows a set order of work. She reviews the health of the family. She strengthens what they already do well. She teaches. She records. She gathers news of pregnancies, births and deaths. And she supports the family in taking charge of its own health.\nThe manual is also honest about the price. The home visit takes the most work of the three ways. That is why CBIO aims its visits. The schedule in this lesson is for the families with the most to gain: those with a pregnant woman or a child under two."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Who visits, and when",
+"points": [
+"In the Register's Kenya set-up: 2 visits in pregnancy, then day 1 to 2, day 3, day 7, 6 weeks, 14 weeks, and 6, 9 and 18 months",
+"Three visits fall in the first week of life"
+],
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; chw"
+]
+},
+"table": [
+[
+"Who",
+"How often",
+"What"
+],
+[
+"Care Group Volunteer",
+"Every month",
+"A short visit to each of her households, and one group session"
+],
+[
+"CHW",
+"Eleven scheduled visits, each of about an hour",
+"From pregnancy to the child's second birthday"
+],
+[
+"Supervisor",
+"As planned",
+"Observes CHWs and volunteers at work"
+]
+],
+"nar": "In CBIO plus, two kinds of worker visit each enrolled household.\nA Care Group Volunteer visits each of her households every month, and holds one group session. Her visit is short. She asks the questions for the stage the mother or child has reached, checks for danger signs, and measures the child's upper arm.\nA CHW makes the scheduled visits. This course teaches eleven visits of about sixty minutes each, for each mother, from the middle of pregnancy until the child's second birthday.\nWhen do they fall? The CBIO-MCH-Register, as set up for Kenya, schedules ten: two in pregnancy, then at day one to two after the birth, day three, day seven, six weeks, fourteen weeks, and six, nine and eighteen months. The course's standard is eleven. The documents we could read do not say where the eleventh falls. Your project will set its own schedule with its Ministry of Health.\nLook at the pattern. Three visits fall in the first week of life. The Register's own counselling page gives the reason: most deaths of mothers and newborn babies happen in the first days.\nThe visits then follow the child through the ages at which vaccines are due and feeding changes.\nFor comparison, the older manual advised a visit at least every three months, and monthly visits for a child who was not growing well."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "The eight steps of a visit",
+"points": [
+"Danger signs come before teaching",
+"Each step is ticked in the register as it happens",
+"One small action, agreed with the family"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Greet, and explain today's visit ; 2. Ask how the action agreed last time went ; 3. Check for danger signs. Refer at once if one is found ; 4. Teach today's lesson ; 5. Ask what could make it hard, and solve problems together ; 6. Agree on one small action ; 7. Close the record. The next visit is set ; 8. Say when you will return"
+]
+},
+"nar": "Every scheduled visit follows the same eight steps.\nOne. Greet the family, and explain the purpose of today's visit.\nTwo. Open the family's page in the register. Ask how the action agreed at the last visit went, and record the answer.\nThree. Go through the checks for danger signs, one by one. If you find a sign, refer at once.\nFour. Teach the lesson for this visit, using its picture page.\nFive. Ask what could make the new practice hard, and solve the problems together.\nSix. Agree on one small action that the family will try.\nSeven. Close the visit in the register. This sets the date of the next visit.\nEight. Tell the family when you will return, and say goodbye.\nTwo points about the order. Danger signs come early, so that a sick mother or child is referred before time is spent on teaching. And the visit begins by looking back and ends by looking forward. Step two asks about the last promise. Step six makes a new one. This is what turns eleven separate visits into one continuing conversation.\nIn the CBIO-MCH-Register, the form shows the questions for the stage, and each needs an answer before the visit can be saved. When a danger sign is tapped, the remaining questions are set aside, so that nothing slows the referral."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Counselling: one small action, agreed together",
+"points": [
+"Telling is not the same as teaching",
+"The mother often does not decide alone",
+"Respect opens ears. Scolding closes them"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Praise what the family already does well ; Ask before you tell ; Bring in the person who decides ; Explain the reason, simply ; Agree on one small action, and check it next time"
+]
+},
+"nar": "Steps four to six are the heart of the visit, and the hardest to do well. A story from this course's activities shows how.\nYusuf is five months old. At the last visit, the CHW explained that babies need only breast milk until six months. Today his mother, Amina, says: my mother-in-law says Yusuf is thirsty in this heat, so I have started giving him some water.\nThe CHW could tell Amina firmly to stop. Amina would agree, and look down. But her mother-in-law decides much of what happens in that home, and she was not part of the talk. At the next visit, Yusuf would still be getting water.\nSo the CHW does something else. She praises Amina for breastfeeding. She asks what the mother-in-law said. Then she asks whether the three of them can talk together.\nMama Fatima sits down and says: in my day we gave babies water from the first week, and my children grew strong. The CHW does not argue. She thanks Mama Fatima for caring for Yusuf, and asks what she has noticed about him. Then she explains. Breast milk is mostly water. Water fills a baby's small stomach, so he feeds less, and his mother makes less milk. Water and cups can carry germs. And she asks for Mama Fatima's help.\nMama Fatima agrees to remind Amina to breastfeed whenever Yusuf seems thirsty. The CHW records this and checks it at the next visit.\nFive habits are at work here: praise first, ask before telling, bring in the person who decides, explain the reason, and agree on one small action."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Setting up the visit system",
+"points": [
+"Check each worker's load before you begin",
+"A referral needs somewhere to go",
+"Forms and tablets must arrive before the training ends"
+],
+"visual": {
+"type": "steps",
+"args": [
+"A schedule for each worker ; Transport, and time to travel ; Guides and introductions ; Supplies ; Links with the health facility ; Records"
+]
+},
+"nar": "A visit system needs six things in place before the first visit.\nA schedule. Each CHW needs to know which visits are due this month. Check her load first. A rough estimate, used in Module 4, is the number of enrolled households times eleven, divided by thirty months. For one hundred and twenty households that is about forty-four scheduled visits a month, or two for each working day, each taking an hour and the travel besides. To these add referrals to follow, deaths, and her work with volunteers.\nTransport. How will she reach her farthest households, and how will her supervisor reach her? Programs often report that supervisors have no transport and no means to travel.\nGuides. In the first weeks, a volunteer or a leader may need to introduce the CHW at each home.\nSupplies. She needs a tablet or forms, a tape to measure the child's arm, picture pages for teaching, a way to count breaths, and referral slips. Programs also report that registers and forms arrive after the training has started. Order them early.\nLinks with the health facility. A referral must have somewhere to go. Agree with the facility how a referred mother or child will be received, and how word will come back. In the Register, facility staff confirm that the person arrived and record what was done.\nRecords. Decide who checks the visit records, and how often. The supervisor observes visits with a checklist. Module 17 covers this."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: the steps in order",
+"acts": [
+{
+"type": "order",
+"comp": [
+"14.2"
+],
+"q": "Put the steps of a home visit in order.",
+"why": "Look back, check for danger, teach, plan one action, then close. Danger signs come before teaching.",
+"steps": [
+"Greet the family and explain the purpose of today's visit",
+"Ask how the action agreed last time went",
+"Check for danger signs, and refer at once if one is found",
+"Teach today's lesson with its picture page",
+"Ask what could make the new practice hard, and solve problems together",
+"Agree on one small action the family will try",
+"Close the visit in the register and say when you will return"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "How many scheduled home visits does this course teach a CHW to make for each mother, and how long is each?",
+"why": "Eleven scheduled visits of about 60 minutes, from pregnancy to the child's second birthday.",
+"opts": [
+{
+"t": "11 visits of about an hour each",
+"ok": true
+},
+{
+"t": "4 visits of about 15 minutes each",
+"ok": false
+},
+{
+"t": "One visit each month for five years",
+"ok": false
+},
+{
+"t": "Visits only when the family asks",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Put these steps of a home visit in order."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: Amina and Mama Fatima",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"14.6"
+],
+"q": "Amina's baby is drinking water",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "Home visit. At last month's visit you explained that babies should have only breast milk until six months. Amina tells you:",
+"who": "Amina, mother of Yusuf",
+"say": "\"My mother-in-law says Yusuf is thirsty in this heat, so I have started giving him some water.\"",
+"ch": [
+[
+"Tell Amina firmly that she must stop giving water from today",
+"firm"
+],
+[
+"Praise Amina for breastfeeding, ask what her mother-in-law said, and ask if you can all talk together",
+"together"
+],
+[
+"Say that a little water is fine because the weather is so hot",
+"wrong"
+]
+]
+},
+"firm": {
+"id": "firm",
+"end": "bad",
+"title": "The practice continues",
+"text": "Amina looks down and agrees. But her mother-in-law decides much of what happens in the home and was not part of the talk. At the next visit Yusuf is still getting water. The information was right, and it missed the person who influences the decision."
+},
+"wrong": {
+"id": "wrong",
+"end": "bad",
+"title": "This advice is not correct",
+"text": "Babies under six months need no water, even in hot weather. Breast milk is mostly water and meets all of a baby's needs if the baby breastfeeds often."
+},
+"together": {
+"id": "together",
+"ctx": "Amina calls her mother-in-law to join you. She sits down.",
+"who": "Mama Fatima",
+"say": "\"In my day we gave babies water from the first week, and my children grew strong.\"",
+"ch": [
+[
+"Tell her that the old ways are wrong and that science has proved it",
+"dismiss"
+],
+[
+"Thank her for caring for Yusuf, ask what she has noticed about him, explain why water is a risk before six months, and ask for her help",
+"ally"
+]
+]
+},
+"dismiss": {
+"id": "dismiss",
+"end": "bad",
+"title": "Mama Fatima becomes defensive",
+"text": "She feels that her experience has been dismissed, and says she will keep doing what she knows. Respecting her role would have kept her open to the message."
+},
+"ally": {
+"id": "ally",
+"end": "good",
+"title": "You have won an ally",
+"text": "You explained that breast milk is mostly water, that water fills Yusuf's small stomach so that he feeds less, and that water and cups can carry germs that cause diarrhea. Mama Fatima agrees to remind Amina to breastfeed whenever Yusuf seems thirsty. You record this and check on it at the next visit."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"nar": "Now you are the CHW. Yusuf is five months old. Choose what you do."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: setting up",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"14.8"
+],
+"q": "A CHW has 150 enrolled households. Each receives 11 scheduled visits over about 30 months. About how many scheduled visits does she make in a month?",
+"why": "150 x 11 = 1,650 visits. Divided by 30 months, that is 55 a month, before referrals and other work.",
+"fields": [
+{
+"label": "Scheduled visits in a month",
+"ans": 55.0,
+"tol": 1.0,
+"unit": "visits"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "A program trains its CHWs to refer every child with a danger sign. What must be agreed before the first visit?",
+"why": "A referral needs somewhere to go. The link with the facility is part of the system.",
+"opts": [
+{
+"t": "With the health facility: how referred children will be received, and how word comes back",
+"ok": true
+},
+{
+"t": "Nothing. Referral looks after itself",
+"ok": false
+},
+{
+"t": "That CHWs will treat the children themselves",
+"ok": false
+},
+{
+"t": "That families will pay the CHW",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Two questions on setting up the system."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a CHW cannot complete her scheduled visits each month?",
+"a": "Work out her load. If the number of households is too high, the answer is another CHW or a smaller area, not shorter visits. Look also at travel time and at days lost to other duties."
+},
+{
+"q": "What if the mother is never at home when the CHW comes?",
+"a": "Ask her, or the volunteer, when she is at home. Visit early, late, or on a market-free day. A visit made at the family's time is worth two at the worker's."
+},
+{
+"q": "What if a family refuses advice again and again?",
+"a": "Ask who decides, and include that person. Ask what makes the practice hard. Choose a smaller action. Do not scold, and do not stop visiting."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "Over what period do the CHW's scheduled visits run?",
+"why": "The schedule follows mother and child through pregnancy, birth and the first two years.",
+"opts": [
+{
+"t": "From pregnancy until the child's second birthday",
+"ok": true
+},
+{
+"t": "From birth to the first birthday",
+"ok": false
+},
+{
+"t": "From the census to the end of the project",
+"ok": false
+},
+{
+"t": "Only during pregnancy",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "Why do three scheduled visits fall in the first week of life?",
+"why": "The schedule puts visits where the risk is highest.",
+"opts": [
+{
+"t": "Most deaths of mothers and newborn babies happen in the first days",
+"ok": true
+},
+{
+"t": "Families have more time then",
+"ok": false
+},
+{
+"t": "The CHW is paid more for those visits",
+"ok": false
+},
+{
+"t": "To finish the schedule quickly",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.1"
+],
+"q": "How does the volunteer's home visit differ from the CHW's scheduled visit?",
+"why": "Volunteers visit monthly and hold a group session. CHWs make the scheduled visits and follow up referrals.",
+"opts": [
+{
+"t": "It is every month and short. The CHW's visits are fewer and about an hour each",
+"ok": true
+},
+{
+"t": "It is yearly",
+"ok": false
+},
+{
+"t": "It replaces the CHW's visits",
+"ok": false
+},
+{
+"t": "It is only for sick children",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "Which step comes straight after asking how last visit's action went?",
+"why": "Danger signs are checked before any teaching.",
+"opts": [
+{
+"t": "Checking for danger signs",
+"ok": true
+},
+{
+"t": "Teaching the lesson",
+"ok": false
+},
+{
+"t": "Saying goodbye",
+"ok": false
+},
+{
+"t": "Agreeing on a new action",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "What does closing the visit in the register do?",
+"why": "Each visit closes by fixing the next one.",
+"opts": [
+{
+"t": "It sets the date of the next visit",
+"ok": true
+},
+{
+"t": "It deletes the family's record",
+"ok": false
+},
+{
+"t": "It sends a bill",
+"ok": false
+},
+{
+"t": "It ends the family's enrolment",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.2"
+],
+"q": "Why does each visit begin by asking about the action agreed last time?",
+"why": "Looking back at step two and forward at step six joins the visits together.",
+"opts": [
+{
+"t": "It links the visits into one continuing conversation, and shows the family that the promise mattered",
+"ok": true
+},
+{
+"t": "To fill time",
+"ok": false
+},
+{
+"t": "To find fault",
+"ok": false
+},
+{
+"t": "Because the form is long",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "A mother agrees with the CHW at every visit, but nothing changes. What should the CHW ask herself first?",
+"why": "The mother often does not decide alone. Include the person who does.",
+"opts": [
+{
+"t": "Who in this home decides, and have I spoken with that person?",
+"ok": true
+},
+{
+"t": "Is this mother lazy?",
+"ok": false
+},
+{
+"t": "Should I stop visiting?",
+"ok": false
+},
+{
+"t": "Should I speak more loudly?",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "A grandmother says that her way raised strong children. What is the best reply?",
+"why": "Respect keeps her open to the message. Dismissing her experience closes the conversation.",
+"opts": [
+{
+"t": "Thank her for her care, ask what she has noticed, explain the reason for the advice, and ask for her help",
+"ok": true
+},
+{
+"t": "Tell her that science has proved her wrong",
+"ok": false
+},
+{
+"t": "Ignore her and speak only to the mother",
+"ok": false
+},
+{
+"t": "Agree with her to avoid a quarrel",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "How many new actions should a family be asked to try at one visit?",
+"why": "One small action that the family agrees to is more likely to be done, and can be checked at the next visit.",
+"opts": [
+{
+"t": "One small action",
+"ok": true
+},
+{
+"t": "As many as possible",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "A different one for each family member",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "Which of these must be in place before the first visit?",
+"why": "Schedule, transport, guides, supplies, links with the facility, and records.",
+"opts": [
+{
+"t": "Links with the health facility for referrals",
+"ok": true
+},
+{
+"t": "A new building",
+"ok": false
+},
+{
+"t": "A vehicle for every family",
+"ok": false
+},
+{
+"t": "A second census",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "A CHW's load of scheduled visits is far more than she can make. What is the right response?",
+"why": "Shorter visits and skipped families remove the benefit. Fit the number of workers to the number of households.",
+"opts": [
+{
+"t": "Add a CHW or reduce her area",
+"ok": true
+},
+{
+"t": "Shorten each visit to ten minutes",
+"ok": false
+},
+{
+"t": "Skip the visits in the first week of life",
+"ok": false
+},
+{
+"t": "Visit only families near the road",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "Programs often report two supply problems at start-up. Which are they?",
+"why": "Plan transport for supervision, and order tablets or forms early.",
+"opts": [
+{
+"t": "Supervisors have no transport, and registers and forms arrive after training has started",
+"ok": true
+},
+{
+"t": "Too many vehicles, and too many forms",
+"ok": false
+},
+{
+"t": "Families refuse all visits",
+"ok": false
+},
+{
+"t": "The census is finished too early",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 14 has the visit schedule, the eight steps, the five habits of counselling, and the list for setting up.\nIn the next lesson you will look at families at high risk, at danger signs, and at how to find who is being missed."
+}
+],
+"module": 14,
+"title": "The routine home visit system",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1418
+}
