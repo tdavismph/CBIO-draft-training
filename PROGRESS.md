@@ -10,7 +10,7 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 |---|---|---|
 | Step 0. Checks | done | see first message; Drive via connector only |
 | Step 1. Source index | in progress | index written; reading continues module by module |
-| Step 2. Competency framework and assessment plan | not started |  |
+| Step 2. Competency framework and assessment plan | done | framework 141 competencies; assessment plan |
 | Step 3. Transcript and activity mapping | not started |  |
 | Step 4. Glossary, lesson template and style sheet | not started |  |
 | Step 5. Lesson player and course shell | not started |  |

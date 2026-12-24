@@ -6,5 +6,9 @@
  "step1": {
   "status": "in progress",
   "note": "index written; reading continues module by module"
+ },
+ "step2": {
+  "status": "done",
+  "note": "framework 141 competencies; assessment plan"
  }
 }
