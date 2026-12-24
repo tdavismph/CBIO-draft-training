@@ -165,6 +165,16 @@ SCEN[13.7]: After a death
 > "Yes, Monday would have been better. Why did you wait?" -> blame
 # blame (bad): She says no more :: You gave a judgment. The manual says the interviewer offers no judgments or opinions. The rest of the account is lost, and so is what the program could have learned.
 # kind (good): After a pause she tells the rest :: You write the full account, with the days and hours and who decided at each point. You thank the family. At the review meeting you tell their story, and the team sees two delays it can act on.
+FLIP[13.1]: Recall Module 13. Say each answer aloud before you turn the card.
+What makes a birth a live birth? => The baby breathed, moved or cried, even briefly => A baby who lived for a few minutes is one live birth and one death.
+What should a health worker ask at every routine home visit? => Whether there has been a birth, a death or a new pregnancy since the last visit => Volunteers often hear first, and tell the CHW the same day.
+What two things does a verbal autopsy seek to establish? => The probable cause of death, and the obstacles that kept care from being reached => It is held between one week and one month after the death.
+What are the four delays on the road to care? => Recognizing, deciding, reaching, and receiving care => The form asks when each step happened.
+POLL: How ready are you to set up the registers and to review each death?
+- Not yet => Go through lesson 1 again with the three registers in the job aid.
+- I could set up the three registers => Decide who keeps each record in each area, and who checks it every three months.
+- I could check whether events are missed => Work out the births to expect in a month for one area, as in lesson 2, and compare.
+- I could prepare a verbal autopsy => Practise the opening words and the respectful replies from lesson 3 with a colleague.
 
 == whatif | What if?
 V: icon | warning
@@ -188,11 +198,8 @@ MCQ[13.5]: Which deaths does the manual say should be followed by a verbal autop
 - One death in every ten among children and women, chosen at random each quarter
 - Only those deaths for which the family itself asks for an interview
 ! All of them. A selection would give a false picture, and the numbers are too small to spare any.
-MCQ[13.5]: When does the manual say the interview should be held?
-+ Between one week and one month after the death
-- On the day of the death itself
-- At the next yearly census update
-- Not less than six months later
+BLANK[13.5]: When does the manual say the interview should be held?
+? Between one week and one ___ after the death. = month
 ! Not sooner, out of respect for mourning. Not much later, or details are forgotten.
 MCQ[13.5]: Why does the manual recommend an interviewer who does not have ongoing contact with the family?
 + The family may hold back with someone it sees every month
@@ -230,11 +237,8 @@ MCQ[13.7]: The person answering begins to weep during the account. What should t
 - End the visit at once and not return
 - Tell the person to be strong
 ! The forms tell the family they may take a break at any point. The interviewer takes the time that is needed.
-MCQ[13.6]: A mother sees that her baby is breathing fast but thinks it is normal. Which delay is this?
-+ Delay in recognizing the problem
-- Delay in deciding to seek care
-- Delay in reaching a facility
-- Delay in receiving care
+BLANK[13.6]: A mother sees that her baby is breathing fast but thinks it is normal. Which delay is this?
+? Delay in ___ the problem. = recognizing / recognising / seeing / noticing
 ! She did not know that fast breathing is a danger sign.
 MCQ[13.6]: A family knows the child is in danger but waits a day because the person who decides is away. Which delay is this?
 + Delay in deciding to seek care
@@ -242,11 +246,8 @@ MCQ[13.6]: A family knows the child is in danger but waits a day because the per
 - Delay in reaching a facility
 - Delay in receiving care
 ! The problem was recognized. The decision was held up.
-MCQ[13.6]: A family sets out at once but the only vehicle has no fuel. Which delay is this?
-+ Delay in reaching a facility
-- Delay in recognizing the problem
-- Delay in deciding to seek care
-- Delay in receiving care
+BLANK[13.6]: A family sets out at once but the only vehicle has no fuel. Which delay is this?
+? Delay in ___ a facility. = reaching / getting to
 ! The form lists distance, funds, knowing where to go, and problems with facility staff under this delay.
 MCQ[13.6]: A child arrives at the health center and waits six hours because there is no medicine. Which delay is this?
 + Delay in receiving care at the facility

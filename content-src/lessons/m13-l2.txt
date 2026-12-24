@@ -141,6 +141,10 @@ MCQ[13.3]: A woman from the city is visiting her sister in your area and gives b
 - She is not visited, since she is not on the area's register of women
 - It is recorded as a stillbirth
 ! The count covers people who live in the area. A visitor is helped and not counted.
+MATCH[13.3]: Match each event to what is recorded at once.
+Pregnancy => Name, house, expected date of delivery
+Birth => Date, outcome, place, who attended, sex, weight if known
+Death => Date, place, age, the family's account
 
 == practice | Practice: are births being missed?
 V: icon | chart
@@ -185,11 +189,8 @@ MCQ[13.2]: Why are volunteers so important for finding events?
 - They keep the central register
 - They are paid for each report
 ! In Guatemala they are called the program's eyes and ears.
-MCQ[13.2]: A volunteer learns of a birth. When should she tell her CHW?
-+ The same day
-- At the next monthly meeting
-- When the baby is a month old
-- Only if the baby is ill
+BLANK[13.2]: A volunteer learns of a birth. When should she tell her CHW?
+? The same ___. = day
 ! The first newborn visit is due within two days of birth.
 MCQ[13.2]: Which is a source of events besides home visits and volunteers?
 + The health facility's delivery book
@@ -197,11 +198,8 @@ MCQ[13.2]: Which is a source of events besides home visits and volunteers?
 - The map of the houses
 - The schedule of training
 ! Facility records hold births and deaths that took place there. Compare them with your registers.
-MCQ[13.2]: Which deaths are most often missed?
-+ Deaths in the first hours and days of life
-- Deaths of children of school age
-- Deaths that happen in a hospital
-- Deaths of the oldest people
+BLANK[13.2]: Which deaths are most often missed?
+? Deaths in the first hours and ___ of life. = days / day
 ! The birth was not yet known, so the death is not known either. Early registration of pregnancies helps.
 MCQ[13.3]: What is the most serious error when recording a birth?
 + Entering a baby who lived briefly as a stillbirth

@@ -371,28 +371,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.1"
 ],
 "q": "Which events are called vital events?",
 "why": "Dr. Perry gives this as the formal definition. Pregnancies are registered as well, for the program's own purposes.",
-"opts": [
+"fields": [
 {
-"t": "Births, deaths, and people moving in or out",
-"ok": true
-},
-{
-"t": "Home visits, group meetings and referrals",
-"ok": false
-},
-{
-"t": "Immunizations and doses of vitamin A",
-"ok": false
-},
-{
-"t": "Attendances at the clinic and births there",
-"ok": false
+"pre": "Births,",
+"post": ", and people moving in or out.",
+"ans": [
+"deaths",
+"death"
+],
+"why": ""
 }
 ],
 "lesson": "m13-l1",
@@ -402,29 +395,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "13.1"
 ],
-"q": "Why are pregnancies registered, though they are not formally vital events?",
-"why": "A known pregnancy gives a reason to return and ask what happened. Deaths in the first hours are then less likely to be missed.",
-"opts": [
-{
-"t": "So that each one can be followed to its outcome",
-"ok": true
-},
-{
-"t": "To count the women",
-"ok": false
-},
-{
-"t": "Because the law requires it everywhere",
-"ok": false
-},
-{
-"t": "To plan the census",
-"ok": false
-}
+"q": "Match each register to what it is used for.",
+"why": "Pregnancies are not formally vital events. They are registered so that no pregnancy is lost from view before its outcome is known.",
+"pairs": [
+[
+"Pregnancy register",
+"Following each pregnancy to its outcome"
+],
+[
+"Birth register",
+"Starting the child's schedule of visits, beginning with the newborn visits"
+],
+[
+"Death register",
+"Showing whether a verbal autopsy is due, and when it was done"
+]
 ],
 "lesson": "m13-l1",
 "paths": [
@@ -499,68 +488,6 @@
 "comp": [
 "13.1"
 ],
-"q": "What does the birth register start, besides the count of births?",
-"why": "In the Register, recording a birth puts the newborn visits on the CHW's list at once.",
-"opts": [
-{
-"t": "The child's schedule of visits, beginning with the newborn visits",
-"ok": true
-},
-{
-"t": "The census record for the household",
-"ok": false
-},
-{
-"t": "The task budget for newborn care",
-"ok": false
-},
-{
-"t": "The verbal autopsy form for the child",
-"ok": false
-}
-],
-"lesson": "m13-l1",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"13.1"
-],
-"q": "Which item is on the death register?",
-"why": "This item makes sure that no death in the chosen groups goes without its interview.",
-"opts": [
-{
-"t": "Whether a verbal autopsy is due, and when it was done",
-"ok": true
-},
-{
-"t": "The date on which the delivery was expected",
-"ok": false
-},
-{
-"t": "The weight of the child at the time of birth",
-"ok": false
-},
-{
-"t": "The number of the mother's antenatal contacts",
-"ok": false
-}
-],
-"lesson": "m13-l1",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"13.1"
-],
 "q": "When registering the death of a child under one year, what else should be checked?",
 "why": "A death without a birth on record shows that births are being missed.",
 "opts": [
@@ -619,28 +546,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.1"
 ],
 "q": "Who keeps the local record of vital events for an area, according to the manual?",
 "why": "One named person keeps each area's record. A supervisor compiles all areas each month.",
-"opts": [
+"fields": [
 {
-"t": "One person, usually the CHW",
-"ok": true
-},
-{
-"t": "Every family, for itself",
-"ok": false
-},
-{
-"t": "The district health office",
-"ok": false
-},
-{
-"t": "Whoever hears of the event",
-"ok": false
+"pre": "One person, usually the",
+"post": ".",
+"ans": [
+"CHW",
+"community health worker",
+"health worker"
+],
+"why": ""
 }
 ],
 "lesson": "m13-l1",
@@ -805,28 +726,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.2"
 ],
 "q": "A volunteer learns of a birth. When should she tell her CHW?",
 "why": "The first newborn visit is due within two days of birth.",
-"opts": [
+"fields": [
 {
-"t": "The same day",
-"ok": true
-},
-{
-"t": "At the next monthly meeting",
-"ok": false
-},
-{
-"t": "When the baby is a month old",
-"ok": false
-},
-{
-"t": "Only if the baby is ill",
-"ok": false
+"pre": "The same",
+"post": ".",
+"ans": [
+"day"
+],
+"why": ""
 }
 ],
 "lesson": "m13-l2",
@@ -867,28 +780,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.2"
 ],
 "q": "Which deaths are most often missed?",
 "why": "The birth was not yet known, so the death is not known either. Early registration of pregnancies helps.",
-"opts": [
+"fields": [
 {
-"t": "Deaths in the first hours and days of life",
-"ok": true
-},
-{
-"t": "Deaths of children of school age",
-"ok": false
-},
-{
-"t": "Deaths that happen in a hospital",
-"ok": false
-},
-{
-"t": "Deaths of the oldest people",
-"ok": false
+"pre": "Deaths in the first hours and",
+"post": "of life.",
+"ans": [
+"days",
+"day"
+],
+"why": ""
 }
 ],
 "lesson": "m13-l2",
@@ -1167,28 +1073,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.5"
 ],
 "q": "When does the manual say the interview should be held?",
 "why": "Not sooner, out of respect for mourning. Not much later, or details are forgotten.",
-"opts": [
+"fields": [
 {
-"t": "Between one week and one month after the death",
-"ok": true
-},
-{
-"t": "On the day of the death itself",
-"ok": false
-},
-{
-"t": "At the next yearly census update",
-"ok": false
-},
-{
-"t": "Not less than six months later",
-"ok": false
+"pre": "Between one week and one",
+"post": "after the death.",
+"ans": [
+"month"
+],
+"why": ""
 }
 ],
 "lesson": "m13-l3",
@@ -1384,28 +1282,23 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.6"
 ],
 "q": "A mother sees that her baby is breathing fast but thinks it is normal. Which delay is this?",
 "why": "She did not know that fast breathing is a danger sign.",
-"opts": [
+"fields": [
 {
-"t": "Delay in recognizing the problem",
-"ok": true
-},
-{
-"t": "Delay in deciding to seek care",
-"ok": false
-},
-{
-"t": "Delay in reaching a facility",
-"ok": false
-},
-{
-"t": "Delay in receiving care",
-"ok": false
+"pre": "Delay in",
+"post": "the problem.",
+"ans": [
+"recognizing",
+"recognising",
+"seeing",
+"noticing"
+],
+"why": ""
 }
 ],
 "lesson": "m13-l3",
@@ -1446,28 +1339,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.6"
 ],
 "q": "A family sets out at once but the only vehicle has no fuel. Which delay is this?",
 "why": "The form lists distance, funds, knowing where to go, and problems with facility staff under this delay.",
-"opts": [
+"fields": [
 {
-"t": "Delay in reaching a facility",
-"ok": true
-},
-{
-"t": "Delay in recognizing the problem",
-"ok": false
-},
-{
-"t": "Delay in deciding to seek care",
-"ok": false
-},
-{
-"t": "Delay in receiving care",
-"ok": false
+"pre": "Delay in",
+"post": "a facility.",
+"ans": [
+"reaching",
+"getting to"
+],
+"why": ""
 }
 ],
 "lesson": "m13-l3",

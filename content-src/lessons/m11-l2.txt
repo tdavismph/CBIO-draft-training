@@ -176,12 +176,11 @@ W: What if the team wants to add twenty more questions? || Each added question l
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[11.2]: What are the three parts of a behavior statement?
-+ The Priority Group, an action verb in the present, and the details
-- The problem, its cause, and the solution that is proposed
-- The goal of the project, its budget, and the date
-- The Doers, the Non-Doers, and the interviewers
-! Who does what, and how, when, where or how often.
+MATCH[11.2]: Match each part of a behavior statement to its example.
+The Priority Group => Mothers of children under two
+An action verb, in the present => wash their hands
+The details: how, when, where, how often => with soap, before preparing food
+! Read together, the three parts make the statement: mothers of children under two wash their hands with soap before preparing food.
 MCQ[11.2]: Which of these is a behavior?
 + Giving a child with diarrhea oral rehydration solution
 - Knowing that oral rehydration solution helps
@@ -212,11 +211,8 @@ MCQ[11.2]: What does it mean to relax the definition of the behavior?
 - To count some of the Non-Doers as Doers, so that the two groups are equal
 - To drop the screening questions, and let each person say which group she is in
 ! Relax it only as far as needed. The project still promotes the full behavior.
-MCQ[11.3]: Which determinant asks "Who approves, and who disapproves?"
-+ Social norms
-- Self-efficacy
-- Access
-- Severity
+BLANK[11.3]: Which determinant asks "Who approves, and who disapproves?"
+? Social ___. = norms / norm
 ! Social norms are about the people who matter to the person.
 MCQ[11.3]: What is self-efficacy?
 + A person's belief that she can do the behavior with the knowledge, skills and things she has
@@ -236,11 +232,8 @@ MCQ[11.3]: Which determinants are asked with open questions?
 - None
 - Only two of the others: divine will, and culture
 ! The other eight are mostly closed questions with set answers.
-MCQ[11.3]: What is a cue for action?
-+ A reminder to do the behavior
-- A law about the behavior
-- A reward for the behavior
-- A person who disapproves
+BLANK[11.3]: What is a cue for action?
+? A ___ to do the behavior. = reminder
 ! The question asks how difficult it is to remember.
 MCQ[11.2]: With how many people does the guide suggest testing the questionnaire before copying it?
 + Six to ten people from the Priority Group

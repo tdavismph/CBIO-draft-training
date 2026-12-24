@@ -455,6 +455,54 @@
 "text": "Volunteers help each mother set up a handwashing place with a tippy tap beside the cooking place, which serves the first two bridges. Men's groups discuss soap. The team adds handwashing with soap to the indicators it watches each quarter."
 }
 }
+},
+{
+"type": "flip",
+"comp": [
+"11.1"
+],
+"q": "Recall Module 11. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What is Barrier Analysis for?",
+"Finding what stops people from doing a behavior, and what helps them",
+"It compares people who do the behavior with people who do not."
+],
+[
+"Which four determinants are studied every time?",
+"Self-efficacy, social norms, positive consequences and negative consequences",
+"Lack of knowledge is usually not the biggest barrier."
+],
+[
+"By the hand rule, which difference between the two groups counts as a finding?",
+"15 percentage points or more",
+"On the spreadsheet, a p-value below 0.05 marks a finding."
+],
+[
+"What is a Bridge to Activities?",
+"A short statement of what must change for the Priority Group",
+"It is written before the activity is chosen."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to lead a Barrier Analysis?",
+"why": "",
+"levels": [
+"Not yet",
+"I could write the behavior statement",
+"I could run the interviews and the coding",
+"I could find the findings and write bridges"
+],
+"tips": [
+"Read lesson 1 again: what the method is for, and when not to use it.",
+"Write one statement with its three parts. Ask a colleague to check it.",
+"Practise the interview in pairs, with the list of what to do and what not to do from lesson 3.",
+"Take the practice table of lesson 4 and write one bridge for each finding."
+]
 }
 ],
 "visual": {
@@ -529,28 +577,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.5"
 ],
 "q": "By the hand rule, which difference between Doers and Non-Doers is treated as important?",
 "why": "The spreadsheet gives a better test where it is available.",
-"opts": [
+"fields": [
 {
-"t": "15 percentage points or more",
-"ok": true
-},
-{
-"t": "Any difference at all",
-"ok": false
-},
-{
-"t": "50 percentage points or more",
-"ok": false
-},
-{
-"t": "5 percentage points",
-"ok": false
+"pre": "",
+"post": "percentage points or more.",
+"ans": [
+"15"
+],
+"why": ""
 }
 ]
 },
@@ -581,28 +621,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.5"
 ],
 "q": "On the spreadsheet, which p-value marks a finding?",
 "why": "Below 0.05 means the difference is unlikely to be due to chance.",
-"opts": [
+"fields": [
 {
-"t": "Below 0.05",
-"ok": true
-},
-{
-"t": "Above 0.50",
-"ok": false
-},
-{
-"t": "Exactly 1",
-"ok": false
-},
-{
-"t": "Any value",
-"ok": false
+"pre": "Below",
+"post": ".",
+"ans": [
+"0.05",
+".05",
+"0,05"
+],
+"why": ""
 }
 ]
 },
@@ -737,29 +771,29 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "11.6"
 ],
-"q": "The bridge is \"increase the perception that husbands approve\". Which activity fits?",
-"why": "The activity must reach the people the bridge is about.",
-"opts": [
-{
-"t": "Talks with men's groups, and husbands who support the behavior speaking in public",
-"ok": true
-},
-{
-"t": "Another lesson for mothers on the benefits of the behavior",
-"ok": false
-},
-{
-"t": "A poster about germs and illness, placed at the health center",
-"ok": false
-},
-{
-"t": "Free soap for each household for the first month of the work",
-"ok": false
-}
+"q": "Match each bridge to an activity that fits it.",
+"why": "Each activity answers what must change. An activity that does not fit a bridge is the activity the team knows best, and it may change nothing.",
+"pairs": [
+[
+"Increase the ability to keep soap at the cooking place",
+"Volunteers help each mother hang a piece of soap in a net by the cooking place"
+],
+[
+"Increase the ability to remember",
+"A handwashing place set up beside the cooking place, where it is seen each time"
+],
+[
+"Increase the perception that husbands approve",
+"Talks with men's groups, and men who buy soap speaking at community meetings"
+],
+[
+"Decrease the perception that it uses too much water",
+"Demonstration of a tippy tap, which washes hands with very little water"
+]
 ]
 },
 {

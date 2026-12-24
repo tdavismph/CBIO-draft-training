@@ -416,55 +416,44 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.1"
 ],
 "q": "Which events are called vital events?",
 "why": "Dr. Perry gives this as the formal definition. Pregnancies are registered as well, for the program's own purposes.",
-"opts": [
+"fields": [
 {
-"t": "Births, deaths, and people moving in or out",
-"ok": true
-},
-{
-"t": "Home visits, group meetings and referrals",
-"ok": false
-},
-{
-"t": "Immunizations and doses of vitamin A",
-"ok": false
-},
-{
-"t": "Attendances at the clinic and births there",
-"ok": false
+"pre": "Births,",
+"post": ", and people moving in or out.",
+"ans": [
+"deaths",
+"death"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "13.1"
 ],
-"q": "Why are pregnancies registered, though they are not formally vital events?",
-"why": "A known pregnancy gives a reason to return and ask what happened. Deaths in the first hours are then less likely to be missed.",
-"opts": [
-{
-"t": "So that each one can be followed to its outcome",
-"ok": true
-},
-{
-"t": "To count the women",
-"ok": false
-},
-{
-"t": "Because the law requires it everywhere",
-"ok": false
-},
-{
-"t": "To plan the census",
-"ok": false
-}
+"q": "Match each register to what it is used for.",
+"why": "Pregnancies are not formally vital events. They are registered so that no pregnancy is lost from view before its outcome is known.",
+"pairs": [
+[
+"Pregnancy register",
+"Following each pregnancy to its outcome"
+],
+[
+"Birth register",
+"Starting the child's schedule of visits, beginning with the newborn visits"
+],
+[
+"Death register",
+"Showing whether a verbal autopsy is due, and when it was done"
+]
 ]
 },
 {
@@ -524,58 +513,6 @@
 "comp": [
 "13.1"
 ],
-"q": "What does the birth register start, besides the count of births?",
-"why": "In the Register, recording a birth puts the newborn visits on the CHW's list at once.",
-"opts": [
-{
-"t": "The child's schedule of visits, beginning with the newborn visits",
-"ok": true
-},
-{
-"t": "The census record for the household",
-"ok": false
-},
-{
-"t": "The task budget for newborn care",
-"ok": false
-},
-{
-"t": "The verbal autopsy form for the child",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"13.1"
-],
-"q": "Which item is on the death register?",
-"why": "This item makes sure that no death in the chosen groups goes without its interview.",
-"opts": [
-{
-"t": "Whether a verbal autopsy is due, and when it was done",
-"ok": true
-},
-{
-"t": "The date on which the delivery was expected",
-"ok": false
-},
-{
-"t": "The weight of the child at the time of birth",
-"ok": false
-},
-{
-"t": "The number of the mother's antenatal contacts",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"13.1"
-],
 "q": "When registering the death of a child under one year, what else should be checked?",
 "why": "A death without a birth on record shows that births are being missed.",
 "opts": [
@@ -624,28 +561,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.1"
 ],
 "q": "Who keeps the local record of vital events for an area, according to the manual?",
 "why": "One named person keeps each area's record. A supervisor compiles all areas each month.",
-"opts": [
+"fields": [
 {
-"t": "One person, usually the CHW",
-"ok": true
-},
-{
-"t": "Every family, for itself",
-"ok": false
-},
-{
-"t": "The district health office",
-"ok": false
-},
-{
-"t": "Whoever hears of the event",
-"ok": false
+"pre": "One person, usually the",
+"post": ".",
+"ans": [
+"CHW",
+"community health worker",
+"health worker"
+],
+"why": ""
 }
 ]
 },

@@ -1,0 +1,103 @@
+@ m11-l1
+B 2: In Barrier Analysis, what name is given to the people in the group who already practise the behavior? || The ___. = Doers / Doer
+B 4: About ___ of them, and the same number of the other group. = 45
+M 5: Match each determinant to the question behind it.
+Self-efficacy => Can I do this, with what I know and have?
+Social norms => Do the people who matter to me approve?
+Positive consequences => What good things happen if I do it?
+Negative consequences => What bad things happen if I do it?
+! These four determinants are studied every time. The other eight are added where they fit the behavior.
+
+@ m11-l2
+M 1: Match each part of a behavior statement to its example.
+The Priority Group => Mothers of children under two
+An action verb, in the present => wash their hands
+The details: how, when, where, how often => with soap, before preparing food
+! Read together, the three parts make the statement: mothers of children under two wash their hands with soap before preparing food.
+B 7: Social ___. = norms / norm
+B 11: A ___ to do the behavior. = reminder
+
+@ m11-l3
+B 1: A short ___ for answers that have the same meaning. = label / name / tag
+B 7: An interviewer asks "What else?" until the person has nothing to add. What is this called? || ___. = probing / probe
++ s07 MATCH[11.4]: Match each rule for the interviewer to the error it replaces.
+Interview one person, alone if possible => Interviewing a group together
+Read each question as written => Explaining or rewording the question
+Wait, then ask "What else?" => Suggesting answers or giving examples
+Write what she says, in her words => Reacting to answers, or giving advice
+
+@ m11-l4
+B 1: ___ percentage points or more. = 15
+B 3: Below ___. = 0.05 / .05 / 0,05
+M 9: Match each bridge to an activity that fits it.
+Increase the ability to keep soap at the cooking place => Volunteers help each mother hang a piece of soap in a net by the cooking place
+Increase the ability to remember => A handwashing place set up beside the cooking place, where it is seen each time
+Increase the perception that husbands approve => Talks with men's groups, and men who buy soap speaking at community meetings
+Decrease the perception that it uses too much water => Demonstration of a tippy tap, which washes hands with very little water
+! Each activity answers what must change. An activity that does not fit a bridge is the activity the team knows best, and it may change nothing.
++ s09 FLIP[11.1]: Recall Module 11. Say each answer aloud before you turn the card.
+What is Barrier Analysis for? => Finding what stops people from doing a behavior, and what helps them => It compares people who do the behavior with people who do not.
+Which four determinants are studied every time? => Self-efficacy, social norms, positive consequences and negative consequences => Lack of knowledge is usually not the biggest barrier.
+By the hand rule, which difference between the two groups counts as a finding? => 15 percentage points or more => On the spreadsheet, a p-value below 0.05 marks a finding.
+What is a Bridge to Activities? => A short statement of what must change for the Priority Group => It is written before the activity is chosen.
++ s09 POLL: How ready are you to lead a Barrier Analysis?
+- Not yet => Read lesson 1 again: what the method is for, and when not to use it.
+- I could write the behavior statement => Write one statement with its three parts. Ask a colleague to check it.
+- I could run the interviews and the coding => Practise the interview in pairs, with the list of what to do and what not to do from lesson 3.
+- I could find the findings and write bridges => Take the practice table of lesson 4 and write one bridge for each finding.
+
+@ m12-l1
+M 1,3: Match each term to its meaning.
+Positive deviant family => A poor family, by local standards, whose child is well nourished
+Negative deviant family => A family that is not poor, whose child is malnourished
+Wealth ranking => The community decides what counts as poor, with signs that fit the place
+! The inquiry learns from the first kind of family. What they already do is affordable, accepted, and can be seen to work.
+B 4: Feeding, caring, ___ and health care. = hygiene
+B 11: Where about ___ percent or more of young children are malnourished and affordable local food is available. = 30
++ s08 MATCH[12.3]: Match each kind of practice to what the team looks at.
+Feeding => What the child eats, how often, who feeds him, feeding when he is ill
+Caring => Who looks after the child, play, how adults speak to him
+Hygiene => Handwashing, clean food and water, the yard, the latrine
+Health care => Vaccination, care at home in illness, when the family seeks help
++ s09 FLIP[12.1]: Recall Module 12. Say each answer aloud before you turn the card.
+In child nutrition, what is a positive deviant family? => A poor family whose child is well nourished => Poor by the standard of its own village.
+Why does the method look inside the community for solutions? => What poor families there already do is affordable, accepted, and can be seen to work => No outside food or money is needed.
+Why are the home visits timed for the cooking and eating of a meal? => So that the team can see what is done => Not only hear what is said.
+Which test is applied to the list of practices? => Could every family in the community do this? => A practice that only some families can afford is left out.
++ s09 POLL: How ready are you to decide whether a Positive Deviance Inquiry fits your area?
+- Not yet => Look again at the table of where an inquiry fits and where it does not.
+- I could judge whether it fits => Check your own figures for malnutrition and for local food against that table.
+- I could help find the families => Repeat the practice on finding the positive deviant families.
+- I could lead an inquiry => Plan the steps in order with your team, with the job aid beside you.
+
+@ m13-l1
+B 1: Births, ___, and people moving in or out. = deaths / death
+M 2,5,6: Match each register to what it is used for.
+Pregnancy register => Following each pregnancy to its outcome
+Birth register => Starting the child's schedule of visits, beginning with the newborn visits
+Death register => Showing whether a verbal autopsy is due, and when it was done
+! Pregnancies are not formally vital events. They are registered so that no pregnancy is lost from view before its outcome is known.
+B 9: One person, usually the ___. = CHW / community health worker / health worker
+
+@ m13-l2
+B 3: The same ___. = day
+B 5: Deaths in the first hours and ___ of life. = days / day
++ s09 MATCH[13.3]: Match each event to what is recorded at once.
+Pregnancy => Name, house, expected date of delivery
+Birth => Date, outcome, place, who attended, sex, weight if known
+Death => Date, place, age, the family's account
+
+@ m13-l3
+B 3: Between one week and one ___ after the death. = month
+B 10: Delay in ___ the problem. = recognizing / recognising / seeing / noticing
+B 12: Delay in ___ a facility. = reaching / getting to
++ s10 FLIP[13.1]: Recall Module 13. Say each answer aloud before you turn the card.
+What makes a birth a live birth? => The baby breathed, moved or cried, even briefly => A baby who lived for a few minutes is one live birth and one death.
+What should a health worker ask at every routine home visit? => Whether there has been a birth, a death or a new pregnancy since the last visit => Volunteers often hear first, and tell the CHW the same day.
+What two things does a verbal autopsy seek to establish? => The probable cause of death, and the obstacles that kept care from being reached => It is held between one week and one month after the death.
+What are the four delays on the road to care? => Recognizing, deciding, reaching, and receiving care => The form asks when each step happened.
++ s10 POLL: How ready are you to set up the registers and to review each death?
+- Not yet => Go through lesson 1 again with the three registers in the job aid.
+- I could set up the three registers => Decide who keeps each record in each area, and who checks it every three months.
+- I could check whether events are missed => Work out the births to expect in a month for one area, as in lesson 2, and compare.
+- I could prepare a verbal autopsy => Practise the opening words and the respectful replies from lesson 3 with a colleague.

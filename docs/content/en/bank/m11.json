@@ -31,28 +31,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.1"
 ],
-"q": "Who are the Doers?",
+"q": "In Barrier Analysis, what name is given to the people in the group who already practise the behavior?",
 "why": "Non-Doers are people in the same group who do not do it.",
-"opts": [
+"fields": [
 {
-"t": "People in the group who already do the behavior",
-"ok": true
-},
-{
-"t": "The people who carry out the interviews",
-"ok": false
-},
-{
-"t": "The staff who promote the behavior",
-"ok": false
-},
-{
-"t": "People who promise to do the behavior",
-"ok": false
+"pre": "The",
+"post": ".",
+"ans": [
+"Doers",
+"Doer"
+],
+"why": ""
 }
 ],
 "lesson": "m11-l1",
@@ -93,28 +86,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.1"
 ],
 "q": "About how many people does the guide recommend interviewing?",
 "why": "About 90 interviews in all.",
-"opts": [
+"fields": [
 {
-"t": "About 45 Doers and 45 Non-Doers",
-"ok": true
-},
-{
-"t": "10 of each",
-"ok": false
-},
-{
-"t": "300 mothers chosen at random",
-"ok": false
-},
-{
-"t": "Every household",
-"ok": false
+"pre": "About",
+"post": "of them, and the same number of the other group.",
+"ans": [
+"45"
+],
+"why": ""
 }
 ],
 "lesson": "m11-l1",
@@ -124,29 +109,29 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "11.1"
 ],
-"q": "Which four determinants are studied every time?",
-"why": "The other eight are added as they fit the behavior.",
-"opts": [
-{
-"t": "Self-efficacy, social norms, positive consequences and negative consequences",
-"ok": true
-},
-{
-"t": "The person's age, sex, income and years of schooling",
-"ok": false
-},
-{
-"t": "Access, policy, culture, and the belief in divine will",
-"ok": false
-},
-{
-"t": "Knowledge, attitudes, practices, and the level of coverage",
-"ok": false
-}
+"q": "Match each determinant to the question behind it.",
+"why": "These four determinants are studied every time. The other eight are added where they fit the behavior.",
+"pairs": [
+[
+"Self-efficacy",
+"Can I do this, with what I know and have?"
+],
+[
+"Social norms",
+"Do the people who matter to me approve?"
+],
+[
+"Positive consequences",
+"What good things happen if I do it?"
+],
+[
+"Negative consequences",
+"What bad things happen if I do it?"
+]
 ],
 "lesson": "m11-l1",
 "paths": [
@@ -362,29 +347,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "11.2"
 ],
-"q": "What are the three parts of a behavior statement?",
-"why": "Who does what, and how, when, where or how often.",
-"opts": [
-{
-"t": "The Priority Group, an action verb in the present, and the details",
-"ok": true
-},
-{
-"t": "The problem, its cause, and the solution that is proposed",
-"ok": false
-},
-{
-"t": "The goal of the project, its budget, and the date",
-"ok": false
-},
-{
-"t": "The Doers, the Non-Doers, and the interviewers",
-"ok": false
-}
+"q": "Match each part of a behavior statement to its example.",
+"why": "Read together, the three parts make the statement: mothers of children under two wash their hands with soap before preparing food.",
+"pairs": [
+[
+"The Priority Group",
+"Mothers of children under two"
+],
+[
+"An action verb, in the present",
+"wash their hands"
+],
+[
+"The details: how, when, where, how often",
+"with soap, before preparing food"
+]
 ],
 "lesson": "m11-l2",
 "paths": [
@@ -548,28 +529,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.3"
 ],
 "q": "Which determinant asks \"Who approves, and who disapproves?\"",
 "why": "Social norms are about the people who matter to the person.",
-"opts": [
+"fields": [
 {
-"t": "Social norms",
-"ok": true
-},
-{
-"t": "Self-efficacy",
-"ok": false
-},
-{
-"t": "Access",
-"ok": false
-},
-{
-"t": "Severity",
-"ok": false
+"pre": "Social",
+"post": ".",
+"ans": [
+"norms",
+"norm"
+],
+"why": ""
 }
 ],
 "lesson": "m11-l2",
@@ -672,28 +646,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.3"
 ],
 "q": "What is a cue for action?",
 "why": "The question asks how difficult it is to remember.",
-"opts": [
+"fields": [
 {
-"t": "A reminder to do the behavior",
-"ok": true
-},
-{
-"t": "A law about the behavior",
-"ok": false
-},
-{
-"t": "A reward for the behavior",
-"ok": false
-},
-{
-"t": "A person who disapproves",
-"ok": false
+"pre": "A",
+"post": "to do the behavior.",
+"ans": [
+"reminder"
+],
+"why": ""
 }
 ],
 "lesson": "m11-l2",
@@ -734,28 +700,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.4"
 ],
 "q": "What is a code?",
 "why": "Coding turns many answers in different words into a short list that can be counted.",
-"opts": [
+"fields": [
 {
-"t": "A short label for answers that have the same meaning",
-"ok": true
-},
-{
-"t": "A secret number given to each mother",
-"ok": false
-},
-{
-"t": "The number of the household visited",
-"ok": false
-},
-{
-"t": "A mark given to each interviewer",
-"ok": false
+"pre": "A short",
+"post": "for answers that have the same meaning.",
+"ans": [
+"label",
+"name",
+"tag"
+],
+"why": ""
 }
 ],
 "lesson": "m11-l3",
@@ -920,28 +880,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.4"
 ],
-"q": "What is probing?",
+"q": "An interviewer asks \"What else?\" until the person has nothing to add. What is this called?",
 "why": "Most of what the study learns comes from the second and third answers.",
-"opts": [
+"fields": [
 {
-"t": "Asking \"What else?\" until the person has nothing to add",
-"ok": true
-},
-{
-"t": "Suggesting some answers that the person may agree with",
-"ok": false
-},
-{
-"t": "Asking the same question of a neighbor, as a check",
-"ok": false
-},
-{
-"t": "Looking for soap, to check what the person has said",
-"ok": false
+"pre": "",
+"post": ".",
+"ans": [
+"probing",
+"probe"
+],
+"why": ""
 }
 ],
 "lesson": "m11-l3",
@@ -1148,28 +1101,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.5"
 ],
 "q": "By the hand rule, which difference between Doers and Non-Doers is treated as important?",
 "why": "The spreadsheet gives a better test where it is available.",
-"opts": [
+"fields": [
 {
-"t": "15 percentage points or more",
-"ok": true
-},
-{
-"t": "Any difference at all",
-"ok": false
-},
-{
-"t": "50 percentage points or more",
-"ok": false
-},
-{
-"t": "5 percentage points",
-"ok": false
+"pre": "",
+"post": "percentage points or more.",
+"ans": [
+"15"
+],
+"why": ""
 }
 ],
 "lesson": "m11-l4",
@@ -1210,28 +1155,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.5"
 ],
 "q": "On the spreadsheet, which p-value marks a finding?",
 "why": "Below 0.05 means the difference is unlikely to be due to chance.",
-"opts": [
+"fields": [
 {
-"t": "Below 0.05",
-"ok": true
-},
-{
-"t": "Above 0.50",
-"ok": false
-},
-{
-"t": "Exactly 1",
-"ok": false
-},
-{
-"t": "Any value",
-"ok": false
+"pre": "Below",
+"post": ".",
+"ans": [
+"0.05",
+".05",
+"0,05"
+],
+"why": ""
 }
 ],
 "lesson": "m11-l4",
@@ -1396,29 +1335,29 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "11.6"
 ],
-"q": "The bridge is \"increase the perception that husbands approve\". Which activity fits?",
-"why": "The activity must reach the people the bridge is about.",
-"opts": [
-{
-"t": "Talks with men's groups, and husbands who support the behavior speaking in public",
-"ok": true
-},
-{
-"t": "Another lesson for mothers on the benefits of the behavior",
-"ok": false
-},
-{
-"t": "A poster about germs and illness, placed at the health center",
-"ok": false
-},
-{
-"t": "Free soap for each household for the first month of the work",
-"ok": false
-}
+"q": "Match each bridge to an activity that fits it.",
+"why": "Each activity answers what must change. An activity that does not fit a bridge is the activity the team knows best, and it may change nothing.",
+"pairs": [
+[
+"Increase the ability to keep soap at the cooking place",
+"Volunteers help each mother hang a piece of soap in a net by the cooking place"
+],
+[
+"Increase the ability to remember",
+"A handwashing place set up beside the cooking place, where it is seen each time"
+],
+[
+"Increase the perception that husbands approve",
+"Talks with men's groups, and men who buy soap speaking at community meetings"
+],
+[
+"Decrease the perception that it uses too much water",
+"Demonstration of a tippy tap, which washes hands with very little water"
+]
 ],
 "lesson": "m11-l4",
 "paths": [

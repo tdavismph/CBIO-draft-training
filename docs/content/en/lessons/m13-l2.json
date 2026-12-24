@@ -341,6 +341,28 @@
 "ok": false
 }
 ]
+},
+{
+"type": "match",
+"comp": [
+"13.3"
+],
+"q": "Match each event to what is recorded at once.",
+"why": "",
+"pairs": [
+[
+"Pregnancy",
+"Name, house, expected date of delivery"
+],
+[
+"Birth",
+"Date, outcome, place, who attended, sex, weight if known"
+],
+[
+"Death",
+"Date, place, age, the family's account"
+]
+]
 }
 ],
 "visual": {
@@ -523,28 +545,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.2"
 ],
 "q": "A volunteer learns of a birth. When should she tell her CHW?",
 "why": "The first newborn visit is due within two days of birth.",
-"opts": [
+"fields": [
 {
-"t": "The same day",
-"ok": true
-},
-{
-"t": "At the next monthly meeting",
-"ok": false
-},
-{
-"t": "When the baby is a month old",
-"ok": false
-},
-{
-"t": "Only if the baby is ill",
-"ok": false
+"pre": "The same",
+"post": ".",
+"ans": [
+"day"
+],
+"why": ""
 }
 ]
 },
@@ -575,28 +589,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.2"
 ],
 "q": "Which deaths are most often missed?",
 "why": "The birth was not yet known, so the death is not known either. Early registration of pregnancies helps.",
-"opts": [
+"fields": [
 {
-"t": "Deaths in the first hours and days of life",
-"ok": true
-},
-{
-"t": "Deaths of children of school age",
-"ok": false
-},
-{
-"t": "Deaths that happen in a hospital",
-"ok": false
-},
-{
-"t": "Deaths of the oldest people",
-"ok": false
+"pre": "Deaths in the first hours and",
+"post": "of life.",
+"ans": [
+"days",
+"day"
+],
+"why": ""
 }
 ]
 },

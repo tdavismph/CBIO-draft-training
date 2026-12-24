@@ -128,6 +128,11 @@ MCQ[12.2]: Only two families in Nsanje Hill qualify as positive deviant. The gui
 - Interview each of the two families twice, at different meals, to make four
 - Add the shopkeeper's family and one other whose children are growing well
 ! The guide allows closely linked communities to share an inquiry. Do not loosen the rules that make a family comparable to its neighbors.
+MATCH[12.3]: Match each kind of practice to what the team looks at.
+Feeding => What the child eats, how often, who feeds him, feeding when he is ill
+Caring => Who looks after the child, play, how adults speak to him
+Hygiene => Handwashing, clean food and water, the yard, the latrine
+Health care => Vaccination, care at home in illness, when the family seeks help
 
 == practice | Practice: is an inquiry worth doing here?
 V: scene | meeting
@@ -142,6 +147,16 @@ SCEN[12.4]: Three areas
 > "Yes. The nutritionist will write a menu for all of Area 1." -> menu
 # menu (bad): A good menu that few can follow :: The menu includes foods that cost more than poor families can spend. Mothers attend the sessions, and at home they return to what they can afford. The practices that local families had already found were never looked for.
 # good (good): The inquiry where it fits :: In Area 1, teams of staff and volunteers visit families at mealtimes in each community. The findings go into Hearth sessions and into the Care Group lessons. In Area 2 the few malnourished children are followed through home visits. For the camp, you speak with the agencies providing relief.
+FLIP[12.1]: Recall Module 12. Say each answer aloud before you turn the card.
+In child nutrition, what is a positive deviant family? => A poor family whose child is well nourished => Poor by the standard of its own village.
+Why does the method look inside the community for solutions? => What poor families there already do is affordable, accepted, and can be seen to work => No outside food or money is needed.
+Why are the home visits timed for the cooking and eating of a meal? => So that the team can see what is done => Not only hear what is said.
+Which test is applied to the list of practices? => Could every family in the community do this? => A practice that only some families can afford is left out.
+POLL: How ready are you to decide whether a Positive Deviance Inquiry fits your area?
+- Not yet => Look again at the table of where an inquiry fits and where it does not.
+- I could judge whether it fits => Check your own figures for malnutrition and for local food against that table.
+- I could help find the families => Repeat the practice on finding the positive deviant families.
+- I could lead an inquiry => Plan the steps in order with your team, with the job aid beside you.
 
 == whatif | What if?
 V: icon | warning
@@ -153,29 +168,19 @@ W: What if we have no nutritionist to plan Hearth menus? || Use the findings in 
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[12.1]: In child nutrition, what is a positive deviant family?
-+ A poor family, by local standards, whose child is well nourished
-- A rich family, by local standards, whose child is well nourished
-- A poor family, by local standards, whose child is malnourished
-- A family of any kind that refuses the visits of the team
-! They get a better result than their neighbors with the same means.
+MATCH[12.1]: Match each term to its meaning.
+Positive deviant family => A poor family, by local standards, whose child is well nourished
+Negative deviant family => A family that is not poor, whose child is malnourished
+Wealth ranking => The community decides what counts as poor, with signs that fit the place
+! The inquiry learns from the first kind of family. What they already do is affordable, accepted, and can be seen to work.
 MCQ[12.1]: Why does the method look inside the community for solutions?
 + What poor families here already do is affordable, accepted, and can be seen to work
 - Advice from outside is always wrong for a village, whoever gives it and whatever it says
 - An inquiry inside the community costs the project nothing at all in staff or time
 - The guide does not allow nutritionists or other outside experts to take part
 ! Solutions found in the community tend to last.
-MCQ[12.1]: What does "negative deviant" mean in this method?
-+ A family that is not poor, whose child is malnourished
-- A family that behaves badly to its neighbors
-- A family that has left the village for a town
-- A poor family whose child is well nourished
-! They show that money alone does not make a child grow well.
-MCQ[12.1]: Which four kinds of practice does the inquiry look at?
-+ Feeding, caring, hygiene and health care
-- Income, schooling, land and livestock
-- Census, registers, visits and reports
-- Planting, harvest, storage and sale
+BLANK[12.1]: Which four kinds of practice does the inquiry look at?
+? Feeding, caring, ___ and health care. = hygiene
 ! The difference is sometimes not the food. It may be how the child is fed, or clean water.
 MCQ[12.2]: Why is a first-born or only child left out when choosing positive deviant families?
 + One child is easier to feed and care for, so the family is not comparable with most
@@ -221,11 +226,8 @@ MCQ[12.3]: After the list of practices is made, which test is applied?
 - Is it used in the capital?
 - Is it the most expensive?
 ! A practice that only a few could afford is set aside.
-MCQ[12.4]: Where does the method fit best?
-+ Where about 30 percent or more of young children are malnourished and affordable local food is available
-- Where few young children are malnourished, and the food that families can afford is varied and plentiful
-- In a camp where most families live on relief food, and many of the young children are malnourished
-- Where many young children are malnourished, and the leaders have said they do not want the method
+BLANK[12.4]: Where does the method fit best?
+? Where about ___ percent or more of young children are malnourished and affordable local food is available. = 30
 ! It needs many children to help and local means to help them with.
 MCQ[12.4]: Why does a CBIO project have an advantage in preparing an inquiry?
 + Its census and registers already list every child, so every child can be weighed and followed

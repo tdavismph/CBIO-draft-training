@@ -301,6 +301,32 @@
 "ok": false
 }
 ]
+},
+{
+"type": "match",
+"comp": [
+"11.4"
+],
+"q": "Match each rule for the interviewer to the error it replaces.",
+"why": "",
+"pairs": [
+[
+"Interview one person, alone if possible",
+"Interviewing a group together"
+],
+[
+"Read each question as written",
+"Explaining or rewording the question"
+],
+[
+"Wait, then ask \"What else?\"",
+"Suggesting answers or giving examples"
+],
+[
+"Write what she says, in her words",
+"Reacting to answers, or giving advice"
+]
+]
 }
 ],
 "visual": {
@@ -417,28 +443,22 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.4"
 ],
 "q": "What is a code?",
 "why": "Coding turns many answers in different words into a short list that can be counted.",
-"opts": [
+"fields": [
 {
-"t": "A short label for answers that have the same meaning",
-"ok": true
-},
-{
-"t": "A secret number given to each mother",
-"ok": false
-},
-{
-"t": "The number of the household visited",
-"ok": false
-},
-{
-"t": "A mark given to each interviewer",
-"ok": false
+"pre": "A short",
+"post": "for answers that have the same meaning.",
+"ans": [
+"label",
+"name",
+"tag"
+],
+"why": ""
 }
 ]
 },
@@ -573,28 +593,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.4"
 ],
-"q": "What is probing?",
+"q": "An interviewer asks \"What else?\" until the person has nothing to add. What is this called?",
 "why": "Most of what the study learns comes from the second and third answers.",
-"opts": [
+"fields": [
 {
-"t": "Asking \"What else?\" until the person has nothing to add",
-"ok": true
-},
-{
-"t": "Suggesting some answers that the person may agree with",
-"ok": false
-},
-{
-"t": "Asking the same question of a neighbor, as a check",
-"ok": false
-},
-{
-"t": "Looking for soap, to check what the person has said",
-"ok": false
+"pre": "",
+"post": ".",
+"ans": [
+"probing",
+"probe"
+],
+"why": ""
 }
 ]
 },

@@ -149,6 +149,16 @@ SCEN[11.6]: What will change?
 > "Yes. A message to mothers is the simplest." -> mothers
 # mothers (bad): The wrong audience :: Mothers hear that husbands approve. At home, their husbands still complain that soap is for clothes. The activity did not reach the people whose approval matters.
 # good (good): Activities that fit each bridge :: Volunteers help each mother set up a handwashing place with a tippy tap beside the cooking place, which serves the first two bridges. Men's groups discuss soap. The team adds handwashing with soap to the indicators it watches each quarter.
+FLIP[11.1]: Recall Module 11. Say each answer aloud before you turn the card.
+What is Barrier Analysis for? => Finding what stops people from doing a behavior, and what helps them => It compares people who do the behavior with people who do not.
+Which four determinants are studied every time? => Self-efficacy, social norms, positive consequences and negative consequences => Lack of knowledge is usually not the biggest barrier.
+By the hand rule, which difference between the two groups counts as a finding? => 15 percentage points or more => On the spreadsheet, a p-value below 0.05 marks a finding.
+What is a Bridge to Activities? => A short statement of what must change for the Priority Group => It is written before the activity is chosen.
+POLL: How ready are you to lead a Barrier Analysis?
+- Not yet => Read lesson 1 again: what the method is for, and when not to use it.
+- I could write the behavior statement => Write one statement with its three parts. Ask a colleague to check it.
+- I could run the interviews and the coding => Practise the interview in pairs, with the list of what to do and what not to do from lesson 3.
+- I could find the findings and write bridges => Take the practice table of lesson 4 and write one bridge for each finding.
 
 == whatif | What if?
 V: icon | warning
@@ -166,11 +176,8 @@ CALC[11.5]: 18 of 45 Doers and 9 of 45 Non-Doers give an answer. What is the dif
 CALC[11.5]: 21 of 42 Doers give an answer. What percent is that?
 ? Doers = 50 ~ 0.5 | percent
 ! Each group is worked out on its own total: 21 / 42 = 50 percent.
-MCQ[11.5]: By the hand rule, which difference between Doers and Non-Doers is treated as important?
-+ 15 percentage points or more
-- Any difference at all
-- 50 percentage points or more
-- 5 percentage points
+BLANK[11.5]: By the hand rule, which difference between Doers and Non-Doers is treated as important?
+? ___ percentage points or more. = 15
 ! The spreadsheet gives a better test where it is available.
 MCQ[11.5]: Which result is a finding by the hand rule?
 + Doers 56 percent, Non-Doers 24 percent
@@ -178,11 +185,8 @@ MCQ[11.5]: Which result is a finding by the hand rule?
 - Doers 31 percent, Non-Doers 36 percent
 - Doers 9 percent, Non-Doers 11 percent
 ! 56 - 24 = 32 points. The others differ by 5 points or fewer.
-MCQ[11.5]: On the spreadsheet, which p-value marks a finding?
-+ Below 0.05
-- Above 0.50
-- Exactly 1
-- Any value
+BLANK[11.5]: On the spreadsheet, which p-value marks a finding?
+? Below ___. = 0.05 / .05 / 0,05
 ! Below 0.05 means the difference is unlikely to be due to chance.
 MCQ[11.5]: The spreadsheet shows a p-value of 0.02 and an Estimated Relative Risk of 4.0 for "husband buys the soap". How do you say this?
 + Doers are 4 times more likely than Non-Doers to give this answer
@@ -214,12 +218,12 @@ MCQ[11.6]: Non-Doers far more often say they cannot remember how to count a chil
 - Increase the perception that husbands approve of checking a child's breathing
 - Increase the availability of soap and water in the homes of the mothers
 ! The finding is about remembering. That is the determinant called cues for action.
-MCQ[11.6]: The bridge is "increase the perception that husbands approve". Which activity fits?
-+ Talks with men's groups, and husbands who support the behavior speaking in public
-- Another lesson for mothers on the benefits of the behavior
-- A poster about germs and illness, placed at the health center
-- Free soap for each household for the first month of the work
-! The activity must reach the people the bridge is about.
+MATCH[11.6]: Match each bridge to an activity that fits it.
+Increase the ability to keep soap at the cooking place => Volunteers help each mother hang a piece of soap in a net by the cooking place
+Increase the ability to remember => A handwashing place set up beside the cooking place, where it is seen each time
+Increase the perception that husbands approve => Talks with men's groups, and men who buy soap speaking at community meetings
+Decrease the perception that it uses too much water => Demonstration of a tippy tap, which washes hands with very little water
+! Each activity answers what must change. An activity that does not fit a bridge is the activity the team knows best, and it may change nothing.
 MCQ[11.6]: Why write the bridge before choosing the activity?
 + So that the team looks at what must change, and does not fall back on the activity it knows best
 - To make the report of the study longer and more complete for those who read it

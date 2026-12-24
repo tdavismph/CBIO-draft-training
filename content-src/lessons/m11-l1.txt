@@ -153,11 +153,8 @@ MCQ[11.1]: What is Barrier Analysis for?
 - Measuring the deaths that a behavior prevents, and the rates that result
 - Testing what mothers know about a behavior, and what they still need to learn
 ! It asks why. The KPC survey counts how many.
-MCQ[11.1]: Who are the Doers?
-+ People in the group who already do the behavior
-- The people who carry out the interviews
-- The staff who promote the behavior
-- People who promise to do the behavior
+BLANK[11.1]: In Barrier Analysis, what name is given to the people in the group who already practise the behavior?
+? The ___. = Doers / Doer
 ! Non-Doers are people in the same group who do not do it.
 MCQ[11.1]: Both Doers and Non-Doers say that handwashing prevents diarrhea. What does this tell the team?
 + This knowledge does not explain why one group washes and the other does not
@@ -165,18 +162,15 @@ MCQ[11.1]: Both Doers and Non-Doers say that handwashing prevents diarrhea. What
 - The survey has failed, since the two groups should always give different answers
 - Handwashing does not prevent diarrhea in this area, whatever the two groups say
 ! Look for answers that differ between the groups.
-MCQ[11.1]: About how many people does the guide recommend interviewing?
-+ About 45 Doers and 45 Non-Doers
-- 10 of each
-- 300 mothers chosen at random
-- Every household
+BLANK[11.1]: About how many people does the guide recommend interviewing?
+? About ___ of them, and the same number of the other group. = 45
 ! About 90 interviews in all.
-MCQ[11.1]: Which four determinants are studied every time?
-+ Self-efficacy, social norms, positive consequences and negative consequences
-- The person's age, sex, income and years of schooling
-- Access, policy, culture, and the belief in divine will
-- Knowledge, attitudes, practices, and the level of coverage
-! The other eight are added as they fit the behavior.
+MATCH[11.1]: Match each determinant to the question behind it.
+Self-efficacy => Can I do this, with what I know and have?
+Social norms => Do the people who matter to me approve?
+Positive consequences => What good things happen if I do it?
+Negative consequences => What bad things happen if I do it?
+! These four determinants are studied every time. The other eight are added where they fit the behavior.
 MCQ[11.1]: What does the guide say about lack of knowledge?
 + It is usually not the biggest barrier
 - It is always the main barrier

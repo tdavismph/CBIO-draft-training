@@ -1,28 +1,24 @@
 [
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "12.1"
 ],
-"q": "In child nutrition, what is a positive deviant family?",
-"why": "They get a better result than their neighbors with the same means.",
-"opts": [
-{
-"t": "A poor family, by local standards, whose child is well nourished",
-"ok": true
-},
-{
-"t": "A rich family, by local standards, whose child is well nourished",
-"ok": false
-},
-{
-"t": "A poor family, by local standards, whose child is malnourished",
-"ok": false
-},
-{
-"t": "A family of any kind that refuses the visits of the team",
-"ok": false
-}
+"q": "Match each term to its meaning.",
+"why": "The inquiry learns from the first kind of family. What they already do is affordable, accepted, and can be seen to work.",
+"pairs": [
+[
+"Positive deviant family",
+"A poor family, by local standards, whose child is well nourished"
+],
+[
+"Negative deviant family",
+"A family that is not poor, whose child is malnourished"
+],
+[
+"Wealth ranking",
+"The community decides what counts as poor, with signs that fit the place"
+]
 ],
 "lesson": "m12-l1",
 "paths": [
@@ -60,58 +56,20 @@
 ]
 },
 {
-"type": "mcq",
-"comp": [
-"12.1"
-],
-"q": "What does \"negative deviant\" mean in this method?",
-"why": "They show that money alone does not make a child grow well.",
-"opts": [
-{
-"t": "A family that is not poor, whose child is malnourished",
-"ok": true
-},
-{
-"t": "A family that behaves badly to its neighbors",
-"ok": false
-},
-{
-"t": "A family that has left the village for a town",
-"ok": false
-},
-{
-"t": "A poor family whose child is well nourished",
-"ok": false
-}
-],
-"lesson": "m12-l1",
-"paths": [
-"M"
-]
-},
-{
-"type": "mcq",
+"type": "blank",
 "comp": [
 "12.1"
 ],
 "q": "Which four kinds of practice does the inquiry look at?",
 "why": "The difference is sometimes not the food. It may be how the child is fed, or clean water.",
-"opts": [
+"fields": [
 {
-"t": "Feeding, caring, hygiene and health care",
-"ok": true
-},
-{
-"t": "Income, schooling, land and livestock",
-"ok": false
-},
-{
-"t": "Census, registers, visits and reports",
-"ok": false
-},
-{
-"t": "Planting, harvest, storage and sale",
-"ok": false
+"pre": "Feeding, caring,",
+"post": "and health care.",
+"ans": [
+"hygiene"
+],
+"why": ""
 }
 ],
 "lesson": "m12-l1",
@@ -320,28 +278,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "12.4"
 ],
 "q": "Where does the method fit best?",
 "why": "It needs many children to help and local means to help them with.",
-"opts": [
+"fields": [
 {
-"t": "Where about 30 percent or more of young children are malnourished and affordable local food is available",
-"ok": true
-},
-{
-"t": "Where few young children are malnourished, and the food that families can afford is varied and plentiful",
-"ok": false
-},
-{
-"t": "In a camp where most families live on relief food, and many of the young children are malnourished",
-"ok": false
-},
-{
-"t": "Where many young children are malnourished, and the leaders have said they do not want the method",
-"ok": false
+"pre": "Where about",
+"post": "percent or more of young children are malnourished and affordable local food is available.",
+"ans": [
+"30"
+],
+"why": ""
 }
 ],
 "lesson": "m12-l1",

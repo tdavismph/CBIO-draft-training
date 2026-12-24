@@ -398,6 +398,54 @@
 "text": "You write the full account, with the days and hours and who decided at each point. You thank the family. At the review meeting you tell their story, and the team sees two delays it can act on."
 }
 }
+},
+{
+"type": "flip",
+"comp": [
+"13.1"
+],
+"q": "Recall Module 13. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What makes a birth a live birth?",
+"The baby breathed, moved or cried, even briefly",
+"A baby who lived for a few minutes is one live birth and one death."
+],
+[
+"What should a health worker ask at every routine home visit?",
+"Whether there has been a birth, a death or a new pregnancy since the last visit",
+"Volunteers often hear first, and tell the CHW the same day."
+],
+[
+"What two things does a verbal autopsy seek to establish?",
+"The probable cause of death, and the obstacles that kept care from being reached",
+"It is held between one week and one month after the death."
+],
+[
+"What are the four delays on the road to care?",
+"Recognizing, deciding, reaching, and receiving care",
+"The form asks when each step happened."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to set up the registers and to review each death?",
+"why": "",
+"levels": [
+"Not yet",
+"I could set up the three registers",
+"I could check whether events are missed",
+"I could prepare a verbal autopsy"
+],
+"tips": [
+"Go through lesson 1 again with the three registers in the job aid.",
+"Decide who keeps each record in each area, and who checks it every three months.",
+"Work out the births to expect in a month for one area, as in lesson 2, and compare.",
+"Practise the opening words and the respectful replies from lesson 3 with a colleague."
+]
 }
 ],
 "visual": {
@@ -492,28 +540,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.5"
 ],
 "q": "When does the manual say the interview should be held?",
 "why": "Not sooner, out of respect for mourning. Not much later, or details are forgotten.",
-"opts": [
+"fields": [
 {
-"t": "Between one week and one month after the death",
-"ok": true
-},
-{
-"t": "On the day of the death itself",
-"ok": false
-},
-{
-"t": "At the next yearly census update",
-"ok": false
-},
-{
-"t": "Not less than six months later",
-"ok": false
+"pre": "Between one week and one",
+"post": "after the death.",
+"ans": [
+"month"
+],
+"why": ""
 }
 ]
 },
@@ -674,28 +714,23 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.6"
 ],
 "q": "A mother sees that her baby is breathing fast but thinks it is normal. Which delay is this?",
 "why": "She did not know that fast breathing is a danger sign.",
-"opts": [
+"fields": [
 {
-"t": "Delay in recognizing the problem",
-"ok": true
-},
-{
-"t": "Delay in deciding to seek care",
-"ok": false
-},
-{
-"t": "Delay in reaching a facility",
-"ok": false
-},
-{
-"t": "Delay in receiving care",
-"ok": false
+"pre": "Delay in",
+"post": "the problem.",
+"ans": [
+"recognizing",
+"recognising",
+"seeing",
+"noticing"
+],
+"why": ""
 }
 ]
 },
@@ -726,28 +761,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "13.6"
 ],
 "q": "A family sets out at once but the only vehicle has no fuel. Which delay is this?",
 "why": "The form lists distance, funds, knowing where to go, and problems with facility staff under this delay.",
-"opts": [
+"fields": [
 {
-"t": "Delay in reaching a facility",
-"ok": true
-},
-{
-"t": "Delay in recognizing the problem",
-"ok": false
-},
-{
-"t": "Delay in deciding to seek care",
-"ok": false
-},
-{
-"t": "Delay in receiving care",
-"ok": false
+"pre": "Delay in",
+"post": "a facility.",
+"ans": [
+"reaching",
+"getting to"
+],
+"why": ""
 }
 ]
 },

@@ -291,6 +291,32 @@
 "ok": false
 }
 ]
+},
+{
+"type": "match",
+"comp": [
+"12.3"
+],
+"q": "Match each kind of practice to what the team looks at.",
+"why": "",
+"pairs": [
+[
+"Feeding",
+"What the child eats, how often, who feeds him, feeding when he is ill"
+],
+[
+"Caring",
+"Who looks after the child, play, how adults speak to him"
+],
+[
+"Hygiene",
+"Handwashing, clean food and water, the yard, the latrine"
+],
+[
+"Health care",
+"Vaccination, care at home in illness, when the family seeks help"
+]
+]
 }
 ],
 "visual": {
@@ -416,6 +442,54 @@
 "text": "In Area 1, teams of staff and volunteers visit families at mealtimes in each community. The findings go into Hearth sessions and into the Care Group lessons. In Area 2 the few malnourished children are followed through home visits. For the camp, you speak with the agencies providing relief."
 }
 }
+},
+{
+"type": "flip",
+"comp": [
+"12.1"
+],
+"q": "Recall Module 12. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"In child nutrition, what is a positive deviant family?",
+"A poor family whose child is well nourished",
+"Poor by the standard of its own village."
+],
+[
+"Why does the method look inside the community for solutions?",
+"What poor families there already do is affordable, accepted, and can be seen to work",
+"No outside food or money is needed."
+],
+[
+"Why are the home visits timed for the cooking and eating of a meal?",
+"So that the team can see what is done",
+"Not only hear what is said."
+],
+[
+"Which test is applied to the list of practices?",
+"Could every family in the community do this?",
+"A practice that only some families can afford is left out."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to decide whether a Positive Deviance Inquiry fits your area?",
+"why": "",
+"levels": [
+"Not yet",
+"I could judge whether it fits",
+"I could help find the families",
+"I could lead an inquiry"
+],
+"tips": [
+"Look again at the table of where an inquiry fits and where it does not.",
+"Check your own figures for malnutrition and for local food against that table.",
+"Repeat the practice on finding the positive deviant families.",
+"Plan the steps in order with your team, with the job aid beside you."
+]
 }
 ],
 "visual": {
@@ -458,29 +532,25 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "12.1"
 ],
-"q": "In child nutrition, what is a positive deviant family?",
-"why": "They get a better result than their neighbors with the same means.",
-"opts": [
-{
-"t": "A poor family, by local standards, whose child is well nourished",
-"ok": true
-},
-{
-"t": "A rich family, by local standards, whose child is well nourished",
-"ok": false
-},
-{
-"t": "A poor family, by local standards, whose child is malnourished",
-"ok": false
-},
-{
-"t": "A family of any kind that refuses the visits of the team",
-"ok": false
-}
+"q": "Match each term to its meaning.",
+"why": "The inquiry learns from the first kind of family. What they already do is affordable, accepted, and can be seen to work.",
+"pairs": [
+[
+"Positive deviant family",
+"A poor family, by local standards, whose child is well nourished"
+],
+[
+"Negative deviant family",
+"A family that is not poor, whose child is malnourished"
+],
+[
+"Wealth ranking",
+"The community decides what counts as poor, with signs that fit the place"
+]
 ]
 },
 {
@@ -510,54 +580,20 @@
 ]
 },
 {
-"type": "mcq",
-"comp": [
-"12.1"
-],
-"q": "What does \"negative deviant\" mean in this method?",
-"why": "They show that money alone does not make a child grow well.",
-"opts": [
-{
-"t": "A family that is not poor, whose child is malnourished",
-"ok": true
-},
-{
-"t": "A family that behaves badly to its neighbors",
-"ok": false
-},
-{
-"t": "A family that has left the village for a town",
-"ok": false
-},
-{
-"t": "A poor family whose child is well nourished",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
+"type": "blank",
 "comp": [
 "12.1"
 ],
 "q": "Which four kinds of practice does the inquiry look at?",
 "why": "The difference is sometimes not the food. It may be how the child is fed, or clean water.",
-"opts": [
+"fields": [
 {
-"t": "Feeding, caring, hygiene and health care",
-"ok": true
-},
-{
-"t": "Income, schooling, land and livestock",
-"ok": false
-},
-{
-"t": "Census, registers, visits and reports",
-"ok": false
-},
-{
-"t": "Planting, harvest, storage and sale",
-"ok": false
+"pre": "Feeding, caring,",
+"post": "and health care.",
+"ans": [
+"hygiene"
+],
+"why": ""
 }
 ]
 },
@@ -734,28 +770,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "12.4"
 ],
 "q": "Where does the method fit best?",
 "why": "It needs many children to help and local means to help them with.",
-"opts": [
+"fields": [
 {
-"t": "Where about 30 percent or more of young children are malnourished and affordable local food is available",
-"ok": true
-},
-{
-"t": "Where few young children are malnourished, and the food that families can afford is varied and plentiful",
-"ok": false
-},
-{
-"t": "In a camp where most families live on relief food, and many of the young children are malnourished",
-"ok": false
-},
-{
-"t": "Where many young children are malnourished, and the leaders have said they do not want the method",
-"ok": false
+"pre": "Where about",
+"post": "percent or more of young children are malnourished and affordable local food is available.",
+"ans": [
+"30"
+],
+"why": ""
 }
 ]
 },

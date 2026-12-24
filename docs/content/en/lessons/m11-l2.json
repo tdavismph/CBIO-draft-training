@@ -489,29 +489,25 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "11.2"
 ],
-"q": "What are the three parts of a behavior statement?",
-"why": "Who does what, and how, when, where or how often.",
-"opts": [
-{
-"t": "The Priority Group, an action verb in the present, and the details",
-"ok": true
-},
-{
-"t": "The problem, its cause, and the solution that is proposed",
-"ok": false
-},
-{
-"t": "The goal of the project, its budget, and the date",
-"ok": false
-},
-{
-"t": "The Doers, the Non-Doers, and the interviewers",
-"ok": false
-}
+"q": "Match each part of a behavior statement to its example.",
+"why": "Read together, the three parts make the statement: mothers of children under two wash their hands with soap before preparing food.",
+"pairs": [
+[
+"The Priority Group",
+"Mothers of children under two"
+],
+[
+"An action verb, in the present",
+"wash their hands"
+],
+[
+"The details: how, when, where, how often",
+"with soap, before preparing food"
+]
 ]
 },
 {
@@ -645,28 +641,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.3"
 ],
 "q": "Which determinant asks \"Who approves, and who disapproves?\"",
 "why": "Social norms are about the people who matter to the person.",
-"opts": [
+"fields": [
 {
-"t": "Social norms",
-"ok": true
-},
-{
-"t": "Self-efficacy",
-"ok": false
-},
-{
-"t": "Access",
-"ok": false
-},
-{
-"t": "Severity",
-"ok": false
+"pre": "Social",
+"post": ".",
+"ans": [
+"norms",
+"norm"
+],
+"why": ""
 }
 ]
 },
@@ -749,28 +738,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.3"
 ],
 "q": "What is a cue for action?",
 "why": "The question asks how difficult it is to remember.",
-"opts": [
+"fields": [
 {
-"t": "A reminder to do the behavior",
-"ok": true
-},
-{
-"t": "A law about the behavior",
-"ok": false
-},
-{
-"t": "A reward for the behavior",
-"ok": false
-},
-{
-"t": "A person who disapproves",
-"ok": false
+"pre": "A",
+"post": "to do the behavior.",
+"ans": [
+"reminder"
+],
+"why": ""
 }
 ]
 },

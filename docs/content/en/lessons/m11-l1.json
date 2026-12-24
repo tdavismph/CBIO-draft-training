@@ -406,28 +406,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.1"
 ],
-"q": "Who are the Doers?",
+"q": "In Barrier Analysis, what name is given to the people in the group who already practise the behavior?",
 "why": "Non-Doers are people in the same group who do not do it.",
-"opts": [
+"fields": [
 {
-"t": "People in the group who already do the behavior",
-"ok": true
-},
-{
-"t": "The people who carry out the interviews",
-"ok": false
-},
-{
-"t": "The staff who promote the behavior",
-"ok": false
-},
-{
-"t": "People who promise to do the behavior",
-"ok": false
+"pre": "The",
+"post": ".",
+"ans": [
+"Doers",
+"Doer"
+],
+"why": ""
 }
 ]
 },
@@ -458,55 +451,47 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "11.1"
 ],
 "q": "About how many people does the guide recommend interviewing?",
 "why": "About 90 interviews in all.",
-"opts": [
+"fields": [
 {
-"t": "About 45 Doers and 45 Non-Doers",
-"ok": true
-},
-{
-"t": "10 of each",
-"ok": false
-},
-{
-"t": "300 mothers chosen at random",
-"ok": false
-},
-{
-"t": "Every household",
-"ok": false
+"pre": "About",
+"post": "of them, and the same number of the other group.",
+"ans": [
+"45"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "11.1"
 ],
-"q": "Which four determinants are studied every time?",
-"why": "The other eight are added as they fit the behavior.",
-"opts": [
-{
-"t": "Self-efficacy, social norms, positive consequences and negative consequences",
-"ok": true
-},
-{
-"t": "The person's age, sex, income and years of schooling",
-"ok": false
-},
-{
-"t": "Access, policy, culture, and the belief in divine will",
-"ok": false
-},
-{
-"t": "Knowledge, attitudes, practices, and the level of coverage",
-"ok": false
-}
+"q": "Match each determinant to the question behind it.",
+"why": "These four determinants are studied every time. The other eight are added where they fit the behavior.",
+"pairs": [
+[
+"Self-efficacy",
+"Can I do this, with what I know and have?"
+],
+[
+"Social norms",
+"Do the people who matter to me approve?"
+],
+[
+"Positive consequences",
+"What good things happen if I do it?"
+],
+[
+"Negative consequences",
+"What bad things happen if I do it?"
+]
 ]
 },
 {

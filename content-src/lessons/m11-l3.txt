@@ -120,6 +120,11 @@ MCQ[11.4]: One mother says, "My husband complains that I use too much soap, and 
 - Not at all
 - Once for each word
 ! A person counts once for a code, however many ways she says it.
+MATCH[11.4]: Match each rule for the interviewer to the error it replaces.
+Interview one person, alone if possible => Interviewing a group together
+Read each question as written => Explaining or rewording the question
+Wait, then ask "What else?" => Suggesting answers or giving examples
+Write what she says, in her words => Reacting to answers, or giving advice
 
 == practice | Practice: a day of interviews
 V: scene | census
@@ -145,11 +150,8 @@ W: What if two coders disagree about whether two answers mean the same? || Keep 
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[11.4]: What is a code?
-+ A short label for answers that have the same meaning
-- A secret number given to each mother
-- The number of the household visited
-- A mark given to each interviewer
+BLANK[11.4]: What is a code?
+? A short ___ for answers that have the same meaning. = label / name / tag
 ! Coding turns many answers in different words into a short list that can be counted.
 MCQ[11.4]: Two answers: "My mother-in-law says it wastes soap" and "My husband's mother does not like it." How should they be coded?
 + Together, as "mother-in-law disapproves"
@@ -181,11 +183,8 @@ MCQ[11.4]: Why should each interviewer talk with both Doers and Non-Doers?
 - So that the forms are easier to sort into two piles when the team sits down to code
 - Because Doers are shy with strangers, and speak more freely to someone who has met them
 ! Mix the groups among the interviewers.
-MCQ[11.4]: What is probing?
-+ Asking "What else?" until the person has nothing to add
-- Suggesting some answers that the person may agree with
-- Asking the same question of a neighbor, as a check
-- Looking for soap, to check what the person has said
+BLANK[11.4]: An interviewer asks "What else?" until the person has nothing to add. What is this called?
+? ___. = probing / probe
 ! Most of what the study learns comes from the second and third answers.
 MCQ[11.4]: Which of these is an interviewer's error?
 + Giving an example of an answer

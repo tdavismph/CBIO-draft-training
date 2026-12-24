@@ -162,18 +162,14 @@ W: What if a woman who is not on the register dies in childbirth? || Register th
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[13.1]: Which events are called vital events?
-+ Births, deaths, and people moving in or out
-- Home visits, group meetings and referrals
-- Immunizations and doses of vitamin A
-- Attendances at the clinic and births there
+BLANK[13.1]: Which events are called vital events?
+? Births, ___, and people moving in or out. = deaths / death
 ! Dr. Perry gives this as the formal definition. Pregnancies are registered as well, for the program's own purposes.
-MCQ[13.1]: Why are pregnancies registered, though they are not formally vital events?
-+ So that each one can be followed to its outcome
-- To count the women
-- Because the law requires it everywhere
-- To plan the census
-! A known pregnancy gives a reason to return and ask what happened. Deaths in the first hours are then less likely to be missed.
+MATCH[13.1]: Match each register to what it is used for.
+Pregnancy register => Following each pregnancy to its outcome
+Birth register => Starting the child's schedule of visits, beginning with the newborn visits
+Death register => Showing whether a verbal autopsy is due, and when it was done
+! Pregnancies are not formally vital events. They are registered so that no pregnancy is lost from view before its outcome is known.
 MCQ[13.1]: What makes a birth a live birth?
 + The baby breathed, moved or cried, even briefly
 - The baby lived for at least one day
@@ -186,18 +182,6 @@ MCQ[13.1]: Why must a baby who lived for a few minutes not be recorded as a stil
 - The family would be upset to see the word, and might refuse later visits by the CHW
 - A stillbirth adds to the count of live births, so the birth rate would look too high
 ! Rates use live births. Recording such babies correctly keeps the rates true.
-MCQ[13.1]: What does the birth register start, besides the count of births?
-+ The child's schedule of visits, beginning with the newborn visits
-- The census record for the household
-- The task budget for newborn care
-- The verbal autopsy form for the child
-! In the Register, recording a birth puts the newborn visits on the CHW's list at once.
-MCQ[13.1]: Which item is on the death register?
-+ Whether a verbal autopsy is due, and when it was done
-- The date on which the delivery was expected
-- The weight of the child at the time of birth
-- The number of the mother's antenatal contacts
-! This item makes sure that no death in the chosen groups goes without its interview.
 MCQ[13.1]: When registering the death of a child under one year, what else should be checked?
 + That the child's birth was registered
 - That the family has been told
@@ -210,11 +194,8 @@ MCQ[13.1]: A death is discovered two months after it happened. What does the man
 - Register it only if the family asks
 - Wait for the next census
 ! Events found late are still entered, as close to the facts as can be learned.
-MCQ[13.1]: Who keeps the local record of vital events for an area, according to the manual?
-+ One person, usually the CHW
-- Every family, for itself
-- The district health office
-- Whoever hears of the event
+BLANK[13.1]: Who keeps the local record of vital events for an area, according to the manual?
+? One person, usually the ___. = CHW / community health worker / health worker
 ! One named person keeps each area's record. A supervisor compiles all areas each month.
 MCQ[13.1]: What does the supervisor check every three months?
 + That each area's record is complete, readable and free of duplicates
