@@ -1,0 +1,233 @@
+comps: 15.1, 15.2, 15.3
+source: Food Security and Nutrition Network Social and Behavioral Change Task Force. Care Groups: A Training Manual for Program Design and Implementation. Washington, DC: Technical and Operational Performance Support Program, 2014. Lesson 2 (definition, the cascade, history, evidence, advantages) and Lesson 3 with Handouts 2 and 3 (the criteria and the reason for each).
+source: CBIO Lecture Transcripts, Lecture 10 (Henry Perry, Tom Davis, Alma Dominguez, Ann Carubo, Barbara Muffoletto): Care Groups as part of CBIO+; what Care Groups share with CBIO; experience in Guatemala and Kenya. Lecture 04, 23:45: volunteers work three to four hours a week.
+source: Lessons m01-l3 and m04-l1 of this course (the Ghana cardiometabolic project's names for the same roles).
+unverified: The Care Groups manual was read through a reading tool, in parts and in paraphrase. Figures to check against the manual: 10 to 15 volunteers in a group in its definition and 6 to 16 in its criteria; no more than 15 households for a volunteer; no more than nine groups for a promoter; at least 24 organizations in 21 countries; nine Care Group projects compared with 58 others; an average estimated fall of 30 percent in deaths of children under five in 13 projects; volunteers chosen by mothers 2.7 times more likely to stay.
+unverified: The course says "about 8 to 15 households, with 15 the ceiling" for each volunteer, as decided for this course. The manual's own range for a neighbor group is 10 to 15 women.
+unverified: The manual lists required and suggested criteria. This lesson groups them under five headings for teaching. The grouping was made for this lesson.
+unverified: The three programs in the practice and the cases in the knowledge check are invented.
+
+== intro | Welcome
+V: icon | guide
+* An optional module, in eight lessons
+* How one lesson reaches every household
+* The criteria that make a Care Group
+* Is this program a Care Group program?
+N: Welcome to Module 15. This is an optional module on Care Groups, for managers, nurses and supervisors. CHWs have three lessons of their own.
+You met Care Groups in Level 1. They are the first "plus" in CBIO plus. Dr. Perry calls them CBIO Lite, because they bring regular contact with every household at little cost.
+This module follows the Care Groups training manual of 2014, in eight lessons. This first lesson covers what a Care Group is, how one lesson reaches every household, and the criteria that a program must meet to be called a Care Group program.
+A note on names. This course says CHW for the paid worker who leads a Care Group. The manual calls that worker a promoter. In the Ghana cardiometabolic project the same worker is called a Leader Neighbor Trainer, and the Care Group Volunteer is called a Leader Neighbor.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project trains one volunteer in each village. Each volunteer gives a health talk to the whole village once a month. Is this a Care Group program?
+MCQ[15.3]: One volunteer in each village gives a monthly health talk to everyone. Is this a Care Group program?
++ No. There is no group of volunteers meeting to learn together, and no volunteer has her own small set of households
+- Yes. It uses volunteers
+- Yes. The talks are monthly
+- Yes, if the talks use pictures
+! A Care Group is a group of volunteers who meet regularly, each responsible for a small number of nearby households.
+
+== teach | What a Care Group is
+V: cascade | Program staff write the lesson ; Supervisors teach CHWs ; Each CHW teaches her Care Groups ; Each volunteer teaches her 8 to 15 households ; Every household
+* A group of about 10 to 15 volunteers
+* They meet every two weeks with a CHW
+* Each volunteer then teaches her own neighbors
+N: A Care Group is a group of about ten to fifteen volunteers from the community, who meet regularly with a paid worker to learn and to be supported.
+Each volunteer is responsible for a small number of households close to her own: about eight to fifteen, and never more than fifteen. The women of those households are sometimes called her neighbor group.
+The work moves in a cascade. Program staff prepare a lesson. Supervisors teach it to the CHWs. Every two weeks, each CHW teaches it to her Care Groups. In the following days each volunteer passes it to her households, by a small group meeting, by home visits, or both.
+So one lesson reaches every household within about two weeks.
+The numbers multiply quickly. The manual gives an example. Thirty paid workers, each with six Care Groups of ten volunteers, each volunteer with twelve neighbors. That is one thousand eight hundred volunteers and more than twenty-one thousand households, reached by thirty paid staff.
+The approach was developed in Mozambique in 1995 by Dr. Pieter Ernst and World Relief. The manual reports that at least twenty-four organizations in twenty-one countries have used it.
+
+== teach | What Care Groups share with CBIO
+V: compare | CBIO: Every household is listed, Every household is visited, Births and deaths are registered, Data guide the work || Care Groups: Every household belongs to a volunteer, Every household is reached each month, Volunteers report births and deaths, Reports show who is missed
+* The aim is every household, not the easiest ones
+* Volunteers report pregnancies, births and deaths
+* The census tells you which households to assign
+N: Care Groups and CBIO fit together, and that is no accident. Tom Davis learned CBIO in Bolivia before he worked with Care Groups in Mozambique, and built several of its features into them.
+Both aim at every household. The manual says to aim for all the households in the target group, and not to settle for the eighty in a hundred who are easiest to reach.
+Both register vital events. Volunteers report pregnancies, births and deaths at each meeting, and the CHW records them.
+Both use what they learn. In Mozambique, deaths reported by volunteers were followed by verbal autopsies, which showed that caregivers did not know the danger signs. The lessons were changed.
+In a CBIO plus program, the census does part of the Care Group's work for it. You already have the list of households, the map, and the numbers on the doors. Assigning households to volunteers becomes simple.
+The manual also reports evidence. Nine Care Group projects were compared with fifty-eight other child survival projects, and did better on nearly every measure of behavior. Across thirteen Care Group projects in eight countries, the estimated fall in deaths of children under five averaged thirty percent.
+
+== teach | The criteria: people and size
+V: steps | Volunteers teach their peers: women like themselves ; Chosen by the women they serve, or by local leaders ; No more than 15 households each ; Households within about 45 minutes' walk ; 6 to 16 volunteers in a group ; No more than 9 groups for one CHW
+| Criterion | Why |
+| Chosen by their neighbors | In Mozambique, volunteers chosen by mothers were far more likely to stay |
+| No more than 15 households | A person can keep close ties with about 10 to 15 others. Above 15, quality falls and volunteers ask for pay |
+| 6 to 16 in a group | Fewer than 6 gives thin discussion. More than 16 leaves too little time for each |
+| No more than 9 groups for a CHW | She can know and be trusted by about 150 people |
+N: Not every program with volunteers is a Care Group program. The manual sets criteria, agreed by the organizations that use the approach. Take them in two parts. First, people and size.
+Volunteers teach their peers. A mother teaches mothers like herself.
+Volunteers are chosen by the women they will serve, or by local leaders. In a study in Mozambique, volunteers chosen by the mothers were nearly three times as likely to serve for the whole project.
+Each volunteer has no more than fifteen households. The manual gives two reasons. A person can keep close ties with about ten to fifteen others. And a worker with thirty households or more is doing a job, and will rightly want to be paid. Many programs find that ten to twelve works best.
+The households are close by. The volunteer should not walk more than about forty-five minutes to the furthest.
+A Care Group has six to sixteen volunteers. With fewer than six, discussion is thin. With more than sixteen, there is no time for each to speak and to practise.
+One CHW leads no more than nine groups. That is about a hundred and fifty volunteers, as many as she can know by name and be trusted by.
+
+== teach | The criteria: contact and content
+V: steps | Every household contacted at least monthly, better twice ; Aim for all households. At least 80 of 100 each month ; Attendance is recorded ; Volunteers report pregnancies, births and deaths ; Lessons use pictures and participation ; Meetings last no more than two hours ; CHWs and volunteers are supervised at least monthly ; Women and volunteers are treated with respect
+* Most behaviors promoted aim to reduce deaths and malnutrition
+* Short meetings respect a volunteer's time
+* What is not counted cannot be kept up
+N: The second part is contact and content.
+Each volunteer contacts each of her households at least once a month, and better twice.
+The program aims to reach every household in the target group, and it measures this. At least eighty of every hundred should be reached each month.
+Attendance at Care Group meetings is recorded. Attendance below seventy in a hundred is a sign that something is wrong.
+Volunteers report pregnancies, births and deaths.
+Most of the behaviors promoted are those that reduce deaths and malnutrition.
+Lessons use pictures, usually a flip chart, and methods in which the women take part: stories, practice, discussion. A talk is not enough.
+Meetings last no more than two hours. The manual explains that short meetings respect a volunteer's time, bring better attendance, and bring fewer requests for pay. In this course, the whole of a volunteer's work comes to about three to four hours a week.
+CHWs and volunteers are supervised at least once a month.
+And the organization fosters respect for women and for volunteers. In one study, every volunteer asked said that she had gained the respect of other women.
+The manual adds some suggestions: study the barriers to key behaviors, as in Module 11; measure results each year; and avoid a wide gap in schooling between CHWs and volunteers.
+
+== teach | Why the criteria matter
+V: icon | warning
+| When a program | What tends to happen |
+| Gives a volunteer 30 households | Visits become rare and hurried. She asks for pay, or leaves |
+| Lets groups grow to 25 | A few speak. No one practises |
+| Appoints volunteers from the office | Neighbors do not accept them, and they drop out |
+| Skips the registers | No one knows which households are missed |
+| Gives talks without practice | Women know more and do the same as before |
+N: Why insist on the criteria? Because the results reported for Care Groups came from programs that met them.
+When a program keeps the name and drops the criteria, the results go too.
+Give a volunteer thirty households, and visits become rare and hurried. She is now doing a job, and she will ask to be paid for it, or leave.
+Let a group grow to twenty-five, and a few women do all the talking. No one practises teaching the lesson.
+Appoint volunteers from the office, and their neighbors may not accept them.
+Skip the registers, and no one knows which households were missed.
+Replace practice with a talk, and women will know more and do the same as before.
+So before you call your program a Care Group program, check it against the list. And when a visitor tells you that Care Groups did not work somewhere, ask what was actually done there.
+The criteria leave much room to adapt. The content of the lessons, the name of each role, who the volunteers are, and whether they meet their neighbors in groups or at home are all for the program to decide. In Ghana, the same structure serves adults with high blood pressure and diabetes.
+
+== practice | Practice: the criteria
+V: icon | question
+N: Sort each feature. Does it meet the criteria, or break them?
+SORT[15.2]: Meets the Care Group criteria, or breaks them?
+@ Meets the criteria | Breaks the criteria
+A: Each volunteer has 12 households near her home
+A: Groups of 11 volunteers meet every two weeks for 90 minutes
+A: Volunteers report births and deaths at each meeting
+A: Volunteers were chosen by the mothers they serve
+B: Each volunteer has 40 households across three villages
+B: A CHW leads 14 groups
+B: Meetings last four hours, with a lecture
+B: No record is kept of who attended
+! No more than 15 nearby households, 6 to 16 volunteers in a group, no more than 9 groups for a CHW, meetings of two hours or less, attendance and vital events recorded.
+MCQ[15.1]: How does one lesson reach every household?
++ Staff teach CHWs, each CHW teaches her Care Groups, and each volunteer teaches her own households within about two weeks
+- Each household comes to the health center
+- A radio program repeats it
+- The CHW visits every household herself
+! This is the cascade. The CHW could never reach every household twice a month herself.
+
+== practice | Practice: is it a Care Group program?
+V: scene | meeting
+N: A partner organization asks you to review its plan. It calls the plan a Care Group program. Choose what you say.
+SCEN[15.3]: A partner's plan
+# start: The plan: 20 paid promoters, each with 12 groups of 20 volunteers. Each volunteer covers 25 households. Groups meet monthly for half a day. Volunteers are named by the project's field officers. :: The partner's manager :: "It is the Care Group model, made more efficient. We reach more households with fewer staff."
+> "It keeps the name, and four of the criteria are broken: households for each volunteer, group size, groups for each promoter, and who chooses the volunteers. Let us go through what each one protects." -> explain
+> "It looks efficient. Go ahead." -> ahead
+# ahead (bad): The name without the results :: Within a year, half the volunteers have left, and those who stay ask for pay. Meetings are lectures to twenty tired women. Coverage is not known, since no one could keep the registers. The partner reports that Care Groups do not work.
+# explain: You explain that with 25 households a volunteer has a job, that in a group of 20 no one practises, and that a promoter cannot know 240 volunteers. :: The partner's manager :: "If we halve the households for each volunteer, we need twice the volunteers. Where would they come from?"
+> "From the same neighbors. Ask each cluster of about a dozen households to choose one of its own women. Then form groups of about twelve volunteers, and give each promoter no more than nine groups. You will need more promoters, or a smaller area to begin." -> good
+> "Then keep 25 households, and pay each volunteer a little." -> pay
+# pay (bad): A second paid workforce :: The payments cannot be kept up after the grant. Unpaid neighbors resent the paid volunteers. When the money stops, so do the visits.
+# good (good): A plan that meets the criteria :: The partner redraws the plan: volunteers chosen by their neighbors, 12 households each, groups of 12, eight groups for each promoter, meetings of two hours every two weeks. It begins in half the area and plans to extend when the first groups are working.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if households are far apart, and a volunteer can reach only six? || Then she has six. Fifteen is a ceiling, not a target. Smaller sets mean more volunteers and smaller groups, which is allowed down to six volunteers in a group.
+W: What if our Ministry of Health already has community health workers with 100 households each? || They can take the CHW's role and lead Care Groups, if their other duties allow. The volunteers beneath them make it possible to reach every household. Module 19 discussed how this has worked.
+W: What if a group has 18 volunteers and does not want to divide? || Explain why size matters: each woman needs time to practise. Offer to let friends stay together in the two new groups, and let the group decide how to divide.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[15.1]: What is a Care Group?
++ A group of about 10 to 15 volunteers who meet regularly with a paid worker, each responsible for a small number of nearby households
+- A group of mothers who receive food
+- A committee that manages the health center
+- All the households of a village
+! The volunteers are the Care Group. Their neighbors are the households they serve.
+MCQ[15.1]: In the cascade, who teaches the households?
++ The Care Group Volunteer, each to her own neighbors
+- The supervisor
+- The manager
+- The health center nurse
+! The CHW teaches the volunteers. The volunteers teach their neighbors.
+MCQ[15.1]: What do Care Groups share with CBIO?
++ The aim of reaching every household, and the reporting of births and deaths
+- A hospital
+- Payment of volunteers
+- Nothing
+! Several features of CBIO were built into Care Groups.
+MCQ[15.2]: What is the largest number of households for one volunteer?
++ 15
+- 30
+- 50
+- 100
+! Many programs find that 10 to 12 works best. This course plans for about 8 to 15.
+MCQ[15.2]: How many volunteers should a Care Group have?
++ 6 to 16
+- 2 to 4
+- 20 to 30
+- Any number
+! Enough for discussion, and few enough for each to practise.
+MCQ[15.2]: What is the largest number of Care Groups for one CHW?
++ 9
+- 3
+- 15
+- 25
+! About 150 volunteers is as many as she can know and be trusted by.
+MCQ[15.2]: How long may a Care Group meeting last?
++ No more than two hours
+- Half a day
+- A full day
+- There is no limit
+! Short meetings respect the volunteer's time and keep attendance up.
+MCQ[15.2]: How often should each household be contacted?
++ At least once a month, and better twice
+- Once a year
+- Once a quarter
+- Only when a child is ill
+! The program aims at every household and measures that at least 80 of 100 are reached each month.
+MCQ[15.2]: Who should choose the volunteers?
++ The women they will serve, or local leaders
+- The project's office
+- The funder
+- The CHW alone
+! Volunteers chosen by their neighbors are accepted, and stay.
+MCQ[15.2]: Why is the number of households for each volunteer limited?
++ A person can keep close ties with about 10 to 15 others, and beyond that the work becomes a job
+- To save paper
+- Because registers have 15 lines
+- To keep volunteers from meeting
+! Above 15, quality falls and volunteers reasonably ask for pay.
+MCQ[15.3]: A program has groups of 12 volunteers with 10 households each, meeting every two weeks for two hours. It keeps no register of attendance or of births and deaths. Does it meet the criteria?
++ Not yet. Attendance and vital events must be recorded
+- Yes, fully
+- No, the groups are too large
+- No, the meetings are too frequent
+! Without registers no one knows who is missed.
+MCQ[15.3]: A program has groups of 10 volunteers, each with 14 households within a short walk, chosen by their neighbors, meeting twice a month for 90 minutes with a flip chart and practice, with registers kept. Is it a Care Group program?
++ Yes. It meets the main criteria
+- No, 14 households is too many
+- No, 90 minutes is too short
+- No, volunteers must be chosen by staff
+! Size, closeness, choice by neighbors, regular short meetings, participation and records are all in place.
+MCQ[15.3]: A visitor says, "Care Groups failed in my district." What should you ask first?
++ What was actually done: how many households for each volunteer, how large the groups were, and how often they met
+- Who the funder was
+- Whether the volunteers were paid enough
+- Nothing. The approach failed
+! Programs that keep the name and drop the criteria do not get the results.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has the criteria on one page, with the reason for each.
+In the next lesson you will work out how many volunteers, groups and CHWs an area needs, and you will number them.

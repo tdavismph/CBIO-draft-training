@@ -1,0 +1,233 @@
+comps: 15.4, 15.5
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 2 (the cascade and its ratios), Lesson 5 with Handouts 1 and 5 and Flip chart 1 (organizing communities into groups; walking distances; the numbering system) and Lesson 17 (planning).
+source: CBIO+ Budget Calculator (repository tdavismph/cbiotools), MCH side: enrolled women for each Care Group Volunteer, volunteers for each group, groups for each promoter, each rounded up; its note that staff who lead Care Groups beside other work should have no more than two groups. Lessons m05-l1 and m05-l2 of this course.
+source: CBIO-MCH-Register example work plan: 2,400 households, eight CHWs each leading one Care Group of twelve volunteers.
+unverified: The manual was read through a reading tool, in parts and in paraphrase. To check: a neighbor group of 10 formed by gathering 11 women who elect one; a volunteer's walk of no more than 45 minutes and a woman's walk to a meeting of no more than an hour; five to nine groups for a full-time promoter; four to six promoters for a supervisor; the form of the number (promoter, group, volunteer letter, neighbor number).
+unverified: The six steps for forming groups from a census list were written for this lesson from the manual's Lesson 5 and from Module 7 of this course. The manual does not assume a census.
+unverified: The advice to write a household's census number beside its Care Group number is a suggestion of this lesson. Neither the manual nor the Register manual says how the two numbers should be linked.
+unverified: Who is counted (pregnant women and mothers of children under two, or every household) is a choice for each program. This lesson says so and does not prescribe one.
+unverified: All figures in the practice and the knowledge check are invented.
+
+== intro | Welcome back
+V: icon | guide
+* How many volunteers, groups and CHWs?
+* Forming neighbor groups from the census list
+* A number for every volunteer and household
+N: Welcome back. In the last lesson you learned the criteria for a Care Group program. In this lesson you turn them into numbers and names on a list.
+You will work out how many volunteers, Care Groups, CHWs and supervisors an area needs. You will see how to form neighbor groups from your census list and map. And you will learn the numbering system that lets a report from any volunteer be traced to her group and to her households.
+Keep paper and a pencil beside you.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project area has 600 women who are pregnant or have a child under two. Each volunteer will serve 12 of them. How many volunteers are needed?
+CALC[15.4]: 600 women to be served. Each volunteer serves 12. How many volunteers?
+? Volunteers = 50 ~ 0 | volunteers
+! 600 divided by 12 is 50.
+
+== teach | Whom the volunteers serve
+V: compare | Mothers of young children: Pregnant women and mothers of children under two, Fewer volunteers needed, Fits the first 1,000 days || Every household: All households in the area, More volunteers needed, Fits a program for all ages
+* Decide first who is to be reached
+* The census gives the count
+* Count again each year, as women enter and leave
+N: Before any arithmetic, decide whom the volunteers are to serve.
+Many Care Group programs serve pregnant women and mothers of children under two. That is the period from conception to the second birthday, about a thousand days, when good practices matter most. The manual's lessons are written for this group.
+Other programs serve every household. A program for adults with high blood pressure, like the one in Ghana, has to.
+The choice changes the numbers. In an area of two thousand households, perhaps five hundred have a pregnant woman or a child under two.
+Whichever you choose, your census gives the count. This is one more use of the list you made in Module 7.
+The group is not fixed. Women enter when they become pregnant, and leave when the child turns two. So the lists are brought up to date through the year, from the volunteers' reports and the registers.
+The Budget Calculator of Module 5 calls the women served "enrolled women", and asks how many each volunteer will have.
+
+== teach | The calculation
+V: formula | Women served, divided by women for each volunteer, gives volunteers. Volunteers, divided by volunteers in a group, gives groups. Groups, divided by groups for each CHW, gives CHWs. Always round up
+| Step | Example |
+| Women to be served | 1,150 |
+| Divided by 10 for each volunteer | 115 volunteers |
+| Divided by 12 volunteers in a group | 9.6, so 10 groups |
+| Divided by 2 groups for each CHW | 5 CHWs |
+| Divided by 5 CHWs for each supervisor | 1 supervisor |
+* Round up at each step
+* Then check each figure against the criteria
+N: The calculation has four divisions. After each one, round up, because part of a volunteer or part of a group does not exist.
+Take an example. The census finds one thousand one hundred and fifty women to be served.
+One. Divide by the number each volunteer will serve. With ten each, that is one hundred and fifteen volunteers.
+Two. Divide by the number of volunteers in a group. With twelve, one hundred and fifteen divided by twelve is nine point six. Round up to ten groups.
+Three. Divide by the number of groups each CHW will lead. This depends on her other work. The manual allows a full-time promoter who does nothing else five to nine groups. A CHW in a CBIO plus program also makes home visits and keeps registers. For her, the Budget Calculator advises no more than two groups. With two each, ten groups need five CHWs.
+Four. Divide by the number of CHWs for each supervisor. The manual suggests four to six. Five CHWs need one supervisor.
+Then check the result against the criteria. Are there six to sixteen volunteers in every group? No more than fifteen households for any volunteer?
+One caution. These are averages. The real groups are formed on the map, where one hamlet has seven households and the next has nineteen.
+
+== teach | Forming the groups
+V: steps | 1. List the women to be served, by village, from the census ; 2. On the map, mark clusters of about 9 to 13 neighbors ; 3. Call each cluster together and explain the work ; 4. Each cluster chooses one of its own as volunteer ; 5. Join 6 to 16 volunteers who live near each other into a Care Group ; 6. Agree the place and day of meetings
+* Neighbors, not friends from across the village
+* A volunteer's furthest house: about 45 minutes' walk
+* No woman walks more than about an hour to a meeting
+N: Now form the groups. With a census and a map, this takes six steps.
+One. From the census, list the women to be served, village by village.
+Two. On the map, mark clusters of neighbors. The manual forms a neighbor group of ten by gathering eleven women who live close together: ten neighbors, and the one they will choose. Clusters will not all be equal. Nine in one and thirteen in another is fine. Sixteen is too many: make two.
+Three. Call each cluster together. Explain what a volunteer does, how much time it takes, and that it is unpaid.
+Four. Each cluster chooses one of its own women as its volunteer. The program does not choose for them. It may suggest what to look for: a woman who is respected, willing, and has the time.
+Five. Join volunteers who live near one another into Care Groups of six to sixteen.
+Six. With each group, agree where and when it will meet.
+Distance decides much of this. A volunteer should be able to walk to her furthest household in about forty-five minutes at most. No woman should walk more than about an hour to a meeting. Where homes are scattered, make the clusters and the groups smaller.
+
+== teach | The numbering system
+V: formula | CHW number . Care Group number . volunteer letter . neighbor number
+| Number | Who |
+| 3 | CHW number 3 |
+| 3.2 | Her second Care Group |
+| 3.2.D | Volunteer D in that group |
+| 3.2.D.7 | The seventh neighbor of volunteer D |
+* Groups are numbered 1 to 9 for each CHW
+* Volunteers take letters, neighbors take numbers
+* Any report can be traced to a person
+N: A program of this kind soon has hundreds of volunteers and thousands of households. The manual gives each a number that shows where she belongs.
+The number has four parts, separated by points.
+The first part is the number of the CHW, or promoter.
+The second is the number of the Care Group among that CHW's groups, from one to nine.
+The third is a letter for the volunteer within her group: A, B, C and so on.
+The fourth is the number of the neighbor woman within that volunteer's group, from one to fifteen.
+So three, point two, point D, point seven is the seventh neighbor of volunteer D, in the second Care Group of CHW number three.
+Volunteer D herself is three, point two, point D. Her group is three, point two.
+Some programs add a letter in front for the district.
+What is the use of this? Registers and reports carry these numbers. When a report shows that volunteer three, two, D reached only half of her neighbors, the supervisor knows at once which CHW to ask and which homes to visit.
+In a CBIO plus program each household already has a number on its door, from the census. This course suggests writing that number beside the neighbor's Care Group number in the volunteer's register, so that the two systems can be matched.
+
+== teach | Keeping the structure up to date
+V: steps | A new pregnancy: the woman joins her nearest volunteer ; A child turns two: the mother leaves, or stays as the program decides ; A volunteer has more than 15: divide her group ; A volunteer leaves: her neighbors choose another ; Each year: recount, and redraw where needed
+* Numbers are not reused within a year
+* A group that shrinks below 6 volunteers is joined to another
+N: The structure will not stay as you drew it.
+A woman becomes pregnant. She joins the volunteer nearest to her, and takes the next number.
+A child turns two. The mother leaves the group, or stays on, as the program has decided.
+A volunteer's set grows beyond fifteen. Divide it. Her neighbors on one side choose a new volunteer, who joins the Care Group and takes the next letter.
+A volunteer moves away or stops. Her neighbors choose another, who takes over her letter and her register.
+A Care Group shrinks below six. Join it to a neighboring group, or bring in volunteers from new clusters.
+Once a year, with the census update, look at the whole picture. Which volunteers have too many, or too few? Which hamlets have no volunteer at all?
+One rule saves confusion. Do not give a number that has left to someone else in the same year. Old reports would then point to the wrong person.
+
+== practice | Practice: the calculation
+V: icon | chart
+N: Your census finds 2,160 women to be served. You plan 12 for each volunteer, 12 volunteers in a group, 2 groups for each CHW, and 5 CHWs for each supervisor.
+CALC[15.4]: 2,160 women. 12 for each volunteer. 12 volunteers in a group. 2 groups for each CHW. 5 CHWs for each supervisor.
+? Volunteers = 180 ~ 0 | volunteers
+? Care Groups = 15 ~ 0 | groups
+? CHWs = 8 ~ 0 | CHWs
+? Supervisors = 2 ~ 0 | supervisors
+! 2,160 / 12 = 180 volunteers. 180 / 12 = 15 groups. 15 / 2 = 7.5, so 8 CHWs. 8 / 5 = 1.6, so 2 supervisors. Round up each time.
+MCQ[15.4]: A plan gives 90 volunteers and 5 Care Groups. What is wrong?
++ 90 divided by 5 is 18 volunteers in a group, which is above 16. At least 6 groups are needed
+- Nothing
+- There are too many groups
+- Volunteers should be divided by households
+! Check every result against the criteria: 6 to 16 volunteers in a group.
+MCQ[15.4]: A full-time promoter does nothing but lead Care Groups. A CHW also makes home visits and keeps registers. How many groups should each lead?
++ The promoter five to nine. The CHW no more than about two
+- Both nine
+- Both one
+- The CHW more than the promoter
+! Each group meets every two weeks, and a volunteer from each should be observed. That takes time the CHW also needs for her visits.
+
+== practice | Practice: the numbers
+V: icon | clipboard
+N: Use the numbering system.
+MCQ[15.5]: What does the number 5.3.B.9 mean?
++ The ninth neighbor of volunteer B, in the third Care Group of CHW number 5
+- The fifth neighbor of the third volunteer
+- Household 9 in village 5
+- CHW B's ninth group
+! CHW, group, volunteer letter, neighbor number.
+MCQ[15.5]: CHW number 2 forms her fourth Care Group. Its sixth volunteer has eight neighbors. What are their numbers?
++ 2.4.F.1 to 2.4.F.8
+- 2.4.6.1 to 2.4.6.8
+- 4.2.F.1 to 4.2.F.8
+- F.2.4.1 to F.2.4.8
+! The sixth letter is F. Volunteers take letters and neighbors take numbers.
+MCQ[15.5]: A report shows low coverage for 7.1.C. Whom does the supervisor ask first?
++ CHW number 7, about volunteer C in her first group
+- CHW number 1
+- Volunteer 7
+- The third supervisor
+! The number leads straight to the CHW, the group and the volunteer.
+MCQ[15.5]: Volunteer 4.2.A now has 19 neighbors. What should happen?
++ Her set is divided, and the neighbors on one side choose a new volunteer, who takes the next free letter in group 4.2
+- She is paid for the extra work
+- Four neighbors are dropped
+- Nothing, until next year
+! Fifteen is the ceiling. The new volunteer joins the same Care Group if it has room.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a cluster cannot agree on a volunteer? || Give it time, and do not choose for it. Ask what the women want in a volunteer. Two candidates can share the work for a trial month, after which the cluster decides.
+W: What if the chosen volunteer cannot read? || She can serve. Lessons use pictures. She can report births, deaths and attendance by word of mouth at the meeting, and the CHW records them. Lesson 7 of this module returns to this.
+W: What if the calculation gives more volunteers than the area can find? || Begin in part of the area and extend later, as Module 3 advised. Do not raise the households for each volunteer above the ceiling to make the numbers fit.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+CALC[15.4]: 840 women to be served, 12 for each volunteer. How many volunteers?
+? Volunteers = 70 ~ 0 | volunteers
+! 840 / 12 = 70.
+CALC[15.4]: 70 volunteers, 12 in a group. How many Care Groups, rounded up?
+? Care Groups = 6 ~ 0 | groups
+! 70 / 12 = 5.8, so 6 groups.
+CALC[15.4]: 1,000 women to be served, 9 for each volunteer. How many volunteers, rounded up?
+? Volunteers = 112 ~ 0 | volunteers
+! 1,000 / 9 = 111.1, so 112. Always round up.
+CALC[15.4]: 26 Care Groups, with full-time promoters who each lead 8. How many promoters, rounded up?
+? Promoters = 4 ~ 0 | promoters
+! 26 / 8 = 3.25, so 4.
+MCQ[15.4]: Why is each result rounded up?
++ Part of a volunteer or part of a group does not exist, and rounding down would leave women without one
+- To make the budget larger
+- Because the manual prefers even numbers
+- It should be rounded down
+! Rounding down breaks the ceiling for someone.
+MCQ[15.4]: In an area of scattered homes, a volunteer can reach only seven households within 45 minutes' walk. What should the plan do?
++ Give her seven, and plan more volunteers and smaller groups
+- Give her fifteen anyway
+- Leave the far homes out
+- Ask her to use a vehicle
+! Fifteen is a ceiling, not a target. Distance decides.
+MCQ[15.4]: How does the manual form a neighbor group of ten?
++ Eleven women who live close together meet, and choose one of themselves as volunteer
+- The office appoints a volunteer and assigns ten households
+- Ten volunteers each choose a friend
+- The CHW chooses her relatives
+! The volunteer is one of the neighbors, chosen by them.
+MCQ[15.5]: In the number 6.2.H.4, what is "H"?
++ The volunteer's letter within her Care Group
+- The household
+- The health center
+- The district
+! CHW 6, her second group, volunteer H, neighbor 4.
+MCQ[15.5]: Which is the number of a Care Group?
++ 3.5
+- 3.5.C
+- 3.5.C.2
+- C.2
+! CHW number and group number. Adding a letter names a volunteer. Adding a number names a neighbor.
+MCQ[15.5]: A volunteer leaves and a new one is chosen for the same neighbors. What number does the new volunteer take?
++ The same letter and register as the volunteer she replaces
+- A number from another group
+- No number
+- The CHW's number
+! Her neighbors' numbers then stay the same.
+MCQ[15.5]: Why does this course suggest writing the census household number beside the Care Group number?
++ So that the volunteer's register can be matched with the census and the other registers
+- To make the register longer
+- Because the manual requires it
+- To replace the Care Group number
+! The Care Group number shows who serves the household. The census number shows which household it is.
+MCQ[15.5]: What is the main use of the numbering system?
++ Any report can be traced to a CHW, a group, a volunteer and her households
+- It ranks volunteers by merit
+- It replaces names in conversation
+- It sets the order of speaking in meetings
+! When coverage is low somewhere, the number shows where.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has the calculation, the steps for forming groups and the numbering system.
+In the next lesson you will look at each role, and at what keeps volunteers at work without pay.

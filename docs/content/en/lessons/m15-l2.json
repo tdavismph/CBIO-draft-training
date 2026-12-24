@@ -1,0 +1,746 @@
+{
+"id": "m15-l2",
+"comps": [
+"15.4",
+"15.5"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 2 (the cascade and its ratios), Lesson 5 with Handouts 1 and 5 and Flip chart 1 (organizing communities into groups; walking distances; the numbering system) and Lesson 17 (planning).",
+"CBIO+ Budget Calculator (repository tdavismph/cbiotools), MCH side: enrolled women for each Care Group Volunteer, volunteers for each group, groups for each promoter, each rounded up; its note that staff who lead Care Groups beside other work should have no more than two groups. Lessons m05-l1 and m05-l2 of this course.",
+"CBIO-MCH-Register example work plan: 2,400 households, eight CHWs each leading one Care Group of twelve volunteers."
+],
+"unverified": [
+"The manual was read through a reading tool, in parts and in paraphrase. To check: a neighbor group of 10 formed by gathering 11 women who elect one; a volunteer's walk of no more than 45 minutes and a woman's walk to a meeting of no more than an hour; five to nine groups for a full-time promoter; four to six promoters for a supervisor; the form of the number (promoter, group, volunteer letter, neighbor number).",
+"The six steps for forming groups from a census list were written for this lesson from the manual's Lesson 5 and from Module 7 of this course. The manual does not assume a census.",
+"The advice to write a household's census number beside its Care Group number is a suggestion of this lesson. Neither the manual nor the Register manual says how the two numbers should be linked.",
+"Who is counted (pregnant women and mothers of children under two, or every household) is a choice for each program. This lesson says so and does not prescribe one.",
+"All figures in the practice and the knowledge check are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"How many volunteers, groups and CHWs?",
+"Forming neighbor groups from the census list",
+"A number for every volunteer and household"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you learned the criteria for a Care Group program. In this lesson you turn them into numbers and names on a list.\nYou will work out how many volunteers, Care Groups, CHWs and supervisors an area needs. You will see how to form neighbor groups from your census list and map. And you will learn the numbering system that lets a report from any volunteer be traced to her group and to her households.\nKeep paper and a pencil beside you."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "600 women to be served. Each volunteer serves 12. How many volunteers?",
+"why": "600 divided by 12 is 50.",
+"fields": [
+{
+"label": "Volunteers",
+"ans": 50.0,
+"tol": 0.0,
+"unit": "volunteers"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA project area has 600 women who are pregnant or have a child under two. Each volunteer will serve 12 of them. How many volunteers are needed?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Whom the volunteers serve",
+"points": [
+"Decide first who is to be reached",
+"The census gives the count",
+"Count again each year, as women enter and leave"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Mothers of young children: Pregnant women and mothers of children under two, Fewer volunteers needed, Fits the first 1,000 days",
+"",
+"Every household: All households in the area, More volunteers needed, Fits a program for all ages"
+]
+},
+"nar": "Before any arithmetic, decide whom the volunteers are to serve.\nMany Care Group programs serve pregnant women and mothers of children under two. That is the period from conception to the second birthday, about a thousand days, when good practices matter most. The manual's lessons are written for this group.\nOther programs serve every household. A program for adults with high blood pressure, like the one in Ghana, has to.\nThe choice changes the numbers. In an area of two thousand households, perhaps five hundred have a pregnant woman or a child under two.\nWhichever you choose, your census gives the count. This is one more use of the list you made in Module 7.\nThe group is not fixed. Women enter when they become pregnant, and leave when the child turns two. So the lists are brought up to date through the year, from the volunteers' reports and the registers.\nThe Budget Calculator of Module 5 calls the women served \"enrolled women\", and asks how many each volunteer will have."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The calculation",
+"points": [
+"Round up at each step",
+"Then check each figure against the criteria"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Women served, divided by women for each volunteer, gives volunteers. Volunteers, divided by volunteers in a group, gives groups. Groups, divided by groups for each CHW, gives CHWs. Always round up"
+]
+},
+"table": [
+[
+"Step",
+"Example"
+],
+[
+"Women to be served",
+"1,150"
+],
+[
+"Divided by 10 for each volunteer",
+"115 volunteers"
+],
+[
+"Divided by 12 volunteers in a group",
+"9.6, so 10 groups"
+],
+[
+"Divided by 2 groups for each CHW",
+"5 CHWs"
+],
+[
+"Divided by 5 CHWs for each supervisor",
+"1 supervisor"
+]
+],
+"nar": "The calculation has four divisions. After each one, round up, because part of a volunteer or part of a group does not exist.\nTake an example. The census finds one thousand one hundred and fifty women to be served.\nOne. Divide by the number each volunteer will serve. With ten each, that is one hundred and fifteen volunteers.\nTwo. Divide by the number of volunteers in a group. With twelve, one hundred and fifteen divided by twelve is nine point six. Round up to ten groups.\nThree. Divide by the number of groups each CHW will lead. This depends on her other work. The manual allows a full-time promoter who does nothing else five to nine groups. A CHW in a CBIO plus program also makes home visits and keeps registers. For her, the Budget Calculator advises no more than two groups. With two each, ten groups need five CHWs.\nFour. Divide by the number of CHWs for each supervisor. The manual suggests four to six. Five CHWs need one supervisor.\nThen check the result against the criteria. Are there six to sixteen volunteers in every group? No more than fifteen households for any volunteer?\nOne caution. These are averages. The real groups are formed on the map, where one hamlet has seven households and the next has nineteen."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Forming the groups",
+"points": [
+"Neighbors, not friends from across the village",
+"A volunteer's furthest house: about 45 minutes' walk",
+"No woman walks more than about an hour to a meeting"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. List the women to be served, by village, from the census ; 2. On the map, mark clusters of about 9 to 13 neighbors ; 3. Call each cluster together and explain the work ; 4. Each cluster chooses one of its own as volunteer ; 5. Join 6 to 16 volunteers who live near each other into a Care Group ; 6. Agree the place and day of meetings"
+]
+},
+"nar": "Now form the groups. With a census and a map, this takes six steps.\nOne. From the census, list the women to be served, village by village.\nTwo. On the map, mark clusters of neighbors. The manual forms a neighbor group of ten by gathering eleven women who live close together: ten neighbors, and the one they will choose. Clusters will not all be equal. Nine in one and thirteen in another is fine. Sixteen is too many: make two.\nThree. Call each cluster together. Explain what a volunteer does, how much time it takes, and that it is unpaid.\nFour. Each cluster chooses one of its own women as its volunteer. The program does not choose for them. It may suggest what to look for: a woman who is respected, willing, and has the time.\nFive. Join volunteers who live near one another into Care Groups of six to sixteen.\nSix. With each group, agree where and when it will meet.\nDistance decides much of this. A volunteer should be able to walk to her furthest household in about forty-five minutes at most. No woman should walk more than about an hour to a meeting. Where homes are scattered, make the clusters and the groups smaller."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "The numbering system",
+"points": [
+"Groups are numbered 1 to 9 for each CHW",
+"Volunteers take letters, neighbors take numbers",
+"Any report can be traced to a person"
+],
+"visual": {
+"type": "formula",
+"args": [
+"CHW number . Care Group number . volunteer letter . neighbor number"
+]
+},
+"table": [
+[
+"Number",
+"Who"
+],
+[
+"3",
+"CHW number 3"
+],
+[
+"3.2",
+"Her second Care Group"
+],
+[
+"3.2.D",
+"Volunteer D in that group"
+],
+[
+"3.2.D.7",
+"The seventh neighbor of volunteer D"
+]
+],
+"nar": "A program of this kind soon has hundreds of volunteers and thousands of households. The manual gives each a number that shows where she belongs.\nThe number has four parts, separated by points.\nThe first part is the number of the CHW, or promoter.\nThe second is the number of the Care Group among that CHW's groups, from one to nine.\nThe third is a letter for the volunteer within her group: A, B, C and so on.\nThe fourth is the number of the neighbor woman within that volunteer's group, from one to fifteen.\nSo three, point two, point D, point seven is the seventh neighbor of volunteer D, in the second Care Group of CHW number three.\nVolunteer D herself is three, point two, point D. Her group is three, point two.\nSome programs add a letter in front for the district.\nWhat is the use of this? Registers and reports carry these numbers. When a report shows that volunteer three, two, D reached only half of her neighbors, the supervisor knows at once which CHW to ask and which homes to visit.\nIn a CBIO plus program each household already has a number on its door, from the census. This course suggests writing that number beside the neighbor's Care Group number in the volunteer's register, so that the two systems can be matched."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Keeping the structure up to date",
+"points": [
+"Numbers are not reused within a year",
+"A group that shrinks below 6 volunteers is joined to another"
+],
+"visual": {
+"type": "steps",
+"args": [
+"A new pregnancy: the woman joins her nearest volunteer ; A child turns two: the mother leaves, or stays as the program decides ; A volunteer has more than 15: divide her group ; A volunteer leaves: her neighbors choose another ; Each year: recount, and redraw where needed"
+]
+},
+"nar": "The structure will not stay as you drew it.\nA woman becomes pregnant. She joins the volunteer nearest to her, and takes the next number.\nA child turns two. The mother leaves the group, or stays on, as the program has decided.\nA volunteer's set grows beyond fifteen. Divide it. Her neighbors on one side choose a new volunteer, who joins the Care Group and takes the next letter.\nA volunteer moves away or stops. Her neighbors choose another, who takes over her letter and her register.\nA Care Group shrinks below six. Join it to a neighboring group, or bring in volunteers from new clusters.\nOnce a year, with the census update, look at the whole picture. Which volunteers have too many, or too few? Which hamlets have no volunteer at all?\nOne rule saves confusion. Do not give a number that has left to someone else in the same year. Old reports would then point to the wrong person."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: the calculation",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "2,160 women. 12 for each volunteer. 12 volunteers in a group. 2 groups for each CHW. 5 CHWs for each supervisor.",
+"why": "2,160 / 12 = 180 volunteers. 180 / 12 = 15 groups. 15 / 2 = 7.5, so 8 CHWs. 8 / 5 = 1.6, so 2 supervisors. Round up each time.",
+"fields": [
+{
+"label": "Volunteers",
+"ans": 180.0,
+"tol": 0.0,
+"unit": "volunteers"
+},
+{
+"label": "Care Groups",
+"ans": 15.0,
+"tol": 0.0,
+"unit": "groups"
+},
+{
+"label": "CHWs",
+"ans": 8.0,
+"tol": 0.0,
+"unit": "CHWs"
+},
+{
+"label": "Supervisors",
+"ans": 2.0,
+"tol": 0.0,
+"unit": "supervisors"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "A plan gives 90 volunteers and 5 Care Groups. What is wrong?",
+"why": "Check every result against the criteria: 6 to 16 volunteers in a group.",
+"opts": [
+{
+"t": "90 divided by 5 is 18 volunteers in a group, which is above 16. At least 6 groups are needed",
+"ok": true
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "There are too many groups",
+"ok": false
+},
+{
+"t": "Volunteers should be divided by households",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "A full-time promoter does nothing but lead Care Groups. A CHW also makes home visits and keeps registers. How many groups should each lead?",
+"why": "Each group meets every two weeks, and a volunteer from each should be observed. That takes time the CHW also needs for her visits.",
+"opts": [
+{
+"t": "The promoter five to nine. The CHW no more than about two",
+"ok": true
+},
+{
+"t": "Both nine",
+"ok": false
+},
+{
+"t": "Both one",
+"ok": false
+},
+{
+"t": "The CHW more than the promoter",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"nar": "Your census finds 2,160 women to be served. You plan 12 for each volunteer, 12 volunteers in a group, 2 groups for each CHW, and 5 CHWs for each supervisor."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: the numbers",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "What does the number 5.3.B.9 mean?",
+"why": "CHW, group, volunteer letter, neighbor number.",
+"opts": [
+{
+"t": "The ninth neighbor of volunteer B, in the third Care Group of CHW number 5",
+"ok": true
+},
+{
+"t": "The fifth neighbor of the third volunteer",
+"ok": false
+},
+{
+"t": "Household 9 in village 5",
+"ok": false
+},
+{
+"t": "CHW B's ninth group",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "CHW number 2 forms her fourth Care Group. Its sixth volunteer has eight neighbors. What are their numbers?",
+"why": "The sixth letter is F. Volunteers take letters and neighbors take numbers.",
+"opts": [
+{
+"t": "2.4.F.1 to 2.4.F.8",
+"ok": true
+},
+{
+"t": "2.4.6.1 to 2.4.6.8",
+"ok": false
+},
+{
+"t": "4.2.F.1 to 4.2.F.8",
+"ok": false
+},
+{
+"t": "F.2.4.1 to F.2.4.8",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "A report shows low coverage for 7.1.C. Whom does the supervisor ask first?",
+"why": "The number leads straight to the CHW, the group and the volunteer.",
+"opts": [
+{
+"t": "CHW number 7, about volunteer C in her first group",
+"ok": true
+},
+{
+"t": "CHW number 1",
+"ok": false
+},
+{
+"t": "Volunteer 7",
+"ok": false
+},
+{
+"t": "The third supervisor",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "Volunteer 4.2.A now has 19 neighbors. What should happen?",
+"why": "Fifteen is the ceiling. The new volunteer joins the same Care Group if it has room.",
+"opts": [
+{
+"t": "Her set is divided, and the neighbors on one side choose a new volunteer, who takes the next free letter in group 4.2",
+"ok": true
+},
+{
+"t": "She is paid for the extra work",
+"ok": false
+},
+{
+"t": "Four neighbors are dropped",
+"ok": false
+},
+{
+"t": "Nothing, until next year",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Use the numbering system."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a cluster cannot agree on a volunteer?",
+"a": "Give it time, and do not choose for it. Ask what the women want in a volunteer. Two candidates can share the work for a trial month, after which the cluster decides."
+},
+{
+"q": "What if the chosen volunteer cannot read?",
+"a": "She can serve. Lessons use pictures. She can report births, deaths and attendance by word of mouth at the meeting, and the CHW records them. Lesson 7 of this module returns to this."
+},
+{
+"q": "What if the calculation gives more volunteers than the area can find?",
+"a": "Begin in part of the area and extend later, as Module 3 advised. Do not raise the households for each volunteer above the ceiling to make the numbers fit."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "840 women to be served, 12 for each volunteer. How many volunteers?",
+"why": "840 / 12 = 70.",
+"fields": [
+{
+"label": "Volunteers",
+"ans": 70.0,
+"tol": 0.0,
+"unit": "volunteers"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "70 volunteers, 12 in a group. How many Care Groups, rounded up?",
+"why": "70 / 12 = 5.8, so 6 groups.",
+"fields": [
+{
+"label": "Care Groups",
+"ans": 6.0,
+"tol": 0.0,
+"unit": "groups"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "1,000 women to be served, 9 for each volunteer. How many volunteers, rounded up?",
+"why": "1,000 / 9 = 111.1, so 112. Always round up.",
+"fields": [
+{
+"label": "Volunteers",
+"ans": 112.0,
+"tol": 0.0,
+"unit": "volunteers"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "26 Care Groups, with full-time promoters who each lead 8. How many promoters, rounded up?",
+"why": "26 / 8 = 3.25, so 4.",
+"fields": [
+{
+"label": "Promoters",
+"ans": 4.0,
+"tol": 0.0,
+"unit": "promoters"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "Why is each result rounded up?",
+"why": "Rounding down breaks the ceiling for someone.",
+"opts": [
+{
+"t": "Part of a volunteer or part of a group does not exist, and rounding down would leave women without one",
+"ok": true
+},
+{
+"t": "To make the budget larger",
+"ok": false
+},
+{
+"t": "Because the manual prefers even numbers",
+"ok": false
+},
+{
+"t": "It should be rounded down",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "In an area of scattered homes, a volunteer can reach only seven households within 45 minutes' walk. What should the plan do?",
+"why": "Fifteen is a ceiling, not a target. Distance decides.",
+"opts": [
+{
+"t": "Give her seven, and plan more volunteers and smaller groups",
+"ok": true
+},
+{
+"t": "Give her fifteen anyway",
+"ok": false
+},
+{
+"t": "Leave the far homes out",
+"ok": false
+},
+{
+"t": "Ask her to use a vehicle",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "How does the manual form a neighbor group of ten?",
+"why": "The volunteer is one of the neighbors, chosen by them.",
+"opts": [
+{
+"t": "Eleven women who live close together meet, and choose one of themselves as volunteer",
+"ok": true
+},
+{
+"t": "The office appoints a volunteer and assigns ten households",
+"ok": false
+},
+{
+"t": "Ten volunteers each choose a friend",
+"ok": false
+},
+{
+"t": "The CHW chooses her relatives",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "In the number 6.2.H.4, what is \"H\"?",
+"why": "CHW 6, her second group, volunteer H, neighbor 4.",
+"opts": [
+{
+"t": "The volunteer's letter within her Care Group",
+"ok": true
+},
+{
+"t": "The household",
+"ok": false
+},
+{
+"t": "The health center",
+"ok": false
+},
+{
+"t": "The district",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "Which is the number of a Care Group?",
+"why": "CHW number and group number. Adding a letter names a volunteer. Adding a number names a neighbor.",
+"opts": [
+{
+"t": "3.5",
+"ok": true
+},
+{
+"t": "3.5.C",
+"ok": false
+},
+{
+"t": "3.5.C.2",
+"ok": false
+},
+{
+"t": "C.2",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "A volunteer leaves and a new one is chosen for the same neighbors. What number does the new volunteer take?",
+"why": "Her neighbors' numbers then stay the same.",
+"opts": [
+{
+"t": "The same letter and register as the volunteer she replaces",
+"ok": true
+},
+{
+"t": "A number from another group",
+"ok": false
+},
+{
+"t": "No number",
+"ok": false
+},
+{
+"t": "The CHW's number",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "Why does this course suggest writing the census household number beside the Care Group number?",
+"why": "The Care Group number shows who serves the household. The census number shows which household it is.",
+"opts": [
+{
+"t": "So that the volunteer's register can be matched with the census and the other registers",
+"ok": true
+},
+{
+"t": "To make the register longer",
+"ok": false
+},
+{
+"t": "Because the manual requires it",
+"ok": false
+},
+{
+"t": "To replace the Care Group number",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "What is the main use of the numbering system?",
+"why": "When coverage is low somewhere, the number shows where.",
+"opts": [
+{
+"t": "Any report can be traced to a CHW, a group, a volunteer and her households",
+"ok": true
+},
+{
+"t": "It ranks volunteers by merit",
+"ok": false
+},
+{
+"t": "It replaces names in conversation",
+"ok": false
+},
+{
+"t": "It sets the order of speaking in meetings",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 15 has the calculation, the steps for forming groups and the numbering system.\nIn the next lesson you will look at each role, and at what keeps volunteers at work without pay."
+}
+],
+"module": 15,
+"title": "Forming groups and the numbering system",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1185
+}

@@ -216,8 +216,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m15-l1 | What a Care Group is, and the Care Group criteria | M N | not started | none |
-| m15-l2 | Forming groups and the numbering system | M N | not started | none |
+| m15-l1 | What a Care Group is, and the Care Group criteria | M N | checked | none |
+| m15-l2 | Forming groups and the numbering system | M N | checked | none |
 | m15-l3 | Roles, and what keeps volunteers motivated | M N | not started | none |
 | m15-l4 | Lesson design and Care Group meetings | M N | not started | none |
 | m15-l5 | Home visits by Care Group Volunteers | M N | not started | none |

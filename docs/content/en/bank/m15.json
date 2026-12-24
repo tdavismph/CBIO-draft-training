@@ -1,0 +1,737 @@
+[
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is a Care Group?",
+"why": "The volunteers are the Care Group. Their neighbors are the households they serve.",
+"opts": [
+{
+"t": "A group of about 10 to 15 volunteers who meet regularly with a paid worker, each responsible for a small number of nearby households",
+"ok": true
+},
+{
+"t": "A group of mothers who receive food",
+"ok": false
+},
+{
+"t": "A committee that manages the health center",
+"ok": false
+},
+{
+"t": "All the households of a village",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "In the cascade, who teaches the households?",
+"why": "The CHW teaches the volunteers. The volunteers teach their neighbors.",
+"opts": [
+{
+"t": "The Care Group Volunteer, each to her own neighbors",
+"ok": true
+},
+{
+"t": "The supervisor",
+"ok": false
+},
+{
+"t": "The manager",
+"ok": false
+},
+{
+"t": "The health center nurse",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What do Care Groups share with CBIO?",
+"why": "Several features of CBIO were built into Care Groups.",
+"opts": [
+{
+"t": "The aim of reaching every household, and the reporting of births and deaths",
+"ok": true
+},
+{
+"t": "A hospital",
+"ok": false
+},
+{
+"t": "Payment of volunteers",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.2"
+],
+"q": "What is the largest number of households for one volunteer?",
+"why": "Many programs find that 10 to 12 works best. This course plans for about 8 to 15.",
+"opts": [
+{
+"t": "15",
+"ok": true
+},
+{
+"t": "30",
+"ok": false
+},
+{
+"t": "50",
+"ok": false
+},
+{
+"t": "100",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.2"
+],
+"q": "How many volunteers should a Care Group have?",
+"why": "Enough for discussion, and few enough for each to practise.",
+"opts": [
+{
+"t": "6 to 16",
+"ok": true
+},
+{
+"t": "2 to 4",
+"ok": false
+},
+{
+"t": "20 to 30",
+"ok": false
+},
+{
+"t": "Any number",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.2"
+],
+"q": "What is the largest number of Care Groups for one CHW?",
+"why": "About 150 volunteers is as many as she can know and be trusted by.",
+"opts": [
+{
+"t": "9",
+"ok": true
+},
+{
+"t": "3",
+"ok": false
+},
+{
+"t": "15",
+"ok": false
+},
+{
+"t": "25",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.2"
+],
+"q": "How long may a Care Group meeting last?",
+"why": "Short meetings respect the volunteer's time and keep attendance up.",
+"opts": [
+{
+"t": "No more than two hours",
+"ok": true
+},
+{
+"t": "Half a day",
+"ok": false
+},
+{
+"t": "A full day",
+"ok": false
+},
+{
+"t": "There is no limit",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.2"
+],
+"q": "How often should each household be contacted?",
+"why": "The program aims at every household and measures that at least 80 of 100 are reached each month.",
+"opts": [
+{
+"t": "At least once a month, and better twice",
+"ok": true
+},
+{
+"t": "Once a year",
+"ok": false
+},
+{
+"t": "Once a quarter",
+"ok": false
+},
+{
+"t": "Only when a child is ill",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.2"
+],
+"q": "Who should choose the volunteers?",
+"why": "Volunteers chosen by their neighbors are accepted, and stay.",
+"opts": [
+{
+"t": "The women they will serve, or local leaders",
+"ok": true
+},
+{
+"t": "The project's office",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "The CHW alone",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.2"
+],
+"q": "Why is the number of households for each volunteer limited?",
+"why": "Above 15, quality falls and volunteers reasonably ask for pay.",
+"opts": [
+{
+"t": "A person can keep close ties with about 10 to 15 others, and beyond that the work becomes a job",
+"ok": true
+},
+{
+"t": "To save paper",
+"ok": false
+},
+{
+"t": "Because registers have 15 lines",
+"ok": false
+},
+{
+"t": "To keep volunteers from meeting",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A program has groups of 12 volunteers with 10 households each, meeting every two weeks for two hours. It keeps no register of attendance or of births and deaths. Does it meet the criteria?",
+"why": "Without registers no one knows who is missed.",
+"opts": [
+{
+"t": "Not yet. Attendance and vital events must be recorded",
+"ok": true
+},
+{
+"t": "Yes, fully",
+"ok": false
+},
+{
+"t": "No, the groups are too large",
+"ok": false
+},
+{
+"t": "No, the meetings are too frequent",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A program has groups of 10 volunteers, each with 14 households within a short walk, chosen by their neighbors, meeting twice a month for 90 minutes with a flip chart and practice, with registers kept. Is it a Care Group program?",
+"why": "Size, closeness, choice by neighbors, regular short meetings, participation and records are all in place.",
+"opts": [
+{
+"t": "Yes. It meets the main criteria",
+"ok": true
+},
+{
+"t": "No, 14 households is too many",
+"ok": false
+},
+{
+"t": "No, 90 minutes is too short",
+"ok": false
+},
+{
+"t": "No, volunteers must be chosen by staff",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A visitor says, \"Care Groups failed in my district.\" What should you ask first?",
+"why": "Programs that keep the name and drop the criteria do not get the results.",
+"opts": [
+{
+"t": "What was actually done: how many households for each volunteer, how large the groups were, and how often they met",
+"ok": true
+},
+{
+"t": "Who the funder was",
+"ok": false
+},
+{
+"t": "Whether the volunteers were paid enough",
+"ok": false
+},
+{
+"t": "Nothing. The approach failed",
+"ok": false
+}
+],
+"lesson": "m15-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "840 women to be served, 12 for each volunteer. How many volunteers?",
+"why": "840 / 12 = 70.",
+"fields": [
+{
+"label": "Volunteers",
+"ans": 70.0,
+"tol": 0.0,
+"unit": "volunteers"
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "70 volunteers, 12 in a group. How many Care Groups, rounded up?",
+"why": "70 / 12 = 5.8, so 6 groups.",
+"fields": [
+{
+"label": "Care Groups",
+"ans": 6.0,
+"tol": 0.0,
+"unit": "groups"
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "1,000 women to be served, 9 for each volunteer. How many volunteers, rounded up?",
+"why": "1,000 / 9 = 111.1, so 112. Always round up.",
+"fields": [
+{
+"label": "Volunteers",
+"ans": 112.0,
+"tol": 0.0,
+"unit": "volunteers"
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "26 Care Groups, with full-time promoters who each lead 8. How many promoters, rounded up?",
+"why": "26 / 8 = 3.25, so 4.",
+"fields": [
+{
+"label": "Promoters",
+"ans": 4.0,
+"tol": 0.0,
+"unit": "promoters"
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "Why is each result rounded up?",
+"why": "Rounding down breaks the ceiling for someone.",
+"opts": [
+{
+"t": "Part of a volunteer or part of a group does not exist, and rounding down would leave women without one",
+"ok": true
+},
+{
+"t": "To make the budget larger",
+"ok": false
+},
+{
+"t": "Because the manual prefers even numbers",
+"ok": false
+},
+{
+"t": "It should be rounded down",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "In an area of scattered homes, a volunteer can reach only seven households within 45 minutes' walk. What should the plan do?",
+"why": "Fifteen is a ceiling, not a target. Distance decides.",
+"opts": [
+{
+"t": "Give her seven, and plan more volunteers and smaller groups",
+"ok": true
+},
+{
+"t": "Give her fifteen anyway",
+"ok": false
+},
+{
+"t": "Leave the far homes out",
+"ok": false
+},
+{
+"t": "Ask her to use a vehicle",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "How does the manual form a neighbor group of ten?",
+"why": "The volunteer is one of the neighbors, chosen by them.",
+"opts": [
+{
+"t": "Eleven women who live close together meet, and choose one of themselves as volunteer",
+"ok": true
+},
+{
+"t": "The office appoints a volunteer and assigns ten households",
+"ok": false
+},
+{
+"t": "Ten volunteers each choose a friend",
+"ok": false
+},
+{
+"t": "The CHW chooses her relatives",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "In the number 6.2.H.4, what is \"H\"?",
+"why": "CHW 6, her second group, volunteer H, neighbor 4.",
+"opts": [
+{
+"t": "The volunteer's letter within her Care Group",
+"ok": true
+},
+{
+"t": "The household",
+"ok": false
+},
+{
+"t": "The health center",
+"ok": false
+},
+{
+"t": "The district",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "Which is the number of a Care Group?",
+"why": "CHW number and group number. Adding a letter names a volunteer. Adding a number names a neighbor.",
+"opts": [
+{
+"t": "3.5",
+"ok": true
+},
+{
+"t": "3.5.C",
+"ok": false
+},
+{
+"t": "3.5.C.2",
+"ok": false
+},
+{
+"t": "C.2",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "A volunteer leaves and a new one is chosen for the same neighbors. What number does the new volunteer take?",
+"why": "Her neighbors' numbers then stay the same.",
+"opts": [
+{
+"t": "The same letter and register as the volunteer she replaces",
+"ok": true
+},
+{
+"t": "A number from another group",
+"ok": false
+},
+{
+"t": "No number",
+"ok": false
+},
+{
+"t": "The CHW's number",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "Why does this course suggest writing the census household number beside the Care Group number?",
+"why": "The Care Group number shows who serves the household. The census number shows which household it is.",
+"opts": [
+{
+"t": "So that the volunteer's register can be matched with the census and the other registers",
+"ok": true
+},
+{
+"t": "To make the register longer",
+"ok": false
+},
+{
+"t": "Because the manual requires it",
+"ok": false
+},
+{
+"t": "To replace the Care Group number",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "What is the main use of the numbering system?",
+"why": "When coverage is low somewhere, the number shows where.",
+"opts": [
+{
+"t": "Any report can be traced to a CHW, a group, a volunteer and her households",
+"ok": true
+},
+{
+"t": "It ranks volunteers by merit",
+"ok": false
+},
+{
+"t": "It replaces names in conversation",
+"ok": false
+},
+{
+"t": "It sets the order of speaking in meetings",
+"ok": false
+}
+],
+"lesson": "m15-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]
