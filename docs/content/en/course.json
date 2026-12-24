@@ -984,7 +984,11 @@
 "M"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 12,
+"words": 1395,
+"audio": [],
+"bankModule": 12
 }
 ]
 },
@@ -1743,6 +1747,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m12.html",
+"title": "Job aid, Module 12: Positive Deviance Inquiry",
+"kind": "jobaid"
+},
+{
 "file": "jobaid-m13.html",
 "title": "Job aid, Module 13: Vital events and the verbal autopsy",
 "kind": "jobaid"
@@ -1850,6 +1859,11 @@
 {
 "file": "study-m11.html",
 "title": "Team study guide, Module 11: Barrier Analysis",
+"kind": "study"
+},
+{
+"file": "study-m12.html",
+"title": "Team study guide, Module 12: Positive Deviance Inquiry",
 "kind": "study"
 },
 {
@@ -2099,5 +2113,5 @@
 ]
 }
 ],
-"version": "cd966cb7e6"
+"version": "70ca1301ca"
 }

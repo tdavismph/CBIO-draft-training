@@ -345,5 +345,13 @@
   "jobaid": "done",
   "guide": "done",
   "bank": "done"
+ },
+ "m12-l1": {
+  "status": "built"
+ },
+ "mod12": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done"
  }
 }

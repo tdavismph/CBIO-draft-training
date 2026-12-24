@@ -1,0 +1,382 @@
+[
+{
+"type": "mcq",
+"comp": [
+"12.1"
+],
+"q": "In child nutrition, what is a positive deviant family?",
+"why": "They get a better result than their neighbors with the same means.",
+"opts": [
+{
+"t": "A poor family, by local standards, whose child is well nourished",
+"ok": true
+},
+{
+"t": "A rich family whose child is well nourished",
+"ok": false
+},
+{
+"t": "A poor family whose child is malnourished",
+"ok": false
+},
+{
+"t": "A family that refuses visits",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.1"
+],
+"q": "Why does the method look inside the community for solutions?",
+"why": "Solutions found in the community tend to last.",
+"opts": [
+{
+"t": "What poor families here already do is affordable, accepted, and can be seen to work",
+"ok": true
+},
+{
+"t": "Outside advice is always wrong",
+"ok": false
+},
+{
+"t": "It costs nothing at all",
+"ok": false
+},
+{
+"t": "The guide forbids nutritionists",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.1"
+],
+"q": "What does \"negative deviant\" mean in this method?",
+"why": "They show that money alone does not make a child grow well.",
+"opts": [
+{
+"t": "A family that is not poor, whose child is malnourished",
+"ok": true
+},
+{
+"t": "A family that behaves badly",
+"ok": false
+},
+{
+"t": "A family that left the village",
+"ok": false
+},
+{
+"t": "A poor family with a well-nourished child",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.1"
+],
+"q": "Which four kinds of practice does the inquiry look at?",
+"why": "The difference is sometimes not the food. It may be how the child is fed, or clean water.",
+"opts": [
+{
+"t": "Feeding, caring, hygiene and health care",
+"ok": true
+},
+{
+"t": "Income, schooling, land and livestock",
+"ok": false
+},
+{
+"t": "Census, registers, visits and reports",
+"ok": false
+},
+{
+"t": "Planting, harvest, storage and sale",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.2"
+],
+"q": "Why is a first-born or only child left out when choosing positive deviant families?",
+"why": "The family must be typical, without a special advantage.",
+"opts": [
+{
+"t": "One child is easier to feed and care for, so the family is not comparable with most",
+"ok": true
+},
+{
+"t": "First-born children are never well nourished",
+"ok": false
+},
+{
+"t": "The guide dislikes small families",
+"ok": false
+},
+{
+"t": "Only children are not weighed",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.2"
+],
+"q": "A poor family has a well-nourished child and receives food from a feeding program. Is it a positive deviant family?",
+"why": "The method looks for what a family achieves with what everyone has.",
+"opts": [
+{
+"t": "No. The program's food is an advantage that other families lack",
+"ok": true
+},
+{
+"t": "Yes",
+"ok": false
+},
+{
+"t": "Yes, if the mother agrees",
+"ok": false
+},
+{
+"t": "Only in the dry season",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.2"
+],
+"q": "Who decides what counts as \"poor\" in the wealth ranking?",
+"why": "In Mali the sign was livestock. In Guatemala it was footwear.",
+"opts": [
+{
+"t": "The community, with signs that fit the place",
+"ok": true
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "A national poverty line only",
+"ok": false
+},
+{
+"t": "The interviewer, by looking at the house",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "order",
+"comp": [
+"12.3"
+],
+"q": "Put the steps in order.",
+"why": "Decide, prepare, visit, analyse, and act.",
+"steps": [
+"Decide whether the method fits, with the community's leaders",
+"Weigh every child and rank households by wealth",
+"Identify positive deviant families",
+"Visit homes at mealtimes",
+"List the practices that every family could do",
+"Share the findings and put them to use"
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.3"
+],
+"q": "Why are the home visits timed for the cooking and eating of a meal?",
+"why": "People describe what they think they do. The team needs to watch.",
+"opts": [
+{
+"t": "So that the team can see what is done, not only hear what is said",
+"ok": true
+},
+{
+"t": "So that the team is fed",
+"ok": false
+},
+{
+"t": "Because families are busy at other times",
+"ok": false
+},
+{
+"t": "To shorten the visit",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.3"
+],
+"q": "What does a Positive Deviance Inquiry produce?",
+"why": "The list is built from several families and shaped into sessions, lessons and visits.",
+"opts": [
+{
+"t": "A short list of local foods and practices that poor families with well-nourished children use, and that every family could use",
+"ok": true
+},
+{
+"t": "A death rate",
+"ok": false
+},
+{
+"t": "A list of families to blame",
+"ok": false
+},
+{
+"t": "A national diet plan",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.3"
+],
+"q": "After the list of practices is made, which test is applied?",
+"why": "A practice that only a few could afford is set aside.",
+"opts": [
+{
+"t": "Could every family in the community do this?",
+"ok": true
+},
+{
+"t": "Is it the practice the staff expected?",
+"ok": false
+},
+{
+"t": "Is it used in the capital?",
+"ok": false
+},
+{
+"t": "Is it the most expensive?",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.4"
+],
+"q": "Where does the method fit best?",
+"why": "It needs many children to help and local means to help them with.",
+"opts": [
+{
+"t": "Where about 30 percent or more of young children are malnourished and affordable local food is available",
+"ok": true
+},
+{
+"t": "Where few children are malnourished",
+"ok": false
+},
+{
+"t": "In a camp where families live on relief food",
+"ok": false
+},
+{
+"t": "Where leaders have refused it",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"12.4"
+],
+"q": "Why does a CBIO project have an advantage in preparing an inquiry?",
+"why": "The method needs a list of every child, regular weighing, and reports of births and deaths.",
+"opts": [
+{
+"t": "Its census and registers already list every child, so every child can be weighed and followed",
+"ok": true
+},
+{
+"t": "It has more vehicles",
+"ok": false
+},
+{
+"t": "It does not need community leaders",
+"ok": false
+},
+{
+"t": "It can skip the home visits",
+"ok": false
+}
+],
+"lesson": "m12-l1",
+"paths": [
+"M"
+]
+}
+]

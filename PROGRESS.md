@@ -204,11 +204,11 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 12: Positive Deviance Inquiry (Level 3, optional)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: not started.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m12-l1 | Positive Deviance Inquiry | M | not started | none |
+| m12-l1 | Positive Deviance Inquiry | M | built | none |
 
 ### Module 15: Care Groups (Level 3, optional)
 
