@@ -24,7 +24,7 @@
 "ok": false
 },
 {
-"t": "None",
+"t": "The first: seeing the danger sign",
 "ok": false
 }
 ]
@@ -68,15 +68,15 @@
 "ok": true
 },
 {
-"t": "The first only",
+"t": "The first only: no one saw the danger in time at home",
 "ok": false
 },
 {
-"t": "The second only",
+"t": "The second only: the family decided too late to seek help",
 "ok": false
 },
 {
-"t": "None",
+"t": "None of the four: the position of the baby could not have been known",
 "ok": false
 }
 ]
@@ -94,15 +94,15 @@
 "ok": true
 },
 {
-"t": "Buying equipment for the hospital",
+"t": "Buying equipment for the hospital, where the most serious cases must go",
 "ok": false
 },
 {
-"t": "Mending the road",
+"t": "Mending the road and arranging transport, so that families arrive sooner",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Collecting accounts for two more years, since six deaths show nothing",
 "ok": false
 }
 ]
@@ -120,15 +120,15 @@
 "ok": true
 },
 {
-"t": "The road",
+"t": "The road and the transport, and how long each of the three families took to arrive",
 "ok": false
 },
 {
-"t": "Families' knowledge of danger signs",
+"t": "What the three families knew about danger signs, and when each one decided to go",
 "ok": false
 },
 {
-"t": "The census",
+"t": "The census and the register, to check that the three deaths were recorded in the right place",
 "ok": false
 }
 ]
@@ -162,15 +162,15 @@
 "ok": true
 },
 {
-"t": "The post serves the whole area well",
+"t": "The post serves the whole area. Women in the far villages have not yet been told about it",
 "ok": false
 },
 {
-"t": "Women in the far villages are careless",
+"t": "The post is near enough for all. Women in the far villages choose to give birth at home",
 "ok": false
 },
 {
-"t": "The post should be closed",
+"t": "The post is too far for most villages. It should be closed, and a new one built in the middle",
 "ok": false
 }
 ]
@@ -188,15 +188,15 @@
 "ok": true
 },
 {
-"t": "The criterion is met, since staff said so",
+"t": "The criterion is met, since the staff know the rule",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing, since the two accounts do not agree",
 "ok": false
 },
 {
-"t": "That the women are mistaken",
+"t": "The criterion is met. Women in labor recall poorly",
 "ok": false
 }
 ]
@@ -244,11 +244,11 @@
 "ok": false
 },
 {
-"t": "A duty list on the door",
+"t": "A duty list on the door, and a clean cloth for each newborn baby",
 "ok": false
 },
 {
-"t": "A greeting for each woman",
+"t": "A greeting for each woman, and curtains so that she is not seen",
 "ok": false
 }
 ]
@@ -266,15 +266,15 @@
 "ok": true
 },
 {
-"t": "Build a new center beside it",
+"t": "Build a new center beside the clinic, run by the community",
 "ok": false
 },
 {
-"t": "Build a center in the capital",
+"t": "Build a new center in the largest village, with its own staff",
 "ok": false
 },
 {
-"t": "Do nothing",
+"t": "Leave the clinic as it is, and teach birth plans only",
 "ok": false
 }
 ]
@@ -292,15 +292,15 @@
 "ok": true
 },
 {
-"t": "Upgrading the facility three hours away",
+"t": "Upgrading the Ministry facility that is three hours away from them",
 "ok": false
 },
 {
-"t": "A mobile clinic once a year",
+"t": "A mobile clinic that visits each of the nine villages once a month",
 "ok": false
 },
 {
-"t": "Telling women to move",
+"t": "A house near the distant facility, where women wait for the birth",
 "ok": false
 }
 ]
@@ -318,15 +318,15 @@
 "ok": true
 },
 {
-"t": "Accept and build at once",
+"t": "Accept and build at once. A building that stands ready will bring the staff",
 "ok": false
 },
 {
-"t": "Build, and look for staff later",
+"t": "Build now, train birth attendants to run it, and ask the Ministry afterward",
 "ok": false
 },
 {
-"t": "Refuse all help",
+"t": "Refuse the offer. A funder who has not asked the communities cannot be trusted",
 "ok": false
 }
 ]
@@ -344,15 +344,15 @@
 "ok": true
 },
 {
-"t": "Upgrade the clinic and count all seven as served",
+"t": "Upgrade the clinic, and count all seven villages as served by it",
 "ok": false
 },
 {
-"t": "Ignore the two",
+"t": "Upgrade the clinic for the five, and leave the two out of the plan",
 "ok": false
 },
 {
-"t": "Build seven centers",
+"t": "Build a small birthing center in each one of the seven villages",
 "ok": false
 }
 ]
@@ -370,15 +370,15 @@
 "ok": true
 },
 {
-"t": "Only the distance to the villages",
+"t": "Only the distance from each site to the villages, since most births are normal",
 "ok": false
 },
 {
-"t": "Only the price of land",
+"t": "Only the offers of land and labor at each site, since both sites can be reached",
 "ok": false
 },
 {
-"t": "Nothing. Either will do",
+"t": "Nothing more. The leaders know the area, and either site will serve the villages",
 "ok": false
 }
 ]
@@ -399,15 +399,15 @@
 "ok": true
 },
 {
-"t": "Wait an hour to see whether it passes",
+"t": "These signs are common in labor. Let her rest in a dark room, and look again in an hour to see whether they pass",
 "ok": false
 },
 {
-"t": "Send her home to rest",
+"t": "These are signs that she is tired. Send her home to rest with her family, and ask her to return when labor is stronger",
 "ok": false
 },
 {
-"t": "Continue as for a normal birth",
+"t": "These signs will pass with the birth. Continue as for a normal birth, and record them in her notes afterward",
 "ok": false
 }
 ]
@@ -428,15 +428,15 @@
 "ok": true
 },
 {
-"t": "Wait until morning to decide",
+"t": "Wait until morning, when travel is safer",
 "ok": false
 },
 {
-"t": "Decide alone and tell no one",
+"t": "Decide alone, so as not to wake her supervisor",
 "ok": false
 },
 {
-"t": "Ask the family to choose",
+"t": "Explain her doubt, and let the family choose",
 "ok": false
 }
 ]
@@ -457,15 +457,15 @@
 "ok": true
 },
 {
-"t": "Let the matter drop",
+"t": "Let the matter drop, since the family has heard the explanation twice and has the right to decide for itself",
 "ok": false
 },
 {
-"t": "Send the woman by force",
+"t": "Call the driver, and send the woman to the hospital without the family's agreement, since her life comes first",
 "ok": false
 },
 {
-"t": "Stop caring for her",
+"t": "Tell the family that the center can do no more, and that she must leave if she will not go to the hospital",
 "ok": false
 }
 ]
@@ -486,15 +486,15 @@
 "ok": true
 },
 {
-"t": "Sends her on the road regardless",
+"t": "Sends her on the road to the hospital regardless, since the rule is that every complication is referred at once",
 "ok": false
 },
 {
-"t": "Leaves her to the birth attendant",
+"t": "Hands the birth to the traditional birth attendant, who has seen such cases before, and assists her if asked",
 "ok": false
 },
 {
-"t": "Waits outside",
+"t": "Waits for the birth to take its course, and calls the hospital afterward if the mother or the baby needs help",
 "ok": false
 }
 ]
@@ -515,15 +515,15 @@
 "ok": true
 },
 {
-"t": "It does not matter",
+"t": "It matters little. Once a woman has left, the center's task is done",
 "ok": false
 },
 {
-"t": "The hospital owns the patient",
+"t": "It matters to the hospital only, which now has charge of the patient",
 "ok": false
 },
 {
-"t": "Word back is only for the funder",
+"t": "It matters for the report to the funder, which counts the referrals",
 "ok": false
 }
 ]

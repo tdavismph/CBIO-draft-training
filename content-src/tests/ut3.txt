@@ -30,58 +30,58 @@ CALC[8.4|M]: An area expects 800 births a year. The national maternal mortality 
 
 MCQ[8.7|M]: Your baseline found 12 child deaths among 150 births in one village and 9 among 150 in the next. A leader asks you to announce which village is worse. What do you say?
 + The numbers are too small to compare. Here is the pattern for the whole area
-- The first village is worse, by 20 points
-- The second village is worse
-- Both villages are the worst in the district
+- The first village is worse. Its rate is 80 and the other is 60
+- The two are equal, since each had 150 births. Neither is worse
+- Both rates are high, so both are the worst in the district
 ! One or two deaths would reverse the order. Report the whole area and the pattern by age.
 
 MCQ[8.7|M]: After one year of registration your rate is 62. The recalled baseline was 88. A journalist asks whether the project has cut child deaths by 30 percent. Which answer is most accurate?
 + "The rate is lower, which is encouraging. The two figures were measured differently and the numbers are small, so we will know more after another year or two."
-- "Yes. We cut child deaths by 30 percent."
-- "No. Nothing has changed."
-- "The baseline was a mistake."
+- "Yes. The rate fell from 88 to 62, which is 30 percent. Every death was registered this year, so the figure is exact and the project can stand behind it."
+- "No. A recalled baseline cannot be compared with anything, so the two figures tell us nothing, and it is safest to say that child deaths have not changed."
+- "The baseline of 88 was too high, because mothers recall deaths badly. The true rate was always about 62, so there has been no change in child deaths here."
 ! Give both figures and how each was measured. Check for missed deaths. One year does not carry a claim of cause.
 
 MCQ[9.1]: The baseline shows that most child deaths follow diarrhea between 6 and 24 months of age. The community's first request is a new classroom. What should the team do?
 + Acknowledge the request and carry it to those who can act on it, and agree health priorities with the community that include diarrhea
-- Build the classroom with health funds
-- Tell the community that a classroom is not a health matter and move on
-- Wait until the community asks for something about health
+- Build the classroom with health funds, since the community's first request must come before the program's own priorities
+- Tell the community that a classroom is not a health matter, and present the plan on diarrhea that the data call for
+- Hold the baseline results back, and wait until the community itself asks for something that concerns health
 ! Both lists are real. Say plainly what a health program can do, pass on what it cannot, and seek priorities that the data and the community support.
 
 MCQ[9.1]: Women in a group discussion name violence in the home as their greatest health concern. It does not appear in the mortality data. How should the team treat it?
 + As a real community priority, to be acknowledged and weighed with the data
-- As a mistake, because it is not in the data
-- As a matter for the police only
-- As a reason to cancel the baseline
+- As a mistake by the group, because it does not appear in the data
+- As a matter for the police and not for a health program to weigh
+- As proof that the mortality data are wrong and must be collected again
 ! The manual tells staff to acknowledge and accept local priorities and to balance them with the data and other demands.
 
 MCQ[9.1]: A team has listed eleven program priorities for its first year. What is the best advice?
 + Choose a small number that the team can deliver to every family who needs them
-- Keep all eleven, to satisfy everyone
-- Let each CHW choose her own
-- Choose the eleven cheapest
+- Keep all eleven, so that every partner sees its own priority in the plan
+- Let each CHW choose the three that matter most in her own community
+- Rank the eleven by cost, and begin with the cheapest ones in year one
 ! Dr. Perry speaks of a small number of program priorities, because a program can only do so much.
 
 MCQ[9.2]: Three interventions are proposed. Which is the strongest first choice?
 + Home visits to every newborn in the first days: newborn deaths are the main cause here, the CHWs can do it, and families welcome it
-- A surgical unit: wanted by leaders, but beyond the program's means
-- A campaign on a rare disease: easy to deliver, but not a cause of death here
-- A new uniform for CHWs
+- A surgical unit at the health center: leaders want it, and it would treat the most serious cases, though it is beyond the program's means and staff
+- A campaign on a rare disease: it is easy to deliver, a partner has offered the materials, and families would welcome it, though it is not a cause of death here
+- A new uniform and bag for every CHW: it is easy to deliver, the CHWs want it, and families would recognize them, though it acts on no cause of death
 ! The first passes all three tests: it acts on a main cause, it can be delivered, and it is wanted.
 
 MCQ[9.2]: An intervention acts on a main cause of death and can be delivered, but families are suspicious of it. What should the team do first?
 + Explain it, listen to the concerns, and work with leaders before starting
-- Start at once, since the data support it
-- Abandon it
-- Offer payment to families who accept
+- Start at once in every community, since the data support it
+- Abandon it, and choose an intervention that families already accept
+- Offer a small payment or a gift to each family that accepts it
 ! The third test is whether the community wants it or accepts it once explained. Acceptance is built, not assumed.
 
 MCQ[9.4]: Which indicator is complete?
 + "Percentage of children 12 to 23 months who are fully immunized, from the child's card, among all children 12 to 23 months in the census"
-- "Children immunized this year: 410"
-- "Good immunization coverage in all villages"
-- "Percentage of children who are healthy"
+- "Number of children 12 to 23 months who were fully immunized this year, counted from the health center's register: 410 children"
+- "Immunization coverage is good in all villages of the project area, as judged by the supervisors at their visits this year"
+- "Percentage of children 12 to 23 months who are healthy, as reported by the mother, among all the children seen at home visits"
 ! It says what is counted, among whom, and where each number comes from.
 
 CALC[9.4]: The census lists 240 pregnant women who delivered in the past 12 months. Records show that 156 of them had at least three prenatal contacts before delivery. What is the coverage?
@@ -90,23 +90,23 @@ CALC[9.4]: The census lists 240 pregnant women who delivered in the past 12 mont
 
 MCQ[9.4]: A report says that coverage of vitamin A is 118 percent. What is the most likely cause?
 + The children counted on top are not all from the group counted beneath
-- The CHWs worked very hard
-- Children were given extra doses
-- Coverage above 100 percent is normal
+- The CHWs worked very hard and reached more children than planned
+- Some children were given two doses, and each dose was counted once
+- Coverage above 100 percent is normal when a campaign has gone well
 ! The numerator and the denominator must describe the same group. Check the age group and whether the census is up to date.
 
 MCQ[10.3|M]: Your key indicator is exclusive breastfeeding. You plan to interview 100 mothers of children under two, drawn at random. What is the problem?
 + Only about a quarter will have an infant under six months, so the result will rest on too few answers
-- 100 is too many
-- Mothers of children under two cannot answer
-- There is no problem
+- A sample of 100 is larger than needed, so the survey will cost too much
+- Mothers of children under two cannot recall how they fed the child at first
+- There is no problem. One hundred mothers is enough for any indicator
 ! Draw enough infants under six months for that indicator. The census list lets you sample that age group directly.
 
 MCQ[10.3|M]: Which group is asked about how diarrhea was treated?
 + Mothers of children who had diarrhea in the past two weeks
-- All mothers in the sample
-- Mothers of newborns only
-- Fathers
+- All mothers in the sample, whether or not the child was ill
+- Mothers of newborns only, since diarrhea is most dangerous for them
+- Fathers, because they decide whether the child is taken for care
 ! Only those children needed the care. The question is skipped for the rest.
 
 CALC[10.4|M]: You need 110 interviews. An interview takes 50 minutes and travel between chosen houses takes 25 minutes. Interviewers can spend five hours a day in the field. You have six interviewers, working alone.
@@ -117,35 +117,35 @@ CALC[10.4|M]: You need 110 interviews. An interview takes 50 minutes and travel 
 
 MCQ[10.4|M]: Your field test shows that interviews take 80 minutes, twice what you planned. What should you do first?
 + Shorten the questionnaire to the questions that feed your indicators
-- Halve the sample
-- Tell interviewers to hurry
-- Skip the training to save days
+- Halve the sample, so that the survey still ends on the planned day
+- Tell the interviewers to read faster and to skip the greeting
+- Cut the training to one day, and use the days saved for interviews
 ! A long questionnaire lowers the quality of answers and doubles the days. Remove questions that feed no indicator.
 
 MCQ[10.6|M]: A survey reports that 48 percent of mothers know two newborn danger signs, with a 95 percent range from 38 to 58. What is the best statement?
 + "About half of mothers know two danger signs. The true figure is very likely between 38 and 58 percent."
-- "Exactly 48 percent of mothers know two danger signs."
-- "Between 38 and 58 mothers were asked."
-- "The survey is unreliable and should be ignored."
+- "Exactly 48 percent of mothers in the area know two danger signs. The survey measured it."
+- "Between 38 and 58 mothers were asked, and 48 percent of them knew two danger signs."
+- "A range as wide as 38 to 58 shows that the survey is unreliable and should be ignored."
 ! The percentage is an estimate from a sample. The range shows how far it may be from the truth.
 
 MCQ[10.6|M]: A baseline shows 52 percent (range 42 to 62). A later survey shows 60 percent (range 50 to 70). What can the manager report?
 + The ranges overlap, so a change cannot yet be claimed
-- A rise of exactly 8 points
-- A fall
-- Proof that the program works
+- A rise of 8 points, from 52 to 60, since the surveys were alike
+- A fall, because the later range begins below the first figure
+- Proof that the program works, since the later figure is higher
 ! By the cautious rule, overlapping ranges mean the difference may be chance.
 
 MCQ[10.7|M]: A KPC shows: immunization 93 percent; mosquito net use by children 35 percent in an area where malaria is a leading cause of death; reported hand-washing 80 percent. Where should effort go first?
 + Mosquito net use: the gap is wide and it is tied to a main cause of death
-- Immunization, because it is the best result
-- Hand-washing, because 80 is not 100
-- All three equally
+- Immunization: it is the best result, and success should be built on
+- Hand-washing: 80 is not 100, and it is the cheapest to improve
+- All three equally, so that no indicator is seen to be neglected
 ! Protect what is high. Act where the gap is wide and tied to deaths. Treat reported hand-washing with care.
 
 MCQ[10.7|M]: Net use is low and the team does not know why. Two other behaviors are also low. What is the best next step?
 + Choose net use for a short study of the reasons now, and study the others later if needed
-- Start studies on all three at once
-- Teach families about nets without finding the reason
-- Repeat the KPC
+- Start studies of the reasons for all three behaviors at the same time
+- Teach every family about nets now, and look for the reasons afterward
+- Repeat the KPC with a larger sample, to be sure the figure is right
 ! Studies of barriers are chosen carefully and done from time to time, not all at the start.

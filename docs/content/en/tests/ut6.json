@@ -42,15 +42,15 @@
 "ok": true
 },
 {
-"t": "None",
+"t": "None. Meeting once a month is allowed, so every criterion is met",
 "ok": false
 },
 {
-"t": "Only the frequency of meetings",
+"t": "The frequency of meetings only, since groups should meet each week",
 "ok": false
 },
 {
-"t": "Only the name",
+"t": "The name only, since the program should not use it without a census",
 "ok": false
 }
 ]
@@ -68,15 +68,15 @@
 "ok": true
 },
 {
-"t": "Agree. More groups for each promoter is more efficient",
+"t": "Agree. More groups for each promoter is more efficient, and the volunteers do the teaching",
 "ok": false
 },
 {
-"t": "Agree, if meetings are shortened to 30 minutes",
+"t": "Agree, if each meeting is shortened to 30 minutes, so that 15 fit into two weeks",
 "ok": false
 },
 {
-"t": "Refuse to have promoters at all",
+"t": "Refuse, and go further: let supervisors lead the groups, so that no promoters are needed",
 "ok": false
 }
 ]
@@ -142,15 +142,15 @@
 "ok": true
 },
 {
-"t": "Nothing",
+"t": "Nothing is wrong. With 45 volunteers there are about 4 Care Groups, which one CHW can lead",
 "ok": false
 },
 {
-"t": "There are too many volunteers",
+"t": "There are too many volunteers. At 30 women for each volunteer, 30 volunteers would be enough",
 "ok": false
 },
 {
-"t": "Volunteers should number 9",
+"t": "The division is wrong. 900 women in groups of 100 gives 9 volunteers, one for each group",
 "ok": false
 }
 ]
@@ -168,15 +168,15 @@
 "ok": true
 },
 {
-"t": "The second neighbor of the seventh volunteer",
+"t": "The second neighbor of the seventh volunteer, in Care Group C, in village number 11",
 "ok": false
 },
 {
-"t": "Village 2, house 7",
+"t": "Village 2, house 7, where volunteer C lives with a household of eleven people",
 "ok": false
 },
 {
-"t": "The eleventh Care Group",
+"t": "The eleventh Care Group of supervisor 2, led by CHW 7, in area C of the map",
 "ok": false
 }
 ]
@@ -220,15 +220,15 @@
 "ok": true
 },
 {
-"t": "To CHW number 2",
+"t": "To CHW number 2, to ask about volunteer B in her fourth group",
 "ok": false
 },
 {
-"t": "To the fourth supervisor",
+"t": "To supervisor B, to ask about the second group of CHW number 4",
 "ok": false
 },
 {
-"t": "To neighbor B",
+"t": "To neighbor B of the second volunteer, in Care Group number 4",
 "ok": false
 }
 ]
@@ -246,15 +246,15 @@
 "ok": true
 },
 {
-"t": "The mother of the child of 20 months",
+"t": "The mother of the child who is 20 months old",
 "ok": false
 },
 {
-"t": "Her nearest neighbor who attended",
+"t": "The nearest of the neighbors who attended",
 "ok": false
 },
 {
-"t": "No one. Eight of eleven is enough",
+"t": "No one, since eight of eleven is enough",
 "ok": false
 }
 ]
@@ -272,15 +272,15 @@
 "ok": true
 },
 {
-"t": "Repeats the whole lesson",
+"t": "Repeats the whole lesson from the beginning, so that the mother has understood it",
 "ok": false
 },
 {
-"t": "Tells her she must do it",
+"t": "Tells her that she agreed to try it, and that she must do it before the next visit",
 "ok": false
 },
 {
-"t": "Leaves and reports her",
+"t": "Thanks her, leaves, and reports to the CHW that this mother will not change",
 "ok": false
 }
 ]
@@ -298,15 +298,15 @@
 "ok": true
 },
 {
-"t": "Visit in the morning as usual",
+"t": "Visit in the morning as usual, and ask the mother to tell him",
 "ok": false
 },
 {
-"t": "Ask the CHW to order him to agree",
+"t": "Ask the CHW or the village leader to tell him he must agree",
 "ok": false
 },
 {
-"t": "Skip this family",
+"t": "Skip this lesson for this family, and return for the next one",
 "ok": false
 }
 ]
@@ -340,15 +340,15 @@
 "ok": true
 },
 {
-"t": "Begin with the score and the three faults",
+"t": "Begin with the score of 60 percent, go through the three lines she missed, and end with the two things she did well",
 "ok": false
 },
 {
-"t": "Say nothing, to spare her feelings",
+"t": "Say nothing about the missed lines this time, to spare her feelings, and observe her again after two more meetings",
 "ok": false
 },
 {
-"t": "Tell the Care Group at the next meeting",
+"t": "Go through her checklist with the whole Care Group at the next meeting, so that all the volunteers learn from it",
 "ok": false
 }
 ]
@@ -366,15 +366,15 @@
 "ok": true
 },
 {
-"t": "Coach each of the eight volunteers separately",
+"t": "Coach each of the eight volunteers separately, after observing each one again",
 "ok": false
 },
 {
-"t": "Lower the target",
+"t": "Lower the target for that line, since most volunteers cannot meet it yet",
 "ok": false
 },
 {
-"t": "Remove the line from the checklist",
+"t": "Remove the line from the checklist until the volunteers have had more training",
 "ok": false
 }
 ]
@@ -434,15 +434,15 @@
 "ok": true
 },
 {
-"t": "Average the two groups and report 78 percent attendance",
+"t": "Average the two groups, and report about 78 percent attendance and 72 percent reached",
 "ok": false
 },
 {
-"t": "Praise Group 1 and wait",
+"t": "Praise Group 1 at the next meeting, and wait to see whether Group 2 follows its example",
 "ok": false
 },
 {
-"t": "Replace all the volunteers of Group 2",
+"t": "Ask the neighbors of Group 2 to choose new volunteers, since these ones do not attend",
 "ok": false
 }
 ]
@@ -460,15 +460,15 @@
 "ok": true
 },
 {
-"t": "Volunteers have stopped working",
+"t": "Volunteers reached fewer women than last month and are losing interest",
 "ok": false
 },
 {
-"t": "The earlier figure was false",
+"t": "The figure of 85 percent was false, and the volunteers who gave it are at fault",
 "ok": false
 },
 {
-"t": "The new women should be taken off the lists",
+"t": "The new women should be kept off the lists until each has been reached once",
 "ok": false
 }
 ]

@@ -11,9 +11,9 @@ N: This test covers Modules 1 to 4. Each question is a short case from the field
 N: Read each case and choose the best answer.
 MCQ[1.7]: A district report says: "Our 40 health workers saw 9,600 patients this year. Stock-outs fell. Patient satisfaction was high." A visitor asks how many children in the district died this year, and how many households no worker reached. Nobody knows. What does this tell you about the program?
 + It is a typical CHW program: it counts the services it gives, but it does not know the whole population or the deaths in it
-- It is a CBIO+ program, because it has health workers in the community
-- It is a CBIO+ program, because patient satisfaction is an impact measure
-- It is failing, because 9,600 patients is too few
+- It is a CBIO+ program: it has health workers in the community, and it reports each year on the services they give
+- It is a CBIO+ program: high patient satisfaction and fewer stock-outs are the impact measures that the method asks for
+- It is a failing CHW program: 9,600 patients in a year is too few for 40 workers, whatever else it counts
 ! A program that uses the CBIO method knows every household and registers every death. Counting patients seen is useful, but it cannot show who was missed or whether fewer children are dying.
 
 SORT[1.7]: A manager lists what her program does. Sort each item: does it belong to the CBIO method, or is it common to most CHW programs?
@@ -28,72 +28,72 @@ B: Training for health workers
 
 MCQ[2.5]: Your program registers every death. Under-five mortality in your area fell from 96 to 64 per 1,000 live births in three years. In the same years, a measles vaccination campaign covered the whole country, and the national rate fell from 90 to 78. How should your report describe the result?
 + Mortality fell by a third, faster than the national fall. The campaign explains part of it. Coverage changes in our area are consistent with the program explaining more
-- The program reduced child deaths by a third
-- The fall was caused by the campaign, so the program had no effect
-- No statement can be made until a randomized trial is done
+- The program reduced child deaths by a third in three years. Registration of every death proves that the fall was the program's work
+- Mortality fell across the whole country in the same years. The fall was therefore caused by the campaign, and the program had no effect
+- Mortality fell, but nothing can be said about why. No statement about the program can be made until a randomized trial is done
 ! The area fell by 32 points and the country by 12. Part of the fall would have happened anyway. A fair report gives the fall, compares it with the national trend, names the other cause, and shows the coverage changes that could explain the rest.
 
 MCQ[2.5]: A program reports that maternal deaths fell from 4 in one year to 1 in the next, in an area with about 900 births a year. The director wants to announce that maternal mortality fell by 75 percent. What do you advise?
 + Do not announce a percentage. The numbers are too small for one year to show a trend. Report the deaths, review each one, and follow the count over several years
-- Announce it. A fall from 4 to 1 is a fall of 75 percent
-- Announce it, but only to funders
-- Stop counting maternal deaths, because the numbers are too small to be useful
+- Announce it. A fall from 4 deaths to 1 is a fall of 75 percent, and every death was registered, so the figure is exact and can be trusted
+- Announce the percentage to funders only. Give the communities and the Ministry of Health the numbers of deaths without the percentage
+- Stop counting maternal deaths. With about 900 births a year the numbers will always be too small to be of any use to the program
 ! With so few deaths, the count can change a great deal from year to year by chance. Each death is still reviewed, and the count is followed over a longer period before a trend is claimed.
 
 MCQ[2.6|M]: Your board asks why the project spends staff time registering births and deaths when a coverage survey every two years would be simpler. Which answer uses the evidence best?
 + Registering deaths shows whether fewer people are dying, shows which families are missed, and lets us learn from each death. Coverage alone cannot show these
-- Registering deaths is required by every funder
-- Coverage surveys are never accurate
-- Registration costs nothing, because volunteers do it
+- Registering births and deaths is required by every funder and by the Ministry of Health, so the project has no choice in the matter
+- Coverage surveys are never accurate, because families give the answers they think we want. Only the registers can be trusted
+- Registration costs the project nothing, because volunteers report the births and deaths. A survey would need paid interviewers
 ! Coverage shows who was reached with a service. Only a count of deaths in the whole population shows the result for health, and each death reviewed teaches the program something it can act on. Registration does take time, and the answer should not pretend it is free.
 
 MCQ[2.6|M]: A partner argues against measuring mortality in a new project of 3,000 people that will run for two years. Which part of the partner's argument is sound?
 + In so small a population and so short a time, a change in mortality rates may be impossible to show
-- Deaths should never be counted, because families find it upsetting
-- Mortality can only be measured by national surveys
-- Counting deaths means the project is doing research, not service
+- Deaths should not be counted in any project, because families find the questions upsetting
+- Mortality can only be measured by national surveys, which have the trained staff that a project lacks
+- Counting deaths means that the project is doing research and not service, which funders will not accept
 ! The argument about small numbers and a short period is sound. A small project can still register and review every death to learn from it, and report coverage, without claiming a change in rates.
 
 MCQ[3.2|M]: An organization has a grant of 18 months to work with families who move with their herds through three districts. It asks whether to use CBIO+. What do you advise?
 + CBIO+ fits badly here: the time is short and the population is not stable. Suggest a different approach, or a settled area and a longer commitment
-- CBIO+ fits well, because herding families are poor
-- CBIO+ fits well if the census is repeated every month
-- CBIO+ fits well if volunteers are paid
+- CBIO+ fits well here: herding families are poor and far from clinics, and the method was designed for the families who are hardest to reach
+- CBIO+ fits well here, on one condition: the census must be repeated every month, so that the register follows the families as they move
+- CBIO+ fits well here, on one condition: the volunteers must be paid, so that they can travel with the herds through the three districts
 ! CBIO+ needs a defined and fairly stable population and a commitment of at least five years. This case has neither.
 
 MCQ[3.2|M]: A church health program has worked for twelve years in 14 isolated villages, two hours' walk from the nearest clinic. It has secure funds for six more years, and the district health office wants to work with it. Many mothers and babies there die at home. Does CBIO+ fit?
 + Yes. The population is defined and stable, the commitment is long, funding is secure and the government service is involved
-- No. The villages are too isolated
-- No. CBIO+ is only for places with no government health service
-- Only if the program first builds a hospital
+- No. The villages are too isolated for regular home visits, and a method built on visits cannot work where travel is hard
+- No. CBIO+ is meant for places with no government health service, and here the district health office is already involved
+- Only if the program first builds a hospital, so that the families found by the census have somewhere to be referred
 ! All four conditions are met, and isolated communities where families are missed are where the approach fits best.
 
 MCQ[3.3|M]: A district health officer tells you: "Visiting every home is too intrusive. Families will not accept it." Which reply is best?
 + Visits are made with the family's permission. In practice families use them to raise their own concerns, and regular visits build trust. We would begin in a few communities and listen to what families say
-- Families have no choice, because the census is compulsory
-- You are right. We will visit only the families who come to the clinic
-- Intrusion is a small price for good data
+- Families have no choice in the matter. The census is compulsory, and once the leaders have agreed, every home in the community must open its door to the health worker
+- You are right that visits intrude. We will visit only the families who already come to the clinic, since they have shown that they welcome the health service
+- Some intrusion cannot be avoided. It is a small price to pay for good data, and families come to accept the visits once they see the reports that the project produces
 ! The answer to this objection is permission, experience from projects where visits built trust, and a small beginning that lets you check it locally. Visits are never forced.
 
 MCQ[3.5|M]: Six months after the start, you visit a CHW. She spends three days each week filling in forms. She has not seen her supervisor for two months. On the office wall there are no figures for this year. Which warning signs do you see, and what comes first?
 + Too much data collected and too little used, and weak supervision. Cut the forms to what is used, and restart supervision visits
-- No warning signs. Careful records show a strong project
-- The CHW is lazy. Replace her
-- The project needs more forms, so that the office has figures to post
+- No warning signs. Three days a week on careful records shows a strong project, and the figures will reach the wall in time
+- A CHW who avoids home visits by sitting with her forms. Warn her, and replace her if her visits do not rise within a month
+- Too little data reaching the office. Add a monthly summary form, so that the office has figures to post on the wall
 ! Staff should spend the least time collecting data and the most time using it. Forms that take three days a week, no supervision and no posted results are warning signs for the manager, not faults of the CHW.
 
 MCQ[3.7|M]: An organization has run Care Groups well for six years. It has funding for 18 months only, with a chance of more later. It wants to add the CBIO method. Which sequence fits best, and what does it give up?
 + Care Groups first. It reaches households quickly with what the team knows. It gives up the full census and community diagnosis at the start, so it acts without the whole picture until those are added
-- Foundation first. With 18 months, spend a year on the census and diagnosis
-- All together. Short funding means everything must start at once
-- None. CBIO cannot be added to Care Groups
+- Foundation first. Spend the first year on the census and the community diagnosis, and begin services in the last six months. It gives up nothing, because the data will be complete
+- All together. With short funding everything must start in the first month. It gives up nothing, because an experienced team can carry the census and the services at the same time
+- None of the three. The CBIO method cannot be added to Care Groups that are already running, so the organization gives up the method and keeps what it does well
 ! With short, uncertain funding and a team that knows Care Groups, starting with Care Groups shows results soonest. The trade-off is that households outside the groups are not listed and priorities are not yet set from a full local picture.
 
 MCQ[3.7|M]: A team new to both CBIO and Care Groups has secure funding for seven years in an area where little is known about causes of death. A manager proposes starting everything in month one. What is the main risk, and what would you suggest?
 + The load on staff and managers is heaviest when everything starts together. With long funding and a new team, build the foundation first and add Care Groups after
-- There is no risk. Starting everything together is always best
-- The risk is that the census will find too many households. Skip the census
-- The risk is that funders will lose interest. Start with a birthing center
+- There is little risk. Starting everything together is the best use of seven years, because every family is reached with every service from the first month
+- The risk is that the census will find more households than the team can serve. Skip the census, and begin with the families who come to the health center
+- The risk is that funders will lose interest before results appear. Start with a birthing center, which can be shown to visitors in the first year
 ! Starting all parts together suits an experienced team with a partner who has done it before. A new team with long, secure funding can learn one system at a time and plan from its own data.
 
 CALC[4.3]: A project area has 20,000 people, with 5 people in each household. One CHW serves 100 households. One supervisor supports 8 CHWs. Work out the structure.
@@ -109,28 +109,28 @@ CALC[4.3]: After the census, a project has 1,430 enrolled women. Each Care Group
 
 MCQ[4.4]: Your plan gives each Care Group Volunteer 12 households. In one valley, homes are so far apart that a volunteer would need two hours to reach her furthest household. What do you change?
 + Choose more volunteers in that valley, each serving fewer households within about 45 minutes' walk
-- Nothing. Twelve households is within the limit of fifteen
-- Ask the furthest families to move closer
-- Drop the valley from the project
+- Nothing. Twelve households for each volunteer is within the limit of fifteen, so the plan is sound
+- Keep twelve households for each volunteer, and ask her to visit the furthest homes every second month
+- Leave the valley out of the project area, and tell its families to come to the meetings in the next village
 ! The limit of fifteen households is not the only test. The furthest home should be about 45 minutes' walk away. Where homes are scattered, each volunteer serves fewer households.
 
 MCQ[4.4]: A supervisor supports ten CHWs. In the dry season she reaches all of them each month. In the rains, rivers cut off four of them for three months. What is the best plan?
 + Plan for the rains: visit those four CHWs more just before and after, agree how they will send reports and ask for help, and consider a second supervisor or fewer CHWs for each
-- Accept that those four CHWs work without support for three months each year
-- Move the four CHWs to other communities for the rainy season
-- Stop home visits in those communities during the rains
+- Accept that those four CHWs will work without support for three months each year. They are experienced, and the supervisor can check their registers when the rivers fall
+- Move the four CHWs to communities on the near side of the rivers for the rainy season, so that the supervisor can keep observing their work each month as before
+- Stop home visits in those four communities during the rains, since visits that are not supervised cannot be trusted, and start them again in the dry season
 ! Terrain and season change what a ratio can deliver. The structure is adjusted so that each worker is still supported, and so that households are still reached.
 
 MCQ[4.5|M]: A project wants every newborn visited at home three times in the first week, with a check for danger signs and a written record. It plans to give this task to Care Group Volunteers, who now work about three hours a week. What do you advise?
 + Give the task to paid CHWs. Volunteers can report each birth quickly so that the CHW visits in time
-- Give it to the volunteers. They live closest
-- Give it to the health committee
-- Drop the visits, because nobody has time
+- Give it to the volunteers as planned. They live closest to the newborns and can reach each home on the first day
+- Give the task to the health committee. Its members are respected, and families will accept a visit from them
+- Drop the three visits. Ask each mother to bring her newborn to the health center once in the first week instead
 ! Visits that need a danger-sign check and a record are skilled work that takes many hours. That belongs to a paid worker. The volunteer's part is small and important: telling the CHW about the birth straight away.
 
 MCQ[4.5|M]: In a town project, volunteers will each visit 15 households, measure blood pressure, counsel and refer. The work is expected to take eight to ten hours a week. How should the role be treated?
 + As paid work, with a stipend or salary, or the task should be made smaller
-- As volunteer work, because the workers are called volunteers
-- As volunteer work, because town projects have more volunteers
-- As work for the supervisor
+- As volunteer work, because the workers were chosen as volunteers and agreed to it
+- As volunteer work, because people in towns have more free time than farmers do
+- As work for the supervisor, who is paid and can visit the 15 households herself
 ! When work reaches eight hours a week or more, it is appropriate to pay. If the project cannot pay, it should make the job small enough to fit a few hours a week.

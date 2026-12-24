@@ -113,15 +113,15 @@
 "ok": true
 },
 {
-"t": "The first village is worse, by 20 points",
+"t": "The first village is worse. Its rate is 80 and the other is 60",
 "ok": false
 },
 {
-"t": "The second village is worse",
+"t": "The two are equal, since each had 150 births. Neither is worse",
 "ok": false
 },
 {
-"t": "Both villages are the worst in the district",
+"t": "Both rates are high, so both are the worst in the district",
 "ok": false
 }
 ]
@@ -142,15 +142,15 @@
 "ok": true
 },
 {
-"t": "\"Yes. We cut child deaths by 30 percent.\"",
+"t": "\"Yes. The rate fell from 88 to 62, which is 30 percent. Every death was registered this year, so the figure is exact and the project can stand behind it.\"",
 "ok": false
 },
 {
-"t": "\"No. Nothing has changed.\"",
+"t": "\"No. A recalled baseline cannot be compared with anything, so the two figures tell us nothing, and it is safest to say that child deaths have not changed.\"",
 "ok": false
 },
 {
-"t": "\"The baseline was a mistake.\"",
+"t": "\"The baseline of 88 was too high, because mothers recall deaths badly. The true rate was always about 62, so there has been no change in child deaths here.\"",
 "ok": false
 }
 ]
@@ -168,15 +168,15 @@
 "ok": true
 },
 {
-"t": "Build the classroom with health funds",
+"t": "Build the classroom with health funds, since the community's first request must come before the program's own priorities",
 "ok": false
 },
 {
-"t": "Tell the community that a classroom is not a health matter and move on",
+"t": "Tell the community that a classroom is not a health matter, and present the plan on diarrhea that the data call for",
 "ok": false
 },
 {
-"t": "Wait until the community asks for something about health",
+"t": "Hold the baseline results back, and wait until the community itself asks for something that concerns health",
 "ok": false
 }
 ]
@@ -194,15 +194,15 @@
 "ok": true
 },
 {
-"t": "As a mistake, because it is not in the data",
+"t": "As a mistake by the group, because it does not appear in the data",
 "ok": false
 },
 {
-"t": "As a matter for the police only",
+"t": "As a matter for the police and not for a health program to weigh",
 "ok": false
 },
 {
-"t": "As a reason to cancel the baseline",
+"t": "As proof that the mortality data are wrong and must be collected again",
 "ok": false
 }
 ]
@@ -220,15 +220,15 @@
 "ok": true
 },
 {
-"t": "Keep all eleven, to satisfy everyone",
+"t": "Keep all eleven, so that every partner sees its own priority in the plan",
 "ok": false
 },
 {
-"t": "Let each CHW choose her own",
+"t": "Let each CHW choose the three that matter most in her own community",
 "ok": false
 },
 {
-"t": "Choose the eleven cheapest",
+"t": "Rank the eleven by cost, and begin with the cheapest ones in year one",
 "ok": false
 }
 ]
@@ -246,15 +246,15 @@
 "ok": true
 },
 {
-"t": "A surgical unit: wanted by leaders, but beyond the program's means",
+"t": "A surgical unit at the health center: leaders want it, and it would treat the most serious cases, though it is beyond the program's means and staff",
 "ok": false
 },
 {
-"t": "A campaign on a rare disease: easy to deliver, but not a cause of death here",
+"t": "A campaign on a rare disease: it is easy to deliver, a partner has offered the materials, and families would welcome it, though it is not a cause of death here",
 "ok": false
 },
 {
-"t": "A new uniform for CHWs",
+"t": "A new uniform and bag for every CHW: it is easy to deliver, the CHWs want it, and families would recognize them, though it acts on no cause of death",
 "ok": false
 }
 ]
@@ -272,15 +272,15 @@
 "ok": true
 },
 {
-"t": "Start at once, since the data support it",
+"t": "Start at once in every community, since the data support it",
 "ok": false
 },
 {
-"t": "Abandon it",
+"t": "Abandon it, and choose an intervention that families already accept",
 "ok": false
 },
 {
-"t": "Offer payment to families who accept",
+"t": "Offer a small payment or a gift to each family that accepts it",
 "ok": false
 }
 ]
@@ -298,15 +298,15 @@
 "ok": true
 },
 {
-"t": "\"Children immunized this year: 410\"",
+"t": "\"Number of children 12 to 23 months who were fully immunized this year, counted from the health center's register: 410 children\"",
 "ok": false
 },
 {
-"t": "\"Good immunization coverage in all villages\"",
+"t": "\"Immunization coverage is good in all villages of the project area, as judged by the supervisors at their visits this year\"",
 "ok": false
 },
 {
-"t": "\"Percentage of children who are healthy\"",
+"t": "\"Percentage of children 12 to 23 months who are healthy, as reported by the mother, among all the children seen at home visits\"",
 "ok": false
 }
 ]
@@ -340,15 +340,15 @@
 "ok": true
 },
 {
-"t": "The CHWs worked very hard",
+"t": "The CHWs worked very hard and reached more children than planned",
 "ok": false
 },
 {
-"t": "Children were given extra doses",
+"t": "Some children were given two doses, and each dose was counted once",
 "ok": false
 },
 {
-"t": "Coverage above 100 percent is normal",
+"t": "Coverage above 100 percent is normal when a campaign has gone well",
 "ok": false
 }
 ]
@@ -369,15 +369,15 @@
 "ok": true
 },
 {
-"t": "100 is too many",
+"t": "A sample of 100 is larger than needed, so the survey will cost too much",
 "ok": false
 },
 {
-"t": "Mothers of children under two cannot answer",
+"t": "Mothers of children under two cannot recall how they fed the child at first",
 "ok": false
 },
 {
-"t": "There is no problem",
+"t": "There is no problem. One hundred mothers is enough for any indicator",
 "ok": false
 }
 ]
@@ -398,15 +398,15 @@
 "ok": true
 },
 {
-"t": "All mothers in the sample",
+"t": "All mothers in the sample, whether or not the child was ill",
 "ok": false
 },
 {
-"t": "Mothers of newborns only",
+"t": "Mothers of newborns only, since diarrhea is most dangerous for them",
 "ok": false
 },
 {
-"t": "Fathers",
+"t": "Fathers, because they decide whether the child is taken for care",
 "ok": false
 }
 ]
@@ -458,15 +458,15 @@
 "ok": true
 },
 {
-"t": "Halve the sample",
+"t": "Halve the sample, so that the survey still ends on the planned day",
 "ok": false
 },
 {
-"t": "Tell interviewers to hurry",
+"t": "Tell the interviewers to read faster and to skip the greeting",
 "ok": false
 },
 {
-"t": "Skip the training to save days",
+"t": "Cut the training to one day, and use the days saved for interviews",
 "ok": false
 }
 ]
@@ -487,15 +487,15 @@
 "ok": true
 },
 {
-"t": "\"Exactly 48 percent of mothers know two danger signs.\"",
+"t": "\"Exactly 48 percent of mothers in the area know two danger signs. The survey measured it.\"",
 "ok": false
 },
 {
-"t": "\"Between 38 and 58 mothers were asked.\"",
+"t": "\"Between 38 and 58 mothers were asked, and 48 percent of them knew two danger signs.\"",
 "ok": false
 },
 {
-"t": "\"The survey is unreliable and should be ignored.\"",
+"t": "\"A range as wide as 38 to 58 shows that the survey is unreliable and should be ignored.\"",
 "ok": false
 }
 ]
@@ -516,15 +516,15 @@
 "ok": true
 },
 {
-"t": "A rise of exactly 8 points",
+"t": "A rise of 8 points, from 52 to 60, since the surveys were alike",
 "ok": false
 },
 {
-"t": "A fall",
+"t": "A fall, because the later range begins below the first figure",
 "ok": false
 },
 {
-"t": "Proof that the program works",
+"t": "Proof that the program works, since the later figure is higher",
 "ok": false
 }
 ]
@@ -545,15 +545,15 @@
 "ok": true
 },
 {
-"t": "Immunization, because it is the best result",
+"t": "Immunization: it is the best result, and success should be built on",
 "ok": false
 },
 {
-"t": "Hand-washing, because 80 is not 100",
+"t": "Hand-washing: 80 is not 100, and it is the cheapest to improve",
 "ok": false
 },
 {
-"t": "All three equally",
+"t": "All three equally, so that no indicator is seen to be neglected",
 "ok": false
 }
 ]
@@ -574,15 +574,15 @@
 "ok": true
 },
 {
-"t": "Start studies on all three at once",
+"t": "Start studies of the reasons for all three behaviors at the same time",
 "ok": false
 },
 {
-"t": "Teach families about nets without finding the reason",
+"t": "Teach every family about nets now, and look for the reasons afterward",
 "ok": false
 },
 {
-"t": "Repeat the KPC",
+"t": "Repeat the KPC with a larger sample, to be sure the figure is right",
 "ok": false
 }
 ]

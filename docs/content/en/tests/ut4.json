@@ -32,15 +32,15 @@
 "ok": true
 },
 {
-"t": "Praise the first area for its low birth rate",
+"t": "Praise the first area for its low birth rate, and ask what it is doing well",
 "ok": false
 },
 {
-"t": "Wait for the yearly census update",
+"t": "Wait for the yearly census update, which will count the births again",
 "ok": false
 },
 {
-"t": "Average the two areas and report that all is well",
+"t": "Average the two areas, which gives about 6 a month, and report it",
 "ok": false
 }
 ]
@@ -58,15 +58,15 @@
 "ok": true
 },
 {
-"t": "The census update is wrong",
+"t": "The census update is wrong, because mothers recall deaths that were long ago",
 "ok": false
 },
 {
-"t": "Deaths fell by almost half",
+"t": "Child deaths fell by almost half in the year, from 14 to 8, a good result",
 "ok": false
 },
 {
-"t": "The register is complete",
+"t": "The register is complete, and the other 6 deaths belong to another area",
 "ok": false
 }
 ]
@@ -136,15 +136,15 @@
 "ok": true
 },
 {
-"t": "Teach mothers the danger signs again",
+"t": "Teach the mothers the danger signs again at every visit, since a mother who knows the signs well will leave sooner",
 "ok": false
 },
 {
-"t": "Buy an ambulance",
+"t": "Ask the committee to arrange transport that is ready day and night, since the delay was in reaching the facility",
 "ok": false
 },
 {
-"t": "Ask the health center to open at night",
+"t": "Ask the health center to stay open at night and to receive referred families first, since care came too late",
 "ok": false
 }
 ]
@@ -162,15 +162,15 @@
 "ok": true
 },
 {
-"t": "The twelve-month-old with the overdue vaccine",
+"t": "The twelve-month-old child with the overdue vaccine",
 "ok": false
 },
 {
-"t": "The six-month visit",
+"t": "The child whose six-month visit is due this week",
 "ok": false
 },
 {
-"t": "Whoever lives nearest",
+"t": "Whoever lives nearest, to save walking time today",
 "ok": false
 }
 ]
@@ -188,15 +188,15 @@
 "ok": true
 },
 {
-"t": "The six-month visit",
+"t": "The six-month visit that is due this week",
 "ok": false
 },
 {
-"t": "The overdue vaccine",
+"t": "The twelve-month-old with the overdue vaccine",
 "ok": false
 },
 {
-"t": "Lunch with the volunteer",
+"t": "The volunteer, to plan the week's Care Group",
 "ok": false
 }
 ]
@@ -214,15 +214,15 @@
 "ok": true
 },
 {
-"t": "Teaches about hand-washing and returns next month",
+"t": "Gives the lesson planned for this visit, and returns in a month as scheduled",
 "ok": false
 },
 {
-"t": "Advises rest and fluids at home",
+"t": "Advises rest and more fluids at home, and asks the mother to watch the child",
 "ok": false
 },
 {
-"t": "Counts again tomorrow",
+"t": "Notes the count in the register, and comes back tomorrow to count again",
 "ok": false
 }
 ]
@@ -240,15 +240,15 @@
 "ok": true
 },
 {
-"t": "She rests and drinks water",
+"t": "She rests with her feet raised and drinks more water until the swelling goes down",
 "ok": false
 },
 {
-"t": "The volunteer notes it for the next group session",
+"t": "The volunteer notes it, and reports it at the next Care Group meeting",
 "ok": false
 },
 {
-"t": "She waits for her next antenatal visit",
+"t": "She tells the midwife about it at her next antenatal visit",
 "ok": false
 }
 ]
@@ -266,15 +266,15 @@
 "ok": true
 },
 {
-"t": "Gives advice on home fluids and returns in two days",
+"t": "Since the facility is far, teaches the mother which fluids to give at home, and returns in two days to see how the child is",
 "ok": false
 },
 {
-"t": "Tells her to stop all fluids",
+"t": "Explains that fluids make diarrhea worse, tells the mother to stop them for a day, and returns tomorrow to check the child",
 "ok": false
 },
 {
-"t": "Gives her medicine from the market",
+"t": "Helps the mother to buy a medicine for diarrhea at the market today, so that the child need not make the long journey",
 "ok": false
 }
 ]
@@ -292,15 +292,15 @@
 "ok": true
 },
 {
-"t": "Tell the mother more firmly",
+"t": "Tell the mother more firmly, and explain again why a young baby needs only breast milk",
 "ok": false
 },
 {
-"t": "Report the mother to the village leader",
+"t": "Report the family to the village leader, who can speak to the grandmother about it",
 "ok": false
 },
 {
-"t": "Stop raising the subject",
+"t": "Stop raising the subject, since the mother has shown that she will not change",
 "ok": false
 }
 ]
@@ -318,15 +318,15 @@
 "ok": true
 },
 {
-"t": "\"Then your children will be ill, and it will be your fault.\"",
+"t": "\"Then your children will be ill again, and you will know the reason why.\"",
 "ok": false
 },
 {
-"t": "\"Soap is not expensive.\"",
+"t": "\"Soap costs less than medicine. Please buy it before my next visit.\"",
 "ok": false
 },
 {
-"t": "\"I will note that you refused.\"",
+"t": "\"I will note in the register that your family refused this practice.\"",
 "ok": false
 }
 ]
@@ -360,15 +360,15 @@
 "ok": true
 },
 {
-"t": "Cut each visit to fifteen minutes",
+"t": "Cut each visit to fifteen minutes, so that 90 visits fit into a month",
 "ok": false
 },
 {
-"t": "Drop the visits in the first week of life",
+"t": "Drop the visits in the first week of life, which are the hardest to fit",
 "ok": false
 },
 {
-"t": "Ask CHWs to work every day of the month",
+"t": "Ask the CHWs to work every day of the month until the load is cleared",
 "ok": false
 }
 ]
@@ -386,15 +386,15 @@
 "ok": true
 },
 {
-"t": "More picture pages",
+"t": "Picture pages on referral, so that families can explain to the nurse why they came",
 "ok": false
 },
 {
-"t": "A longer visit",
+"t": "A longer home visit, so that the CHW has time to prepare the family for the journey",
 "ok": false
 },
 {
-"t": "A second supervisor",
+"t": "A second supervisor, so that each referral can be checked before the family sets out",
 "ok": false
 }
 ]
@@ -428,15 +428,15 @@
 "ok": true
 },
 {
-"t": "The program is doing well everywhere",
+"t": "At 85 percent the program is doing well, and no area needs attention",
 "ok": false
 },
 {
-"t": "The three best areas should be given more households",
+"t": "The three best areas should be given households from the fourth area",
 "ok": false
 },
 {
-"t": "The figures must be wrong",
+"t": "The figure of 58 must be an error, since the other three agree so well",
 "ok": false
 }
 ]
@@ -454,15 +454,15 @@
 "ok": true
 },
 {
-"t": "Those villages have no high-risk families",
+"t": "Those two villages have few high-risk families, so the missed visits matter little there",
 "ok": false
 },
 {
-"t": "The census was wrong",
+"t": "The census was wrong about those two villages, and their families should be taken off her list",
 "ok": false
 },
 {
-"t": "The CHW should be dismissed at once",
+"t": "The CHW is choosing the easy visits. She should be dismissed, and a new CHW chosen for the area",
 "ok": false
 }
 ]

@@ -15,16 +15,16 @@ CALC[13.4]: A CHW's area has 3,600 people. The birth rate is 30 for every 1,000 
 
 MCQ[13.4]: An area expects 9 births a month. Over the last three months it registered 3, 4 and 2. A neighboring area of the same size registered 9, 8 and 10. What should the supervisor do?
 + Visit the first area to find out which births are being missed, and why
-- Praise the first area for its low birth rate
-- Wait for the yearly census update
-- Average the two areas and report that all is well
+- Praise the first area for its low birth rate, and ask what it is doing well
+- Wait for the yearly census update, which will count the births again
+- Average the two areas, which gives about 6 a month, and report it
 ! Nine births where 27 were expected is not chance. An area that misses births will miss deaths too.
 
 MCQ[13.4]: A yearly census update finds 14 child deaths in the past year. The death register holds 8 of them. What does this show?
 + The routine system missed almost half the deaths, so the reported death rate is too low
-- The census update is wrong
-- Deaths fell by almost half
-- The register is complete
+- The census update is wrong, because mothers recall deaths that were long ago
+- Child deaths fell by almost half in the year, from 14 to 8, a good result
+- The register is complete, and the other 6 deaths belong to another area
 ! A second, independent look shows what routine registration missed. Find out which deaths, and where.
 
 MCQ[13.6]: A mother noticed on Monday that her baby had stopped feeding. She thought he was tired. On Tuesday evening she saw that he was very ill and went at once to the health center, where he was treated within minutes. Which delay does this account show?
@@ -43,58 +43,58 @@ MCQ[13.6]: A family saw at once that their child was in danger and decided to go
 
 MCQ[13.6]: Three verbal autopsies in one quarter show the same thing: the mother wanted to go, and the family waited a day for the husband or grandfather to agree. What should the program change?
 + Include husbands and elders in teaching about danger signs, and help families agree in advance who may decide in an emergency
-- Teach mothers the danger signs again
-- Buy an ambulance
-- Ask the health center to open at night
+- Teach the mothers the danger signs again at every visit, since a mother who knows the signs well will leave sooner
+- Ask the committee to arrange transport that is ready day and night, since the delay was in reaching the facility
+- Ask the health center to stay open at night and to receive referred families first, since care came too late
 ! The delay is in deciding. The people who decide have not been reached.
 
 MCQ[14.4]: A CHW's list on Monday morning holds: a twelve-month-old with an overdue vaccine; a woman who gave birth on Saturday; a child referred on Thursday with no news; a six-month visit due this week. Whom does she see first?
 + The woman who gave birth on Saturday, and her baby
-- The twelve-month-old with the overdue vaccine
-- The six-month visit
-- Whoever lives nearest
+- The twelve-month-old child with the overdue vaccine
+- The child whose six-month visit is due this week
+- Whoever lives nearest, to save walking time today
 ! No danger sign has been reported today, so the newborn in the first week comes first. The open referral is next.
 
 MCQ[14.4]: The same CHW finishes the newborn visit. Which is next?
 + The child referred on Thursday with no news
-- The six-month visit
-- The overdue vaccine
-- Lunch with the volunteer
+- The six-month visit that is due this week
+- The twelve-month-old with the overdue vaccine
+- The volunteer, to plan the week's Care Group
 ! A referral not yet completed comes before overdue and routine visits.
 
 MCQ[14.5]: At a visit, a child of 18 months has had a cough for three days. The CHW counts 46 breaths in one minute while the child is calm. What does she do?
 + Tells the family this is a danger sign and helps them go to the health facility now
-- Teaches about hand-washing and returns next month
-- Advises rest and fluids at home
-- Counts again tomorrow
+- Gives the lesson planned for this visit, and returns in a month as scheduled
+- Advises rest and more fluids at home, and asks the mother to watch the child
+- Notes the count in the register, and comes back tomorrow to count again
 ! From one year to four years, 40 or more breaths a minute is fast breathing, a danger sign.
 
 MCQ[14.5]: A woman who is eight months pregnant tells the volunteer that her face and hands are swollen and she has had a severe headache since yesterday. What should happen?
 + She goes to the health facility now, and the volunteer tells her CHW the same day
-- She rests and drinks water
-- The volunteer notes it for the next group session
-- She waits for her next antenatal visit
+- She rests with her feet raised and drinks more water until the swelling goes down
+- The volunteer notes it, and reports it at the next Care Group meeting
+- She tells the midwife about it at her next antenatal visit
 ! Swelling of the face or hands and a severe headache are danger signs in pregnancy.
 
 MCQ[14.5]: A child with diarrhea has sunken eyes. The mother says the health facility is far and asks for advice on what to give at home. What does the CHW do?
 + Explains that this is a danger sign, helps the family leave now, and tells the mother to give small sips of rehydration solution on the way
-- Gives advice on home fluids and returns in two days
-- Tells her to stop all fluids
-- Gives her medicine from the market
+- Since the facility is far, teaches the mother which fluids to give at home, and returns in two days to see how the child is
+- Explains that fluids make diarrhea worse, tells the mother to stop them for a day, and returns tomorrow to check the child
+- Helps the mother to buy a medicine for diarrhea at the market today, so that the child need not make the long journey
 ! Either sign of dehydration with diarrhea is a danger sign. Workers assess, refer and counsel.
 
 MCQ[14.6]: A CHW has told a mother at three visits to stop giving her two-month-old baby porridge. The mother agrees each time, and the baby is still given porridge. The baby's grandmother prepares the food. What should the CHW do at the next visit?
 + Ask to talk with the grandmother too, thank her for her care, explain the reason, and ask for her help
-- Tell the mother more firmly
-- Report the mother to the village leader
-- Stop raising the subject
+- Tell the mother more firmly, and explain again why a young baby needs only breast milk
+- Report the family to the village leader, who can speak to the grandmother about it
+- Stop raising the subject, since the mother has shown that she will not change
 ! The person who decides has not been part of the conversation.
 
 MCQ[14.6]: A father says: "We cannot buy soap every week." Which reply fits the eight steps of a visit?
 + "What could we use that you already have? Let us find one thing you can try before I come again."
-- "Then your children will be ill, and it will be your fault."
-- "Soap is not expensive."
-- "I will note that you refused."
+- "Then your children will be ill again, and you will know the reason why."
+- "Soap costs less than medicine. Please buy it before my next visit."
+- "I will note in the register that your family refused this practice."
 ! Step five asks what makes the practice hard and solves it together. Step six agrees on one small action.
 
 CALC[14.8]: A program has 720 enrolled households and 6 CHWs who share them equally. Each household receives 11 scheduled visits over about 30 months. About how many scheduled visits does each CHW make in a month?
@@ -103,16 +103,16 @@ CALC[14.8]: A program has 720 enrolled households and 6 CHWs who share them equa
 
 MCQ[14.8]: A manager finds that each CHW would need to make 90 scheduled visits a month, each of an hour, with long walks between homes. What should she do?
 + Add CHWs or reduce each CHW's area until the load can be carried
-- Cut each visit to fifteen minutes
-- Drop the visits in the first week of life
-- Ask CHWs to work every day of the month
+- Cut each visit to fifteen minutes, so that 90 visits fit into a month
+- Drop the visits in the first week of life, which are the hardest to fit
+- Ask the CHWs to work every day of the month until the load is cleared
 ! Shorter visits and skipped newborn visits remove the benefit. Fit the number of workers to the number of households.
 
 MCQ[14.8]: A program begins referring sick children. In the first month, six families report that the health center sent them away. What was missing from the set-up?
 + An agreement with the health facility on how referred children are received, and how word comes back
-- More picture pages
-- A longer visit
-- A second supervisor
+- Picture pages on referral, so that families can explain to the nurse why they came
+- A longer home visit, so that the CHW has time to prepare the family for the journey
+- A second supervisor, so that each referral can be checked before the family sets out
 ! A referral needs somewhere to go. The link with the facility is part of the visit system.
 
 CALC[14.9]: An area has 60 newborns in a quarter. 33 were visited at home within two days of birth. What is the coverage?
@@ -121,14 +121,14 @@ CALC[14.9]: An area has 60 newborns in a quarter. 33 were visited at home within
 
 MCQ[14.9]: Coverage of high-risk families visited as planned is 85 percent for the whole program. By area it is 96, 94, 91 and 58 percent. What is the right reading?
 + One area is failing its high-risk families, and the overall figure hides it
-- The program is doing well everywhere
-- The three best areas should be given more households
-- The figures must be wrong
+- At 85 percent the program is doing well, and no area needs attention
+- The three best areas should be given households from the fourth area
+- The figure of 58 must be an error, since the other three agree so well
 ! Always look beneath a whole-program figure. Then ask for the names of the families not visited in that area.
 
 MCQ[14.9]: In the weak area, the families not visited are almost all in the two villages farthest from the CHW's home. What does this suggest?
 + Distance is setting the order of visits. The CHW needs help with transport, or the area needs to be divided
-- Those villages have no high-risk families
-- The census was wrong
-- The CHW should be dismissed at once
+- Those two villages have few high-risk families, so the missed visits matter little there
+- The census was wrong about those two villages, and their families should be taken off her list
+- The CHW is choosing the easy visits. She should be dismissed, and a new CHW chosen for the area
 ! The farthest homes are easily left for another day. Solve the cause before judging the worker.

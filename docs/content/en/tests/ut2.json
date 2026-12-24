@@ -75,15 +75,15 @@
 "ok": true
 },
 {
-"t": "The calculator is wrong. Ignore the panel",
+"t": "The calculator has a fault in its staffing steps. Ignore the panel and enter the hand count in the budget lines",
 "ok": false
 },
 {
-"t": "The panel shows supervisors, not CHWs",
+"t": "The panel is showing supervisors and not CHWs. Read the next line of the panel, and check that it gives 60",
 "ok": false
 },
 {
-"t": "Accept 20, because it costs less",
+"t": "A hand count is less exact than the calculator. Accept 20 CHWs, which also brings the total within the funding",
 "ok": false
 }
 ]
@@ -104,15 +104,15 @@
 "ok": true
 },
 {
-"t": "Accept all three",
+"t": "Accept all three. Each one lowers the total, and together they bring the plan within the funding",
 "ok": false
 },
 {
-"t": "Accept only the 20 households for each volunteer",
+"t": "Accept only the first. Twenty households for each volunteer costs families least, and it saves the most",
 "ok": false
 },
 {
-"t": "Accept only the end of supervision visits",
+"t": "Accept only the second. Supervisors can check the registers at the office instead of in the field",
 "ok": false
 }
 ]
@@ -133,15 +133,15 @@
 "ok": true
 },
 {
-"t": "The calculator has a fault",
+"t": "The calculator has a fault in this line. Work out the saving by hand, and use that figure in the plan instead",
 "ok": false
 },
 {
-"t": "Volunteers are the largest cost, so the saving should be large",
+"t": "Volunteers are the largest cost in the budget, so the saving should be large. Check the unit cost that was entered",
 "ok": false
 },
 {
-"t": "It shows volunteers are not needed",
+"t": "The total hardly changes, which shows that volunteers add little. Plan the project with CHW home visits alone",
 "ok": false
 }
 ]
@@ -159,15 +159,15 @@
 "ok": true
 },
 {
-"t": "\"We promise a borehole within the year.\"",
+"t": "\"We are not like the last project. We promise you a borehole within the year, and we will sign that promise here in front of the leaders and the whole assembly today.\"",
 "ok": false
 },
 {
-"t": "\"We are not like the last project.\"",
+"t": "\"We are not like the last project. We keep our word. You will see for yourselves when the work begins, and then you will not need to ask us what we promise.\"",
 "ok": false
 },
 {
-"t": "\"That is a matter for your leaders, not for us.\"",
+"t": "\"That is a matter between you and the last project. Your leaders have invited us, and the details of what we will do have been agreed with them. Please ask them.\"",
 "ok": false
 }
 ]
@@ -185,15 +185,15 @@
 "ok": true
 },
 {
-"t": "Give the full twenty minutes, so that nothing is left out",
+"t": "Give the full twenty minutes, so that nothing is left out. The assembly deserves the same facts as the district office",
 "ok": false
 },
 {
-"t": "Send the slides to the chief and do not attend",
+"t": "Send the maps and the statistics to the chief beforehand, and let him present them to the assembly in his own way",
 "ok": false
 },
 {
-"t": "Read the project proposal aloud",
+"t": "Read the summary of the project proposal aloud, so that the assembly hears exactly what the funder was told",
 "ok": false
 }
 ]
@@ -211,15 +211,15 @@
 "ok": true
 },
 {
-"t": "The community has agreed",
+"t": "The community has agreed. \"We have heard you\" is how a chief gives consent, and you can plan the mapping with the leaders tomorrow",
 "ok": false
 },
 {
-"t": "The community has refused",
+"t": "The community has refused. Silence after a talk means that people are against it. Thank them, and choose another community",
 "ok": false
 },
 {
-"t": "The talk was too short",
+"t": "The talk was too short for people to understand. Ask the chief to call a second assembly, and give the full version with the maps",
 "ok": false
 }
 ]
@@ -240,15 +240,15 @@
 "ok": true
 },
 {
-"t": "Nothing. A spoken offer from the district is enough",
+"t": "Nothing more. A spoken offer from the district health office is binding, and asking for it in writing would show distrust",
 "ok": false
 },
 {
-"t": "Whether the nurses will accept lower pay",
+"t": "Whether the nurses will accept the project's rate of pay, and whether the district will go on paying their salaries",
 "ok": false
 },
 {
-"t": "Whether the nurses can also do the census",
+"t": "Whether the nurses can also lead the census and the mapping, so that the project needs fewer staff of its own",
 "ok": false
 }
 ]
@@ -269,15 +269,15 @@
 "ok": true
 },
 {
-"t": "All three",
+"t": "All three. A partner who offers something should not be refused, and each offer lowers what the project must pay",
 "ok": false
 },
 {
-"t": "Only the fee, because it is certain",
+"t": "The fee for each home visit only, because it is the one offer that is certain and brings money in every month",
 "ok": false
 },
 {
-"t": "None",
+"t": "None of them. A project should pay all its own costs, so that it does not depend on anyone else",
 "ok": false
 }
 ]
@@ -295,15 +295,15 @@
 "ok": true
 },
 {
-"t": "One household numbered 88",
+"t": "One household, numbered 88: the widow and both sons' families live under one roof and are one family",
 "ok": false
 },
 {
-"t": "Three households: 88, 89 and 90",
+"t": "Three households, numbered 88, 89 and 90: the widow, the elder son's family and the younger son's family",
 "ok": false
 },
 {
-"t": "Three households: 88A, 88B and 88C",
+"t": "Three households: 88A for the widow, 88B for the elder son's family, 88C for the younger son's family",
 "ok": false
 }
 ]
@@ -321,15 +321,15 @@
 "ok": true
 },
 {
-"t": "Nothing went wrong. Two houses may share a number",
+"t": "Nothing went wrong. Two houses may share a number when they are in different parts of the village. Note the path on both records and go on",
 "ok": false
 },
 {
-"t": "One of the houses must be left out of the census",
+"t": "A number can be used only once. The house that was painted second is left out of the census, and its family is added at the next update",
 "ok": false
 },
 {
-"t": "Both houses are renumbered 150A and 150B",
+"t": "The teams worked too close together. Both houses keep the number, with a letter: 150A and 150B, as for two households in one building",
 "ok": false
 }
 ]
@@ -347,15 +347,15 @@
 "ok": true
 },
 {
-"t": "Each building should have two numbers",
+"t": "One number for each building is too few. Each should have two numbers, one for sleeping and one for cooking, so that none is missed",
 "ok": false
 },
 {
-"t": "Buildings around a yard are never numbered",
+"t": "Buildings around a shared yard are never numbered. The team paints one number on the gate, and it counts as four households on the form",
 "ok": false
 },
 {
-"t": "It is not a mistake",
+"t": "It is not a mistake. Four buildings are four households, and the count of households in the village should show every building in it",
 "ok": false
 }
 ]
@@ -373,15 +373,15 @@
 "ok": true
 },
 {
-"t": "List every member of every household, whatever the time needed",
+"t": "List every member of every household, and ask for four more weeks. A census that leaves people out is not a census",
 "ok": false
 },
 {
-"t": "Visit only houses known to have a baby",
+"t": "List pregnant women and children under two. Visit only the houses where leaders say there is a pregnancy or a baby",
 "ok": false
 },
 {
-"t": "Skip the census and begin home visits",
+"t": "Skip the census, since the time is short. Begin home visits, and add each family to the register when it is met",
 "ok": false
 }
 ]
@@ -399,15 +399,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The list of adults already exists",
+"t": "Nothing changes. The adults were counted at every house, so the list that the district needs already exists",
 "ok": false
 },
 {
-"t": "Blood pressure checks are impossible",
+"t": "Blood pressure checks are not possible in this project, because a census, once done, cannot be widened later",
 "ok": false
 },
 {
-"t": "The first census was wasted",
+"t": "The first census was wasted. The team must throw away its register and begin again with a new map and new numbers",
 "ok": false
 }
 ]
@@ -425,15 +425,15 @@
 "ok": true
 },
 {
-"t": "Fills in the form from what she said",
+"t": "Fills in the form from what she said, marks it \"to be confirmed\", and enrolls the mother as a pregnant woman",
 "ok": false
 },
 {
-"t": "Records a refusal",
+"t": "Records a refusal, because no adult gave consent, and moves on to the next house on the map",
 "ok": false
 },
 {
-"t": "Leaves the house off the list",
+"t": "Leaves the house off the list for now. A family that is not at home is added at the next yearly update",
 "ok": false
 }
 ]
@@ -451,15 +451,15 @@
 "ok": true
 },
 {
-"t": "As a stillbirth",
+"t": "As a stillbirth, because the mother herself says that the baby was born dead",
 "ok": false
 },
 {
-"t": "It is not recorded",
+"t": "It is not recorded, because the baby lived for only a few minutes",
 "ok": false
 },
 {
-"t": "As a miscarriage",
+"t": "As a miscarriage, because the baby did not survive the day of birth",
 "ok": false
 }
 ]
@@ -477,15 +477,15 @@
 "ok": true
 },
 {
-"t": "Close the block. Twelve houses do not matter",
+"t": "Close the block as the supervisor suggests. Twelve houses in a whole block will not change the figures",
 "ok": false
 },
 {
-"t": "Fill in the forms from the neighbors' accounts",
+"t": "Fill in the twelve forms from what the neighbors say about each family, and mark them as complete",
 "ok": false
 },
 {
-"t": "Remove the twelve houses from the map",
+"t": "Mark the twelve houses as empty on the map, since nobody was found there on three visits",
 "ok": false
 }
 ]
@@ -531,15 +531,15 @@
 "ok": true
 },
 {
-"t": "There is no risk",
+"t": "There is no real risk. Three weeks is a short time, and trained teams do not forget. Start when the tablets arrive",
 "ok": false
 },
 {
-"t": "The risk is that families will move away in three weeks",
+"t": "The risk is that families will move away in the three weeks. Begin the census now on paper, without the practice on tablets",
 "ok": false
 },
 {
-"t": "The risk is that the map will fade",
+"t": "The risk is that the house numbers will fade in three weeks. Send the teams to repaint them while they wait for the tablets",
 "ok": false
 }
 ]

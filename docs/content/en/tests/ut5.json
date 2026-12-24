@@ -58,15 +58,15 @@
 "ok": true
 },
 {
-"t": "Shorten each observation to ten minutes",
+"t": "Shorten each observation to ten minutes, so that all the visits fit into 22 days",
 "ok": false
 },
 {
-"t": "Stop writing reports",
+"t": "Stop writing the monthly report, and use the days saved for supervision visits",
 "ok": false
 },
 {
-"t": "Record the visits as made",
+"t": "Make the visits that fit, and record the others as made by telephone",
 "ok": false
 }
 ]
@@ -116,15 +116,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The score is 50 percent",
+"t": "Nothing went wrong. Fifteen \"yes\" out of 30 items is 50 percent",
 "ok": false
 },
 {
-"t": "She should have counted \"does not apply\" as \"yes\"",
+"t": "She should have counted \"does not apply\" as \"yes\", which gives 83 percent",
 "ok": false
 },
 {
-"t": "She should have counted \"does not apply\" as \"no\"",
+"t": "She should have counted \"does not apply\" as \"no\", which gives 15 out of 30",
 "ok": false
 }
 ]
@@ -142,15 +142,15 @@
 "ok": true
 },
 {
-"t": "Train all six again on the whole visit",
+"t": "A new training for all six on the whole home visit",
 "ok": false
 },
 {
-"t": "Change the checklist",
+"t": "A shorter checklist, so that the low score rises",
 "ok": false
 },
 {
-"t": "Dismiss the one CHW",
+"t": "Dismissal of the one CHW, as a lesson to the others",
 "ok": false
 }
 ]
@@ -168,15 +168,15 @@
 "ok": true
 },
 {
-"t": "Coach the one low scorer only",
+"t": "Coach the one low scorer only, since the other seven scored above 80 percent",
 "ok": false
 },
 {
-"t": "Take no action, since scores are high",
+"t": "Take no action, since seven of the eight scores are above the goal of 80",
 "ok": false
 },
 {
-"t": "Remove the item from the checklist",
+"t": "Remove that item from the checklist, since almost no one can meet it",
 "ok": false
 }
 ]
@@ -194,15 +194,15 @@
 "ok": true
 },
 {
-"t": "Deaths are spread evenly across ages",
+"t": "Deaths are spread fairly evenly across the three age groups in the table",
 "ok": false
 },
 {
-"t": "Older children are at greatest risk",
+"t": "Children from one to four years are at the greatest risk in this area",
 "ok": false
 },
 {
-"t": "Nothing can be said from 28 deaths",
+"t": "Nothing can be said about ages from as few as 28 deaths in one year",
 "ok": false
 }
 ]
@@ -220,15 +220,15 @@
 "ok": true
 },
 {
-"t": "Malaria and unknown causes account for 6 deaths",
+"t": "Malaria and unknown causes account for 6 of the 32 deaths",
 "ok": false
 },
 {
-"t": "Diarrhea is the leading cause",
+"t": "Diarrhea is the leading cause, with 6 of the 32 deaths",
 "ok": false
 },
 {
-"t": "No cause stands out",
+"t": "No cause stands out, since each has fewer than half the deaths",
 "ok": false
 }
 ]
@@ -246,15 +246,15 @@
 "ok": true
 },
 {
-"t": "Ask the health center to buy more medicines",
+"t": "Ask the health center to keep more medicines for newborns in stock, and check its supplies at each review",
 "ok": false
 },
 {
-"t": "Hire a vehicle for referrals",
+"t": "Hire a vehicle that is ready day and night for referrals, and tell every family how to call for it",
 "ok": false
 },
 {
-"t": "Hold the review less often",
+"t": "Hold the review once a year instead of each quarter, so that there are more deaths to compare",
 "ok": false
 }
 ]
@@ -272,15 +272,15 @@
 "ok": true
 },
 {
-"t": "A longer discussion",
+"t": "A longer discussion of what \"referral\" means for the team",
 "ok": false
 },
 {
-"t": "A larger budget",
+"t": "A larger budget line for referral, agreed with the funder",
 "ok": false
 },
 {
-"t": "More deaths to study",
+"t": "More deaths to study before any plan could be written down",
 "ok": false
 }
 ]
@@ -298,15 +298,15 @@
 "ok": true
 },
 {
-"t": "An indicator in trouble across the program",
+"t": "An indicator in trouble across the whole program: look at how it is taught",
 "ok": false
 },
 {
-"t": "A mistake in one cell",
+"t": "A mistake in one cell of the table, which should be counted again",
 "ok": false
 },
 {
-"t": "Nothing, without a survey",
+"t": "Nothing can be read from a table like this until a survey is done",
 "ok": false
 }
 ]
@@ -324,15 +324,15 @@
 "ok": true
 },
 {
-"t": "In the third area",
+"t": "In the third area, which has the highest figure and hides the others",
 "ok": false
 },
 {
-"t": "In the first area's team",
+"t": "In the first area's team, whose figure sits between the other two",
 "ok": false
 },
 {
-"t": "Nowhere, since the areas are alike",
+"t": "Nowhere. The three areas are alike, so there is nothing to act on",
 "ok": false
 }
 ]
@@ -353,15 +353,15 @@
 "ok": true
 },
 {
-"t": "Yes. The program reduced deaths by 36 percent",
+"t": "Yes. Deaths fell from 11 to 7, which is 36 percent, and each one was registered, so it can be reported",
 "ok": false
 },
 {
-"t": "The registers must be wrong",
+"t": "A fall as large as that in one year is not possible, so the registers must have missed deaths",
 "ok": false
 },
 {
-"t": "Deaths will fall by the same amount next year",
+"t": "Yes, and at this pace deaths will fall by the same amount next year, to 3 or 4",
 "ok": false
 }
 ]
@@ -382,15 +382,15 @@
 "ok": true
 },
 {
-"t": "The program caused more deaths",
+"t": "The program's work did harm in its second year, and child deaths rose",
 "ok": false
 },
 {
-"t": "Coverage does harm",
+"t": "Higher coverage brought more illness to light, and so more deaths",
 "ok": false
 },
 {
-"t": "The population doubled",
+"t": "The population doubled in the second year, which doubled the rate",
 "ok": false
 }
 ]
@@ -411,15 +411,15 @@
 "ok": true
 },
 {
-"t": "The district creates ten new posts for supervisors of volunteers",
+"t": "The district creates ten new posts for supervisors of volunteers, with a budget line of their own each year",
 "ok": false
 },
 {
-"t": "The project's supervisors go on working without pay",
+"t": "The project's own supervisors go on observing volunteers as before, without pay, after the funding ends",
 "ok": false
 },
 {
-"t": "The district takes over in the final week",
+"t": "The district takes over all supervision in the final week, after one day of orientation for its nurses",
 "ok": false
 }
 ]
@@ -440,15 +440,15 @@
 "ok": true
 },
 {
-"t": "All eleven visits, since fewer would be a failure",
+"t": "All eleven visits of an hour, written into the plan as they are, since any fewer would be a failure",
 "ok": false
 },
 {
-"t": "No visits at all",
+"t": "No home visits at all, since workers with many other duties cannot be asked to make any of them",
 "ok": false
 },
 {
-"t": "That the project pays the government workers to make them",
+"t": "All eleven visits, with the project paying the government workers for each one until its funding ends",
 "ok": false
 }
 ]
@@ -469,15 +469,15 @@
 "ok": true
 },
 {
-"t": "\"Agreed. We will prepare the boxes.\"",
+"t": "\"Agreed. We will prepare the registers, the forms and the motorbikes, and hand them all to your office in the final month.\"",
 "ok": false
 },
 {
-"t": "\"Then we will hand over nothing.\"",
+"t": "\"Then we will hand over nothing. The communities can keep the registers, and the work will end when our funding ends.\"",
 "ok": false
 },
 {
-"t": "\"We will ask the funder to stay for ever.\"",
+"t": "\"There is no need to hand over. We will ask the funder to renew the grant, so that our own staff can carry on the work.\"",
 "ok": false
 }
 ]
@@ -498,15 +498,15 @@
 "ok": true
 },
 {
-"t": "Breastfeeding rose by 27 points",
+"t": "Breastfeeding rose by 27 points, from 41 to 68 percent, during the project",
 "ok": false
 },
 {
-"t": "The baseline was wrong",
+"t": "The baseline figure was wrong, because it used the longer set of questions",
 "ok": false
 },
 {
-"t": "The final survey was wrong",
+"t": "The final survey was wrong, because a shorter set of questions cannot be trusted",
 "ok": false
 }
 ]
@@ -527,15 +527,15 @@
 "ok": true
 },
 {
-"t": "\"The program cut child deaths by 37 percent.\"",
+"t": "\"The program cut child deaths by 37 percent. Every death in the last two years was registered, so the fall is certain and is the program's own.\"",
 "ok": false
 },
 {
-"t": "\"The fall was due to national trends only.\"",
+"t": "\"Mortality fell across the country in the same years. The fall in the program area was therefore due to national trends and not to the program.\"",
 "ok": false
 },
 {
-"t": "\"Nothing changed.\"",
+"t": "\"A recalled baseline cannot be compared with registered deaths, so nothing can be said, and it is safest to report that nothing changed.\"",
 "ok": false
 }
 ]
@@ -556,15 +556,15 @@
 "ok": true
 },
 {
-"t": "Agree, since it gives the strongest evidence",
+"t": "Agree. Two villages without services would give the strongest evidence, and the families there can be served by the next project",
 "ok": false
 },
 {
-"t": "Agree, if the villages are small",
+"t": "Agree, on condition that the two villages are the smallest in the area, so that few families go without care for the comparison",
 "ok": false
 },
 {
-"t": "Refuse to evaluate at all",
+"t": "Refuse any comparison at all. A program that registers every birth and death has no need to compare itself with anywhere else",
 "ok": false
 }
 ]

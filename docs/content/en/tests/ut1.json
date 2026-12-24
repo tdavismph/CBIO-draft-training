@@ -16,15 +16,15 @@
 "ok": true
 },
 {
-"t": "It is a CBIO+ program, because it has health workers in the community",
+"t": "It is a CBIO+ program: it has health workers in the community, and it reports each year on the services they give",
 "ok": false
 },
 {
-"t": "It is a CBIO+ program, because patient satisfaction is an impact measure",
+"t": "It is a CBIO+ program: high patient satisfaction and fewer stock-outs are the impact measures that the method asks for",
 "ok": false
 },
 {
-"t": "It is failing, because 9,600 patients is too few",
+"t": "It is a failing CHW program: 9,600 patients in a year is too few for 40 workers, whatever else it counts",
 "ok": false
 }
 ]
@@ -80,15 +80,15 @@
 "ok": true
 },
 {
-"t": "The program reduced child deaths by a third",
+"t": "The program reduced child deaths by a third in three years. Registration of every death proves that the fall was the program's work",
 "ok": false
 },
 {
-"t": "The fall was caused by the campaign, so the program had no effect",
+"t": "Mortality fell across the whole country in the same years. The fall was therefore caused by the campaign, and the program had no effect",
 "ok": false
 },
 {
-"t": "No statement can be made until a randomized trial is done",
+"t": "Mortality fell, but nothing can be said about why. No statement about the program can be made until a randomized trial is done",
 "ok": false
 }
 ]
@@ -106,15 +106,15 @@
 "ok": true
 },
 {
-"t": "Announce it. A fall from 4 to 1 is a fall of 75 percent",
+"t": "Announce it. A fall from 4 deaths to 1 is a fall of 75 percent, and every death was registered, so the figure is exact and can be trusted",
 "ok": false
 },
 {
-"t": "Announce it, but only to funders",
+"t": "Announce the percentage to funders only. Give the communities and the Ministry of Health the numbers of deaths without the percentage",
 "ok": false
 },
 {
-"t": "Stop counting maternal deaths, because the numbers are too small to be useful",
+"t": "Stop counting maternal deaths. With about 900 births a year the numbers will always be too small to be of any use to the program",
 "ok": false
 }
 ]
@@ -135,15 +135,15 @@
 "ok": true
 },
 {
-"t": "Registering deaths is required by every funder",
+"t": "Registering births and deaths is required by every funder and by the Ministry of Health, so the project has no choice in the matter",
 "ok": false
 },
 {
-"t": "Coverage surveys are never accurate",
+"t": "Coverage surveys are never accurate, because families give the answers they think we want. Only the registers can be trusted",
 "ok": false
 },
 {
-"t": "Registration costs nothing, because volunteers do it",
+"t": "Registration costs the project nothing, because volunteers report the births and deaths. A survey would need paid interviewers",
 "ok": false
 }
 ]
@@ -164,15 +164,15 @@
 "ok": true
 },
 {
-"t": "Deaths should never be counted, because families find it upsetting",
+"t": "Deaths should not be counted in any project, because families find the questions upsetting",
 "ok": false
 },
 {
-"t": "Mortality can only be measured by national surveys",
+"t": "Mortality can only be measured by national surveys, which have the trained staff that a project lacks",
 "ok": false
 },
 {
-"t": "Counting deaths means the project is doing research, not service",
+"t": "Counting deaths means that the project is doing research and not service, which funders will not accept",
 "ok": false
 }
 ]
@@ -193,15 +193,15 @@
 "ok": true
 },
 {
-"t": "CBIO+ fits well, because herding families are poor",
+"t": "CBIO+ fits well here: herding families are poor and far from clinics, and the method was designed for the families who are hardest to reach",
 "ok": false
 },
 {
-"t": "CBIO+ fits well if the census is repeated every month",
+"t": "CBIO+ fits well here, on one condition: the census must be repeated every month, so that the register follows the families as they move",
 "ok": false
 },
 {
-"t": "CBIO+ fits well if volunteers are paid",
+"t": "CBIO+ fits well here, on one condition: the volunteers must be paid, so that they can travel with the herds through the three districts",
 "ok": false
 }
 ]
@@ -222,15 +222,15 @@
 "ok": true
 },
 {
-"t": "No. The villages are too isolated",
+"t": "No. The villages are too isolated for regular home visits, and a method built on visits cannot work where travel is hard",
 "ok": false
 },
 {
-"t": "No. CBIO+ is only for places with no government health service",
+"t": "No. CBIO+ is meant for places with no government health service, and here the district health office is already involved",
 "ok": false
 },
 {
-"t": "Only if the program first builds a hospital",
+"t": "Only if the program first builds a hospital, so that the families found by the census have somewhere to be referred",
 "ok": false
 }
 ]
@@ -251,15 +251,15 @@
 "ok": true
 },
 {
-"t": "Families have no choice, because the census is compulsory",
+"t": "Families have no choice in the matter. The census is compulsory, and once the leaders have agreed, every home in the community must open its door to the health worker",
 "ok": false
 },
 {
-"t": "You are right. We will visit only the families who come to the clinic",
+"t": "You are right that visits intrude. We will visit only the families who already come to the clinic, since they have shown that they welcome the health service",
 "ok": false
 },
 {
-"t": "Intrusion is a small price for good data",
+"t": "Some intrusion cannot be avoided. It is a small price to pay for good data, and families come to accept the visits once they see the reports that the project produces",
 "ok": false
 }
 ]
@@ -280,15 +280,15 @@
 "ok": true
 },
 {
-"t": "No warning signs. Careful records show a strong project",
+"t": "No warning signs. Three days a week on careful records shows a strong project, and the figures will reach the wall in time",
 "ok": false
 },
 {
-"t": "The CHW is lazy. Replace her",
+"t": "A CHW who avoids home visits by sitting with her forms. Warn her, and replace her if her visits do not rise within a month",
 "ok": false
 },
 {
-"t": "The project needs more forms, so that the office has figures to post",
+"t": "Too little data reaching the office. Add a monthly summary form, so that the office has figures to post on the wall",
 "ok": false
 }
 ]
@@ -309,15 +309,15 @@
 "ok": true
 },
 {
-"t": "Foundation first. With 18 months, spend a year on the census and diagnosis",
+"t": "Foundation first. Spend the first year on the census and the community diagnosis, and begin services in the last six months. It gives up nothing, because the data will be complete",
 "ok": false
 },
 {
-"t": "All together. Short funding means everything must start at once",
+"t": "All together. With short funding everything must start in the first month. It gives up nothing, because an experienced team can carry the census and the services at the same time",
 "ok": false
 },
 {
-"t": "None. CBIO cannot be added to Care Groups",
+"t": "None of the three. The CBIO method cannot be added to Care Groups that are already running, so the organization gives up the method and keeps what it does well",
 "ok": false
 }
 ]
@@ -338,15 +338,15 @@
 "ok": true
 },
 {
-"t": "There is no risk. Starting everything together is always best",
+"t": "There is little risk. Starting everything together is the best use of seven years, because every family is reached with every service from the first month",
 "ok": false
 },
 {
-"t": "The risk is that the census will find too many households. Skip the census",
+"t": "The risk is that the census will find more households than the team can serve. Skip the census, and begin with the families who come to the health center",
 "ok": false
 },
 {
-"t": "The risk is that funders will lose interest. Start with a birthing center",
+"t": "The risk is that funders will lose interest before results appear. Start with a birthing center, which can be shown to visitors in the first year",
 "ok": false
 }
 ]
@@ -414,15 +414,15 @@
 "ok": true
 },
 {
-"t": "Nothing. Twelve households is within the limit of fifteen",
+"t": "Nothing. Twelve households for each volunteer is within the limit of fifteen, so the plan is sound",
 "ok": false
 },
 {
-"t": "Ask the furthest families to move closer",
+"t": "Keep twelve households for each volunteer, and ask her to visit the furthest homes every second month",
 "ok": false
 },
 {
-"t": "Drop the valley from the project",
+"t": "Leave the valley out of the project area, and tell its families to come to the meetings in the next village",
 "ok": false
 }
 ]
@@ -440,15 +440,15 @@
 "ok": true
 },
 {
-"t": "Accept that those four CHWs work without support for three months each year",
+"t": "Accept that those four CHWs will work without support for three months each year. They are experienced, and the supervisor can check their registers when the rivers fall",
 "ok": false
 },
 {
-"t": "Move the four CHWs to other communities for the rainy season",
+"t": "Move the four CHWs to communities on the near side of the rivers for the rainy season, so that the supervisor can keep observing their work each month as before",
 "ok": false
 },
 {
-"t": "Stop home visits in those communities during the rains",
+"t": "Stop home visits in those four communities during the rains, since visits that are not supervised cannot be trusted, and start them again in the dry season",
 "ok": false
 }
 ]
@@ -469,15 +469,15 @@
 "ok": true
 },
 {
-"t": "Give it to the volunteers. They live closest",
+"t": "Give it to the volunteers as planned. They live closest to the newborns and can reach each home on the first day",
 "ok": false
 },
 {
-"t": "Give it to the health committee",
+"t": "Give the task to the health committee. Its members are respected, and families will accept a visit from them",
 "ok": false
 },
 {
-"t": "Drop the visits, because nobody has time",
+"t": "Drop the three visits. Ask each mother to bring her newborn to the health center once in the first week instead",
 "ok": false
 }
 ]
@@ -498,15 +498,15 @@
 "ok": true
 },
 {
-"t": "As volunteer work, because the workers are called volunteers",
+"t": "As volunteer work, because the workers were chosen as volunteers and agreed to it",
 "ok": false
 },
 {
-"t": "As volunteer work, because town projects have more volunteers",
+"t": "As volunteer work, because people in towns have more free time than farmers do",
 "ok": false
 },
 {
-"t": "As work for the supervisor",
+"t": "As work for the supervisor, who is paid and can visit the 15 households herself",
 "ok": false
 }
 ]

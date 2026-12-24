@@ -22,9 +22,9 @@ MCQ[17.2]: A supervisor has five CHWs and time for twelve visits this month. Fou
 
 MCQ[17.2]: A supervisor's plan for the month needs 27 days. The month has 22 working days. What should she do?
 + Show the plan to her manager, so that the number of workers or the travel can be changed
-- Shorten each observation to ten minutes
-- Stop writing reports
-- Record the visits as made
+- Shorten each observation to ten minutes, so that all the visits fit into 22 days
+- Stop writing the monthly report, and use the days saved for supervision visits
+- Make the visits that fit, and record the others as made by telephone
 ! A plan that does not fit is a finding for the manager. It is not a private problem for the supervisor.
 
 CALC[17.3]: A checklist of 30 items has 22 answers of "yes", 6 of "no" and 2 that did not apply. What is the score, to the nearest whole number?
@@ -37,121 +37,121 @@ CALC[17.3]: A checklist has 17 answers of "yes" and 3 of "no". What is the score
 
 MCQ[17.3]: A supervisor marks 15 "yes", 5 "no" and 10 "does not apply" on a checklist of 30 items, and reports a score of 50 percent. What went wrong?
 + She divided by all 30 items. The score is 15 out of 20, which is 75 percent
-- Nothing. The score is 50 percent
-- She should have counted "does not apply" as "yes"
-- She should have counted "does not apply" as "no"
+- Nothing went wrong. Fifteen "yes" out of 30 items is 50 percent
+- She should have counted "does not apply" as "yes", which gives 83 percent
+- She should have counted "does not apply" as "no", which gives 15 out of 30
 ! Only the items answered "yes" or "no" are counted.
 
 MCQ[17.5]: Six CHWs were observed on home visits. Their scores were 91, 88, 86, 84, 82 and 58. All six checked for danger signs. Which action fits?
 + Extra visits and coaching for the one CHW
-- Train all six again on the whole visit
-- Change the checklist
-- Dismiss the one CHW
+- A new training for all six on the whole home visit
+- A shorter checklist, so that the low score rises
+- Dismissal of the one CHW, as a lesson to the others
 ! One low score among good ones is a matter for one worker. Find out what she needs.
 
 MCQ[17.5]: Eight volunteers were observed. Seven scored above 80 percent. Seven of the eight did not ask the mother what makes the practice hard. Which action fits?
 + Train the whole group on asking about barriers, and look at how that step was taught
-- Coach the one low scorer only
-- Take no action, since scores are high
-- Remove the item from the checklist
+- Coach the one low scorer only, since the other seven scored above 80 percent
+- Take no action, since seven of the eight scores are above the goal of 80
+- Remove that item from the checklist, since almost no one can meet it
 ! When nearly everyone misses the same item, the cause is in the training or the materials.
 
 MCQ[18.2]: A table of 28 child deaths in a year shows 15 in the first month of life, 8 from one to eleven months and 5 from one to four years. Of the 15, 9 died in the first two days. What is the most important finding?
 + More than half the deaths were of newborns, most of them in the first two days
-- Deaths are spread evenly across ages
-- Older children are at greatest risk
-- Nothing can be said from 28 deaths
+- Deaths are spread fairly evenly across the three age groups in the table
+- Children from one to four years are at the greatest risk in this area
+- Nothing can be said about ages from as few as 28 deaths in one year
 ! Read the totals, then find the largest cell. Counts can be read even where a rate cannot be worked out.
 
 MCQ[18.2]: A table of 32 child deaths by cause shows 11 from pneumonia, 9 from causes around birth, 6 from diarrhea, 3 from malaria and 3 unknown. Which pair of findings should be stated first?
 + Pneumonia and causes around birth account for 20 of the 32 deaths
-- Malaria and unknown causes account for 6 deaths
-- Diarrhea is the leading cause
-- No cause stands out
+- Malaria and unknown causes account for 6 of the 32 deaths
+- Diarrhea is the leading cause, with 6 of the 32 deaths
+- No cause stands out, since each has fewer than half the deaths
 ! State the two largest groups in plain words. They show where to look first.
 
 MCQ[18.3]: A review finds that in 7 of 10 newborn deaths the family saw a danger sign and waited a day or more before deciding to seek care. Which action fits this blockage?
 + Teach danger signs and prompt care-seeking again at home visits in pregnancy and the first week, and ask in each area who decides
-- Ask the health center to buy more medicines
-- Hire a vehicle for referrals
-- Hold the review less often
+- Ask the health center to keep more medicines for newborns in stock, and check its supplies at each review
+- Hire a vehicle that is ready day and night for referrals, and tell every family how to call for it
+- Hold the review once a year instead of each quarter, so that there are more deaths to compare
 ! The delay was in deciding. The action must fit the blockage: families, and whoever decides in the household.
 
 MCQ[18.3]: A plan from the last review reads: "Improve referral." At this review no one can say whether anything was done. What was missing?
 + Who would do what, by when, and how the team would know
-- A longer discussion
-- A larger budget
-- More deaths to study
+- A longer discussion of what "referral" means for the team
+- A larger budget line for referral, agreed with the funder
+- More deaths to study before any plan could be written down
 ! Each action has four parts: what will change, who, by when, and how we will know.
 
 MCQ[18.4]: A table shows four indicators in three areas. Newborn visits within two days stand at 81, 78 and 39 percent. In the third area, the other three indicators are also the lowest. What does this pattern show?
 + An area in trouble: look at that area's team, distances and workload
-- An indicator in trouble across the program
-- A mistake in one cell
-- Nothing, without a survey
+- An indicator in trouble across the whole program: look at how it is taught
+- A mistake in one cell of the table, which should be counted again
+- Nothing can be read from a table like this until a survey is done
 ! A weak column is an area in trouble. A weak row is an indicator in trouble.
 
 MCQ[18.4]: Exclusive breastfeeding stands at 34, 31 and 36 percent in three areas, against a target of 60. Every other indicator is at or above target in all three. Where is the problem?
 + In that indicator, across the whole program: look at how it is taught and what stops families
-- In the third area
-- In the first area's team
-- Nowhere, since the areas are alike
+- In the third area, which has the highest figure and hides the others
+- In the first area's team, whose figure sits between the other two
+- Nowhere. The three areas are alike, so there is nothing to act on
 ! A weak row across all areas points to the method, the message or a barrier that families share.
 
 MCQ[18.5|M]: A program of 9,000 people recorded 11 child deaths last year and 7 this year. A board member says deaths fell by more than a third. What is the best reply?
 + With so few deaths, the difference may be chance. Report the counts, combine years, and look for a trend that lasts
-- Yes. The program reduced deaths by 36 percent
-- The registers must be wrong
-- Deaths will fall by the same amount next year
+- Yes. Deaths fell from 11 to 7, which is 36 percent, and each one was registered, so it can be reported
+- A fall as large as that in one year is not possible, so the registers must have missed deaths
+- Yes, and at this pace deaths will fall by the same amount next year, to 3 or 4
 ! Under about 30 deaths, do not work out a rate. Small numbers move by chance.
 
 MCQ[18.5|M]: The death rate in a program's first year of registration was lower than in its second year. Coverage rose throughout. What is the most likely explanation?
 + Registration was less complete in the first year, so early deaths were missed
-- The program caused more deaths
-- Coverage does harm
-- The population doubled
+- The program's work did harm in its second year, and child deaths rose
+- Higher coverage brought more illness to light, and so more deaths
+- The population doubled in the second year, which doubled the rate
 ! A rise at the start often means better counting. Check the registers against a second source.
 
 MCQ[19.3|M]: A district has nurses who hold outreach days in the villages each month. A project wants its supervision of volunteers to continue. Which arrangement is the district most able to carry?
 + Nurses observe volunteers on their outreach days, after working beside the project's supervisors for a year
-- The district creates ten new posts for supervisors of volunteers
-- The project's supervisors go on working without pay
-- The district takes over in the final week
+- The district creates ten new posts for supervisors of volunteers, with a budget line of their own each year
+- The project's own supervisors go on observing volunteers as before, without pay, after the funding ends
+- The district takes over all supervision in the final week, after one day of orientation for its nurses
 ! Fit with existing duties, means the district has, and practice alongside the project.
 
 MCQ[19.3|M]: A project's CHWs make eleven visits of an hour to each mother. The government's community health workers have many other duties. What should the handover plan propose for the visits?
 + A lighter schedule that the government workers have agreed to and tried, with the most important visits kept
-- All eleven visits, since fewer would be a failure
-- No visits at all
-- That the project pays the government workers to make them
+- All eleven visits of an hour, written into the plan as they are, since any fewer would be a failure
+- No home visits at all, since workers with many other duties cannot be asked to make any of them
+- All eleven visits, with the project paying the government workers for each one until its funding ends
 ! A lighter version that lasts is better than a full one that stops. Payments that end with the project end the work.
 
 MCQ[19.3|M]: Eighteen months remain. The district officer says: "Give us everything in the last month." What is the best reply?
 + "Let us start now with one part. Your staff work beside ours this year, lead next year, and work alone in the last months."
-- "Agreed. We will prepare the boxes."
-- "Then we will hand over nothing."
-- "We will ask the funder to stay for ever."
+- "Agreed. We will prepare the registers, the forms and the motorbikes, and hand them all to your office in the final month."
+- "Then we will hand over nothing. The communities can keep the registers, and the work will end when our funding ends."
+- "There is no need to hand over. We will ask the funder to renew the grant, so that our own staff can carry on the work."
 ! Handover in phases: together, district leading, district alone.
 
 MCQ[19.5|M]: A final survey used a new, shorter set of questions on breastfeeding. It shows 68 percent against 41 percent at the baseline. What can be said?
 + The two results cannot be compared with confidence, because the questions changed
-- Breastfeeding rose by 27 points
-- The baseline was wrong
-- The final survey was wrong
+- Breastfeeding rose by 27 points, from 41 to 68 percent, during the project
+- The baseline figure was wrong, because it used the longer set of questions
+- The final survey was wrong, because a shorter set of questions cannot be trusted
 ! Use the same questions, the same groups and the same method as at the baseline.
 
 MCQ[19.5|M]: The under-five mortality rate fell from 95 at a recalled baseline to 60 for the last two years together. Nationally it fell from 90 to 70. Home visits and coverage rose sharply. Which statement is best supported?
 + "Mortality fell faster than the national fall while services and coverage rose. This is consistent with the program's work and does not prove it was the cause."
-- "The program cut child deaths by 37 percent."
-- "The fall was due to national trends only."
-- "Nothing changed."
+- "The program cut child deaths by 37 percent. Every death in the last two years was registered, so the fall is certain and is the program's own."
+- "Mortality fell across the country in the same years. The fall in the program area was therefore due to national trends and not to the program."
+- "A recalled baseline cannot be compared with registered deaths, so nothing can be said, and it is safest to report that nothing changed."
 ! Services, coverage and deaths point the same way. State the comparison and its limits.
 
 MCQ[19.5|M]: A funder suggests leaving two villages without services for the life of the project, to serve as a comparison. What should the manager answer?
 + That withholding care is not acceptable, and offer a comparison with a similar area whose services are documented, with other projects, or with regional figures
-- Agree, since it gives the strongest evidence
-- Agree, if the villages are small
-- Refuse to evaluate at all
+- Agree. Two villages without services would give the strongest evidence, and the families there can be served by the next project
+- Agree, on condition that the two villages are the smallest in the area, so that few families go without care for the comparison
+- Refuse any comparison at all. A program that registers every birth and death has no need to compare itself with anywhere else
 ! The 2005 manual rejects a group denied services and offers weaker alternatives, each with limits.
 
 MCQ[19.5|M]: The final evaluation finds that three indicators rose and one, handwashing, did not. The draft report leaves handwashing out. What should the manager do?
