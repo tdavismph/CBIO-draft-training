@@ -24,6 +24,9 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | m06-l2 | std | 1814 | 4.8 | 9.0 | ok |
 | m06-l3 | std | 1816 | 5.2 | 9.0 | ok |
 | m06-l4 | std | 2072 | 5.8 | 9.0 | ok |
+| m07-c1 | chw | 782 | 2.2 | 5.5 | ok |
+| m07-c2 | chw | 877 | 2.2 | 5.5 | ok |
+| m07-c3 | chw | 806 | 2.0 | 5.5 | ok |
 | m07-l1 | std | 1817 | 4.2 | 9.0 | ok |
 | m07-l2 | std | 1878 | 4.1 | 9.0 | ok |
 | m07-l3 | std | 1958 | 4.9 | 9.0 | ok |
@@ -37,18 +40,22 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | docs/content/en/course.json | ok |
 | docs/content/en/glossary.json | ok |
 | docs/content/en/tests/ut1.json | ok |
+| docs/content/en/tests/ut2.json | ok |
 | docs/print/jobaid-m01.html | ok |
 | docs/print/jobaid-m02.html | ok |
 | docs/print/jobaid-m03.html | ok |
 | docs/print/jobaid-m04.html | ok |
 | docs/print/jobaid-m05.html | ok |
 | docs/print/jobaid-m06.html | ok |
+| docs/print/jobaid-m07.html | ok |
 | docs/print/roleplay-1-first-community-meeting.html | ok |
+| docs/print/roleplay-2-census-interview.html | ok |
 | docs/print/study-m01.html | ok |
 | docs/print/study-m02.html | ok |
 | docs/print/study-m03.html | ok |
 | docs/print/study-m04.html | ok |
 | docs/print/study-m05.html | ok |
 | docs/print/study-m06.html | ok |
+| docs/print/study-m07.html | ok |
 
-25 lessons checked; 0 files with a problem.
+28 lessons checked; 0 files with a problem.

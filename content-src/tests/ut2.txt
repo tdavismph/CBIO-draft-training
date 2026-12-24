@@ -1,0 +1,145 @@
+title: Unit test 2: Modules 5 to 7
+draw: 10
+comps: 5.2, 5.3, 5.4, 6.3, 6.5, 7.2, 7.3, 7.6, 7.8
+source: The lessons of Modules 5 to 7 and the sources listed in them. Every case in this test was written for the course.
+unverified: The cases are invented. The keyed answers apply what the lessons teach. The answers on cost-sharing (competency 6.5) and on census scope (competency 7.3) rest on lessons whose reasoning is marked for review.
+
+== intro | Unit test 2
+N: This test covers Modules 5 to 7. Each question is a short case from the field. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases.
+
+== check | Cases
+N: Read each case and choose the best answer.
+CALC[5.2|M]: A project area has 27,000 people, with 5 people in each household. One CHW serves 150 households. One coordinator supports 7 communities, and there are 36 communities. Round up at each step.
+? Households = 5400 ~ 0.5 | households
+? Community Health Workers = 36 ~ 0.5 | CHWs
+? Coordinators = 6 ~ 0.5 | coordinators
+! 27,000 / 5 = 5,400 households. 5,400 / 150 = 36 CHWs. 36 / 7 = 5.1, rounded up to 6 coordinators.
+
+CALC[5.2|M]: A project expects 1,620 enrolled women, with 12 women for each Care Group Volunteer and 10 volunteers in each Care Group. Round up at each step.
+? Care Group Volunteers = 135 ~ 0.5 | volunteers
+? Care Groups = 14 ~ 0.5 | groups
+! 1,620 / 12 = 135 volunteers. 135 / 10 = 13.5, rounded up to 14 Care Groups.
+
+MCQ[5.3|M]: You enter your project in the Budget Calculator. The "Program shape" panel shows 20 CHWs. Your hand count gave 60. What is the most likely cause, and what do you do?
++ A ratio was entered differently, such as households for each CHW. Find it and correct it before reading any total
+- The calculator is wrong. Ignore the panel
+- The panel shows supervisors, not CHWs
+- Accept 20, because it costs less
+! Staff numbers follow the population and the ratios. When a hand count and the tool differ, find the ratio that differs. Every total depends on the staff numbers.
+
+MCQ[5.4|M]: Your funding covers four fifths of your plan. A colleague proposes three changes: give each volunteer 20 households, stop supervisors' field visits, and drop the final survey. What is your answer?
++ Refuse all three. Plan a smaller area instead, and keep ratios inside their limits
+- Accept all three
+- Accept only the 20 households for each volunteer
+- Accept only the end of supervision visits
+! Twenty households breaks the ceiling of fifteen. Without supervision the quality of work falls. Without the final survey the project cannot show change. Serving a smaller area well is the real saving.
+
+MCQ[5.4|M]: In the calculator, raising the enrolled women for each volunteer from 9 to 15 lowers the total by only a few percent. Why so little, and what follows?
++ Volunteers are not paid, so the saving is small, while each volunteer's work becomes harder. Look for savings elsewhere
+- The calculator has a fault
+- Volunteers are the largest cost, so the saving should be large
+- It shows volunteers are not needed
+! Fewer volunteers saves some training, materials and promoters. It does not save pay, because there is none. Pushing the ratio to its ceiling costs more in quality than it saves.
+
+MCQ[6.3]: At an assembly, a father asks: "The last project promised us a borehole and left. What do you promise?" Which answer is best?
++ "I will promise only what we can do: visit every home, teach, record births and deaths, and help sick people reach care. We cannot build a borehole. We will bring our results back to this assembly."
+- "We promise a borehole within the year."
+- "We are not like the last project."
+- "That is a matter for your leaders, not for us."
+! Say what the project will and will not do, and that results come back to the community. A promise that cannot be kept will be remembered longer than an honest no.
+
+MCQ[6.3]: You have prepared a twenty-minute talk with maps, health statistics and a diagram of the health services. Tomorrow you speak at a village assembly of about a hundred people. What do you do?
++ Keep the long version for the district office. Give the assembly about five minutes in plain words, and end with a question
+- Give the full twenty minutes, so that nothing is left out
+- Send the slides to the chief and do not attend
+- Read the project proposal aloud
+! The manual's longer presentation suits officials and leaders. An assembly needs to hear what you propose, what you will ask, what you can and cannot offer, and to be asked whether it wants to work with you.
+
+MCQ[6.3]: After your talk, the assembly is silent. The chief says: "We have heard you." Nobody asks a question. What do you conclude?
++ Silence is not agreement. Thank them, ask the leaders afterward what people think, and arrange to hear from women and others who did not speak
+- The community has agreed
+- The community has refused
+- The talk was too short
+! The answer has to be a clear yes from the community's own representatives. People often speak after a meeting, and some groups do not speak in an assembly at all.
+
+MCQ[6.5|M]: A district offers to lend two government nurses as supervisors. The offer is spoken, not written. The nurses already run a busy clinic. What should you settle before you rely on it?
++ How many days each month the nurses can give, who releases them, and a written agreement with a date for review
+- Nothing. A spoken offer from the district is enough
+- Whether the nurses will accept lower pay
+- Whether the nurses can also do the census
+! A contribution should be within the partner's means, specific and written down, with a plan if it stops. Two nurses with a full clinic cannot also supervise unless time is freed for it.
+
+MCQ[6.5|M]: A village offers to feed the volunteers on Care Group meeting days. A council offers fuel for the ambulance "when funds allow". A health center proposes a fee for each home visit. Which of these do you accept as offered?
++ The food from the village. Ask the council to make its offer specific. Refuse the fee
+- All three
+- Only the fee, because it is certain
+- None
+! Food on meeting days is within a village's means. "When funds allow" is not yet an agreement. A fee for a visit puts a barrier between poor families and care, and should be refused.
+
+MCQ[7.2]: A census pair finds a large house. A widow lives there with her two married sons and their families. The widow eats with the elder son's family. The younger son's wife cooks at her own fire. The house has the number 88. How is it recorded?
++ Two households: 88A for the widow and the elder son's family, 88B for the younger son's family
+- One household numbered 88
+- Three households: 88, 89 and 90
+- Three households: 88A, 88B and 88C
+! People who share food from the same pot are one household. There are two pots, so two households, with the same house number and a different letter.
+
+MCQ[7.2]: Two mapping teams meet at a path. Both have painted the number 150 on different houses. What went wrong, and what is done?
++ The teams were not given separate ranges of numbers. Check both houses against the map, renumber one, and correct its record and the map the same day
+- Nothing went wrong. Two houses may share a number
+- One of the houses must be left out of the census
+- Both houses are renumbered 150A and 150B
+! Each team should have its own range before it starts. A repeated number is corrected at once, on the wall, in the record and on the map.
+
+MCQ[7.2]: One family lives in four small buildings around a yard, with a single kitchen. A new team member gives each building its own number. Why is this a mistake?
++ One pot means one household. Four numbers would make four households where there is one, and the count of households would be too high
+- Each building should have two numbers
+- Buildings around a yard are never numbered
+- It is not a mistake
+! The household is the people who eat together, however many buildings they use. Put one number on the main building.
+
+MCQ[7.3]: A project will serve pregnant women and children under two. Its leaders say they have no plan to add other services. The census must be finished in four weeks with few staff. Which scope fits, and what must the team still do at every house?
++ List pregnant women and children under two. Still visit every house and count the people in it
+- List every member of every household, whatever the time needed
+- Visit only houses known to have a baby
+- Skip the census and begin home visits
+! The narrower scope is quicker and gives what this project needs. It is still a census: every door, and a count of every household and its people.
+
+MCQ[7.3]: A project lists only pregnant women and children under two. In its third year the district asks it to check the blood pressure of all adults. What does the earlier choice mean now?
++ The team must go back to every house to list adults, because they were counted and not named
+- Nothing. The list of adults already exists
+- Blood pressure checks are impossible
+- The first census was wasted
+! The narrower scope does not let a project follow other age groups by name. Adding a service for them means returning to every house. The first census still gave everything needed for mothers and young children.
+
+MCQ[7.6]: At one house a pair finds only a girl of twelve. She says there are six people in the family and that her mother is pregnant. What does the pair do?
++ Thanks her, asks when an adult will be home, and notes the house for a call-back without filling in the form
+- Fills in the form from what she said
+- Records a refusal
+- Leaves the house off the list
+! A child is not interviewed, and a form is not filled in from a child's account. The house is noted and visited again when an adult is there.
+
+MCQ[7.6]: A mother says her last baby "was born dead". When asked gently, she says the baby cried once and stopped breathing a few minutes later. How is this recorded?
++ As a live birth and a death
+- As a stillbirth
+- It is not recorded
+- As a miscarriage
+! A baby who showed any sign of life was born alive. The birth and the death are both counted. Families and health workers often use these words differently, so the pair asks what happened.
+
+MCQ[7.6]: A pair has twelve call-backs left in its block on the last planned day. The supervisor suggests marking them "nobody home" and closing the block. What should be done?
++ Keep the call-backs open and return at other times of day until each is closed or explained
+- Close the block. Twelve houses do not matter
+- Fill in the forms from the neighbors' accounts
+- Remove the twelve houses from the map
+! The houses hardest to reach often hold the families who most need to be found. Every call-back is closed or explained before the block is finished.
+
+CALC[7.8|M]: A census must visit 4,200 households. There are 14 enumerators, each completing about 10 households a day. Add one extra day for every five working days, for return visits.
+? Working days for first visits = 30 ~ 0.5 | days
+? Days added for return visits = 6 ~ 0.5 | days
+! 14 x 10 = 140 households a day. 4,200 / 140 = 30 working days. One extra day for every five gives 6 days.
+
+MCQ[7.8|M]: Training for the census ends on a Friday. The manager plans to start the census three weeks later, when the tablets arrive. What is the risk, and what is better?
++ Teams forget what they learned. Hold the training just before the census, or repeat the practice when the tablets come
+- There is no risk
+- The risk is that families will move away in three weeks
+- The risk is that the map will fade
+! The manual says to begin the census immediately after training. If a delay cannot be avoided, move the training or add a day of practice before the start.

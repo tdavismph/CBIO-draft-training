@@ -1,0 +1,493 @@
+{
+"id": "m07-c2",
+"comps": [
+"7.4",
+"7.5",
+"7.6"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5: \"everyone counts, and everyone is counted\"; the interview sequence; whom to interview; documents; dates of birth and the calendar of local events; confidentiality.",
+"Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: ask whether each person lives in the home or is visiting; return later if nobody is home.",
+"CBIO+ MCH Register user manual (version 0.57), sections 3.1, 7.1 and 7.2: the three answers on permission; what the team may find at a door; what the census form asks.",
+"Lesson m07-l3 of this course."
+],
+"unverified": [
+"This lesson is written for a CHW who helps with the census or adds new households later. In the Register the first census is done by census pairs, who may or may not be CHWs. Each project decides who does it.",
+"The words suggested for asking about a child who died were written for this course. Module 8 and Module 13 cover these questions."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "The census visit.",
+"nar": "Hello again. I am your guide.\nLast time, you learned about the map and the house numbers.\nToday you will learn about the census. A census is a visit to every home to write down who lives there.\nIn CBIO we say: everyone counts, and everyone is counted.\nYou may help with the first census. Later, you will also do this visit when a new family comes to your area.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "You come to a house for the census. Nobody is home. What do you do?",
+"why": "Come back at another time. A neighbor does not know everything about the family. You can ask the neighbor when the family is usually home.",
+"opts": [
+{
+"t": "Note the house, and come back at another time",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Ask the neighbor to answer the questions for them",
+"ok": false,
+"icon": "talk"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Nobody is home.",
+"nar": "First, try a question. It is fine to get it wrong.\nYou come to a house for the census. Nobody is home. What do you do? Tap one answer.\nThe first answer is: ask the neighbor to answer the questions for them. The second answer is: note the house, and come back at another time."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why we count every home",
+"visual": {
+"type": "icon",
+"args": [
+"houses ; check"
+]
+},
+"cap": "Every home. No home is skipped.",
+"nar": "We go to every home. We do not skip a home because someone says there is no baby there.\nA woman may be pregnant and not yet have told her neighbors. A baby may have been born last week.\nWhen we know every home, we know how many mothers and children we must reach. And later we can see if fewer of them are dying."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The visit, step by step",
+"visual": {
+"type": "steps",
+"args": [
+"Greet and say who you are ; Say why you came ; Ask if the family agrees ; Ask to see health cards ; Ask the questions ; Check your answers ; Say thank you"
+]
+},
+"cap": "Seven steps.",
+"nar": "The census visit has seven steps.\nOne. Greet the family and say who you are.\nTwo. Say why you came. We are visiting every home to learn who lives here, so that we can plan our health work. What you tell us is kept private.\nThree. Ask if the family agrees. Wait for the answer.\nFour. Ask to see the health cards of the children, and any birth papers.\nFive. Ask the questions, one by one.\nSix. Before you leave, check that nothing is missing.\nSeven. Say thank you.\nSpeak with the head of the family, or with another adult who knows the family well. Do not ask a child to answer."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What we ask",
+"visual": {
+"type": "icon",
+"args": [
+"register ; family"
+]
+},
+"cap": "Who lives here? Who is pregnant? Which children are under two?",
+"nar": "What do we ask?\nThe name of the head of the family.\nHow many people live in this home.\nWhether any woman here is pregnant.\nThe name and the date of birth of each child under two years.\nYour project may ask for more, such as the name of every person in the home. Your supervisor will show you the form.\nWe also ask if any baby was born, and if any child or mother has died, in the last few years. These are hard questions. Ask them gently. Give the mother time. If she is sad, wait with her. Tell her she does not have to answer."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "Who do you ask the census questions?",
+"why": "Ask the head of the family, or another adult who knows the family well. If no adult is home, come back later.",
+"opts": [
+{
+"t": "An adult who knows the family well",
+"ok": true,
+"icon": "mother"
+},
+{
+"t": "A child who is at home alone",
+"ok": false,
+"icon": "baby"
+},
+{
+"t": "A neighbor",
+"ok": false,
+"icon": "houses"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who answers the questions?",
+"nar": "Here is a question.\nWho do you ask the census questions? Tap one answer.\nThe first answer is: a child who is at home alone. The second answer is: a neighbor. The third answer is: an adult who knows the family well."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The date of birth",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; baby"
+]
+},
+"cap": "Look at the health card.",
+"nar": "The date of birth of a child is very important. It tells us which visits the child needs.\nFirst, ask to see the child's health card. Copy the date from the card.\nIf there is no card, ask the mother.\nIf she does not know the date, help her. Was the baby born before the rains, or after? Before the big holiday, or after? Use events that everyone here remembers. Your supervisor will give you a list of them.\nNever guess the date from how big the child is."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Who lives here, and who is visiting",
+"visual": {
+"type": "icon",
+"args": [
+"family ; road"
+]
+},
+"cap": "Count the people who live here.",
+"nar": "We count the people who live in the home. We do not count people who are only visiting.\nSo for each person, ask: does this person live here, or is this person visiting?\nA cousin who came for two weeks is a visitor. Your project has a rule for how long a person must stay to be counted. Your supervisor will tell you the rule. Use the same rule in every home.\nA visitor who is sick still gets help. We just do not write the visitor in the count."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "If the family says no",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; house"
+]
+},
+"cap": "A family may say no.",
+"nar": "When you ask if the family agrees, they may say yes. Then you do the census.\nThey may say: you may count us, but do not visit us after. Then you do the census, and you write down that they do not want visits.\nOr they may say no. Then you write nothing about the family. Say thank you and leave. Tell your supervisor.\nDo not push. It is their right."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.4"
+],
+"q": "A mother has no health card for her baby and does not know the date of birth. What do you do?",
+"why": "Ask if the baby was born before or after things everyone remembers. Never guess from the size of the child.",
+"opts": [
+{
+"t": "Ask about events she remembers, to find the date",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Guess from the size of the baby",
+"ok": false,
+"icon": "baby"
+},
+{
+"t": "Leave the baby off the form",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "A cousin is staying with the family for two weeks. Do you write the cousin in the count?",
+"why": "We count the people who live in the home. A person who is only visiting is not counted. If the visitor is sick, we still help.",
+"opts": [
+{
+"t": "No, the cousin is a visitor",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Yes, everyone in the house today",
+"ok": false,
+"icon": "check"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "No card. Mother does not know the date.",
+"nar": "Here are two questions.\nA mother has no health card for her baby, and she does not know the date of birth. What do you do? Tap one answer.\nThe first answer is: ask about events she remembers, to find the date. The second answer is: guess from the size of the baby. The third answer is: leave the baby off the form."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if only children are at home?",
+"a": "Do not ask the children the questions. Ask them when an adult will be home. Come back then."
+},
+{
+"q": "What if the mother begins to cry when you ask about a child who died?",
+"a": "Stop writing. Wait with her. Say you are sorry for her loss. Ask if she wants to go on. If she does not, thank her, and tell your supervisor."
+},
+{
+"q": "What if you do not speak the family's language?",
+"a": "Do not guess the answers. Come back with someone who speaks their language."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.4"
+],
+"q": "Which of these do we ask in the census?",
+"why": "We ask who lives in the home, who is pregnant, and which children are under two.",
+"opts": [
+{
+"t": "How many people live in the home",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "How much money the family has",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "What kind of phone they like",
+"ok": false,
+"icon": "phone"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.4"
+],
+"q": "Where is the best place to find a child's date of birth?",
+"why": "Copy the date from the health card. If there is no card, ask the mother and use events she remembers.",
+"opts": [
+{
+"t": "On the child's health card",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "From the size of the child",
+"ok": false,
+"icon": "baby"
+},
+{
+"t": "From the neighbors",
+"ok": false,
+"icon": "houses"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "What must you do before you ask the census questions?",
+"why": "First say why you came. Then ask if the family agrees, and wait for the answer.",
+"opts": [
+{
+"t": "Say why you came, and ask if the family agrees",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Fill in the form",
+"ok": false,
+"icon": "register"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "What do you do before you leave the home?",
+"why": "Check your answers while the family is still there to ask. Then say thank you.",
+"opts": [
+{
+"t": "Check that nothing is missing, and say thank you",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Leave quickly",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Call the neighbors",
+"ok": false,
+"icon": "phone"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "What do you tell the family about their answers?",
+"why": "What a family tells us is kept private. It is used only to plan our health work.",
+"opts": [
+{
+"t": "They are kept private",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "They will be told to everyone",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "They will be sold",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "A family says no to the census. What do you do?",
+"why": "It is their right to say no. Thank them and tell your supervisor.",
+"opts": [
+{
+"t": "Say thank you, write nothing about them, and tell your supervisor",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Tell them they must answer",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Ask the neighbors about them",
+"ok": false,
+"icon": "houses"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "Someone says there is no baby in the next house. Do you skip it?",
+"why": "We go to every home. A woman may be pregnant and not have told anyone yet.",
+"opts": [
+{
+"t": "No. We go to every home",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "Yes, to save time",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. We go to every home. We ask if the family agrees before any question. And we copy the date of birth from the health card.\nYour team can practise the census visit together. Ask your supervisor.\nIn your next lesson, you will learn how to record the census on your phone or tablet."
+}
+],
+"module": 7,
+"title": "The census interview",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 877
+}

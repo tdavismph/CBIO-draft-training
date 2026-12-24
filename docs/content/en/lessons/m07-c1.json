@@ -1,0 +1,496 @@
+{
+"id": "m07-c1",
+"comps": [
+"7.1",
+"7.2"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5: what a community map shows; numbering houses with local leaders; asking permission to number a house; one number with a letter where several families share a house; the family as those who share food from the same pot.",
+"Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: the sketch of the community; begin in the south; the number painted in a place that can be seen.",
+"CBIO Lecture Transcripts, Lecture 05, 35:25, and Lecture 08, 08:51 (KIKOP, Kenya): community members guide the teams and help draw the map.",
+"Lessons m07-l1 and m07-l2 of this course."
+],
+"unverified": [
+"The lesson tells the CHW to walk every path \"to its end\". This wording was written for the course. The sources say every house must be on the map.",
+"The three \"what if\" answers were written for this lesson."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "The map and the house numbers.",
+"nar": "Hello again. I am your guide.\nLast time, you learned how to enter a home with respect.\nToday you will learn two things. How we draw a map of the community. And how we give each house a number.\nYou know your community better than anyone from outside. That is why your help is needed.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "A team is drawing a map. Which house is most easy to miss?",
+"why": "The house far from the others is easy to miss. The family there may need us most. We must find every house.",
+"opts": [
+{
+"t": "The house at the end of a small path, far from the others",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "The house beside the market",
+"ok": false,
+"icon": "houses"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Which house is easy to miss?",
+"nar": "First, try a question. It is fine to get it wrong.\nA team is drawing a map of a village. Which house is most easy to miss? Tap one answer.\nThe first answer is: the house beside the market. The second answer is: the house at the end of a small path, far from the others."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why we draw a map",
+"visual": {
+"type": "scene",
+"args": [
+"map"
+]
+},
+"cap": "The map shows every house.",
+"nar": "A map is a drawing of the community, as a bird would see it from the sky.\nWe draw a map for three reasons.\nOne. So that no house is missed. If a house is not on the map, nobody will visit it.\nTwo. So that each worker knows which houses are hers.\nThree. So that anyone can find a house. A new worker, or your supervisor, can use the map to find the way."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What goes on the map",
+"visual": {
+"type": "icon",
+"args": [
+"houses ; road"
+]
+},
+"cap": "Houses, paths, and places everyone knows.",
+"nar": "What do we draw on the map?\nThe edge of our area. This is the line that shows where our work begins and ends.\nEvery house. Draw the empty houses too, and mark them as empty.\nThe roads and the footpaths. The rivers, and the places to cross them.\nThe places everyone knows: the health facility, the school, the church or mosque, the market, the water point.\nThe map does not need to be beautiful. It needs to be complete."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "How you help",
+"visual": {
+"type": "icon",
+"args": [
+"chw ; group"
+]
+},
+"cap": "Walk every path. You are the guide.",
+"nar": "The team from the project does not know every corner. You do.\nYou walk with the team as a guide. You show them every path. Walk each path to its end, so that no house is left out.\nYou tell them which houses are empty, and where a new house has been built.\nYou greet the families and tell them what the team is doing. The leaders have already agreed to the work. When families see you, they are not afraid."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "You pass a house where nobody lives now. Do you draw it on the map?",
+"why": "Draw it and mark it as empty. Then everyone knows it was not forgotten. A family may move in later.",
+"opts": [
+{
+"t": "Yes, draw it and mark it as empty",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "No, leave it off",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "An empty house. Draw it?",
+"nar": "Here is a question.\nYou pass a house where nobody lives now. Do you draw it on the map? Tap one answer.\nThe first answer is: yes, draw it and mark it as empty. The second answer is: no, leave it off."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "A number for every house",
+"visual": {
+"type": "icon",
+"args": [
+"house ; check"
+]
+},
+"cap": "Each house gets its own number.",
+"nar": "Most houses in a village have no address. So we give each house a number.\nThe number is on the map. The same number is on the family's record. In many projects it is also painted beside the door, or put on a small plate.\nThe numbers follow an order. Your supervisor will show you where to begin and which way to go. Follow the same order every time. Then no house is given two numbers, and none is left without one."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Ask before you mark a house",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; house"
+]
+},
+"cap": "Always ask first.",
+"nar": "Before a number is put on a house, we ask the family.\nTell them what the number is for. It helps health workers find the home. Every house is getting one. It is not for taxes. It is not for the police.\nAsk where they would like it. Beside the door is a good place.\nIf the family says no, do not mark the house. The house still has its number on the map. Tell your supervisor."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "One house, two families",
+"visual": {
+"type": "icon",
+"args": [
+"family ; house"
+]
+},
+"cap": "Who eats from the same pot?",
+"nar": "Sometimes two families live in one house.\nHow do we know if they are one family or two? We ask one question. Who cooks and eats together?\nPeople who eat from the same pot are one family for our work.\nIf two families in one house cook for themselves, they are two families. They have the same house number, and each has its own letter. For example, twelve A and twelve B.\nEach family gets its own record. Then no mother and no child is left out."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Two brothers live in one house. Each wife cooks for her own family. How many families do we record?",
+"why": "They do not eat from the same pot. So they are two families, with the same house number and a different letter.",
+"opts": [
+{
+"t": "Two families",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "One family",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "No families",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "What do you do before a number is put on a house?",
+"why": "Always ask the family first, and tell them what the number is for.",
+"opts": [
+{
+"t": "Ask the family",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Write a report",
+"ok": false,
+"icon": "register"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Two brothers, two cooking fires.",
+"nar": "Here are two questions.\nTwo brothers live in one house with their wives and children. Each wife cooks for her own family. How many families do we record? Tap one answer.\nThe first answer is: one family. The second answer is: two families. The third answer is: no families."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a family is afraid of the number?",
+"a": "Tell them kindly what it is for. Every house gets one, so that health workers can find each home. If they still say no, do not mark the house. Tell your supervisor."
+},
+{
+"q": "What if you find a new house that is not on the map?",
+"a": "Tell your supervisor. The house is added to the map and gets a number. Then the family can be visited."
+},
+{
+"q": "What if the number on a house has worn away?",
+"a": "Tell your supervisor. Ask the family if it may be painted again."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Why do we draw a map?",
+"why": "If a house is not on the map, nobody will visit it.",
+"opts": [
+{
+"t": "So that no house is missed",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "To sell it",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "For no reason",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Which of these goes on the map?",
+"why": "The map shows places. What we learn about families is kept in their record.",
+"opts": [
+{
+"t": "Every house, path and water point",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "The names of the children",
+"ok": false,
+"icon": "family"
+},
+{
+"t": "How much each family earns",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Why do you walk with the team?",
+"why": "You know your community. You guide the team so that no house is left out.",
+"opts": [
+{
+"t": "You know every path and every house",
+"ok": true,
+"icon": "chw"
+},
+{
+"t": "You have nothing else to do",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "To collect money",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Why does each house get a number?",
+"why": "The number is the home's address for our health work. It is not for taxes or for the police.",
+"opts": [
+{
+"t": "So that workers can find the home again",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "For taxes",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "For the police",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "How do we know who is one family?",
+"why": "People who cook and eat together are one family for our work.",
+"opts": [
+{
+"t": "They eat from the same pot",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "They have the same roof",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "They use the same path",
+"ok": false,
+"icon": "road"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "A family says no to a number on their house. What do you do?",
+"why": "Do not mark the house. It still has its number on the map. Tell your supervisor.",
+"opts": [
+{
+"t": "Do not mark the house, and tell your supervisor",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Mark it at night",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Leave the family out of the work",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Two families in house twelve. What are their numbers?",
+"why": "Same house number, and a letter for each family.",
+"opts": [
+{
+"t": "Twelve A and twelve B",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Twelve and thirteen",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "Only one gets a number",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. The map shows every house. Every house gets a number, and we ask the family first. People who eat from the same pot are one family.\nIn your next lesson, you will learn how to do the census visit."
+}
+],
+"module": 7,
+"title": "Drawing the map and numbering houses",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 782
+}

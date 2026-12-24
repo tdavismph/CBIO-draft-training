@@ -1,0 +1,169 @@
+comps: 7.7
+source: CBIO+ MCH Register user manual (version 0.57, 16 December 2026), sections 3.1, 3.4, 7.1, 7.2 and 7.4: starting a new household, recording the location at the door, describing how to find the house, what was found at the door, the household's answer, the census form, saving, call-backs, the map, and adding a household later.
+source: CBIO-MCH-Register repository README: the Register works without a connection once it has been opened.
+source: Lesson m07-l4 of this course.
+unverified: The names of buttons follow the user manual of 16 December 2026. The Register changes often, and the screen a CHW sees may differ. The supervisor should show the real screens.
+unverified: The advice to charge the phone each night and to carry paper as a reserve was written for this course.
+unverified: Projects that use paper forms, or another app, need a different version of this lesson. It has not been written.
+
+== intro | Welcome
+V: icon | guide
+C: The census on your phone.
+N: Hello again. I am your guide.
+Last time, you learned how to do the census visit.
+Today you will learn how to record that visit on a phone or tablet. We use an app called the Register.
+If your project uses paper, your supervisor will show you the paper form. The steps at the door are the same.
+You do not need to remember every button today. Your supervisor will practise with you on a real phone.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Where do you stand?
+N: First, try a question. It is fine to get it wrong.
+The phone can record where a house is. Where should you stand when you record it? Tap one answer.
+The first answer is: at the door of the house. The second answer is: on the road, far from the house.
+MCQ[7.7]: Where should you stand when you record where a house is?
++ {house} At the door of the house
+- {road} On the road, far from the house
+! Stand at the door. If you stand far away, the phone may mark the wrong house.
+
+== teach | What the Register does
+V: icon | phone ; map
+C: The Register keeps every home in one place.
+N: The Register is an app on your phone or tablet.
+It keeps a record of every home. It shows each home on a map. Later, it tells you which mother or child needs a visit.
+It works even when there is no signal. It sends your records when the signal comes back.
+Take care of the phone. Charge it every night. Keep it dry. It holds private things about families, so do not lend it to others.
+
+== teach | A new home: first steps
+V: steps | Tap to start a new household ; Stand at the door ; Tap to record the location ; Write how to find the house
+C: Start. Stand at the door. Record.
+N: Here is how you record a home.
+One. Tap the button to start a new household.
+Two. Stand at the door of the house.
+Three. Tap the button to record the location. The phone marks the place where you stand.
+Four. Write a few words on how to find the house. For example: the blue door behind the mill. Then another worker can find it too.
+
+== teach | What did you find at the door?
+V: icon | house ; question
+C: Tap what you found.
+N: Next, the Register asks what you found at the door. You tap one answer.
+An adult is home and can talk.
+An adult is home, but cannot talk now.
+Only children are home.
+Nobody is home.
+The family says no.
+Or the house is empty.
+Tap the true answer, every time. If nobody is home, the Register keeps the house on a list. The list is called Call-backs. It reminds you to come back.
+
+== practice | Check what you heard
+V: icon | question
+C: Nobody home. What do you tap?
+N: Here is a question.
+You come to a house. Nobody is home. What do you do on the phone? Tap one answer.
+The first answer is: tap that nobody is home, and save. The second answer is: do not record anything. The third answer is: fill in the form with what you think is true.
+MCQ[7.7]: Nobody is home. What do you do on the phone?
++ {check} Tap that nobody is home, and save
+- {cross} Do not record anything
+- {register} Fill in the form with what you think is true
+! Tap that nobody is home, and save. The Register puts the house on your Call-backs list, so you do not forget it.
+
+== teach | The family's answer
+V: icon | handshake ; phone
+C: Yes. Census only. Or no.
+N: When an adult can talk, you say why you came. Then you ask if the family agrees.
+The Register has three answers.
+Yes. You fill in the form, and a worker may visit later.
+Census only. You fill in the form, and the family gets no visits after.
+No. You record nothing about the family.
+Tap what the family really said. Never tap yes for a family that said no.
+
+== teach | The form
+V: icon | register ; family
+C: The home. The mothers and babies. Births and deaths.
+N: Now the form opens. It is short.
+First, the home. The village. The head of the family. How many people live here. How many women are between fifteen and forty-nine years old. And if the health facility is more than one hour away.
+Second, the people we will visit. Tap to add each pregnant woman. Tap to add each child under two years. The Register asks a few questions about each one.
+Third, births and deaths in the last five years.
+Last, ask the mother if she agrees to give a phone number. She may say no. If she gives one, read it back to her.
+Then tap Save.
+
+== teach | Check, save, and look at the map
+V: icon | check ; map
+C: Check before you save.
+N: Before you tap Save, look at the screen once more. Is every answer filled in? Is the date of birth right?
+It is easy to fix a mistake while you are still at the door.
+After you save, the house is on your map. You can tap the house on the map to see whose it is.
+At the end of the day, look at your Call-backs list. These are the homes you must go back to.
+If you make a mistake after saving, tell your supervisor the same day.
+
+== practice | Check what you heard
+V: icon | question
+C: The family said no.
+N: Here are two questions.
+A family says no to the census. What do you tap? Tap one answer.
+The first answer is: yes, to finish faster. The second answer is: no, as the family said. The third answer is: census only.
+MCQ[7.7]: A family says no to the census. What do you tap?
++ {cross} No, as the family said
+- {check} Yes, to finish faster
+- {register} Census only
+! Tap what the family really said. For a family that says no, nothing about them is recorded.
+MCQ[7.7]: When do you check your answers?
++ {house} Before you save, while you are still at the door
+- {calendar} At the end of the month
+- {cross} Never
+! Check before you save. The family is still there, so you can ask again.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if there is no signal? || Keep working. The Register saves your records on the phone and sends them when the signal comes back.
+W: What if the battery is low? || Charge the phone every night. If it stops in the field, write the answers on paper and enter them later the same day. Tell your supervisor.
+W: What if you marked the wrong house on the map? || Tell your supervisor the same day. A wrong place sends the next worker to the wrong door.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[7.7]: What is the first thing you record for a new home?
++ {map} Where the house is, standing at the door
+- {money} What the family earns
+- {baby} The weight of the baby
+! Stand at the door and record the location. Then write how to find the house.
+MCQ[7.7]: Why do you write a few words on how to find the house?
++ {road} So that another worker can find it
+- {cross} For no reason
+- {money} To sell the house
+! A new worker, or your supervisor, must be able to find the home.
+MCQ[7.7]: What is the Call-backs list?
++ {calendar} The homes you must go back to
+- {phone} A list of phone calls
+- {money} A list of payments
+! Homes where nobody could talk are kept on the Call-backs list until you return.
+MCQ[7.7]: Who do you add one by one on the form?
++ {pregnant} Each pregnant woman and each child under two
+- {group} Every person in the village
+- {cross} Nobody
+! The form counts the people in the home. You add each pregnant woman and each child under two.
+MCQ[7.7]: The mother does not want to give a phone number. What do you do?
++ {handshake} Accept her answer
+- {warning} Tell her she must
+- {houses} Ask the neighbor for it
+! She may say no. Never take her number from someone else.
+MCQ[7.7]: Does the Register work when there is no signal?
++ {check} Yes. It sends the records later
+- {cross} No. You must stop work
+! It saves your records on the phone and sends them when the signal returns.
+MCQ[7.7]: May you lend the phone to a friend?
++ {cross} No. It holds private things about families
+- {check} Yes, if the friend asks nicely
+! The phone holds what families told you in private. Keep it safe.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. Stand at the door when you record the house. Tap what you really found and what the family really said. Check before you save.
+Your supervisor will practise with you on a real phone, with example homes.

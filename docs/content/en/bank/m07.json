@@ -4,6 +4,600 @@
 "comp": [
 "7.1"
 ],
+"q": "Why do we draw a map?",
+"why": "If a house is not on the map, nobody will visit it.",
+"opts": [
+{
+"t": "So that no house is missed",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "To sell it",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "For no reason",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Which of these goes on the map?",
+"why": "The map shows places. What we learn about families is kept in their record.",
+"opts": [
+{
+"t": "Every house, path and water point",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "The names of the children",
+"ok": false,
+"icon": "family"
+},
+{
+"t": "How much each family earns",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Why do you walk with the team?",
+"why": "You know your community. You guide the team so that no house is left out.",
+"opts": [
+{
+"t": "You know every path and every house",
+"ok": true,
+"icon": "chw"
+},
+{
+"t": "You have nothing else to do",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "To collect money",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Why does each house get a number?",
+"why": "The number is the home's address for our health work. It is not for taxes or for the police.",
+"opts": [
+{
+"t": "So that workers can find the home again",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "For taxes",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "For the police",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "How do we know who is one family?",
+"why": "People who cook and eat together are one family for our work.",
+"opts": [
+{
+"t": "They eat from the same pot",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "They have the same roof",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "They use the same path",
+"ok": false,
+"icon": "road"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "A family says no to a number on their house. What do you do?",
+"why": "Do not mark the house. It still has its number on the map. Tell your supervisor.",
+"opts": [
+{
+"t": "Do not mark the house, and tell your supervisor",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Mark it at night",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Leave the family out of the work",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Two families in house twelve. What are their numbers?",
+"why": "Same house number, and a letter for each family.",
+"opts": [
+{
+"t": "Twelve A and twelve B",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Twelve and thirteen",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "Only one gets a number",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.4"
+],
+"q": "Which of these do we ask in the census?",
+"why": "We ask who lives in the home, who is pregnant, and which children are under two.",
+"opts": [
+{
+"t": "How many people live in the home",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "How much money the family has",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "What kind of phone they like",
+"ok": false,
+"icon": "phone"
+}
+],
+"lesson": "m07-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.4"
+],
+"q": "Where is the best place to find a child's date of birth?",
+"why": "Copy the date from the health card. If there is no card, ask the mother and use events she remembers.",
+"opts": [
+{
+"t": "On the child's health card",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "From the size of the child",
+"ok": false,
+"icon": "baby"
+},
+{
+"t": "From the neighbors",
+"ok": false,
+"icon": "houses"
+}
+],
+"lesson": "m07-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "What must you do before you ask the census questions?",
+"why": "First say why you came. Then ask if the family agrees, and wait for the answer.",
+"opts": [
+{
+"t": "Say why you came, and ask if the family agrees",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Fill in the form",
+"ok": false,
+"icon": "register"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m07-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "What do you do before you leave the home?",
+"why": "Check your answers while the family is still there to ask. Then say thank you.",
+"opts": [
+{
+"t": "Check that nothing is missing, and say thank you",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Leave quickly",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Call the neighbors",
+"ok": false,
+"icon": "phone"
+}
+],
+"lesson": "m07-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "What do you tell the family about their answers?",
+"why": "What a family tells us is kept private. It is used only to plan our health work.",
+"opts": [
+{
+"t": "They are kept private",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "They will be told to everyone",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "They will be sold",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m07-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "A family says no to the census. What do you do?",
+"why": "It is their right to say no. Thank them and tell your supervisor.",
+"opts": [
+{
+"t": "Say thank you, write nothing about them, and tell your supervisor",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Tell them they must answer",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Ask the neighbors about them",
+"ok": false,
+"icon": "houses"
+}
+],
+"lesson": "m07-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "Someone says there is no baby in the next house. Do you skip it?",
+"why": "We go to every home. A woman may be pregnant and not have told anyone yet.",
+"opts": [
+{
+"t": "No. We go to every home",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "Yes, to save time",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m07-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "What is the first thing you record for a new home?",
+"why": "Stand at the door and record the location. Then write how to find the house.",
+"opts": [
+{
+"t": "Where the house is, standing at the door",
+"ok": true,
+"icon": "map"
+},
+{
+"t": "What the family earns",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "The weight of the baby",
+"ok": false,
+"icon": "baby"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Why do you write a few words on how to find the house?",
+"why": "A new worker, or your supervisor, must be able to find the home.",
+"opts": [
+{
+"t": "So that another worker can find it",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "For no reason",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "To sell the house",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "What is the Call-backs list?",
+"why": "Homes where nobody could talk are kept on the Call-backs list until you return.",
+"opts": [
+{
+"t": "The homes you must go back to",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "A list of phone calls",
+"ok": false,
+"icon": "phone"
+},
+{
+"t": "A list of payments",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Who do you add one by one on the form?",
+"why": "The form counts the people in the home. You add each pregnant woman and each child under two.",
+"opts": [
+{
+"t": "Each pregnant woman and each child under two",
+"ok": true,
+"icon": "pregnant"
+},
+{
+"t": "Every person in the village",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "The mother does not want to give a phone number. What do you do?",
+"why": "She may say no. Never take her number from someone else.",
+"opts": [
+{
+"t": "Accept her answer",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell her she must",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Ask the neighbor for it",
+"ok": false,
+"icon": "houses"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Does the Register work when there is no signal?",
+"why": "It saves your records on the phone and sends them when the signal returns.",
+"opts": [
+{
+"t": "Yes. It sends the records later",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "No. You must stop work",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "May you lend the phone to a friend?",
+"why": "The phone holds what families told you in private. Keep it safe.",
+"opts": [
+{
+"t": "No. It holds private things about families",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "Yes, if the friend asks nicely",
+"ok": false,
+"icon": "check"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
 "q": "Which is one of the jobs of the map?",
 "why": "The map fixes the boundary, shows every house, lets the work be divided, gives each house a place for its number, and later shows where families at risk live.",
 "opts": [

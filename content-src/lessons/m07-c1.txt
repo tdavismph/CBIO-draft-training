@@ -1,0 +1,162 @@
+comps: 7.1, 7.2
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5: what a community map shows; numbering houses with local leaders; asking permission to number a house; one number with a letter where several families share a house; the family as those who share food from the same pot.
+source: Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: the sketch of the community; begin in the south; the number painted in a place that can be seen.
+source: CBIO Lecture Transcripts, Lecture 05, 35:25, and Lecture 08, 08:51 (KIKOP, Kenya): community members guide the teams and help draw the map.
+source: Lessons m07-l1 and m07-l2 of this course.
+unverified: The lesson tells the CHW to walk every path "to its end". This wording was written for the course. The sources say every house must be on the map.
+unverified: The three "what if" answers were written for this lesson.
+
+== intro | Welcome
+V: icon | guide
+C: The map and the house numbers.
+N: Hello again. I am your guide.
+Last time, you learned how to enter a home with respect.
+Today you will learn two things. How we draw a map of the community. And how we give each house a number.
+You know your community better than anyone from outside. That is why your help is needed.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Which house is easy to miss?
+N: First, try a question. It is fine to get it wrong.
+A team is drawing a map of a village. Which house is most easy to miss? Tap one answer.
+The first answer is: the house beside the market. The second answer is: the house at the end of a small path, far from the others.
+MCQ[7.1]: A team is drawing a map. Which house is most easy to miss?
++ {road} The house at the end of a small path, far from the others
+- {houses} The house beside the market
+! The house far from the others is easy to miss. The family there may need us most. We must find every house.
+
+== teach | Why we draw a map
+V: scene | map
+C: The map shows every house.
+N: A map is a drawing of the community, as a bird would see it from the sky.
+We draw a map for three reasons.
+One. So that no house is missed. If a house is not on the map, nobody will visit it.
+Two. So that each worker knows which houses are hers.
+Three. So that anyone can find a house. A new worker, or your supervisor, can use the map to find the way.
+
+== teach | What goes on the map
+V: icon | houses ; road
+C: Houses, paths, and places everyone knows.
+N: What do we draw on the map?
+The edge of our area. This is the line that shows where our work begins and ends.
+Every house. Draw the empty houses too, and mark them as empty.
+The roads and the footpaths. The rivers, and the places to cross them.
+The places everyone knows: the health facility, the school, the church or mosque, the market, the water point.
+The map does not need to be beautiful. It needs to be complete.
+
+== teach | How you help
+V: icon | chw ; group
+C: Walk every path. You are the guide.
+N: The team from the project does not know every corner. You do.
+You walk with the team as a guide. You show them every path. Walk each path to its end, so that no house is left out.
+You tell them which houses are empty, and where a new house has been built.
+You greet the families and tell them what the team is doing. The leaders have already agreed to the work. When families see you, they are not afraid.
+
+== practice | Check what you heard
+V: icon | question
+C: An empty house. Draw it?
+N: Here is a question.
+You pass a house where nobody lives now. Do you draw it on the map? Tap one answer.
+The first answer is: yes, draw it and mark it as empty. The second answer is: no, leave it off.
+MCQ[7.1]: You pass a house where nobody lives now. Do you draw it on the map?
++ {house} Yes, draw it and mark it as empty
+- {cross} No, leave it off
+! Draw it and mark it as empty. Then everyone knows it was not forgotten. A family may move in later.
+
+== teach | A number for every house
+V: icon | house ; check
+C: Each house gets its own number.
+N: Most houses in a village have no address. So we give each house a number.
+The number is on the map. The same number is on the family's record. In many projects it is also painted beside the door, or put on a small plate.
+The numbers follow an order. Your supervisor will show you where to begin and which way to go. Follow the same order every time. Then no house is given two numbers, and none is left without one.
+
+== teach | Ask before you mark a house
+V: icon | handshake ; house
+C: Always ask first.
+N: Before a number is put on a house, we ask the family.
+Tell them what the number is for. It helps health workers find the home. Every house is getting one. It is not for taxes. It is not for the police.
+Ask where they would like it. Beside the door is a good place.
+If the family says no, do not mark the house. The house still has its number on the map. Tell your supervisor.
+
+== teach | One house, two families
+V: icon | family ; house
+C: Who eats from the same pot?
+N: Sometimes two families live in one house.
+How do we know if they are one family or two? We ask one question. Who cooks and eats together?
+People who eat from the same pot are one family for our work.
+If two families in one house cook for themselves, they are two families. They have the same house number, and each has its own letter. For example, twelve A and twelve B.
+Each family gets its own record. Then no mother and no child is left out.
+
+== practice | Check what you heard
+V: icon | question
+C: Two brothers, two cooking fires.
+N: Here are two questions.
+Two brothers live in one house with their wives and children. Each wife cooks for her own family. How many families do we record? Tap one answer.
+The first answer is: one family. The second answer is: two families. The third answer is: no families.
+MCQ[7.2]: Two brothers live in one house. Each wife cooks for her own family. How many families do we record?
++ {houses} Two families
+- {house} One family
+- {cross} No families
+! They do not eat from the same pot. So they are two families, with the same house number and a different letter.
+MCQ[7.2]: What do you do before a number is put on a house?
++ {handshake} Ask the family
+- {register} Write a report
+- {cross} Nothing
+! Always ask the family first, and tell them what the number is for.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a family is afraid of the number? || Tell them kindly what it is for. Every house gets one, so that health workers can find each home. If they still say no, do not mark the house. Tell your supervisor.
+W: What if you find a new house that is not on the map? || Tell your supervisor. The house is added to the map and gets a number. Then the family can be visited.
+W: What if the number on a house has worn away? || Tell your supervisor. Ask the family if it may be painted again.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[7.1]: Why do we draw a map?
++ {houses} So that no house is missed
+- {money} To sell it
+- {cross} For no reason
+! If a house is not on the map, nobody will visit it.
+MCQ[7.1]: Which of these goes on the map?
++ {road} Every house, path and water point
+- {family} The names of the children
+- {money} How much each family earns
+! The map shows places. What we learn about families is kept in their record.
+MCQ[7.1]: Why do you walk with the team?
++ {chw} You know every path and every house
+- {cross} You have nothing else to do
+- {money} To collect money
+! You know your community. You guide the team so that no house is left out.
+MCQ[7.2]: Why does each house get a number?
++ {house} So that workers can find the home again
+- {money} For taxes
+- {warning} For the police
+! The number is the home's address for our health work. It is not for taxes or for the police.
+MCQ[7.2]: How do we know who is one family?
++ {family} They eat from the same pot
+- {house} They have the same roof
+- {road} They use the same path
+! People who cook and eat together are one family for our work.
+MCQ[7.2]: A family says no to a number on their house. What do you do?
++ {nurse} Do not mark the house, and tell your supervisor
+- {warning} Mark it at night
+- {cross} Leave the family out of the work
+! Do not mark the house. It still has its number on the map. Tell your supervisor.
+MCQ[7.2]: Two families in house twelve. What are their numbers?
++ {houses} Twelve A and twelve B
+- {house} Twelve and thirteen
+- {cross} Only one gets a number
+! Same house number, and a letter for each family.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. The map shows every house. Every house gets a number, and we ask the family first. People who eat from the same pot are one family.
+In your next lesson, you will learn how to do the census visit.

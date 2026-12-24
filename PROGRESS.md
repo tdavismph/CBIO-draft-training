@@ -15,8 +15,8 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 4. Glossary, lesson template and style sheet | done |  |
 | Step 5. Lesson player and course shell | done |  |
 | Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | done | m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16 |
-| Step 7. All modules | in progress | Level 1 complete (Modules 1 to 4, unit test 1). Level 2: Modules 5 and 6 complete; m08-l2 built earlier as a pilot. Next: Module 7 |
-| Step 7a. Narration | in progress | Level 1 narrated (12 lessons, 169 slides). Not yet narrated: m05-l1 to l3, m06-l1 to l4, m06-c1, m08-l2. Procedure in tools/NARRATION.md |
+| Step 7. All modules | in progress | Level 1 complete. Level 2: Modules 5, 6 and 7 complete with unit test 2; m08-l2 built earlier as a pilot. Next: Module 8 (m08-l1, m08-l3, plan, job aid, study guide) |
+| Step 7a. Narration | in progress | Level 1 narrated (12 lessons, 169 slides). Not yet narrated: Modules 5, 6, 7 and m08-l2. Procedure in tools/NARRATION.md |
 | Step 7b. Eight virtual site visit clips | not started |  |
 | Step 8. Checks on the whole course | not started |  |
 | Step 9. Hand over | not started |  |
@@ -87,7 +87,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 7: Mapping and census (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut2: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut2: checked.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
@@ -95,9 +95,9 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | m07-l2 | Numbering households | M N | checked | none |
 | m07-l3 | The census: scope, forms and the interview | M N | checked | none |
 | m07-l4 | The census in the CBIO-MCH-Register, checks and updates | M N | checked | none |
-| m07-c1 | Drawing the map and numbering houses | C | not started | none |
-| m07-c2 | The census interview | C | not started | none |
-| m07-c3 | Recording the census in the register on your phone | C | not started | none |
+| m07-c1 | Drawing the map and numbering houses | C | checked | none |
+| m07-c2 | The census interview | C | checked | none |
+| m07-c3 | Recording the census in the register on your phone | C | checked | none |
 
 ### Module 8: Baseline mortality (Level 2)
 
@@ -246,5 +246,5 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | Piece | Status | Note |
 |---|---|---|
 | Optional lesson: the values behind CBIO+ | not started |  |
-| Six role-play kits (printable) | in progress | kit 1 (first community meeting) written; kits 2 to 6 follow with their modules |
+| Six role-play kits (printable) | in progress | kits 1 (first community meeting) and 2 (census interview) written; kits 3 to 6 follow with their modules |
 | Eight virtual site visit clips | not started |  |
