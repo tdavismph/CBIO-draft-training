@@ -1,0 +1,249 @@
+comps: 13.2, 13.3, 13.4
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Detection and registration of births and deaths" (pp. 64 to 66): asking at each home visit; community members as the first to know; passing the news to the record keeper as soon as possible; registering close to the day; the monthly compilation and the quarterly review.
+source: CBIO Lecture Transcripts, Lecture 15, 07:14 (Guatemala): Care Group volunteers as "eyes and ears" who report births, new pregnancies and deaths. Lecture 12, 04:24 to 13:35 (Henry Perry): the dual system at SEARCH in India and at KIKOP in Kenya; a sample of homes visited every six months as a check; shame and unreported deaths; rigor and supervision.
+source: CBIO+ MCH Register user manual (version 0.57), sections 4.6, 5.3, 5.5 and 10: a volunteer adds a pregnancy or reports a death; the CHW records the birth and its outcome; a death reported by a volunteer appears on the CHW's list; the prompt when a birth is overdue; the warning when fewer than half the expected deaths have been recorded.
+source: Module 8, lesson 3 of this course (expected births and deaths from a rate) and its sources.
+unverified: The table of five ways events are found combines the manual, the lectures and the Register. Health facility records and traditional birth attendants as sources are named in the framework for this course (competency 13.2). The MAP manual of 2013 cited there was not read.
+unverified: The rule for whose events are counted (people who live in the area, wherever the event takes place, and not visitors) applies the census rule on residents from Module 7 to births and deaths. It was reasoned for this lesson. Dr. Perry notes that migration needs attention in some settings, and no project document gives a rule.
+unverified: The list of reasons why events are missed adds two that the sources do not state: a woman who goes to her parents' home to give birth, and a worker who is absent. Both are for review.
+unverified: The monthly check (expected births in a month compared with births registered, by area) and the threshold used in the practice (fewer than about two thirds of the expected births over several months) were written for this lesson. Small areas vary by chance from month to month, and the lesson says to look at several months together.
+unverified: Three pieces of advice were written for this lesson: to take the expected date of delivery from the antenatal card or from the date the last monthly bleeding began; to give each volunteer a second person to call; and, where a family declines the interview, to record the death without detail.
+unverified: All figures in the practice items are invented.
+
+== intro | Welcome back
+V: icon | guide
+* Five ways events are found
+* Recording each one correctly
+* Why events are missed
+* How to tell when the registers are incomplete
+N: Welcome back. You know the three registers. A register is only as good as what reaches it.
+This lesson is about finding every pregnancy, birth and death in your area, and recording each one correctly. You will see five ways in which events come to light. You will look at why some are missed. And you will use the expected numbers from Module 8 to check whether your registers are complete.
+Managers will find the arithmetic familiar. Nurses and supervisors will use it every month.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A baby is born at home at night, in a village two hours from the health post. Who is most likely to know by morning?
+MCQ[13.2]: A baby is born at home at night in a distant village. Who is most likely to know by morning?
++ The volunteer who lives a few doors away
+- The district health office
+- The project manager
+- The census team
+! Neighbors know first. This is why CBIO+ relies on volunteers who live among the families they serve.
+
+== teach | Five ways events are found
+V: steps | At every routine home visit: ask ; From volunteers, who live among the families ; From leaders, birth attendants and the health committee ; From health facility records ; At the yearly update of the census
+* No single way finds everything
+* Ask at every visit: any birth or death in this home since I last came?
+* Volunteers are the program's "eyes and ears"
+N: Events are found in five ways. No single way finds them all.
+The first is the routine home visit. The manual tells health workers to ask, at every visit, whether a birth or a death has taken place in the family since the last contact. It takes ten seconds. Ask about new pregnancies in the same breath.
+The second is the volunteer. The manual notes that community members are in the best position to learn of births and deaths. In Guatemala, the program describes its Care Group volunteers as its eyes and ears. They report every birth, every new pregnancy and every death among the families they serve. Because they report quickly, the program can respond quickly, with care for the pregnant woman or a visit to the newborn.
+The third is other people in the community: leaders, traditional birth attendants, members of the health committee, teachers, religious leaders. Ask them to tell the CHW what they hear.
+The fourth is the health facility. Its delivery book and its records hold births and deaths that took place there. Compare them with your registers.
+The fifth is the yearly update of the census, when every household is visited again and asked about the past year.
+
+== teach | From the family to the register
+V: cascade | Family, neighbors, leaders ; Volunteer: tells the CHW the same day ; CHW: records, and visits ; Supervisor: checks each month
+* Report the same day
+* The CHW confirms at the home
+* A reported birth means a visit within two days
+N: News must travel fast, and along a known path.
+The manual's rule is that however the information is learned, it is passed to the person who keeps the record as soon as possible, and entered as close to the day of the event as can be.
+In practice the path is short. A volunteer who learns of a birth or a death tells her CHW the same day. The CHW goes to the home. She confirms what happened, records it, and begins what follows: the newborn visits after a birth, or in time the verbal autopsy after a death.
+In the CBIO-MCH-Register, a volunteer can add a newly pregnant woman to a household herself. To report a death, she opens the woman or child on her tablet, taps Record death and enters the date and place. The death then appears on the CHW's list, and the CHW is asked to visit the family. The CHW records each birth, with its outcome.
+Speed matters most for births. The first newborn visit is due in the first two days of life. A birth reported on day five has already missed it.
+Agree one thing with your team in advance. What does a volunteer do when she cannot reach her CHW? Give her a second name to call.
+
+== teach | Recording a pregnancy, a birth and a death
+V: icon | register ; check
+| Event | Record at once | Common mistakes |
+| Pregnancy | Name, house, expected date of delivery | Waiting until the pregnancy shows. Guessing the date without asking |
+| Birth | Date, outcome, place, who attended, sex, weight if known | A baby who lived briefly entered as a stillbirth. The wrong household |
+| Death | Date, place, age, the family's account | The same death entered by two people. A missing date of birth |
+N: Each event has its own short record.
+For a pregnancy, record the woman's name, her house, and the expected date of delivery. Take the date from her antenatal card if she has one. If not, ask when her last monthly bleeding began, and work with her from there. The common mistake is to wait until a pregnancy is obvious. Early registration brings early care.
+For a birth, record the date, the outcome, the place, who attended, the baby's sex, and the weight if it was taken. In the Register, the CHW opens the pregnant woman's record and taps Record birth. The most serious mistake is the one from the last lesson: a baby who lived briefly entered as a stillbirth. Ask whether the baby cried, moved or breathed.
+For a death, record the date, the place, the age, and what the family says happened. If the family does not know the exact date, the Register accepts an answer such as "within the last week".
+Two mistakes affect all three. The first is the duplicate: the same event entered twice, by a volunteer and by a CHW, or in two months. The second is the wrong household: two women with the same name, or a house number misread. Check the house number and the head of the household every time.
+Whose events are counted? This course applies the census rule. Count the people who live in your area, wherever the event takes place. A resident who gives birth in the district hospital is your birth. A visitor who gives birth in your village is not, though she is given every help.
+
+== teach | Why events are missed
+V: icon | warning ; listen
+* Shame and grief: the family does not speak of it
+* Deaths in the first hours and days
+* The mother gave birth elsewhere
+* Families who moved in or out
+* Homes that are not visited, or a worker who is away
+N: Why are events missed? Knowing the reasons helps you look in the right places.
+The first is shame and grief. Dr. Perry says that there is often shame around a death, and that mothers may not report one. A family that has lost a baby may not want to speak of it to anyone.
+The second is timing. Deaths in the first hours and days of life are missed most often. The birth was not yet known, so the death is not known either.
+The third is place. In many communities a woman goes to her mother's home to give birth, or to a town with a hospital. She may be away for weeks. If she returns without a baby, will anyone ask?
+The fourth is movement. Families arrive and leave. A family that leaves after a death takes the news with it.
+The fifth is the program itself. Homes that are far away are visited less. A volunteer falls ill, or a CHW is on leave, and for a month no one is listening in that part of the area.
+There is a hard case that Dr. Perry names. A woman who dies after an abortion is very unlikely to be reported, because of shame and because abortion is against the law in many places. He says that we must do the best we can.
+Almost every reason pushes the same way: toward too few deaths on the register. A program that misses deaths will seem to be saving lives when it is not.
+
+== teach | Checking with expected numbers
+V: formula | Births expected in a month = population x birth rate / 1,000 / 12
+| | Expected in a month | Registered, average of last three months | Reading |
+| Area A | 12 | 11 | As expected |
+| Area B | 10 | 9 | As expected |
+| Area C | 14 | 6 | Births are being missed |
+| Whole program | 36 | 26 | Look at Area C first |
+* Compare what you registered with what you expected
+* Look at several months together, and area by area
+* Too few births: the registers are incomplete
+N: How can you tell that events are being missed, when by definition you do not know about them? Use the expected numbers from Module 8.
+Take the population of an area. Multiply by the birth rate, and divide by one thousand. That gives the births expected in a year. Divide by twelve for a month.
+Take an example with invented figures. A program serves fourteen thousand four hundred people, with a birth rate of thirty. It expects four hundred and thirty-two births in a year, which is thirty-six a month.
+Now compare with the register, area by area. The table shows three areas. In Areas A and B, the births registered are close to the number expected. In Area C, fourteen were expected each month, and six were registered on average.
+Read that with care. Births vary by chance from month to month, and more so in a small area. That is why the table uses the average of three months. But six in place of fourteen, three months running, is not chance. Births are being missed in Area C. Go and find out why.
+The same check works for deaths. The CBIO-MCH-Register shows the deaths expected at the baseline rate beside the deaths recorded, and warns when fewer than half have been recorded.
+Births are the better signal. They are more frequent, so the comparison is steadier. And an area that misses births will miss deaths too.
+
+== teach | A second look from outside
+V: compare | Routine registration: By CHWs and volunteers, as events happen; Fast, and leads straight to care; May miss what families do not report || An independent check: A yearly census update, or a sample of homes asked about the past six months; By different people; Shows what the routine system missed
+* Two systems catch more than one
+* Compare the two lists, and visit where they differ
+* Count how many events only the second system found
+N: Expected numbers tell you that something is missing. A second system helps you find what.
+Dr. Perry calls the program at SEARCH in India a gold standard. Its community health workers visit every home every month and register events. It also has separate staff whose only task is to visit households and ask what happened in the previous six months. The two lists are compared. Where they differ, someone goes to the home to find out. By this method SEARCH estimates that it captures ninety-seven of every hundred events.
+The KIKOP project in Kenya does something similar with less. Events come in through the Care Groups all year. Then the yearly census update asks every household again.
+For a program that cannot afford either, Dr. Perry suggests a smaller version. Every six months, visit a sample of homes, ask about births and deaths in that period, and compare the answers with the register.
+The comparison gives a useful number. Of the events found by the second look, how many were already on the register? If the second look finds twenty deaths and seventeen were registered, the routine system is catching most, though not all.
+None of this replaces the supervisor's monthly habits: look for areas that have gone quiet, for pregnancies open past their date, for deaths with no verbal autopsy, and for events entered twice.
+
+== practice | Practice: record it correctly
+V: icon | clipboard
+N: Choose the correct record for each case.
+MCQ[13.3]: A volunteer reports that Amina, in house 47, gave birth yesterday at the health post to a girl who is well. What does the CHW record?
++ A birth for Amina in house 47: yesterday's date, live birth, health facility, attended by a health worker, a girl
+- A new household
+- Nothing until the baby is one month old
+- A pregnancy
+! The CHW records the birth with its outcome and place. The newborn visits then fall due at once.
+MCQ[13.3]: A family tells the CHW that their baby "was born and did not stay". On gentle questioning, the mother says he cried and then stopped breathing after a few minutes. What is recorded?
++ A live birth, and a death on the same day
+- A stillbirth
+- A miscarriage
+- A death only
+! He cried, so he was born alive. Both events are recorded, and a verbal autopsy is due.
+MCQ[13.3]: A volunteer and a CHW both enter the death of the same child, one in March and one in April. What should the supervisor do?
++ Find the true date with the family's help, keep one entry and remove the duplicate
+- Leave both
+- Remove both
+- Count it as two deaths in different months
+! A duplicate inflates the death rate. The quarterly review looks for exactly this.
+MCQ[13.3]: A woman from the city is visiting her sister in your area and gives birth there. How is the birth treated?
++ She and the baby are helped, but the birth is not counted among the area's births
+- It is counted as one of the area's births
+- She is refused a visit
+- It is recorded as a stillbirth
+! The count covers people who live in the area. A visitor is helped and not counted.
+
+== practice | Practice: are births being missed?
+V: icon | chart
+N: Work this out by hand.
+A CHW's area has two thousand four hundred people. The birth rate is thirty-five for every thousand people.
+CALC[13.4]: An area has 2,400 people. The birth rate is 35 for every 1,000 people.
+? Births expected in a year = 84 ~ 0.5 | births
+? Births expected in a month = 7 ~ 0.1 | births
+! 2,400 x 35 / 1,000 = 84 births in a year. 84 / 12 = 7 in a month.
+MCQ[13.4]: That area registered 3, 2 and 4 births in the last three months. What should the supervisor conclude?
++ About 9 were registered where 21 were expected. Births are probably being missed, and she should find out why
+- The birth rate has fallen
+- The CHW is doing well
+- Nothing. Three months is too short
+! Chance explains small gaps, not a gap of more than half over three months. Look at which parts of the area the events come from.
+MCQ[13.4]: The supervisor finds that all nine births came from the three villages nearest the road. Two distant villages reported none. What is the most likely cause?
++ The distant villages are not being visited, or have no active volunteer
+- No women live in the distant villages
+- The distant villages have a lower birth rate
+- The census was wrong
+! Where events come from shows where the listening has stopped.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a family asks the CHW not to record a death? || Listen first. The family may fear blame, or cost. Explain that the record is confidential and is used only to prevent other deaths. If they still refuse the interview, respect that. The death itself is still recorded, without detail.
+W: What if registered births are well above the number expected? || Check for duplicates and for visitors counted as residents. Then check the population figure. The area may have grown since the census.
+W: What if a health facility will not share its records? || Ask the district health office to request it. Offer your own figures in exchange. Shared figures help both sides find what each has missed.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[13.2]: What should a health worker ask at every routine home visit?
++ Whether there has been a birth, a death or a new pregnancy in the home since the last visit
+- Whether the family has paid its fee
+- Whether the census is correct
+- Whether the neighbors are well
+! The manual makes this question part of every visit.
+MCQ[13.2]: Why are volunteers so important for finding events?
++ They live among the families and hear first
+- They have vehicles
+- They keep the central register
+- They are paid for each report
+! In Guatemala they are called the program's eyes and ears.
+MCQ[13.2]: A volunteer learns of a birth. When should she tell her CHW?
++ The same day
+- At the next monthly meeting
+- When the baby is a month old
+- Only if the baby is ill
+! The first newborn visit is due within two days of birth.
+MCQ[13.2]: Which is a source of events besides home visits and volunteers?
++ The health facility's delivery book
+- The project budget
+- The map
+- The training schedule
+! Facility records hold births and deaths that took place there. Compare them with your registers.
+MCQ[13.2]: Which deaths are most often missed?
++ Deaths in the first hours and days of life
+- Deaths of schoolchildren
+- Deaths in hospital
+- Deaths of old people
+! The birth was not yet known, so the death is not known either. Early registration of pregnancies helps.
+MCQ[13.3]: What is the most serious error when recording a birth?
++ Entering a baby who lived briefly as a stillbirth
+- Leaving out the birth weight
+- Writing the baby's name later
+- Recording the birth on the same day
+! One live birth and one death disappear from the figures.
+MCQ[13.3]: A CHW finds two women named Grace Mensah in her area. What should she check before recording a birth?
++ The house number and the head of the household
+- Nothing. The name is enough
+- Which woman is older
+- Which woman lives nearer
+! The house number and head of household identify the right record.
+MCQ[13.3]: A resident of your area gives birth in the district hospital and returns home. How is the birth treated?
++ It is recorded as one of the area's births
+- It is not recorded, because it took place elsewhere
+- It is recorded as a visitor's birth
+- It is recorded as a stillbirth
+! Count the people who live in the area, wherever the event takes place.
+CALC[13.4]: An area has 6,000 people and a birth rate of 30 for every 1,000 people. How many births are expected in a month?
+? Births expected in a month = 15 ~ 0.1 | births
+! 6,000 x 30 / 1,000 = 180 in a year. 180 / 12 = 15 in a month.
+MCQ[13.4]: Why compare several months together, and not one month alone?
++ Births vary by chance from month to month, most of all in a small area
+- One month is too long
+- The register is closed each quarter
+- Months have different names
+! A steady gap over several months is a signal. One low month may be chance.
+MCQ[13.4]: What is a dual system of registration?
++ Routine registration checked against a second, independent look, such as a yearly census update
+- Two CHWs for each house
+- Paper and a tablet used together
+- Registration of births only
+! SEARCH and KIKOP both compare two sources and visit where they differ.
+MCQ[13.4]: A second look finds 20 deaths in six months. The register held 12 of them. What does this show?
++ The routine system is missing a large share of deaths
+- The routine system is working well
+- The second look is wrong
+- Deaths have fallen by 40 percent
+! Eight of twenty were missed. Reported death rates would be far too low.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 13 has the five ways events are found, the monthly check against expected births, and the supervisor's list.
+In the next lesson you will learn about the verbal autopsy.

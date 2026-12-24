@@ -1,0 +1,241 @@
+comps: 13.1
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Vital events" (pp. 63 to 66): the goal of tracking all births and deaths; the three steps; the local vital events notebook and the central registers; what a birth entry and a death entry contain; stillbirths; the monthly and quarterly checks.
+source: CBIO Lecture Transcripts, Lecture 12, 00:04 to 13:35 (Henry Perry): what vital events are; why pregnancies are registered; stillbirth and live birth; why rates use live births only; under-reporting and shame; "you can't do it half-baked"; rigor and supervision. Lecture 15, 07:14 to 08:30 (Guatemala): volunteers report births, new pregnancies and deaths; mortality appears to rise as registration improves.
+source: CBIO+ MCH Register user manual (version 0.57), sections 4.6, 5.3 and 5.5: adding a pregnancy; recording a birth with its outcome; recording a death; the newborn visits that follow a birth record.
+source: Curamericas Child and Maternal Verbal Autopsy Forms (CBIO Library): both begin from the suspected cause listed on the Vital Events Registry.
+unverified: The framework for this course speaks of three registers (pregnancies, births, deaths). The 2005 manual describes a local vital events notebook and central birth and death registers, and the Birth, Death and Pregnancy Registry forms in the CBIO Library were not read in this run. The lists of what each register holds follow the 2005 manual and the Register app. They should be checked against the library forms.
+unverified: The items listed for the pregnancy register (name, house number, date the pregnancy was found, expected date of delivery, antenatal contacts, outcome and its date) were assembled from the Register manual and Lecture 12. No single source lists them.
+unverified: Dr. Perry gives a practical test for a stillbirth (six months of pregnancy or more; a body with recognizable parts). The 2005 manual says "recognizable as a fetus". Each country has its own definition, and the lesson tells teams to use the Ministry of Health's.
+unverified: The "why" column in the three register tables was written for this lesson.
+unverified: The lesson says migration matters "where many families move". How a project should record families who move in and out is treated in Module 7 and is not settled.
+
+== intro | Welcome
+V: icon | guide
+* The census counted everyone once
+* Now every birth and death is recorded as it happens
+* This lesson: the three registers
+* Next: finding every event, then learning from each death
+N: Welcome to Module 13.
+The census counted everyone once. From that day on, the count begins to go out of date. Babies are born. People die. Women become pregnant. Families move.
+In CBIO these changes are recorded as they happen. Births and deaths are called vital events. Recording them is called vital events registration. It is what lets a CBIO program say something few programs can: how many children were born here this year, how many died, and whether that number is falling.
+Module 13 has three lessons for managers and for nurses and supervisors. This one sets out the three registers and what each records. The second is about finding every event, so that none is missed. The third is about the verbal autopsy, the interview that follows a death.
+CHWs have two lessons of their own in this module.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A baby is born at home. He cries once, and dies ten minutes later. The family buries him the same day. How should the program record this?
+MCQ[13.1]: A baby cries once at birth and dies ten minutes later. How is this recorded?
++ As a live birth and as a death
+- As a stillbirth
+- As a death only
+- It is not recorded
+! A baby who breathed, moved or cried was born alive. Both the birth and the death are registered. If such babies are left out, the death rate looks lower than it is.
+
+== teach | What vital events are, and why they are recorded
+V: steps | To know the true number of births and deaths ; To work out death rates each year ; To reach every newborn in the first days ; To follow each pregnancy to its outcome ; To learn from each death
+* Vital events: births, deaths, and families who move in or out
+* Pregnancies are registered too, to follow what happens
+* "Track absolutely all births and deaths"
+N: Dr. Perry gives the formal definition. Vital events are births, deaths and migrations, which means people who move into the area or out of it.
+Most CBIO programs have given little attention to migration. Where many families move, as in the project in Kenya, it cannot be ignored.
+Pregnancies are not vital events in the formal sense. They are registered all the same, for a practical reason. A program that knows of a pregnancy can follow it to its end and learn what happened. Was there a miscarriage, a stillbirth or a live birth? Without the pregnancy on record, a baby who dies in the first hours may never be heard of.
+The 2005 manual states the goal in strong words: to track absolutely all births and deaths in the program area.
+Why does this matter so much? There are five reasons.
+You learn the true number of births and deaths.
+You can work out death rates each year, as you did by hand in Module 8, and compare them with the baseline.
+You can reach every newborn in the first days of life, when the risk of death is highest. The manual points out that finding newborns early is itself a way to save them.
+You can follow each pregnancy to its outcome.
+And you can learn from each death, through a verbal autopsy.
+
+== teach | Live birth, stillbirth, miscarriage
+V: compare | Live birth: The baby breathed, moved or cried, even for a moment; Counted in the births; If the baby then dies, a death is recorded too || Stillbirth: Born with no sign of life, late in pregnancy; Not a live birth, and not a death in the rates; Recorded separately
+* Death rates are counted for every 1,000 live births
+* A baby who lived for one minute is a live birth and a death
+* Use your Ministry of Health's definition of a stillbirth
+N: Every worker who records events must know three words.
+A live birth is a baby who showed any sign of life after delivery. The manual's words are: moved, cried or breathed. It does not matter how long the baby lived. A baby who breathed for one minute was born alive. That baby is one live birth and one death.
+A stillbirth is a baby born with no sign of life, late in pregnancy. Dr. Perry gives a practical test for the field: the pregnancy had lasted six months or more, and the body has parts that can be recognized, such as arms, legs and a head. Countries define the term in slightly different ways. Use your Ministry of Health's definition.
+A miscarriage is the loss of a pregnancy before that point.
+Why do the words matter? Dr. Perry explains that every child death rate is counted for every thousand live births. Stillbirths are not in that number. If a baby who lived briefly is written down as a stillbirth, one birth and one death vanish from the figures, and the newborn death rate looks better than it is.
+This mistake is common, and it is usually made out of kindness. A family may say the baby was born dead because it is easier to say. Ask gently: did the baby cry, or move, or breathe at all?
+The manual recommends that stillbirths be registered too, in their own column.
+
+== teach | The pregnancy register
+V: icon | pregnant ; register
+| What is recorded | Why |
+| The woman's name and house number | To find her |
+| The date the pregnancy was found | To see how early pregnancies are found |
+| The expected date of delivery | To plan visits and to know when to ask about the birth |
+| Antenatal contacts | To follow her care |
+| The outcome and its date: live birth, stillbirth, miscarriage | So that no pregnancy is left open |
+* Find pregnancies early
+* Every pregnancy has an outcome. Record it
+* An open pregnancy long past its date needs a visit
+N: The first register is the pregnancy register.
+It lists every pregnant woman the program knows of: her name and house number, the date the pregnancy was found, and the date the baby is expected. As the pregnancy goes on, it records her antenatal contacts. At the end, it records the outcome and its date.
+The rule for this register is simple. Every pregnancy has an outcome, and the outcome must be written down. A pregnancy that stays open on the register long after its expected date is a warning. The woman may have moved. Or the baby may have been born and died, and no one has told you.
+Dr. Perry explains why early registration matters. Mothers may not report a death, because of shame. He has heard many accounts of a baby who was buried behind the house and never spoken of. When the pregnancy was known beforehand, the worker has a natural reason to return and ask kindly how the birth went.
+In the CBIO-MCH-Register, a pregnant woman is added with a tap on the household, with her expected date of delivery. If no birth has been recorded more than a week after that date, the Register prompts the worker to ask whether the baby has been born.
+
+== teach | The birth register
+V: icon | baby ; register
+| What is recorded | Why |
+| Community and house number | To find the family |
+| Name of the newborn, and of the parents | To identify the child |
+| Age of the mother | Very young and older mothers are at higher risk |
+| Date of birth | For rates, and for the visit schedule |
+| Where the birth took place | Home, health facility, on the way |
+| Who attended | Health worker, traditional birth attendant, family member |
+| Birth weight, or first weight with its date | Small babies need extra visits |
+| Who found the birth | To see how events are being found |
+N: The second register is the birth register.
+The manual lists what each entry holds. The community and the house number. The name of the newborn and the names of the parents. The age of the mother. The date of birth. Where the birth took place: at home, in a health facility, or elsewhere. Who attended it: a health worker, a traditional birth attendant, or a family member. The birth weight, or the first weight taken, with its date. And the person who found the birth.
+All live births are registered. The manual stresses that this includes babies who died during or straight after birth.
+The date of birth does a second job. It starts the child's visit schedule. In the CBIO-MCH-Register, when a CHW records a birth, the baby is added to her register, and the three newborn visits appear on her list at once: in the first two days, on day three and on day seven.
+So a birth that is recorded late is a newborn who is visited late. The first days of life are the most dangerous, and they are the days most easily lost.
+For a birth that ends in a stillbirth, the outcome is recorded and no child is added.
+
+== teach | The death register
+V: icon | heart ; register
+| What is recorded | Why |
+| Community and house number | To find the family |
+| Name of the person who died | To identify the record |
+| Parents, or head of the family, for a child | To link to the household |
+| Date of birth and age at death | To place the death in the right age group |
+| Date and place of death | For rates, and for the pattern |
+| Suspected cause | A first view, checked by the verbal autopsy |
+| Whether a verbal autopsy is due, and the date it was done | So that none is forgotten |
+| Who found the death | To see how events are being found |
+N: The third register is the death register.
+Each entry holds the community and house number, the name of the person who died, and for a child the names of the parents or the head of the family. It holds the date of birth and the age at death, the date and the place of death, and the suspected cause.
+Two more items make the register work. One says whether the death calls for a verbal autopsy, and later the date on which it was done. The other names the person who found the death.
+The manual adds a check. When you register the death of a child under one year, make sure that the child's birth was registered as well. A death without a birth is a sign that births are being missed.
+Which deaths are recorded? All of them, in every age group. Which deaths receive a verbal autopsy? The manual names two groups: children under five, and women who die during pregnancy, in childbirth, or in the weeks after. Lesson three takes this up.
+Register each event as close to the day as possible. And register it even when you learn of it late. The manual is explicit: a birth or death found more than a month afterward is still entered.
+
+== teach | Local records and central registers
+V: cascade | Family and neighbors ; CHW or volunteer: records the event for her area ; Supervisor: compiles all areas each month ; Manager: rates, review of deaths, reports
+* One person keeps the record for each area
+* The supervisor compiles each month and checks each quarter
+* Complete, readable, and no event entered twice
+N: Who keeps these registers?
+The 2005 manual describes two levels. In each area, one person keeps a local notebook of vital events. That person is usually the CHW. Each month, a supervisor gathers the notebooks and copies the events into central birth and death registers for the whole program. Every three months, the supervisor goes through every notebook to see that it is complete and readable, and that no event has been entered twice.
+With the CBIO-MCH-Register, the tablet does the copying. A volunteer or a CHW records the event once, and it reaches the central record when the tablet connects. The supervisor's task remains. She looks each month at what has come in from each area, and asks about an area that has gone quiet.
+Dr. Perry is blunt about the standard needed. If you are going to register vital events, he says, you have to do it right. It cannot be done by halves. If the staff themselves do not trust the figures, no one else will. A critic will say that you have simply failed to record all the deaths. Real rigor and strong supervision are what allow you to show your results with confidence.
+He names the two hardest parts: making the commitment to try, and the leadership and attention to detail that it takes to keep going.
+
+== practice | Practice: the three registers
+V: icon | question
+N: Sort each item into the register where it belongs.
+SORT[13.1]: Which register holds each item?
+@ Pregnancy register | Birth register | Death register
+A: The expected date of delivery
+A: The outcome: live birth, stillbirth or miscarriage
+B: The birth weight
+B: Who attended the delivery
+B: Where the baby was born
+C: The age at death
+C: Whether a verbal autopsy is due
+C: The suspected cause
+! The pregnancy register follows each pregnancy to its outcome. The birth register starts the child's record and visits. The death register leads to the verbal autopsy.
+MCQ[13.1]: A woman's pregnancy has been on the register for eleven months with no outcome recorded. What should the supervisor do?
++ Ask the CHW to visit and find out, gently, what happened
+- Delete the entry
+- Assume the baby is well
+- Wait for the family to report
+! Every pregnancy has an outcome. An open entry long past its date may hide a birth, a death, or a move.
+MCQ[13.1]: A baby is born with no breath, no movement and no cry, at eight months of pregnancy. How is this recorded?
++ As a stillbirth. It is not a live birth and not a death in the rates
+- As a live birth and a death
+- As a miscarriage
+- It is not recorded
+! There was no sign of life, so the birth was not a live birth. The manual recommends recording stillbirths separately.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if the family says the baby was born dead, but a neighbor says she heard it cry? || Do not confront the family. Visit, offer sympathy, and ask gently whether the baby cried, moved or breathed at all. Record what the family tells you. If doubt remains, tell your supervisor.
+W: What if a death is reported for a baby whose birth was never registered? || Register both, with their dates. Then ask why the birth was missed. Was the pregnancy known? Had the family just arrived?
+W: What if a woman who is not on the register dies in childbirth? || Register the death, and the birth if the baby was born alive. A verbal autopsy is due. And ask how a pregnancy in your area went unseen.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[13.1]: Which events are called vital events?
++ Births, deaths, and people moving in or out
+- Home visits and group meetings
+- Immunizations
+- Clinic attendances
+! Dr. Perry gives this as the formal definition. Pregnancies are registered as well, for the program's own purposes.
+MCQ[13.1]: Why are pregnancies registered, though they are not formally vital events?
++ So that each one can be followed to its outcome
+- To count the women
+- Because the law requires it everywhere
+- To plan the census
+! A known pregnancy gives a reason to return and ask what happened. Deaths in the first hours are then less likely to be missed.
+MCQ[13.1]: What makes a birth a live birth?
++ The baby breathed, moved or cried, even briefly
+- The baby lived for at least one day
+- The baby was born in a health facility
+- The baby was weighed
+! Any sign of life after delivery. How long the baby lived does not matter.
+MCQ[13.1]: Why must a baby who lived for a few minutes not be recorded as a stillbirth?
++ One live birth and one death would vanish from the figures, and the newborn death rate would look too low
+- Stillbirths are not recorded at all
+- The family would be upset
+- It would raise the birth rate
+! Rates use live births. Recording such babies correctly keeps the rates true.
+MCQ[13.1]: What does the birth register start, besides the count of births?
++ The child's schedule of visits, beginning with the newborn visits
+- The census
+- The budget
+- The verbal autopsy
+! In the Register, recording a birth puts the newborn visits on the CHW's list at once.
+MCQ[13.1]: Which item is on the death register?
++ Whether a verbal autopsy is due, and when it was done
+- The expected date of delivery
+- The birth weight
+- The number of antenatal contacts
+! This item makes sure that no death in the chosen groups goes without its interview.
+MCQ[13.1]: When registering the death of a child under one year, what else should be checked?
++ That the child's birth was registered
+- That the family has paid
+- That the census is finished
+- That the child had a card
+! A death without a birth on record shows that births are being missed.
+MCQ[13.1]: A death is discovered two months after it happened. What does the manual say?
++ Register it all the same
+- It is too late to register
+- Register it only if the family asks
+- Wait for the next census
+! Events found late are still entered, as close to the facts as can be learned.
+MCQ[13.1]: Who keeps the local record of vital events for an area, according to the manual?
++ One person, usually the CHW
+- Every family
+- The district office
+- No one in particular
+! One named person keeps each area's record. A supervisor compiles all areas each month.
+MCQ[13.1]: What does the supervisor check every three months?
++ That each area's record is complete, readable and free of duplicates
+- That the CHWs have new uniforms
+- That the census has been repeated
+- That each family has paid a fee
+! The quarterly review catches gaps and events entered twice.
+MCQ[13.1]: What does Dr. Perry say about registering vital events?
++ It must be done rigorously, with strong supervision, or no one will trust the results
+- It can be done loosely
+- It is the work of outside experts only
+- It is not worth the effort
+! "You can't do it half-baked." He adds that saving lives, and showing that lives were saved, is worth the effort.
+MCQ[13.1]: In Guatemala, the death rate seemed to rise in the first period of registration. What was the likely reason?
++ Registration was becoming more complete, so more deaths were being recorded
+- The program was harming families
+- The census was wrong
+- Fewer babies were born
+! A rise at the start can mean that events are being found that were missed before.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 13 has the three registers with what each records, and the definitions of live birth and stillbirth.
+In the next lesson you will see how events are found, and how to tell when some are being missed.

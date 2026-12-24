@@ -1,0 +1,736 @@
+[
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Which events are called vital events?",
+"why": "Dr. Perry gives this as the formal definition. Pregnancies are registered as well, for the program's own purposes.",
+"opts": [
+{
+"t": "Births, deaths, and people moving in or out",
+"ok": true
+},
+{
+"t": "Home visits and group meetings",
+"ok": false
+},
+{
+"t": "Immunizations",
+"ok": false
+},
+{
+"t": "Clinic attendances",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Why are pregnancies registered, though they are not formally vital events?",
+"why": "A known pregnancy gives a reason to return and ask what happened. Deaths in the first hours are then less likely to be missed.",
+"opts": [
+{
+"t": "So that each one can be followed to its outcome",
+"ok": true
+},
+{
+"t": "To count the women",
+"ok": false
+},
+{
+"t": "Because the law requires it everywhere",
+"ok": false
+},
+{
+"t": "To plan the census",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "What makes a birth a live birth?",
+"why": "Any sign of life after delivery. How long the baby lived does not matter.",
+"opts": [
+{
+"t": "The baby breathed, moved or cried, even briefly",
+"ok": true
+},
+{
+"t": "The baby lived for at least one day",
+"ok": false
+},
+{
+"t": "The baby was born in a health facility",
+"ok": false
+},
+{
+"t": "The baby was weighed",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Why must a baby who lived for a few minutes not be recorded as a stillbirth?",
+"why": "Rates use live births. Recording such babies correctly keeps the rates true.",
+"opts": [
+{
+"t": "One live birth and one death would vanish from the figures, and the newborn death rate would look too low",
+"ok": true
+},
+{
+"t": "Stillbirths are not recorded at all",
+"ok": false
+},
+{
+"t": "The family would be upset",
+"ok": false
+},
+{
+"t": "It would raise the birth rate",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "What does the birth register start, besides the count of births?",
+"why": "In the Register, recording a birth puts the newborn visits on the CHW's list at once.",
+"opts": [
+{
+"t": "The child's schedule of visits, beginning with the newborn visits",
+"ok": true
+},
+{
+"t": "The census",
+"ok": false
+},
+{
+"t": "The budget",
+"ok": false
+},
+{
+"t": "The verbal autopsy",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Which item is on the death register?",
+"why": "This item makes sure that no death in the chosen groups goes without its interview.",
+"opts": [
+{
+"t": "Whether a verbal autopsy is due, and when it was done",
+"ok": true
+},
+{
+"t": "The expected date of delivery",
+"ok": false
+},
+{
+"t": "The birth weight",
+"ok": false
+},
+{
+"t": "The number of antenatal contacts",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "When registering the death of a child under one year, what else should be checked?",
+"why": "A death without a birth on record shows that births are being missed.",
+"opts": [
+{
+"t": "That the child's birth was registered",
+"ok": true
+},
+{
+"t": "That the family has paid",
+"ok": false
+},
+{
+"t": "That the census is finished",
+"ok": false
+},
+{
+"t": "That the child had a card",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "A death is discovered two months after it happened. What does the manual say?",
+"why": "Events found late are still entered, as close to the facts as can be learned.",
+"opts": [
+{
+"t": "Register it all the same",
+"ok": true
+},
+{
+"t": "It is too late to register",
+"ok": false
+},
+{
+"t": "Register it only if the family asks",
+"ok": false
+},
+{
+"t": "Wait for the next census",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Who keeps the local record of vital events for an area, according to the manual?",
+"why": "One named person keeps each area's record. A supervisor compiles all areas each month.",
+"opts": [
+{
+"t": "One person, usually the CHW",
+"ok": true
+},
+{
+"t": "Every family",
+"ok": false
+},
+{
+"t": "The district office",
+"ok": false
+},
+{
+"t": "No one in particular",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "What does the supervisor check every three months?",
+"why": "The quarterly review catches gaps and events entered twice.",
+"opts": [
+{
+"t": "That each area's record is complete, readable and free of duplicates",
+"ok": true
+},
+{
+"t": "That the CHWs have new uniforms",
+"ok": false
+},
+{
+"t": "That the census has been repeated",
+"ok": false
+},
+{
+"t": "That each family has paid a fee",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "What does Dr. Perry say about registering vital events?",
+"why": "\"You can't do it half-baked.\" He adds that saving lives, and showing that lives were saved, is worth the effort.",
+"opts": [
+{
+"t": "It must be done rigorously, with strong supervision, or no one will trust the results",
+"ok": true
+},
+{
+"t": "It can be done loosely",
+"ok": false
+},
+{
+"t": "It is the work of outside experts only",
+"ok": false
+},
+{
+"t": "It is not worth the effort",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "In Guatemala, the death rate seemed to rise in the first period of registration. What was the likely reason?",
+"why": "A rise at the start can mean that events are being found that were missed before.",
+"opts": [
+{
+"t": "Registration was becoming more complete, so more deaths were being recorded",
+"ok": true
+},
+{
+"t": "The program was harming families",
+"ok": false
+},
+{
+"t": "The census was wrong",
+"ok": false
+},
+{
+"t": "Fewer babies were born",
+"ok": false
+}
+],
+"lesson": "m13-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "What should a health worker ask at every routine home visit?",
+"why": "The manual makes this question part of every visit.",
+"opts": [
+{
+"t": "Whether there has been a birth, a death or a new pregnancy in the home since the last visit",
+"ok": true
+},
+{
+"t": "Whether the family has paid its fee",
+"ok": false
+},
+{
+"t": "Whether the census is correct",
+"ok": false
+},
+{
+"t": "Whether the neighbors are well",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "Why are volunteers so important for finding events?",
+"why": "In Guatemala they are called the program's eyes and ears.",
+"opts": [
+{
+"t": "They live among the families and hear first",
+"ok": true
+},
+{
+"t": "They have vehicles",
+"ok": false
+},
+{
+"t": "They keep the central register",
+"ok": false
+},
+{
+"t": "They are paid for each report",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "A volunteer learns of a birth. When should she tell her CHW?",
+"why": "The first newborn visit is due within two days of birth.",
+"opts": [
+{
+"t": "The same day",
+"ok": true
+},
+{
+"t": "At the next monthly meeting",
+"ok": false
+},
+{
+"t": "When the baby is a month old",
+"ok": false
+},
+{
+"t": "Only if the baby is ill",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "Which is a source of events besides home visits and volunteers?",
+"why": "Facility records hold births and deaths that took place there. Compare them with your registers.",
+"opts": [
+{
+"t": "The health facility's delivery book",
+"ok": true
+},
+{
+"t": "The project budget",
+"ok": false
+},
+{
+"t": "The map",
+"ok": false
+},
+{
+"t": "The training schedule",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "Which deaths are most often missed?",
+"why": "The birth was not yet known, so the death is not known either. Early registration of pregnancies helps.",
+"opts": [
+{
+"t": "Deaths in the first hours and days of life",
+"ok": true
+},
+{
+"t": "Deaths of schoolchildren",
+"ok": false
+},
+{
+"t": "Deaths in hospital",
+"ok": false
+},
+{
+"t": "Deaths of old people",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "What is the most serious error when recording a birth?",
+"why": "One live birth and one death disappear from the figures.",
+"opts": [
+{
+"t": "Entering a baby who lived briefly as a stillbirth",
+"ok": true
+},
+{
+"t": "Leaving out the birth weight",
+"ok": false
+},
+{
+"t": "Writing the baby's name later",
+"ok": false
+},
+{
+"t": "Recording the birth on the same day",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "A CHW finds two women named Grace Mensah in her area. What should she check before recording a birth?",
+"why": "The house number and head of household identify the right record.",
+"opts": [
+{
+"t": "The house number and the head of the household",
+"ok": true
+},
+{
+"t": "Nothing. The name is enough",
+"ok": false
+},
+{
+"t": "Which woman is older",
+"ok": false
+},
+{
+"t": "Which woman lives nearer",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "A resident of your area gives birth in the district hospital and returns home. How is the birth treated?",
+"why": "Count the people who live in the area, wherever the event takes place.",
+"opts": [
+{
+"t": "It is recorded as one of the area's births",
+"ok": true
+},
+{
+"t": "It is not recorded, because it took place elsewhere",
+"ok": false
+},
+{
+"t": "It is recorded as a visitor's birth",
+"ok": false
+},
+{
+"t": "It is recorded as a stillbirth",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"13.4"
+],
+"q": "An area has 6,000 people and a birth rate of 30 for every 1,000 people. How many births are expected in a month?",
+"why": "6,000 x 30 / 1,000 = 180 in a year. 180 / 12 = 15 in a month.",
+"fields": [
+{
+"label": "Births expected in a month",
+"ans": 15.0,
+"tol": 0.1,
+"unit": "births"
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "Why compare several months together, and not one month alone?",
+"why": "A steady gap over several months is a signal. One low month may be chance.",
+"opts": [
+{
+"t": "Births vary by chance from month to month, most of all in a small area",
+"ok": true
+},
+{
+"t": "One month is too long",
+"ok": false
+},
+{
+"t": "The register is closed each quarter",
+"ok": false
+},
+{
+"t": "Months have different names",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "What is a dual system of registration?",
+"why": "SEARCH and KIKOP both compare two sources and visit where they differ.",
+"opts": [
+{
+"t": "Routine registration checked against a second, independent look, such as a yearly census update",
+"ok": true
+},
+{
+"t": "Two CHWs for each house",
+"ok": false
+},
+{
+"t": "Paper and a tablet used together",
+"ok": false
+},
+{
+"t": "Registration of births only",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "A second look finds 20 deaths in six months. The register held 12 of them. What does this show?",
+"why": "Eight of twenty were missed. Reported death rates would be far too low.",
+"opts": [
+{
+"t": "The routine system is missing a large share of deaths",
+"ok": true
+},
+{
+"t": "The routine system is working well",
+"ok": false
+},
+{
+"t": "The second look is wrong",
+"ok": false
+},
+{
+"t": "Deaths have fallen by 40 percent",
+"ok": false
+}
+],
+"lesson": "m13-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]

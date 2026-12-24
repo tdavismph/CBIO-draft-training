@@ -136,8 +136,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m13-l1 | The vital events registry: births, deaths and pregnancies | M N | not started | none |
-| m13-l2 | Finding and reporting every vital event | M N | not started | none |
+| m13-l1 | The vital events registry: births, deaths and pregnancies | M N | checked | none |
+| m13-l2 | Finding and reporting every vital event | M N | checked | none |
 | m13-l3 | Verbal autopsy: learning from each death | M N | not started | none |
 | m13-c1 | Reporting pregnancies, births and deaths | C | not started | none |
 | m13-c2 | When a family has lost a child or a mother | C | not started | none |
