@@ -1,0 +1,357 @@
+{
+ "subs": [
+  [
+   0.0,
+   7.68,
+   "Every two weeks, Esther meets her Care Group: twelve volunteers, each chosen by her own neighbors."
+  ],
+  [
+   7.68,
+   11.6,
+   "Each one looks after about ten homes near her own."
+  ],
+  [
+   12.3,
+   13.12,
+   "Step one."
+  ],
+  [
+   13.12,
+   14.48,
+   "Greet and sing."
+  ],
+  [
+   14.48,
+   20.95,
+   "Esther welcomes each woman by name and says what today's lesson is for."
+  ],
+  [
+   20.95,
+   22.04,
+   "Then a song."
+  ],
+  [
+   22.04,
+   26.59,
+   "Women who have laughed together speak more freely."
+  ],
+  [
+   27.3,
+   28.14,
+   "Step two."
+  ],
+  [
+   28.14,
+   31.03,
+   "Who is here, and what happened?"
+  ],
+  [
+   31.03,
+   33.08,
+   "Esther marks who came."
+  ],
+  [
+   33.08,
+   35.22,
+   "Each volunteer reports."
+  ],
+  [
+   35.22,
+   41.37,
+   "Mary says that a baby was born in one of her homes three days ago."
+  ],
+  [
+   41.37,
+   43.42,
+   "Esther writes it down."
+  ],
+  [
+   44.1,
+   45.3,
+   "Step three."
+  ],
+  [
+   45.3,
+   46.39,
+   "The story."
+  ],
+  [
+   46.39,
+   49.78,
+   "Esther holds the pictures high."
+  ],
+  [
+   49.78,
+   52.62,
+   "She does not explain them."
+  ],
+  [
+   52.62,
+   55.45,
+   "She asks: what do you see?"
+  ],
+  [
+   55.45,
+   59.93,
+   "What do mothers here do before they cook?"
+  ],
+  [
+   60.65,
+   61.64,
+   "Step four."
+  ],
+  [
+   61.64,
+   63.13,
+   "Do it together."
+  ],
+  [
+   63.13,
+   70.67,
+   "Every volunteer helps to make a hanging can, and washes her hands with soap."
+  ],
+  [
+   70.67,
+   72.85,
+   "Watching is not doing."
+  ],
+  [
+   73.55,
+   74.49,
+   "Step five."
+  ],
+  [
+   74.49,
+   75.7,
+   "What is hard?"
+  ],
+  [
+   75.7,
+   81.88,
+   "One volunteer says her husband will complain that it wastes water."
+  ],
+  [
+   81.88,
+   85.35,
+   "Esther does not answer for the group."
+  ],
+  [
+   85.35,
+   88.44,
+   "She asks: has anyone found a way?"
+  ],
+  [
+   89.15,
+   89.95,
+   "Mary has."
+  ],
+  [
+   89.95,
+   94.67,
+   "She showed her husband how little water the can uses."
+  ],
+  [
+   94.67,
+   96.8,
+   "Now he fills it himself."
+  ],
+  [
+   96.8,
+   100.1,
+   "The group has solved its own problem."
+  ],
+  [
+   100.8,
+   101.66,
+   "Step six."
+  ],
+  [
+   101.66,
+   103.67,
+   "Practise and promise."
+  ],
+  [
+   103.67,
+   109.11,
+   "In pairs, each volunteer teaches the lesson to a partner."
+  ],
+  [
+   109.11,
+   112.56,
+   "Esther walks among them and coaches."
+  ],
+  [
+   112.56,
+   116.76,
+   "No one leaves without having taught it once."
+  ],
+  [
+   117.45,
+   120.97,
+   "Then each one says aloud what she will do."
+  ],
+  [
+   120.97,
+   123.81,
+   "I will make a hanging can at home."
+  ],
+  [
+   123.81,
+   128.08,
+   "I will teach my ten neighbors before we meet again."
+  ],
+  [
+   128.8,
+   131.8,
+   "Two hours, and the meeting is over."
+  ],
+  [
+   131.8,
+   140.1,
+   "In the coming days, twelve volunteers will carry this lesson to about a hundred and twenty homes."
+  ],
+  [
+   140.1,
+   143.61,
+   "And Esther will visit the new baby today."
+  ]
+ ],
+ "stops": [
+  {
+   "t": 43.95,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "A volunteer reports that a baby was born three days ago. What does the CHW do?",
+    "why": "Volunteers report births, deaths and pregnancies at each meeting. A newborn needs a visit in the first days.",
+    "opts": [
+     {
+      "t": "Writes it down and plans to visit the home soon",
+      "ok": true
+     },
+     {
+      "t": "Waits for the monthly report",
+      "ok": false
+     },
+     {
+      "t": "Tells the volunteer it is not her task",
+      "ok": false
+     },
+     {
+      "t": "Nothing",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 89.0,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "A volunteer says the behavior will be hard at home. What does the CHW do?",
+    "why": "Often another woman has already solved the same problem. The group finds its own solutions.",
+    "opts": [
+     {
+      "t": "Asks the group whether anyone has found a way",
+      "ok": true
+     },
+     {
+      "t": "Gives the answer herself at once",
+      "ok": false
+     },
+     {
+      "t": "Tells her to try harder",
+      "ok": false
+     },
+     {
+      "t": "Moves on to the next step",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 117.3,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "What must every volunteer have done before she leaves the meeting?",
+    "why": "In two weeks she will teach it alone. She practises first, with coaching.",
+    "opts": [
+     {
+      "t": "Taught the lesson once to a partner",
+      "ok": true
+     },
+     {
+      "t": "Written a report",
+      "ok": false
+     },
+     {
+      "t": "Paid a fee",
+      "ok": false
+     },
+     {
+      "t": "Recited the lesson from memory",
+      "ok": false
+     }
+    ]
+   }
+  }
+ ],
+ "seconds": 144.3,
+ "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+ "date": "2026-12-24",
+ "shots": {
+  "s01": {
+   "text": "Every two weeks, Esther meets her Care Group: twelve volunteers, each chosen by her own neighbors. Each one looks after about ten homes near her own.",
+   "seconds": 11.6,
+   "picture": "A dozen women in bright dresses arrive at a shaded place beside a house, greeting one another. Esther welcomes them."
+  },
+  "s02": {
+   "text": "Step one. Greet and sing. Esther welcomes each woman by name and says what today's lesson is for. Then a song. Women who have laughed together speak more freely.",
+   "seconds": 14.3,
+   "picture": "The women stand in a circle clapping and singing. Esther claps with them."
+  },
+  "s03": {
+   "text": "Step two. Who is here, and what happened? Esther marks who came. Each volunteer reports. Mary says that a baby was born in one of her homes three days ago. Esther writes it down.",
+   "seconds": 16.1,
+   "picture": "The women sit in a circle on mats. Esther writes in a register on her lap while Mary speaks."
+  },
+  "s04": {
+   "text": "Step three. The story. Esther holds the pictures high. She does not explain them. She asks: what do you see? What do mothers here do before they cook?",
+   "seconds": 15.8,
+   "picture": "Esther holds up a large flip chart with a simple drawing of a woman cooking beside a hanging water can. The women lean in to look."
+  },
+  "s05": {
+   "text": "Step four. Do it together. Every volunteer helps to make a hanging can, and washes her hands with soap. Watching is not doing.",
+   "seconds": 12.2,
+   "picture": "Two women hang a tin can from a post with string while others watch. One woman washes her hands under a thin stream of water from the can."
+  },
+  "s06": {
+   "text": "Step five. What is hard? One volunteer says her husband will complain that it wastes water. Esther does not answer for the group. She asks: has anyone found a way?",
+   "seconds": 14.9,
+   "picture": "A woman in the circle speaks with a worried face while others listen. Esther gestures to invite others to answer."
+  },
+  "s07": {
+   "text": "Mary has. She showed her husband how little water the can uses. Now he fills it himself. The group has solved its own problem.",
+   "seconds": 10.9,
+   "picture": "Mary speaks and points to the hanging can. The worried woman nods and smiles."
+  },
+  "s08": {
+   "text": "Step six. Practise and promise. In pairs, each volunteer teaches the lesson to a partner. Esther walks among them and coaches. No one leaves without having taught it once.",
+   "seconds": 16.0,
+   "picture": "The women sit in pairs facing each other, each pair with a small picture page. Esther walks among them."
+  },
+  "s09": {
+   "text": "Then each one says aloud what she will do. I will make a hanging can at home. I will teach my ten neighbors before we meet again.",
+   "seconds": 10.6,
+   "picture": "The women sit in the circle again. One woman speaks with her hand on her chest while the others listen."
+  },
+  "s10": {
+   "text": "Two hours, and the meeting is over. In the coming days, twelve volunteers will carry this lesson to about a hundred and twenty homes. And Esther will visit the new baby today.",
+   "seconds": 14.8,
+   "picture": "The women leave along different paths, each carrying a small picture page. Esther closes her register."
+  }
+ }
+}

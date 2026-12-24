@@ -1,0 +1,322 @@
+{
+ "subs": [
+  [
+   0.0,
+   3.96,
+   "Three weeks ago, a newborn baby died in this home."
+  ],
+  [
+   3.96,
+   8.0,
+   "The health program does not look away from a death."
+  ],
+  [
+   8.0,
+   12.2,
+   "It asks what happened, so that other babies may live."
+  ],
+  [
+   12.9,
+   17.68,
+   "Joyce, the nurse, has waited until the family is ready."
+  ],
+  [
+   17.68,
+   23.84,
+   "Esther, who knows the family, sent word and asked when they might come."
+  ],
+  [
+   23.84,
+   26.27,
+   "Today the family has agreed."
+  ],
+  [
+   26.95,
+   31.0,
+   "They greet the family in the way of the village."
+  ],
+  [
+   31.0,
+   34.29,
+   "Joyce says she is sorry for their loss."
+  ],
+  [
+   34.29,
+   37.16,
+   "She does not begin with questions."
+  ],
+  [
+   37.85,
+   40.62,
+   "Joyce explains why she has come."
+  ],
+  [
+   40.62,
+   47.11,
+   "She would like to hear what happened, to learn how to protect other babies."
+  ],
+  [
+   47.11,
+   50.48,
+   "She asks whether the family is willing."
+  ],
+  [
+   50.48,
+   53.68,
+   "They may say no, or stop at any time."
+  ],
+  [
+   54.4,
+   55.97,
+   "The family agrees."
+  ],
+  [
+   55.97,
+   61.73,
+   "Joyce asks them to tell it in their own words, from the beginning."
+  ],
+  [
+   61.73,
+   63.73,
+   "She does not interrupt."
+  ],
+  [
+   63.73,
+   66.0,
+   "Her notebook stays closed."
+  ],
+  [
+   66.7,
+   67.89,
+   "They tell her."
+  ],
+  [
+   67.89,
+   70.94,
+   "The baby was born at home, at night."
+  ],
+  [
+   70.94,
+   73.99,
+   "On the second day he would not feed."
+  ],
+  [
+   73.99,
+   76.19,
+   "They thought he was tired."
+  ],
+  [
+   76.19,
+   81.28,
+   "By the time they set out for the health center, it was late."
+  ],
+  [
+   82.0,
+   89.85,
+   "Only then does Joyce open the form and ask its questions, one section at a time."
+  ],
+  [
+   89.85,
+   92.7,
+   "When was the sign first seen?"
+  ],
+  [
+   92.7,
+   95.25,
+   "When was it decided to go?"
+  ],
+  [
+   95.25,
+   97.41,
+   "How long was the road?"
+  ],
+  [
+   97.41,
+   99.87,
+   "What happened on arrival?"
+  ],
+  [
+   100.55,
+   104.35,
+   "She never says: you should have gone sooner."
+  ],
+  [
+   104.35,
+   105.82,
+   "No one is blamed."
+  ],
+  [
+   105.82,
+   113.59,
+   "The purpose is to find where the road to care was blocked, for this family and for others."
+  ],
+  [
+   114.3,
+   116.14,
+   "Joyce thanks the family."
+  ],
+  [
+   116.14,
+   120.6,
+   "She tells them what will be done with what they have said."
+  ],
+  [
+   120.6,
+   127.52,
+   "It will be studied with the health team, without their name, to change the program's work."
+  ],
+  [
+   128.2,
+   133.3,
+   "At the next review, this account will stand beside others."
+  ],
+  [
+   133.3,
+   142.54,
+   "If many families did not know that a baby who will not feed is in danger, every home visit will teach it."
+  ],
+  [
+   142.54,
+   145.7,
+   "That is how a death is learned from."
+  ]
+ ],
+ "stops": [
+  {
+   "t": 54.25,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "What does the nurse do before asking any question about the death?",
+    "why": "The family is asked for its consent, and may decline or stop at any time.",
+    "opts": [
+     {
+      "t": "Explains the purpose and asks whether the family is willing",
+      "ok": true
+     },
+     {
+      "t": "Opens the form and begins",
+      "ok": false
+     },
+     {
+      "t": "Asks the neighbors what happened",
+      "ok": false
+     },
+     {
+      "t": "Tells the family what they did wrong",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 81.85,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "How does the interview begin?",
+    "why": "The family's own account comes first. The questions on the form follow.",
+    "opts": [
+     {
+      "t": "The family tells what happened in its own words, without interruption",
+      "ok": true
+     },
+     {
+      "t": "With the first question on the form",
+      "ok": false
+     },
+     {
+      "t": "With advice on newborn care",
+      "ok": false
+     },
+     {
+      "t": "With a list of the family's mistakes",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 114.15,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "What is never said in a verbal autopsy?",
+    "why": "No one is blamed. The purpose is to find where the road to care was blocked.",
+    "opts": [
+     {
+      "t": "Words that blame the family",
+      "ok": true
+     },
+     {
+      "t": "Words of sympathy",
+      "ok": false
+     },
+     {
+      "t": "Thanks",
+      "ok": false
+     },
+     {
+      "t": "The purpose of the visit",
+      "ok": false
+     }
+    ]
+   }
+  }
+ ],
+ "seconds": 146.4,
+ "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+ "date": "2026-12-24",
+ "shots": {
+  "s01": {
+   "text": "Three weeks ago, a newborn baby died in this home. The health program does not look away from a death. It asks what happened, so that other babies may live.",
+   "seconds": 12.2,
+   "picture": "A quiet house seen from the path in soft evening light. A small lamp glows in the doorway. No people are shown."
+  },
+  "s02": {
+   "text": "Joyce, the nurse, has waited until the family is ready. Esther, who knows the family, sent word and asked when they might come. Today the family has agreed.",
+   "seconds": 13.4,
+   "picture": "Joyce and Esther walk slowly along the path toward the house, without bags or papers in their hands."
+  },
+  "s03": {
+   "text": "They greet the family in the way of the village. Joyce says she is sorry for their loss. She does not begin with questions.",
+   "seconds": 10.2,
+   "picture": "At the door, an older woman receives Joyce and Esther. They greet her with both hands. Their faces are calm and respectful."
+  },
+  "s04": {
+   "text": "Joyce explains why she has come. She would like to hear what happened, to learn how to protect other babies. She asks whether the family is willing. They may say no, or stop at any time.",
+   "seconds": 15.8,
+   "picture": "Inside a simple room, seen from behind: Joyce and Esther sit on a mat facing two family members, whose faces are not shown. A cup of water stands before each person."
+  },
+  "s05": {
+   "text": "The family agrees. Joyce asks them to tell it in their own words, from the beginning. She does not interrupt. Her notebook stays closed.",
+   "seconds": 11.6,
+   "picture": "Close view of Joyce's hands resting still in her lap, a closed notebook beside her."
+  },
+  "s06": {
+   "text": "They tell her. The baby was born at home, at night. On the second day he would not feed. They thought he was tired. By the time they set out for the health center, it was late.",
+   "seconds": 14.6,
+   "picture": "The lamp on a low table and the shadows of people sitting, seen on the wall. No faces are shown."
+  },
+  "s07": {
+   "text": "Only then does Joyce open the form and ask its questions, one section at a time. When was the sign first seen? When was it decided to go? How long was the road? What happened on arrival?",
+   "seconds": 17.9,
+   "picture": "Joyce writes in her notebook, her head bowed. Esther sits beside her with her hands folded."
+  },
+  "s08": {
+   "text": "She never says: you should have gone sooner. No one is blamed. The purpose is to find where the road to care was blocked, for this family and for others.",
+   "seconds": 13.0,
+   "picture": "Joyce leans forward slightly with an open hand, speaking gently toward the family, who are seen only from behind."
+  },
+  "s09": {
+   "text": "Joyce thanks the family. She tells them what will be done with what they have said. It will be studied with the health team, without their name, to change the program's work.",
+   "seconds": 13.2,
+   "picture": "At the door, Joyce and Esther take leave. The older woman holds Joyce's hands for a moment."
+  },
+  "s10": {
+   "text": "At the next review, this account will stand beside others. If many families did not know that a baby who will not feed is in danger, every home visit will teach it. That is how a death is learned from.",
+   "seconds": 17.5,
+   "picture": "Joyce and Esther walk away along the path under a wide evening sky."
+  }
+ }
+}

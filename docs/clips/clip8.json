@@ -1,0 +1,347 @@
+{
+ "subs": [
+  [
+   0.0,
+   5.0,
+   "Every three months, the team meets to look at its own numbers."
+  ],
+  [
+   5.0,
+   11.93,
+   "Health workers, supervisors, staff of the health center, and leaders of the community."
+  ],
+  [
+   11.93,
+   15.07,
+   "The people who can act are in the room."
+  ],
+  [
+   15.75,
+   18.83,
+   "Joyce begins with the deaths."
+  ],
+  [
+   18.83,
+   23.5,
+   "She has drawn a table: by age, and by cause."
+  ],
+  [
+   23.5,
+   26.9,
+   "The team reads the totals first."
+  ],
+  [
+   26.9,
+   30.51,
+   "Then it looks for the largest box."
+  ],
+  [
+   31.2,
+   36.39,
+   "More than half of the deaths were of babies in their first month."
+  ],
+  [
+   36.39,
+   40.3,
+   "Most of those were in the first two days of life."
+  ],
+  [
+   40.3,
+   43.82,
+   "That is the finding to put into plain words."
+  ],
+  [
+   44.5,
+   49.27,
+   "Then one account is told, without the family's name."
+  ],
+  [
+   49.27,
+   53.31,
+   "Esther tells what the family told the nurse."
+  ],
+  [
+   53.31,
+   55.51,
+   "The baby would not feed."
+  ],
+  [
+   55.51,
+   57.9,
+   "They thought he was tired."
+  ],
+  [
+   57.9,
+   59.55,
+   "They set out late."
+  ],
+  [
+   60.25,
+   64.73,
+   "Across all the accounts, the team tallies the delays."
+  ],
+  [
+   64.73,
+   67.68,
+   "Where was the road to care blocked?"
+  ],
+  [
+   67.68,
+   70.22,
+   "Most often, at the very start."
+  ],
+  [
+   70.22,
+   72.92,
+   "Families did not see the danger."
+  ],
+  [
+   73.6,
+   74.97,
+   "No one is blamed."
+  ],
+  [
+   74.97,
+   78.04,
+   "Not the families, and not the workers."
+  ],
+  [
+   78.04,
+   85.06,
+   "The nurse from the health center says that two babies also waited too long at her door."
+  ],
+  [
+   85.06,
+   87.89,
+   "She will take that to her own team."
+  ],
+  [
+   88.6,
+   90.11,
+   "Now the plan."
+  ],
+  [
+   90.11,
+   93.25,
+   "Each action has four parts."
+  ],
+  [
+   93.25,
+   95.22,
+   "What will change."
+  ],
+  [
+   95.22,
+   96.96,
+   "Who will do it."
+  ],
+  [
+   96.96,
+   97.89,
+   "By when."
+  ],
+  [
+   97.89,
+   100.33,
+   "And how we will know."
+  ],
+  [
+   101.05,
+   110.03,
+   "Every health worker will teach newborn danger signs again at each visit in pregnancy, starting this month."
+  ],
+  [
+   110.03,
+   114.43,
+   "Daudi offers to speak of it at the village assembly."
+  ],
+  [
+   114.43,
+   121.97,
+   "In three months, the team will count how many newborns were seen in their first two days."
+  ],
+  [
+   122.65,
+   126.4,
+   "They look at coverage too, area by area."
+  ],
+  [
+   126.4,
+   129.77,
+   "One area is behind on every measure."
+  ],
+  [
+   129.77,
+   133.98,
+   "Its health worker has homes across the river."
+  ],
+  [
+   133.98,
+   136.6,
+   "The team will not scold her."
+  ],
+  [
+   136.6,
+   139.13,
+   "It will ask what she needs."
+  ],
+  [
+   139.85,
+   144.29,
+   "The plan is written before the meeting ends."
+  ],
+  [
+   144.29,
+   150.84,
+   "At the next review, the first question will be what became of it."
+  ],
+  [
+   150.84,
+   154.97,
+   "Count, look, decide, act, and look again."
+  ],
+  [
+   154.97,
+   158.5,
+   "That is what impact-oriented means."
+  ]
+ ],
+ "stops": [
+  {
+   "t": 44.35,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "The team has a table of deaths by age and cause. What does it do first?",
+    "why": "Read the totals, find the largest cell, and state the finding in plain words.",
+    "opts": [
+     {
+      "t": "Reads the totals, then finds the largest box",
+      "ok": true
+     },
+     {
+      "t": "Looks for someone to blame",
+      "ok": false
+     },
+     {
+      "t": "Works out a rate from a handful of deaths",
+      "ok": false
+     },
+     {
+      "t": "Sets the table aside",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 88.45,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "How is a family's account told at the review?",
+    "why": "Accounts are told without names where community members are present. No one is blamed.",
+    "opts": [
+     {
+      "t": "Without the family's name, and without blame",
+      "ok": true
+     },
+     {
+      "t": "With the family's name, so that all know",
+      "ok": false
+     },
+     {
+      "t": "It is not told",
+      "ok": false
+     },
+     {
+      "t": "Only in writing to the district",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 100.9,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "What are the four parts of each action in the plan?",
+    "why": "An action without a name and a date is a wish. The next review begins with what became of the plan.",
+    "opts": [
+     {
+      "t": "What will change, who, by when, and how we will know",
+      "ok": true
+     },
+     {
+      "t": "Problem, cause, blame and penalty",
+      "ok": false
+     },
+     {
+      "t": "Budget, vehicle, fuel and allowance",
+      "ok": false
+     },
+     {
+      "t": "Date, place, time and chair",
+      "ok": false
+     }
+    ]
+   }
+  }
+ ],
+ "seconds": 159.2,
+ "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+ "date": "2026-12-24",
+ "shots": {
+  "s01": {
+   "text": "Every three months, the team meets to look at its own numbers. Health workers, supervisors, staff of the health center, and leaders of the community. The people who can act are in the room.",
+   "seconds": 15.1,
+   "picture": "A simple meeting room at a health post. Joyce, Esther, three other health workers, a clinic nurse and Daudi sit around a table. A large sheet of paper hangs on the wall behind them."
+  },
+  "s02": {
+   "text": "Joyce begins with the deaths. She has drawn a table: by age, and by cause. The team reads the totals first. Then it looks for the largest box.",
+   "seconds": 14.8,
+   "picture": "Joyce stands beside a large sheet of paper on the wall showing a simple grid of boxes with small marks in them, like a tally chart."
+  },
+  "s03": {
+   "text": "More than half of the deaths were of babies in their first month. Most of those were in the first two days of life. That is the finding to put into plain words.",
+   "seconds": 12.6,
+   "picture": "Joyce points to one box in the grid that holds more marks than the others. The people at the table look closely."
+  },
+  "s04": {
+   "text": "Then one account is told, without the family's name. Esther tells what the family told the nurse. The baby would not feed. They thought he was tired. They set out late.",
+   "seconds": 15.0,
+   "picture": "Esther stands and speaks to the group, her hands folded. The others listen seriously."
+  },
+  "s05": {
+   "text": "Across all the accounts, the team tallies the delays. Where was the road to care blocked? Most often, at the very start. Families did not see the danger.",
+   "seconds": 12.7,
+   "picture": "On a second sheet of paper, Joyce makes tally marks in four columns. One column has many more marks than the others."
+  },
+  "s06": {
+   "text": "No one is blamed. Not the families, and not the workers. The nurse from the health center says that two babies also waited too long at her door. She will take that to her own team.",
+   "seconds": 14.3,
+   "picture": "The clinic nurse speaks, looking concerned. Daudi listens with his hat on his knee."
+  },
+  "s07": {
+   "text": "Now the plan. Each action has four parts. What will change. Who will do it. By when. And how we will know.",
+   "seconds": 11.7,
+   "picture": "Joyce writes on a fresh sheet of paper divided into four columns while the group discusses."
+  },
+  "s08": {
+   "text": "Every health worker will teach newborn danger signs again at each visit in pregnancy, starting this month. Daudi offers to speak of it at the village assembly. In three months, the team will count how many newborns were seen in their first two days.",
+   "seconds": 20.9,
+   "picture": "Esther and the other health workers nod as Joyce points at them in turn. Daudi raises his hand to speak."
+  },
+  "s09": {
+   "text": "They look at coverage too, area by area. One area is behind on every measure. Its health worker has homes across the river. The team will not scold her. It will ask what she needs.",
+   "seconds": 16.5,
+   "picture": "The group looks at a third sheet of paper with simple bars of different heights for three areas."
+  },
+  "s10": {
+   "text": "The plan is written before the meeting ends. At the next review, the first question will be what became of it. Count, look, decide, act, and look again. That is what impact-oriented means.",
+   "seconds": 18.7,
+   "picture": "Outside the health post, the group breaks up. Daudi shakes hands with Joyce. Esther walks away with another health worker, talking."
+  }
+ }
+}

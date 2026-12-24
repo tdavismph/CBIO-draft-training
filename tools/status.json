@@ -162,19 +162,19 @@
  },
  "m07-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 14 slides"
  },
  "m07-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 14 slides"
  },
  "m07-l3": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 14 slides"
  },
  "m07-l4": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 15 slides"
  },
  "m07-c1": {
   "status": "checked",
@@ -504,11 +504,11 @@
   "note": "README.md and REVIEW-NEEDED.md written; they are updated as narration and clips proceed"
  },
  "clips": {
-  "status": "in progress",
-  "note": "clip 1 built and tested (qa/run_clips.mjs). Clips 2 to 8 have storyboards and scripts and are being built"
+  "status": "done",
+  "note": "all eight clips built from drawn stills with narration, subtitles and question stops, and tested (qa/run_clips.mjs). The stills have not been reviewed by a person"
  },
  "step7b": {
-  "status": "in progress",
-  "note": "clip 1 built; clips 2 to 8 under way (tools/build_clips.py)"
+  "status": "done",
+  "note": "eight clips built (tools/build_clips.py); each is 2 to 3 minutes, about 5 to 6 MB"
  }
 }

@@ -1,0 +1,307 @@
+{
+ "subs": [
+  [
+   0.0,
+   5.32,
+   "Twice a month, Joyce visits each of her health workers."
+  ],
+  [
+   5.32,
+   9.76,
+   "Today she will go with Esther to a home visit."
+  ],
+  [
+   9.76,
+   12.37,
+   "Esther knew she was coming."
+  ],
+  [
+   12.37,
+   15.46,
+   "This is support, not inspection."
+  ],
+  [
+   16.15,
+   20.34,
+   "On the way, Joyce asks how the work is going."
+  ],
+  [
+   20.34,
+   23.42,
+   "Which families are hard to reach?"
+  ],
+  [
+   23.42,
+   26.49,
+   "Is anything missing from her bag?"
+  ],
+  [
+   26.49,
+   29.47,
+   "She listens before she observes."
+  ],
+  [
+   30.15,
+   37.88,
+   "At the house, Esther introduces Joyce and asks the mother whether Joyce may sit with them."
+  ],
+  [
+   37.88,
+   39.42,
+   "The mother agrees."
+  ],
+  [
+   40.1,
+   42.12,
+   "Joyce sits to one side."
+  ],
+  [
+   42.12,
+   46.43,
+   "She has a checklist of the steps of a home visit."
+  ],
+  [
+   46.43,
+   50.39,
+   "She marks each one, yes or no, as it happens."
+  ],
+  [
+   51.1,
+   53.01,
+   "She does not interrupt."
+  ],
+  [
+   53.01,
+   60.15,
+   "Even when Esther forgets to ask what could make the practice hard, Joyce says nothing."
+  ],
+  [
+   60.15,
+   62.65,
+   "The visit is Esther's to lead."
+  ],
+  [
+   63.35,
+   69.51,
+   "Afterward, on the path and out of hearing, Joyce gives her feedback."
+  ],
+  [
+   69.51,
+   70.78,
+   "It is private."
+  ],
+  [
+   70.78,
+   76.86,
+   "A health worker corrected in front of a family loses their respect."
+  ],
+  [
+   77.55,
+   81.83,
+   "Joyce begins with what went well, point by point."
+  ],
+  [
+   81.83,
+   85.94,
+   "You checked for danger signs before you taught."
+  ],
+  [
+   85.94,
+   88.39,
+   "You drew the grandmother in."
+  ],
+  [
+   88.39,
+   91.71,
+   "Then she asks: how did it feel to you?"
+  ],
+  [
+   92.4,
+   97.46,
+   "Esther says it herself: I forgot to ask what would be hard."
+  ],
+  [
+   97.46,
+   101.83,
+   "Joyce agrees, and they talk about how to fit it in."
+  ],
+  [
+   101.83,
+   106.45,
+   "They practise the question once, there under the tree."
+  ],
+  [
+   107.15,
+   109.45,
+   "Joyce shares the score."
+  ],
+  [
+   109.45,
+   114.05,
+   "Eight steps done of nine: eighty-nine percent."
+  ],
+  [
+   114.05,
+   116.75,
+   "The goal is eighty or more."
+  ],
+  [
+   116.75,
+   120.55,
+   "They agree on one thing for next time."
+  ],
+  [
+   121.25,
+   125.85,
+   "Joyce will add this score to the others in her report."
+  ],
+  [
+   125.85,
+   133.93,
+   "If many workers miss the same step, the fault is in the training, and the training will change."
+  ],
+  [
+   133.93,
+   136.74,
+   "Esther goes on to her next visit."
+  ]
+ ],
+ "stops": [
+  {
+   "t": 63.2,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "The CHW forgets a step during the visit. What does the supervisor do at that moment?",
+    "why": "The observer does not interrupt. Feedback comes afterward, in private.",
+    "opts": [
+     {
+      "t": "Nothing. She marks the checklist and does not interrupt",
+      "ok": true
+     },
+     {
+      "t": "Corrects her in front of the family",
+      "ok": false
+     },
+     {
+      "t": "Takes over the visit",
+      "ok": false
+     },
+     {
+      "t": "Leaves the house",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 92.25,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "How does the feedback begin?",
+    "why": "Positives first, then the worker's own view, then the points to improve, then one agreed next step.",
+    "opts": [
+     {
+      "t": "With what went well, point by point",
+      "ok": true
+     },
+     {
+      "t": "With the score",
+      "ok": false
+     },
+     {
+      "t": "With the step that was missed",
+      "ok": false
+     },
+     {
+      "t": "With a warning",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 121.1,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "The checklist has 8 marked yes and 1 marked no. What is the score?",
+    "why": "Yes divided by yes plus no: 8 divided by 9 is 89 percent.",
+    "opts": [
+     {
+      "t": "89 percent",
+      "ok": true
+     },
+     {
+      "t": "80 percent",
+      "ok": false
+     },
+     {
+      "t": "8 percent",
+      "ok": false
+     },
+     {
+      "t": "100 percent",
+      "ok": false
+     }
+    ]
+   }
+  }
+ ],
+ "seconds": 137.4,
+ "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+ "date": "2026-12-24",
+ "shots": {
+  "s01": {
+   "text": "Twice a month, Joyce visits each of her health workers. Today she will go with Esther to a home visit. Esther knew she was coming. This is support, not inspection.",
+   "seconds": 15.5,
+   "picture": "Joyce arrives on a motorbike taxi at the edge of the village. Esther walks to meet her, smiling."
+  },
+  "s02": {
+   "text": "On the way, Joyce asks how the work is going. Which families are hard to reach? Is anything missing from her bag? She listens before she observes.",
+   "seconds": 13.3,
+   "picture": "Joyce and Esther walk side by side along a path, talking."
+  },
+  "s03": {
+   "text": "At the house, Esther introduces Joyce and asks the mother whether Joyce may sit with them. The mother agrees.",
+   "seconds": 9.3,
+   "picture": "At a house, Esther greets a mother at the door while Joyce stands a step behind."
+  },
+  "s04": {
+   "text": "Joyce sits to one side. She has a checklist of the steps of a home visit. She marks each one, yes or no, as it happens.",
+   "seconds": 10.3,
+   "picture": "Esther sits with the mother and her child on a mat. Joyce sits to one side on a stool with a sheet of paper on her knee."
+  },
+  "s05": {
+   "text": "She does not interrupt. Even when Esther forgets to ask what could make the practice hard, Joyce says nothing. The visit is Esther's to lead.",
+   "seconds": 11.5,
+   "picture": "Esther shows the mother a picture page. Joyce watches quietly and makes a small mark on her paper."
+  },
+  "s06": {
+   "text": "Afterward, on the path and out of hearing, Joyce gives her feedback. It is private. A health worker corrected in front of a family loses their respect.",
+   "seconds": 13.5,
+   "picture": "Esther and Joyce walk away from the house along the path, and stop in the shade of a tree."
+  },
+  "s07": {
+   "text": "Joyce begins with what went well, point by point. You checked for danger signs before you taught. You drew the grandmother in. Then she asks: how did it feel to you?",
+   "seconds": 14.2,
+   "picture": "Under the tree, Joyce speaks warmly with an open hand. Esther listens and smiles."
+  },
+  "s08": {
+   "text": "Esther says it herself: I forgot to ask what would be hard. Joyce agrees, and they talk about how to fit it in. They practise the question once, there under the tree.",
+   "seconds": 14.1,
+   "picture": "Esther speaks thoughtfully, one hand raised. Joyce nods."
+  },
+  "s09": {
+   "text": "Joyce shares the score. Eight steps done of nine: eighty-nine percent. The goal is eighty or more. They agree on one thing for next time.",
+   "seconds": 13.4,
+   "picture": "Joyce shows Esther the sheet of paper. Both look at it together."
+  },
+  "s10": {
+   "text": "Joyce will add this score to the others in her report. If many workers miss the same step, the fault is in the training, and the training will change. Esther goes on to her next visit.",
+   "seconds": 15.5,
+   "picture": "Joyce and Esther shake hands. Esther walks on toward her next visit while Joyce waves."
+  }
+ }
+}

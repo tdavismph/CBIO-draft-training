@@ -27,6 +27,7 @@ To test: choose a role on the first screen (manager, nurse or supervisor, or CHW
 | Role-play kits | 6 | Materials page |
 | Supervised practice checklists | 7 (A to G) | Materials page |
 | Glossary | 1 | Glossary page |
+| Site-visit clips: drawn stills with slow camera movement, narration, subtitles and question stops | 8, each 2 to 3 minutes | "Site visits" page, `docs/clips/` |
 
 Every lesson has source notes on its last slide ("Sources"), with the statements that could not be confirmed.
 
@@ -37,18 +38,19 @@ Every lesson has source notes on its last slide ("Sources"), with the statements
 Voice: ElevenLabs `eleven_multilingual_v2`, "Richard - Calm Ghanaian Professional". One file for each slide, one take for each slide. The script and date of every file are in `docs/audio/en/manifest.json`. The procedure is in `tools/NARRATION.md`.
 
 <!-- narration:start -->
-Recorded narration: **30 of 79 lessons**.
+Recorded narration: **34 of 79 lessons**.
 
-- With recorded audio: m01-l1, m01-l2, m01-l3, m01-c1, m02-l1, m02-l2, m03-l1, m03-l2, m03-l3, m04-l1, m04-l2, m04-c1, m05-l1, m05-l2, m05-l3, m06-c1, m07-c1, m07-c2, m07-c3, m13-c1, m13-c2, m14-c1, m14-c2, m14-c3, m15-c1, m15-c2, m15-c3, m16-c1, m18-c1, m20-c1.
+- With recorded audio: m01-l1, m01-l2, m01-l3, m01-c1, m02-l1, m02-l2, m03-l1, m03-l2, m03-l3, m04-l1, m04-l2, m04-c1, m05-l1, m05-l2, m05-l3, m06-c1, m07-l1, m07-l2, m07-l3, m07-l4, m07-c1, m07-c2, m07-c3, m13-c1, m13-c2, m14-c1, m14-c2, m14-c3, m15-c1, m15-c2, m15-c3, m16-c1, m18-c1, m20-c1.
 - Partly recorded: none.
-- Without recorded audio (the text is shown, and a button reads it with the device's own voice): m06-l1, m06-l2, m06-l3, m06-l4, m07-l1, m07-l2, m07-l3, m07-l4, m08-l1, m08-l2, m08-l3, m09-l1, m09-l2, m09-l3, m10-l1, m10-l2, m10-l3, m10-l4, m11-l1, m11-l2, m11-l3, m11-l4, m12-l1, m13-l1, m13-l2, m13-l3, m14-l1, m14-l2, m15-l1, m15-l2, m15-l3, m15-l4, m15-l5, m15-l6, m15-l7, m15-l8, m16-l1, m16-l2, m16-l3, m16-l4, m16-l5, m17-l1, m17-l2, m18-l1, m18-l2, m19-l1, m19-l2, m20-l1, values.
+- Without recorded audio (the text is shown, and a button reads it with the device's own voice): m06-l1, m06-l2, m06-l3, m06-l4, m08-l1, m08-l2, m08-l3, m09-l1, m09-l2, m09-l3, m10-l1, m10-l2, m10-l3, m10-l4, m11-l1, m11-l2, m11-l3, m11-l4, m12-l1, m13-l1, m13-l2, m13-l3, m14-l1, m14-l2, m15-l1, m15-l2, m15-l3, m15-l4, m15-l5, m15-l6, m15-l7, m15-l8, m16-l1, m16-l2, m16-l3, m16-l4, m16-l5, m17-l1, m17-l2, m18-l1, m18-l2, m19-l1, m19-l2, m20-l1, values.
 <!-- narration:end -->
 
-Narration follows the order in the brief: Level 1, every CHW lesson, Level 2 in module order, then Level 3. It stops when 50,000 ElevenLabs credits remain. The recorded voice has not been listened to, since the build environment cannot play audio.
+Narration follows the order in the brief: Level 1, every CHW lesson, Level 2 in module order, then Level 3. It stops when 50,000 ElevenLabs credits remain.
+
+No person has listened to the recorded voice, since the build environment cannot play audio. From Module 5 on, manager lessons were recorded in passages of two to five slides and cut into one file per slide in the pause between slides (`DECISIONS.md`, entry 37). Each of those recordings was transcribed and the transcript compared with the script. The result for every slide is in `qa/narration-heard.md`. Level 1 and CHW lessons were recorded slide by slide and were not transcribed.
 
 ## What was not built
 
-- **Site-visit clips (Step 7b).** See `PROGRESS.md` for their state. Where stills could not be made, storyboards and scripts are on the Materials page and the clips are listed as not built.
 - **Narration for the lessons listed above as without recorded audio.**
 - Left out of this run, as the brief directs: the French version, generated video, the dashboard and organization report, sending completion records to any service, and changes to any other repository.
 - Marking of assignments by a person. Assignments are self-checked against a model answer.

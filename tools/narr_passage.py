@@ -57,6 +57,15 @@ def prep(lids):
     print(json.dumps(items))
 
 
+def sent(files):
+    """Confirm that every text in a saved list-node result is identical to a passage file."""
+    texts = {open(os.path.join(PDIR, f), encoding="utf8").read() for f in os.listdir(PDIR) if f.endswith(".txt")}
+    for f in files:
+        raw = open(f, encoding="utf8").read(); d = json.loads(raw[raw.index("{"):])
+        got = [x["inline_text"] for x in d["created_nodes"][0]["asset"]["inline_array"]]
+        print("flow %s list node %s: %d sent, %d differ from the passage files" % (d["flow_id"], d["node_ids"][0], len(got), sum(1 for g in got if g not in texts)))
+
+
 def tok(t):
     return [w for w in (re.sub(r"[^a-z0-9]+", "", x.lower()) for x in t.split()) if w]
 
@@ -71,7 +80,7 @@ def fetch(files):
     import difflib, urllib.request
     idx = load_idx()
     by = {N.norm(SEP.join(p["text"] for p in v["pieces"])): k for k, v in idx.items()}
-    audio, trans = {}, {}
+    audio, trans, loose = {}, {}, []
     for f in files:
         raw = open(f, encoding="utf8").read()
         data = json.loads(raw[raw.index("{"):])
@@ -81,6 +90,12 @@ def fetch(files):
         for t in data.get("transcripts", []):
             g = genid((t.get("source") or {}).get("url"))
             if g: trans[g] = t
+            else: loose.append(t)
+    for t in loose:  # a transcript that does not name its recording is matched by its opening words
+        head = tok(t.get("text", ""))[:40]
+        for g, (name, url) in audio.items():
+            if g not in trans and tok(SEP.join(p["text"] for p in idx[name]["pieces"]))[:40] == head:
+                trans[g] = t; break
     man = N.manifest()
     man["note"] = "One file per slide, one take per slide. 'text' is the script sent to the voice. A file with 'passage' was recorded as part of a passage of several slides and cut at the pause between slides; 'heard' is how closely a transcript of the recording matches the script (1 = every word)."
     saved, gaps, notes = 0, [], []
@@ -169,5 +184,6 @@ def heard_report():
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a and a[0] == "prep": prep(a[1:])
+    elif a and a[0] == "sent": sent(a[1:])
     elif a and a[0] == "fetch": fetch(a[1:]); heard_report()
     else: print(__doc__)

@@ -17,7 +17,7 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | done | m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16 |
 | Step 7. All modules | done | all 21 modules built and checked: 61 manager and nurse lessons, 17 CHW lessons, 7 unit tests, the final assessment, plans, job aids, study guides, six role-play kits and the supervised practice checklists. The optional values lesson is tracked below |
 | Step 7a. Narration | in progress | narrated: Level 1 (12 lessons) and all 17 CHW lessons. Level 2 and Level 3 manager lessons are being narrated in module order. Procedure in tools/NARRATION.md |
-| Step 7b. Eight virtual site visit clips | in progress | clip 1 built; clips 2 to 8 under way (tools/build_clips.py) |
+| Step 7b. Eight virtual site visit clips | done | eight clips built (tools/build_clips.py); each is 2 to 3 minutes, about 5 to 6 MB |
 | Step 8. Checks on the whole course | done | whole-course checks pass (qa/whole-course-check.md). Independent review of five random lessons done; findings and fixes in qa/independent-review.md. Checks are rerun after each later change |
 | Step 9. Hand over | in progress | README.md and REVIEW-NEEDED.md written; they are updated as narration and clips proceed |
 
@@ -91,10 +91,10 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut2
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m07-l1 | Mapping the project area | M N | checked | none |
-| m07-l2 | Numbering households | M N | checked | none |
-| m07-l3 | The census: scope, forms and the interview | M N | checked | none |
-| m07-l4 | The census in the CBIO-MCH-Register, checks and updates | M N | checked | none |
+| m07-l1 | Mapping the project area | M N | checked | all 14 slides |
+| m07-l2 | Numbering households | M N | checked | all 14 slides |
+| m07-l3 | The census: scope, forms and the interview | M N | checked | all 14 slides |
+| m07-l4 | The census in the CBIO-MCH-Register, checks and updates | M N | checked | all 15 slides |
 | m07-c1 | Drawing the map and numbering houses | C | checked | all 13 slides |
 | m07-c2 | The census interview | C | checked | all 13 slides |
 | m07-c3 | Recording the census in the register on your phone | C | checked | all 13 slides |
@@ -247,4 +247,4 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut7
 |---|---|---|
 | Optional lesson: the values behind CBIO+ | checked | built from the essay; includes a faith section; not scored |
 | Six role-play kits (printable) | done | six kits written: first community meeting, census interview, home visit, verbal autopsy, leading a Care Group lesson, supervision feedback. Untested with learners. |
-| Eight virtual site visit clips | in progress | clip 1 built and tested (qa/run_clips.mjs). Clips 2 to 8 have storyboards and scripts and are being built |
+| Eight virtual site visit clips | done | all eight clips built from drawn stills with narration, subtitles and question stops, and tested (qa/run_clips.mjs). The stills have not been reviewed by a person |

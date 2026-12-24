@@ -1,6 +1,6 @@
 # Clip storyboard 6: A verbal autopsy interview
 
-A nurse visits a family some weeks after the death of a baby, to learn what happened. Shown with restraint. Goes with Module 13. About 318 words of narration, roughly 2.4 minutes. Status: not built; this storyboard and script stand in for it.
+A nurse visits a family some weeks after the death of a baby, to learn what happened. Shown with restraint. Goes with Module 13. About 318 words of narration, roughly 2.4 minutes. Status: built, on the Site visit clips page.
 
 Each still is a drawing, labelled "Illustration" in the player. No photographs and no realistic images of people are used. The people and the village are the same in all eight clips: Esther, a community health worker in her thirties, with a blue headscarf, a green dress and a cloth shoulder bag; Joyce, a nurse supervisor in her forties, with glasses, a white blouse and a grey skirt; Mary, a Care Group Volunteer, with a yellow dress and a red headscarf; Amina, a young mother in an orange wrap, carrying her baby; Daudi, an elderly village leader with a brown hat and a walking stick; Peter, a young man with a red cap and a clipboard. Names, people and events are invented.
 

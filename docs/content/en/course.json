@@ -639,7 +639,22 @@
 "built": true,
 "slides": 14,
 "words": 1824,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13",
+"s14"
+],
 "bankModule": 7
 },
 {
@@ -653,7 +668,22 @@
 "built": true,
 "slides": 14,
 "words": 1881,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13",
+"s14"
+],
 "bankModule": 7
 },
 {
@@ -667,7 +697,22 @@
 "built": true,
 "slides": 14,
 "words": 1963,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13",
+"s14"
+],
 "bankModule": 7
 },
 {
@@ -681,7 +726,23 @@
 "built": true,
 "slides": 15,
 "words": 2402,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13",
+"s14",
+"s15"
+],
 "bankModule": 7
 },
 {
@@ -3598,26 +3659,1351 @@
 "id": "clip5",
 "title": "A Care Group meeting",
 "about": "A CHW leads a lesson for her Care Group Volunteers. Goes with Module 15, which is optional.",
-"built": false
+"built": true,
+"subs": [
+[
+0.0,
+7.68,
+"Every two weeks, Esther meets her Care Group: twelve volunteers, each chosen by her own neighbors."
+],
+[
+7.68,
+11.6,
+"Each one looks after about ten homes near her own."
+],
+[
+12.3,
+13.12,
+"Step one."
+],
+[
+13.12,
+14.48,
+"Greet and sing."
+],
+[
+14.48,
+20.95,
+"Esther welcomes each woman by name and says what today's lesson is for."
+],
+[
+20.95,
+22.04,
+"Then a song."
+],
+[
+22.04,
+26.59,
+"Women who have laughed together speak more freely."
+],
+[
+27.3,
+28.14,
+"Step two."
+],
+[
+28.14,
+31.03,
+"Who is here, and what happened?"
+],
+[
+31.03,
+33.08,
+"Esther marks who came."
+],
+[
+33.08,
+35.22,
+"Each volunteer reports."
+],
+[
+35.22,
+41.37,
+"Mary says that a baby was born in one of her homes three days ago."
+],
+[
+41.37,
+43.42,
+"Esther writes it down."
+],
+[
+44.1,
+45.3,
+"Step three."
+],
+[
+45.3,
+46.39,
+"The story."
+],
+[
+46.39,
+49.78,
+"Esther holds the pictures high."
+],
+[
+49.78,
+52.62,
+"She does not explain them."
+],
+[
+52.62,
+55.45,
+"She asks: what do you see?"
+],
+[
+55.45,
+59.93,
+"What do mothers here do before they cook?"
+],
+[
+60.65,
+61.64,
+"Step four."
+],
+[
+61.64,
+63.13,
+"Do it together."
+],
+[
+63.13,
+70.67,
+"Every volunteer helps to make a hanging can, and washes her hands with soap."
+],
+[
+70.67,
+72.85,
+"Watching is not doing."
+],
+[
+73.55,
+74.49,
+"Step five."
+],
+[
+74.49,
+75.7,
+"What is hard?"
+],
+[
+75.7,
+81.88,
+"One volunteer says her husband will complain that it wastes water."
+],
+[
+81.88,
+85.35,
+"Esther does not answer for the group."
+],
+[
+85.35,
+88.44,
+"She asks: has anyone found a way?"
+],
+[
+89.15,
+89.95,
+"Mary has."
+],
+[
+89.95,
+94.67,
+"She showed her husband how little water the can uses."
+],
+[
+94.67,
+96.8,
+"Now he fills it himself."
+],
+[
+96.8,
+100.1,
+"The group has solved its own problem."
+],
+[
+100.8,
+101.66,
+"Step six."
+],
+[
+101.66,
+103.67,
+"Practise and promise."
+],
+[
+103.67,
+109.11,
+"In pairs, each volunteer teaches the lesson to a partner."
+],
+[
+109.11,
+112.56,
+"Esther walks among them and coaches."
+],
+[
+112.56,
+116.76,
+"No one leaves without having taught it once."
+],
+[
+117.45,
+120.97,
+"Then each one says aloud what she will do."
+],
+[
+120.97,
+123.81,
+"I will make a hanging can at home."
+],
+[
+123.81,
+128.08,
+"I will teach my ten neighbors before we meet again."
+],
+[
+128.8,
+131.8,
+"Two hours, and the meeting is over."
+],
+[
+131.8,
+140.1,
+"In the coming days, twelve volunteers will carry this lesson to about a hundred and twenty homes."
+],
+[
+140.1,
+143.61,
+"And Esther will visit the new baby today."
+]
+],
+"stops": [
+{
+"t": 43.95,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "A volunteer reports that a baby was born three days ago. What does the CHW do?",
+"why": "Volunteers report births, deaths and pregnancies at each meeting. A newborn needs a visit in the first days.",
+"opts": [
+{
+"t": "Writes it down and plans to visit the home soon",
+"ok": true
+},
+{
+"t": "Waits for the monthly report",
+"ok": false
+},
+{
+"t": "Tells the volunteer it is not her task",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+}
+},
+{
+"t": 89.0,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "A volunteer says the behavior will be hard at home. What does the CHW do?",
+"why": "Often another woman has already solved the same problem. The group finds its own solutions.",
+"opts": [
+{
+"t": "Asks the group whether anyone has found a way",
+"ok": true
+},
+{
+"t": "Gives the answer herself at once",
+"ok": false
+},
+{
+"t": "Tells her to try harder",
+"ok": false
+},
+{
+"t": "Moves on to the next step",
+"ok": false
+}
+]
+}
+},
+{
+"t": 117.3,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "What must every volunteer have done before she leaves the meeting?",
+"why": "In two weeks she will teach it alone. She practises first, with coaching.",
+"opts": [
+{
+"t": "Taught the lesson once to a partner",
+"ok": true
+},
+{
+"t": "Written a report",
+"ok": false
+},
+{
+"t": "Paid a fee",
+"ok": false
+},
+{
+"t": "Recited the lesson from memory",
+"ok": false
+}
+]
+}
+}
+],
+"seconds": 144.3,
+"voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+"date": "2026-12-24",
+"shots": {
+"s01": {
+"text": "Every two weeks, Esther meets her Care Group: twelve volunteers, each chosen by her own neighbors. Each one looks after about ten homes near her own.",
+"seconds": 11.6,
+"picture": "A dozen women in bright dresses arrive at a shaded place beside a house, greeting one another. Esther welcomes them."
+},
+"s02": {
+"text": "Step one. Greet and sing. Esther welcomes each woman by name and says what today's lesson is for. Then a song. Women who have laughed together speak more freely.",
+"seconds": 14.3,
+"picture": "The women stand in a circle clapping and singing. Esther claps with them."
+},
+"s03": {
+"text": "Step two. Who is here, and what happened? Esther marks who came. Each volunteer reports. Mary says that a baby was born in one of her homes three days ago. Esther writes it down.",
+"seconds": 16.1,
+"picture": "The women sit in a circle on mats. Esther writes in a register on her lap while Mary speaks."
+},
+"s04": {
+"text": "Step three. The story. Esther holds the pictures high. She does not explain them. She asks: what do you see? What do mothers here do before they cook?",
+"seconds": 15.8,
+"picture": "Esther holds up a large flip chart with a simple drawing of a woman cooking beside a hanging water can. The women lean in to look."
+},
+"s05": {
+"text": "Step four. Do it together. Every volunteer helps to make a hanging can, and washes her hands with soap. Watching is not doing.",
+"seconds": 12.2,
+"picture": "Two women hang a tin can from a post with string while others watch. One woman washes her hands under a thin stream of water from the can."
+},
+"s06": {
+"text": "Step five. What is hard? One volunteer says her husband will complain that it wastes water. Esther does not answer for the group. She asks: has anyone found a way?",
+"seconds": 14.9,
+"picture": "A woman in the circle speaks with a worried face while others listen. Esther gestures to invite others to answer."
+},
+"s07": {
+"text": "Mary has. She showed her husband how little water the can uses. Now he fills it himself. The group has solved its own problem.",
+"seconds": 10.9,
+"picture": "Mary speaks and points to the hanging can. The worried woman nods and smiles."
+},
+"s08": {
+"text": "Step six. Practise and promise. In pairs, each volunteer teaches the lesson to a partner. Esther walks among them and coaches. No one leaves without having taught it once.",
+"seconds": 16.0,
+"picture": "The women sit in pairs facing each other, each pair with a small picture page. Esther walks among them."
+},
+"s09": {
+"text": "Then each one says aloud what she will do. I will make a hanging can at home. I will teach my ten neighbors before we meet again.",
+"seconds": 10.6,
+"picture": "The women sit in the circle again. One woman speaks with her hand on her chest while the others listen."
+},
+"s10": {
+"text": "Two hours, and the meeting is over. In the coming days, twelve volunteers will carry this lesson to about a hundred and twenty homes. And Esther will visit the new baby today.",
+"seconds": 14.8,
+"picture": "The women leave along different paths, each carrying a small picture page. Esther closes her register."
+}
+}
 },
 {
 "id": "clip6",
 "title": "A verbal autopsy interview",
 "about": "A nurse visits a family some weeks after the death of a baby, to learn what happened. Shown with restraint. Goes with Module 13.",
-"built": false
+"built": true,
+"subs": [
+[
+0.0,
+3.96,
+"Three weeks ago, a newborn baby died in this home."
+],
+[
+3.96,
+8.0,
+"The health program does not look away from a death."
+],
+[
+8.0,
+12.2,
+"It asks what happened, so that other babies may live."
+],
+[
+12.9,
+17.68,
+"Joyce, the nurse, has waited until the family is ready."
+],
+[
+17.68,
+23.84,
+"Esther, who knows the family, sent word and asked when they might come."
+],
+[
+23.84,
+26.27,
+"Today the family has agreed."
+],
+[
+26.95,
+31.0,
+"They greet the family in the way of the village."
+],
+[
+31.0,
+34.29,
+"Joyce says she is sorry for their loss."
+],
+[
+34.29,
+37.16,
+"She does not begin with questions."
+],
+[
+37.85,
+40.62,
+"Joyce explains why she has come."
+],
+[
+40.62,
+47.11,
+"She would like to hear what happened, to learn how to protect other babies."
+],
+[
+47.11,
+50.48,
+"She asks whether the family is willing."
+],
+[
+50.48,
+53.68,
+"They may say no, or stop at any time."
+],
+[
+54.4,
+55.97,
+"The family agrees."
+],
+[
+55.97,
+61.73,
+"Joyce asks them to tell it in their own words, from the beginning."
+],
+[
+61.73,
+63.73,
+"She does not interrupt."
+],
+[
+63.73,
+66.0,
+"Her notebook stays closed."
+],
+[
+66.7,
+67.89,
+"They tell her."
+],
+[
+67.89,
+70.94,
+"The baby was born at home, at night."
+],
+[
+70.94,
+73.99,
+"On the second day he would not feed."
+],
+[
+73.99,
+76.19,
+"They thought he was tired."
+],
+[
+76.19,
+81.28,
+"By the time they set out for the health center, it was late."
+],
+[
+82.0,
+89.85,
+"Only then does Joyce open the form and ask its questions, one section at a time."
+],
+[
+89.85,
+92.7,
+"When was the sign first seen?"
+],
+[
+92.7,
+95.25,
+"When was it decided to go?"
+],
+[
+95.25,
+97.41,
+"How long was the road?"
+],
+[
+97.41,
+99.87,
+"What happened on arrival?"
+],
+[
+100.55,
+104.35,
+"She never says: you should have gone sooner."
+],
+[
+104.35,
+105.82,
+"No one is blamed."
+],
+[
+105.82,
+113.59,
+"The purpose is to find where the road to care was blocked, for this family and for others."
+],
+[
+114.3,
+116.14,
+"Joyce thanks the family."
+],
+[
+116.14,
+120.6,
+"She tells them what will be done with what they have said."
+],
+[
+120.6,
+127.52,
+"It will be studied with the health team, without their name, to change the program's work."
+],
+[
+128.2,
+133.3,
+"At the next review, this account will stand beside others."
+],
+[
+133.3,
+142.54,
+"If many families did not know that a baby who will not feed is in danger, every home visit will teach it."
+],
+[
+142.54,
+145.7,
+"That is how a death is learned from."
+]
+],
+"stops": [
+{
+"t": 54.25,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "What does the nurse do before asking any question about the death?",
+"why": "The family is asked for its consent, and may decline or stop at any time.",
+"opts": [
+{
+"t": "Explains the purpose and asks whether the family is willing",
+"ok": true
+},
+{
+"t": "Opens the form and begins",
+"ok": false
+},
+{
+"t": "Asks the neighbors what happened",
+"ok": false
+},
+{
+"t": "Tells the family what they did wrong",
+"ok": false
+}
+]
+}
+},
+{
+"t": 81.85,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "How does the interview begin?",
+"why": "The family's own account comes first. The questions on the form follow.",
+"opts": [
+{
+"t": "The family tells what happened in its own words, without interruption",
+"ok": true
+},
+{
+"t": "With the first question on the form",
+"ok": false
+},
+{
+"t": "With advice on newborn care",
+"ok": false
+},
+{
+"t": "With a list of the family's mistakes",
+"ok": false
+}
+]
+}
+},
+{
+"t": 114.15,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "What is never said in a verbal autopsy?",
+"why": "No one is blamed. The purpose is to find where the road to care was blocked.",
+"opts": [
+{
+"t": "Words that blame the family",
+"ok": true
+},
+{
+"t": "Words of sympathy",
+"ok": false
+},
+{
+"t": "Thanks",
+"ok": false
+},
+{
+"t": "The purpose of the visit",
+"ok": false
+}
+]
+}
+}
+],
+"seconds": 146.4,
+"voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+"date": "2026-12-24",
+"shots": {
+"s01": {
+"text": "Three weeks ago, a newborn baby died in this home. The health program does not look away from a death. It asks what happened, so that other babies may live.",
+"seconds": 12.2,
+"picture": "A quiet house seen from the path in soft evening light. A small lamp glows in the doorway. No people are shown."
+},
+"s02": {
+"text": "Joyce, the nurse, has waited until the family is ready. Esther, who knows the family, sent word and asked when they might come. Today the family has agreed.",
+"seconds": 13.4,
+"picture": "Joyce and Esther walk slowly along the path toward the house, without bags or papers in their hands."
+},
+"s03": {
+"text": "They greet the family in the way of the village. Joyce says she is sorry for their loss. She does not begin with questions.",
+"seconds": 10.2,
+"picture": "At the door, an older woman receives Joyce and Esther. They greet her with both hands. Their faces are calm and respectful."
+},
+"s04": {
+"text": "Joyce explains why she has come. She would like to hear what happened, to learn how to protect other babies. She asks whether the family is willing. They may say no, or stop at any time.",
+"seconds": 15.8,
+"picture": "Inside a simple room, seen from behind: Joyce and Esther sit on a mat facing two family members, whose faces are not shown. A cup of water stands before each person."
+},
+"s05": {
+"text": "The family agrees. Joyce asks them to tell it in their own words, from the beginning. She does not interrupt. Her notebook stays closed.",
+"seconds": 11.6,
+"picture": "Close view of Joyce's hands resting still in her lap, a closed notebook beside her."
+},
+"s06": {
+"text": "They tell her. The baby was born at home, at night. On the second day he would not feed. They thought he was tired. By the time they set out for the health center, it was late.",
+"seconds": 14.6,
+"picture": "The lamp on a low table and the shadows of people sitting, seen on the wall. No faces are shown."
+},
+"s07": {
+"text": "Only then does Joyce open the form and ask its questions, one section at a time. When was the sign first seen? When was it decided to go? How long was the road? What happened on arrival?",
+"seconds": 17.9,
+"picture": "Joyce writes in her notebook, her head bowed. Esther sits beside her with her hands folded."
+},
+"s08": {
+"text": "She never says: you should have gone sooner. No one is blamed. The purpose is to find where the road to care was blocked, for this family and for others.",
+"seconds": 13.0,
+"picture": "Joyce leans forward slightly with an open hand, speaking gently toward the family, who are seen only from behind."
+},
+"s09": {
+"text": "Joyce thanks the family. She tells them what will be done with what they have said. It will be studied with the health team, without their name, to change the program's work.",
+"seconds": 13.2,
+"picture": "At the door, Joyce and Esther take leave. The older woman holds Joyce's hands for a moment."
+},
+"s10": {
+"text": "At the next review, this account will stand beside others. If many families did not know that a baby who will not feed is in danger, every home visit will teach it. That is how a death is learned from.",
+"seconds": 17.5,
+"picture": "Joyce and Esther walk away along the path under a wide evening sky."
+}
+}
 },
 {
 "id": "clip7",
 "title": "A supervision visit",
 "about": "A supervisor observes a CHW at a home visit and gives feedback. Goes with Module 17.",
-"built": false
+"built": true,
+"subs": [
+[
+0.0,
+5.32,
+"Twice a month, Joyce visits each of her health workers."
+],
+[
+5.32,
+9.76,
+"Today she will go with Esther to a home visit."
+],
+[
+9.76,
+12.37,
+"Esther knew she was coming."
+],
+[
+12.37,
+15.46,
+"This is support, not inspection."
+],
+[
+16.15,
+20.34,
+"On the way, Joyce asks how the work is going."
+],
+[
+20.34,
+23.42,
+"Which families are hard to reach?"
+],
+[
+23.42,
+26.49,
+"Is anything missing from her bag?"
+],
+[
+26.49,
+29.47,
+"She listens before she observes."
+],
+[
+30.15,
+37.88,
+"At the house, Esther introduces Joyce and asks the mother whether Joyce may sit with them."
+],
+[
+37.88,
+39.42,
+"The mother agrees."
+],
+[
+40.1,
+42.12,
+"Joyce sits to one side."
+],
+[
+42.12,
+46.43,
+"She has a checklist of the steps of a home visit."
+],
+[
+46.43,
+50.39,
+"She marks each one, yes or no, as it happens."
+],
+[
+51.1,
+53.01,
+"She does not interrupt."
+],
+[
+53.01,
+60.15,
+"Even when Esther forgets to ask what could make the practice hard, Joyce says nothing."
+],
+[
+60.15,
+62.65,
+"The visit is Esther's to lead."
+],
+[
+63.35,
+69.51,
+"Afterward, on the path and out of hearing, Joyce gives her feedback."
+],
+[
+69.51,
+70.78,
+"It is private."
+],
+[
+70.78,
+76.86,
+"A health worker corrected in front of a family loses their respect."
+],
+[
+77.55,
+81.83,
+"Joyce begins with what went well, point by point."
+],
+[
+81.83,
+85.94,
+"You checked for danger signs before you taught."
+],
+[
+85.94,
+88.39,
+"You drew the grandmother in."
+],
+[
+88.39,
+91.71,
+"Then she asks: how did it feel to you?"
+],
+[
+92.4,
+97.46,
+"Esther says it herself: I forgot to ask what would be hard."
+],
+[
+97.46,
+101.83,
+"Joyce agrees, and they talk about how to fit it in."
+],
+[
+101.83,
+106.45,
+"They practise the question once, there under the tree."
+],
+[
+107.15,
+109.45,
+"Joyce shares the score."
+],
+[
+109.45,
+114.05,
+"Eight steps done of nine: eighty-nine percent."
+],
+[
+114.05,
+116.75,
+"The goal is eighty or more."
+],
+[
+116.75,
+120.55,
+"They agree on one thing for next time."
+],
+[
+121.25,
+125.85,
+"Joyce will add this score to the others in her report."
+],
+[
+125.85,
+133.93,
+"If many workers miss the same step, the fault is in the training, and the training will change."
+],
+[
+133.93,
+136.74,
+"Esther goes on to her next visit."
+]
+],
+"stops": [
+{
+"t": 63.2,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "The CHW forgets a step during the visit. What does the supervisor do at that moment?",
+"why": "The observer does not interrupt. Feedback comes afterward, in private.",
+"opts": [
+{
+"t": "Nothing. She marks the checklist and does not interrupt",
+"ok": true
+},
+{
+"t": "Corrects her in front of the family",
+"ok": false
+},
+{
+"t": "Takes over the visit",
+"ok": false
+},
+{
+"t": "Leaves the house",
+"ok": false
+}
+]
+}
+},
+{
+"t": 92.25,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "How does the feedback begin?",
+"why": "Positives first, then the worker's own view, then the points to improve, then one agreed next step.",
+"opts": [
+{
+"t": "With what went well, point by point",
+"ok": true
+},
+{
+"t": "With the score",
+"ok": false
+},
+{
+"t": "With the step that was missed",
+"ok": false
+},
+{
+"t": "With a warning",
+"ok": false
+}
+]
+}
+},
+{
+"t": 121.1,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "The checklist has 8 marked yes and 1 marked no. What is the score?",
+"why": "Yes divided by yes plus no: 8 divided by 9 is 89 percent.",
+"opts": [
+{
+"t": "89 percent",
+"ok": true
+},
+{
+"t": "80 percent",
+"ok": false
+},
+{
+"t": "8 percent",
+"ok": false
+},
+{
+"t": "100 percent",
+"ok": false
+}
+]
+}
+}
+],
+"seconds": 137.4,
+"voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+"date": "2026-12-24",
+"shots": {
+"s01": {
+"text": "Twice a month, Joyce visits each of her health workers. Today she will go with Esther to a home visit. Esther knew she was coming. This is support, not inspection.",
+"seconds": 15.5,
+"picture": "Joyce arrives on a motorbike taxi at the edge of the village. Esther walks to meet her, smiling."
+},
+"s02": {
+"text": "On the way, Joyce asks how the work is going. Which families are hard to reach? Is anything missing from her bag? She listens before she observes.",
+"seconds": 13.3,
+"picture": "Joyce and Esther walk side by side along a path, talking."
+},
+"s03": {
+"text": "At the house, Esther introduces Joyce and asks the mother whether Joyce may sit with them. The mother agrees.",
+"seconds": 9.3,
+"picture": "At a house, Esther greets a mother at the door while Joyce stands a step behind."
+},
+"s04": {
+"text": "Joyce sits to one side. She has a checklist of the steps of a home visit. She marks each one, yes or no, as it happens.",
+"seconds": 10.3,
+"picture": "Esther sits with the mother and her child on a mat. Joyce sits to one side on a stool with a sheet of paper on her knee."
+},
+"s05": {
+"text": "She does not interrupt. Even when Esther forgets to ask what could make the practice hard, Joyce says nothing. The visit is Esther's to lead.",
+"seconds": 11.5,
+"picture": "Esther shows the mother a picture page. Joyce watches quietly and makes a small mark on her paper."
+},
+"s06": {
+"text": "Afterward, on the path and out of hearing, Joyce gives her feedback. It is private. A health worker corrected in front of a family loses their respect.",
+"seconds": 13.5,
+"picture": "Esther and Joyce walk away from the house along the path, and stop in the shade of a tree."
+},
+"s07": {
+"text": "Joyce begins with what went well, point by point. You checked for danger signs before you taught. You drew the grandmother in. Then she asks: how did it feel to you?",
+"seconds": 14.2,
+"picture": "Under the tree, Joyce speaks warmly with an open hand. Esther listens and smiles."
+},
+"s08": {
+"text": "Esther says it herself: I forgot to ask what would be hard. Joyce agrees, and they talk about how to fit it in. They practise the question once, there under the tree.",
+"seconds": 14.1,
+"picture": "Esther speaks thoughtfully, one hand raised. Joyce nods."
+},
+"s09": {
+"text": "Joyce shares the score. Eight steps done of nine: eighty-nine percent. The goal is eighty or more. They agree on one thing for next time.",
+"seconds": 13.4,
+"picture": "Joyce shows Esther the sheet of paper. Both look at it together."
+},
+"s10": {
+"text": "Joyce will add this score to the others in her report. If many workers miss the same step, the fault is in the training, and the training will change. Esther goes on to her next visit.",
+"seconds": 15.5,
+"picture": "Joyce and Esther shake hands. Esther walks on toward her next visit while Joyce waves."
+}
+}
 },
 {
 "id": "clip8",
 "title": "A data review meeting",
 "about": "Health workers, supervisors, facility staff and community leaders review deaths and coverage, and decide what to change. Goes with Module 18.",
-"built": false
+"built": true,
+"subs": [
+[
+0.0,
+5.0,
+"Every three months, the team meets to look at its own numbers."
+],
+[
+5.0,
+11.93,
+"Health workers, supervisors, staff of the health center, and leaders of the community."
+],
+[
+11.93,
+15.07,
+"The people who can act are in the room."
+],
+[
+15.75,
+18.83,
+"Joyce begins with the deaths."
+],
+[
+18.83,
+23.5,
+"She has drawn a table: by age, and by cause."
+],
+[
+23.5,
+26.9,
+"The team reads the totals first."
+],
+[
+26.9,
+30.51,
+"Then it looks for the largest box."
+],
+[
+31.2,
+36.39,
+"More than half of the deaths were of babies in their first month."
+],
+[
+36.39,
+40.3,
+"Most of those were in the first two days of life."
+],
+[
+40.3,
+43.82,
+"That is the finding to put into plain words."
+],
+[
+44.5,
+49.27,
+"Then one account is told, without the family's name."
+],
+[
+49.27,
+53.31,
+"Esther tells what the family told the nurse."
+],
+[
+53.31,
+55.51,
+"The baby would not feed."
+],
+[
+55.51,
+57.9,
+"They thought he was tired."
+],
+[
+57.9,
+59.55,
+"They set out late."
+],
+[
+60.25,
+64.73,
+"Across all the accounts, the team tallies the delays."
+],
+[
+64.73,
+67.68,
+"Where was the road to care blocked?"
+],
+[
+67.68,
+70.22,
+"Most often, at the very start."
+],
+[
+70.22,
+72.92,
+"Families did not see the danger."
+],
+[
+73.6,
+74.97,
+"No one is blamed."
+],
+[
+74.97,
+78.04,
+"Not the families, and not the workers."
+],
+[
+78.04,
+85.06,
+"The nurse from the health center says that two babies also waited too long at her door."
+],
+[
+85.06,
+87.89,
+"She will take that to her own team."
+],
+[
+88.6,
+90.11,
+"Now the plan."
+],
+[
+90.11,
+93.25,
+"Each action has four parts."
+],
+[
+93.25,
+95.22,
+"What will change."
+],
+[
+95.22,
+96.96,
+"Who will do it."
+],
+[
+96.96,
+97.89,
+"By when."
+],
+[
+97.89,
+100.33,
+"And how we will know."
+],
+[
+101.05,
+110.03,
+"Every health worker will teach newborn danger signs again at each visit in pregnancy, starting this month."
+],
+[
+110.03,
+114.43,
+"Daudi offers to speak of it at the village assembly."
+],
+[
+114.43,
+121.97,
+"In three months, the team will count how many newborns were seen in their first two days."
+],
+[
+122.65,
+126.4,
+"They look at coverage too, area by area."
+],
+[
+126.4,
+129.77,
+"One area is behind on every measure."
+],
+[
+129.77,
+133.98,
+"Its health worker has homes across the river."
+],
+[
+133.98,
+136.6,
+"The team will not scold her."
+],
+[
+136.6,
+139.13,
+"It will ask what she needs."
+],
+[
+139.85,
+144.29,
+"The plan is written before the meeting ends."
+],
+[
+144.29,
+150.84,
+"At the next review, the first question will be what became of it."
+],
+[
+150.84,
+154.97,
+"Count, look, decide, act, and look again."
+],
+[
+154.97,
+158.5,
+"That is what impact-oriented means."
+]
+],
+"stops": [
+{
+"t": 44.35,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "The team has a table of deaths by age and cause. What does it do first?",
+"why": "Read the totals, find the largest cell, and state the finding in plain words.",
+"opts": [
+{
+"t": "Reads the totals, then finds the largest box",
+"ok": true
+},
+{
+"t": "Looks for someone to blame",
+"ok": false
+},
+{
+"t": "Works out a rate from a handful of deaths",
+"ok": false
+},
+{
+"t": "Sets the table aside",
+"ok": false
+}
+]
+}
+},
+{
+"t": 88.45,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "How is a family's account told at the review?",
+"why": "Accounts are told without names where community members are present. No one is blamed.",
+"opts": [
+{
+"t": "Without the family's name, and without blame",
+"ok": true
+},
+{
+"t": "With the family's name, so that all know",
+"ok": false
+},
+{
+"t": "It is not told",
+"ok": false
+},
+{
+"t": "Only in writing to the district",
+"ok": false
+}
+]
+}
+},
+{
+"t": 100.9,
+"q": {
+"type": "mcq",
+"comp": [],
+"q": "What are the four parts of each action in the plan?",
+"why": "An action without a name and a date is a wish. The next review begins with what became of the plan.",
+"opts": [
+{
+"t": "What will change, who, by when, and how we will know",
+"ok": true
+},
+{
+"t": "Problem, cause, blame and penalty",
+"ok": false
+},
+{
+"t": "Budget, vehicle, fuel and allowance",
+"ok": false
+},
+{
+"t": "Date, place, time and chair",
+"ok": false
+}
+]
+}
 }
 ],
-"version": "f570c2c0c4"
+"seconds": 159.2,
+"voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+"date": "2026-12-24",
+"shots": {
+"s01": {
+"text": "Every three months, the team meets to look at its own numbers. Health workers, supervisors, staff of the health center, and leaders of the community. The people who can act are in the room.",
+"seconds": 15.1,
+"picture": "A simple meeting room at a health post. Joyce, Esther, three other health workers, a clinic nurse and Daudi sit around a table. A large sheet of paper hangs on the wall behind them."
+},
+"s02": {
+"text": "Joyce begins with the deaths. She has drawn a table: by age, and by cause. The team reads the totals first. Then it looks for the largest box.",
+"seconds": 14.8,
+"picture": "Joyce stands beside a large sheet of paper on the wall showing a simple grid of boxes with small marks in them, like a tally chart."
+},
+"s03": {
+"text": "More than half of the deaths were of babies in their first month. Most of those were in the first two days of life. That is the finding to put into plain words.",
+"seconds": 12.6,
+"picture": "Joyce points to one box in the grid that holds more marks than the others. The people at the table look closely."
+},
+"s04": {
+"text": "Then one account is told, without the family's name. Esther tells what the family told the nurse. The baby would not feed. They thought he was tired. They set out late.",
+"seconds": 15.0,
+"picture": "Esther stands and speaks to the group, her hands folded. The others listen seriously."
+},
+"s05": {
+"text": "Across all the accounts, the team tallies the delays. Where was the road to care blocked? Most often, at the very start. Families did not see the danger.",
+"seconds": 12.7,
+"picture": "On a second sheet of paper, Joyce makes tally marks in four columns. One column has many more marks than the others."
+},
+"s06": {
+"text": "No one is blamed. Not the families, and not the workers. The nurse from the health center says that two babies also waited too long at her door. She will take that to her own team.",
+"seconds": 14.3,
+"picture": "The clinic nurse speaks, looking concerned. Daudi listens with his hat on his knee."
+},
+"s07": {
+"text": "Now the plan. Each action has four parts. What will change. Who will do it. By when. And how we will know.",
+"seconds": 11.7,
+"picture": "Joyce writes on a fresh sheet of paper divided into four columns while the group discusses."
+},
+"s08": {
+"text": "Every health worker will teach newborn danger signs again at each visit in pregnancy, starting this month. Daudi offers to speak of it at the village assembly. In three months, the team will count how many newborns were seen in their first two days.",
+"seconds": 20.9,
+"picture": "Esther and the other health workers nod as Joyce points at them in turn. Daudi raises his hand to speak."
+},
+"s09": {
+"text": "They look at coverage too, area by area. One area is behind on every measure. Its health worker has homes across the river. The team will not scold her. It will ask what she needs.",
+"seconds": 16.5,
+"picture": "The group looks at a third sheet of paper with simple bars of different heights for three areas."
+},
+"s10": {
+"text": "The plan is written before the meeting ends. At the next review, the first question will be what became of it. Count, look, decide, act, and look again. That is what impact-oriented means.",
+"seconds": 18.7,
+"picture": "Outside the health post, the group breaks up. Daudi shakes hands with Joyce. Esther walks away with another health worker, talking."
+}
+}
+}
+],
+"version": "328131bfed"
 }

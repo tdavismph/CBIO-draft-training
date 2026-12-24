@@ -12,6 +12,8 @@ For Ira Stollak and other reviewers. This file lists every statement the build c
 
 ## Points that apply across the course
 
+- The eight site-visit clips use about 80 drawings made by an image generator. The drawings were looked at only as small contact sheets. A person should watch each clip and check that every drawing fits its narration, that the characters stay the same, and that nothing in the verbal autopsy clip (clip 6) could distress a family. Storyboards with the full script are on the Materials page.
+- From Module 5 on, narration was recorded in passages and cut into slide files at the pauses. Listen to the first and last second of a sample of slides for a clipped word. `qa/narration-heard.md` lists any slide where a transcript of the recording differs from the script.
 - An independent review of five lessons drawn at random found errors in each (see `qa/independent-review.md`). They were corrected in those five. The same kinds of error are likely in the other lessons: a figure misread from a source, a remark attributed to a person who said something narrower, and an instruction that does not match the tool.
 - In many quiz items the correct answer is the longest option, and some wrong answers are not plausible. The item banks need an editing pass.
 - Lessons are shorter than STYLE.md asks: about 1,400 to 1,900 words of narration for manager lessons and about 850 to 950 for CHW lessons. With exercises, a manager lesson probably takes 15 to 25 minutes. Time on task should be measured with testers.
@@ -69,6 +71,9 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 | 32 | In Module 15 the manual's "promoter" is the CHW. A CHW who also makes scheduled home visits leads no more than about two Care Groups, as the Budget Calculator advises. A full-time promoter may lead five to nine. Volunteers are observed as follows: one from each Care Group in each cycle, and every volunteer at least once in six months. |
 | 33 | Module 16 teaches two models (a center built and owned by communities; an upgraded Ministry of Health clinic) and five components of respectful care, from Ira Stollak's notes. A maternal death is counted to 42 days after the end of pregnancy. The part on referral for nurses gives reasoning without clinical detail. |
 | 34 | Module 19, which the source mapping marks as thin, was written from the lectures, the 2004 trainers guide, the 2005 manual and the Register manual. Its lists (what continues and who carries it; three tests of what a district can take over; six parts of a handover plan; four data rules; six parts of a final evaluation) were written for the course and are marked unverified. |
+| 35 | After the independent review of five lessons, the tick and cross pictures were removed from answer options in all CHW lessons and replaced with neutral pictures. The four slides of m14-c2 whose text changed were recorded again, as the one allowed exception to "one take per slide", because the first take no longer matched the slide. |
+| 36 | Site-visit clips are encoded at 960 by 540 pixels, 20 frames a second, to keep each file near 6 MB. Stills are generated at medium quality, 1280 by 720. |
+| 37 | From Module 5 on, manager lessons are narrated in passages of two to five slides (never a whole lesson). Each recording is transcribed with word timings, cut in the pause between slides, and saved as one file per slide, named by lesson and slide, as before. The transcript is also compared with the script, and the result for every slide is in the manifest and in `qa/narration-heard.md`. The tool is `tools/narr_passage.py`. Credits are read before each batch of modules, and each module's estimate is checked against what remains. |
 
 ## By module
 
