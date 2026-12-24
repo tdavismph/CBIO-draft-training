@@ -184,7 +184,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut5
 
 ### Module 20: Final assessment (Level 2)
 
-Plan: not started. Job aid: done. Study guide: done. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: draws from all banks.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
