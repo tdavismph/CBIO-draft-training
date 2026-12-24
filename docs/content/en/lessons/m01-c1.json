@@ -49,6 +49,10 @@
 "ok": false,
 "icon": "clinic"
 }
+],
+"fixed": [
+1,
+0
 ]
 }
 ],
@@ -124,10 +128,15 @@
 "icon": "clinic"
 },
 {
-"t": "To count each family's money",
+"t": "To count how much money each family has",
 "ok": false,
 "icon": "money"
 }
+],
+"fixed": [
+0,
+1,
+2
 ]
 }
 ],
@@ -207,6 +216,11 @@
 "ok": false,
 "icon": "house"
 }
+],
+"fixed": [
+0,
+1,
+2
 ]
 },
 {

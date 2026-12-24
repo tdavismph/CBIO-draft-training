@@ -241,6 +241,19 @@ def parse_lesson(path):
         for k in ("points", "acts", "whatif"):
             if not sl[k]:
                 del sl[k]
+    # Where the narration reads the answers aloud in a set order ("The first answer is: ..."), show them in that order.
+    def _n(t):
+        return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+    for sl in L["slides"]:
+        nar = _n(sl.get("nar", ""))
+        if "answer is" not in nar:
+            continue
+        for a_ in sl.get("acts", []):
+            if a_.get("type") != "mcq":
+                continue
+            pos = [nar.find(_n(o_["t"])) for o_ in a_["opts"]]
+            if all(p_ >= 0 for p_ in pos) and len(set(pos)) == len(pos):
+                a_["fixed"] = sorted(range(len(pos)), key=lambda k: pos[k])
     return L
 
 

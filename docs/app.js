@@ -123,10 +123,11 @@ const fb = (cls, title, text) => `<div class="fb ${cls}" role="status"><strong>$
 /* ---------- activities. Each returns an element and reports {pts,max,done} through cb ---------- */
 const ACT = {};
 ACT.mcq = (a, cb, o = {}) => {
-  const box = el('div', 'act'), order = shuffle(a.opts.map((x, i) => i)), maxTry = o.single ? 1 : Math.min(3, a.opts.length - 1);
+  const box = el('div', 'act'), order = (a.fixed && !o.single) ? a.fixed.slice() : shuffle(a.opts.map((x, i) => i)), maxTry = o.single ? 1 : Math.min(3, a.opts.length - 1);
   let tries = 0, done = false;
-  box.innerHTML = `<h3>${esc(a.q)}</h3><p class="dir">${T(o.single ? 'dirMCQ1' : 'dirMCQ')}</p><div class="opts">${order.map(i => `<button class="opt" data-i="${i}">${a.opts[i].icon ? icon(a.opts[i].icon, 56) : ''}<span>${esc(a.opts[i].t)}</span></button>`).join('')}</div><div class="f"></div>`;
+  box.innerHTML = `<h3>${esc(a.q)}</h3>${o.chw ? `<button class="ghost spk" aria-label="${T('listenQ')}">&#128266; ${T('listenQ')}</button>` : ''}<p class="dir">${T(o.single ? 'dirMCQ1' : 'dirMCQ')}</p><div class="opts">${order.map(i => `<button class="opt" data-i="${i}">${a.opts[i].icon ? icon(a.opts[i].icon, 56) : ''}<span>${esc(a.opts[i].t)}</span></button>`).join('')}</div><div class="f"></div>`;
   cb({ pts: 0, max: 3, done: false });
+  if ($('.spk', box)) $('.spk', box).onclick = () => say(a.q + ' ' + order.map((i, n) => (n + 1) + '. ' + a.opts[i].t + '.').join(' '));
   $$('.opt', box).forEach(b => b.onclick = () => {
     if (done || b.classList.contains('no')) return; const op = a.opts[+b.dataset.i];
     if (op.ok) { done = true; const p = o.single ? 3 : 3 - tries; b.classList.add('ok'); $('.f', box).innerHTML = fb('ok', T('correct', p), a.why); cb({ pts: p, max: 3, done: true }); if (o.chw) say(a.why || ''); }
@@ -338,7 +339,7 @@ async function viewLesson(id, at) {
       if ($('#sb')) $('#sb').onclick = () => { ST.set.subs = !ST.set.subs; save(); $('#subs').hidden = !ST.set.subs; $('#sb').textContent = T(ST.set.subs ? 'subsOff' : 'subsOn'); };
     } else if ($('#tts')) $('#tts').onclick = () => say(s.nar);
     const host = $('#acts');
-    if (s.whatif) host.appendChild(el('div', 'whatif', s.whatif.map(w => `<details><summary>${esc(w.q)}</summary><p>${esc(w.a)}</p></details>`).join('')));
+    if (s.whatif) { host.appendChild(el('div', 'whatif', s.whatif.map(w => `<details><summary>${esc(w.q)}</summary><p>${esc(w.a)}</p></details>`).join(''))); if (chw) $$('.whatif details', host).forEach((d, k) => d.addEventListener('toggle', () => { if (d.open) say(s.whatif[k].q + ' ' + s.whatif[k].a); })); }
     if (s.sec === 'check' && s.acts) drawCheck(host, s);
     else (s.acts || []).filter(forRole).forEach((a, k) => host.appendChild(renderAct(a, r => { if (r.done) { st.pts[s.id + '_' + k] = [r.pts, r.max]; save(); } }, { chw, key: id + s.id + k })));
     if (s.sec === 'jobaid' && L.module) host.appendChild(el('div', 'row', `<a class="btn" style="text-decoration:none;color:#fff;padding:12px 18px;border-radius:10px" href="print/jobaid-m${String(L.module).padStart(2, '0')}.html">${T('jobaidOpen')}</a><a class="ghost" style="text-decoration:none;padding:11px 16px;border-radius:10px" href="print/study-m${String(L.module).padStart(2, '0')}.html">${T('studyOpen')}</a>`));

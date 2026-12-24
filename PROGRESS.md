@@ -15,8 +15,8 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 4. Glossary, lesson template and style sheet | done |  |
 | Step 5. Lesson player and course shell | done |  |
 | Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | done | m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16 |
-| Step 7. All modules | in progress |  |
-| Step 7a. Narration | not started |  |
+| Step 7. All modules | in progress | Level 1 complete: Modules 1 to 4 and unit test 1. Next: Module 5 |
+| Step 7a. Narration | in progress | Level 1 narrated (12 lessons, 169 slides, 173 minutes). Later lessons are narrated after they are checked. Runs in progress are noted in .narr/sessions.md (not in the repository) |
 | Step 7b. Eight virtual site visit clips | not started |  |
 | Step 8. Checks on the whole course | not started |  |
 | Step 9. Hand over | not started |  |
@@ -29,10 +29,10 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m01-l1 | What CBIO is | M N | checked | none |
-| m01-l2 | What CBIO+ adds: Care Groups and community birthing centers | M N | checked | none |
-| m01-l3 | How CBIO+ differs from other approaches | M N | checked | none |
-| m01-c1 | What CBIO+ is | C | checked | none |
+| m01-l1 | What CBIO is | M N | checked | done 2026-12-24 |
+| m01-l2 | What CBIO+ adds: Care Groups and community birthing centers | M N | checked | done 2026-12-24 |
+| m01-l3 | How CBIO+ differs from other approaches | M N | checked | done 2026-12-24 |
+| m01-c1 | What CBIO+ is | C | checked | done 2026-12-24 |
 
 ### Module 2: The evidence (Level 1)
 
@@ -40,8 +40,8 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m02-l1 | What CBIO and CBIO+ projects have achieved | M N | checked | none |
-| m02-l2 | Programs at scale, and how to judge the evidence | M N | checked | none |
+| m02-l1 | What CBIO and CBIO+ projects have achieved | M N | checked | done 2026-12-24 |
+| m02-l2 | Programs at scale, and how to judge the evidence | M N | checked | done 2026-12-24 |
 
 ### Module 3: Fit, needs and phasing (Level 1)
 
@@ -49,9 +49,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m03-l1 | Does CBIO+ fit your setting? | M | checked | none |
-| m03-l2 | What you need to start | M | checked | none |
-| m03-l3 | How to phase a CBIO+ project | M | checked | none |
+| m03-l1 | Does CBIO+ fit your setting? | M | checked | done 2026-12-24 |
+| m03-l2 | What you need to start | M | checked | done 2026-12-24 |
+| m03-l3 | How to phase a CBIO+ project | M | checked | done 2026-12-24 |
 
 ### Module 4: Staffing (Level 1)
 
@@ -59,9 +59,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut1
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m04-l1 | Who does what: the roles in a CBIO+ project | M N | checked | none |
-| m04-l2 | Building a staffing structure for a population | M N | checked | none |
-| m04-c1 | Your team: who supports you and whom you support | C | checked | none |
+| m04-l1 | Who does what: the roles in a CBIO+ project | M N | checked | done 2026-12-24 |
+| m04-l2 | Building a staffing structure for a population | M N | checked | done 2026-12-24 |
+| m04-c1 | Your team: who supports you and whom you support | C | checked | done 2026-12-24 |
 
 ### Module 5: Budgeting (Level 2)
 

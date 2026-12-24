@@ -26,19 +26,23 @@
   "note": "m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16"
  },
  "m01-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "m08-l2": {
   "status": "checked"
  },
  "m01-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "m01-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "m01-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "mod01": {
   "plan": "done",
@@ -47,13 +51,16 @@
   "bank": "done"
  },
  "step7": {
-  "status": "in progress"
+  "status": "in progress",
+  "note": "Level 1 complete: Modules 1 to 4 and unit test 1. Next: Module 5"
  },
  "m02-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "m02-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "mod02": {
   "plan": "done",
@@ -62,13 +69,16 @@
   "bank": "done"
  },
  "m03-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "m03-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "m03-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "mod03": {
   "plan": "done",
@@ -77,13 +87,16 @@
   "bank": "done"
  },
  "m04-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "m04-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "m04-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "done 2026-12-24"
  },
  "mod04": {
   "plan": "done",
@@ -93,5 +106,9 @@
  },
  "ut1": {
   "status": "checked"
+ },
+ "step7a": {
+  "status": "in progress",
+  "note": "Level 1 narrated (12 lessons, 169 slides, 173 minutes). Later lessons are narrated after they are checked. Runs in progress are noted in .narr/sessions.md (not in the repository)"
  }
 }

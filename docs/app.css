@@ -145,3 +145,4 @@ body.chw .points{display:none}
 .clipscreen .tag{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:2px 8px;border-radius:6px}
 @media print{.top,.draft,.nav,.audio,.ltop{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+body.chw .spk{display:block;margin:4px 0 10px;font-size:20px;padding:10px 16px}

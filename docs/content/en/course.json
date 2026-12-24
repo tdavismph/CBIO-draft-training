@@ -240,7 +240,21 @@
 "built": true,
 "slides": 13,
 "words": 1543,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13"
+],
 "bankModule": 3
 },
 {
@@ -253,7 +267,21 @@
 "built": true,
 "slides": 13,
 "words": 1757,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13"
+],
 "bankModule": 3
 },
 {
@@ -266,7 +294,20 @@
 "built": true,
 "slides": 12,
 "words": 1702,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12"
+],
 "bankModule": 3
 }
 ]
@@ -295,7 +336,25 @@
 "built": true,
 "slides": 17,
 "words": 2369,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13",
+"s14",
+"s15",
+"s16",
+"s17"
+],
 "bankModule": 4
 },
 {
@@ -309,7 +368,25 @@
 "built": true,
 "slides": 17,
 "words": 2236,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13",
+"s14",
+"s15",
+"s16",
+"s17"
+],
 "bankModule": 4
 },
 {
@@ -322,7 +399,23 @@
 "built": true,
 "slides": 15,
 "words": 909,
-"audio": [],
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s11",
+"s12",
+"s13",
+"s14",
+"s15"
+],
 "bankModule": 4
 }
 ]
@@ -1461,7 +1554,8 @@
 "answerToGoOn": "Answer to continue",
 "clipEnd": "End of the clip.",
 "loading": "Loading",
-"loadFail": "This page could not be loaded. Check your connection and try again."
+"loadFail": "This page could not be loaded. Check your connection and try again.",
+"listenQ": "Listen"
 },
 "checklists": [
 {
@@ -1509,5 +1603,5 @@
 ]
 }
 ],
-"version": "3d5231e0f6"
+"version": "bf91179ed9"
 }

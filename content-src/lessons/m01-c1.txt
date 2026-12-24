@@ -58,7 +58,7 @@ The first answer is: so that no family is left out. The second answer is: becaus
 MCQ[1.5]: Why do we visit every home?
 + {houses} So that no family is left out
 - {clinic} Because the clinic is closed
-- {money} To count each family's money
+- {money} To count how much money each family has
 ! We visit every home so that no family is left out. Visits build trust, bring help, and tell us about every pregnancy, birth and death.
 
 == teach | The plus in CBIO plus
