@@ -1,0 +1,343 @@
+[
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "What is the first step of the CBIO cycle?",
+"why": "Trust comes first. The census is the second step, and it gives true numbers only where trust exists.",
+"opts": [
+{
+"t": "Building a relationship of trust between the program and the community",
+"ok": true
+},
+{
+"t": "The census",
+"ok": false
+},
+{
+"t": "Home visits",
+"ok": false
+},
+{
+"t": "The baseline survey",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "According to the CBIO manual, at whose pace is trust built?",
+"why": "The manual speaks of patient, respectful dialogue at the pace of the community leaders. It can take several months or longer.",
+"opts": [
+{
+"t": "At the pace of the community leaders",
+"ok": true
+},
+{
+"t": "At the pace of the funder",
+"ok": false
+},
+{
+"t": "At the pace of the project's timetable",
+"ok": false
+},
+{
+"t": "At the pace of the enumerators",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Why is a census taken without trust likely to be wrong?",
+"why": "Questions about deaths and pregnancies are answered truthfully only for people a family trusts.",
+"opts": [
+{
+"t": "Families refuse or give safe answers to people they do not trust",
+"ok": true
+},
+{
+"t": "Enumerators cannot count without a meeting",
+"ok": false
+},
+{
+"t": "Tablets do not work in villages",
+"ok": false
+},
+{
+"t": "Leaders change the numbers afterwards",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "What does the Kenya team say about promises?",
+"why": "A broken promise is remembered and repeated for years.",
+"opts": [
+{
+"t": "Do not promise what you cannot give",
+"ok": true
+},
+{
+"t": "Promise a little more than you can give, to win support",
+"ok": false
+},
+{
+"t": "Make no statements of any kind",
+"ok": false
+},
+{
+"t": "Promise only in writing",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "How does the Kenya team use community assemblies?",
+"why": "The team joins the community's own meetings instead of calling people to the project's meetings.",
+"opts": [
+{
+"t": "It takes part in the assemblies the community already holds",
+"ok": true
+},
+{
+"t": "It replaces them with project meetings",
+"ok": false
+},
+{
+"t": "It avoids them",
+"ok": false
+},
+{
+"t": "It pays people to attend them",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A woman in a project village is bleeding heavily after giving birth at night. The project has no emergency service. What does this lesson advise?",
+"why": "Helping in a crisis is not written in the method, and it is critical to trust. Know the nearest facility and how to reach it.",
+"opts": [
+{
+"t": "Do what you can to help the family reach care, even though it is outside the plan",
+"ok": true
+},
+{
+"t": "Explain that the project only does prevention",
+"ok": false
+},
+{
+"t": "Record the event for the next report and take no action",
+"ok": false
+},
+{
+"t": "Wait for the supervisor's monthly visit",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Most program staff cannot live in the villages. What practical meaning does Dr. Perry give to \"live with the people\"?",
+"why": "People who already live in the community are trusted and will stay. The project's task is to train, support and encourage them.",
+"opts": [
+{
+"t": "Recruit and support people who already live there, such as CHWs, volunteers and leaders",
+"ok": true
+},
+{
+"t": "Visit once a year",
+"ok": false
+},
+{
+"t": "Send messages by radio",
+"ok": false
+},
+{
+"t": "Hire nurses from the city to move to each village",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.2"
+],
+"q": "What does the audience and actor chart record for each person or group?",
+"why": "The chart helps you understand each person's concern before you speak with them.",
+"opts": [
+{
+"t": "Their interests, what they could offer, and how they might help or hinder the work",
+"ok": true
+},
+{
+"t": "Their age and the size of their house",
+"ok": false
+},
+{
+"t": "Their salary",
+"ok": false
+},
+{
+"t": "Their score on a test",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.2"
+],
+"q": "Who should hear about the project before a public meeting is held?",
+"why": "A leader who first hears of the project in front of his people has been shown disrespect.",
+"opts": [
+{
+"t": "The community's leaders, in private",
+"ok": true
+},
+{
+"t": "Nobody",
+"ok": false
+},
+{
+"t": "Only the project's own staff",
+"ok": false
+},
+{
+"t": "Only the children",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.2"
+],
+"q": "The manual warns about the people who come forward first. What is the warning?",
+"why": "Take time to learn who truly speaks for the community.",
+"opts": [
+{
+"t": "They are not always the right people to work with",
+"ok": true
+},
+{
+"t": "They should be put in charge at once",
+"ok": false
+},
+{
+"t": "They should be sent away",
+"ok": false
+},
+{
+"t": "They are always the poorest",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.2"
+],
+"q": "What is the one rule about households in this lesson?",
+"why": "Leaders first, then the assembly, then households, with a guide from the community.",
+"opts": [
+{
+"t": "No household is visited before its leaders have been asked",
+"ok": true
+},
+{
+"t": "Every household is visited on the first day",
+"ok": false
+},
+{
+"t": "Households are visited only if they come to the clinic",
+"ok": false
+},
+{
+"t": "Only the largest households are visited",
+"ok": false
+}
+],
+"lesson": "m06-l1",
+"paths": [
+"M",
+"N"
+]
+}
+]

@@ -493,7 +493,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1914,
+"audio": [],
+"bankModule": 6
 },
 {
 "id": "m06-l2",
@@ -1625,5 +1629,5 @@
 ]
 }
 ],
-"version": "1e8026e88f"
+"version": "88c849491a"
 }
