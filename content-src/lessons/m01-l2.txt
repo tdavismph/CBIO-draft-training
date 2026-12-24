@@ -141,9 +141,9 @@ MCQ[1.4]: What does the "plus" in CBIO+ add to the CBIO foundation?
 
 MCQ[1.4]: What is a Care Group?
 + A group of volunteers who learn one lesson with a paid worker and then teach it to their neighbors at home
-- A group of sick children cared for together at a clinic
-- A committee of leaders who manage the health facility
-- A team of paid nurses who visit homes after a birth
+- A group of sick children who are cared for together at a clinic by nurses and their own mothers
+- A committee of community leaders who meet each month with a paid worker to manage the health facility
+- A team of paid nurses who visit each home together after a birth to care for the mother and the baby
 ! Volunteers, mostly mothers, meet to learn a lesson and then teach it to the households near them.
 
 MCQ[1.4]: About how many households does this course teach for one Care Group Volunteer?
@@ -155,30 +155,30 @@ MCQ[1.4]: About how many households does this course teach for one Care Group Vo
 
 MCQ[1.4]: Besides teaching, what second job do Care Group Volunteers do?
 + They report pregnancies, births and deaths in their households
-- They give injections to children
-- They collect fees from families
-- They attend births at home
+- They give injections to the children in their households
+- They collect fees for the program from their households
+- They attend the births that take place in their households
 ! Volunteers learn of vital events when they visit and report them at the next Care Group meeting.
 
 MCQ[1.4]: According to Dr. Perry, about how much time does a Care Group Volunteer generally give?
 + Three to four hours a week
-- Eight hours a day
-- One full day a week
-- One hour a month
+- Eight to ten hours a week
+- Two full days a week
+- One to two hours a month
 ! He says three to four hours a week is a reasonable request of a volunteer, and that work of eight hours or more a week should be paid.
 
 MCQ[1.4]: What is the main purpose of a community birthing center?
 + To give women a place close to home to give birth with trained staff, with quick referral if there is danger
-- To house pregnant women beside a hospital for weeks before the birth
-- To train traditional birth attendants to attend births at home
-- To replace the district hospital
+- To house pregnant women beside a hospital for the last weeks before the birth, far from their families
+- To train traditional birth attendants, so that they can attend births at home more safely than before
+- To replace the district hospital for the villages near it, including for births that need an operation
 ! A community birthing center is near the community, attends normal births, and refers complications. A maternity waiting home, beside a hospital, is a different thing.
 
 MCQ[1.4]: In the Guatemala birthing centers, what is the role of the traditional birth attendant?
 + She comes with the woman and takes part in the birth beside the trained staff
-- She is asked to stay away so that staff can work
-- She runs the center alone at night
-- She attends the birth at home and reports it afterwards
+- She is asked to stay away from the center, so that the trained staff can work
+- She runs the center alone at night, when the trained staff have gone home
+- She attends the birth at home, and reports it to the center afterwards
 ! The attendant accompanies her client to the center and assists. This keeps a trusted person at the woman's side and helped families accept the centers.
 
 MCQ[1.4]: A volunteer reports that a neighbor is pregnant. Which part of CBIO+ records this and follows it up with home visits?
@@ -190,9 +190,9 @@ MCQ[1.4]: A volunteer reports that a neighbor is pregnant. Which part of CBIO+ r
 
 MCQ[1.4]: A birthing center was built in one region without involving the communities, and few women used it. Which feature of a community birthing center was missing?
 + Partnership with the community in designing and managing the center
-- A location beside a large hospital
-- Fees high enough to pay for the staff
-- A rule against traditional customs
+- A location beside a large hospital with an operating theatre
+- Fees that are high enough to pay for the staff and the supplies
+- A rule that traditional customs are not followed at the center
 ! Stollak describes community engagement as essential. Building a center does not, by itself, bring women to it.
 
 == jobaid | Job aid

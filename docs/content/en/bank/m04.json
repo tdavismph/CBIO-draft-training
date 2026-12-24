@@ -237,11 +237,11 @@
 "ok": true
 },
 {
-"t": "To treat sick children at home",
+"t": "To treat sick children at home with medicines, and to refer those who do not get better",
 "ok": false
 },
 {
-"t": "To supervise the Community Health Workers",
+"t": "To supervise the Community Health Workers and to check their registers each month",
 "ok": false
 }
 ],
@@ -291,11 +291,11 @@
 "ok": true
 },
 {
-"t": "In the office, typing reports",
+"t": "In the office, checking registers and typing reports",
 "ok": false
 },
 {
-"t": "At the district office, in meetings",
+"t": "At the district health office, in meetings with partners",
 "ok": false
 }
 ],
@@ -318,11 +318,11 @@
 "ok": true
 },
 {
-"t": "Paying the salaries of CHWs",
+"t": "Paying the salaries of the CHWs and their supervisors",
 "ok": false
 },
 {
-"t": "Attending births at the birthing center",
+"t": "Attending births at the birthing center with the nurse",
 "ok": false
 }
 ],
@@ -426,11 +426,11 @@
 "ok": true
 },
 {
-"t": "Costly gifts each month",
+"t": "A costly gift each month for the best volunteer",
 "ok": false
 },
 {
-"t": "Fines for missing a meeting",
+"t": "A small fine for each meeting that is missed",
 "ok": false
 }
 ],
@@ -678,11 +678,11 @@
 "ok": true
 },
 {
-"t": "From the amount of money available",
+"t": "From the amount of money that the funder has made available",
 "ok": false
 },
 {
-"t": "From the number of vehicles the project owns",
+"t": "From the number of vehicles and supervisors that the project has",
 "ok": false
 }
 ],
@@ -759,11 +759,11 @@
 "ok": true
 },
 {
-"t": "How far apart the homes are",
+"t": "How far apart the homes are from each other",
 "ok": false
 },
 {
-"t": "How the CHW travels",
+"t": "How the CHW travels from home to home",
 "ok": false
 }
 ],

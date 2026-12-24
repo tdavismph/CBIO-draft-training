@@ -138,9 +138,9 @@ draw: 5
 N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
 MCQ[2.2]: What did the 1980 review of ten programs conclude about taking basic services to every household?
 + It can reduce under-five mortality by a third to a half in three to five years
-- It has no measurable effect on deaths
-- It ends nearly all child deaths within one year
-- It reduces deaths only where hospitals are close by
+- It has no measurable effect on the deaths of children under five
+- It can end nearly all deaths of children under five within one year
+- It reduces under-five mortality only where a hospital is close by
 ! This is the usual size of effect Dr. Perry cites from the review by Gwatkin, Wilcox and Wray.
 
 MCQ[2.2]: In the Bolivia comparison of 1992 to 1993, how did under-five mortality in CBIO areas compare with neighboring communities?
@@ -173,9 +173,9 @@ MCQ[2.1]: In Kisii County, Kenya, what happened to the maternal mortality ratio 
 
 MCQ[2.1]: How was the fall in under-five mortality in the Liberia project arrived at?
 + It was estimated by a computer model from the rise in coverage, because deaths were not registered
-- It was measured by registering every birth and death
-- It was taken from hospital records
-- It was reported by community leaders
+- It was measured by registering every birth and every death in the project area for five years
+- It was taken from the records of the hospitals and health centers that serve the project area
+- It was reported by community leaders, who counted the deaths of children in each village
 ! The project chose not to record vital events. The Lives Saved Tool estimated a 63 percent fall from the coverage gains.
 
 MCQ[2.3]: "Measles immunization rose from 45 percent to 97 percent." Which level of result is this?
@@ -187,23 +187,23 @@ MCQ[2.3]: "Measles immunization rose from 45 percent to 97 percent." Which level
 
 MCQ[2.3]: Why does CBIO+ measure deaths and not only coverage?
 + Coverage can rise while deaths do not fall, if services miss those most at risk or address the wrong causes
-- Coverage figures are always wrong
-- Donors do not accept coverage figures
-- Counting deaths is easier than measuring coverage
+- Coverage figures are always too high, because health workers report more services than they give
+- Donors and ministries of health do not accept coverage figures as a result that a program can report
+- Counting deaths is easier and takes less staff time than measuring the coverage of each service
 ! Coverage is necessary information, but only counting deaths shows whether fewer people are dying.
 
 MCQ[2.3]: In Gaza, Mozambique, volunteers' registers showed a 62 percent fall in under-five mortality and an outside survey showed 42 percent. What is the soundest conclusion?
 + Mortality fell by a large amount, and the exact size is uncertain
-- The registers were falsified
-- The survey proves there was no fall
-- The true fall was exactly 62 percent
+- The volunteers' registers were falsified, and should be set aside
+- The outside survey proves that there was no real fall in mortality
+- The true fall was 62 percent, since registers count every death
 ! Two different methods both found a large fall. Checking your own figures with a second method makes the result more believable, even when the sizes differ.
 
 MCQ[2.3]: A result is described as "a 63 percent fall in under-five mortality, estimated with the Lives Saved Tool". What should a careful reader note?
 + It is an estimate from coverage data, not a count of deaths
-- It is the strongest possible kind of evidence
-- It means 63 percent of children were reached
-- It means 63 children were saved
+- It is the strongest kind of evidence that a program can give
+- It means that 63 percent of the children were reached
+- It means that the lives of 63 children were saved
 ! A model converts coverage gains into deaths prevented. It is useful, and it is weaker than complete registration of deaths.
 
 == jobaid | Job aid

@@ -430,11 +430,11 @@
 "ok": true
 },
 {
-"t": "She cannot report it, so the CHW must find every birth alone",
+"t": "She cannot report it, so the CHW must find every birth alone at her home visits",
 "ok": false
 },
 {
-"t": "She asks a neighbor's child to fill in the register for her",
+"t": "She asks a neighbor's child who goes to school to fill in the register for her",
 "ok": false
 }
 ]
@@ -514,11 +514,11 @@
 "ok": true
 },
 {
-"t": "To treat sick children at home",
+"t": "To treat sick children at home with medicines, and to refer those who do not get better",
 "ok": false
 },
 {
-"t": "To supervise the Community Health Workers",
+"t": "To supervise the Community Health Workers and to check their registers each month",
 "ok": false
 }
 ]
@@ -558,11 +558,11 @@
 "ok": true
 },
 {
-"t": "In the office, typing reports",
+"t": "In the office, checking registers and typing reports",
 "ok": false
 },
 {
-"t": "At the district office, in meetings",
+"t": "At the district health office, in meetings with partners",
 "ok": false
 }
 ]
@@ -580,11 +580,11 @@
 "ok": true
 },
 {
-"t": "Paying the salaries of CHWs",
+"t": "Paying the salaries of the CHWs and their supervisors",
 "ok": false
 },
 {
-"t": "Attending births at the birthing center",
+"t": "Attending births at the birthing center with the nurse",
 "ok": false
 }
 ]
@@ -668,11 +668,11 @@
 "ok": true
 },
 {
-"t": "Costly gifts each month",
+"t": "A costly gift each month for the best volunteer",
 "ok": false
 },
 {
-"t": "Fines for missing a meeting",
+"t": "A small fine for each meeting that is missed",
 "ok": false
 }
 ]

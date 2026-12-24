@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "Yes. The rate fell by a third, so the program reduced it by a third.",
+"t": "Yes. The rate in the program area fell by a third, from 90 to 60, and every death was counted, so the program reduced it by a third.",
 "ok": false
 },
 {
-"t": "No. Because the national rate also fell, the program had no effect at all.",
+"t": "No. The national rate fell in the same years, which shows that the whole fall would have happened anyway and that the program had no effect.",
 "ok": false
 },
 {
-"t": "It cannot be judged, because program data and national data can never be compared.",
+"t": "It cannot be judged. Program data and national data are collected in different ways, so the two can never be set side by side.",
 "ok": false
 }
 ]
@@ -241,15 +241,15 @@
 "ok": true
 },
 {
-"t": "Reducing visits to new mothers saved newborn lives",
+"t": "Fewer visits meant less disturbance for new mothers, and this saved newborn lives",
 "ok": false
 },
 {
-"t": "Late reporting of births always lowers real mortality",
+"t": "Births that are reported late are healthier births, so real mortality has fallen",
 "ok": false
 },
 {
-"t": "The program has solved the problem of newborn deaths",
+"t": "The program has solved the problem of newborn deaths, and can move staff elsewhere",
 "ok": false
 }
 ]
@@ -452,15 +452,15 @@
 "ok": true
 },
 {
-"t": "Every child in Bangladesh was enrolled in the study",
+"t": "Every child in Bangladesh was enrolled in the study, so that the results held for the whole country and not for one area alone",
 "ok": false
 },
 {
-"t": "Hospitals in the area reported all deaths",
+"t": "Hospitals in the area reported every death of an infant to the researchers, so that no household had to be visited to count them",
 "ok": false
 },
 {
-"t": "The visits were stopped every second year to see what happened",
+"t": "The home visits were stopped every second year in the same villages, to see whether infant deaths rose again when they ended",
 "ok": false
 }
 ]
@@ -481,15 +481,15 @@
 "ok": true
 },
 {
-"t": "Doctors visit every home once a year",
+"t": "Doctors visit every home once a year, and nurses with long training work from the clinics",
 "ok": false
 },
 {
-"t": "Volunteers work alone with no support",
+"t": "Volunteers with no training work alone in their villages, and report to nobody",
 "ok": false
 },
 {
-"t": "Only men are employed, and they work from clinics",
+"t": "Only men are employed, and they work from the clinics and do not visit homes",
 "ok": false
 }
 ]
@@ -510,15 +510,15 @@
 "ok": true
 },
 {
-"t": "Visiting every home on a regular round",
+"t": "Visiting every home on a regular round, as health workers do in Bangladesh",
 "ok": false
 },
 {
-"t": "Numbering homes and keeping a folder for each family",
+"t": "Numbering every home and keeping a folder for each family, as in Costa Rica",
 "ok": false
 },
 {
-"t": "Mapping and listing all homes in poor city neighborhoods",
+"t": "Mapping and listing all the homes in poor city neighborhoods, as in Brazil",
 "ok": false
 }
 ]
@@ -536,15 +536,15 @@
 "ok": true
 },
 {
-"t": "Mortality can never be measured accurately",
+"t": "Mortality can never be measured accurately enough in a program area to show a fall",
 "ok": false
 },
 {
-"t": "Programs never affect mortality",
+"t": "Health programs do not affect mortality, which depends on income and schooling",
 "ok": false
 },
 {
-"t": "Only hospitals can lower mortality",
+"t": "Only hospitals can lower mortality, so a fall must come from better hospital care",
 "ok": false
 }
 ]
@@ -562,15 +562,15 @@
 "ok": true
 },
 {
-"t": "Reporting only the year with the lowest rate",
+"t": "Reporting only the year in which the mortality rate was lowest",
 "ok": false
 },
 {
-"t": "Leaving out areas where deaths rose",
+"t": "Leaving out of the report the areas in which deaths rose",
 "ok": false
 },
 {
-"t": "Using a different way of counting each year",
+"t": "Using a different way of counting the deaths in each year",
 "ok": false
 }
 ]
@@ -614,15 +614,15 @@
 "ok": true
 },
 {
-"t": "The claim has been proved by a trial",
+"t": "The claim has been proved by a trial with a comparison area",
 "ok": false
 },
 {
-"t": "The claim was made by a senior person",
+"t": "The claim was made by a senior and experienced person",
 "ok": false
 },
 {
-"t": "The claim is supported by one very good year",
+"t": "The claim is supported by one year with very good results",
 "ok": false
 }
 ]
@@ -643,15 +643,15 @@
 "ok": true
 },
 {
-"t": "It guarantees that mortality will fall",
+"t": "Counting deaths guarantees that mortality will fall within a few years",
 "ok": false
 },
 {
-"t": "It removes the need to measure coverage",
+"t": "Counting deaths removes the need to measure the coverage of services",
 "ok": false
 },
 {
-"t": "It proves the program caused any fall",
+"t": "Counting each death proves that the program caused any fall that is seen",
 "ok": false
 }
 ]
@@ -672,15 +672,15 @@
 "ok": true
 },
 {
-"t": "Communities never agree to report deaths",
+"t": "Communities never agree to report the deaths of their children",
 "ok": false
 },
 {
-"t": "Deaths are not related to health programs",
+"t": "Deaths are not related to the work that health programs do",
 "ok": false
 },
 {
-"t": "Coverage data make mortality data unnecessary",
+"t": "Good coverage data make mortality data unnecessary in any project",
 "ok": false
 }
 ]

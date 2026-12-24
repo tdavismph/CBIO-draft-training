@@ -482,11 +482,11 @@
 "ok": true
 },
 {
-"t": "Run a Care Group of 4 volunteers",
+"t": "Run a Care Group of its own with the 4 volunteers, meeting in the community itself",
 "ok": false
 },
 {
-"t": "Leave the community out of Care Groups",
+"t": "Leave the community out of Care Groups, and reach its families by CHW home visits alone",
 "ok": false
 }
 ]
@@ -658,11 +658,11 @@
 "ok": true
 },
 {
-"t": "From the amount of money available",
+"t": "From the amount of money that the funder has made available",
 "ok": false
 },
 {
-"t": "From the number of vehicles the project owns",
+"t": "From the number of vehicles and supervisors that the project has",
 "ok": false
 }
 ]
@@ -724,11 +724,11 @@
 "ok": true
 },
 {
-"t": "How far apart the homes are",
+"t": "How far apart the homes are from each other",
 "ok": false
 },
 {
-"t": "How the CHW travels",
+"t": "How the CHW travels from home to home",
 "ok": false
 }
 ]

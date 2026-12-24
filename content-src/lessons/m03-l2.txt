@@ -131,23 +131,23 @@ draw: 5
 N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
 MCQ[3.4]: According to the trainer's guide, what is the largest resource CBIO needs?
 + People: front-line workers or volunteers, supervisors and managers
-- Vehicles
-- Computers
-- Buildings
+- Vehicles: motorbikes for supervisors and a car for the manager
+- Computers: tablets for the census and a server for the data
+- Buildings: an office, a store and a training room
 ! The guide calls CBIO labor-intensive. Most of the expense is salaries, training and supervision.
 
 MCQ[3.4]: What decides how many families one front-line worker can cover?
 + The distance between houses, the terrain, and how the worker travels
-- A fixed international standard
-- The worker's age
-- The number of forms in use
+- A fixed international standard of households for each worker
+- The age of the worker, and how long she has been in the post
+- The number of forms and registers that the project uses
 ! Ratios vary widely between scattered mountain hamlets and crowded towns. Work out a realistic number for your own area.
 
 MCQ[3.4]: Who needs training in a CBIO+ project?
 + Every level, from front-line workers up to Ministry of Health staff
-- Only the front-line workers
-- Only the managers
-- Only the people who enter data
+- Only the front-line workers, since they alone meet the families
+- Only the managers, who then pass on what the others need to know
+- Only the people who enter data, since errors come from them
 ! The guide says training begins at the grass roots and goes all the way up to the Ministry of Health level, and continues with regular sessions.
 
 MCQ[3.4]: About how long does the trainer's guide estimate it takes to put the system in place?
@@ -159,44 +159,44 @@ MCQ[3.4]: About how long does the trainer's guide estimate it takes to put the s
 
 MCQ[3.4]: What does the trainer's guide advise about computers?
 + The system must also be able to work with paper and pencil, and the community must be able to see its own data
-- Never use any electronic tool
-- Buy the most advanced system available
-- Have a specialist write new software for each project
+- Never use any electronic tool, because communities cannot read a screen and the data are lost when it fails
+- Buy the most advanced system available at the start, so that it will not need to be replaced as the project grows
+- Have a specialist write new software for each project, so that it fits the project's own forms and indicators exactly
 ! Computers add training and support needs and can distance data from the community. A warning sign in the guide is a specialist "reinventing the wheel".
 
 MCQ[3.5]: What does it mean to "flip the pyramid" of information?
 + Spend the least time collecting data, more analyzing it, and the most using it
-- Collect data only at the top level of the organization
-- Send all forms to the capital city
-- Double the number of registers
+- Collect data only at the top level of the organization, and none in the field
+- Send all forms to the capital city, to be analyzed and used there
+- Collect twice as much data, so that more can be analyzed and used
 ! Many projects spend most of their time collecting. The guide advises the reverse.
 
 MCQ[3.5]: Fewer births are being registered than expected. What does the trainer's guide recommend?
 + A pregnancy register to follow every pregnancy, asking at every household, and an outside check of the registers
-- Waiting for families to report births at the clinic
-- Estimating births from last year's figure
-- Stopping birth registration
+- Waiting for families to report each birth at the clinic, and adding a reminder at every Care Group meeting
+- Estimating the births from last year's figure and the size of the population, and entering that number
+- Stopping birth registration until the yearly census update, which will find the births that were missed
 ! Under-reporting happens when workers rely on word of mouth. A pregnancy register lets every pregnancy be followed to its end.
 
 MCQ[3.5]: Which of these is an early warning sign that a project is going wrong?
 + Community leaders do not come to feedback meetings and have no part in setting priorities
-- Staff ask many questions during training
-- The first census finds more households than expected
-- The district health officer asks to see the data
+- Staff ask many questions during their training, and want more practice before they begin
+- The first census finds more households than expected, and the plan must be changed
+- The district health officer asks to see the project's data and to attend a review
 ! Without leaders at the table, the first step of the cycle, trust and partnership, has failed. The other three are healthy signs.
 
 MCQ[3.6]: Why should the Ministry of Health be involved from the start?
 + Its facilities receive referrals, and it is the most likely body to continue the work
-- So that the project can avoid meeting community leaders
-- Because it must pay all project salaries
-- Because only its staff may visit homes
+- So that the project need not meet the community leaders itself
+- Because the Ministry must pay the salaries of all project staff
+- Because only Ministry staff are allowed to visit families at home
 ! Referrals depend on government facilities. Where the approach has lasted, as in Montero and Kisii County, the government took on part of the support.
 
 MCQ[3.6]: Which is the best example of involving the Ministry of Health from the start?
 + Meeting the district team before work begins, agreeing roles, and sharing data regularly
-- Sending the district a final report when the project ends
-- Asking the district for vehicles and nothing else
-- Running the project quietly so as not to disturb government staff
+- Sending the district a full final report, with all the data, when the project ends
+- Asking the district for vehicles and fuel at the start, and for nothing else
+- Running the project quietly, so as not to add to the work of government staff
 ! Involvement means planning together and sharing information throughout, not informing the government at the end.
 
 == jobaid | Job aid

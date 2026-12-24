@@ -25,9 +25,9 @@ V: icon | question
 N: Try this first. Think back to Module 1. Care Group Volunteers can start teaching and reporting births and deaths quite quickly. The full census, the map and the community diagnosis take months. A manager says, "Then we should always start with Care Groups. It is faster." What might she be giving up?
 MCQ[3.7]: A manager wants to start with Care Groups alone because it is faster. What is the main thing she gives up at the start?
 + A full picture of every household and a baseline, so she cannot yet tell who is missed or what has changed
-- The ability to teach mothers
-- Any contact with community leaders
-- The chance to report births and deaths at all
+- The ability to teach mothers, since lessons can only be chosen after a census and a baseline
+- Any contact with community leaders, since Care Groups are formed without asking them
+- The chance to report births and deaths at all, since volunteers do not report them
 ! Care Groups list the households they serve, teach, and report vital events. Without the census and the baseline, the program does not yet know the whole population, its starting death rate, or its local priorities.
 
 == teach | Three sequences
@@ -102,23 +102,23 @@ Then write down your choice and your reasons. Conditions change, and a written r
 N: Now practise. Read each case and choose the sequence that fits it best. There is room for judgment, and the feedback explains the reasoning.
 MCQ[3.7]: Case 1. An organization new to CBIO and to Care Groups has secure funding for seven years in a stable rural district. Little is known about local causes of death. The district health officer supports a careful start. Which sequence fits best?
 + The CBIO foundation first, adding Care Groups after about a year
-- Care Groups first, with the census in year four
-- All three parts in the first three months
-- A birthing center first, then the census
+- Care Groups first, with the census added in year four
+- All three parts together, in the first three months
+- A birthing center first, and the census after one year
 ! Long, secure funding allows a careful start. The team is new and needs to learn one system at a time. Local data are lacking, so the diagnosis should shape the lessons.
 
 MCQ[3.7]: Case 2. An organization has run Care Groups elsewhere for years. Here it has two years of funding, and a donor who may extend it if households are reached in the first year. Recent district data on child illness and feeding practices exist. Which sequence fits best?
 + Care Groups first, with a study of past deaths when groups are formed, and the census added if funding is extended
-- The CBIO foundation first, with no household teaching until year two
-- A birthing center first
-- No project, because two years is too short for anything
+- The CBIO foundation first, with a full census and community diagnosis, and no household teaching until year two
+- A birthing center first, since a building is the quickest result to show a donor who may extend the funding
+- No project at all, because two years is too short for any sequence, even for an organization with experience
 ! The team knows Care Groups, time is short, and local data already exist. Starting with Care Groups reaches households quickly. A study of past deaths at the start gives a baseline. Two years alone would be too short for full CBIO+, so the plan for extension matters.
 
 MCQ[3.7]: Case 3. A partner organization has run CBIO+ for ten years in the next county. It will lend experienced supervisors. Funding is secure for five years, and the Ministry of Health has a clinic nearby that it wants to improve for births. Which sequence fits best?
 + All together, starting in a small pilot area, with work on the clinic's birth care from early on
-- Care Groups only, with no census at any stage
-- The census only, for the first three years
-- Wait five years before starting anything
+- Care Groups only, in the whole county at once, with no census at any stage
+- The CBIO foundation only for the first three years, with Care Groups after that
+- The CBIO foundation first, with the clinic left until the fifth and last year
 ! Experienced supervisors and secure funding make it possible to carry the load of starting the parts together. A pilot area limits the risk. An existing clinic allows early work on birth care.
 
 SORT[3.7]: Is each statement a gain or a risk of starting with Care Groups first?
@@ -150,58 +150,58 @@ MCQ[3.7]: What are the three sequences this lesson sets out?
 
 MCQ[3.7]: In all three sequences, what comes first?
 + Building trust, and meeting community leaders and the Ministry of Health
-- The baseline survey
-- Choosing Care Group Volunteers
-- Building a birthing center
+- The baseline survey of knowledge, practices and coverage
+- Choosing the Care Group Volunteers and forming the groups
+- Building or upgrading a birthing center with the community
 ! Trust is the first step of the CBIO cycle in every sequence.
 
 MCQ[3.7]: What is a main gain of starting with the CBIO foundation?
 + The program knows its whole population and its local priorities before it chooses what to teach
-- Households receive Care Group lessons in the first month
-- No census is needed
-- The paid team has less work in the first year
+- Households receive Care Group lessons from the first month of the project
+- No census is needed, since the foundation rests on a survey of a sample
+- The paid team has less work to do in the first year than in any other sequence
 ! The census, baseline and community diagnosis give a full picture first. The price is a slower start for household teaching.
 
 MCQ[3.7]: What is a main risk of starting with the CBIO foundation?
 + Households wait many months for regular teaching, and the team may be worn out by studies before services begin
-- The program will have no list of households
-- Volunteers will be overworked in the first month
-- The Ministry of Health will be left out
+- The program will have no list of households, and so it cannot tell which families are missed
+- Volunteers will be overworked in the first month, when all of them begin teaching at once
+- The Ministry of Health will be left out until the census and the baseline are finished
 ! Ira Stollak warns of research overload at the start. Results that communities and donors can see come later.
 
 MCQ[3.7]: Why can Care Groups be started more quickly than the full CBIO approach?
 + They do not need a complete census, a map or a community diagnosis before starting
-- They do not need any list of households
-- They do not need trained workers
-- They do not involve the community
+- They do not need any list of households or of women at any stage
+- They do not need trained workers, since volunteers teach each other
+- They do not involve the community or its leaders in choosing volunteers
 ! The working paper says Care Groups are much easier and quicker to implement. They still need a list of the households they serve, and trained promoters.
 
 MCQ[3.7]: A project starts with Care Groups alone. What does it lack until the census is done?
 + A list of every household in the area, including those outside the groups
-- Any way to teach mothers
-- Any report of births and deaths
-- Any contact with families
+- Any way to teach mothers, since lessons need a census first
+- Any report of births and deaths from the households in groups
+- Any regular contact with the families who are in the groups
 ! Volunteers teach and report from the start. Without the census, the program cannot see the households no one is reaching.
 
 MCQ[3.7]: Which organization is best placed to start all parts together?
 + One with experienced leadership, full funding and a partner who has done it before
-- One that is new to CBIO and to Care Groups
-- One with funding for 12 months
-- One with no supervisors yet
+- One that is new to CBIO and to Care Groups, with long and secure funding
+- One with funding for 12 months, which must show results in every part
+- One with staff in every community, but with no supervisors as yet
 ! Starting everything together puts the heaviest load on managers. It needs experience and secure funding, and is best tried first in a small pilot area.
 
 MCQ[3.7]: Why is a community birthing center usually added after the other parts are working?
 + It depends on a community that is already a partner, on families who know danger signs and have birth plans, and on data showing that birth care is a priority
-- It is the least important part
-- The Ministry of Health forbids early birthing centers
-- Birthing centers do not need community support
+- It is the least important of the parts, since most births are normal and most deaths of mothers and newborns have causes that a center cannot change
+- The Ministry of Health does not allow a birthing center to open until a project has run for three years and has shown that its registers are complete
+- A center is run by trained staff and does not need the community as a partner, so it can be left until the work that does need the community is done
 ! A center built without partnership may stand unused. Home visits and Care Groups prepare families, and the registers show whether birth care is the priority.
 
 MCQ[3.7]: A manager has chosen a sequence. What should she do with her reasons?
 + Write them down, so that the choice can be reviewed when conditions change
-- Keep them private
-- Change them to match whatever the donor prefers
-- Nothing, since the sequence can never be changed
+- Keep them to herself, so that staff do not question the choice later
+- Rewrite them to match whatever sequence the donor says it prefers
+- Nothing, since a sequence cannot be changed once it has been chosen
 ! Conditions change. A written reason lets the team and its successors judge later whether to change course.
 
 == jobaid | Job aid

@@ -23,8 +23,10 @@ A learner should not be able to find the correct answer by its length. This tabl
 |---|---|---|---|
 | unit tests and final cases | 118 | 71 (60%) | 6 (5%) |
 | CHW lessons | 87 | 65 (75%) | 48 (55%) |
-| manager and nurse lessons | 835 | 709 (85%) | 621 (74%) |
-| All | 1040 | 845 (81%) | 675 (65%) |
+| manager and nurse lessons | 835 | 696 (83%) | 550 (66%) |
+| All | 1040 | 832 (80%) | 604 (58%) |
+
+The table was updated after the quizzes of Modules 1 to 4 were rewritten (DECISIONS.md, entry 39). The ten lessons changed were run again and passed.
 
 ## Failures
 

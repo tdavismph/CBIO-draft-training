@@ -217,15 +217,15 @@
 "ok": true
 },
 {
-"t": "The program reports how many services it delivered each month",
+"t": "The program reports how many services it delivered to the population each month",
 "ok": false
 },
 {
-"t": "The program works only on the disease that causes the most deaths",
+"t": "The program works only on the one disease that causes the most deaths in the population",
 "ok": false
 },
 {
-"t": "The program is judged by how much money it spends on each household",
+"t": "The program is judged by how much money it spends on each household in the population",
 "ok": false
 }
 ],
@@ -279,15 +279,15 @@
 "ok": true
 },
 {
-"t": "The health problems that community members say matter most to them",
+"t": "The health problems that community members say matter most to them and to their families",
 "ok": false
 },
 {
-"t": "The diseases that the Ministry of Health lists in its national plan",
+"t": "The diseases that the Ministry of Health lists as priorities in its national health plan",
 "ok": false
 },
 {
-"t": "The conditions that cost the health system the most to treat",
+"t": "The conditions that cost the health system the most to treat in hospitals and health centers",
 "ok": false
 }
 ],
@@ -372,15 +372,15 @@
 "ok": true
 },
 {
-"t": "Carrying out the census of every household",
+"t": "Carrying out the census of every household in the program area",
 "ok": false
 },
 {
-"t": "Writing the detailed implementation plan",
+"t": "Writing the detailed implementation plan with the health office",
 "ok": false
 },
 {
-"t": "Measuring the baseline mortality rate",
+"t": "Measuring the baseline mortality rate of children under five",
 "ok": false
 }
 ],
@@ -434,15 +434,15 @@
 "ok": true
 },
 {
-"t": "Families refuse to answer survey questions about deaths",
+"t": "Families refuse to answer a survey team's questions about deaths, but they will always tell a home visitor",
 "ok": false
 },
 {
-"t": "Surveys are not allowed to ask about deaths of children",
+"t": "Surveys are not allowed to ask about the deaths of children, so only home visitors can record them",
 "ok": false
 },
 {
-"t": "Home visitors are better trained than survey teams",
+"t": "Home visitors are better trained than survey teams, so the deaths they record are given the right cause",
 "ok": false
 }
 ],
@@ -527,15 +527,15 @@
 "ok": true
 },
 {
-"t": "A group of sick children cared for together at a clinic",
+"t": "A group of sick children who are cared for together at a clinic by nurses and their own mothers",
 "ok": false
 },
 {
-"t": "A committee of leaders who manage the health facility",
+"t": "A committee of community leaders who meet each month with a paid worker to manage the health facility",
 "ok": false
 },
 {
-"t": "A team of paid nurses who visit homes after a birth",
+"t": "A team of paid nurses who visit each home together after a birth to care for the mother and the baby",
 "ok": false
 }
 ],
@@ -589,15 +589,15 @@
 "ok": true
 },
 {
-"t": "They give injections to children",
+"t": "They give injections to the children in their households",
 "ok": false
 },
 {
-"t": "They collect fees from families",
+"t": "They collect fees for the program from their households",
 "ok": false
 },
 {
-"t": "They attend births at home",
+"t": "They attend the births that take place in their households",
 "ok": false
 }
 ],
@@ -620,15 +620,15 @@
 "ok": true
 },
 {
-"t": "Eight hours a day",
+"t": "Eight to ten hours a week",
 "ok": false
 },
 {
-"t": "One full day a week",
+"t": "Two full days a week",
 "ok": false
 },
 {
-"t": "One hour a month",
+"t": "One to two hours a month",
 "ok": false
 }
 ],
@@ -651,15 +651,15 @@
 "ok": true
 },
 {
-"t": "To house pregnant women beside a hospital for weeks before the birth",
+"t": "To house pregnant women beside a hospital for the last weeks before the birth, far from their families",
 "ok": false
 },
 {
-"t": "To train traditional birth attendants to attend births at home",
+"t": "To train traditional birth attendants, so that they can attend births at home more safely than before",
 "ok": false
 },
 {
-"t": "To replace the district hospital",
+"t": "To replace the district hospital for the villages near it, including for births that need an operation",
 "ok": false
 }
 ],
@@ -682,15 +682,15 @@
 "ok": true
 },
 {
-"t": "She is asked to stay away so that staff can work",
+"t": "She is asked to stay away from the center, so that the trained staff can work",
 "ok": false
 },
 {
-"t": "She runs the center alone at night",
+"t": "She runs the center alone at night, when the trained staff have gone home",
 "ok": false
 },
 {
-"t": "She attends the birth at home and reports it afterwards",
+"t": "She attends the birth at home, and reports it to the center afterwards",
 "ok": false
 }
 ],
@@ -744,15 +744,15 @@
 "ok": true
 },
 {
-"t": "A location beside a large hospital",
+"t": "A location beside a large hospital with an operating theatre",
 "ok": false
 },
 {
-"t": "Fees high enough to pay for the staff",
+"t": "Fees that are high enough to pay for the staff and the supplies",
 "ok": false
 },
 {
-"t": "A rule against traditional customs",
+"t": "A rule that traditional customs are not followed at the center",
 "ok": false
 }
 ],
@@ -837,15 +837,15 @@
 "ok": true
 },
 {
-"t": "It treats sick children",
+"t": "It treats sick children who are brought to its workers",
 "ok": false
 },
 {
-"t": "It employs trained health workers",
+"t": "It employs health workers who have been trained",
 "ok": false
 },
 {
-"t": "It reports to the Ministry of Health",
+"t": "It reports its services to the Ministry of Health",
 "ok": false
 }
 ],
@@ -868,15 +868,15 @@
 "ok": true
 },
 {
-"t": "Hiring the best-educated people as health workers",
+"t": "Hiring only the best-educated people in a community as its health workers",
 "ok": false
 },
 {
-"t": "Recording the names of community leaders in the census",
+"t": "Recording the names of community leaders first when the census is carried out",
 "ok": false
 },
 {
-"t": "Collecting data on the richest households first",
+"t": "Collecting data on the richest households before the others are visited",
 "ok": false
 }
 ],
@@ -930,15 +930,15 @@
 "ok": true
 },
 {
-"t": "It replaces them with home visits",
+"t": "It replaces them: care is given at home visits, so that families no longer need to travel to a facility",
 "ok": false
 },
 {
-"t": "It competes with them for patients",
+"t": "It competes with them: families who are visited at home take their sick children to the program instead",
 "ok": false
 },
 {
-"t": "It has no contact with them",
+"t": "It works apart from them: the program reports to its funder, and the facilities to the Ministry of Health",
 "ok": false
 }
 ],
@@ -961,15 +961,15 @@
 "ok": true
 },
 {
-"t": "So that the hospital can carry out the census",
+"t": "The hospital has the trained staff and the records that are needed to carry out the census and to keep the registers up to date",
 "ok": false
 },
 {
-"t": "Because all births must take place in a hospital",
+"t": "All births in a program area must take place in a hospital, so home visitors and birthing centers send every pregnant woman there",
 "ok": false
 },
 {
-"t": "So that volunteers can be paid by the hospital",
+"t": "Volunteers and home visitors are paid and supervised by the hospital, and a hospital that does not work well cannot support them",
 "ok": false
 }
 ],
@@ -992,15 +992,15 @@
 "ok": true
 },
 {
-"t": "Volunteers take over the nurses' clinical work",
+"t": "Volunteers take over part of the nurses' clinical work, so that the nurses have more time for serious cases",
 "ok": false
 },
 {
-"t": "Families stop using the facility for births",
+"t": "Families stop using the facility for births and for immunization, so that its staff have fewer people to see",
 "ok": false
 },
 {
-"t": "The facility no longer needs to keep records",
+"t": "Volunteers record every visit that families make, so the facility no longer needs to keep its own registers",
 "ok": false
 }
 ],
@@ -1023,15 +1023,15 @@
 "ok": true
 },
 {
-"t": "A hospital opening a new operating theatre",
+"t": "A hospital opening a new operating theatre for adults with injuries, with staff trained to work in it",
 "ok": false
 },
 {
-"t": "A national television campaign about road safety",
+"t": "A national television campaign about road safety and blood pressure, shown every evening for a year",
 "ok": false
 },
 {
-"t": "A clinic lengthening its opening hours",
+"t": "A clinic lengthening its opening hours, so that adults with high blood pressure can come after work",
 "ok": false
 }
 ],
@@ -1054,15 +1054,15 @@
 "ok": true
 },
 {
-"t": "It was first designed for adult diseases",
+"t": "It was first designed for the diseases of adults, and was only later adapted for the needs of mothers and of young children",
 "ok": false
 },
 {
-"t": "It uses the same list of diseases in every country",
+"t": "It uses the same list of priority diseases in every country, and that list already includes the main diseases of adults",
 "ok": false
 },
 {
-"t": "It works only where child deaths are already rare",
+"t": "It works only where child deaths are already rare, and in such places the health problems of adults are the ones that remain",
 "ok": false
 }
 ],

@@ -296,15 +296,15 @@
 "ok": true
 },
 {
-"t": "Vehicles",
+"t": "Vehicles: motorbikes for supervisors and a car for the manager",
 "ok": false
 },
 {
-"t": "Computers",
+"t": "Computers: tablets for the census and a server for the data",
 "ok": false
 },
 {
-"t": "Buildings",
+"t": "Buildings: an office, a store and a training room",
 "ok": false
 }
 ]
@@ -322,15 +322,15 @@
 "ok": true
 },
 {
-"t": "A fixed international standard",
+"t": "A fixed international standard of households for each worker",
 "ok": false
 },
 {
-"t": "The worker's age",
+"t": "The age of the worker, and how long she has been in the post",
 "ok": false
 },
 {
-"t": "The number of forms in use",
+"t": "The number of forms and registers that the project uses",
 "ok": false
 }
 ]
@@ -348,15 +348,15 @@
 "ok": true
 },
 {
-"t": "Only the front-line workers",
+"t": "Only the front-line workers, since they alone meet the families",
 "ok": false
 },
 {
-"t": "Only the managers",
+"t": "Only the managers, who then pass on what the others need to know",
 "ok": false
 },
 {
-"t": "Only the people who enter data",
+"t": "Only the people who enter data, since errors come from them",
 "ok": false
 }
 ]
@@ -400,15 +400,15 @@
 "ok": true
 },
 {
-"t": "Never use any electronic tool",
+"t": "Never use any electronic tool, because communities cannot read a screen and the data are lost when it fails",
 "ok": false
 },
 {
-"t": "Buy the most advanced system available",
+"t": "Buy the most advanced system available at the start, so that it will not need to be replaced as the project grows",
 "ok": false
 },
 {
-"t": "Have a specialist write new software for each project",
+"t": "Have a specialist write new software for each project, so that it fits the project's own forms and indicators exactly",
 "ok": false
 }
 ]
@@ -426,15 +426,15 @@
 "ok": true
 },
 {
-"t": "Collect data only at the top level of the organization",
+"t": "Collect data only at the top level of the organization, and none in the field",
 "ok": false
 },
 {
-"t": "Send all forms to the capital city",
+"t": "Send all forms to the capital city, to be analyzed and used there",
 "ok": false
 },
 {
-"t": "Double the number of registers",
+"t": "Collect twice as much data, so that more can be analyzed and used",
 "ok": false
 }
 ]
@@ -452,15 +452,15 @@
 "ok": true
 },
 {
-"t": "Waiting for families to report births at the clinic",
+"t": "Waiting for families to report each birth at the clinic, and adding a reminder at every Care Group meeting",
 "ok": false
 },
 {
-"t": "Estimating births from last year's figure",
+"t": "Estimating the births from last year's figure and the size of the population, and entering that number",
 "ok": false
 },
 {
-"t": "Stopping birth registration",
+"t": "Stopping birth registration until the yearly census update, which will find the births that were missed",
 "ok": false
 }
 ]
@@ -478,15 +478,15 @@
 "ok": true
 },
 {
-"t": "Staff ask many questions during training",
+"t": "Staff ask many questions during their training, and want more practice before they begin",
 "ok": false
 },
 {
-"t": "The first census finds more households than expected",
+"t": "The first census finds more households than expected, and the plan must be changed",
 "ok": false
 },
 {
-"t": "The district health officer asks to see the data",
+"t": "The district health officer asks to see the project's data and to attend a review",
 "ok": false
 }
 ]
@@ -504,15 +504,15 @@
 "ok": true
 },
 {
-"t": "So that the project can avoid meeting community leaders",
+"t": "So that the project need not meet the community leaders itself",
 "ok": false
 },
 {
-"t": "Because it must pay all project salaries",
+"t": "Because the Ministry must pay the salaries of all project staff",
 "ok": false
 },
 {
-"t": "Because only its staff may visit homes",
+"t": "Because only Ministry staff are allowed to visit families at home",
 "ok": false
 }
 ]
@@ -530,15 +530,15 @@
 "ok": true
 },
 {
-"t": "Sending the district a final report when the project ends",
+"t": "Sending the district a full final report, with all the data, when the project ends",
 "ok": false
 },
 {
-"t": "Asking the district for vehicles and nothing else",
+"t": "Asking the district for vehicles and fuel at the start, and for nothing else",
 "ok": false
 },
 {
-"t": "Running the project quietly so as not to disturb government staff",
+"t": "Running the project quietly, so as not to add to the work of government staff",
 "ok": false
 }
 ]

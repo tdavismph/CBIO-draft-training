@@ -193,8 +193,8 @@ SCEN[4.5|M]: Who should make the home visits?
 # allchw (bad): The CHWs cannot reach every home often enough :: Without volunteers, each CHW must also carry every lesson to every household and find every birth and death alone. Either you hire many more CHWs, or contact with families becomes rare. Volunteers let a few paid workers reach many households.
 MCQ[4.1]: A Care Group Volunteer cannot read or write. How does she report a birth?
 + She tells the promoter or CHW at the next Care Group meeting, and that person records it
-- She cannot report it, so the CHW must find every birth alone
-- She asks a neighbor's child to fill in the register for her
+- She cannot report it, so the CHW must find every birth alone at her home visits
+- She asks a neighbor's child who goes to school to fill in the register for her
 ! Volunteers report by word of mouth. The promoter or CHW who leads the meeting writes the report in the register.
 
 == whatif | What if?
@@ -214,8 +214,8 @@ MCQ[4.1]: Who makes the scheduled home visits and keeps the registers in a CBIO+
 ! The CHW is paid to do the work that takes many hours and needs records.
 MCQ[4.1]: What is the main work of a Care Group Volunteer?
 + To pass one lesson at a time to nearby households and to report pregnancies, births and deaths
-- To treat sick children at home
-- To supervise the Community Health Workers
+- To treat sick children at home with medicines, and to refer those who do not get better
+- To supervise the Community Health Workers and to check their registers each month
 ! The volunteer has a small job close to home: teaching and reporting.
 MCQ[4.1]: About how many CHWs does one supervisor support?
 + Eight to ten
@@ -224,13 +224,13 @@ MCQ[4.1]: About how many CHWs does one supervisor support?
 ! With about eight to ten CHWs, a supervisor can visit each one often enough.
 MCQ[4.1]: Where does a supervisor do most of his or her work?
 + In the field, watching work with a checklist and giving feedback
-- In the office, typing reports
-- At the district office, in meetings
+- In the office, checking registers and typing reports
+- At the district health office, in meetings with partners
 ! Supervision means going with workers, watching, and coaching. Reports matter, but they are not the main work.
 MCQ[4.1]: Which of these is a role of the community health committee?
 + Helping to choose volunteers and sharing results with the community
-- Paying the salaries of CHWs
-- Attending births at the birthing center
+- Paying the salaries of the CHWs and their supervisors
+- Attending births at the birthing center with the nurse
 ! The committee is chosen by the community. It supports the workers and speaks for the community.
 MCQ[4.2]: About how many hours a week does a Care Group Volunteer generally work?
 + Three to four
@@ -249,8 +249,8 @@ MCQ[4.2]: In one project area, volunteers were paid a small sum for each lesson.
 ! Other mothers asked why they were not paid, and rumors spread about the amounts. A nearby area with unpaid volunteers continued without trouble.
 MCQ[4.2]: What helps volunteers keep working?
 + Feeling connected, valued and effective, with low-cost recognition
-- Costly gifts each month
-- Fines for missing a meeting
+- A costly gift each month for the best volunteer
+- A small fine for each meeting that is missed
 ! Volunteers stay when they have good relationships, when their work is noticed, and when they can see results.
 MCQ[4.5|M]: A task needs hour-long visits to every mother, with written records. Who should do it?
 + A paid Community Health Worker

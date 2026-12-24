@@ -25,9 +25,9 @@ V: bars | Program area, start = 90 ; Program area, five years later = 60 ; Whole
 N: Try this first. A program registered every birth and death for five years. Under-five mortality in its area fell from 90 to 60 per 1,000 live births. Over the same years, the national rate fell from 85 to 70. The program's report says: "Our program reduced under-five mortality by a third." Is this a fair statement?
 MCQ[2.5]: The program area fell from 90 to 60 per 1,000. The country fell from 85 to 70. The report says, "Our program reduced under-five mortality by a third." Is this fair?
 + Not as written. Mortality fell faster than in the country, which fits the program having an effect, but part of the fall would probably have happened anyway.
-- Yes. The rate fell by a third, so the program reduced it by a third.
-- No. Because the national rate also fell, the program had no effect at all.
-- It cannot be judged, because program data and national data can never be compared.
+- Yes. The rate in the program area fell by a third, from 90 to 60, and every death was counted, so the program reduced it by a third.
+- No. The national rate fell in the same years, which shows that the whole fall would have happened anyway and that the program had no effect.
+- It cannot be judged. Program data and national data are collected in different ways, so the two can never be set side by side.
 ! The area fell by 30 points and the country by 15. Some of the area's fall is likely due to changes happening everywhere. A fair report says that mortality fell by a third, faster than nationally, and describes the services and coverage that could explain the difference.
 
 == teach | Matlab: sixty years of visiting every home
@@ -115,9 +115,9 @@ MCQ[2.5]: A program reports: "Under-five mortality in our area fell from 80 to 5
 
 MCQ[2.5]: A program reports that newborn deaths fell by half in two years. In the same two years, the staff who used to visit every new mother in the first week were reduced, and most births are now reported weeks late. What is the most likely explanation?
 + Fewer newborn deaths are being found, so the count has fallen while the deaths may not have
-- Reducing visits to new mothers saved newborn lives
-- Late reporting of births always lowers real mortality
-- The program has solved the problem of newborn deaths
+- Fewer visits meant less disturbance for new mothers, and this saved newborn lives
+- Births that are reported late are healthier births, so real mortality has fallen
+- The program has solved the problem of newborn deaths, and can move staff elsewhere
 ! When the method of counting weakens, deaths seem to fall. Newborn deaths in the first days are the easiest to miss. Check the count before comparing rates.
 
 SORT[2.5]: A program wants to credit a fall in child deaths to its work. Does each fact make the claim stronger or weaker?
@@ -164,37 +164,37 @@ MCQ[2.4|M]: What do Matlab, BRAC and Ethiopia's health extension program have in
 
 MCQ[2.4|M]: In Matlab, why could researchers show the effect of home visiting on infant mortality?
 + An area with home visits was compared, year after year, with a similar area that had usual services, and deaths were registered in both
-- Every child in Bangladesh was enrolled in the study
-- Hospitals in the area reported all deaths
-- The visits were stopped every second year to see what happened
+- Every child in Bangladesh was enrolled in the study, so that the results held for the whole country and not for one area alone
+- Hospitals in the area reported every death of an infant to the researchers, so that no household had to be visited to count them
+- The home visits were stopped every second year in the same villages, to see whether infant deaths rose again when they ended
 ! Matlab had an intervention area and a comparison area of about the same size, with registration of vital events.
 
 MCQ[2.4|M]: How does BRAC organize its community health workers?
 + Local women with short training visit homes, and salaried workers with more schooling support them
-- Doctors visit every home once a year
-- Volunteers work alone with no support
-- Only men are employed, and they work from clinics
+- Doctors visit every home once a year, and nurses with long training work from the clinics
+- Volunteers with no training work alone in their villages, and report to nobody
+- Only men are employed, and they work from the clinics and do not visit homes
 ! BRAC uses two kinds of worker, one supporting the other. The structure is close to volunteers supported by paid CHWs in CBIO+.
 
 MCQ[2.4|M]: According to the working paper on CBIO, what has NOT yet been done at national scale?
 + Applying all the CBIO principles together, including the repeated community diagnosis
-- Visiting every home on a regular round
-- Numbering homes and keeping a folder for each family
-- Mapping and listing all homes in poor city neighborhoods
+- Visiting every home on a regular round, as health workers do in Bangladesh
+- Numbering every home and keeping a folder for each family, as in Costa Rica
+- Mapping and listing all the homes in poor city neighborhoods, as in Brazil
 ! Parts of CBIO run at scale in several countries. The full method has never been used in a population larger than 140,000.
 
 MCQ[2.5]: Mortality fell in a program area. Why is that alone not proof that the program caused the fall?
 + Deaths may be falling everywhere, other things in the area may have changed, or the counting may have changed
-- Mortality can never be measured accurately
-- Programs never affect mortality
-- Only hospitals can lower mortality
+- Mortality can never be measured accurately enough in a program area to show a fall
+- Health programs do not affect mortality, which depends on income and schooling
+- Only hospitals can lower mortality, so a fall must come from better hospital care
 ! National trends, other local changes and changes in the count are the three reasons for care that this lesson gives.
 
 MCQ[2.5]: Which of these is one of the four ways to make a claim about mortality more believable?
 + Showing the rise in services and coverage that could explain the fall
-- Reporting only the year with the lowest rate
-- Leaving out areas where deaths rose
-- Using a different way of counting each year
+- Reporting only the year in which the mortality rate was lowest
+- Leaving out of the report the areas in which deaths rose
+- Using a different way of counting the deaths in each year
 ! The four ways are: a similar comparison area, local and national trends, matching services and coverage, and your own rates and causes over time.
 
 MCQ[2.5]: A baby breathed for a minute after birth and then died. For mortality rates, how must this be recorded?
@@ -206,23 +206,23 @@ MCQ[2.5]: A baby breathed for a minute after birth and then died. For mortality 
 
 MCQ[2.5]: What does "plausibility" mean when judging a program's effect on deaths?
 + The claim is reasonable and fits the other evidence, though it is not proved
-- The claim has been proved by a trial
-- The claim was made by a senior person
-- The claim is supported by one very good year
+- The claim has been proved by a trial with a comparison area
+- The claim was made by a senior and experienced person
+- The claim is supported by one year with very good results
 ! Dr. Perry says programs can rarely prove their effect. They can make it plausible with comparisons, coverage data and careful counting.
 
 MCQ[2.6|M]: Which is a sound reason for a project to measure deaths?
 + Counting and reviewing each death shows who is being missed and why
-- It guarantees that mortality will fall
-- It removes the need to measure coverage
-- It proves the program caused any fall
+- Counting deaths guarantees that mortality will fall within a few years
+- Counting deaths removes the need to measure the coverage of services
+- Counting each death proves that the program caused any fall that is seen
 ! Measuring deaths shows whether the purpose of the work is being met and where the gaps are. It does not replace coverage data or prove causation.
 
 MCQ[2.6|M]: Which is an honest reason for caution about measuring deaths in a project?
 + In a small population, rates rise and fall by chance from year to year
-- Communities never agree to report deaths
-- Deaths are not related to health programs
-- Coverage data make mortality data unnecessary
+- Communities never agree to report the deaths of their children
+- Deaths are not related to the work that health programs do
+- Good coverage data make mortality data unnecessary in any project
 ! Small numbers give unsteady rates. This is a reason to read rates carefully and to review each death, not necessarily a reason to stop counting.
 
 == jobaid | Job aid

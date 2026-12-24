@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "The ability to teach mothers",
+"t": "The ability to teach mothers, since lessons can only be chosen after a census and a baseline",
 "ok": false
 },
 {
-"t": "Any contact with community leaders",
+"t": "Any contact with community leaders, since Care Groups are formed without asking them",
 "ok": false
 },
 {
-"t": "The chance to report births and deaths at all",
+"t": "The chance to report births and deaths at all, since volunteers do not report them",
 "ok": false
 }
 ]
@@ -198,15 +198,15 @@
 "ok": true
 },
 {
-"t": "Care Groups first, with the census in year four",
+"t": "Care Groups first, with the census added in year four",
 "ok": false
 },
 {
-"t": "All three parts in the first three months",
+"t": "All three parts together, in the first three months",
 "ok": false
 },
 {
-"t": "A birthing center first, then the census",
+"t": "A birthing center first, and the census after one year",
 "ok": false
 }
 ]
@@ -224,15 +224,15 @@
 "ok": true
 },
 {
-"t": "The CBIO foundation first, with no household teaching until year two",
+"t": "The CBIO foundation first, with a full census and community diagnosis, and no household teaching until year two",
 "ok": false
 },
 {
-"t": "A birthing center first",
+"t": "A birthing center first, since a building is the quickest result to show a donor who may extend the funding",
 "ok": false
 },
 {
-"t": "No project, because two years is too short for anything",
+"t": "No project at all, because two years is too short for any sequence, even for an organization with experience",
 "ok": false
 }
 ]
@@ -250,15 +250,15 @@
 "ok": true
 },
 {
-"t": "Care Groups only, with no census at any stage",
+"t": "Care Groups only, in the whole county at once, with no census at any stage",
 "ok": false
 },
 {
-"t": "The census only, for the first three years",
+"t": "The CBIO foundation only for the first three years, with Care Groups after that",
 "ok": false
 },
 {
-"t": "Wait five years before starting anything",
+"t": "The CBIO foundation first, with the clinic left until the fifth and last year",
 "ok": false
 }
 ]
@@ -374,15 +374,15 @@
 "ok": true
 },
 {
-"t": "The baseline survey",
+"t": "The baseline survey of knowledge, practices and coverage",
 "ok": false
 },
 {
-"t": "Choosing Care Group Volunteers",
+"t": "Choosing the Care Group Volunteers and forming the groups",
 "ok": false
 },
 {
-"t": "Building a birthing center",
+"t": "Building or upgrading a birthing center with the community",
 "ok": false
 }
 ]
@@ -400,15 +400,15 @@
 "ok": true
 },
 {
-"t": "Households receive Care Group lessons in the first month",
+"t": "Households receive Care Group lessons from the first month of the project",
 "ok": false
 },
 {
-"t": "No census is needed",
+"t": "No census is needed, since the foundation rests on a survey of a sample",
 "ok": false
 },
 {
-"t": "The paid team has less work in the first year",
+"t": "The paid team has less work to do in the first year than in any other sequence",
 "ok": false
 }
 ]
@@ -426,15 +426,15 @@
 "ok": true
 },
 {
-"t": "The program will have no list of households",
+"t": "The program will have no list of households, and so it cannot tell which families are missed",
 "ok": false
 },
 {
-"t": "Volunteers will be overworked in the first month",
+"t": "Volunteers will be overworked in the first month, when all of them begin teaching at once",
 "ok": false
 },
 {
-"t": "The Ministry of Health will be left out",
+"t": "The Ministry of Health will be left out until the census and the baseline are finished",
 "ok": false
 }
 ]
@@ -452,15 +452,15 @@
 "ok": true
 },
 {
-"t": "They do not need any list of households",
+"t": "They do not need any list of households or of women at any stage",
 "ok": false
 },
 {
-"t": "They do not need trained workers",
+"t": "They do not need trained workers, since volunteers teach each other",
 "ok": false
 },
 {
-"t": "They do not involve the community",
+"t": "They do not involve the community or its leaders in choosing volunteers",
 "ok": false
 }
 ]
@@ -478,15 +478,15 @@
 "ok": true
 },
 {
-"t": "Any way to teach mothers",
+"t": "Any way to teach mothers, since lessons need a census first",
 "ok": false
 },
 {
-"t": "Any report of births and deaths",
+"t": "Any report of births and deaths from the households in groups",
 "ok": false
 },
 {
-"t": "Any contact with families",
+"t": "Any regular contact with the families who are in the groups",
 "ok": false
 }
 ]
@@ -504,15 +504,15 @@
 "ok": true
 },
 {
-"t": "One that is new to CBIO and to Care Groups",
+"t": "One that is new to CBIO and to Care Groups, with long and secure funding",
 "ok": false
 },
 {
-"t": "One with funding for 12 months",
+"t": "One with funding for 12 months, which must show results in every part",
 "ok": false
 },
 {
-"t": "One with no supervisors yet",
+"t": "One with staff in every community, but with no supervisors as yet",
 "ok": false
 }
 ]
@@ -530,15 +530,15 @@
 "ok": true
 },
 {
-"t": "It is the least important part",
+"t": "It is the least important of the parts, since most births are normal and most deaths of mothers and newborns have causes that a center cannot change",
 "ok": false
 },
 {
-"t": "The Ministry of Health forbids early birthing centers",
+"t": "The Ministry of Health does not allow a birthing center to open until a project has run for three years and has shown that its registers are complete",
 "ok": false
 },
 {
-"t": "Birthing centers do not need community support",
+"t": "A center is run by trained staff and does not need the community as a partner, so it can be left until the work that does need the community is done",
 "ok": false
 }
 ]
@@ -556,15 +556,15 @@
 "ok": true
 },
 {
-"t": "Keep them private",
+"t": "Keep them to herself, so that staff do not question the choice later",
 "ok": false
 },
 {
-"t": "Change them to match whatever the donor prefers",
+"t": "Rewrite them to match whatever sequence the donor says it prefers",
 "ok": false
 },
 {
-"t": "Nothing, since the sequence can never be changed",
+"t": "Nothing, since a sequence cannot be changed once it has been chosen",
 "ok": false
 }
 ]

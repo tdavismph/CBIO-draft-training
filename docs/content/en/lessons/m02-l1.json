@@ -334,15 +334,15 @@
 "ok": true
 },
 {
-"t": "It has no measurable effect on deaths",
+"t": "It has no measurable effect on the deaths of children under five",
 "ok": false
 },
 {
-"t": "It ends nearly all child deaths within one year",
+"t": "It can end nearly all deaths of children under five within one year",
 "ok": false
 },
 {
-"t": "It reduces deaths only where hospitals are close by",
+"t": "It reduces under-five mortality only where a hospital is close by",
 "ok": false
 }
 ]
@@ -464,15 +464,15 @@
 "ok": true
 },
 {
-"t": "It was measured by registering every birth and death",
+"t": "It was measured by registering every birth and every death in the project area for five years",
 "ok": false
 },
 {
-"t": "It was taken from hospital records",
+"t": "It was taken from the records of the hospitals and health centers that serve the project area",
 "ok": false
 },
 {
-"t": "It was reported by community leaders",
+"t": "It was reported by community leaders, who counted the deaths of children in each village",
 "ok": false
 }
 ]
@@ -516,15 +516,15 @@
 "ok": true
 },
 {
-"t": "Coverage figures are always wrong",
+"t": "Coverage figures are always too high, because health workers report more services than they give",
 "ok": false
 },
 {
-"t": "Donors do not accept coverage figures",
+"t": "Donors and ministries of health do not accept coverage figures as a result that a program can report",
 "ok": false
 },
 {
-"t": "Counting deaths is easier than measuring coverage",
+"t": "Counting deaths is easier and takes less staff time than measuring the coverage of each service",
 "ok": false
 }
 ]
@@ -542,15 +542,15 @@
 "ok": true
 },
 {
-"t": "The registers were falsified",
+"t": "The volunteers' registers were falsified, and should be set aside",
 "ok": false
 },
 {
-"t": "The survey proves there was no fall",
+"t": "The outside survey proves that there was no real fall in mortality",
 "ok": false
 },
 {
-"t": "The true fall was exactly 62 percent",
+"t": "The true fall was 62 percent, since registers count every death",
 "ok": false
 }
 ]
@@ -568,15 +568,15 @@
 "ok": true
 },
 {
-"t": "It is the strongest possible kind of evidence",
+"t": "It is the strongest kind of evidence that a program can give",
 "ok": false
 },
 {
-"t": "It means 63 percent of children were reached",
+"t": "It means that 63 percent of the children were reached",
 "ok": false
 },
 {
-"t": "It means 63 children were saved",
+"t": "It means that the lives of 63 children were saved",
 "ok": false
 }
 ]

@@ -206,8 +206,8 @@ MCQ[4.4]: Your project moves into a crowded town. Homes are side by side and wor
 ! Where homes are close together, one worker can reach more households in the same time. Test the new ratio against the workload before you fix it.
 MCQ[4.4]: One community has only 40 households and 4 volunteers. How can it have a Care Group?
 + Join its volunteers with those of a nearby community, if the walk to the meeting is under about an hour
-- Run a Care Group of 4 volunteers
-- Leave the community out of Care Groups
+- Run a Care Group of its own with the 4 volunteers, meeting in the community itself
+- Leave the community out of Care Groups, and reach its families by CHW home visits alone
 ! A Care Group needs 6 to 16 volunteers. Volunteers from two or three small communities close together can form one group.
 
 == whatif | What if?
@@ -246,8 +246,8 @@ MCQ[4.3]: How many volunteers should a Care Group have?
 ! A group of 6 to 16 lets every volunteer take part in the lesson.
 MCQ[4.3]: Where does staffing start in CBIO+?
 + From the families to be reached and the services each level gives
-- From the amount of money available
-- From the number of vehicles the project owns
+- From the amount of money that the funder has made available
+- From the number of vehicles and supervisors that the project has
 ! The aim is to reach every household. Work out the structure that can do that, then what it requires.
 MCQ[4.4]: Homes in your area are far apart and workers travel on foot. What do you do to the planning ratios?
 + Give each worker fewer households
@@ -261,8 +261,8 @@ MCQ[4.4]: What is the furthest a Care Group Volunteer should have to walk to a h
 ! If a home is further than about 45 minutes' walk, choose another volunteer who lives nearer.
 MCQ[4.4]: Which of these does NOT change how many households one CHW can serve?
 + The name the project gives to its CHWs
-- How far apart the homes are
-- How the CHW travels
+- How far apart the homes are from each other
+- How the CHW travels from home to home
 ! Distance, terrain, transport, the services given and the help of volunteers all change the ratio. The title does not.
 MCQ[4.4]: After the census, a CHW area turns out to have 220 households instead of 100. What should the manager do?
 + Redraw the areas or add a CHW, then check the workload

@@ -317,15 +317,15 @@
 "ok": true
 },
 {
-"t": "A group of sick children cared for together at a clinic",
+"t": "A group of sick children who are cared for together at a clinic by nurses and their own mothers",
 "ok": false
 },
 {
-"t": "A committee of leaders who manage the health facility",
+"t": "A committee of community leaders who meet each month with a paid worker to manage the health facility",
 "ok": false
 },
 {
-"t": "A team of paid nurses who visit homes after a birth",
+"t": "A team of paid nurses who visit each home together after a birth to care for the mother and the baby",
 "ok": false
 }
 ]
@@ -369,15 +369,15 @@
 "ok": true
 },
 {
-"t": "They give injections to children",
+"t": "They give injections to the children in their households",
 "ok": false
 },
 {
-"t": "They collect fees from families",
+"t": "They collect fees for the program from their households",
 "ok": false
 },
 {
-"t": "They attend births at home",
+"t": "They attend the births that take place in their households",
 "ok": false
 }
 ]
@@ -395,15 +395,15 @@
 "ok": true
 },
 {
-"t": "Eight hours a day",
+"t": "Eight to ten hours a week",
 "ok": false
 },
 {
-"t": "One full day a week",
+"t": "Two full days a week",
 "ok": false
 },
 {
-"t": "One hour a month",
+"t": "One to two hours a month",
 "ok": false
 }
 ]
@@ -421,15 +421,15 @@
 "ok": true
 },
 {
-"t": "To house pregnant women beside a hospital for weeks before the birth",
+"t": "To house pregnant women beside a hospital for the last weeks before the birth, far from their families",
 "ok": false
 },
 {
-"t": "To train traditional birth attendants to attend births at home",
+"t": "To train traditional birth attendants, so that they can attend births at home more safely than before",
 "ok": false
 },
 {
-"t": "To replace the district hospital",
+"t": "To replace the district hospital for the villages near it, including for births that need an operation",
 "ok": false
 }
 ]
@@ -447,15 +447,15 @@
 "ok": true
 },
 {
-"t": "She is asked to stay away so that staff can work",
+"t": "She is asked to stay away from the center, so that the trained staff can work",
 "ok": false
 },
 {
-"t": "She runs the center alone at night",
+"t": "She runs the center alone at night, when the trained staff have gone home",
 "ok": false
 },
 {
-"t": "She attends the birth at home and reports it afterwards",
+"t": "She attends the birth at home, and reports it to the center afterwards",
 "ok": false
 }
 ]
@@ -499,15 +499,15 @@
 "ok": true
 },
 {
-"t": "A location beside a large hospital",
+"t": "A location beside a large hospital with an operating theatre",
 "ok": false
 },
 {
-"t": "Fees high enough to pay for the staff",
+"t": "Fees that are high enough to pay for the staff and the supplies",
 "ok": false
 },
 {
-"t": "A rule against traditional customs",
+"t": "A rule that traditional customs are not followed at the center",
 "ok": false
 }
 ]

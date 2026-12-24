@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "Eighteen months is plenty, since the census takes only a few weeks",
+"t": "Eighteen months is plenty for CBIO+, since the census and the baseline take only a few weeks",
 "ok": false
 },
 {
-"t": "The length of funding does not matter if the staff are committed",
+"t": "The length of the funding does not matter for CBIO+ if the staff are trained and committed",
 "ok": false
 },
 {
-"t": "The project should skip the census to save time",
+"t": "The project should go ahead, and skip the census and the baseline in order to save time",
 "ok": false
 }
 ]
@@ -198,15 +198,15 @@
 "ok": true
 },
 {
-"t": "No. The villages are too far from the hospital for any program to work.",
+"t": "No. The villages are a day from the hospital, too far for any program to work.",
 "ok": false
 },
 {
-"t": "No. A population this stable does not need a census.",
+"t": "No. A population that is this stable is already known, and needs no census.",
 "ok": false
 },
 {
-"t": "Yes, but only if the hospital is moved closer first.",
+"t": "Yes, but only if a hospital is first built within an hour of every village.",
 "ok": false
 }
 ]
@@ -224,15 +224,15 @@
 "ok": true
 },
 {
-"t": "Yes. Dense housing makes home visits quick.",
+"t": "Yes. The shelters are close together, so home visits are quick and cost little.",
 "ok": false
 },
 {
-"t": "Yes. A census will persuade families to stay.",
+"t": "Yes. A census and house numbers will persuade the families to stay where they are.",
 "ok": false
 },
 {
-"t": "No. City families never accept home visits.",
+"t": "No. Families who live in cities do not accept home visits from health workers.",
 "ok": false
 }
 ]
@@ -250,15 +250,15 @@
 "ok": true
 },
 {
-"t": "No. CBIO+ is only for places with no government services.",
+"t": "No. CBIO+ is meant for places that have no government health services at all.",
 "ok": false
 },
 {
-"t": "No. Six years is too short.",
+"t": "No. Six years is too short a partnership for the method to show any result.",
 "ok": false
 },
 {
-"t": "Yes, but only if the clinics are closed first.",
+"t": "Yes, but only if the clinics are first replaced by home visits to every family.",
 "ok": false
 }
 ]
@@ -276,15 +276,15 @@
 "ok": true
 },
 {
-"t": "Yes. Any funding should be used for CBIO+.",
+"t": "Yes. Any funding that a donor offers should be used to begin CBIO+.",
 "ok": false
 },
 {
-"t": "Yes. Low mortality is easier to measure.",
+"t": "Yes. Where child deaths are rare, a fall is easier to measure.",
 "ok": false
 },
 {
-"t": "No. Towns cannot be mapped.",
+"t": "No. Towns change too fast to be mapped and numbered.",
 "ok": false
 }
 ]
@@ -424,15 +424,15 @@
 "ok": true
 },
 {
-"t": "A hospital inside the project area",
+"t": "A hospital inside the project area itself",
 "ok": false
 },
 {
-"t": "A population of at least one million",
+"t": "A population of at least one million people",
 "ok": false
 },
 {
-"t": "A donor from outside the country",
+"t": "A donor from outside the country concerned",
 "ok": false
 }
 ]
@@ -450,15 +450,15 @@
 "ok": true
 },
 {
-"t": "Six months",
+"t": "Six months, to complete the census and baseline",
 "ok": false
 },
 {
-"t": "One year",
+"t": "One year, to carry out one full cycle of the work",
 "ok": false
 },
 {
-"t": "Two years at most, to avoid dependency",
+"t": "Two years at most, so that families do not come to depend on it",
 "ok": false
 }
 ]
@@ -476,15 +476,15 @@
 "ok": true
 },
 {
-"t": "Because the census must be repeated every month",
+"t": "The census must be repeated every month, and each round has to be paid for when it is done",
 "ok": false
 },
 {
-"t": "Because volunteers are paid high wages",
+"t": "Volunteers are paid high wages, and they leave for other work as soon as a payment is late",
 "ok": false
 },
 {
-"t": "Because registers must be printed abroad",
+"t": "Registers and forms must be ordered and printed abroad, and paid for a full year in advance",
 "ok": false
 }
 ]
@@ -502,15 +502,15 @@
 "ok": true
 },
 {
-"t": "The government must carry out the census itself",
+"t": "The government must carry out the census itself, and only it may number the houses in a district",
 "ok": false
 },
 {
-"t": "Only the government may train volunteers",
+"t": "Only the government may train volunteers and health workers, and its certificate is needed by each",
 "ok": false
 },
 {
-"t": "Projects are not allowed to keep registers without it",
+"t": "Projects are not allowed to keep registers of births and deaths unless a government officer signs them",
 "ok": false
 }
 ]
@@ -554,15 +554,15 @@
 "ok": true
 },
 {
-"t": "CBIO+ cannot be used where government clinics exist",
+"t": "CBIO+ cannot be used in a district where government clinics exist",
 "ok": false
 },
 {
-"t": "The clinics should be replaced by home visits",
+"t": "The clinics are not wanted, and should be replaced by home visits",
 "ok": false
 },
 {
-"t": "The district has no need of any program",
+"t": "The district has clinics, and so it has no need of any program",
 "ok": false
 }
 ]
@@ -580,15 +580,15 @@
 "ok": true
 },
 {
-"t": "That it reached too many households",
+"t": "That it reached too many households for the health services to cope with",
 "ok": false
 },
 {
-"t": "That it measured deaths too accurately",
+"t": "That it measured deaths more accurately than a program has any need to do",
 "ok": false
 },
 {
-"t": "That communities liked it too much",
+"t": "That communities came to depend on it and asked for more than it could give",
 "ok": false
 }
 ]
@@ -606,15 +606,15 @@
 "ok": true
 },
 {
-"t": "Families have no right to refuse a visit",
+"t": "Families have no right to refuse a visit once their leaders have agreed, so the question does not arise",
 "ok": false
 },
 {
-"t": "Visits are so short that families do not notice them",
+"t": "Visits are kept so short that families hardly notice them, and no questions are asked about private matters",
 "ok": false
 },
 {
-"t": "Only wealthy families object to visits",
+"t": "Only wealthy families object to visits, and they are not the families that the program most needs to reach",
 "ok": false
 }
 ]
@@ -632,15 +632,15 @@
 "ok": true
 },
 {
-"t": "The full method already covers several whole countries",
+"t": "The full method, with census, registers and yearly diagnosis, already covers several whole countries, among them Bangladesh and Ethiopia",
 "ok": false
 },
 {
-"t": "Scale has never been tried anywhere",
+"t": "Neither home visiting nor the full method has been tried anywhere above the size of a single district, so the question cannot be answered",
 "ok": false
 },
 {
-"t": "Scale is not important",
+"t": "Scale is not important for a method of this kind, which is meant for small projects of committed organizations and not for whole countries",
 "ok": false
 }
 ]
@@ -658,15 +658,15 @@
 "ok": true
 },
 {
-"t": "Deny that it is complex",
+"t": "Deny that it is complex, and explain that trained staff can set up the census, the registers and the visits without difficulty",
 "ok": false
 },
 {
-"t": "Promise to finish setting up in one month",
+"t": "Agree that it is complex, and promise that the whole system will be set up and working in every community within one month",
 "ok": false
 },
 {
-"t": "Say that complexity is the donor's problem",
+"t": "Agree that it is complex, and explain that a larger grant would allow the project to hire the staff who can manage it",
 "ok": false
 }
 ]

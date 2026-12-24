@@ -12,15 +12,15 @@
 "ok": true
 },
 {
-"t": "A hospital inside the project area",
+"t": "A hospital inside the project area itself",
 "ok": false
 },
 {
-"t": "A population of at least one million",
+"t": "A population of at least one million people",
 "ok": false
 },
 {
-"t": "A donor from outside the country",
+"t": "A donor from outside the country concerned",
 "ok": false
 }
 ],
@@ -42,15 +42,15 @@
 "ok": true
 },
 {
-"t": "Six months",
+"t": "Six months, to complete the census and baseline",
 "ok": false
 },
 {
-"t": "One year",
+"t": "One year, to carry out one full cycle of the work",
 "ok": false
 },
 {
-"t": "Two years at most, to avoid dependency",
+"t": "Two years at most, so that families do not come to depend on it",
 "ok": false
 }
 ],
@@ -72,15 +72,15 @@
 "ok": true
 },
 {
-"t": "Because the census must be repeated every month",
+"t": "The census must be repeated every month, and each round has to be paid for when it is done",
 "ok": false
 },
 {
-"t": "Because volunteers are paid high wages",
+"t": "Volunteers are paid high wages, and they leave for other work as soon as a payment is late",
 "ok": false
 },
 {
-"t": "Because registers must be printed abroad",
+"t": "Registers and forms must be ordered and printed abroad, and paid for a full year in advance",
 "ok": false
 }
 ],
@@ -102,15 +102,15 @@
 "ok": true
 },
 {
-"t": "The government must carry out the census itself",
+"t": "The government must carry out the census itself, and only it may number the houses in a district",
 "ok": false
 },
 {
-"t": "Only the government may train volunteers",
+"t": "Only the government may train volunteers and health workers, and its certificate is needed by each",
 "ok": false
 },
 {
-"t": "Projects are not allowed to keep registers without it",
+"t": "Projects are not allowed to keep registers of births and deaths unless a government officer signs them",
 "ok": false
 }
 ],
@@ -162,15 +162,15 @@
 "ok": true
 },
 {
-"t": "CBIO+ cannot be used where government clinics exist",
+"t": "CBIO+ cannot be used in a district where government clinics exist",
 "ok": false
 },
 {
-"t": "The clinics should be replaced by home visits",
+"t": "The clinics are not wanted, and should be replaced by home visits",
 "ok": false
 },
 {
-"t": "The district has no need of any program",
+"t": "The district has clinics, and so it has no need of any program",
 "ok": false
 }
 ],
@@ -192,15 +192,15 @@
 "ok": true
 },
 {
-"t": "That it reached too many households",
+"t": "That it reached too many households for the health services to cope with",
 "ok": false
 },
 {
-"t": "That it measured deaths too accurately",
+"t": "That it measured deaths more accurately than a program has any need to do",
 "ok": false
 },
 {
-"t": "That communities liked it too much",
+"t": "That communities came to depend on it and asked for more than it could give",
 "ok": false
 }
 ],
@@ -222,15 +222,15 @@
 "ok": true
 },
 {
-"t": "Families have no right to refuse a visit",
+"t": "Families have no right to refuse a visit once their leaders have agreed, so the question does not arise",
 "ok": false
 },
 {
-"t": "Visits are so short that families do not notice them",
+"t": "Visits are kept so short that families hardly notice them, and no questions are asked about private matters",
 "ok": false
 },
 {
-"t": "Only wealthy families object to visits",
+"t": "Only wealthy families object to visits, and they are not the families that the program most needs to reach",
 "ok": false
 }
 ],
@@ -252,15 +252,15 @@
 "ok": true
 },
 {
-"t": "The full method already covers several whole countries",
+"t": "The full method, with census, registers and yearly diagnosis, already covers several whole countries, among them Bangladesh and Ethiopia",
 "ok": false
 },
 {
-"t": "Scale has never been tried anywhere",
+"t": "Neither home visiting nor the full method has been tried anywhere above the size of a single district, so the question cannot be answered",
 "ok": false
 },
 {
-"t": "Scale is not important",
+"t": "Scale is not important for a method of this kind, which is meant for small projects of committed organizations and not for whole countries",
 "ok": false
 }
 ],
@@ -282,15 +282,15 @@
 "ok": true
 },
 {
-"t": "Deny that it is complex",
+"t": "Deny that it is complex, and explain that trained staff can set up the census, the registers and the visits without difficulty",
 "ok": false
 },
 {
-"t": "Promise to finish setting up in one month",
+"t": "Agree that it is complex, and promise that the whole system will be set up and working in every community within one month",
 "ok": false
 },
 {
-"t": "Say that complexity is the donor's problem",
+"t": "Agree that it is complex, and explain that a larger grant would allow the project to hire the staff who can manage it",
 "ok": false
 }
 ],
@@ -312,15 +312,15 @@
 "ok": true
 },
 {
-"t": "Vehicles",
+"t": "Vehicles: motorbikes for supervisors and a car for the manager",
 "ok": false
 },
 {
-"t": "Computers",
+"t": "Computers: tablets for the census and a server for the data",
 "ok": false
 },
 {
-"t": "Buildings",
+"t": "Buildings: an office, a store and a training room",
 "ok": false
 }
 ],
@@ -342,15 +342,15 @@
 "ok": true
 },
 {
-"t": "A fixed international standard",
+"t": "A fixed international standard of households for each worker",
 "ok": false
 },
 {
-"t": "The worker's age",
+"t": "The age of the worker, and how long she has been in the post",
 "ok": false
 },
 {
-"t": "The number of forms in use",
+"t": "The number of forms and registers that the project uses",
 "ok": false
 }
 ],
@@ -372,15 +372,15 @@
 "ok": true
 },
 {
-"t": "Only the front-line workers",
+"t": "Only the front-line workers, since they alone meet the families",
 "ok": false
 },
 {
-"t": "Only the managers",
+"t": "Only the managers, who then pass on what the others need to know",
 "ok": false
 },
 {
-"t": "Only the people who enter data",
+"t": "Only the people who enter data, since errors come from them",
 "ok": false
 }
 ],
@@ -432,15 +432,15 @@
 "ok": true
 },
 {
-"t": "Never use any electronic tool",
+"t": "Never use any electronic tool, because communities cannot read a screen and the data are lost when it fails",
 "ok": false
 },
 {
-"t": "Buy the most advanced system available",
+"t": "Buy the most advanced system available at the start, so that it will not need to be replaced as the project grows",
 "ok": false
 },
 {
-"t": "Have a specialist write new software for each project",
+"t": "Have a specialist write new software for each project, so that it fits the project's own forms and indicators exactly",
 "ok": false
 }
 ],
@@ -462,15 +462,15 @@
 "ok": true
 },
 {
-"t": "Collect data only at the top level of the organization",
+"t": "Collect data only at the top level of the organization, and none in the field",
 "ok": false
 },
 {
-"t": "Send all forms to the capital city",
+"t": "Send all forms to the capital city, to be analyzed and used there",
 "ok": false
 },
 {
-"t": "Double the number of registers",
+"t": "Collect twice as much data, so that more can be analyzed and used",
 "ok": false
 }
 ],
@@ -492,15 +492,15 @@
 "ok": true
 },
 {
-"t": "Waiting for families to report births at the clinic",
+"t": "Waiting for families to report each birth at the clinic, and adding a reminder at every Care Group meeting",
 "ok": false
 },
 {
-"t": "Estimating births from last year's figure",
+"t": "Estimating the births from last year's figure and the size of the population, and entering that number",
 "ok": false
 },
 {
-"t": "Stopping birth registration",
+"t": "Stopping birth registration until the yearly census update, which will find the births that were missed",
 "ok": false
 }
 ],
@@ -522,15 +522,15 @@
 "ok": true
 },
 {
-"t": "Staff ask many questions during training",
+"t": "Staff ask many questions during their training, and want more practice before they begin",
 "ok": false
 },
 {
-"t": "The first census finds more households than expected",
+"t": "The first census finds more households than expected, and the plan must be changed",
 "ok": false
 },
 {
-"t": "The district health officer asks to see the data",
+"t": "The district health officer asks to see the project's data and to attend a review",
 "ok": false
 }
 ],
@@ -552,15 +552,15 @@
 "ok": true
 },
 {
-"t": "So that the project can avoid meeting community leaders",
+"t": "So that the project need not meet the community leaders itself",
 "ok": false
 },
 {
-"t": "Because it must pay all project salaries",
+"t": "Because the Ministry must pay the salaries of all project staff",
 "ok": false
 },
 {
-"t": "Because only its staff may visit homes",
+"t": "Because only Ministry staff are allowed to visit families at home",
 "ok": false
 }
 ],
@@ -582,15 +582,15 @@
 "ok": true
 },
 {
-"t": "Sending the district a final report when the project ends",
+"t": "Sending the district a full final report, with all the data, when the project ends",
 "ok": false
 },
 {
-"t": "Asking the district for vehicles and nothing else",
+"t": "Asking the district for vehicles and fuel at the start, and for nothing else",
 "ok": false
 },
 {
-"t": "Running the project quietly so as not to disturb government staff",
+"t": "Running the project quietly, so as not to add to the work of government staff",
 "ok": false
 }
 ],
@@ -642,15 +642,15 @@
 "ok": true
 },
 {
-"t": "The baseline survey",
+"t": "The baseline survey of knowledge, practices and coverage",
 "ok": false
 },
 {
-"t": "Choosing Care Group Volunteers",
+"t": "Choosing the Care Group Volunteers and forming the groups",
 "ok": false
 },
 {
-"t": "Building a birthing center",
+"t": "Building or upgrading a birthing center with the community",
 "ok": false
 }
 ],
@@ -672,15 +672,15 @@
 "ok": true
 },
 {
-"t": "Households receive Care Group lessons in the first month",
+"t": "Households receive Care Group lessons from the first month of the project",
 "ok": false
 },
 {
-"t": "No census is needed",
+"t": "No census is needed, since the foundation rests on a survey of a sample",
 "ok": false
 },
 {
-"t": "The paid team has less work in the first year",
+"t": "The paid team has less work to do in the first year than in any other sequence",
 "ok": false
 }
 ],
@@ -702,15 +702,15 @@
 "ok": true
 },
 {
-"t": "The program will have no list of households",
+"t": "The program will have no list of households, and so it cannot tell which families are missed",
 "ok": false
 },
 {
-"t": "Volunteers will be overworked in the first month",
+"t": "Volunteers will be overworked in the first month, when all of them begin teaching at once",
 "ok": false
 },
 {
-"t": "The Ministry of Health will be left out",
+"t": "The Ministry of Health will be left out until the census and the baseline are finished",
 "ok": false
 }
 ],
@@ -732,15 +732,15 @@
 "ok": true
 },
 {
-"t": "They do not need any list of households",
+"t": "They do not need any list of households or of women at any stage",
 "ok": false
 },
 {
-"t": "They do not need trained workers",
+"t": "They do not need trained workers, since volunteers teach each other",
 "ok": false
 },
 {
-"t": "They do not involve the community",
+"t": "They do not involve the community or its leaders in choosing volunteers",
 "ok": false
 }
 ],
@@ -762,15 +762,15 @@
 "ok": true
 },
 {
-"t": "Any way to teach mothers",
+"t": "Any way to teach mothers, since lessons need a census first",
 "ok": false
 },
 {
-"t": "Any report of births and deaths",
+"t": "Any report of births and deaths from the households in groups",
 "ok": false
 },
 {
-"t": "Any contact with families",
+"t": "Any regular contact with the families who are in the groups",
 "ok": false
 }
 ],
@@ -792,15 +792,15 @@
 "ok": true
 },
 {
-"t": "One that is new to CBIO and to Care Groups",
+"t": "One that is new to CBIO and to Care Groups, with long and secure funding",
 "ok": false
 },
 {
-"t": "One with funding for 12 months",
+"t": "One with funding for 12 months, which must show results in every part",
 "ok": false
 },
 {
-"t": "One with no supervisors yet",
+"t": "One with staff in every community, but with no supervisors as yet",
 "ok": false
 }
 ],
@@ -822,15 +822,15 @@
 "ok": true
 },
 {
-"t": "It is the least important part",
+"t": "It is the least important of the parts, since most births are normal and most deaths of mothers and newborns have causes that a center cannot change",
 "ok": false
 },
 {
-"t": "The Ministry of Health forbids early birthing centers",
+"t": "The Ministry of Health does not allow a birthing center to open until a project has run for three years and has shown that its registers are complete",
 "ok": false
 },
 {
-"t": "Birthing centers do not need community support",
+"t": "A center is run by trained staff and does not need the community as a partner, so it can be left until the work that does need the community is done",
 "ok": false
 }
 ],
@@ -852,15 +852,15 @@
 "ok": true
 },
 {
-"t": "Keep them private",
+"t": "Keep them to herself, so that staff do not question the choice later",
 "ok": false
 },
 {
-"t": "Change them to match whatever the donor prefers",
+"t": "Rewrite them to match whatever sequence the donor says it prefers",
 "ok": false
 },
 {
-"t": "Nothing, since the sequence can never be changed",
+"t": "Nothing, since a sequence cannot be changed once it has been chosen",
 "ok": false
 }
 ],

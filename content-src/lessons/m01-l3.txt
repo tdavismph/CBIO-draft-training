@@ -153,16 +153,16 @@ MCQ[1.7]: According to Dr. Ari Johnson, when does a census-based program's respo
 
 MCQ[1.7]: Which statement is true of CBIO+ and not of a program that only waits for patients?
 + It can say which households were not reached last month
-- It treats sick children
-- It employs trained health workers
-- It reports to the Ministry of Health
+- It treats sick children who are brought to its workers
+- It employs health workers who have been trained
+- It reports its services to the Ministry of Health
 ! A program that knows every household can see its own gaps. Treating children, employing workers and reporting are common to most programs.
 
 MCQ[1.7]: What is "elite capture"?
 + A few people with influence steering a program's benefits toward themselves
-- Hiring the best-educated people as health workers
-- Recording the names of community leaders in the census
-- Collecting data on the richest households first
+- Hiring only the best-educated people in a community as its health workers
+- Recording the names of community leaders first when the census is carried out
+- Collecting data on the richest households before the others are visited
 ! Dr. Perry warns that a few influential people can take control of decisions. Reaching every home and hearing women in every home helps prevent it.
 
 MCQ[1.7]: A program reports that 80 percent of children are fully vaccinated. Which level of result is this?
@@ -174,37 +174,37 @@ MCQ[1.7]: A program reports that 80 percent of children are fully vaccinated. Wh
 
 MCQ[1.6]: How does CBIO+ relate to health facilities?
 + It works with them: it sends people to facilities when needed and prevents illness they would have to treat
-- It replaces them with home visits
-- It competes with them for patients
-- It has no contact with them
+- It replaces them: care is given at home visits, so that families no longer need to travel to a facility
+- It competes with them: families who are visited at home take their sick children to the program instead
+- It works apart from them: the program reports to its funder, and the facilities to the Ministry of Health
 ! The lectures describe CBIO as a complement to health facilities. It raises the right use of services and lowers the load of preventable disease.
 
 MCQ[1.6]: Why does a CBIO+ program need a working referral hospital?
 + Home visitors and birthing centers send on patients they cannot treat, and a referral helps only if the patient is received and treated
-- So that the hospital can carry out the census
-- Because all births must take place in a hospital
-- So that volunteers can be paid by the hospital
+- The hospital has the trained staff and the records that are needed to carry out the census and to keep the registers up to date
+- All births in a program area must take place in a hospital, so home visitors and birthing centers send every pregnant woman there
+- Volunteers and home visitors are paid and supervised by the hospital, and a hospital that does not work well cannot support them
 ! CBIO+ finds people who need care and refers them. The facility must then provide the care, so the partnership runs both ways.
 
 MCQ[1.6]: Which of these is an effect of Care Groups that helps health facilities?
 + Families practise hand washing and immunize their children, so fewer children arrive with preventable illness
-- Volunteers take over the nurses' clinical work
-- Families stop using the facility for births
-- The facility no longer needs to keep records
+- Volunteers take over part of the nurses' clinical work, so that the nurses have more time for serious cases
+- Families stop using the facility for births and for immunization, so that its staff have fewer people to see
+- Volunteers record every visit that families make, so the facility no longer needs to keep its own registers
 ! Care Groups change practices in the home. Less preventable disease means facilities with few resources have fewer cases to treat.
 
 MCQ[1.8]: Which is an example of CBIO+ principles applied outside maternal and child health?
 + Workers going home to home to measure adults' blood pressure and help those with high readings start treatment
-- A hospital opening a new operating theatre
-- A national television campaign about road safety
-- A clinic lengthening its opening hours
+- A hospital opening a new operating theatre for adults with injuries, with staff trained to work in it
+- A national television campaign about road safety and blood pressure, shown every evening for a year
+- A clinic lengthening its opening hours, so that adults with high blood pressure can come after work
 ! Dr. Perry gives high blood pressure as the clearest example: every adult in a known population is checked at home. The Ghana CMD project applies CBIO+ to cardiometabolic disease.
 
 MCQ[1.8]: Why can the CBIO method be used for health problems other than those of mothers and children?
 + It starts by asking which conditions are most frequent, serious, and preventable or treatable in the population, whatever they are
-- It was first designed for adult diseases
-- It uses the same list of diseases in every country
-- It works only where child deaths are already rare
+- It was first designed for the diseases of adults, and was only later adapted for the needs of mothers and of young children
+- It uses the same list of priority diseases in every country, and that list already includes the main diseases of adults
+- It works only where child deaths are already rare, and in such places the health problems of adults are the ones that remain
 ! The method follows the epidemiological and community priorities. When they change, the program's work changes.
 
 == jobaid | Job aid

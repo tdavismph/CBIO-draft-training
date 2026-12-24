@@ -358,15 +358,15 @@
 "ok": true
 },
 {
-"t": "The program reports how many services it delivered each month",
+"t": "The program reports how many services it delivered to the population each month",
 "ok": false
 },
 {
-"t": "The program works only on the disease that causes the most deaths",
+"t": "The program works only on the one disease that causes the most deaths in the population",
 "ok": false
 },
 {
-"t": "The program is judged by how much money it spends on each household",
+"t": "The program is judged by how much money it spends on each household in the population",
 "ok": false
 }
 ]
@@ -410,15 +410,15 @@
 "ok": true
 },
 {
-"t": "The health problems that community members say matter most to them",
+"t": "The health problems that community members say matter most to them and to their families",
 "ok": false
 },
 {
-"t": "The diseases that the Ministry of Health lists in its national plan",
+"t": "The diseases that the Ministry of Health lists as priorities in its national health plan",
 "ok": false
 },
 {
-"t": "The conditions that cost the health system the most to treat",
+"t": "The conditions that cost the health system the most to treat in hospitals and health centers",
 "ok": false
 }
 ]
@@ -488,15 +488,15 @@
 "ok": true
 },
 {
-"t": "Carrying out the census of every household",
+"t": "Carrying out the census of every household in the program area",
 "ok": false
 },
 {
-"t": "Writing the detailed implementation plan",
+"t": "Writing the detailed implementation plan with the health office",
 "ok": false
 },
 {
-"t": "Measuring the baseline mortality rate",
+"t": "Measuring the baseline mortality rate of children under five",
 "ok": false
 }
 ]
@@ -540,15 +540,15 @@
 "ok": true
 },
 {
-"t": "Families refuse to answer survey questions about deaths",
+"t": "Families refuse to answer a survey team's questions about deaths, but they will always tell a home visitor",
 "ok": false
 },
 {
-"t": "Surveys are not allowed to ask about deaths of children",
+"t": "Surveys are not allowed to ask about the deaths of children, so only home visitors can record them",
 "ok": false
 },
 {
-"t": "Home visitors are better trained than survey teams",
+"t": "Home visitors are better trained than survey teams, so the deaths they record are given the right cause",
 "ok": false
 }
 ]
