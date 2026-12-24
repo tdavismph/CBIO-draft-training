@@ -1,0 +1,746 @@
+[
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "What is a maternal death?",
+"why": "Accidents are not counted. The cause must be related to the pregnancy or made worse by it.",
+"opts": [
+{
+"t": "The death of a woman while pregnant or within 42 days of the end of the pregnancy, from a cause related to it",
+"ok": true
+},
+{
+"t": "Any death of a woman who has children",
+"ok": false
+},
+{
+"t": "A death during labor only",
+"ok": false
+},
+{
+"t": "The death of a woman in a road accident while pregnant",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "What is a newborn death?",
+"why": "A baby born with no sign of life is a stillbirth.",
+"opts": [
+{
+"t": "The death of a baby in the first 28 days of life",
+"ok": true
+},
+{
+"t": "The death of a child under five",
+"ok": false
+},
+{
+"t": "A baby born with no sign of life",
+"ok": false
+},
+{
+"t": "The death of a baby in the first year",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "What is the maternal mortality ratio?",
+"why": "It lets places and years be compared.",
+"opts": [
+{
+"t": "Deaths of mothers for every 100,000 live births",
+"ok": true
+},
+{
+"t": "Deaths of mothers for every 100 women",
+"ok": false
+},
+{
+"t": "Births for every 1,000 people",
+"ok": false
+},
+{
+"t": "Deaths of babies for every 1,000 births",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "Which cause of maternal death does the definition document name first?",
+"why": "Then high blood pressure with fits, and infection.",
+"opts": [
+{
+"t": "Heavy bleeding after the birth",
+"ok": true
+},
+{
+"t": "Malaria",
+"ok": false
+},
+{
+"t": "Road accidents",
+"ok": false
+},
+{
+"t": "Old age",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "Which cause of newborn death does it name first?",
+"why": "Then the problems of babies born too early or too small.",
+"opts": [
+{
+"t": "Not breathing at birth",
+"ok": true
+},
+{
+"t": "Measles",
+"ok": false
+},
+{
+"t": "Malnutrition",
+"ok": false
+},
+{
+"t": "Accidents",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.1"
+],
+"q": "When do most deaths of mothers and newborns happen?",
+"why": "That is why the place of birth and who is present matter.",
+"opts": [
+{
+"t": "During the birth and in the hours and days after it",
+"ok": true
+},
+{
+"t": "In the third month of pregnancy",
+"ok": false
+},
+{
+"t": "A year after the birth",
+"ok": false
+},
+{
+"t": "At any time, equally",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "What are the four delays?",
+"why": "Each delay calls for a different action.",
+"opts": [
+{
+"t": "Recognizing the danger, deciding to seek help, reaching the facility, and receiving good care",
+"ok": true
+},
+{
+"t": "Planning, budgeting, hiring and reporting",
+"ok": false
+},
+{
+"t": "Census, mapping, numbering and visiting",
+"ok": false
+},
+{
+"t": "Pregnancy, labor, birth and feeding",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A woman reaches a health post in good time and waits three hours because no one is on duty. Which delay is this?",
+"why": "Staff, supplies and respect, day and night, answer the fourth delay.",
+"opts": [
+{
+"t": "The fourth: receiving care",
+"ok": true
+},
+{
+"t": "The first: recognizing",
+"ok": false
+},
+{
+"t": "The second: deciding",
+"ok": false
+},
+{
+"t": "The third: reaching",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "Deaths marked on a map are mostly on the road between the villages and the hospital. What does this point to?",
+"why": "Deaths at home point to the first two delays. Deaths in a facility point to the fourth.",
+"opts": [
+{
+"t": "The third delay: distance and transport",
+"ok": true
+},
+{
+"t": "Poor care in the hospital",
+"ok": false
+},
+{
+"t": "Families not knowing danger signs",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "In the Guatemala study, who mostly decided where a woman gave birth?",
+"why": "A plan that speaks only to pregnant women misses the people who decide.",
+"opts": [
+{
+"t": "Several people, with the husband and the traditional birth attendant counting most",
+"ok": true
+},
+{
+"t": "The woman alone",
+"ok": false
+},
+{
+"t": "The nurse",
+"ok": false
+},
+{
+"t": "The mayor",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A project area has two maternal deaths in a year. How should the team learn about causes?",
+"why": "Two deaths show no pattern in numbers. Each account still shows the delays.",
+"opts": [
+{
+"t": "Study each death closely, and add district and national figures",
+"ok": true
+},
+{
+"t": "Wait ten years for more deaths",
+"ok": false
+},
+{
+"t": "Assume the cause is the same for all",
+"ok": false
+},
+{
+"t": "Ignore maternal deaths",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.2"
+],
+"q": "A program builds a well-equipped center and does nothing about the first three delays. What is likely?",
+"why": "All four delays must be answered.",
+"opts": [
+{
+"t": "Few women come, and those in danger arrive too late",
+"ok": true
+},
+{
+"t": "Deaths end at once",
+"ok": false
+},
+{
+"t": "The center is too busy",
+"ok": false
+},
+{
+"t": "Home births stop",
+"ok": false
+}
+],
+"lesson": "m16-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Which of these is one of the five components of respectful care in this lesson?",
+"why": "The five: respectful staff, choice of position, companions, privacy, and customs welcomed.",
+"opts": [
+{
+"t": "The woman chooses her position for giving birth",
+"ok": true
+},
+{
+"t": "The woman pays a fee on arrival",
+"ok": false
+},
+{
+"t": "The woman lies flat for every birth",
+"ok": false
+},
+{
+"t": "The woman is alone with the staff",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Why are facilities that are near and free sometimes little used?",
+"why": "Respect decides whether women come.",
+"opts": [
+{
+"t": "Care there is disrespectful, in an unfamiliar language, or closed to the family and birth attendant",
+"ok": true
+},
+{
+"t": "Women do not want healthy babies",
+"ok": false
+},
+{
+"t": "They are too clean",
+"ok": false
+},
+{
+"t": "They are too quiet",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Which is a right of every woman in childbirth?",
+"why": "Also freedom from harm, privacy, dignity, equal care, the best care possible, and liberty.",
+"opts": [
+{
+"t": "To be given information and to consent or refuse",
+"ok": true
+},
+{
+"t": "To be examined without being asked",
+"ok": false
+},
+{
+"t": "To be held until she pays",
+"ok": false
+},
+{
+"t": "To be cared for only if she is married",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Who should ask a woman whether her care was respectful?",
+"why": "She must be free to answer honestly.",
+"opts": [
+{
+"t": "Someone who was not her nurse, in private, as she leaves",
+"ok": true
+},
+{
+"t": "The nurse who attended her",
+"ok": false
+},
+{
+"t": "Her husband, in front of the staff",
+"ok": false
+},
+{
+"t": "No one",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "Who defines what good care means in a place?",
+"why": "What matters most differs from place to place.",
+"opts": [
+{
+"t": "The community and the health staff together",
+"ok": true
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "The staff alone",
+"ok": false
+},
+{
+"t": "A textbook",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "In Guatemala, what hangs in the delivery room?",
+"why": "The woman chooses her position.",
+"opts": [
+{
+"t": "A rope, for women who prefer to kneel or squat",
+"ok": true
+},
+{
+"t": "A list of fees",
+"ok": false
+},
+{
+"t": "A sign forbidding visitors",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.3"
+],
+"q": "A nurse works alone at night, without supplies, and is rude to women. What does this lesson say?",
+"why": "Rudeness often grows from exhaustion and fear of blame.",
+"opts": [
+{
+"t": "Respectful care needs a facility that respects its staff: enough of them, in teams, with support",
+"ok": true
+},
+{
+"t": "She should be dismissed at once",
+"ok": false
+},
+{
+"t": "Rudeness does not matter",
+"ok": false
+},
+{
+"t": "Women should bring their own supplies",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "Why bring the traditional birth attendant into the center?",
+"why": "In Guatemala, birth attendants were among the strongest supporters of the Casa Materna.",
+"opts": [
+{
+"t": "She is trusted and helps decide where women give birth, and when included she urges them to come",
+"ok": true
+},
+{
+"t": "To save on staff",
+"ok": false
+},
+{
+"t": "So that she can manage complications",
+"ok": false
+},
+{
+"t": "There is no reason",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "How does her role change?",
+"why": "The birth is attended by trained staff, and complications are theirs to manage.",
+"opts": [
+{
+"t": "From delivering alone at home to following the pregnancy, bringing the woman, and assisting the staff",
+"ok": true
+},
+{
+"t": "She stops all contact with pregnant women",
+"ok": false
+},
+{
+"t": "She becomes the nurse",
+"ok": false
+},
+{
+"t": "It does not change",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "What happens to her fee in the Guatemala model?",
+"why": "She keeps her living and her standing.",
+"opts": [
+{
+"t": "She keeps her usual fee from the family",
+"ok": true
+},
+{
+"t": "The center takes it",
+"ok": false
+},
+{
+"t": "She must work without it",
+"ok": false
+},
+{
+"t": "The woman pays twice",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "What are the center's staff asked to teach traditional birth attendants?",
+"why": "She follows each pregnancy and is often the first to see a danger sign.",
+"opts": [
+{
+"t": "To know the danger signs and bring or send women at once",
+"ok": true
+},
+{
+"t": "To perform operations",
+"ok": false
+},
+{
+"t": "To stop visiting pregnant women",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "A project tells birth attendants to stop attending births and gives them no other role. What is likely?",
+"why": "A birth attendant who is pushed aside works against the center.",
+"opts": [
+{
+"t": "They advise women to stay at home",
+"ok": true
+},
+{
+"t": "They bring every woman to the center",
+"ok": false
+},
+{
+"t": "Home births end",
+"ok": false
+},
+{
+"t": "Nothing changes",
+"ok": false
+}
+],
+"lesson": "m16-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]

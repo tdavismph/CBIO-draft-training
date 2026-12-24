@@ -1,0 +1,234 @@
+comps: 16.1, 16.2
+source: Stollak I. The Community Birthing Center: definition and description (Curamericas Global, January 2018; project document): the barriers to giving birth in a health facility; the four delays; leading causes of maternal and newborn deaths; mapping where deaths occur; the maternal mortality ratio as deaths of mothers for every 100,000 live births.
+source: Community Birthing Center Training Manual (Curamericas Guatemala; project document), session "The Four Delays": the World Health Organization's definition of a maternal death (during pregnancy or within 42 days of its end); the four delays; who can help a family decide.
+source: Ira Stollak's notes on the asynchronous training (five lessons on birthing centers) and Zoom meeting of 25 November 2026, 17:44 to 17:46: analysing what breaks down in the local system; with only one or two maternal deaths locally, national or Ministry of Health figures are needed.
+source: Stollak I and others. Casas Maternas in the rural highlands of Guatemala. Global Health: Science and Practice, 2016 (CBIO Library): the maternal mortality ratio of the area; who decides where a woman gives birth. CBIO Lecture Transcripts, Lecture 01, 28:56. Lessons m08-l1, m13-l3 and m18-l1 of this course.
+unverified: "Newborn death" is given as a death in the first 28 days of life, the usual definition of a neonatal death. The project documents use the term without defining it. Earlier modules of this course use other windows for a maternal death in places (see REVIEW-NEEDED.md). This lesson uses 42 days, as in the training manual.
+unverified: The leading causes named (bleeding after birth, then high blood pressure with fits, and infection, for mothers; failure to breathe at birth, then being born too early, for newborns) are those the definition document calls typical. Local causes must come from local data. A clinician should review the plain-language wording.
+unverified: The figure of 338 maternal deaths for every 100,000 live births is from the abstract of the 2016 paper, for the project area in Guatemala.
+unverified: The three sources of local information, the table for sorting factors by delay, and the cases of "Rehema", "Asha" and "Neema" were written for this lesson. The cases are invented.
+
+== intro | Welcome
+V: icon | guide
+* An optional module, in five lessons
+* What a maternal death and a newborn death are
+* The main causes
+* Finding what breaks down locally: the four delays
+N: Welcome to Module 16. This is an optional module on community birthing centers, for managers, nurses and supervisors. CHWs have one lesson of their own.
+A community birthing center is the second "plus" in CBIO plus. It is a place close to the community where women can give birth with skilled and respectful care, and from which a woman in danger can be sent on quickly.
+The module follows five lessons proposed by Ira Stollak. It does not teach how to deliver a baby. It teaches how to understand why mothers and newborns die where you work, and how to plan a local answer with the community.
+This first lesson defines the deaths we want to prevent, names their main causes, and shows how to find what breaks down locally.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A woman begins to bleed heavily two hours after giving birth at home. The family waits until morning to look for a vehicle. She dies on the road. Which was the first thing that went wrong?
+MCQ[16.2]: A woman bleeds heavily after a home birth. The family waits until morning to find a vehicle. She dies on the road. What went wrong first?
++ The family did not recognize, or did not act on, a danger sign
+- The hospital gave poor care
+- The road was too long
+- Nothing could have been done
+! Several things failed. The first was the delay at home. Transport was the next. Looking at each delay shows where to act.
+
+== teach | The deaths we want to prevent
+V: icon | mother ; baby
+| Term | Meaning |
+| Maternal death | The death of a woman while pregnant, or within 42 days of the end of the pregnancy, from a cause related to the pregnancy or made worse by it. Accidents are not counted |
+| Newborn death | The death of a baby in the first 28 days of life |
+| Stillbirth | A baby born with no sign of life |
+| Maternal mortality ratio | Deaths of mothers for every 100,000 live births |
+* Most of these deaths happen around the time of birth
+* Most can be prevented
+N: Begin with the words.
+A maternal death is the death of a woman while she is pregnant, or within forty-two days of the end of the pregnancy, from a cause related to the pregnancy or made worse by it. A death in a road accident is not counted. This is the definition of the World Health Organization.
+A newborn death is the death of a baby in the first twenty-eight days of life.
+A stillbirth is a baby born with no sign of life.
+To compare places and years, we use the maternal mortality ratio: the number of mothers who die for every hundred thousand live births.
+In the highland area of Guatemala where the Casa Materna was developed, the ratio was three hundred and thirty-eight. Dr. Perry says that such levels among the Maya people had not been widely recognized before. That is common. Maternal deaths are few in any one village, they happen at home, and they often go unrecorded. A program that registers every death, as you learned in Module 13, may be the first to see how many there are.
+Most of these deaths, of mothers and of newborns, happen during the birth or in the hours and days after it. That is why the place of birth, and who is present, matter so much.
+
+== teach | The main causes
+V: compare | Mothers: Heavy bleeding after the birth, High blood pressure with fits, Infection || Newborns: Not breathing at birth, Born too early or too small
+* A few causes account for most deaths
+* Each can kill within hours
+* Each can be prevented or treated by skilled staff with simple means
+N: What do they die of? The document that defines the community birthing center names the causes that are typical in the places where it works.
+For mothers, the leading cause is heavy bleeding after the birth. A woman can bleed to death in two hours. After that come very high blood pressure, which can lead to fits, and infection.
+For newborns, the leading cause is failure to breathe at birth. After that come the problems of babies born too early or too small.
+Notice three things.
+The list is short. A few causes account for most of the deaths.
+Each can kill quickly. There is no time to walk for half a day.
+And each can be prevented or treated by trained staff with simple means: a medicine that makes the womb contract, a bag and mask to help a baby breathe, a way to send a woman on to a hospital.
+This is the reasoning behind a birthing center. The danger cannot be predicted well. Any birth can go wrong. So every woman should give birth where someone can act at once.
+Your own area may differ. Use your Ministry of Health's figures and your own registers to find the local order of causes.
+
+== teach | Why women give birth at home
+V: steps | Tradition: birth at home, with a birth attendant the family knows ; Distance: far, bad roads, no vehicle at night, the cost of transport ; The facility: closed at night, disrespectful, in another language, no family allowed ; Trust: little contact with the health system
+* The woman is often not the one who decides
+* The husband and the traditional birth attendant matter most
+N: If birth in a facility is safer, why do so many women give birth at home? The same document lists four kinds of barrier.
+Tradition. Birth at home, with a traditional birth attendant whom the family knows and trusts, is what has always been done.
+Distance. The facility is far, the road is bad, there is no vehicle at night, and transport costs more than the family has.
+The facility itself. It may be closed at night. Staff may be rude. Care may be given in a language the woman does not speak. She may be made to lie flat, alone, without her family or her birth attendant. Families hear of this, and stay away.
+Trust. Where people have had little contact with the health system, or bad contact, they do not turn to it.
+The study of the Casas Maternas in Guatemala added something important. The woman herself was generally not the one who made the final decision about where to give birth. Many people were involved. The husband and the traditional birth attendant counted most.
+So a plan that speaks only to pregnant women will miss the people who decide.
+
+== teach | The four delays
+V: steps | 1. Recognizing that there is danger ; 2. Deciding to seek help ; 3. Reaching the facility ; 4. Receiving good care on arrival
+| Delay | Typical causes |
+| 1. Recognizing | The family does not know the danger signs |
+| 2. Deciding | The husband is away. Elders disagree. Fear of cost or of the facility |
+| 3. Reaching | Distance, road, no vehicle, no money, night |
+| 4. Receiving care | No staff on duty, no supplies, slow or disrespectful care |
+* A death usually involves more than one delay
+* Each delay points to a different action
+N: These barriers show themselves, at the moment of an emergency, as delays. The sources name four. You met them in Module 13, in the verbal autopsy.
+The first is delay in recognizing the danger. The family does not know that heavy bleeding, a severe headache, fever, or a baby who does not cry are signs that need help now.
+The second is delay in deciding to seek help. The danger is seen, and no one acts. The husband is away and no one else may decide. The elders disagree. The family fears the cost, or the facility.
+The third is delay in reaching the facility. There is no vehicle, no money for one, the road is washed out, it is night.
+The fourth is delay in receiving good care on arrival. The door is locked. The nurse is alone or absent. There is no medicine. The woman waits.
+A death nearly always involves more than one of these.
+The value of the list is that each delay calls for a different action. Teaching danger signs answers the first. Birth plans, and work with husbands and birth attendants, answer the second. A transport plan, or a center that is close, answers the third. Staff, supplies and respect, day and night, answer the fourth.
+A program that builds a fine clinic and ignores the first three delays will have an empty clinic.
+
+== teach | Finding the local causes
+V: steps | Count: births and deaths, from registers and Ministry figures ; Listen: a verbal autopsy for every death of a mother or newborn ; Map: where each death happened: at home, on the way, in a facility ; Sort: which delays come up most often ; Ask: women, husbands, birth attendants and staff, why
+* Local deaths are few: add national and district figures
+* Every death is studied
+* Near misses teach too
+N: How do you find what breaks down where you work? Ira Stollak calls this a kind of systems analysis. This course suggests five steps.
+Count. How many births in a year? Where do women give birth: at home, at a health post, at a hospital? How many mothers and newborns died? Use your registers and the Ministry's figures. Remember what the course decided in Module 8. In one project area there may be only one or two maternal deaths in a year. That is too few to show a pattern. So add what the district and the country know about causes.
+Listen. Do a verbal autopsy for every death of a mother or a newborn, as in Module 13. One family's account, heard with care, can show all four delays.
+Map. Mark where each death happened: at home, on the way, or in a facility. Deaths at home point to the first two delays. Deaths on the road point to the third. Deaths in a facility point to the fourth.
+Sort. Across all the accounts, which delays come up most often?
+Ask. Talk with women who gave birth at home and in a facility, with husbands, with traditional birth attendants and with health staff. Why here and not there?
+Include the women who nearly died and lived. Their accounts are as useful, and they can tell them themselves.
+The next two lessons take the fourth delay further, and then the whole local picture.
+
+== practice | Practice: which delay?
+V: icon | question
+N: Sort each finding under the delay it shows.
+SORT[16.2]: Sort each finding under the delay it shows.
+@ Recognizing or deciding (delays 1 and 2) | Reaching the facility (delay 3) | Receiving care (delay 4)
+A: The family thought that heavy bleeding after birth was normal
+A: The mother-in-law would not agree to go until the husband returned
+B: The only vehicle in the village had no fuel
+B: The river could not be crossed at night
+C: The health post was locked from five in the evening
+C: The nurse on duty had no medicine to stop bleeding
+! Delays at home call for teaching and birth plans. Delays on the road call for transport or a closer center. Delays at the facility call for staff, supplies and respect.
+MCQ[16.1]: A woman dies of an infection 20 days after giving birth. Is this a maternal death?
++ Yes. It is within 42 days and the cause is related to the birth
+- No. She had already given birth
+- No. Only deaths during labor count
+- Only if she died in a facility
+! A maternal death is counted during pregnancy and up to 42 days after its end.
+MCQ[16.1]: Why should every woman give birth where skilled help is at hand?
++ The main causes of death cannot be predicted well, and can kill within hours
+- Because home is always dirty
+- Because traditional birth attendants are not kind
+- It is not necessary
+! Any birth can go wrong, and there is no time for a long journey.
+
+== practice | Practice: three accounts
+V: scene | review
+N: Your team has three accounts from the last two years. Rehema bled after a home birth. Her family set out at once, and the journey took five hours. Asha had fits at home. Her husband was away, and his mother would not decide. Neema reached the health post at night and found it locked. Choose what you conclude.
+SCEN[16.2]: What do the accounts show?
+# start: The team meets to plan. A colleague speaks first. :: A colleague :: "Three deaths, three different stories. We cannot learn anything from so few. Let us simply teach danger signs everywhere."
+> "They are few, and each one is clear. Let us write the delays beside each account, and then ask whether the district's figures and the families we talk to tell the same story." -> sort
+> "Agreed. Danger signs everywhere." -> signs
+# signs (bad): One delay answered, three left :: Families learn the danger signs. The road is still five hours, the health post is still locked at night, and a mother-in-law still waits for her son. The next woman who bleeds knows she is in danger and cannot reach help.
+# sort: You write: Rehema, delay three. Asha, delay two. Neema, delay four. District figures show that most births are at home and that the health post has one nurse. :: The colleague :: "Then which do we fix? We cannot do everything."
+> "The three are linked. Care that is close and open at night shortens the road and answers the locked door. Birth plans made with husbands and mothers-in-law answer the waiting. Let us take this to the community and the health office." -> good
+> "The hospital is the safest place. Let us tell every woman to go to the hospital in town." -> hospital
+# hospital (bad): Advice no one can follow :: The hospital is five hours away. Families cannot pay for the journey, and women arrive there alone, among strangers who do not speak their language. Home births continue.
+# good (good): A picture the community can act on :: You bring the three accounts, without names, and the district's figures to a meeting of leaders, birth attendants and health staff. Each delay is discussed. The meeting asks what it would take to have skilled care close by, day and night. That question opens the rest of this module.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if no maternal death has been recorded in our area? || Ask whether deaths are being registered at all. Talk with birth attendants and leaders, who usually remember. Use district and national figures for causes, and study women who nearly died.
+W: What if families do not want to speak about a death? || Wait, as Module 13 taught, and let a person they trust ask. Explain that the purpose is to protect other mothers. Never press, and never blame.
+W: What if health staff feel accused by the fourth delay? || Include them in the analysis from the start. A locked door at night usually means one nurse covering a post alone. That is a failure of the system, and staff are often the first to say so.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[16.1]: What is a maternal death?
++ The death of a woman while pregnant or within 42 days of the end of the pregnancy, from a cause related to it
+- Any death of a woman who has children
+- A death during labor only
+- The death of a woman in a road accident while pregnant
+! Accidents are not counted. The cause must be related to the pregnancy or made worse by it.
+MCQ[16.1]: What is a newborn death?
++ The death of a baby in the first 28 days of life
+- The death of a child under five
+- A baby born with no sign of life
+- The death of a baby in the first year
+! A baby born with no sign of life is a stillbirth.
+MCQ[16.1]: What is the maternal mortality ratio?
++ Deaths of mothers for every 100,000 live births
+- Deaths of mothers for every 100 women
+- Births for every 1,000 people
+- Deaths of babies for every 1,000 births
+! It lets places and years be compared.
+MCQ[16.1]: Which cause of maternal death does the definition document name first?
++ Heavy bleeding after the birth
+- Malaria
+- Road accidents
+- Old age
+! Then high blood pressure with fits, and infection.
+MCQ[16.1]: Which cause of newborn death does it name first?
++ Not breathing at birth
+- Measles
+- Malnutrition
+- Accidents
+! Then the problems of babies born too early or too small.
+MCQ[16.1]: When do most deaths of mothers and newborns happen?
++ During the birth and in the hours and days after it
+- In the third month of pregnancy
+- A year after the birth
+- At any time, equally
+! That is why the place of birth and who is present matter.
+MCQ[16.2]: What are the four delays?
++ Recognizing the danger, deciding to seek help, reaching the facility, and receiving good care
+- Planning, budgeting, hiring and reporting
+- Census, mapping, numbering and visiting
+- Pregnancy, labor, birth and feeding
+! Each delay calls for a different action.
+MCQ[16.2]: A woman reaches a health post in good time and waits three hours because no one is on duty. Which delay is this?
++ The fourth: receiving care
+- The first: recognizing
+- The second: deciding
+- The third: reaching
+! Staff, supplies and respect, day and night, answer the fourth delay.
+MCQ[16.2]: Deaths marked on a map are mostly on the road between the villages and the hospital. What does this point to?
++ The third delay: distance and transport
+- Poor care in the hospital
+- Families not knowing danger signs
+- Nothing
+! Deaths at home point to the first two delays. Deaths in a facility point to the fourth.
+MCQ[16.2]: In the Guatemala study, who mostly decided where a woman gave birth?
++ Several people, with the husband and the traditional birth attendant counting most
+- The woman alone
+- The nurse
+- The mayor
+! A plan that speaks only to pregnant women misses the people who decide.
+MCQ[16.2]: A project area has two maternal deaths in a year. How should the team learn about causes?
++ Study each death closely, and add district and national figures
+- Wait ten years for more deaths
+- Assume the cause is the same for all
+- Ignore maternal deaths
+! Two deaths show no pattern in numbers. Each account still shows the delays.
+MCQ[16.2]: A program builds a well-equipped center and does nothing about the first three delays. What is likely?
++ Few women come, and those in danger arrive too late
+- Deaths end at once
+- The center is too busy
+- Home births stop
+! All four delays must be answered.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 16 has the definitions, the four delays with the action each calls for, and the five steps for finding local causes.
+In the next lesson you will look at respectful care, and at why its absence keeps women away.

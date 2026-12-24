@@ -1,0 +1,240 @@
+comps: 16.3, 16.6
+source: Stollak I. The Community Birthing Center: definition and description (Curamericas Global, January 2018; project document), section 5 (respectful, culturally appropriate care in the woman's first language; the rights listed by the White Ribbon Alliance; indicators of respectful care; examples from Guatemala; learning what the community considers good care; exit interviews) and section 3 (support women; the integration of traditional birth attendants).
+source: Ira Stollak's notes on the asynchronous training: the components of respectful maternal care (respectful treatment by staff; the right to give birth in the preferred position; family allowed to be present; privacy; traditional herbs and prayers allowed). Zoom meeting of 25 November 2026, 17:44: the elements of a respectful birth used in Guatemala were carried over to Kenya.
+source: Stollak I and others. Casas Maternas in the rural highlands of Guatemala (2016; CBIO Library): women choose their position; a traditional birth attendant chosen by the mother is present and assists; birth attendants keep their usual fee, encourage women to come, and are trained to detect danger signs; they were among the strongest supporters of the Casa Materna. CBIO Lecture Transcripts, Lecture 01, 30:23 (Henry Perry). Rapid Community Birthing Center Assessment tool (project document), section 5.
+unverified: Ira Stollak's note lists five components and the Zoom meeting speaks of "five elements" used as an indicator in Guatemala and Kenya. The exact wording of that indicator was not found in the documents read. This lesson uses the five components of the note. For Ira Stollak to confirm.
+unverified: The seven rights are given as the definition document reports them from the White Ribbon Alliance, in shortened plain wording. The Alliance's charter was not read. The paper by Lievense and others (2024) named in the course framework was not read.
+unverified: The limits placed on the traditional birth attendant's role (she does not manage complications; she accompanies and assists) follow the definition document and the 2016 paper for Guatemala. Each country's Ministry of Health sets its own policy on birth attendants.
+unverified: The list of what keeps women away expands the definition document's summary (care that is disrespectful, too medical, in an unfamiliar language, or closed to the family and the birth attendant). The examples of shouting, scolding and slapping are given as commonly reported and are not taken from a document read for this course.
+unverified: The cases in the practice and the knowledge check are invented.
+
+== intro | Welcome back
+V: icon | guide
+* Why women avoid facilities that are near
+* Five components of respectful care
+* The rights behind them
+* The traditional birth attendant as a partner
+N: Welcome back. In the last lesson you met the four delays. This lesson is about one cause that runs through three of them: the way women are treated when they give birth in a health facility.
+The document that defines the community birthing center says it plainly. Even where facilities are within easy reach, they are often little used, because care is disrespectful, too medical, in an unfamiliar language, or closed to the woman's family and her birth attendant.
+So respectful care is not a courtesy added to good care. It decides whether women come at all. You will learn its components, the rights behind them, how to find out whether it is being given, and the part played by the traditional birth attendant.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A health center is twenty minutes' walk from a village. It has a trained midwife, and care is free. Yet eight of ten women in the village give birth at home. What is the most likely reason?
+MCQ[16.3]: A free health center with a trained midwife is 20 minutes away. Eight of ten women still give birth at home. What is the most likely reason?
++ Something about how women are treated there keeps them away
+- The women do not care about their babies
+- The village is too far
+- Home birth is safer
+! Distance and cost are not the barrier here. Ask women what they have experienced or heard about the center.
+
+== teach | What keeps women away
+V: steps | Shouted at, scolded or slapped ; Made to lie flat, alone ; Family and birth attendant kept outside ; Undressed in front of others ; Spoken to in a language she does not know ; Customs forbidden or mocked ; Left unattended
+* One bad story travels through a village
+* It feeds the second delay: "we will not go there"
+* And the fourth: care that comes late or carelessly
+N: Ask women why they do not go to a facility, and you will hear the same things in many countries.
+She was shouted at. She was scolded for crying out, or for coming late, or for having too many children. Some were slapped.
+She was made to lie flat on a high table, when every woman in her family has given birth kneeling or squatting.
+Her mother and her birth attendant were kept outside. She was alone among strangers.
+She was undressed in a room where others could see.
+No one spoke her language.
+The food, the warm drink, the prayer that her people give a woman in labor were forbidden, or laughed at.
+She was left for hours with no one coming.
+One such story, told at the well, will keep a whole village away for years.
+See how this works through the delays. A family that expects to be humiliated will hesitate to go. That is the second delay. A woman treated carelessly on arrival is suffering the fourth.
+The community birthing center begins from a principle: disrespect and abuse during care at birth are a violation of a woman's basic rights. And it adds a practical point. Where care is respectful, women come.
+
+== teach | Five components of respectful care
+V: steps | 1. Staff treat her with respect ; 2. She chooses her position for giving birth ; 3. Her family and her birth attendant may be with her ; 4. Her privacy is protected ; 5. Her customs are welcomed: foods, drinks, prayers
+| Component | In a Casa Materna in Guatemala |
+| Respectful staff | Staff are from the culture and speak the woman's language |
+| Position | She chooses. A rope hangs in the delivery room for women who kneel or squat |
+| Companions | Two family members at a time, and her birth attendant |
+| Privacy | She chooses what she wears. No one enters without need |
+| Customs | A kitchen for traditional foods and drinks. Prayers. The traditional steam bath |
+N: What does respectful care look like? Ira Stollak's notes for this course name five components.
+One. Staff treat her with respect. They greet her, explain what they are doing, ask her consent, and do not shout or strike. They speak her language.
+Two. She chooses her position for giving birth. In the Casas Maternas of Guatemala a rope hangs in the delivery room for women who prefer to kneel or squat.
+Three. Her family may be with her, and her traditional birth attendant. In Guatemala, two family members at a time, and the birth attendant.
+Four. Her privacy is protected. She chooses what she wears. She is not exposed to people who have no need to be there.
+Five. Her customs are welcomed. The Casa Materna has a kitchen where the family prepares the foods and warm drinks that are given to a woman in labor. Prayers are said. There is even a traditional steam bath. The building itself is made to look like a Maya home.
+These five became a measure. In Guatemala, and now in Kenya, each birth is checked against them, and the share of births that met all of them is one of the center's indicators.
+None of the five needs costly equipment. They need a decision, some changes to a room, and staff who are trained and supported to work this way.
+
+== teach | The rights behind them
+V: icon | heart ; handshake
+| Every woman has the right to |
+| Be free from harm and ill treatment |
+| Information, consent, refusal, and respect for her choices |
+| Privacy and confidentiality |
+| Dignity and respect |
+| Equal care, without discrimination |
+| The best care that can be given |
+| Liberty: no coercion, no detention |
+N: Behind the five components stands a list of rights. The definition document takes it from the White Ribbon Alliance, a movement for safe motherhood.
+Every woman has the right to be free from harm and ill treatment.
+To be given information, to consent or refuse, and to have her choices respected, including who is with her, what she wears, and the position in which she gives birth.
+To privacy and confidentiality.
+To be treated with dignity and respect.
+To equal care, without discrimination: whatever her people, her language, her age, her poverty, or the number of her children.
+To the best care that can be given.
+And to liberty: no coercion, and no being held at a facility against her will.
+Why state these as rights? Because it changes the question. The question is no longer whether staff are being kind enough. It is whether a woman is receiving what she is owed.
+Be fair to staff as well. A nurse who is alone at night, unpaid for months, without supplies, is herself being treated without respect. Rudeness often grows from exhaustion and fear of blame. Respectful care needs a facility that respects its staff: enough of them, working in teams, supervised with support.
+
+== teach | Finding out whether care is respectful
+V: steps | Ask the community what good care means to them ; Agree a short list, with staff ; Ask each woman on leaving, in private ; Count the share of births that met every point ; Show the result to staff and community, and act
+* The community defines good care, with the staff
+* The woman is asked by someone who was not her nurse
+* What is measured is kept up
+N: How does a center know whether its care is respectful? It cannot rely on the opinion of its own staff.
+First, ask the community what good care means to them. The definition document recommends a structured way of doing this, in which community members and health workers each describe quality as they see it, then meet to agree. What matters differs from place to place. In one culture it is the position. In another it is who may be present. In another it is being spoken to in one's own language.
+Second, agree a short list with the staff: five or so points that can be checked for each birth.
+Third, ask each woman as she leaves. A short interview, in private, by someone who was not her nurse. Were you treated with respect? Did you choose your position? Was your family with you? Was your privacy kept? Were your customs allowed?
+Fourth, count. What share of births this quarter met every point?
+Fifth, show the result to the staff and to the community committee, and act on what it shows.
+The assessment tool you will meet in the next lesson has a section for exactly this. Each point is checked by watching and by talking with staff, and then checked again with the women themselves.
+
+== teach | The traditional birth attendant
+V: compare | Left out: She is told to stop, She loses her standing and her income, She advises women to stay at home || Brought in: She follows each pregnancy, She brings the woman and stays with her, She keeps her fee and her standing, She urges women to come
+* She is trusted, and she helps decide
+* Her role changes: from delivering alone to accompanying
+* In Guatemala, the strongest supporters of the Casa Materna
+N: In most villages there is a woman who has attended births for years. Health programs often treated her as a problem and told her to stop.
+Think about that from her side. She loses her standing and her living. She is also the person a pregnant woman consults first, and one of the people who decide where the birth will be. A birth attendant who has been pushed aside will advise women to stay at home.
+The Casa Materna did the opposite. Dr. Perry calls it a new approach with importance far beyond Guatemala. The traditional birth attendant, called a comadrona there, is brought in.
+Her role changes. She follows each pregnancy and watches for danger signs, which the center's staff train her to know. When labor begins, she brings the woman to the center and stays with her. She assists the staff. She is a familiar face in an unfamiliar place. The birth itself is attended by the trained staff, and complications are theirs to manage.
+She keeps her usual fee from the family, and her standing.
+The result, in the study of the Casas Maternas, was that birth attendants were among the strongest supporters of the center and a main reason families came.
+The center also employs local women as support women. They stay with the mother through labor and speak up for her.
+
+== practice | Practice: respectful or not?
+V: icon | question
+N: Sort each practice of a facility.
+SORT[16.3]: Respectful care, or not?
+@ Respectful care | Not respectful care
+A: The midwife explains each step and asks before she examines
+A: The woman kneels to give birth, as she prefers
+A: Her mother and her birth attendant stay with her
+A: The family brings the warm drink that is customary
+B: She is told to be quiet and lie flat
+B: Her family must wait outside the gate
+B: Staff speak only the national language, which she does not know
+B: She is kept at the center until a fee is paid
+! Respect from staff, her choice of position, companions, privacy and customs. No coercion and no detention.
+MCQ[16.3]: How does disrespectful care lead to deaths?
++ Families hesitate or refuse to go, so women in danger stay at home or arrive too late
+- It does not
+- It makes labor longer
+- It raises the price of medicines
+! It feeds the second delay. Careless treatment on arrival is the fourth.
+MCQ[16.6]: In a community birthing center, what does the traditional birth attendant do during the birth?
++ She stays with the woman and assists the trained staff, who attend the birth
+- She delivers the baby alone while staff watch
+- She waits outside
+- She is not allowed to come
+! Her role changes from delivering alone to accompanying and assisting.
+
+== practice | Practice: a center that women avoid
+V: scene | clinic
+N: You are asked to advise a health center where few women give birth. You have talked with women in the villages. Choose what you propose.
+SCEN[16.3]: An empty delivery room
+# start: Women tell you: "They make you lie on the table. Your mother must stay outside. Last year a nurse slapped my cousin." The nurse in charge is defensive. :: The nurse in charge :: "We follow the rules. These women are stubborn, and their birth attendants tell them lies about us."
+> "You are two nurses for this whole area, day and night. That is hard. May I share what the women told me, and could we look together at what might be changed at no cost?" -> together
+> "The women say you abuse them. This must stop." -> accuse
+# accuse (bad): The door closes :: The nurse refuses to meet again and complains to the district. Nothing changes at the center, and the villages hear that the project has quarrelled with the nurses.
+# together: She listens. She says the table is the only bed, that families crowd the room, and that birth attendants bring women too late. :: The nurse in charge :: "And if I let the birth attendants in, they will take over."
+> "In Guatemala they agreed a clear role: she brings the woman early, stays with her and assists you, and keeps her fee. Could we meet the birth attendants and the committee and agree the same, with one family member allowed, and a mat for women who wish to kneel?" -> good
+> "Then keep them out, and we will tell the women to come anyway." -> out
+# out (bad): Nothing has changed for the women :: The project urges women to come. Those who do are treated as before, and say so. Births at the center do not rise.
+# good (good): Agreed changes, checked with the women :: Staff, birth attendants and the committee agree five points. A mat and a rope are added. One companion and the birth attendant may stay. A committee member asks each woman, on leaving, about the five points. In a year, births at the center have doubled, and birth attendants are bringing women in early labor.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a custom could harm the mother or baby? || Welcome customs that do no harm. Where one is risky, staff explain why, with respect, and look for a safe form of it with the family and the birth attendant. The definition document speaks of customs that do not intrude on safe care.
+W: What if national rules do not allow traditional birth attendants in the delivery room? || Follow the rules, and raise the question with the district, with the evidence from Guatemala. Meanwhile, she can still bring the woman, wait with the family, and be thanked.
+W: What if staff say respectful care takes too much time? || Ask which part. Greeting, explaining, and allowing a companion take little time. A companion gives comfort that would otherwise fall to the staff. If the real problem is too few staff, that is a matter for the district and the partnership.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[16.3]: Which of these is one of the five components of respectful care in this lesson?
++ The woman chooses her position for giving birth
+- The woman pays a fee on arrival
+- The woman lies flat for every birth
+- The woman is alone with the staff
+! The five: respectful staff, choice of position, companions, privacy, and customs welcomed.
+MCQ[16.3]: Why are facilities that are near and free sometimes little used?
++ Care there is disrespectful, in an unfamiliar language, or closed to the family and birth attendant
+- Women do not want healthy babies
+- They are too clean
+- They are too quiet
+! Respect decides whether women come.
+MCQ[16.3]: Which is a right of every woman in childbirth?
++ To be given information and to consent or refuse
+- To be examined without being asked
+- To be held until she pays
+- To be cared for only if she is married
+! Also freedom from harm, privacy, dignity, equal care, the best care possible, and liberty.
+MCQ[16.3]: Who should ask a woman whether her care was respectful?
++ Someone who was not her nurse, in private, as she leaves
+- The nurse who attended her
+- Her husband, in front of the staff
+- No one
+! She must be free to answer honestly.
+MCQ[16.3]: Who defines what good care means in a place?
++ The community and the health staff together
+- The funder
+- The staff alone
+- A textbook
+! What matters most differs from place to place.
+MCQ[16.3]: In Guatemala, what hangs in the delivery room?
++ A rope, for women who prefer to kneel or squat
+- A list of fees
+- A sign forbidding visitors
+- Nothing
+! The woman chooses her position.
+MCQ[16.3]: A nurse works alone at night, without supplies, and is rude to women. What does this lesson say?
++ Respectful care needs a facility that respects its staff: enough of them, in teams, with support
+- She should be dismissed at once
+- Rudeness does not matter
+- Women should bring their own supplies
+! Rudeness often grows from exhaustion and fear of blame.
+MCQ[16.6]: Why bring the traditional birth attendant into the center?
++ She is trusted and helps decide where women give birth, and when included she urges them to come
+- To save on staff
+- So that she can manage complications
+- There is no reason
+! In Guatemala, birth attendants were among the strongest supporters of the Casa Materna.
+MCQ[16.6]: How does her role change?
++ From delivering alone at home to following the pregnancy, bringing the woman, and assisting the staff
+- She stops all contact with pregnant women
+- She becomes the nurse
+- It does not change
+! The birth is attended by trained staff, and complications are theirs to manage.
+MCQ[16.6]: What happens to her fee in the Guatemala model?
++ She keeps her usual fee from the family
+- The center takes it
+- She must work without it
+- The woman pays twice
+! She keeps her living and her standing.
+MCQ[16.6]: What are the center's staff asked to teach traditional birth attendants?
++ To know the danger signs and bring or send women at once
+- To perform operations
+- To stop visiting pregnant women
+- Nothing
+! She follows each pregnancy and is often the first to see a danger sign.
+MCQ[16.6]: A project tells birth attendants to stop attending births and gives them no other role. What is likely?
++ They advise women to stay at home
+- They bring every woman to the center
+- Home births end
+- Nothing changes
+! A birth attendant who is pushed aside works against the center.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 16 has the five components, the seven rights and the questions to ask a woman on leaving.
+In the next lesson you will assess the local situation: where women give birth, how far they must go, and what the nearest facility can offer.

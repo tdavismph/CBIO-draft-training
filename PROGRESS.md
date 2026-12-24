@@ -234,8 +234,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m16-l1 | Maternal and newborn deaths and their local causes | M N | not started | none |
-| m16-l2 | Respectful maternity care | M N | not started | none |
+| m16-l1 | Maternal and newborn deaths and their local causes | M N | checked | none |
+| m16-l2 | Respectful maternity care | M N | checked | none |
 | m16-l3 | Assessing the local situation | M N | not started | none |
 | m16-l4 | Models: the Casa Materna and upgrading a Ministry of Health clinic | M N | not started | none |
 | m16-l5 | Partnerships and a local plan | M N | not started | none |
