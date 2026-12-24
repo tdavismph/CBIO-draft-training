@@ -189,11 +189,8 @@ W: What if a child in the same house is sick today? || Stop the interview if you
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-MCQ[8.1]: What does "retrospective" mean in "retrospective mortality study"?
-+ Looking back at deaths that have already happened
-- Looking forward, to estimate deaths in future years
-- A study that is carried out by a hospital's staff
-- A study that looks at the deaths of adults only
+BLANK[8.1]: What does "retrospective" mean in "retrospective mortality study"?
+? Looking ___ at deaths that have already happened. = back / backward / backwards
 ! The study asks about deaths in a past period, at the time of the census.
 MCQ[8.1]: Why does a project measure deaths before it has given any service?
 + To have a starting point, and to learn at what ages and of what causes children die
@@ -219,11 +216,8 @@ MCQ[8.2]: When is the retrospective mortality form filled in?
 - Only at the end of the project, at houses where a child's death was registered during the project
 - Whenever a family is not at home, from what the neighbors can tell the census pair about the household
 ! Every household is asked about births and deaths. The second form is used only where a child's death is reported.
-MCQ[8.2]: How many retrospective mortality forms are filled in for a household where two young children died in the period?
-+ Two, one for each child
-- One for the household
-- None
-- One for each member of the family
+BLANK[8.2]: How many retrospective mortality forms are filled in for a household where two young children died in the period?
+? ___, one for each child. = 2
 ! There is one form for each child who died.
 MCQ[8.2]: How does section two of the form begin?
 + By asking the family to tell what happened in their own words, with only the prompt "Was there anything else?"

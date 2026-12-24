@@ -448,28 +448,22 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "8.1"
 ],
 "q": "What does \"retrospective\" mean in \"retrospective mortality study\"?",
 "why": "The study asks about deaths in a past period, at the time of the census.",
-"opts": [
+"fields": [
 {
-"t": "Looking back at deaths that have already happened",
-"ok": true
-},
-{
-"t": "Looking forward, to estimate deaths in future years",
-"ok": false
-},
-{
-"t": "A study that is carried out by a hospital's staff",
-"ok": false
-},
-{
-"t": "A study that looks at the deaths of adults only",
-"ok": false
+"pre": "Looking",
+"post": "at deaths that have already happened.",
+"ans": [
+"back",
+"backward",
+"backwards"
+],
+"why": ""
 }
 ]
 },
@@ -578,28 +572,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "8.2"
 ],
 "q": "How many retrospective mortality forms are filled in for a household where two young children died in the period?",
 "why": "There is one form for each child who died.",
-"opts": [
+"fields": [
 {
-"t": "Two, one for each child",
-"ok": true
-},
-{
-"t": "One for the household",
-"ok": false
-},
-{
-"t": "None",
-"ok": false
-},
-{
-"t": "One for each member of the family",
-"ok": false
+"pre": "",
+"post": ", one for each child.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ]
 },

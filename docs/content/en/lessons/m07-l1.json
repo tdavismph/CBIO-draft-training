@@ -473,28 +473,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.1"
 ],
 "q": "How many supervisors does the manual advise for mapping teams?",
 "why": "One supervisor for every two teams lets each team's work be checked as it is done.",
-"opts": [
+"fields": [
 {
-"t": "One for every two teams",
-"ok": true
-},
-{
-"t": "One for every twenty teams",
-"ok": false
-},
-{
-"t": "None",
-"ok": false
-},
-{
-"t": "Two for each team",
-"ok": false
+"pre": "One for every",
+"post": "teams.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ]
 },
@@ -603,28 +595,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.1"
 ],
 "q": "What is marked on the map once the census has been counted?",
 "why": "The team and the community decide which families are at highest risk, and those houses are marked so that visits can be aimed at them.",
-"opts": [
+"fields": [
 {
-"t": "The houses of families at high risk",
-"ok": true
-},
-{
-"t": "The houses of families who are rich",
-"ok": false
-},
-{
-"t": "The houses of the team members",
-"ok": false
-},
-{
-"t": "Nothing more",
-"ok": false
+"pre": "The houses of families at high",
+"post": ".",
+"ans": [
+"risk"
+],
+"why": ""
 }
 ]
 }

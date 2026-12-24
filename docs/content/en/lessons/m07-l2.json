@@ -408,28 +408,20 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.2"
 ],
-"q": "What is a locator?",
+"q": "A standard address is created for a house where none exists. What is it called?",
 "why": "The manual calls the house number a locator: a standard address that lets anyone find the house.",
-"opts": [
+"fields": [
 {
-"t": "A standard address for a house, created where none exists",
-"ok": true
-},
-{
-"t": "A member of staff who looks for families that are missing",
-"ok": false
-},
-{
-"t": "A tool on the tablet for measuring distances",
-"ok": false
-},
-{
-"t": "A kind of tablet used by census teams",
-"ok": false
+"pre": "A",
+"post": ".",
+"ans": [
+"locator"
+],
+"why": ""
 }
 ]
 },
@@ -460,28 +452,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.2"
 ],
 "q": "What is the test for one household?",
 "why": "The manual defines the family as those household members who share food from the same pot.",
-"opts": [
+"fields": [
 {
-"t": "The people who share food from the same pot",
-"ok": true
-},
-{
-"t": "The people who sleep under one roof",
-"ok": false
-},
-{
-"t": "The people with the same family name",
-"ok": false
-},
-{
-"t": "The people who own the land",
-"ok": false
+"pre": "The people who share food from the same",
+"post": ".",
+"ans": [
+"pot"
+],
+"why": ""
 }
 ]
 },

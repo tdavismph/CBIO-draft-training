@@ -176,6 +176,16 @@ MCQ[7.8|M]: After four days, one pair has recorded 31 households in an area wher
 - Move the pair to an easier area, and give theirs to a faster pair
 - Wait until the end of the census, and count the gaps then
 ! A count far below what the map suggests usually means houses were missed or call-backs were not made. Walk the area with the map the same week.
+FLIP[7.1]: Recall Module 7. Say each answer aloud before you turn the card.
+A house is missing from the map. What follows? => It is likely to be missing from the census, the visit lists and the count of deaths => So the map is checked against the census records and corrected.
+What is the test for one household? => The people who share food from the same pot => One household gets one house number, even if it lives in several buildings.
+What must happen before the first census question is asked? => The purpose is explained, and the household is asked whether it agrees => A refusal is recorded and reported to the supervisor.
+When does the supervisor review the census forms? => By the end of each day => Gaps can then be corrected while the team is still nearby.
+POLL: How ready are you to plan a census of your own area?
+- Not yet => Go through the four lessons again with the job aid, one step at a time.
+- I could plan the map and the numbering => Agree the boundary and the order of the numbers with the local leaders.
+- I could plan the teams and the days => Work out the enumerators, the days and the supervisors for your number of households, as in lesson 4.
+- I could train the census teams => Use the interview practice of lesson 3 with your team, in pairs.
 
 == whatif | What if?
 V: icon | warning
@@ -193,11 +203,8 @@ MCQ[7.7]: Where should the census pair stand when it records the location of a h
 - At the edge of the village
 - Anywhere in the block
 ! A location recorded from the path may fall on a neighbor's house.
-MCQ[7.7]: In the Register, where are houses listed that must be visited again?
-+ Under Call-backs
-- Under Settings
-- They are not listed
-- On the last page of the report
+BLANK[7.7]: In the Register, where are houses listed that must be visited again?
+? Under ___. = Call-backs / callbacks / call backs
 ! Every door gets an entry. Houses to revisit are kept on the Call-backs screen until they are closed.
 MCQ[7.7]: What happens to what you enter in the Register's example data?
 + Nothing is kept or sent anywhere
@@ -250,11 +257,8 @@ MCQ[7.9]: A family moves out of the area. What happens to its record?
 - It is given to the next family in the house
 - It is sent to the family
 ! Earlier records are still needed for the figures. The household is marked as having left.
-MCQ[7.9]: What does the manual describe for bringing every family's record up to date?
-+ A yearly roll call
-- A new project every year
-- A census every week
-- Nothing
+BLANK[7.9]: What does the manual describe for bringing every family's record up to date?
+? A yearly ___ call. = roll
 ! The manual describes updating the family card each year. This course has not fixed how often to go around every house, and each project sets its own interval.
 MCQ[7.9]: To whom are the results of the census presented first?
 + The health committee and the community

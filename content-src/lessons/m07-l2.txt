@@ -172,11 +172,8 @@ W: What if two teams have used the same number? || Stop and check both houses ag
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-MCQ[7.2]: What is a locator?
-+ A standard address for a house, created where none exists
-- A member of staff who looks for families that are missing
-- A tool on the tablet for measuring distances
-- A kind of tablet used by census teams
+BLANK[7.2]: A standard address is created for a house where none exists. What is it called?
+? A ___. = locator
 ! The manual calls the house number a locator: a standard address that lets anyone find the house.
 MCQ[7.2]: When should houses be numbered?
 + Before the census, when the map is made
@@ -184,11 +181,8 @@ MCQ[7.2]: When should houses be numbered?
 - Only when a family asks for one
 - After the first round of home visits
 ! Numbering before the census keeps teams from giving the same number to different houses.
-MCQ[7.2]: What is the test for one household?
-+ The people who share food from the same pot
-- The people who sleep under one roof
-- The people with the same family name
-- The people who own the land
+BLANK[7.2]: What is the test for one household?
+? The people who share food from the same ___. = pot
 ! The manual defines the family as those household members who share food from the same pot.
 MCQ[7.2]: One family lives in three small buildings around a yard and has one kitchen. How many house numbers?
 + One

@@ -176,11 +176,8 @@ W: What if a family agrees to the census and says it wants no visits afterward? 
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-MCQ[7.3]: What do the two census scopes have in common?
-+ Both go to every door
-- Both list every person by name
-- Both skip houses without young children
-- Both take one day
+BLANK[7.3]: What do the two census scopes have in common?
+? Both go to every ___. = door / house / household / home
 ! The scopes differ in whom they list by name. Neither skips a house.
 MCQ[7.3]: What does listing every member of every household allow that the narrower scope does not?
 + Serving any age group later, without going back to every house
@@ -236,11 +233,8 @@ MCQ[7.6]: The team finds only a ten-year-old at home. What does it do?
 - Fills in the form from what it can see
 - Records a refusal, and goes on to the next
 ! A child is not interviewed. The house is noted for a call-back.
-MCQ[7.6]: A baby was born, cried, and died within the hour. How is this recorded?
-+ As a live birth and a death
-- As a stillbirth only
-- It is not recorded
-- As a miscarriage
+BLANK[7.6]: A baby was born, cried, and died within the hour. How is this recorded?
+? As a live ___ and a death. = birth
 ! A baby who showed any sign of life was born alive. The birth and the death are both counted.
 MCQ[7.6]: How should a refusal be handled?
 + Thank the family, record the refusal, and tell the supervisor

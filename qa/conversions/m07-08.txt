@@ -1,0 +1,52 @@
+@ m07-l1
+B 5: One for every ___ teams. = 2
+B 10: The houses of families at high ___. = risk
+
+@ m07-l2
+B 1: A standard address is created for a house where none exists. What is it called? || A ___. = locator
+B 3: The people who share food from the same ___. = pot
+
+@ m07-l3
+B 1: Both go to every ___. = door / house / household / home
+B 11: As a live ___ and a death. = birth
+
+@ m07-l4
+B 2: Under ___. = Call-backs / callbacks / call backs
+B 11: A yearly ___ call. = roll
++ s12 FLIP[7.1]: Recall Module 7. Say each answer aloud before you turn the card.
+A house is missing from the map. What follows? => It is likely to be missing from the census, the visit lists and the count of deaths => So the map is checked against the census records and corrected.
+What is the test for one household? => The people who share food from the same pot => One household gets one house number, even if it lives in several buildings.
+What must happen before the first census question is asked? => The purpose is explained, and the household is asked whether it agrees => A refusal is recorded and reported to the supervisor.
+When does the supervisor review the census forms? => By the end of each day => Gaps can then be corrected while the team is still nearby.
++ s12 POLL: How ready are you to plan a census of your own area?
+- Not yet => Go through the four lessons again with the job aid, one step at a time.
+- I could plan the map and the numbering => Agree the boundary and the order of the numbers with the local leaders.
+- I could plan the teams and the days => Work out the enumerators, the days and the supervisors for your number of households, as in lesson 4.
+- I could train the census teams => Use the interview practice of lesson 3 with your team, in pairs.
+
+@ m08-l1
+B 1: Looking ___ at deaths that have already happened. = back / backward / backwards
+B 6: ___, one for each child. = 2
+
+@ m08-l2
+M 1: Match each rate to the deaths it counts.
+Neonatal mortality rate => Deaths before 28 days of age
+Infant mortality rate => Deaths before the first birthday
+1 to 4 year mortality rate => Deaths from the first birthday up to the fifth
+Under-five mortality rate => Deaths before the fifth birthday
+! Each rate divides its deaths by the live births of the same period and multiplies by 1,000. The infant rate includes the deaths of the first 28 days.
+B 3: Live ___ in the same period. = births / birth
+
+@ m08-l3
+B 4: Deaths in the first ___ of life. = days / day
+B 6: The pattern of deaths by ___. = age / ages
++ s10 FLIP[8.1]: Recall Module 8. Say each answer aloud before you turn the card.
+Why does a project measure deaths before it has given any service? => To have a starting point => And to learn at what ages and of what causes children die.
+What is the denominator of the four child mortality rates? => Live births in the same period => The result is multiplied by 1,000.
+Why is a baseline from recalled deaths likely to be too low? => Families forget some deaths, or prefer not to report them => Deaths of newborns are left out most often.
+Why does the census not give a baseline maternal mortality ratio? => Deaths of mothers are too few in one project area to give a steady figure => Use the ratio for the region or country, and name its source.
++ s10 POLL: How ready are you to work out and report baseline child mortality rates?
+- Not yet => Repeat the practice with census data in lesson 2.
+- With the job aid open => Work out one rate by hand, from your own figures or from the example.
+- I can work out the rates => Write one sentence that reports a baseline honestly, as in lesson 3.
+- Well enough to teach it => Lead your team through the four rates at the next study session.

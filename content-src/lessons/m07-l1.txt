@@ -188,11 +188,8 @@ MCQ[7.1]: What are the three things a draft sketch is based on?
 - The project's budget, its timeline and its list of staff
 - Satellite pictures, printed at three different scales
 ! The manual says to base the sketch on observation, community knowledge and existing maps.
-MCQ[7.1]: How many supervisors does the manual advise for mapping teams?
-+ One for every two teams
-- One for every twenty teams
-- None
-- Two for each team
+BLANK[7.1]: How many supervisors does the manual advise for mapping teams?
+? One for every ___ teams. = 2
 ! One supervisor for every two teams lets each team's work be checked as it is done.
 MCQ[7.1]: A house is missing from the map. What follows?
 + It is likely to be missing from the census, the visit lists and the count of deaths
@@ -218,11 +215,8 @@ MCQ[7.1]: What is done with the map after the census?
 - It is locked in the office as it stands, as a record of the first sketch
 - It is sent to the funder with the report, and no copy is kept
 ! The census tests the map. Every building should be a recorded household or have a reason why not.
-MCQ[7.1]: What is marked on the map once the census has been counted?
-+ The houses of families at high risk
-- The houses of families who are rich
-- The houses of the team members
-- Nothing more
+BLANK[7.1]: What is marked on the map once the census has been counted?
+? The houses of families at high ___. = risk
 ! The team and the community decide which families are at highest risk, and those houses are marked so that visits can be aimed at them.
 
 == jobaid | Job aid

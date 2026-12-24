@@ -371,6 +371,54 @@
 "text": "You reported what was counted and how. When the rate is still lower after three years, the claim is stronger, and your figures are trusted."
 }
 }
+},
+{
+"type": "flip",
+"comp": [
+"8.1"
+],
+"q": "Recall Module 8. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"Why does a project measure deaths before it has given any service?",
+"To have a starting point",
+"And to learn at what ages and of what causes children die."
+],
+[
+"What is the denominator of the four child mortality rates?",
+"Live births in the same period",
+"The result is multiplied by 1,000."
+],
+[
+"Why is a baseline from recalled deaths likely to be too low?",
+"Families forget some deaths, or prefer not to report them",
+"Deaths of newborns are left out most often."
+],
+[
+"Why does the census not give a baseline maternal mortality ratio?",
+"Deaths of mothers are too few in one project area to give a steady figure",
+"Use the ratio for the region or country, and name its source."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to work out and report baseline child mortality rates?",
+"why": "",
+"levels": [
+"Not yet",
+"With the job aid open",
+"I can work out the rates",
+"Well enough to teach it"
+],
+"tips": [
+"Repeat the practice with census data in lesson 2.",
+"Work out one rate by hand, from your own figures or from the example.",
+"Write one sentence that reports a baseline honestly, as in lesson 3.",
+"Lead your team through the four rates at the next study session."
+]
 }
 ],
 "visual": {
@@ -539,28 +587,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "8.6"
 ],
 "q": "Which deaths are most often left out when families are asked to recall?",
 "why": "A baby who lived briefly may be reported as born dead, or not mentioned.",
-"opts": [
+"fields": [
 {
-"t": "Deaths in the first days of life",
-"ok": true
-},
-{
-"t": "Deaths of children aged four",
-"ok": false
-},
-{
-"t": "Deaths in hospital",
-"ok": false
-},
-{
-"t": "Deaths from injuries",
-"ok": false
+"pre": "Deaths in the first",
+"post": "of life.",
+"ans": [
+"days",
+"day"
+],
+"why": ""
 }
 ]
 },
@@ -591,28 +632,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "8.6"
 ],
 "q": "Even when recalled numbers are too weak for an exact rate, what do they still show?",
 "why": "The manual says the data are of great use for the pattern of deaths, even if the numbers are not reliable for an exact rate.",
-"opts": [
+"fields": [
 {
-"t": "The pattern of deaths by age",
-"ok": true
-},
-{
-"t": "The exact cause of each death",
-"ok": false
-},
-{
-"t": "The national rate",
-"ok": false
-},
-{
-"t": "Nothing of use",
-"ok": false
+"pre": "The pattern of deaths by",
+"post": ".",
+"ans": [
+"age",
+"ages"
+],
+"why": ""
 }
 ]
 },

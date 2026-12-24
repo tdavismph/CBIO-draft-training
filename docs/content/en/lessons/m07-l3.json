@@ -411,28 +411,23 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.3"
 ],
 "q": "What do the two census scopes have in common?",
 "why": "The scopes differ in whom they list by name. Neither skips a house.",
-"opts": [
+"fields": [
 {
-"t": "Both go to every door",
-"ok": true
-},
-{
-"t": "Both list every person by name",
-"ok": false
-},
-{
-"t": "Both skip houses without young children",
-"ok": false
-},
-{
-"t": "Both take one day",
-"ok": false
+"pre": "Both go to every",
+"post": ".",
+"ans": [
+"door",
+"house",
+"household",
+"home"
+],
+"why": ""
 }
 ]
 },
@@ -671,28 +666,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.6"
 ],
 "q": "A baby was born, cried, and died within the hour. How is this recorded?",
 "why": "A baby who showed any sign of life was born alive. The birth and the death are both counted.",
-"opts": [
+"fields": [
 {
-"t": "As a live birth and a death",
-"ok": true
-},
-{
-"t": "As a stillbirth only",
-"ok": false
-},
-{
-"t": "It is not recorded",
-"ok": false
-},
-{
-"t": "As a miscarriage",
-"ok": false
+"pre": "As a live",
+"post": "and a death.",
+"ans": [
+"birth"
+],
+"why": ""
 }
 ]
 },

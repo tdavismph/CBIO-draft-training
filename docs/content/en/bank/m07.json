@@ -718,28 +718,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.1"
 ],
 "q": "How many supervisors does the manual advise for mapping teams?",
 "why": "One supervisor for every two teams lets each team's work be checked as it is done.",
-"opts": [
+"fields": [
 {
-"t": "One for every two teams",
-"ok": true
-},
-{
-"t": "One for every twenty teams",
-"ok": false
-},
-{
-"t": "None",
-"ok": false
-},
-{
-"t": "Two for each team",
-"ok": false
+"pre": "One for every",
+"post": "teams.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ],
 "lesson": "m07-l1",
@@ -873,28 +865,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.1"
 ],
 "q": "What is marked on the map once the census has been counted?",
 "why": "The team and the community decide which families are at highest risk, and those houses are marked so that visits can be aimed at them.",
-"opts": [
+"fields": [
 {
-"t": "The houses of families at high risk",
-"ok": true
-},
-{
-"t": "The houses of families who are rich",
-"ok": false
-},
-{
-"t": "The houses of the team members",
-"ok": false
-},
-{
-"t": "Nothing more",
-"ok": false
+"pre": "The houses of families at high",
+"post": ".",
+"ans": [
+"risk"
+],
+"why": ""
 }
 ],
 "lesson": "m07-l1",
@@ -904,28 +888,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.2"
 ],
-"q": "What is a locator?",
+"q": "A standard address is created for a house where none exists. What is it called?",
 "why": "The manual calls the house number a locator: a standard address that lets anyone find the house.",
-"opts": [
+"fields": [
 {
-"t": "A standard address for a house, created where none exists",
-"ok": true
-},
-{
-"t": "A member of staff who looks for families that are missing",
-"ok": false
-},
-{
-"t": "A tool on the tablet for measuring distances",
-"ok": false
-},
-{
-"t": "A kind of tablet used by census teams",
-"ok": false
+"pre": "A",
+"post": ".",
+"ans": [
+"locator"
+],
+"why": ""
 }
 ],
 "lesson": "m07-l2",
@@ -966,28 +942,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.2"
 ],
 "q": "What is the test for one household?",
 "why": "The manual defines the family as those household members who share food from the same pot.",
-"opts": [
+"fields": [
 {
-"t": "The people who share food from the same pot",
-"ok": true
-},
-{
-"t": "The people who sleep under one roof",
-"ok": false
-},
-{
-"t": "The people with the same family name",
-"ok": false
-},
-{
-"t": "The people who own the land",
-"ok": false
+"pre": "The people who share food from the same",
+"post": ".",
+"ans": [
+"pot"
+],
+"why": ""
 }
 ],
 "lesson": "m07-l2",
@@ -1235,28 +1203,23 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.3"
 ],
 "q": "What do the two census scopes have in common?",
 "why": "The scopes differ in whom they list by name. Neither skips a house.",
-"opts": [
+"fields": [
 {
-"t": "Both go to every door",
-"ok": true
-},
-{
-"t": "Both list every person by name",
-"ok": false
-},
-{
-"t": "Both skip houses without young children",
-"ok": false
-},
-{
-"t": "Both take one day",
-"ok": false
+"pre": "Both go to every",
+"post": ".",
+"ans": [
+"door",
+"house",
+"household",
+"home"
+],
+"why": ""
 }
 ],
 "lesson": "m07-l3",
@@ -1545,28 +1508,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.6"
 ],
 "q": "A baby was born, cried, and died within the hour. How is this recorded?",
 "why": "A baby who showed any sign of life was born alive. The birth and the death are both counted.",
-"opts": [
+"fields": [
 {
-"t": "As a live birth and a death",
-"ok": true
-},
-{
-"t": "As a stillbirth only",
-"ok": false
-},
-{
-"t": "It is not recorded",
-"ok": false
-},
-{
-"t": "As a miscarriage",
-"ok": false
+"pre": "As a live",
+"post": "and a death.",
+"ans": [
+"birth"
+],
+"why": ""
 }
 ],
 "lesson": "m07-l3",
@@ -1638,28 +1593,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.7"
 ],
 "q": "In the Register, where are houses listed that must be visited again?",
 "why": "Every door gets an entry. Houses to revisit are kept on the Call-backs screen until they are closed.",
-"opts": [
+"fields": [
 {
-"t": "Under Call-backs",
-"ok": true
-},
-{
-"t": "Under Settings",
-"ok": false
-},
-{
-"t": "They are not listed",
-"ok": false
-},
-{
-"t": "On the last page of the report",
-"ok": false
+"pre": "Under",
+"post": ".",
+"ans": [
+"Call-backs",
+"callbacks",
+"call backs"
+],
+"why": ""
 }
 ],
 "lesson": "m07-l4",
@@ -1938,28 +1887,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.9"
 ],
 "q": "What does the manual describe for bringing every family's record up to date?",
 "why": "The manual describes updating the family card each year. This course has not fixed how often to go around every house, and each project sets its own interval.",
-"opts": [
+"fields": [
 {
-"t": "A yearly roll call",
-"ok": true
-},
-{
-"t": "A new project every year",
-"ok": false
-},
-{
-"t": "A census every week",
-"ok": false
-},
-{
-"t": "Nothing",
-"ok": false
+"pre": "A yearly",
+"post": "call.",
+"ans": [
+"roll"
+],
+"why": ""
 }
 ],
 "lesson": "m07-l4",

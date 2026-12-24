@@ -341,6 +341,54 @@
 "ok": false
 }
 ]
+},
+{
+"type": "flip",
+"comp": [
+"7.1"
+],
+"q": "Recall Module 7. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"A house is missing from the map. What follows?",
+"It is likely to be missing from the census, the visit lists and the count of deaths",
+"So the map is checked against the census records and corrected."
+],
+[
+"What is the test for one household?",
+"The people who share food from the same pot",
+"One household gets one house number, even if it lives in several buildings."
+],
+[
+"What must happen before the first census question is asked?",
+"The purpose is explained, and the household is asked whether it agrees",
+"A refusal is recorded and reported to the supervisor."
+],
+[
+"When does the supervisor review the census forms?",
+"By the end of each day",
+"Gaps can then be corrected while the team is still nearby."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to plan a census of your own area?",
+"why": "",
+"levels": [
+"Not yet",
+"I could plan the map and the numbering",
+"I could plan the teams and the days",
+"I could train the census teams"
+],
+"tips": [
+"Go through the four lessons again with the job aid, one step at a time.",
+"Agree the boundary and the order of the numbers with the local leaders.",
+"Work out the enumerators, the days and the supervisors for your number of households, as in lesson 4.",
+"Use the interview practice of lesson 3 with your team, in pairs."
+]
 }
 ],
 "visual": {
@@ -409,28 +457,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.7"
 ],
 "q": "In the Register, where are houses listed that must be visited again?",
 "why": "Every door gets an entry. Houses to revisit are kept on the Call-backs screen until they are closed.",
-"opts": [
+"fields": [
 {
-"t": "Under Call-backs",
-"ok": true
-},
-{
-"t": "Under Settings",
-"ok": false
-},
-{
-"t": "They are not listed",
-"ok": false
-},
-{
-"t": "On the last page of the report",
-"ok": false
+"pre": "Under",
+"post": ".",
+"ans": [
+"Call-backs",
+"callbacks",
+"call backs"
+],
+"why": ""
 }
 ]
 },
@@ -668,28 +710,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "7.9"
 ],
 "q": "What does the manual describe for bringing every family's record up to date?",
 "why": "The manual describes updating the family card each year. This course has not fixed how often to go around every house, and each project sets its own interval.",
-"opts": [
+"fields": [
 {
-"t": "A yearly roll call",
-"ok": true
-},
-{
-"t": "A new project every year",
-"ok": false
-},
-{
-"t": "A census every week",
-"ok": false
-},
-{
-"t": "Nothing",
-"ok": false
+"pre": "A yearly",
+"post": "call.",
+"ans": [
+"roll"
+],
+"why": ""
 }
 ]
 },

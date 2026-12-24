@@ -400,29 +400,29 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "8.3"
 ],
-"q": "Which deaths are counted in the infant mortality rate?",
-"why": "The infant mortality rate counts every death before the first birthday. Neonatal deaths are part of it. Stillbirths are not deaths in these rates.",
-"opts": [
-{
-"t": "All deaths before the first birthday, including deaths in the first 28 days",
-"ok": true
-},
-{
-"t": "Only deaths between 28 days and the first birthday",
-"ok": false
-},
-{
-"t": "All deaths before the fifth birthday",
-"ok": false
-},
-{
-"t": "Deaths before the first birthday, and stillbirths",
-"ok": false
-}
+"q": "Match each rate to the deaths it counts.",
+"why": "Each rate divides its deaths by the live births of the same period and multiplies by 1,000. The infant rate includes the deaths of the first 28 days.",
+"pairs": [
+[
+"Neonatal mortality rate",
+"Deaths before 28 days of age"
+],
+[
+"Infant mortality rate",
+"Deaths before the first birthday"
+],
+[
+"1 to 4 year mortality rate",
+"Deaths from the first birthday up to the fifth"
+],
+[
+"Under-five mortality rate",
+"Deaths before the fifth birthday"
+]
 ]
 },
 {
@@ -452,28 +452,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "8.3"
 ],
 "q": "What is the denominator in each of the four child mortality rates in the CBIO manual?",
 "why": "Each rate divides deaths in an age group by the live births in the same period, then multiplies by 1,000.",
-"opts": [
+"fields": [
 {
-"t": "Live births in the same period",
-"ok": true
-},
-{
-"t": "All children under five living in the area",
-"ok": false
-},
-{
-"t": "All households in the census",
-"ok": false
-},
-{
-"t": "All pregnancies, including miscarriages and stillbirths",
-"ok": false
+"pre": "Live",
+"post": "in the same period.",
+"ans": [
+"births",
+"birth"
+],
+"why": ""
 }
 ]
 },

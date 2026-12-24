@@ -141,12 +141,12 @@ CALC[8.3]: Zone A has 300 live births and 30 deaths under five. Zone B has 100 l
 ? Under-five mortality rate, both zones = 90 ~ 0.5 | per 1,000 live births
 ! Add the deaths: 30 + 6 = 36. Add the births: 300 + 100 = 400. 36 / 400 x 1,000 = 90. Averaging the two zone rates (100 and 60) would give 80, which is wrong.
 
-MCQ[8.3]: Which deaths are counted in the infant mortality rate?
-+ All deaths before the first birthday, including deaths in the first 28 days
-- Only deaths between 28 days and the first birthday
-- All deaths before the fifth birthday
-- Deaths before the first birthday, and stillbirths
-! The infant mortality rate counts every death before the first birthday. Neonatal deaths are part of it. Stillbirths are not deaths in these rates.
+MATCH[8.3]: Match each rate to the deaths it counts.
+Neonatal mortality rate => Deaths before 28 days of age
+Infant mortality rate => Deaths before the first birthday
+1 to 4 year mortality rate => Deaths from the first birthday up to the fifth
+Under-five mortality rate => Deaths before the fifth birthday
+! Each rate divides its deaths by the live births of the same period and multiplies by 1,000. The infant rate includes the deaths of the first 28 days.
 
 MCQ[8.3]: A baby was born, cried, and died ten minutes later. How is this recorded for the rates?
 + As a live birth and as a neonatal death
@@ -155,11 +155,8 @@ MCQ[8.3]: A baby was born, cried, and died ten minutes later. How is this record
 - As a live birth only, because the baby lived too short a time to count as a death
 ! A baby who breathed, moved or cried was a live birth. The death is counted too, in the neonatal group.
 
-MCQ[8.3]: What is the denominator in each of the four child mortality rates in the CBIO manual?
-+ Live births in the same period
-- All children under five living in the area
-- All households in the census
-- All pregnancies, including miscarriages and stillbirths
+BLANK[8.3]: What is the denominator in each of the four child mortality rates in the CBIO manual?
+? Live ___ in the same period. = births / birth
 ! Each rate divides deaths in an age group by the live births in the same period, then multiplies by 1,000.
 
 MCQ[8.6]: A zone with 120 live births had 6 child deaths one year and 9 the next. The rate rose from 50 to 75 per 1,000. What is the soundest first reading?
