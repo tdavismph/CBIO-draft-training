@@ -55,13 +55,13 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 4: Staffing (Level 1)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut1: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut1: not started.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m04-l1 | Who does what: the roles in a CBIO+ project | M N | not started | none |
-| m04-l2 | Building a staffing structure for a population | M N | not started | none |
-| m04-c1 | Your team: who supports you and whom you support | C | not started | none |
+| m04-l1 | Who does what: the roles in a CBIO+ project | M N | checked | none |
+| m04-l2 | Building a staffing structure for a population | M N | checked | none |
+| m04-c1 | Your team: who supports you and whom you support | C | checked | none |
 
 ### Module 5: Budgeting (Level 2)
 

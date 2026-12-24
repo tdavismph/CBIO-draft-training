@@ -1,0 +1,803 @@
+[
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Who supports you and helps you get better at your work?",
+"why": "Your supervisor teaches you, comes with you on visits, and helps you.",
+"opts": [
+{
+"t": "Your supervisor",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "A new baby",
+"ok": false,
+"icon": "baby"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Whom do you support?",
+"why": "You support every family in your area. If your project has Care Group Volunteers, you support them too.",
+"opts": [
+{
+"t": "The families in your area and the volunteers",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "Only the manager",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "A volunteer cannot read or write. How does she give you news of a birth?",
+"why": "She tells you. You write it in your register.",
+"opts": [
+{
+"t": "She tells you at the meeting",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "She cannot give you the news",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "She must write a letter",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "A volunteer tells you that a child has died. What do you do?",
+"why": "Every death is written down. Your supervisor needs to know, so the team can learn why the child died.",
+"opts": [
+{
+"t": "Write it down and tell your supervisor",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Do nothing",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Wait for the end of the year",
+"ok": false,
+"icon": "calendar"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Are Care Group Volunteers paid?",
+"why": "Care Group Volunteers are not paid. They work only a few hours each week. Thank them for their work.",
+"opts": [
+{
+"t": "No. They give a few hours each week",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Yes. They get a full salary",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "You teach a lesson to the volunteers. What happens next?",
+"why": "Each volunteer takes the lesson to the mothers who live near her.",
+"opts": [
+{
+"t": "Each volunteer teaches the mothers near her home",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "The lesson stops with the volunteers",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "The mothers must come to the clinic to hear it",
+"ok": false,
+"icon": "clinic"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.6"
+],
+"q": "Who chooses the members of the health committee?",
+"why": "The community chooses its own health committee.",
+"opts": [
+{
+"t": "The community",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "The manager",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "The nurse",
+"ok": false,
+"icon": "nurse"
+}
+],
+"lesson": "m04-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "Who makes the scheduled home visits and keeps the registers in a CBIO+ maternal and child health project?",
+"why": "The CHW is paid to do the work that takes many hours and needs records.",
+"opts": [
+{
+"t": "The Community Health Worker",
+"ok": true
+},
+{
+"t": "The Care Group Volunteer",
+"ok": false
+},
+{
+"t": "The manager",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "What is the main work of a Care Group Volunteer?",
+"why": "The volunteer has a small job close to home: teaching and reporting.",
+"opts": [
+{
+"t": "To pass one lesson at a time to nearby households and to report pregnancies, births and deaths",
+"ok": true
+},
+{
+"t": "To treat sick children at home",
+"ok": false
+},
+{
+"t": "To supervise the Community Health Workers",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "About how many CHWs does one supervisor support?",
+"why": "With about eight to ten CHWs, a supervisor can visit each one often enough.",
+"opts": [
+{
+"t": "Eight to ten",
+"ok": true
+},
+{
+"t": "Two to three",
+"ok": false
+},
+{
+"t": "Thirty to forty",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "Where does a supervisor do most of his or her work?",
+"why": "Supervision means going with workers, watching, and coaching. Reports matter, but they are not the main work.",
+"opts": [
+{
+"t": "In the field, watching work with a checklist and giving feedback",
+"ok": true
+},
+{
+"t": "In the office, typing reports",
+"ok": false
+},
+{
+"t": "At the district office, in meetings",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "Which of these is a role of the community health committee?",
+"why": "The committee is chosen by the community. It supports the workers and speaks for the community.",
+"opts": [
+{
+"t": "Helping to choose volunteers and sharing results with the community",
+"ok": true
+},
+{
+"t": "Paying the salaries of CHWs",
+"ok": false
+},
+{
+"t": "Attending births at the birthing center",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "About how many hours a week does a Care Group Volunteer generally work?",
+"why": "Three to four hours a week is a fair amount to ask of a volunteer.",
+"opts": [
+{
+"t": "Three to four",
+"ok": true
+},
+{
+"t": "Ten to twelve",
+"ok": false
+},
+{
+"t": "Twenty or more",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "At about how many hours a week is it appropriate to pay a worker?",
+"why": "The course's guide is that work of eight hours a week or more should be paid.",
+"opts": [
+{
+"t": "Eight hours or more",
+"ok": true
+},
+{
+"t": "One hour",
+"ok": false
+},
+{
+"t": "Only at forty hours",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "In one project area, volunteers were paid a small sum for each lesson. What happened?",
+"why": "Other mothers asked why they were not paid, and rumors spread about the amounts. A nearby area with unpaid volunteers continued without trouble.",
+"opts": [
+{
+"t": "Jealousy and rumors grew, and the payments had to stop",
+"ok": true
+},
+{
+"t": "Attendance at lessons doubled",
+"ok": false
+},
+{
+"t": "The Ministry of Health took over the payments",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "What helps volunteers keep working?",
+"why": "Volunteers stay when they have good relationships, when their work is noticed, and when they can see results.",
+"opts": [
+{
+"t": "Feeling connected, valued and effective, with low-cost recognition",
+"ok": true
+},
+{
+"t": "Costly gifts each month",
+"ok": false
+},
+{
+"t": "Fines for missing a meeting",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "A task needs hour-long visits to every mother, with written records. Who should do it?",
+"paths": [
+"M",
+"N"
+],
+"why": "Work that takes many hours and needs records belongs to a paid worker.",
+"opts": [
+{
+"t": "A paid Community Health Worker",
+"ok": true
+},
+{
+"t": "An unpaid Care Group Volunteer",
+"ok": false
+},
+{
+"t": "A member of the health committee",
+"ok": false
+}
+],
+"lesson": "m04-l1"
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "A manager wants volunteers to do more. What should the manager check first?",
+"paths": [
+"M",
+"N"
+],
+"why": "If volunteers are not paid, the job must stay small.",
+"opts": [
+{
+"t": "That the job stays within a few hours a week",
+"ok": true
+},
+{
+"t": "That the volunteers own a phone",
+"ok": false
+},
+{
+"t": "That the volunteers have finished secondary school",
+"ok": false
+}
+],
+"lesson": "m04-l1"
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "In the cardiometabolic project, which role does the work of a Care Group Volunteer?",
+"why": "The Leader Neighbor serves the households near her home. The Leader Neighbor Trainer leads the group, as the CHW does.",
+"opts": [
+{
+"t": "The Leader Neighbor",
+"ok": true
+},
+{
+"t": "The Community Health Officer",
+"ok": false
+},
+{
+"t": "The Leader Neighbor Trainer",
+"ok": false
+}
+],
+"lesson": "m04-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "An area has 12,000 people and 5 people in each household. One CHW serves 100 households. How many CHWs are needed?",
+"why": "12,000 / 5 = 2,400 households. 2,400 / 100 = 24 CHWs.",
+"fields": [
+{
+"label": "Community Health Workers",
+"ans": 24.0,
+"tol": 0.5,
+"unit": "CHWs"
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "A project has 45 CHWs. One supervisor supports 8 CHWs. How many supervisors are needed?",
+"why": "45 / 8 = 5.6. Round up to 6 supervisors.",
+"fields": [
+{
+"label": "Supervisors",
+"ans": 6.0,
+"tol": 0.5,
+"unit": "supervisors"
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "A project expects 960 enrolled women. Each Care Group Volunteer serves 10 women, and each Care Group has 12 volunteers. How many Care Groups?",
+"why": "960 / 10 = 96 volunteers. 96 / 12 = 8 Care Groups.",
+"fields": [
+{
+"label": "Care Groups",
+"ans": 8.0,
+"tol": 0.5,
+"unit": "groups"
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "A division gives 7.5 supervisors. How many do you plan for?",
+"why": "Round up. If you round down, some workers have no supervisor.",
+"opts": [
+{
+"t": "8",
+"ok": true
+},
+{
+"t": "7",
+"ok": false
+},
+{
+"t": "7 full-time and none part-time",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "What is the greatest number of households one Care Group Volunteer should serve?",
+"why": "Fifteen is the ceiling. Ten to twelve works better.",
+"opts": [
+{
+"t": "15",
+"ok": true
+},
+{
+"t": "30",
+"ok": false
+},
+{
+"t": "50",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "How many volunteers should a Care Group have?",
+"why": "A group of 6 to 16 lets every volunteer take part in the lesson.",
+"opts": [
+{
+"t": "Between 6 and 16",
+"ok": true
+},
+{
+"t": "Between 2 and 4",
+"ok": false
+},
+{
+"t": "Between 25 and 40",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "Where does staffing start in CBIO+?",
+"why": "The aim is to reach every household. Work out the structure that can do that, then what it requires.",
+"opts": [
+{
+"t": "From the families to be reached and the services each level gives",
+"ok": true
+},
+{
+"t": "From the amount of money available",
+"ok": false
+},
+{
+"t": "From the number of vehicles the project owns",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "Homes in your area are far apart and workers travel on foot. What do you do to the planning ratios?",
+"why": "Travel takes time. With fewer households, each worker can still make every visit.",
+"opts": [
+{
+"t": "Give each worker fewer households",
+"ok": true
+},
+{
+"t": "Give each worker more households",
+"ok": false
+},
+{
+"t": "Leave them as they are",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "What is the furthest a Care Group Volunteer should have to walk to a household she serves?",
+"why": "If a home is further than about 45 minutes' walk, choose another volunteer who lives nearer.",
+"opts": [
+{
+"t": "About 45 minutes",
+"ok": true
+},
+{
+"t": "About 3 hours",
+"ok": false
+},
+{
+"t": "There is no limit",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "Which of these does NOT change how many households one CHW can serve?",
+"why": "Distance, terrain, transport, the services given and the help of volunteers all change the ratio. The title does not.",
+"opts": [
+{
+"t": "The name the project gives to its CHWs",
+"ok": true
+},
+{
+"t": "How far apart the homes are",
+"ok": false
+},
+{
+"t": "How the CHW travels",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "After the census, a CHW area turns out to have 220 households instead of 100. What should the manager do?",
+"why": "The census replaces estimates with counts. The structure is adjusted so that every household still belongs to a worker who can reach it.",
+"opts": [
+{
+"t": "Redraw the areas or add a CHW, then check the workload",
+"ok": true
+},
+{
+"t": "Tell the CHW to visit only the nearest 100 households",
+"ok": false
+},
+{
+"t": "Wait until the end of the project to decide",
+"ok": false
+}
+],
+"lesson": "m04-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]

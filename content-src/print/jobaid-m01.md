@@ -69,3 +69,9 @@ Real programs differ. Many do some of the things in the left column.
 - The method follows the priorities. Where high blood pressure or diabetes is a leading problem, the same steps apply. A project in Ghana applies CBIO+ to cardiometabolic disease (CMD).
 
 Sources: CBIO lectures 01, 03, 08, 10, 11, 15 and 16; Perry et al. 1999; Stollak 2017. Draft for review.
+
+## For CHWs: three things to remember
+
+1. We count every home. No family is left out.
+2. We visit every home, again and again, on a plan.
+3. We check that health gets better. We write down every pregnancy, every birth and every death.

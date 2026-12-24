@@ -1,0 +1,190 @@
+comps: 4.6
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9 (pp. 87 to 93): duties of health volunteers, CHWs, supervisors and community health committees; the supervisor watches work with a checklist and visits more often when a CHW has difficulty.
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 6, Handout 2: what Care Group Volunteers and promoters do.
+source: CBIO Lecture Transcripts, Lecture 01 (Henry Perry), 27:42, and Lecture 04, 25:00: volunteers tell of births and deaths at the Care Group meeting, and the person who leads the meeting writes them down.
+source: Shanklin and Sillan (2005), chapter 9, p. 96: monthly individual work plans; most time for services, least for collecting data.
+source: Example work plan for a 24-month CBIO+ maternal and child health project: each CHW leads one Care Group.
+unverified: The lesson says the CHW gives a report to the supervisor "each month". The 2005 manual describes a monthly CHW report. A project that uses the tablet register may report in a different way.
+unverified: The lesson says the health committee "can help you" when a family refuses a visit. The 2005 manual says committees help workers with difficult cases. The example of a refused visit was written for this lesson.
+unverified: The three "what if" answers (a volunteer who stops coming, a mistake in the register, a supervisor who does not come) were written for this lesson and are not taken from a source.
+
+== intro | Welcome
+V: icon | guide
+C: Your team. Listen, then tap.
+N: Hello again. I am your guide.
+Last time, you learned what CBIO plus is. You learned why we visit every home.
+You do not do this work alone. You are part of a team.
+Today you will learn three things. Who supports you. Whom you support. And how news moves from one person to the next.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Who do you tell?
+N: First, try a question. It is fine to get it wrong.
+You visit a home. The mother has a problem you do not know how to solve.
+Who should you tell? Tap one answer.
+The first answer is: your supervisor. The second answer is: nobody.
+MCQ[4.6]: You meet a problem you cannot solve. Who should you tell?
++ {nurse} Your supervisor
+- {cross} Nobody
+! Tell your supervisor. Your supervisor is there to help you. You are not alone.
+
+== teach | Your supervisor supports you
+V: icon | nurse ; chw
+C: Your supervisor helps you.
+N: The first person on your team is your supervisor. In many places the supervisor is a nurse.
+Your supervisor teaches you. Your supervisor comes with you on some home visits. He or she watches how you work and uses a list to check each step.
+This is not to catch you out. It is to help you get better. After the visit, your supervisor tells you what you did well. Then your supervisor shows you one thing to do better.
+You meet your supervisor each month. You plan the work of the month together.
+If something is hard for you, say so. Your supervisor will come more often to help.
+
+== teach | Plan your month
+V: icon | calendar ; chw
+C: Plan each month with your supervisor.
+N: Good work needs a plan.
+Each month, sit with your supervisor and plan. Which homes will you visit, and on which days? When is the meeting with your volunteers? When will you write your report?
+A plan helps you reach every home on time. No mother is left waiting.
+Most of your time should go to families. Writing and reports should take the least time.
+If the plan is too much for one month, tell your supervisor. Together you can change it.
+
+== practice | Check what you heard
+V: icon | question
+C: Why does the supervisor watch?
+N: Here is a question.
+Why does your supervisor watch you work? Tap one answer.
+The first answer is: to help you get better. The second answer is: to punish you.
+MCQ[4.6]: Why does your supervisor watch you work?
++ {handshake} To help you get better
+- {warning} To punish you
+! Your supervisor watches so that he or she can help you. You hear what you did well and one thing to do better.
+
+== teach | Families are the people you support
+V: scene | visit
+C: You support every family.
+N: Now, whom do you support?
+First, you support the families in your area. Every family. You visit them at home on a plan. You teach. You look for signs of danger. You send a sick mother or child to the health facility.
+You also write things down. You write each pregnancy, each birth and each death in your area. This is how the team knows what is happening.
+
+== teach | Volunteers help you reach every home
+V: scene | caregroup
+C: You teach the volunteers. They teach the mothers.
+N: Your project may have Care Group Volunteers. They are mothers chosen by their neighbors. They are not paid. They work a few hours each week.
+You support them too. Every two weeks, you meet them as a group. You teach them one lesson. Then each volunteer teaches that lesson to the mothers who live near her.
+In this way, one lesson from you reaches many homes.
+Thank your volunteers. Tell each one what she did well. This helps them stay.
+In some projects, another worker leads this group. That worker is called a promoter.
+
+== practice | Check what you heard
+V: icon | question
+C: Who teaches the mothers near her home?
+N: Here is a question.
+You teach a lesson to the volunteers. Who takes that lesson to the mothers near her home? Tap one answer.
+The first answer is: the Care Group Volunteer. The second answer is: the manager. The third answer is: the nurse at the hospital.
+MCQ[4.6]: Who takes the lesson to the mothers near her home?
++ {volunteer} The Care Group Volunteer
+- {clipboard} The manager
+- {bed} The nurse at the hospital
+! The Care Group Volunteer takes the lesson to the mothers who live near her.
+
+== teach | News comes up to you
+V: icon | volunteer ; talk ; register
+C: She tells you. You write it down.
+N: Lessons go down, from you to the volunteers to the mothers.
+News comes up the other way.
+A volunteer visits her neighbors. She learns that a woman is pregnant. Or a baby is born. Or someone has died.
+She tells you at the next meeting. She does not need to write it. She can just tell you.
+You write it in your register. Then you visit that home.
+Each month, you give your report to your supervisor. Your supervisor shares it with the manager.
+If your project has no volunteers, you learn this news yourself, on your visits and from people in the community.
+
+== practice | Check what you heard
+V: icon | question
+C: A baby is born. What do you do?
+N: Here is a question.
+A volunteer tells you that a baby was born in her area last night. What do you do? Tap one answer.
+The first answer is: write it in the register and visit the home. The second answer is: wait until next year. The third answer is: tell her it is not your work.
+MCQ[4.6]: A volunteer tells you a baby was born last night. What do you do?
++ {register} Write it in the register and visit the home
+- {calendar} Wait until next year
+- {cross} Tell her it is not your work
+! Write the birth in your register. Then visit the mother and her new baby.
+
+== teach | The health committee and the health facility
+V: icon | leader ; clinic
+C: The committee and the health facility are on your team.
+N: Two more groups are on your team.
+The first is the community health committee. Its members are chosen by the community. They support your work. If a family will not let you visit, the committee can help you. The committee also shares the results of the work with everyone.
+The second is the health facility. When you send a sick mother or child there, the nurses care for them. Afterward, you visit the home again to see how they are.
+Above your supervisor is the manager. The manager looks after the whole project.
+
+== practice | Check what you heard
+V: icon | question
+C: Who gets your report?
+N: Here are two more questions.
+Each month you write a report. Who do you give it to? Tap one answer.
+The first answer is: your supervisor. The second answer is: a neighbor. The third answer is: nobody.
+MCQ[4.6]: Each month you write a report. Who do you give it to?
++ {nurse} Your supervisor
+- {house} A neighbor
+- {cross} Nobody
+! You give your report to your supervisor. Your supervisor shares it with the manager.
+MCQ[4.6]: A family will not let you visit. Who in the community can help you?
++ {leader} The health committee
+- {baby} The children of the family
+- {road} A person passing on the road
+! The health committee is chosen by the community. It can help you with hard cases.
+
+== whatif | What if?
+V: icon | warning
+C: Three problems, and what to do.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a volunteer stops coming to meetings? || Visit her at home. Ask her kindly what the problem is. Listen. Tell your supervisor what you learn.
+W: What if you make a mistake in your register? || Tell your supervisor. Fix it together. A mistake that is told can be fixed. A mistake that is hidden can hurt a family.
+W: What if your supervisor does not come for a long time? || Send a message to your supervisor or to the manager. Ask for a visit. You have a right to support.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Listen, then tap. If you try again, you may hear different questions.
+MCQ[4.6]: Who supports you and helps you get better at your work?
++ {nurse} Your supervisor
+- {baby} A new baby
+- {cross} Nobody
+! Your supervisor teaches you, comes with you on visits, and helps you.
+MCQ[4.6]: Whom do you support?
++ {family} The families in your area and the volunteers
+- {clipboard} Only the manager
+- {cross} Nobody
+! You support every family in your area. If your project has Care Group Volunteers, you support them too.
+MCQ[4.6]: A volunteer cannot read or write. How does she give you news of a birth?
++ {talk} She tells you at the meeting
+- {cross} She cannot give you the news
+- {book} She must write a letter
+! She tells you. You write it in your register.
+MCQ[4.6]: A volunteer tells you that a child has died. What do you do?
++ {register} Write it down and tell your supervisor
+- {cross} Do nothing
+- {calendar} Wait for the end of the year
+! Every death is written down. Your supervisor needs to know, so the team can learn why the child died.
+MCQ[4.6]: Are Care Group Volunteers paid?
++ {heart} No. They give a few hours each week
+- {money} Yes. They get a full salary
+! Care Group Volunteers are not paid. They work only a few hours each week. Thank them for their work.
+MCQ[4.6]: You teach a lesson to the volunteers. What happens next?
++ {houses} Each volunteer teaches the mothers near her home
+- {cross} The lesson stops with the volunteers
+- {clinic} The mothers must come to the clinic to hear it
+! Each volunteer takes the lesson to the mothers who live near her.
+MCQ[4.6]: Who chooses the members of the health committee?
++ {group} The community
+- {clipboard} The manager
+- {nurse} The nurse
+! The community chooses its own health committee.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. Your supervisor supports you. You support the families and the volunteers. Lessons go down, and news comes up.
+Your supervisor has a page for this module. It shows your team. Ask to see it.

@@ -83,7 +83,7 @@
 "kind": "chw",
 "built": true,
 "slides": 13,
-"words": 938,
+"words": 937,
 "audio": [],
 "bankModule": 1
 }
@@ -204,7 +204,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 17,
+"words": 2369,
+"audio": [],
+"bankModule": 4
 },
 {
 "id": "m04-l2",
@@ -214,7 +218,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 17,
+"words": 2236,
+"audio": [],
+"bankModule": 4
 },
 {
 "id": "m04-c1",
@@ -223,7 +231,11 @@
 "C"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 15,
+"words": 909,
+"audio": [],
+"bankModule": 4
 }
 ]
 },
@@ -1169,6 +1181,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m04.html",
+"title": "Job aid, Module 4: Roles and staffing",
+"kind": "jobaid"
+},
+{
 "file": "study-m01.html",
 "title": "Team study guide, Module 1: What CBIO+ is",
 "kind": "study"
@@ -1181,6 +1198,11 @@
 {
 "file": "study-m03.html",
 "title": "Team study guide, Module 3: Does CBIO+ fit, what you need, and how to phase it",
+"kind": "study"
+},
+{
+"file": "study-m04.html",
+"title": "Team study guide, Module 4: Roles and staffing",
 "kind": "study"
 }
 ],
@@ -1399,5 +1421,5 @@
 ]
 }
 ],
-"version": "ae3aef6c84"
+"version": "25122df9d8"
 }

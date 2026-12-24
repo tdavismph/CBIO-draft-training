@@ -1,0 +1,777 @@
+{
+"id": "m04-l1",
+"comps": [
+"4.1",
+"4.2",
+"4.5"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9, \"Personnel capacity requirements\" (pp. 87 to 93): the levels of workers and the duties of volunteers, CHWs, supervisors, field coordinators, program managers and community health committees.",
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 3 (criteria), Lesson 5 (five to nine Care Groups for a full-time promoter), Lesson 6 (roles and responsibilities, Handout 2) and Lesson 7 (volunteer motivation).",
+"CBIO Lecture Transcripts, Lecture 04 (Henry Perry), 23:45 (volunteers work three to four hours a week; at eight hours or more it is appropriate to pay) and 25:00 (volunteers report births and deaths by word of mouth and the promoter records them).",
+"CBIO Lecture Transcripts, Lecture 10, 22:38 and 36:09 (Kenya: health promoters who live in the community, each meeting about ten volunteers) and 44:11 to 45:12 (no Care Group Volunteers are paid; an attempt to pay volunteers in one project area in Uganda failed).",
+"\"Community Birthing Center: definition and description\" (Stollak, 2018), section 3, staffing.",
+"CBIO+ Project Budget Calculator (14 December 2026): maternal and child health defaults and the role names used in a cardiometabolic project.",
+"Example work plan for a 24-month CBIO+ maternal and child health project (CBIO-MCH-Register repository): each CHW leads one Care Group.",
+"Handover note of 22 December 2026: eleven scheduled home visits of 60 minutes; about 8 to 15 households for each volunteer."
+],
+"unverified": [
+"The lesson says the supervisor \"is often a nurse\". The outline names the path \"nurse or supervisor\" and the 2005 manual says supervisors are often former CHWs. No source states how often supervisors are nurses.",
+"The table of role names in a cardiometabolic project is taken from the Budget Calculator's default settings, not from Ghana project documents, which were not supplied. For review.",
+"The scenario on choosing paid workers or volunteers applies the three-to-four-hour and eight-hour figures from Lecture 04 to a described case. No source gives a decision rule beyond those figures.",
+"The statement that government health staff \"receive referrals and reports\" is drawn from the 2005 manual's duties (reports to the Ministry of Health). How this works in each country is not described in the sources."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Module 3 asked whether CBIO+ fits and how to phase it",
+"This lesson: the roles in a CBIO+ project",
+"Who is paid, who volunteers, and why",
+"How messages go down and reports come up"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 4. In Module 3 you asked whether CBIO plus fits your setting, what you need to start, and in what order to begin.\nThis module is about people. A CBIO plus project reaches every household. No single group of workers can do that alone. The work is shared between several levels, and each level has its own job.\nIn this lesson you will learn what each level does. You will learn which roles are paid and which are voluntary, and the reason for the difference. You will also see how health messages travel down to each home, and how reports of births and deaths travel back up.\nThe next lesson uses this to work out how many people you need for a given population."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "Volunteers are asked to work about ten hours a week without pay. What is the most likely result?",
+"why": "Care Group Volunteers generally work three to four hours a week. That is a fair amount to ask of a volunteer. When the work reaches eight hours or more a week, it is appropriate to pay. A plan that depends on ten unpaid hours a week is unfair and is unlikely to last.",
+"opts": [
+{
+"t": "Many volunteers stop, and the request is unfair to them",
+"ok": true
+},
+{
+"t": "The volunteers do the work well because they care about their neighbors",
+"ok": false
+},
+{
+"t": "The households get the same service as before, at no extra cost",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Start with a problem. A wrong answer costs nothing here.\nA project has no money for more Community Health Workers. The manager decides to ask the Care Group Volunteers to do more. Each volunteer will now visit fifteen households every week, check for danger signs, fill in a register, and attend two meetings. This will take about ten hours a week. The volunteers will not be paid.\nWhat is the most likely result?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "The levels at a glance",
+"points": [
+"A few paid staff support many workers and volunteers",
+"Each level supports the one below it",
+"Community leaders, health committees and government health staff work beside every level"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Manager ; Supervisors ; Community Health Workers ; Care Group Volunteers ; Every household"
+]
+},
+"nar": "Here is the whole structure in one picture.\nAt the top is the project manager. The manager supports a small number of supervisors. Each supervisor supports a group of Community Health Workers, or CHWs. Each CHW works in one community or one part of a community. In projects with Care Groups, each CHW or promoter supports a group of Care Group Volunteers. Each volunteer serves a small number of neighboring households.\nThe shape is a triangle. A few people at the top reach many people at the bottom, because each level supports the next.\nThree groups stand beside this line and work with every level. They are the community leaders, the community health committee, and the staff of the government health service.\nProjects use different names for these roles. A CHW may be called a community health volunteer, a health promoter or a health agent. A supervisor may be called a field officer or a coordinator. Look at what the person does, not only at the title.\nThe rest of this lesson takes each level in turn."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The Community Health Worker",
+"points": [
+"Comes from the community or area served",
+"Paid or given a stipend",
+"Makes the scheduled home visits and keeps the registers",
+"Refers the sick and follows up",
+"Supports and supervises volunteers"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chw ; houses"
+]
+},
+"nar": "The CHW is the worker families see most often.\nA CHW should come from the community or area that he or she serves. The ideal CHW has completed primary school or more.\nIn a CBIO plus maternal and child health project, the CHW makes the scheduled home visits. In this course the schedule is eleven visits of about sixty minutes for each mother, from pregnancy until the child is two years old. At each visit the CHW teaches, checks for danger signs, and refers a sick mother or child to the health facility. The CHW follows up after the referral.\nThe CHW keeps the records for the area. These include the list of households, the register of pregnancies and births, and the record of deaths. Each month the CHW prepares a short report.\nThe CHW also trains and supervises the volunteers in the area, works with the community health committee, and helps present results to the community.\nThis is a real job that takes many hours each week. For that reason the CHW is paid a salary or a stipend. A stipend is a regular small payment that is less than a full salary.\nWhat a CHW may do is set by the rules of the Ministry of Health in each country. Some countries allow CHWs to treat pneumonia and diarrhea. Others do not."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Care Group Volunteers and the promoter",
+"points": [
+"Volunteers are chosen by the mothers they serve or by community leaders",
+"Each serves about 8 to 15 nearby households",
+"They pass on one lesson at a time and report pregnancies, births and deaths",
+"A promoter leads each Care Group. Often the CHW is the promoter"
+],
+"visual": {
+"type": "scene",
+"args": [
+"caregroup"
+]
+},
+"nar": "Care Groups are an optional part of a CBIO plus project. Where they are used, two more roles appear.\nThe first is the Care Group Volunteer. She is usually a mother. She is chosen by the mothers she will serve, or by community leaders. She serves the households close to her own home. In this course that means about eight to fifteen households, and never more than fifteen. Ten to twelve works better than fifteen.\nEvery two weeks she meets with the other volunteers in her Care Group. A Care Group has between six and sixteen volunteers. At the meeting she learns one lesson. She then passes that lesson to her households, in a small group or home by home. She also asks about new pregnancies, births and deaths, and reports them at the next meeting. She does not need to read or write to do this. She can report by word of mouth.\nThe second role is the promoter. The promoter leads the Care Group meeting, teaches the lesson, writes down the births and deaths that volunteers report, and visits volunteers to watch and support their work. The promoter is paid.\nIn many CBIO plus projects the CHW is the promoter. Each CHW leads one Care Group in his or her own community. In other projects the promoter is a separate worker. A full-time promoter can lead five to nine Care Groups, and never more than nine. A part-time promoter who lives in the community leads one or two."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Why Care Group Volunteers are not paid",
+"points": [
+"The work is limited to a few hours a week",
+"Paying some women in a community has caused jealousy and suspicion",
+"What keeps volunteers working: feeling connected, valued and effective"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Volunteer: Three to four hours a week; Close to home; Chosen by neighbors; Recognized, not paid",
+"",
+"Paid worker: Eight hours a week or more; Records and reports; Travels across the area; Salary or stipend"
+]
+},
+"nar": "Care Group Volunteers are not paid. This is a design choice, and it has limits.\nThe first reason is the size of the job. A volunteer works about three to four hours a week, close to her own home. That is a fair amount to ask. If the work grows to eight hours a week or more, it is appropriate to pay. So the rule runs both ways. If you do not pay, you must keep the job small.\nThe second reason comes from experience. In one project area in Uganda, an organization tried paying volunteers a small sum for each lesson. Other mothers asked why they were not paid for attending. Rumors spread about how much the volunteers really received. The payments had to stop in that area. A nearby area with unpaid volunteers continued without trouble.\nNot everyone agrees about volunteer work. Some people argue that relying on unpaid women takes advantage of them. Take that concern seriously. It is one more reason to keep the hours low.\nWhat keeps volunteers working is not money. Volunteers stay when they feel connected to each other and to the promoter, when they feel valued, and when they can see that their work has results. Low-cost recognition helps. Examples are praise that names what the volunteer did well, a certificate, a yearly celebration, and work tools such as a bag or a badge. Costly gifts are discouraged, because they cannot be kept up."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The supervisor",
+"points": [
+"Supports about 8 to 10 CHWs",
+"Watches work in the field with a checklist and gives feedback",
+"Trains and retrains",
+"Checks reports and leads the analysis of data"
+],
+"visual": {
+"type": "icon",
+"args": [
+"nurse ; clipboard"
+]
+},
+"nar": "The supervisor is the link between the CHWs and the manager. In many projects the supervisor is a nurse. In others the supervisor is a former CHW who was a natural leader among the others.\nOne supervisor supports about eight to ten CHWs.\nThe supervisor's main work is in the field, not in the office. The supervisor goes with a CHW on home visits and to group meetings, watches the work with a checklist, and gives feedback straight away. A CHW who is struggling gets more visits. A supervisor may also pair a weaker CHW with a stronger one, so that they learn from each other.\nThe supervisor trains CHWs and volunteers, and repeats the training when the checklists show a gap. The supervisor plans the month's work with the CHWs at a monthly meeting.\nThe supervisor also looks after the quality of the data. This means checking that monthly reports are complete and on time, visiting a few households to confirm what was recorded, and leading the CHWs in looking at their own numbers, such as how many households were visited and how many children died.\nA good supervisor asks two questions. Are we doing the right things? And are we doing these things right?"
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "The manager",
+"points": [
+"One manager for each program area",
+"Supports the supervisors and reviews their checklists and reports",
+"Uses the data to decide and to adjust the plan",
+"Keeps the relationship with the Ministry of Health and funders"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard ; chart"
+]
+},
+"nar": "Each program area has one manager. In a larger project, field coordinators stand between the manager and the supervisors. Each coordinator supports about eight to ten supervisors.\nThe manager makes sure the project is reaching its goals. The manager does not do this from a desk. The manager visits the field, joins some training sessions and some home visits, and makes spot checks.\nThe manager reviews the results of the supervisors' checklists and makes sure problems are followed up. The manager reads the reports before they go to the Ministry of Health and to funders. With the supervisors, the manager uses the data to make decisions and to change the plan when results fall short.\nThe manager leads the yearly evaluation and the yearly plan. The manager reviews the financial reports, so that money is spent in line with the goals.\nThe manager also keeps the relationships that the project depends on. These are with the Ministry of Health, with funders, and with community leaders. And the manager looks ahead to future funding.\nIn Module 3 you met a warning sign: a manager who does not know this year's rates. A manager in a CBIO plus project knows the vision and knows the details."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Birthing center staff",
+"points": [
+"An optional part of a project",
+"Trained staff approved by the Ministry of Health attend normal births",
+"They recognize problems, give first care and refer",
+"Traditional birth attendants bring women in and stay with them"
+],
+"visual": {
+"type": "icon",
+"args": [
+"bed ; nurse"
+]
+},
+"nar": "A community birthing center is an optional part of a CBIO plus project. Module 16 covers it in full. Here is who works there.\nBirths are attended by trained health staff who are approved by the Ministry of Health. In Guatemala these are auxiliary nurses. They attend normal births. They recognize a problem early, give first care, and refer the woman to a hospital. Staff never attend a birth alone. The center is open day and night, every day.\nA supervising nurse supports the staff, checks quality with a checklist, and gives refresher training. One supervising nurse can cover two centers that are close to each other.\nIn Guatemala, each center also has support women. They are paid local women who stay with the mother and speak for her.\nTraditional birth attendants are part of the team. Their role changes. They follow pregnancies in the community, bring women to the center when labor starts, and help the staff during the birth. In Guatemala they did more than anyone else to persuade families to use the center.\nThe CHW or promoter links the center to the community."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "Community leaders, health committees and government staff",
+"points": [
+"The health committee is chosen by the community",
+"It supports the workers, helps choose volunteers and shares results",
+"Government health staff receive referrals and reports"
+],
+"visual": {
+"type": "icon",
+"args": [
+"leader ; handshake"
+]
+},
+"nar": "A CBIO plus project is a partnership with the community and with the government health service. Both have roles in the structure.\nMost communities have a health committee, or can form one. Its members are chosen by the community. Usually one member is asked to follow the health work closely.\nThe committee supports the CHW and the volunteers and helps solve hard cases. It helps choose volunteers. It takes part in reviewing how the CHW and volunteers are doing. It meets the workers each month or each quarter. It shares results with the whole community and makes sure current figures are posted where people can see them. It speaks to local officials to ask for resources. In some places a committee member keeps the record of births and deaths, or organizes transport in an emergency.\nThe committee is sometimes called the guarantor of the community's access to services. That means it speaks up when services fail.\nGovernment health staff are the third partner. The health facility receives the mothers and children that CHWs refer. The district health office receives the project's reports. Government rules decide what CHWs may do. In some projects, government nurses act as supervisors. This is a contribution from the government service."
+},
+{
+"id": "s11",
+"sec": "teach",
+"title": "How information moves",
+"points": [
+"Lessons travel down",
+"Reports of pregnancies, births and deaths travel up",
+"Results go back to the community"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Down: the supervisor teaches the CHW ; The CHW or promoter teaches the volunteers ; Each volunteer teaches her households ; Up: a household tells the volunteer about a pregnancy, birth or death ; The volunteer reports it at the next meeting ; The CHW records it and reports each month ; The supervisor and manager analyze, then share results with the community and the Ministry of Health"
+]
+},
+"nar": "Information moves through the structure in two directions.\nLessons travel down. The supervisor teaches the CHWs. The CHW or promoter teaches the volunteers at the Care Group meeting. Each volunteer teaches her households. Volunteers aim to reach every one of their households each month. So within a month, one lesson can reach every household with a pregnant woman or a young child.\nReports travel up. A volunteer visits her households and learns that a neighbor is pregnant, that a baby has been born, or that someone has died. She reports it at the next Care Group meeting. She can do this by word of mouth. The CHW or promoter writes it in the register. Each month the CHW reports to the supervisor. The supervisor and the manager put the reports together and study them.\nThen the results go back. The project shares its results with the health committee and the community, and reports to the Ministry of Health.\nIn a project without Care Groups, the path is shorter. The CHW learns of each event during home visits and from community members.\nIf one link in this line is weak, messages do not arrive and deaths are missed. That is why each level supervises the next."
+},
+{
+"id": "s12",
+"sec": "teach",
+"title": "The same structure in other health areas",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; chw"
+]
+},
+"table": [
+[
+"Role in a maternal and child health project",
+"Name in the cardiometabolic project"
+],
+[
+"Care Group Volunteer, serving about 8 to 15 households",
+"Leader Neighbor, serving about 15 households"
+],
+[
+"CHW who leads a Care Group",
+"Leader Neighbor Trainer, who leads a Care Group of about seven Leader Neighbors"
+],
+[
+"Supervisor, often a nurse",
+"Community Health Officer or nurse, who trains and supervises the trainers"
+]
+],
+"nar": "This structure is not only for maternal and child health. CBIO plus can be applied to other health problems. One example is cardiometabolic disease, which means high blood pressure, diabetes and related conditions.\nIn a cardiometabolic project in Ghana, the levels are the same and the names differ. A Leader Neighbor serves about fifteen households near her home. She visits them, counsels, measures blood pressure, and refers people with high readings. A Leader Neighbor Trainer leads a Care Group of about seven Leader Neighbors, which meets every two weeks. Community Health Officers or nurses from the government service train and supervise the trainers and confirm the measurements.\nSo the Leader Neighbor does the job of a Care Group Volunteer, and the Leader Neighbor Trainer does the job of the CHW.\nThe examples in this course come from maternal and child health. The roles and the reasoning apply in the same way to other health areas."
+},
+{
+"id": "s13",
+"sec": "practice",
+"title": "Practice: match each role to its work",
+"acts": [
+{
+"type": "match",
+"comp": [
+"4.1"
+],
+"q": "Match each role to its main work.",
+"why": "Each level has its own work. The volunteer is closest to the household. The CHW visits and records. The supervisor watches and coaches. The manager decides and connects. The committee speaks for the community.",
+"pairs": [
+[
+"Care Group Volunteer",
+"Passes one lesson at a time to nearby households and reports births and deaths"
+],
+[
+"Community Health Worker",
+"Makes the scheduled home visits and keeps the registers"
+],
+[
+"Promoter",
+"Leads the Care Group meeting and records what volunteers report"
+],
+[
+"Supervisor",
+"Watches work in the field with a checklist and gives feedback"
+],
+[
+"Manager",
+"Reviews results, adjusts the plan and keeps relations with the Ministry of Health"
+],
+[
+"Community health committee",
+"Helps choose volunteers and shares results with the community"
+],
+[
+"Traditional birth attendant",
+"Brings women in labor to the birthing center and stays with them"
+]
+]
+},
+{
+"type": "sort",
+"comp": [
+"4.2"
+],
+"q": "Sort each role. Is it paid, or voluntary?",
+"why": "CHWs, promoters, supervisors and birthing center staff do many hours of work each week and are paid. Care Group Volunteers work a few hours a week and are not paid. Committee members are chosen by their community and serve without pay.",
+"cats": [
+"Paid or given a stipend",
+"Voluntary"
+],
+"items": [
+[
+"Community Health Worker",
+0
+],
+[
+"Promoter",
+0
+],
+[
+"Supervisor",
+0
+],
+[
+"Birthing center nurse",
+0
+],
+[
+"Support woman at a birthing center",
+0
+],
+[
+"Care Group Volunteer",
+1
+],
+[
+"Member of the community health committee",
+1
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Match each role to the work that belongs to it. Then sort the roles into paid and voluntary."
+},
+{
+"id": "s14",
+"sec": "practice",
+"title": "Practice: paid workers or volunteers?",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"4.5"
+],
+"q": "Who should make the home visits?",
+"paths": [
+"M"
+],
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "Your project covers 40 communities. Each mother is to receive eleven scheduled home visits of about an hour, with a check for danger signs, a referral when needed, and a record in the register. Money is short.",
+"who": "Finance officer",
+"say": "\"Volunteers are free. Let the Care Group Volunteers make all the visits and we can drop the CHWs.\"",
+"ch": [
+[
+"Agree. Volunteers know the families best",
+"allvol"
+],
+[
+"Keep paid CHWs for the scheduled visits and the registers. Keep volunteers for lessons and for reporting births and deaths",
+"split"
+],
+[
+"Drop the volunteers and let CHWs do everything",
+"allchw"
+]
+]
+},
+"allvol": {
+"id": "allvol",
+"end": "bad",
+"title": "The volunteers are overloaded",
+"text": "Hour-long visits with records for every mother take far more than three to four hours a week. Many volunteers cannot read or write, so the registers have gaps. Within months, volunteers stop. The work was too large to ask without pay."
+},
+"split": {
+"id": "split",
+"end": "good",
+"title": "Each level does the work that fits it",
+"text": "Paid CHWs do the work that takes many hours and needs records. Volunteers do a small job close to home: one lesson at a time, and news of pregnancies, births and deaths. Each role is the right size for the person who holds it."
+},
+"allchw": {
+"id": "allchw",
+"end": "bad",
+"title": "The CHWs cannot reach every home often enough",
+"text": "Without volunteers, each CHW must also carry every lesson to every household and find every birth and death alone. Either you hire many more CHWs, or contact with families becomes rare. Volunteers let a few paid workers reach many households."
+}
+}
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "A Care Group Volunteer cannot read or write. How does she report a birth?",
+"why": "Volunteers report by word of mouth. The promoter or CHW who leads the meeting writes the report in the register.",
+"opts": [
+{
+"t": "She tells the promoter or CHW at the next Care Group meeting, and that person records it",
+"ok": true
+},
+{
+"t": "She cannot report it, so the CHW must find every birth alone",
+"ok": false
+},
+{
+"t": "She asks a neighbor's child to fill in the register for her",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Now a decision for managers. Read the case and choose."
+},
+{
+"id": "s15",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if volunteers ask to be paid?",
+"a": "First count their hours. If the job has grown beyond a few hours a week, make it smaller. Give recognition that costs little: praise for specific work, certificates, a yearly celebration, work tools. If the work truly needs eight hours a week or more, it should be a paid role."
+},
+{
+"q": "What if one CHW is much weaker than the others?",
+"a": "The supervisor visits that CHW more often and uses the checklist to find the gap. The supervisor can also pair the weaker CHW with a stronger one for a time."
+},
+{
+"q": "What if a community has no health committee?",
+"a": "Help the community form one, with members the community chooses. Ask that one member follow the health work closely. Module 6 covers this."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three problems that managers and supervisors meet."
+},
+{
+"id": "s16",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "Who makes the scheduled home visits and keeps the registers in a CBIO+ maternal and child health project?",
+"why": "The CHW is paid to do the work that takes many hours and needs records.",
+"opts": [
+{
+"t": "The Community Health Worker",
+"ok": true
+},
+{
+"t": "The Care Group Volunteer",
+"ok": false
+},
+{
+"t": "The manager",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "What is the main work of a Care Group Volunteer?",
+"why": "The volunteer has a small job close to home: teaching and reporting.",
+"opts": [
+{
+"t": "To pass one lesson at a time to nearby households and to report pregnancies, births and deaths",
+"ok": true
+},
+{
+"t": "To treat sick children at home",
+"ok": false
+},
+{
+"t": "To supervise the Community Health Workers",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "About how many CHWs does one supervisor support?",
+"why": "With about eight to ten CHWs, a supervisor can visit each one often enough.",
+"opts": [
+{
+"t": "Eight to ten",
+"ok": true
+},
+{
+"t": "Two to three",
+"ok": false
+},
+{
+"t": "Thirty to forty",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "Where does a supervisor do most of his or her work?",
+"why": "Supervision means going with workers, watching, and coaching. Reports matter, but they are not the main work.",
+"opts": [
+{
+"t": "In the field, watching work with a checklist and giving feedback",
+"ok": true
+},
+{
+"t": "In the office, typing reports",
+"ok": false
+},
+{
+"t": "At the district office, in meetings",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "Which of these is a role of the community health committee?",
+"why": "The committee is chosen by the community. It supports the workers and speaks for the community.",
+"opts": [
+{
+"t": "Helping to choose volunteers and sharing results with the community",
+"ok": true
+},
+{
+"t": "Paying the salaries of CHWs",
+"ok": false
+},
+{
+"t": "Attending births at the birthing center",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "About how many hours a week does a Care Group Volunteer generally work?",
+"why": "Three to four hours a week is a fair amount to ask of a volunteer.",
+"opts": [
+{
+"t": "Three to four",
+"ok": true
+},
+{
+"t": "Ten to twelve",
+"ok": false
+},
+{
+"t": "Twenty or more",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "At about how many hours a week is it appropriate to pay a worker?",
+"why": "The course's guide is that work of eight hours a week or more should be paid.",
+"opts": [
+{
+"t": "Eight hours or more",
+"ok": true
+},
+{
+"t": "One hour",
+"ok": false
+},
+{
+"t": "Only at forty hours",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "In one project area, volunteers were paid a small sum for each lesson. What happened?",
+"why": "Other mothers asked why they were not paid, and rumors spread about the amounts. A nearby area with unpaid volunteers continued without trouble.",
+"opts": [
+{
+"t": "Jealousy and rumors grew, and the payments had to stop",
+"ok": true
+},
+{
+"t": "Attendance at lessons doubled",
+"ok": false
+},
+{
+"t": "The Ministry of Health took over the payments",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.2"
+],
+"q": "What helps volunteers keep working?",
+"why": "Volunteers stay when they have good relationships, when their work is noticed, and when they can see results.",
+"opts": [
+{
+"t": "Feeling connected, valued and effective, with low-cost recognition",
+"ok": true
+},
+{
+"t": "Costly gifts each month",
+"ok": false
+},
+{
+"t": "Fines for missing a meeting",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "A task needs hour-long visits to every mother, with written records. Who should do it?",
+"paths": [
+"M"
+],
+"why": "Work that takes many hours and needs records belongs to a paid worker.",
+"opts": [
+{
+"t": "A paid Community Health Worker",
+"ok": true
+},
+{
+"t": "An unpaid Care Group Volunteer",
+"ok": false
+},
+{
+"t": "A member of the health committee",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.5"
+],
+"q": "A manager wants volunteers to do more. What should the manager check first?",
+"paths": [
+"M"
+],
+"why": "If volunteers are not paid, the job must stay small.",
+"opts": [
+{
+"t": "That the job stays within a few hours a week",
+"ok": true
+},
+{
+"t": "That the volunteers own a phone",
+"ok": false
+},
+{
+"t": "That the volunteers have finished secondary school",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.1"
+],
+"q": "In the cardiometabolic project, which role does the work of a Care Group Volunteer?",
+"why": "The Leader Neighbor serves the households near her home. The Leader Neighbor Trainer leads the group, as the CHW does.",
+"opts": [
+{
+"t": "The Leader Neighbor",
+"ok": true
+},
+{
+"t": "The Community Health Officer",
+"ok": false
+},
+{
+"t": "The Leader Neighbor Trainer",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s17",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 4 has a one-page table of the roles: who each person is, what each does, who supports them, and whether the role is paid. It also has the staffing steps from the next lesson.\nIn the next lesson you will use these roles to build a staffing structure for a population of thirty thousand people."
+}
+],
+"module": 4,
+"title": "Who does what: the roles in a CBIO+ project",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2369
+}

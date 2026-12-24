@@ -440,7 +440,7 @@
 ]
 },
 "cap": "Well done. You finished lesson one.",
-"nar": "Well done. You have finished the first lesson.\nRemember three things. We count every home. We visit every home. We check that health gets better.\nYour supervisor has a picture page for this module. Ask to see it.\nIn your next lesson, you will learn about your team: who supports you, and whom you support."
+"nar": "Well done. You have finished the first lesson.\nRemember three things. We count every home. We visit every home. We check that health gets better.\nYour supervisor has a page for this module. Ask to see it.\nIn your next lesson, you will learn about your team: who supports you, and whom you support."
 }
 ],
 "module": 1,
@@ -449,5 +449,5 @@
 "C"
 ],
 "kind": "chw",
-"words": 938
+"words": 937
 }

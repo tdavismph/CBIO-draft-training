@@ -75,5 +75,20 @@
   "jobaid": "done",
   "guide": "done",
   "bank": "done"
+ },
+ "m04-l1": {
+  "status": "checked"
+ },
+ "m04-l2": {
+  "status": "checked"
+ },
+ "m04-c1": {
+  "status": "checked"
+ },
+ "mod04": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done",
+  "bank": "done"
  }
 }

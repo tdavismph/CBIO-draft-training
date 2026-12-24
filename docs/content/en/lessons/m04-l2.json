@@ -1,0 +1,783 @@
+{
+"id": "m04-l2",
+"comps": [
+"4.3",
+"4.4"
+],
+"sources": [
+"CBIO+ Project Budget Calculator (14 December 2026), maternal and child health defaults and formulas: 5 persons per household; 100 households per community; one paid or stipended CHW per 100 households; one coordinator per seven communities; birth rate of 30 per 1,000; about 9 enrolled women per volunteer; 10 volunteers per Care Group; one or two Care Groups per part-time promoter.",
+"Example work plan for a 24-month CBIO+ maternal and child health project (CBIO-MCH-Register repository): about 12,000 people in 2,400 households in 8 communities; 960 enrolled households; 8 CHWs, each leading one Care Group of 12 volunteers; one supervisor.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9, \"Estimate human resource needs\" (p. 94): the questions to ask, the factors that change the ratio, and the examples from Haiti and Bolivia; supervisors for eight to ten CHWs; coordinators for eight to ten supervisors.",
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 3 and Lesson 5: no more than 15 households per volunteer and 10 to 12 works better; 6 to 16 volunteers in a Care Group; the furthest home about 45 minutes' walk; no more than one hour's walk to the meeting; no more than nine Care Groups per promoter.",
+"Ira Stollak's comment 2 on the outline (20 November 2026): staffing varies with how dispersed the population is and the transport available; distinguish staff paid by the implementer from in-kind staff.",
+"Handover note of 22 December 2026: eleven scheduled home visits of 60 minutes; about 8 to 15 households per volunteer, with 15 the ceiling.",
+"CBIO Lecture Transcripts, Lecture 04, 23:45: volunteers work three to four hours a week."
+],
+"unverified": [
+"The lesson calls the Budget Calculator's default ratios \"planning ratios\". The calculator states that they are planning-level estimates. Whether they should be the course's standard ratios is for review.",
+"\"About four households in ten have a pregnant woman or a child under two\" is arithmetic from the Budget Calculator's defaults (about 2,300 enrolled women among 6,000 households) and the example work plan (960 of 2,400). It is not stated in a source and will differ by area.",
+"The estimate of visits per month (enrolled women, times eleven visits, divided by about 30 months from the second trimester to the child's second birthday) was worked out for this lesson from the visit schedule. No source gives a CHW workload figure. For review.",
+"The two arrangements, \"the CHW leads the Care Group\" and \"a separate promoter leads the Care Group\", are taken from the example work plan and the Budget Calculator. No source compares them.",
+"The mountain scenario and its model answer apply the 2005 manual's factors and the 2014 Care Group criteria to an invented case."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Last lesson: the roles",
+"This lesson: how many of each",
+"Five steps, from population to supervisors",
+"How to adjust for distance, terrain and housing density"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "In the last lesson you learned what each role does. This lesson is about numbers. How many CHWs, volunteers and supervisors does a population need?\nYou will work through five steps, starting from the size of the population. You will use a set of planning ratios. A ratio here means the number of households or workers that one person can serve or support.\nThen you will learn how to change those ratios when homes are far apart, when the land is hard to cross, or when people live close together.\nAt the end you will build a staffing structure for a population of thirty thousand people. You will use the same numbers again in Module 5, when you prepare a budget."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "30,000 people, 5 people per household, one CHW for every 100 households. How many CHWs?",
+"why": "30,000 divided by 5 gives 6,000 households. 6,000 divided by 100 gives 60 CHWs.",
+"opts": [
+{
+"t": "60",
+"ok": true
+},
+{
+"t": "300",
+"ok": false
+},
+{
+"t": "6,000",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this before the lesson explains it. A wrong answer costs nothing.\nAn area has thirty thousand people. The average household has five people. The project plans one CHW for every one hundred households.\nHow many CHWs does the project need?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Start from the families, not from the budget",
+"points": [
+"Staffing follows from the services and the population",
+"The ratio must be practical where you work"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Which services will each level give? ; How many families need them, and how often? ; How many families can one worker reach in a month? ; Is that ratio practical in this place?"
+]
+},
+"nar": "Many projects start with a sum of money and ask how many workers it will pay for. CBIO plus starts from the other end. The aim is to reach every household, so staffing starts from the families.\nAsk four questions with your team.\nOne. Which services will each level of worker give? For example, CHWs make the scheduled home visits, and volunteers pass on lessons.\nTwo. How many families need those services, and how often? This depends on the size of the group you serve, such as pregnant women and children under two.\nThree. How many families can one worker reach in a month, through home visits and group meetings?\nFour. Is that ratio practical in this place? A number that works in a crowded town may fail in the mountains.\nOnly when you have a structure that can reach every household do you work out what it requires. If the result is more than you can fund, serve a smaller area well. Do not thin out the workers until they can no longer reach every home."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The planning ratios",
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"table": [
+[
+"What",
+"Planning ratio",
+"Limits"
+],
+[
+"People in a household",
+"5",
+"Use your own census figure"
+],
+[
+"Households for one CHW",
+"100",
+"Often one CHW for each community"
+],
+[
+"CHWs for one supervisor",
+"8",
+"8 to 10"
+],
+[
+"Enrolled women for one Care Group Volunteer",
+"10",
+"8 to 15. Never more than 15"
+],
+[
+"Volunteers in one Care Group",
+"10",
+"6 to 16"
+],
+[
+"Care Groups for one promoter",
+"1 or 2 if part-time",
+"Never more than 9, even if full-time"
+],
+[
+"Supervisors for one field coordinator",
+"8",
+"8 to 10"
+]
+],
+"nar": "This table gives the planning ratios used in this course. They come from the CBIO plus Budget Calculator, from the Care Group manual, and from the CBIO manual.\nThey are starting points. Each project replaces them with its own figures as soon as it has them. The table also shows the limits. A planning ratio can move within its limits. It should not go outside them.\nRead the rows. A household has about five people. One CHW serves about one hundred households, which is often one community. One supervisor supports about eight CHWs. One Care Group Volunteer serves about ten enrolled women, and never more than fifteen. A Care Group has about ten volunteers, and always between six and sixteen. A part-time promoter leads one or two Care Groups. One field coordinator supports about eight supervisors.\nAn enrolled woman is a pregnant woman or a mother of a child under two who takes part in the home visits and Care Group lessons.\nThe next slides apply these ratios to thirty thousand people."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Steps 1 and 2: households and CHWs",
+"points": [
+"Step 1: population divided by people per household",
+"Step 2: households divided by households per CHW",
+"Round up, never down"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Population: 30,000 ; Divide by 5 people per household: 6,000 households ; Divide by 100 households per community: 60 communities ; One CHW for every 100 households: 60 CHWs"
+]
+},
+"nar": "Step one. Find the number of households. Divide the population by the number of people in a household. Thirty thousand divided by five is six thousand households.\nBefore the census you will have to use an estimate for household size. After the census you will know the real number of households, and you will use that.\nStep two. Find the number of CHWs. Divide the households by the number of households one CHW serves. Six thousand divided by one hundred is sixty CHWs.\nIf communities have about one hundred households each, this gives one CHW for each community. That is the usual arrangement. Real communities are not all the same size. A community of forty households still needs its own worker, or must share one with a close neighbor. A community of three hundred may need more than one.\nWhen a division does not come out even, round up. If the answer is seven and a half, you need eight. If you round down, some households have no worker, and the census-based promise is broken."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Step 3: who will be enrolled",
+"points": [
+"Home visits and Care Groups serve pregnant women and mothers of children under two",
+"The number depends on the birth rate",
+"After the census, use the real count"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Population: 30,000 ; Births each year at 30 per 1,000 people: 900 ; Pregnant women and mothers of children under two: about 2,300 ; About four households in ten"
+]
+},
+"nar": "Step three. Find how many women will be enrolled.\nThe census covers every household. But in a maternal and child health project, the scheduled home visits and the Care Group lessons are for pregnant women and for mothers of children under two. You need to know how many there are.\nBefore the census, estimate from the birth rate. The birth rate is the number of births in a year for every one thousand people. The Budget Calculator uses thirty births for every one thousand people as a rough figure for Africa south of the Sahara. For thirty thousand people, that is nine hundred births a year.\nFrom the births, the calculator estimates the number of pregnant women and of mothers with a child under two. For thirty thousand people the answer is about two thousand three hundred women.\nThat is about four households in every ten. The figure will be higher where the birth rate is higher, and lower where it is lower.\nAfter the census you will not need an estimate. The census lists every pregnant woman and every child under two by name."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Step 4: volunteers and Care Groups",
+"points": [
+"Skip this step if the project has no Care Groups",
+"Volunteers: enrolled women divided by women per volunteer",
+"Care Groups: volunteers divided by volunteers per group"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Enrolled women: 2,300 ; Divide by 10 women per volunteer: 230 Care Group Volunteers ; Divide by 10 volunteers per group: 23 Care Groups ; Decide who leads each group: the CHW or a promoter"
+]
+},
+"nar": "Step four applies to projects that use Care Groups. If yours does not, go to step five.\nFind the number of Care Group Volunteers. Divide the enrolled women by the number each volunteer serves. Two thousand three hundred divided by ten is two hundred and thirty volunteers.\nThen find the number of Care Groups. Divide the volunteers by the number in each group. Two hundred and thirty divided by ten is twenty-three Care Groups.\nNow decide who leads each group. There are two arrangements.\nIn the first, the CHW leads the Care Group in his or her own community. This fits when a community is large enough to have six or more volunteers of its own. In one example plan, each community has about three hundred households and one hundred and twenty enrolled women. That gives twelve volunteers, which is one Care Group for each CHW.\nIn the second, a promoter leads the Care Group, and volunteers come from two or three small communities close together. This fits when each community has only a few volunteers. With one hundred households in a community, there are about forty enrolled women and four volunteers. Four is too few for a group. A part-time promoter leads one or two such groups.\nCheck the walking distance. No woman should walk more than about an hour to a Care Group meeting."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Step 5: supervisors and managers",
+"points": [
+"Supervisors: CHWs divided by 8",
+"One manager for the program area",
+"In a larger project: a field coordinator for each 8 to 10 supervisors"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"1 manager ; 8 supervisors ; 60 CHWs ; 230 Care Group Volunteers ; 6,000 households"
+]
+},
+"nar": "Step five. Find the number of supervisors.\nDivide the CHWs by the number one supervisor supports. Sixty divided by eight is seven and a half. Round up to eight supervisors.\nIf you use ten CHWs for each supervisor, you need six. If you count as the Budget Calculator does, one coordinator for every seven communities, you need nine. So the answer for thirty thousand people is between six and nine. Eight is a sound plan.\nIf separate promoters lead the Care Groups, they need supervision too. Count them with the CHWs when you work out supervisors.\nThe program area has one manager. In a larger project, a field coordinator supports each group of eight to ten supervisors, and the manager supports the coordinators.\nThe picture shows the finished structure. One manager. Eight supervisors. Sixty CHWs. Two hundred and thirty Care Group Volunteers in twenty-three Care Groups. Six thousand households, of which about two thousand three hundred have an enrolled woman.\nAdd to this the people the project does not pay: the health committees in sixty communities, and the government health staff who receive referrals. Add the birthing center staff if the project has a center."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Check the workload of each CHW",
+"points": [
+"Each enrolled woman receives eleven visits over about 30 months",
+"40 enrolled women: about 15 visits a month",
+"120 enrolled women: about 44 visits a month",
+"Add travel, records, meetings and the Care Group"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Enrolled women, times 11 visits, divided by 30 months, gives visits each month"
+]
+},
+"nar": "A ratio is only sound if one person can do the work. So check the workload.\nEach enrolled woman receives eleven scheduled visits of about sixty minutes, from the second three months of pregnancy until the child is two. That is a period of about thirty months.\nTo estimate the visits a CHW makes each month, multiply the enrolled women by eleven and divide by thirty.\nA CHW with one hundred households has about forty enrolled women. Forty times eleven is four hundred and forty. Divided by thirty, that is about fifteen visits a month.\nA CHW with three hundred households has about one hundred and twenty enrolled women. That gives about forty-four visits a month.\nEach visit takes an hour. Then add the time to walk or ride between homes, the time for records, the monthly meeting with the supervisor, and the Care Group meetings if the CHW leads a group. Add extra visits to sick children and newborns.\nThe first CHW has a part-time job. The second has a much larger one. Both arrangements are in use. What matters is that the hours fit the person, and that the pay or stipend fits the hours.\nThis estimate was worked out for this course. Test it against what your own CHWs record."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "Adjust for distance, terrain and density",
+"points": [
+"Scattered homes and hard terrain: fewer households for each worker",
+"Dense housing and easy travel: more households for each worker",
+"A volunteer's furthest home: about 45 minutes' walk"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Fewer households for each worker: Homes far apart; Mountains, rivers, poor paths; Workers travel on foot; Many services given at each visit",
+"",
+"More households for each worker: Homes close together; Easy travel or good transport; Many able volunteers to help; Fewer services given at each visit"
+]
+},
+"nar": "The planning ratios assume an average rural area. Your area may be different. Four things change how many households one worker can serve.\nThe first is how far apart the homes are. The second is the land: mountains, rivers and poor paths slow every journey. The third is how the worker travels: on foot, by bicycle or by motorbike. The fourth is how much the worker does at each visit, and how many volunteers help.\nPast projects show how wide the range is. In one program in Haiti, each health agent served about two hundred and fifty households. In another program in Haiti, each CHW served about fifty families. In Bolivia, each CHW served about two hundred and seventy-five families, helped by part-time volunteers. Each ratio fitted its place and its services.\nSo when homes are scattered or travel is hard, give each CHW and each supervisor fewer households. When homes are close together, as in a town, one worker can serve more.\nFor volunteers there is a simple test. The furthest home a volunteer serves should be no more than about forty-five minutes' walk from her own. If it is further, give her fewer households, or choose another volunteer who lives nearer.\nSupervisors need the same care. A supervisor who needs half a day to reach one CHW cannot support ten."
+},
+{
+"id": "s11",
+"sec": "teach",
+"title": "Count everyone, whoever pays",
+"points": [
+"Some staff are paid by the project",
+"Some are paid by the government or a partner",
+"Volunteers and committee members are not paid",
+"All of them belong in the structure"
+],
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; clinic"
+]
+},
+"nar": "A staffing structure lists everyone who does the work, not only the people the project pays.\nSort the people into three groups.\nThe first group is paid by the project: CHWs, promoters, supervisors and the manager.\nThe second group is paid by someone else. A government nurse who supervises CHWs, or the staff of a government health facility, are examples. Their work is a contribution to the project. The Budget Calculator records this kind of contribution separately, and Module 5 shows you how.\nThe third group is not paid: Care Group Volunteers and members of health committees.\nWrite all three groups into your structure, with a name beside each role where you can. If a role depends on a government nurse, agree it with the district health office before you rely on it. If a role has no person, the structure has a gap.\nRemember the time needed for training and supervision. Every person in the structure must be trained and visited. Two hundred and thirty volunteers need twenty-three Care Group meetings every two weeks."
+},
+{
+"id": "s12",
+"sec": "teach",
+"title": "Five tests of a structure",
+"points": [
+"Test your structure before you budget for it",
+"Test it again after the census"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Every household belongs to a named worker ; No volunteer serves more than 15 households, and the furthest is about 45 minutes' walk ; Every Care Group has 6 to 16 volunteers ; Every supervisor supports about 8 to 10 CHWs ; Volunteers' work fits in three to four hours a week"
+]
+},
+"nar": "Before you budget for a structure, put it through five tests.\nOne. Does every household belong to a named worker? Look at the map. No community should be left between two workers.\nTwo. Does any volunteer serve more than fifteen households, or have to walk more than about forty-five minutes to the furthest one?\nThree. Does every Care Group have between six and sixteen volunteers? A group of this size lets every volunteer take part in the lesson.\nFour. Does every supervisor support about eight to ten CHWs, and can the supervisor reach each of them?\nFive. Does the volunteers' work fit in three to four hours a week?\nIf the structure fails a test, change it before you start.\nThen test it again after the census. The census replaces every estimate with a count. You will know the real number of households in each community and the real number of pregnant women and young children. Some communities will need another volunteer. Some CHW areas will need to be redrawn. This is normal. The first structure is a plan. The census turns it into the real one."
+},
+{
+"id": "s13",
+"sec": "practice",
+"title": "Practice: build a structure for 30,000 people",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "Build the staffing structure for this area.",
+"why": "Households: 30,000 / 5 = 6,000. CHWs: 6,000 / 100 = 60. Supervisors: 60 / 8 = 7.5, rounded up to 8. Volunteers: 2,300 / 10 = 230. Care Groups: 230 / 10 = 23.",
+"fields": [
+{
+"label": "Households",
+"ans": 6000.0,
+"tol": 0.5,
+"unit": "households"
+},
+{
+"label": "Community Health Workers",
+"ans": 60.0,
+"tol": 0.5,
+"unit": "CHWs"
+},
+{
+"label": "Supervisors",
+"ans": 8.0,
+"tol": 0.5,
+"unit": "supervisors"
+},
+{
+"label": "Care Group Volunteers",
+"ans": 230.0,
+"tol": 0.5,
+"unit": "volunteers"
+},
+{
+"label": "Care Groups",
+"ans": 23.0,
+"tol": 0.5,
+"unit": "groups"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "A CHW serves 300 households. About four in ten have an enrolled woman. How many enrolled women is that, and about how many scheduled visits each month?",
+"why": "300 x 4 / 10 = 120 enrolled women. 120 x 11 = 1,320 visits over 30 months. 1,320 / 30 = 44 visits a month.",
+"fields": [
+{
+"label": "Enrolled women",
+"ans": 120.0,
+"tol": 0.5,
+"unit": "women"
+},
+{
+"label": "Visits each month (women x 11 / 30)",
+"ans": 44.0,
+"tol": 1.0,
+"unit": "visits"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"table": [
+[
+"Your area",
+"Figure"
+],
+[
+"Population",
+"30,000"
+],
+[
+"People in a household",
+"5"
+],
+[
+"Households for one CHW",
+"100"
+],
+[
+"CHWs for one supervisor",
+"8"
+],
+[
+"Enrolled women (estimate)",
+"2,300"
+],
+[
+"Enrolled women for one volunteer",
+"10"
+],
+[
+"Volunteers in one Care Group",
+"10"
+]
+],
+"nar": "Now build the structure yourself. Use the figures in the table. Round up when a division does not come out even."
+},
+{
+"id": "s14",
+"sec": "practice",
+"title": "Practice: adjust the structure",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"4.4"
+],
+"q": "A mountain district",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "Your thirty thousand people live in a mountain district. Homes are spread along ridges and valleys. There are no roads between most communities, and workers travel on foot. A walk between two homes can take forty minutes.",
+"who": "Supervisor",
+"say": "\"The plan says one CHW for a hundred households and ten households for each volunteer. Do we keep those numbers here?\"",
+"ch": [
+[
+"Yes. The ratios are the standard, so keep them",
+"keep"
+],
+[
+"Lower the ratios: fewer households for each CHW and each volunteer, and fewer CHWs for each supervisor",
+"lower"
+],
+[
+"Raise the ratios, because we cannot find enough workers in the mountains",
+"raise"
+]
+]
+},
+"keep": {
+"id": "keep",
+"end": "bad",
+"title": "Visits fall behind",
+"text": "A CHW spends most of the day walking. The eleven visits for each mother cannot be made on time. Some volunteers have homes two hours away and stop visiting them. The planning ratios assumed an average area. This one is not average."
+},
+"lower": {
+"id": "lower",
+"end": "good",
+"title": "The structure fits the land",
+"text": "Each CHW serves fewer households, so visits are made on time. Each volunteer serves the homes within about forty-five minutes' walk. Each supervisor supports fewer CHWs and can still reach them. The project needs more people for the same population. If that is more than it can fund, it should begin with a smaller area."
+},
+"raise": {
+"id": "raise",
+"end": "bad",
+"title": "Households are left out",
+"text": "With more households for each worker and long walks between them, the furthest homes are visited least. Those are often the families at highest risk. The structure no longer reaches every household."
+}
+}
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "Your project moves into a crowded town. Homes are side by side and workers walk a few minutes between them. What can you consider?",
+"why": "Where homes are close together, one worker can reach more households in the same time. Test the new ratio against the workload before you fix it.",
+"opts": [
+{
+"t": "More households for each CHW than in a scattered rural area",
+"ok": true
+},
+{
+"t": "Fewer households for each CHW than in a scattered rural area",
+"ok": false
+},
+{
+"t": "No CHWs at all, because the clinic is close",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "One community has only 40 households and 4 volunteers. How can it have a Care Group?",
+"why": "A Care Group needs 6 to 16 volunteers. Volunteers from two or three small communities close together can form one group.",
+"opts": [
+{
+"t": "Join its volunteers with those of a nearby community, if the walk to the meeting is under about an hour",
+"ok": true
+},
+{
+"t": "Run a Care Group of 4 volunteers",
+"ok": false
+},
+{
+"t": "Leave the community out of Care Groups",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"village"
+]
+},
+"nar": "The same thirty thousand people can need very different structures. Read the case and decide."
+},
+{
+"id": "s15",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the census finds many more households than you planned for?",
+"a": "Redo the five steps with the real count. Add workers, or redraw the areas. Do not ask each worker to cover more than the limits allow. If you cannot add workers, discuss with the community and the district health office which area to serve first."
+},
+{
+"q": "What if you cannot find a volunteer in one part of a community?",
+"a": "Ask the mothers there and the community leaders to help choose one. If the homes are too few, a volunteer from the nearest group of homes may serve them, provided the walk is no more than about 45 minutes."
+},
+{
+"q": "What if a supervisor cannot reach all of her CHWs each month?",
+"a": "Count the days of travel. Reduce the number of CHWs she supports, or improve her transport. A supervisor who cannot visit is not supervising."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three problems that come up when a structure meets the real world."
+},
+{
+"id": "s16",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "An area has 12,000 people and 5 people in each household. One CHW serves 100 households. How many CHWs are needed?",
+"why": "12,000 / 5 = 2,400 households. 2,400 / 100 = 24 CHWs.",
+"fields": [
+{
+"label": "Community Health Workers",
+"ans": 24.0,
+"tol": 0.5,
+"unit": "CHWs"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "A project has 45 CHWs. One supervisor supports 8 CHWs. How many supervisors are needed?",
+"why": "45 / 8 = 5.6. Round up to 6 supervisors.",
+"fields": [
+{
+"label": "Supervisors",
+"ans": 6.0,
+"tol": 0.5,
+"unit": "supervisors"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"4.3"
+],
+"q": "A project expects 960 enrolled women. Each Care Group Volunteer serves 10 women, and each Care Group has 12 volunteers. How many Care Groups?",
+"why": "960 / 10 = 96 volunteers. 96 / 12 = 8 Care Groups.",
+"fields": [
+{
+"label": "Care Groups",
+"ans": 8.0,
+"tol": 0.5,
+"unit": "groups"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "A division gives 7.5 supervisors. How many do you plan for?",
+"why": "Round up. If you round down, some workers have no supervisor.",
+"opts": [
+{
+"t": "8",
+"ok": true
+},
+{
+"t": "7",
+"ok": false
+},
+{
+"t": "7 full-time and none part-time",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "What is the greatest number of households one Care Group Volunteer should serve?",
+"why": "Fifteen is the ceiling. Ten to twelve works better.",
+"opts": [
+{
+"t": "15",
+"ok": true
+},
+{
+"t": "30",
+"ok": false
+},
+{
+"t": "50",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "How many volunteers should a Care Group have?",
+"why": "A group of 6 to 16 lets every volunteer take part in the lesson.",
+"opts": [
+{
+"t": "Between 6 and 16",
+"ok": true
+},
+{
+"t": "Between 2 and 4",
+"ok": false
+},
+{
+"t": "Between 25 and 40",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.3"
+],
+"q": "Where does staffing start in CBIO+?",
+"why": "The aim is to reach every household. Work out the structure that can do that, then what it requires.",
+"opts": [
+{
+"t": "From the families to be reached and the services each level gives",
+"ok": true
+},
+{
+"t": "From the amount of money available",
+"ok": false
+},
+{
+"t": "From the number of vehicles the project owns",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "Homes in your area are far apart and workers travel on foot. What do you do to the planning ratios?",
+"why": "Travel takes time. With fewer households, each worker can still make every visit.",
+"opts": [
+{
+"t": "Give each worker fewer households",
+"ok": true
+},
+{
+"t": "Give each worker more households",
+"ok": false
+},
+{
+"t": "Leave them as they are",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "What is the furthest a Care Group Volunteer should have to walk to a household she serves?",
+"why": "If a home is further than about 45 minutes' walk, choose another volunteer who lives nearer.",
+"opts": [
+{
+"t": "About 45 minutes",
+"ok": true
+},
+{
+"t": "About 3 hours",
+"ok": false
+},
+{
+"t": "There is no limit",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "Which of these does NOT change how many households one CHW can serve?",
+"why": "Distance, terrain, transport, the services given and the help of volunteers all change the ratio. The title does not.",
+"opts": [
+{
+"t": "The name the project gives to its CHWs",
+"ok": true
+},
+{
+"t": "How far apart the homes are",
+"ok": false
+},
+{
+"t": "How the CHW travels",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"4.4"
+],
+"q": "After the census, a CHW area turns out to have 220 households instead of 100. What should the manager do?",
+"why": "The census replaces estimates with counts. The structure is adjusted so that every household still belongs to a worker who can reach it.",
+"opts": [
+{
+"t": "Redraw the areas or add a CHW, then check the workload",
+"ok": true
+},
+{
+"t": "Tell the CHW to visit only the nearest 100 households",
+"ok": false
+},
+{
+"t": "Wait until the end of the project to decide",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s17",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 4 has the table of roles, the planning ratios with their limits, the five steps, and the five tests of a structure. Print it and use it with your team.\nYou have finished the lessons of Module 4. Next comes the first unit test. It covers Modules 1 to 4 and uses short cases from the field.\nAfter that, Module 5 turns the staffing structure into a budget, using the CBIO plus Budget Calculator."
+}
+],
+"module": 4,
+"title": "Building a staffing structure for a population",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2236
+}
