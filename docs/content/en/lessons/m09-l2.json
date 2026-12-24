@@ -1,0 +1,797 @@
+{
+"id": "m09-l2",
+"comps": [
+"9.4",
+"9.5"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, \"Create health indicators\" and the pages before it (pp. 70 to 73): coverage as numerator divided by denominator; \"250 immunized, out of what?\"; the indicator tables with three columns (indicator, formula, information source); the examples on growth monitoring contacts, prenatal contacts and full immunization (225 of 300 is 75 percent); the first coverage measure suggested (high-risk families contacted as planned); the use of the analysis to find who has been missed. Chapter 6: objectives with measurable indicators and targets; the community scoreboard. Chapter 9: data work must not become \"the tail that wags the dog\".",
+"Sillan D. CBIO Methodology Trainers Guide (2004), Module 1, Session B (three tiers of monitoring and evaluation: services provided, coverage, mortality impact) and Module 3, Session A (the coverage strategy).",
+"CBIO Lecture Transcripts, Lecture 09, 02:19 (Henry Perry): a claim that the program reduced deaths is more plausible when services provided and coverage are documented alongside mortality. Lecture 08, 32:36: immunization coverage and family planning use as measures of health.",
+"CBIO+ MCH Register user manual (version 0.57), section 9.3: the Indicators page lists every coverage indicator with its numerator and denominator; reports set each indicator beside the previous period and the baseline."
+],
+"unverified": [
+"The five parts of a well-written indicator (what is counted, among whom, over what period, the formula, the source of each number) and the list of five common faults were written for this lesson from the manual's indicator tables. The manual shows examples and does not give such a list.",
+"The advice to keep to a small set of indicators (one or two for each priority) applies the manual's warning about data work. The number is a suggestion written for the course.",
+"The advice on setting a target (start from the baseline, ask what is reachable in a year, look at what similar projects reached) was written for this lesson. The manual says that objectives include targets and does not say how to set them.",
+"The example indicators on newborn home visits within two days of birth and on exclusive breastfeeding (infants 0 to 5 months given only breast milk in the past 24 hours) are illustrations. The second follows the usual survey definition, which was not found in the project documents read. The Ministry of Health's own indicator definitions should be used.",
+"All figures in the practice items are invented, apart from the manual's own examples (250 immunized; 225 of 300)."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"The last question on the planning chart: how will we know?",
+"What an indicator is",
+"Three kinds of indicator",
+"How to write one well"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you chose a small number of program priorities with the community. The planning chart ended with a question. How will we know that we are doing it?\nThis lesson answers that question. The answer is an indicator. An indicator is a measure that shows whether something is happening, or changing. The share of children who are fully immunized is an indicator. The number of home visits made last month is an indicator. The under-five mortality rate is an indicator.\nYou will learn three kinds of indicator and what each can tell you. Then you will learn to write an indicator so that two people who work it out will get the same answer.\nThis lesson is for managers and for nurses and supervisors."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "A nurse reports that 250 children were immunized last year. Is that a good result?",
+"why": "The manual asks: 250 immunized, out of what? If there are 250 children, it is every child. If there are 1,000, it is one child in four.",
+"opts": [
+{
+"t": "It is impossible to say without knowing how many children there are",
+"ok": true
+},
+{
+"t": "Yes. 250 is a large number",
+"ok": false
+},
+{
+"t": "No. 250 is too few",
+"ok": false
+},
+{
+"t": "Yes, if it is more than the year before",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA nurse reports with pride that two hundred and fifty children in her area were immunized last year. Is that a good result?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "A number needs a whole to stand against",
+"points": [
+"Numerator: those who received the service",
+"Denominator: all those who should have received it",
+"Coverage = numerator / denominator x 100"
+],
+"visual": {
+"type": "bars",
+"args": [
+"250 of 250 children = 100 ; 250 of 1,000 children = 25",
+"percent immunized"
+]
+},
+"nar": "The manual puts it in one line. Numbers alone may be meaningless unless they are compared to the whole group.\nTwo hundred and fifty children immunized. Out of what? If the area has two hundred and fifty children, every child was reached. If it has one thousand, three of every four were missed.\nThe number on top is the numerator. Here it is the children who were immunized. The number beneath is the denominator. It is all the children who should have been immunized. Divide the first by the second and multiply by one hundred. The result is coverage, as a percentage.\nCoverage is the share of the people who need a service who receive it.\nThis is where the census earns its keep. Most health programs know their numerators. They count what they did. Few know their denominators, because they have never counted everyone. A CBIO program has. The manual says the census data will be important for exactly this.\nCoverage does one more thing. The same records that give you the percentage give you the names. You can see which children are not immunized, and plan a visit to each."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Three kinds of indicator",
+"visual": {
+"type": "steps",
+"args": [
+"Services provided: how much we did ; Coverage: what share of those in need we reached ; Impact: whether health changed"
+]
+},
+"table": [
+[
+"Kind",
+"Example",
+"What it tells you"
+],
+[
+"Services provided (also called outputs)",
+"Home visits made this month",
+"Whether the work is being done"
+],
+[
+"Coverage",
+"Share of newborns visited at home within two days of birth",
+"Whether the work reaches everyone who needs it"
+],
+[
+"Impact",
+"Neonatal mortality rate",
+"Whether health has changed"
+]
+],
+"nar": "Donna Sillan's training guide describes three tiers of measurement.\nThe first tier counts the services provided. How many home visits were made? How many group meetings were held? These are also called outputs. They tell you whether the work is being done.\nThe second tier measures coverage in the population. What share of newborn babies were visited at home in the first two days? What share of pregnant women had at least three prenatal contacts before delivery? Coverage tells you whether the work reaches everyone who needs it.\nThe third tier measures impact. Did fewer children die? Impact tells you whether health has changed.\nA program needs all three, and each answers a different question. A team can make many visits and still miss half the families. Coverage can be high and deaths unchanged, if the wrong problem was chosen.\nDr. Perry gives another reason. When deaths fall, critics will ask whether the program caused the fall. The case is far stronger if you can also show the services you gave and the rise in coverage that goes with it.\nThe guide notes that most programs stop at the first or second tier. CBIO asks for the third as well."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "The parts of a well-written indicator",
+"visual": {
+"type": "steps",
+"args": [
+"What is counted, exactly ; Among whom ; Over what period ; The formula: numerator over denominator ; Where each number comes from"
+]
+},
+"table": [
+[
+"Indicator",
+"Formula",
+"Source"
+],
+[
+"Percentage of children 0 to 23 months with at least six growth monitoring contacts in the past 12 months",
+"Children 0 to 23 months with six or more contacts / all children 0 to 23 months in the census x 100",
+"Numerator: family health record. Denominator: census summary"
+],
+[
+"Percentage of pregnant women with at least three prenatal contacts before delivery",
+"Pregnant women with three or more contacts / all pregnant women x 100",
+"Numerator: pregnancy register. Denominator: family card"
+]
+],
+"nar": "The manual writes every indicator in a table with three columns: the indicator, the formula, and the source of the information. The table shows two of its examples.\nLook at the first. Percentage of children from birth to twenty-three months with at least six growth monitoring contacts in the past twelve months.\nIt says what is counted, exactly: at least six contacts, not \"regular\" weighing.\nIt says among whom: children from birth to twenty-three months.\nIt says over what period: the past twelve months.\nThe formula puts the children with six or more contacts on top, and all children of that age in the census beneath.\nAnd it names where each number comes from. The numerator comes from the family health record. The denominator comes from the census summary.\nThis course suggests checking every indicator for these five parts. The test is simple. Give the indicator to two people. If each can work it out without asking you a question, and they reach the same answer, it is well written.\nThe manual works one example through. If two hundred and twenty-five of three hundred children received all their immunizations, the formula gives seventy-five percent."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Five common faults",
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"table": [
+[
+"Fault",
+"Example",
+"Repair"
+],
+[
+"No denominator",
+"\"320 mothers taught about diarrhea\"",
+"\"Percentage of mothers of children under two who...\""
+],
+[
+"The two numbers describe different groups",
+"Immunized children of any age, over children 12 to 23 months",
+"Use the same age group on top and beneath"
+],
+[
+"A vague word",
+"\"Mothers who breastfeed well\"",
+"\"Infants 0 to 5 months given only breast milk in the past 24 hours\""
+],
+[
+"No period",
+"\"Pregnant women visited\"",
+"\"...visited at least once in each three months of pregnancy\""
+],
+[
+"No source",
+"Nothing is said about where the figures come from",
+"Name the record for each number"
+]
+],
+"nar": "Five faults are common. Learn to spot them.\nThe first is a number with no denominator. Three hundred and twenty mothers taught about diarrhea. Out of how many?\nThe second is a numerator and a denominator that describe different groups. Immunized children of any age are divided by the number of children aged twelve to twenty-three months. The result can pass one hundred percent, which is a sure sign of this fault.\nThe third is a vague word. Mothers who breastfeed well. Two people will count this in two ways. Replace the vague word with something that can be seen or asked: infants under six months who were given only breast milk in the past twenty-four hours.\nThe fourth is a missing period. Pregnant women visited. In what period? Once, or as often as planned?\nThe fifth is a missing source. If no one knows which record holds the numbers, the indicator will not be worked out.\nThere is a sixth fault of a different kind: too many indicators. The manual warns that collecting and reporting data must not become the tail that wags the dog. Health workers should spend most of their time giving services. This course suggests one or two indicators for each program priority, with at least one of coverage."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Where to begin, and how to set a target",
+"points": [
+"A first indicator: the share of high-risk families contacted as planned",
+"A target is the level you aim to reach by a set date",
+"Start from the baseline",
+"Show progress to the community on a scoreboard"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; calendar"
+]
+},
+"nar": "Which indicator should come first? The manual suggests one that fits every CBIO program. What percentage of high-risk families are in fact contacted as the program planned? If the plan is a visit every two months to each family with a child under two, how many of those families received every visit?\nThe CBIO-MCH-Register works out its coverage indicators from the records the CHWs make at each visit. Its Indicators page shows each one with its numerator and its denominator, and its reports set each indicator beside the earlier period and the baseline. Module 18 teaches how to read them.\nAn objective needs a target as well as an indicator. A target is the level you aim to reach by a set date. The manual says objectives should carry measurable indicators and targets. It does not say how to choose the level, so here is this course's suggestion. Start from the baseline. Ask what is reachable in one year with the staff you have. Look at what similar projects reached. Then write it down: from forty percent to sixty percent in twelve months.\nShare the indicators with the community. The manual describes a scoreboard, posted in a public place, that shows coverage month by month against the target. People can then see for themselves whether the work is advancing."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: three kinds",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"9.5"
+],
+"q": "Services provided, coverage, or impact?",
+"why": "Counts of work done are services provided. A share of those in need who were reached is coverage. A change in death or in health is impact.",
+"cats": [
+"Services provided",
+"Coverage",
+"Impact"
+],
+"items": [
+[
+"Number of Care Group meetings held this quarter",
+0
+],
+[
+"Number of home visits made by each CHW this month",
+0
+],
+[
+"Percentage of children 12 to 23 months who are fully immunized",
+1
+],
+[
+"Percentage of newborns visited at home within two days of birth",
+1
+],
+[
+"Percentage of high-risk families visited as planned",
+1
+],
+[
+"Under-five mortality rate",
+2
+],
+[
+"Neonatal mortality rate",
+2
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.5"
+],
+"q": "A team made 2,000 home visits this quarter, more than planned. Coverage of the families with a child under two was 55 percent. What does this show?",
+"why": "Services provided and coverage answer different questions. Some families are being visited often and others not at all.",
+"opts": [
+{
+"t": "The work is being done, but it is not reaching all the families who need it",
+"ok": true
+},
+{
+"t": "The program is a success",
+"ok": false
+},
+{
+"t": "The census was wrong",
+"ok": false
+},
+{
+"t": "Coverage does not matter when visits are many",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each indicator into its kind."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: fix the indicator",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "\"Number of mothers who attended a session on diarrhea: 320.\" What is the best repair?",
+"why": "The repair adds a denominator (mothers of children under two), an exact count (at least one session) and a period.",
+"opts": [
+{
+"t": "\"Percentage of mothers of children under two who attended at least one session on diarrhea in the past six months\"",
+"ok": true
+},
+{
+"t": "\"Number of mothers who attended: 320, which is good\"",
+"ok": false
+},
+{
+"t": "\"Many mothers attended sessions\"",
+"ok": false
+},
+{
+"t": "\"Sessions on diarrhea were popular\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "\"Percentage of women who received good prenatal care.\" What is the main fault?",
+"why": "Replace the vague word with something that can be counted, such as at least three prenatal contacts before delivery.",
+"opts": [
+{
+"t": "\"Good\" is vague. Two people would count it differently",
+"ok": true
+},
+{
+"t": "It has no percentage",
+"ok": false
+},
+{
+"t": "It is about women",
+"ok": false
+},
+{
+"t": "It is too short",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "An indicator divides \"children of any age who had measles vaccine\" by \"children 12 to 23 months\". The result is 130 percent. What went wrong?",
+"why": "The children on top must be drawn from the same group as the children beneath.",
+"opts": [
+{
+"t": "The numerator and the denominator describe different groups",
+"ok": true
+},
+{
+"t": "The vaccine was given twice",
+"ok": false
+},
+{
+"t": "The census counted too many children",
+"ok": false
+},
+{
+"t": "Nothing. Coverage can pass 100 percent",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"9.4"
+],
+"q": "A census lists 400 children aged 12 to 23 months. Their records show that 260 are fully immunized. What is the coverage?",
+"why": "260 / 400 = 0.65. Times 100 = 65 percent. And 140 children are still to be reached.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 65.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "match",
+"comp": [
+"9.4"
+],
+"q": "Match each number to the place it comes from.",
+"why": "Every indicator names a source for its numerator and a source for its denominator. In CBIO the denominator usually comes from the census.",
+"pairs": [
+[
+"Children 12 to 23 months who are fully immunized",
+"The immunization record of each child"
+],
+[
+"All children 12 to 23 months in the area",
+"The census"
+],
+[
+"Pregnant women with at least three prenatal contacts",
+"The pregnancy register"
+],
+[
+"Home visits made this month",
+"The CHW's visit records"
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Each of these indicators has a fault. Choose the best repair."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if coverage comes out above 100 percent?",
+"a": "Look for a mismatch between the two groups, or a census that is out of date. New families may have arrived since the count. Correct the denominator. Do not report a figure above 100."
+},
+{
+"q": "What if the funder requires twenty indicators?",
+"a": "Report them, and choose a few for the team and the community to follow month by month. Ask which ones can be worked out from records you already keep."
+},
+{
+"q": "What if an indicator cannot be worked out from routine records, such as hand-washing at home?",
+"a": "It needs a survey. Module 10 covers the KPC survey, which measures knowledge and practices that records do not show."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three questions that come up."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "What is a denominator?",
+"why": "The numerator is those reached. The denominator is everyone who should have been reached.",
+"opts": [
+{
+"t": "All the people who should have received the service",
+"ok": true
+},
+{
+"t": "The people who received the service",
+"ok": false
+},
+{
+"t": "The number of staff",
+"ok": false
+},
+{
+"t": "The target for the year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "In a CBIO program, where does the denominator for most coverage indicators come from?",
+"why": "The census counts everyone, so the program knows the whole group and not only those who came.",
+"opts": [
+{
+"t": "The census",
+"ok": true
+},
+{
+"t": "The national survey",
+"ok": false
+},
+{
+"t": "An estimate by the manager",
+"ok": false
+},
+{
+"t": "The clinic's attendance book",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "The manual writes each indicator in three columns. What are they?",
+"why": "Each indicator has a statement, a numerator over a denominator, and a named source for each number.",
+"opts": [
+{
+"t": "The indicator, the formula, and the source of the information",
+"ok": true
+},
+{
+"t": "The name, the cost, and the date",
+"ok": false
+},
+{
+"t": "The village, the worker, and the month",
+"ok": false
+},
+{
+"t": "The target, the result, and the reason",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"9.4"
+],
+"q": "225 of 300 children received all their immunizations. What is the coverage?",
+"why": "225 / 300 x 100 = 75 percent. This is the manual's own example.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "Which indicator is written best?",
+"why": "It says what is counted, among whom, and over what period, and it can be written as a numerator over a denominator.",
+"opts": [
+{
+"t": "\"Percentage of pregnant women with at least three prenatal contacts before delivery, among all women who delivered in the past 12 months\"",
+"ok": true
+},
+{
+"t": "\"Pregnant women who came to the clinic\"",
+"ok": false
+},
+{
+"t": "\"Women with good attendance\"",
+"ok": false
+},
+{
+"t": "\"Antenatal visits: 412\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "Besides a percentage, what else do coverage records give a CBIO team?",
+"why": "The manual notes that the same analysis shows who is missing, so that visits can be planned.",
+"opts": [
+{
+"t": "The names of those who have not been reached, for follow-up",
+"ok": true
+},
+{
+"t": "The cause of each death",
+"ok": false
+},
+{
+"t": "The national rate",
+"ok": false
+},
+{
+"t": "The staff salaries",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.4"
+],
+"q": "What is a target?",
+"why": "An objective carries an indicator and a target, for example from 40 percent to 60 percent in twelve months.",
+"opts": [
+{
+"t": "The level the program aims to reach by a set date",
+"ok": true
+},
+{
+"t": "The number of staff",
+"ok": false
+},
+{
+"t": "The baseline",
+"ok": false
+},
+{
+"t": "The denominator",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.5"
+],
+"q": "\"Number of group sessions held\" is an indicator of:",
+"why": "It counts work done. It does not show what share of families were reached.",
+"opts": [
+{
+"t": "Services provided",
+"ok": true
+},
+{
+"t": "Coverage",
+"ok": false
+},
+{
+"t": "Impact",
+"ok": false
+},
+{
+"t": "None of these",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.5"
+],
+"q": "\"Percentage of newborns visited at home within two days of birth\" is an indicator of:",
+"why": "It is a share of those who need the service who received it.",
+"opts": [
+{
+"t": "Coverage",
+"ok": true
+},
+{
+"t": "Services provided",
+"ok": false
+},
+{
+"t": "Impact",
+"ok": false
+},
+{
+"t": "Cost",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.5"
+],
+"q": "\"Infant mortality rate\" is an indicator of:",
+"why": "It shows whether health has changed.",
+"opts": [
+{
+"t": "Impact",
+"ok": true
+},
+{
+"t": "Coverage",
+"ok": false
+},
+{
+"t": "Services provided",
+"ok": false
+},
+{
+"t": "Workload",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.5"
+],
+"q": "Why should a program document services provided and coverage as well as mortality?",
+"why": "Dr. Perry says plausibility is strengthened by measuring outputs and changes in coverage.",
+"opts": [
+{
+"t": "A fall in deaths is more believable when the services and the rise in coverage are shown beside it",
+"ok": true
+},
+{
+"t": "Because mortality cannot be measured",
+"ok": false
+},
+{
+"t": "To make reports longer",
+"ok": false
+},
+{
+"t": "Because funders ignore mortality",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.5"
+],
+"q": "The manual warns that data collection must not become \"the tail that wags the dog\". What does it mean?",
+"why": "Keep to a small set of indicators that the team will use.",
+"opts": [
+{
+"t": "Health workers should spend most of their time giving services, not reporting on them",
+"ok": true
+},
+{
+"t": "Data should not be collected",
+"ok": false
+},
+{
+"t": "Only managers should see data",
+"ok": false
+},
+{
+"t": "Reports should be written before any service is given",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 9 has the three kinds of indicator, the five parts of a well-written indicator, and the five common faults.\nIn the next lesson you will put priorities, indicators and activities together in a written plan."
+}
+],
+"module": 9,
+"title": "Setting indicators",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1246
+}

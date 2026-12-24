@@ -738,7 +738,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1916,
+"audio": [],
+"bankModule": 9
 },
 {
 "id": "m09-l2",
@@ -748,7 +752,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 12,
+"words": 1246,
+"audio": [],
+"bankModule": 9
 },
 {
 "id": "m09-l3",
@@ -1721,5 +1729,5 @@
 ]
 }
 ],
-"version": "26cae39907"
+"version": "c99fb83808"
 }
