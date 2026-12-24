@@ -1,0 +1,251 @@
+comps: 10.6, 10.7
+source: KIKOP (Kisii, Kenya) KPC survey report, Curamericas, 18 August 2018: https://old.curamericas.org/wp-content/uploads/2022/06/Kisii-KPC-survey-report-18.08.2018.docx (the results in the table: number answering, number counted, percentage and 95 percent confidence interval for seven indicators; analysis with 95 percent confidence intervals; the note that mothers may report knowledge and not practice).
+source: CBIO Lecture Transcripts, Lecture 08, 1:03:10 to 1:08:34 (Henry Perry): 96 respondents give a confidence interval of plus or minus 10 percent; the Cambodia example of results followed over time.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 6, "Presentation of quantitative results" (plain words and pictures; results compared with national figures; the scoreboard).
+source: CBIO+ MCH Register user manual (version 0.57), section 10, report 8: each KPC round is shown with its 95 percent confidence interval beside the figure from home-visit records, and a home-visit figure outside the interval is flagged.
+source: Ira Stollak, comment 26 on the course outline (studies of barriers are chosen carefully and done from time to time, not all at the start) and Zoom meeting of 25 November 2026, 17:36 to 17:41 (the KPC shows which behaviors feed a problem, and its questions can shape the first lessons).
+unverified: The figures in the table were taken from the Kenya report by a reading tool. They must be checked against the original report before the lesson is used. The report was said to show one indicator with different intervals in two tables, so the table here leaves that indicator out.
+unverified: The percentage for oral rehydration (5 of 130, about 4 percent) was calculated for this lesson from the report's counts. The report gives no interval for it.
+unverified: The explanation of a confidence interval, the rule that a smaller group gives a wider interval, and the rule of thumb that two results whose intervals overlap cannot be called different were written for this lesson. They are standard introductory statistics, simplified. For review by a statistician.
+unverified: The four questions for deciding which results call for action (how far from the target, how closely tied to the main causes of death, how many families, and whether the reason is known) were written for this lesson.
+unverified: The reading of the Kenya results in the lesson (which call for action, which should be protected) is the course's own, for teaching. It is not the KIKOP project's conclusion.
+
+== intro | Welcome back
+V: icon | guide
+* How to read one row of a results table
+* What the range beside a percentage means
+* Which results call for action
+* Which behaviors to study further
+N: Welcome back. The interviews are finished and the answers are tabulated. A table of results is in front of you.
+This lesson teaches you to read that table and to decide what to do. You will learn the four numbers in each row. You will learn what the range beside each percentage means, and why some ranges are wider than others. Then you will decide which results call for action, which should be protected, and which behaviors deserve a closer study.
+The table in this lesson is real. It comes from the baseline KPC survey that the KIKOP project carried out in Kisii, in Kenya, in 2018, with Curamericas.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A survey reports that seventy-five percent of infants under six months are given only breast milk. A year later, a second survey reports seventy-nine percent. Each result rests on about ninety answers.
+Has the practice improved?
+MCQ[10.6]: Exclusive breastfeeding was 75 percent, and a year later 79 percent, each from about 90 answers. Has it improved?
++ It cannot be said. With so few answers, a difference of four points may be chance
+- Yes. 79 is more than 75
+- No. It has fallen
+- Yes, by exactly four points
+! A result from a sample is an estimate with a range around it. With 90 answers the range is about ten points either way.
+
+== teach | Four numbers in every row
+V: icon | chart
+| Indicator | Answered | Counted | Percent | 95 percent range |
+| Birth in a health facility | 301 | 278 | 92.4 | 88.8 to 94.8 |
+| Had a birth plan | 301 | 183 | 60.8 | 55.2 to 66.1 |
+| Hand-washing at four key times, as reported | 301 | 245 | 81.4 | 76.6 to 85.4 |
+| Fully immunized by 12 months, from the card | 176 | 166 | 94.3 | 89.8 to 97.2 |
+| Only breast milk in the past 24 hours, infants under 6 months | 88 | 66 | 75.0 | 64.6 to 83.5 |
+| Children under two who are stunted | 299 | 46 | 15.4 | 11.8 to 19.9 |
+| Oral rehydration salts given for diarrhea | 130 | 5 | about 4 | not given |
+* Answered: the denominator
+* Counted: the numerator
+* Percent: the estimate
+* Range: how sure we can be
+N: This table holds seven results from the Kenya survey. Each row has four numbers.
+The first is how many mothers answered. This is the denominator.
+The second is how many of them were counted: those who did the practice, or received the service. This is the numerator.
+The third is the percentage. Divide the second number by the first and multiply by one hundred.
+The fourth is a range. Leave it for a moment.
+Read the first row aloud. Three hundred and one mothers answered. Two hundred and seventy-eight gave birth in a health facility. That is ninety-two point four percent.
+Always look at the first number before you trust the third. Go down the first column. Most rows rest on about three hundred answers. Immunization rests on one hundred and seventy-six. Exclusive breastfeeding rests on eighty-eight. You saw why in lesson two: some questions apply to only part of the sample.
+A percentage with no denominator beside it should make you ask a question. Out of how many?
+
+== teach | The range beside the percentage
+V: bars | Birth in a facility, 301 answers = 6 ; Had a birth plan, 301 answers = 11 ; Only breast milk, 88 answers = 19 | width of the 95 percent range, in points
+* A sample gives an estimate, not the exact figure
+* The true figure very likely lies inside the range
+* Fewer answers, wider range
+N: Now the fourth number.
+The survey asked a sample, not every mother. If you drew another sample tomorrow, you would get a slightly different percentage. So the percentage is an estimate.
+The range tells you how far the estimate might be from the truth. Its full name is the ninety-five percent confidence interval. Read it like this. If every mother in the area had been asked, the result would very likely fall inside this range.
+Take the birth plan. The estimate is sixty point eight percent. The range runs from fifty-five to sixty-six. So the honest statement is: about six mothers in ten had a birth plan, and the true figure is very likely between fifty-five and sixty-six percent.
+Now compare the widths. For birth in a facility, with three hundred and one answers, the range is six points wide. For exclusive breastfeeding, with eighty-eight answers, it is nineteen points wide: from about sixty-five to about eighty-four percent. Fewer answers give a wider range.
+This is Dr. Perry's figure from another side. Ninety-six answers give a range of about ten points either way.
+The width also depends on the percentage. Results near fifty percent have the widest ranges. Results near zero or one hundred have narrower ones.
+
+== teach | Comparing two results
+V: compare | Ranges that overlap: Baseline 75 (65 to 84); Later 79 (70 to 87); The difference may be chance || Ranges that do not overlap: Baseline 61 (55 to 66); Later 78 (73 to 83); The change is very likely real
+* Compare ranges, not only percentages
+* Same question, same group, same method
+* A real change can still have other causes
+N: A baseline is there to be compared with something: a later survey, a target, another area, or the national figure.
+Here is a simple rule for comparing two survey results. Look at the ranges. If they overlap, you cannot say that the two results differ. The gap may be chance. If they do not overlap, the difference is very likely real.
+This rule is cautious. A statistician has finer tests, and can sometimes show a real change even where ranges overlap a little. For a manager's first reading, the cautious rule is the safe one.
+Return to the question at the start. Seventy-five percent, with a range from sixty-five to eighty-four. Then seventy-nine percent, with a range from seventy to eighty-seven. The ranges overlap almost completely. Nothing can be claimed.
+Now suppose the birth plan indicator rises from sixty-one percent to seventy-eight, each from three hundred answers. The first range ends at sixty-six. The second begins at seventy-three. They do not overlap. The change is very likely real.
+Two more conditions apply. The two surveys must ask the same question of the same group in the same way. And a real change is not yet proof that the program caused it. You met that caution in Module 8.
+The CBIO-MCH-Register uses the range in one more way. It sets each survey result beside the figure from home-visit records. When the records' figure falls outside the survey's range, the Register flags it. Visits may be being recorded too generously, or too sparingly.
+
+== teach | Which results call for action
+V: steps | How far is it from where it should be? ; How closely is it tied to the main causes of death here? ; How many families does it concern? ; Do we know why?
+* Protect what is already high
+* Act where a result is low and tied to deaths
+* Be careful with answers that mothers know are "right"
+N: A table of forty results can freeze a team. Four questions help to sort it. They were written for this course.
+How far is the result from where it should be? How closely is it tied to the main causes of death in this place? How many families does it concern? And do we know why it is low?
+Try them on the Kenya table. What follows is this course's reading, for teaching. It is not the project's own conclusion.
+Birth in a health facility stands at ninety-two percent, and immunization at ninety-four. These are already high. The task is to protect them and to find the few families who are missed. The census and the register can name them.
+Oral rehydration salts were given to five of one hundred and thirty children with diarrhea. That is about four in a hundred. Diarrhea is a leading cause of child death in many places, and the treatment is simple. This result calls for action.
+A birth plan was reported by six mothers in ten. There is clear room to improve, and a birth plan is tied to reaching care in time.
+Hand-washing was reported by eight mothers in ten. Be careful here. Every mother knows the answer the interviewer hopes for. The Kenya report itself notes that mothers may be reporting what they know and not what they do. Where you can, check by looking.
+Stunting, which means a child who is too short for his or her age, was found in fifteen of every hundred children under two. It is a measure of long-term undernutrition, and it changes slowly.
+
+== teach | Which behaviors to study further
+V: icon | question ; talk
+* The survey says how many. It does not say why
+* Choose one or two behaviors for a closer study
+* Not all at the start. Study others later, when needed
+N: The survey has told you how many mothers do each thing. It has not told you why.
+Take oral rehydration. Why did so few children receive it? Perhaps mothers do not know of it. Perhaps the packets are not in the shops or at the health post. Perhaps grandmothers advise against giving fluids. Perhaps mothers went to the clinic and were given something else. Each reason calls for a different response. Teaching mothers will not help if the packets are not there.
+Finding the reason needs a different kind of study: group discussions, or a short survey that compares mothers who do the behavior with mothers who do not. Module 11 covers these.
+Ira Stollak gives firm advice about them. Choose carefully, and do them from time to time. Do not try to study every low result at the start. Each study takes interviewers, days and analysis. A team that begins ten studies finishes none.
+So choose one or two behaviors. Use the same four questions. Add a fifth: is the reason unknown? If you already know that packets are out of stock, you do not need a study. You need a supply.
+Ira Stollak and Tom Davis point to one more use of the survey. Its questions on behavior can shape your first lessons for families. If few mothers give extra fluids during diarrhea, that becomes an early lesson for home visits and Care Groups.
+
+== teach | Giving the results back
+V: icon | flipchart ; group
+* "Of every ten mothers, six had a birth plan"
+* Show a few results, with pictures
+* Put the baseline on the scoreboard
+* Share the full table with the health office
+N: The last step is the one from Module 9. Give the results back.
+To communities, show a few results in plain words and pictures, as the manual advises. Of every ten mothers, six had a birth plan. Of every hundred children with diarrhea, four were given the salts. Leave the ranges out of a community meeting, and say "about".
+Put each baseline figure on the community scoreboard, beside the target.
+To the district health office, give the full table, with denominators and ranges. In Kenya, the survey's supervisors came from the county and sub-county health teams, so the health office already knew how the figures were gathered.
+Compare your results with national or regional figures, but with care. The Kenya report notes that its survey measured children under two, while the national surveys measured children up to five. Different groups give different figures.
+Then update your plan. Each indicator in your implementation plan now has a baseline. Set or adjust each target. And write on the schedule when the next survey will be.
+
+== practice | Practice: read the table
+V: icon | chart
+| Indicator | Answered | Counted | Percent | 95 percent range |
+| Birth in a health facility | 301 | 278 | 92.4 | 88.8 to 94.8 |
+| Had a birth plan | 301 | 183 | 60.8 | 55.2 to 66.1 |
+| Fully immunized by 12 months, from the card | 176 | 166 | 94.3 | 89.8 to 97.2 |
+| Only breast milk in the past 24 hours, infants under 6 months | 88 | 66 | 75.0 | 64.6 to 83.5 |
+| Family planning use, women who are not pregnant | 295 | 223 | ? | 70.3 to 80.4 |
+N: Use the table to answer. The last row is also from the Kenya survey, and its percentage is left for you to work out.
+CALC[10.6]: 223 of 295 women who were not pregnant used family planning. What is the percentage, to one decimal place?
+? Percentage = 75.6 ~ 0.2 | percent
+! 223 / 295 = 0.756. Times 100 = 75.6 percent.
+MCQ[10.6]: On how many answers does the immunization result rest?
++ 176
+- 301
+- 166
+- 94
+! 176 mothers had a child old enough for the indicator. Of these, 166 children were fully immunized.
+MCQ[10.6]: Which result in the table is the least precise?
++ Only breast milk in the past 24 hours, because it rests on 88 answers and has the widest range
+- Birth in a health facility
+- Fully immunized by 12 months
+- Had a birth plan
+! Fewer answers give a wider range. This one is 19 points wide.
+MCQ[10.6]: A later survey finds that 70 percent of mothers had a birth plan, with a range from 65 to 75. The baseline was 60.8, with a range from 55.2 to 66.1. What can be said?
++ The ranges overlap a little, so by the cautious rule the change cannot yet be claimed
+- Birth plans rose by exactly 9.2 points
+- Birth plans fell
+- The baseline was wrong
+! 65 is below 66.1, so the ranges overlap. A statistician could test this more finely.
+
+== practice | Practice: what to do with the results
+V: scene | review
+N: You are the manager. Your team has the Kenya table in front of it. Choose what you do.
+SCEN[10.7]: After the survey
+# start: The table shows facility births at 92 percent, immunization at 94 percent, birth plans at 61 percent, and oral rehydration salts given to 5 of 130 children with diarrhea. :: Your deputy :: "Facility births are our best result. Let us make them the main message for the year."
+> "They are already high. Let us protect them, and put our effort where the gap is widest and tied to deaths: treatment of diarrhea." -> gap
+> "Agreed. We will focus the year on facility births." -> high
+# high (bad): A year on, little has changed :: Facility births rose from 92 to 93 percent, which is within the range of chance. Children with diarrhea are still not given the salts. The effort went where there was least to gain.
+# gap: The team agrees. Then the question of why arises. :: A supervisor :: "Mothers simply do not know about the salts. We should start teaching next week. And we should also run studies on the six other low results."
+> "We do not yet know why. Let us choose this one behavior for a short study, and check first whether packets are in the health posts and shops." -> study
+> "Yes. Begin the lessons, and begin all seven studies now." -> seven
+# seven (bad): Nothing is finished :: Seven studies need more interviewers and days than you have. Three months later none is analyzed. The lessons on the salts have begun, but the health posts have had no packets since the rains.
+# study (good): You learn the reason :: The health posts have been out of packets for months, and grandmothers advise against giving fluids. You raise the supply with the district, and plan lessons that include grandmothers. Other behaviors will be studied later, one at a time.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a result looks too good to be true? || Ask how it was measured. Was it the mother's report, or seen on a card? Compare it with your home-visit records and with the regional figure. Report it with that caution.
+W: What if the table gives percentages with no denominators? || Ask for them. Without the number who answered, you cannot judge how much weight a result will bear.
+W: What if the baseline shows that a planned priority is already high? || Change the plan. That is what a baseline is for. Move the effort to where the gap is.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[10.6]: In a results table, what is the number who answered?
++ The denominator
+- The numerator
+- The target
+- The range
+! The number counted is the numerator. Dividing gives the percentage.
+CALC[10.6]: 183 of 301 mothers had a birth plan. What is the percentage, to one decimal place?
+? Percentage = 60.8 ~ 0.2 | percent
+! 183 / 301 = 0.608. Times 100 = 60.8 percent.
+MCQ[10.6]: What does a 95 percent confidence interval of 55 to 66 mean?
++ If every mother had been asked, the result would very likely fall between 55 and 66 percent
+- 95 percent of mothers answered
+- The result is wrong by 55 to 66 percent
+- Between 55 and 66 mothers were asked
+! A sample gives an estimate. The range shows how far it may be from the truth.
+MCQ[10.6]: Two results have the same percentage. One rests on 300 answers and the other on 80. Which has the wider range?
++ The one with 80 answers
+- The one with 300 answers
+- They are the same
+- It cannot be known
+! Fewer answers give a wider range.
+MCQ[10.6]: A baseline is 40 percent (range 34 to 46). A later survey gives 58 percent (range 52 to 64). What can be said?
++ The ranges do not overlap, so the change is very likely real
+- Nothing can be said
+- The change is exactly 18 points
+- The program is proven to have caused it
+! A real change is not yet proof of its cause, but it is more than chance.
+MCQ[10.6]: The Register flags a home-visit figure that falls outside the survey's range. What might this show?
++ Visits may be being recorded too generously or too sparingly
+- The survey must be wrong
+- The census is out of date
+- Nothing
+! The survey is an independent check on what the records say.
+MCQ[10.6]: Why compare your results with national figures with care?
++ The national survey may have measured a different age group or asked in a different way
+- National figures are always wrong
+- Local figures are always higher
+- It is not allowed
+! The Kenya report notes that its children were under two while national surveys covered children up to five.
+MCQ[10.7]: Which result most clearly calls for action?
++ A treatment tied to a main cause of death that only 4 in 100 children in need received
+- A service already used by 94 in 100
+- A result with no denominator
+- The highest result in the table
+! Act where the gap is wide and the result is tied to deaths.
+MCQ[10.7]: Why be careful with a high result for reported hand-washing?
++ Mothers know the answer that is hoped for and may report it
+- Hand-washing does not matter
+- The question is too short
+- Soap cannot be seen
+! The Kenya report notes that mothers may report knowledge and not practice. Check by looking where you can.
+MCQ[10.7]: A behavior is low and you do not know why. What is the next step?
++ Choose it for a closer study of the reasons
+- Teach more loudly
+- Remove the indicator
+- Repeat the KPC next month
+! The survey says how many, not why. Module 11 covers the studies that find the reasons.
+MCQ[10.7]: What is Ira Stollak's advice on studies of barriers?
++ Choose carefully, and do them from time to time, not all at the start
+- Do one for every indicator before services begin
+- Never do them
+- Leave them to the funder
+! Each study takes people, days and analysis.
+MCQ[10.7]: The survey shows a behavior is low, and you already know that the supply is out of stock. What do you need?
++ The supply, not another study
+- A larger sample
+- A new questionnaire
+- A second census
+! Study the reasons you do not know. Act on the ones you do.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 10 has the four numbers in a row, the rule for comparing two results, and the questions for deciding what to act on.
+This is the end of Module 10. Unit test 3 follows. It covers Modules 8, 9 and 10.

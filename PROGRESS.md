@@ -127,8 +127,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 |---|---|---|---|---|
 | m10-l1 | What a KPC survey is and when to do it | M | checked | none |
 | m10-l2 | Sampling and the questionnaire | M | checked | none |
-| m10-l3 | Planning and budgeting a KPC survey | M | not started | none |
-| m10-l4 | Reading KPC results and using them | M | not started | none |
+| m10-l3 | Planning and budgeting a KPC survey | M | checked | none |
+| m10-l4 | Reading KPC results and using them | M | checked | none |
 
 ### Module 13: Vital events (Level 2)
 

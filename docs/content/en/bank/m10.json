@@ -768,5 +768,675 @@
 "paths": [
 "M"
 ]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "Six hours in the field. Interview 30 minutes, travel 30 minutes. How many interviews can one interviewer complete in a day?",
+"why": "360 minutes / (30 + 30) = 6.",
+"fields": [
+{
+"label": "Interviews in a day",
+"ans": 6.0,
+"tol": 0.0,
+"unit": "interviews"
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "A survey needs 96 interviews. One interviewer completes 4 a day. How many interviewer-days are needed?",
+"why": "96 / 4 = 24.",
+"fields": [
+{
+"label": "Interviewer-days",
+"ans": 24.0,
+"tol": 0.0,
+"unit": "interviewer-days"
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.4"
+],
+"q": "A survey needs 30 interviewer-days. There are 6 interviewers. How many days in the field, before spare days?",
+"why": "30 / 6 = 5.",
+"fields": [
+{
+"label": "Days in the field",
+"ans": 5.0,
+"tol": 0.0,
+"unit": "days"
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Travel time between houses doubles. What happens to the plan?",
+"why": "Travel is part of the time each interview uses.",
+"opts": [
+{
+"t": "Fewer interviews fit in a day, so more interviewer-days are needed",
+"ok": true
+},
+{
+"t": "Nothing changes",
+"ok": false
+},
+{
+"t": "Fewer interviewers are needed",
+"ok": false
+},
+{
+"t": "The sample becomes smaller",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Why does a simple random sample usually mean more travel for each interview than a cluster sample?",
+"why": "A cluster sample groups interviews in a few places. A random sample spreads them out. It still needs far fewer interviews.",
+"opts": [
+{
+"t": "The chosen houses are scattered across the whole area",
+"ok": true
+},
+{
+"t": "The interviews are longer",
+"ok": false
+},
+{
+"t": "The interviewers walk more slowly",
+"ok": false
+},
+{
+"t": "It uses more villages than exist",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Where should the figures for interview time and travel time come from?",
+"why": "Measure them. They differ with the questionnaire and the ground.",
+"opts": [
+{
+"t": "A field test of your own questionnaire in your own area",
+"ok": true
+},
+{
+"t": "A guess by the manager",
+"ok": false
+},
+{
+"t": "Another country's survey",
+"ok": false
+},
+{
+"t": "The funder's template",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.4"
+],
+"q": "Why not count the whole working day as time in the field?",
+"why": "Plan with the hours that can be spent on interviews and the travel between them.",
+"opts": [
+{
+"t": "Travel to and from the area, the morning meeting and the check of forms take part of it",
+"ok": true
+},
+{
+"t": "Interviewers rest for half of each day",
+"ok": false
+},
+{
+"t": "Mothers are at home only one hour a day",
+"ok": false
+},
+{
+"t": "Supervisors forbid it",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.5"
+],
+"q": "Eight interviewers attend 4 days of training and then work 6 days in the field. How many person-days of interviewers is that?",
+"why": "Each works 4 + 6 = 10 days. 8 x 10 = 80.",
+"fields": [
+{
+"label": "Person-days",
+"ans": 80.0,
+"tol": 0.0,
+"unit": "person-days"
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "Which line do teams often forget, according to Ira Stollak?",
+"why": "He names the means of transport and fuel as items to count for each activity.",
+"opts": [
+{
+"t": "Transport and fuel",
+"ok": true
+},
+{
+"t": "The name of the survey",
+"ok": false
+},
+{
+"t": "The date of the census",
+"ok": false
+},
+{
+"t": "The list of villages",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "According to the published field guide's estimate, which part of a KPC survey takes the most days?",
+"why": "It estimates 18 days before, 4 of interviewing and 6 after.",
+"opts": [
+{
+"t": "The preparation before the interviews",
+"ok": true
+},
+{
+"t": "The interviews",
+"ok": false
+},
+{
+"t": "The work after the interviews",
+"ok": false
+},
+{
+"t": "They are equal",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "Why should the training of interviewers not be cut short?",
+"why": "The Kenya survey trained for five days, with two tests in the field.",
+"opts": [
+{
+"t": "An interviewer who rewords questions or suggests answers spoils every interview she does",
+"ok": true
+},
+{
+"t": "Training is the cheapest part",
+"ok": false
+},
+{
+"t": "Interviewers enjoy it",
+"ok": false
+},
+{
+"t": "The funder counts training days",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.5"
+],
+"q": "Where does the total for the survey go when it is complete?",
+"why": "Each activity's own budget feeds the project budget from Module 5.",
+"opts": [
+{
+"t": "Into the line for surveys in the project budget",
+"ok": true
+},
+{
+"t": "Nowhere. It is kept apart",
+"ok": false
+},
+{
+"t": "Into the census form",
+"ok": false
+},
+{
+"t": "Into the CHWs' monthly plans",
+"ok": false
+}
+],
+"lesson": "m10-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "In a results table, what is the number who answered?",
+"why": "The number counted is the numerator. Dividing gives the percentage.",
+"opts": [
+{
+"t": "The denominator",
+"ok": true
+},
+{
+"t": "The numerator",
+"ok": false
+},
+{
+"t": "The target",
+"ok": false
+},
+{
+"t": "The range",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.6"
+],
+"q": "183 of 301 mothers had a birth plan. What is the percentage, to one decimal place?",
+"why": "183 / 301 = 0.608. Times 100 = 60.8 percent.",
+"fields": [
+{
+"label": "Percentage",
+"ans": 60.8,
+"tol": 0.2,
+"unit": "percent"
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "What does a 95 percent confidence interval of 55 to 66 mean?",
+"why": "A sample gives an estimate. The range shows how far it may be from the truth.",
+"opts": [
+{
+"t": "If every mother had been asked, the result would very likely fall between 55 and 66 percent",
+"ok": true
+},
+{
+"t": "95 percent of mothers answered",
+"ok": false
+},
+{
+"t": "The result is wrong by 55 to 66 percent",
+"ok": false
+},
+{
+"t": "Between 55 and 66 mothers were asked",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "Two results have the same percentage. One rests on 300 answers and the other on 80. Which has the wider range?",
+"why": "Fewer answers give a wider range.",
+"opts": [
+{
+"t": "The one with 80 answers",
+"ok": true
+},
+{
+"t": "The one with 300 answers",
+"ok": false
+},
+{
+"t": "They are the same",
+"ok": false
+},
+{
+"t": "It cannot be known",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "A baseline is 40 percent (range 34 to 46). A later survey gives 58 percent (range 52 to 64). What can be said?",
+"why": "A real change is not yet proof of its cause, but it is more than chance.",
+"opts": [
+{
+"t": "The ranges do not overlap, so the change is very likely real",
+"ok": true
+},
+{
+"t": "Nothing can be said",
+"ok": false
+},
+{
+"t": "The change is exactly 18 points",
+"ok": false
+},
+{
+"t": "The program is proven to have caused it",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "The Register flags a home-visit figure that falls outside the survey's range. What might this show?",
+"why": "The survey is an independent check on what the records say.",
+"opts": [
+{
+"t": "Visits may be being recorded too generously or too sparingly",
+"ok": true
+},
+{
+"t": "The survey must be wrong",
+"ok": false
+},
+{
+"t": "The census is out of date",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.6"
+],
+"q": "Why compare your results with national figures with care?",
+"why": "The Kenya report notes that its children were under two while national surveys covered children up to five.",
+"opts": [
+{
+"t": "The national survey may have measured a different age group or asked in a different way",
+"ok": true
+},
+{
+"t": "National figures are always wrong",
+"ok": false
+},
+{
+"t": "Local figures are always higher",
+"ok": false
+},
+{
+"t": "It is not allowed",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "Which result most clearly calls for action?",
+"why": "Act where the gap is wide and the result is tied to deaths.",
+"opts": [
+{
+"t": "A treatment tied to a main cause of death that only 4 in 100 children in need received",
+"ok": true
+},
+{
+"t": "A service already used by 94 in 100",
+"ok": false
+},
+{
+"t": "A result with no denominator",
+"ok": false
+},
+{
+"t": "The highest result in the table",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "Why be careful with a high result for reported hand-washing?",
+"why": "The Kenya report notes that mothers may report knowledge and not practice. Check by looking where you can.",
+"opts": [
+{
+"t": "Mothers know the answer that is hoped for and may report it",
+"ok": true
+},
+{
+"t": "Hand-washing does not matter",
+"ok": false
+},
+{
+"t": "The question is too short",
+"ok": false
+},
+{
+"t": "Soap cannot be seen",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "A behavior is low and you do not know why. What is the next step?",
+"why": "The survey says how many, not why. Module 11 covers the studies that find the reasons.",
+"opts": [
+{
+"t": "Choose it for a closer study of the reasons",
+"ok": true
+},
+{
+"t": "Teach more loudly",
+"ok": false
+},
+{
+"t": "Remove the indicator",
+"ok": false
+},
+{
+"t": "Repeat the KPC next month",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "What is Ira Stollak's advice on studies of barriers?",
+"why": "Each study takes people, days and analysis.",
+"opts": [
+{
+"t": "Choose carefully, and do them from time to time, not all at the start",
+"ok": true
+},
+{
+"t": "Do one for every indicator before services begin",
+"ok": false
+},
+{
+"t": "Never do them",
+"ok": false
+},
+{
+"t": "Leave them to the funder",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.7"
+],
+"q": "The survey shows a behavior is low, and you already know that the supply is out of stock. What do you need?",
+"why": "Study the reasons you do not know. Act on the ones you do.",
+"opts": [
+{
+"t": "The supply, not another study",
+"ok": true
+},
+{
+"t": "A larger sample",
+"ok": false
+},
+{
+"t": "A new questionnaire",
+"ok": false
+},
+{
+"t": "A second census",
+"ok": false
+}
+],
+"lesson": "m10-l4",
+"paths": [
+"M"
+]
 }
 ]

@@ -818,7 +818,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1557,
+"audio": [],
+"bankModule": 10
 },
 {
 "id": "m10-l4",
@@ -827,7 +831,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1554,
+"audio": [],
+"bankModule": 10
 }
 ]
 },
@@ -1751,5 +1759,5 @@
 ]
 }
 ],
-"version": "377a6087ed"
+"version": "85e3150fb7"
 }
