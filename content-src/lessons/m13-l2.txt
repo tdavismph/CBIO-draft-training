@@ -26,9 +26,9 @@ N: Try this first.
 A baby is born at home at night, in a village two hours from the health post. Who is most likely to know by morning?
 MCQ[13.2]: A baby is born at home at night in a distant village. Who is most likely to know by morning?
 + The volunteer who lives a few doors away
-- The district health office
-- The project manager
-- The census team
+- The staff of the district health office
+- The project manager, at the office
+- The census pair for that village
 ! Neighbors know first. This is why CBIO+ relies on volunteers who live among the families they serve.
 
 == teach | Five ways events are found
@@ -119,26 +119,26 @@ V: icon | clipboard
 N: Choose the correct record for each case.
 MCQ[13.3]: A volunteer reports that Amina, in house 47, gave birth yesterday at the health post to a girl who is well. What does the CHW record?
 + A birth for Amina in house 47: yesterday's date, live birth, health facility, attended by a health worker, a girl
-- A new household
-- Nothing until the baby is one month old
-- A pregnancy
+- A new household at house 47, with Amina as its head, and a note that a baby girl has joined the family
+- Nothing yet. The birth is entered when the baby is one month old, once it is clear that she will live
+- A pregnancy for Amina in house 47, with yesterday's date, to be changed to a birth after the first visit
 ! The CHW records the birth with its outcome and place. The newborn visits then fall due at once.
 MCQ[13.3]: A family tells the CHW that their baby "was born and did not stay". On gentle questioning, the mother says he cried and then stopped breathing after a few minutes. What is recorded?
 + A live birth, and a death on the same day
-- A stillbirth
-- A miscarriage
-- A death only
+- A stillbirth, as the family said
+- A miscarriage, on that same day
+- A death, with no birth recorded
 ! He cried, so he was born alive. Both events are recorded, and a verbal autopsy is due.
 MCQ[13.3]: A volunteer and a CHW both enter the death of the same child, one in March and one in April. What should the supervisor do?
 + Find the true date with the family's help, keep one entry and remove the duplicate
-- Leave both
-- Remove both
-- Count it as two deaths in different months
+- Leave both entries as they are, since each was made in good faith
+- Remove both entries, and wait for the yearly update to settle it
+- Count it as two deaths, one in March and one in April
 ! A duplicate inflates the death rate. The quarterly review looks for exactly this.
 MCQ[13.3]: A woman from the city is visiting her sister in your area and gives birth there. How is the birth treated?
 + She and the baby are helped, but the birth is not counted among the area's births
-- It is counted as one of the area's births
-- She is refused a visit
+- It is counted as one of the area's births, since it took place there
+- She is not visited, since she is not on the area's register of women
 - It is recorded as a stillbirth
 ! The count covers people who live in the area. A visitor is helped and not counted.
 
@@ -152,15 +152,15 @@ CALC[13.4]: An area has 2,400 people. The birth rate is 35 for every 1,000 peopl
 ! 2,400 x 35 / 1,000 = 84 births in a year. 84 / 12 = 7 in a month.
 MCQ[13.4]: That area registered 3, 2 and 4 births in the last three months. What should the supervisor conclude?
 + About 9 were registered where 21 were expected. Births are probably being missed, and she should find out why
-- The birth rate has fallen
-- The CHW is doing well
-- Nothing. Three months is too short
+- The birth rate in the area has fallen by more than half, which shows that family planning is working
+- The CHW is doing well, since she has registered births in every one of the three months
+- Nothing can be concluded. Three months is too short a time to compare with what was expected
 ! Chance explains small gaps, not a gap of more than half over three months. Look at which parts of the area the events come from.
 MCQ[13.4]: The supervisor finds that all nine births came from the three villages nearest the road. Two distant villages reported none. What is the most likely cause?
 + The distant villages are not being visited, or have no active volunteer
-- No women live in the distant villages
-- The distant villages have a lower birth rate
-- The census was wrong
+- No women of childbearing age live in the distant villages
+- Families in the distant villages have far fewer children
+- The census counted too many people in those villages
 ! Where events come from shows where the listening has stopped.
 
 == whatif | What if?
@@ -175,13 +175,13 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[13.2]: What should a health worker ask at every routine home visit?
 + Whether there has been a birth, a death or a new pregnancy in the home since the last visit
-- Whether the family has paid its fee
-- Whether the census is correct
-- Whether the neighbors are well
+- Whether the family has any complaint about the health facility or its staff since the last visit
+- Whether the census record of the family's house, land and animals is still correct since the last visit
+- Whether any of the neighbors has been ill or has travelled out of the area since the last visit
 ! The manual makes this question part of every visit.
 MCQ[13.2]: Why are volunteers so important for finding events?
 + They live among the families and hear first
-- They have vehicles
+- They have bicycles and telephones
 - They keep the central register
 - They are paid for each report
 ! In Guatemala they are called the program's eyes and ears.
@@ -193,27 +193,27 @@ MCQ[13.2]: A volunteer learns of a birth. When should she tell her CHW?
 ! The first newborn visit is due within two days of birth.
 MCQ[13.2]: Which is a source of events besides home visits and volunteers?
 + The health facility's delivery book
-- The project budget
-- The map
-- The training schedule
+- The project's budget lines
+- The map of the houses
+- The schedule of training
 ! Facility records hold births and deaths that took place there. Compare them with your registers.
 MCQ[13.2]: Which deaths are most often missed?
 + Deaths in the first hours and days of life
-- Deaths of schoolchildren
-- Deaths in hospital
-- Deaths of old people
+- Deaths of children of school age
+- Deaths that happen in a hospital
+- Deaths of the oldest people
 ! The birth was not yet known, so the death is not known either. Early registration of pregnancies helps.
 MCQ[13.3]: What is the most serious error when recording a birth?
 + Entering a baby who lived briefly as a stillbirth
-- Leaving out the birth weight
-- Writing the baby's name later
-- Recording the birth on the same day
+- Leaving out the weight of the baby at birth
+- Writing the baby's name a few weeks later
+- Recording the birth a day after it took place
 ! One live birth and one death disappear from the figures.
 MCQ[13.3]: A CHW finds two women named Grace Mensah in her area. What should she check before recording a birth?
 + The house number and the head of the household
-- Nothing. The name is enough
-- Which woman is older
-- Which woman lives nearer
+- Nothing more. The full name is enough
+- Which of the two women is older
+- Which of the two lives nearer
 ! The house number and head of household identify the right record.
 MCQ[13.3]: A resident of your area gives birth in the district hospital and returns home. How is the birth treated?
 + It is recorded as one of the area's births
@@ -226,21 +226,21 @@ CALC[13.4]: An area has 6,000 people and a birth rate of 30 for every 1,000 peop
 ! 6,000 x 30 / 1,000 = 180 in a year. 180 / 12 = 15 in a month.
 MCQ[13.4]: Why compare several months together, and not one month alone?
 + Births vary by chance from month to month, most of all in a small area
-- One month is too long
-- The register is closed each quarter
-- Months have different names
+- One month is too long a time to wait before acting
+- The register can only be opened once in each quarter
+- Months have different numbers of working days
 ! A steady gap over several months is a signal. One low month may be chance.
 MCQ[13.4]: What is a dual system of registration?
 + Routine registration checked against a second, independent look, such as a yearly census update
-- Two CHWs for each house
-- Paper and a tablet used together
-- Registration of births only
+- Two CHWs for each house, each keeping her own register of births and deaths
+- A paper register and a tablet used together, so that one is a copy of the other
+- Registration of births by the CHW and of deaths by the health facility
 ! SEARCH and KIKOP both compare two sources and visit where they differ.
 MCQ[13.4]: A second look finds 20 deaths in six months. The register held 12 of them. What does this show?
 + The routine system is missing a large share of deaths
-- The routine system is working well
-- The second look is wrong
-- Deaths have fallen by 40 percent
+- The routine system is working well for a first year
+- The second look counted deaths that did not happen
+- Deaths in the area have fallen by 40 percent
 ! Eight of twenty were missed. Reported death rates would be far too low.
 
 == jobaid | Job aid

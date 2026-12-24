@@ -359,15 +359,15 @@
 "ok": true
 },
 {
-"t": "Nothing. Referral looks after itself",
+"t": "Nothing. Once CHWs refer, the health facility will receive the children",
 "ok": false
 },
 {
-"t": "That CHWs will treat the children themselves",
+"t": "With the CHWs: that they will treat the children who cannot travel",
 "ok": false
 },
 {
-"t": "That families will pay the CHW",
+"t": "With the families: that they will pay the CHW for each referral",
 "ok": false
 }
 ]
@@ -451,15 +451,15 @@
 "ok": true
 },
 {
-"t": "Families have more time then",
+"t": "Families have more time for visitors in the week after a birth",
 "ok": false
 },
 {
-"t": "The CHW is paid more for those visits",
+"t": "The CHW is paid more for visits made in the first week of life",
 "ok": false
 },
 {
-"t": "To finish the schedule quickly",
+"t": "So that the schedule of visits is finished as early as possible",
 "ok": false
 }
 ]
@@ -477,15 +477,15 @@
 "ok": true
 },
 {
-"t": "It is yearly",
+"t": "It is once a year and long. The CHW's visits are monthly and short",
 "ok": false
 },
 {
-"t": "It replaces the CHW's visits",
+"t": "It replaces the CHW's visits, which end when volunteers begin",
 "ok": false
 },
 {
-"t": "It is only for sick children",
+"t": "It is made only to sick children. The CHW visits the healthy ones",
 "ok": false
 }
 ]
@@ -555,15 +555,15 @@
 "ok": true
 },
 {
-"t": "To fill time",
+"t": "It fills the first minutes of the visit while the family settles and the health worker opens her register",
 "ok": false
 },
 {
-"t": "To find fault",
+"t": "It lets the health worker find out which families do not keep their word, and record it in the register",
 "ok": false
 },
 {
-"t": "Because the form is long",
+"t": "The form begins with that question, and the health worker must follow the order in which the form is printed",
 "ok": false
 }
 ]
@@ -581,15 +581,15 @@
 "ok": true
 },
 {
-"t": "Is this mother lazy?",
+"t": "Is this mother too lazy or too busy to change?",
 "ok": false
 },
 {
-"t": "Should I stop visiting?",
+"t": "Should I stop my visits to this family for now?",
 "ok": false
 },
 {
-"t": "Should I speak more loudly?",
+"t": "Should I explain it again, and more firmly?",
 "ok": false
 }
 ]
@@ -607,15 +607,15 @@
 "ok": true
 },
 {
-"t": "Tell her that science has proved her wrong",
+"t": "Tell her, with respect, that science has proved the old way wrong, and that the mother must now follow the new advice",
 "ok": false
 },
 {
-"t": "Ignore her and speak only to the mother",
+"t": "Thank her for her care, then turn to the mother and give the advice to her alone, since it is the mother who feeds the child",
 "ok": false
 },
 {
-"t": "Agree with her to avoid a quarrel",
+"t": "Agree with her that her way is best, to avoid a quarrel in the home, and leave the advice for a later visit",
 "ok": false
 }
 ]
@@ -659,15 +659,15 @@
 "ok": true
 },
 {
-"t": "A new building",
+"t": "A new building for the program",
 "ok": false
 },
 {
-"t": "A vehicle for every family",
+"t": "A vehicle for each community",
 "ok": false
 },
 {
-"t": "A second census",
+"t": "A second census of households",
 "ok": false
 }
 ]
@@ -711,15 +711,15 @@
 "ok": true
 },
 {
-"t": "Too many vehicles, and too many forms",
+"t": "Supervisors have too many vehicles, and CHWs are given more forms than they can carry",
 "ok": false
 },
 {
-"t": "Families refuse all visits",
+"t": "Families refuse the first visits, and registers are lost before they reach the CHWs",
 "ok": false
 },
 {
-"t": "The census is finished too early",
+"t": "The census is finished too early, and tablets arrive before staff are hired",
 "ok": false
 }
 ]

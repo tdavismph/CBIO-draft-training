@@ -56,15 +56,15 @@
 "ok": true
 },
 {
-"t": "The district health office",
+"t": "The staff of the district health office",
 "ok": false
 },
 {
-"t": "The project manager",
+"t": "The project manager, at the office",
 "ok": false
 },
 {
-"t": "The census team",
+"t": "The census pair for that village",
 "ok": false
 }
 ]
@@ -251,15 +251,15 @@
 "ok": true
 },
 {
-"t": "A new household",
+"t": "A new household at house 47, with Amina as its head, and a note that a baby girl has joined the family",
 "ok": false
 },
 {
-"t": "Nothing until the baby is one month old",
+"t": "Nothing yet. The birth is entered when the baby is one month old, once it is clear that she will live",
 "ok": false
 },
 {
-"t": "A pregnancy",
+"t": "A pregnancy for Amina in house 47, with yesterday's date, to be changed to a birth after the first visit",
 "ok": false
 }
 ]
@@ -277,15 +277,15 @@
 "ok": true
 },
 {
-"t": "A stillbirth",
+"t": "A stillbirth, as the family said",
 "ok": false
 },
 {
-"t": "A miscarriage",
+"t": "A miscarriage, on that same day",
 "ok": false
 },
 {
-"t": "A death only",
+"t": "A death, with no birth recorded",
 "ok": false
 }
 ]
@@ -303,15 +303,15 @@
 "ok": true
 },
 {
-"t": "Leave both",
+"t": "Leave both entries as they are, since each was made in good faith",
 "ok": false
 },
 {
-"t": "Remove both",
+"t": "Remove both entries, and wait for the yearly update to settle it",
 "ok": false
 },
 {
-"t": "Count it as two deaths in different months",
+"t": "Count it as two deaths, one in March and one in April",
 "ok": false
 }
 ]
@@ -329,11 +329,11 @@
 "ok": true
 },
 {
-"t": "It is counted as one of the area's births",
+"t": "It is counted as one of the area's births, since it took place there",
 "ok": false
 },
 {
-"t": "She is refused a visit",
+"t": "She is not visited, since she is not on the area's register of women",
 "ok": false
 },
 {
@@ -391,15 +391,15 @@
 "ok": true
 },
 {
-"t": "The birth rate has fallen",
+"t": "The birth rate in the area has fallen by more than half, which shows that family planning is working",
 "ok": false
 },
 {
-"t": "The CHW is doing well",
+"t": "The CHW is doing well, since she has registered births in every one of the three months",
 "ok": false
 },
 {
-"t": "Nothing. Three months is too short",
+"t": "Nothing can be concluded. Three months is too short a time to compare with what was expected",
 "ok": false
 }
 ]
@@ -417,15 +417,15 @@
 "ok": true
 },
 {
-"t": "No women live in the distant villages",
+"t": "No women of childbearing age live in the distant villages",
 "ok": false
 },
 {
-"t": "The distant villages have a lower birth rate",
+"t": "Families in the distant villages have far fewer children",
 "ok": false
 },
 {
-"t": "The census was wrong",
+"t": "The census counted too many people in those villages",
 "ok": false
 }
 ]
@@ -483,15 +483,15 @@
 "ok": true
 },
 {
-"t": "Whether the family has paid its fee",
+"t": "Whether the family has any complaint about the health facility or its staff since the last visit",
 "ok": false
 },
 {
-"t": "Whether the census is correct",
+"t": "Whether the census record of the family's house, land and animals is still correct since the last visit",
 "ok": false
 },
 {
-"t": "Whether the neighbors are well",
+"t": "Whether any of the neighbors has been ill or has travelled out of the area since the last visit",
 "ok": false
 }
 ]
@@ -509,7 +509,7 @@
 "ok": true
 },
 {
-"t": "They have vehicles",
+"t": "They have bicycles and telephones",
 "ok": false
 },
 {
@@ -561,15 +561,15 @@
 "ok": true
 },
 {
-"t": "The project budget",
+"t": "The project's budget lines",
 "ok": false
 },
 {
-"t": "The map",
+"t": "The map of the houses",
 "ok": false
 },
 {
-"t": "The training schedule",
+"t": "The schedule of training",
 "ok": false
 }
 ]
@@ -587,15 +587,15 @@
 "ok": true
 },
 {
-"t": "Deaths of schoolchildren",
+"t": "Deaths of children of school age",
 "ok": false
 },
 {
-"t": "Deaths in hospital",
+"t": "Deaths that happen in a hospital",
 "ok": false
 },
 {
-"t": "Deaths of old people",
+"t": "Deaths of the oldest people",
 "ok": false
 }
 ]
@@ -613,15 +613,15 @@
 "ok": true
 },
 {
-"t": "Leaving out the birth weight",
+"t": "Leaving out the weight of the baby at birth",
 "ok": false
 },
 {
-"t": "Writing the baby's name later",
+"t": "Writing the baby's name a few weeks later",
 "ok": false
 },
 {
-"t": "Recording the birth on the same day",
+"t": "Recording the birth a day after it took place",
 "ok": false
 }
 ]
@@ -639,15 +639,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The name is enough",
+"t": "Nothing more. The full name is enough",
 "ok": false
 },
 {
-"t": "Which woman is older",
+"t": "Which of the two women is older",
 "ok": false
 },
 {
-"t": "Which woman lives nearer",
+"t": "Which of the two lives nearer",
 "ok": false
 }
 ]
@@ -707,15 +707,15 @@
 "ok": true
 },
 {
-"t": "One month is too long",
+"t": "One month is too long a time to wait before acting",
 "ok": false
 },
 {
-"t": "The register is closed each quarter",
+"t": "The register can only be opened once in each quarter",
 "ok": false
 },
 {
-"t": "Months have different names",
+"t": "Months have different numbers of working days",
 "ok": false
 }
 ]
@@ -733,15 +733,15 @@
 "ok": true
 },
 {
-"t": "Two CHWs for each house",
+"t": "Two CHWs for each house, each keeping her own register of births and deaths",
 "ok": false
 },
 {
-"t": "Paper and a tablet used together",
+"t": "A paper register and a tablet used together, so that one is a copy of the other",
 "ok": false
 },
 {
-"t": "Registration of births only",
+"t": "Registration of births by the CHW and of deaths by the health facility",
 "ok": false
 }
 ]
@@ -759,15 +759,15 @@
 "ok": true
 },
 {
-"t": "The routine system is working well",
+"t": "The routine system is working well for a first year",
 "ok": false
 },
 {
-"t": "The second look is wrong",
+"t": "The second look counted deaths that did not happen",
 "ok": false
 },
 {
-"t": "Deaths have fallen by 40 percent",
+"t": "Deaths in the area have fallen by 40 percent",
 "ok": false
 }
 ]

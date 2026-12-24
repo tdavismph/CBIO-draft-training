@@ -57,15 +57,15 @@
 "ok": true
 },
 {
-"t": "The child's exact temperature",
+"t": "The child's exact temperature and breathing rate on each day of the illness, which the clinic did not record",
 "ok": false
 },
 {
-"t": "A more precise medical diagnosis",
+"t": "A more precise medical diagnosis than the clinic's, since the family saw the whole course of the illness",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. When a clinic has recorded the cause of death, an interview with the family repeats what is known",
 "ok": false
 }
 ]
@@ -286,15 +286,15 @@
 "ok": true
 },
 {
-"t": "Buy a boat",
+"t": "Arrange a boat that is ready to cross the river at night",
 "ok": false
 },
 {
-"t": "Keep the health center staffed at night",
+"t": "Ask the district to keep the health center staffed at night",
 "ok": false
 },
 {
-"t": "Ask fathers not to travel",
+"t": "Ask fathers of young children not to travel in the rains",
 "ok": false
 }
 ]
@@ -312,11 +312,11 @@
 "ok": true
 },
 {
-"t": "His mother alone",
+"t": "His mother, by herself",
 "ok": false
 },
 {
-"t": "The nurse",
+"t": "The nurse at the center",
 "ok": false
 },
 {
@@ -452,15 +452,15 @@
 "ok": true
 },
 {
-"t": "Who was at fault, and what they should pay",
+"t": "Who was at fault for the death, and what that person should be asked to pay",
 "ok": false
 },
 {
-"t": "The exact medical diagnosis, and the hospital bill",
+"t": "The exact medical diagnosis, and the amount of the family's hospital bill",
 "ok": false
 },
 {
-"t": "The family's income, and its religion",
+"t": "The family's income and religion, and how these shaped its decisions",
 "ok": false
 }
 ]
@@ -478,15 +478,15 @@
 "ok": true
 },
 {
-"t": "Deaths in hospital only",
+"t": "Deaths in a hospital or health center only, since staff there can give the cause",
 "ok": false
 },
 {
-"t": "One death in ten, chosen at random",
+"t": "One death in every ten among children and women, chosen at random each quarter",
 "ok": false
 },
 {
-"t": "Deaths the family asks about",
+"t": "Only those deaths for which the family itself asks for an interview",
 "ok": false
 }
 ]
@@ -504,15 +504,15 @@
 "ok": true
 },
 {
-"t": "On the day of the death",
+"t": "On the day of the death itself",
 "ok": false
 },
 {
-"t": "At the yearly census update",
+"t": "At the next yearly census update",
 "ok": false
 },
 {
-"t": "Six months later",
+"t": "Not less than six months later",
 "ok": false
 }
 ]
@@ -530,15 +530,15 @@
 "ok": true
 },
 {
-"t": "Such a person is paid less",
+"t": "Such a person is paid less than a CHW",
 "ok": false
 },
 {
-"t": "CHWs cannot read the form",
+"t": "CHWs cannot read a form of that length",
 "ok": false
 },
 {
-"t": "The family prefers strangers",
+"t": "Families always prefer to talk to strangers",
 "ok": false
 }
 ]
@@ -556,11 +556,11 @@
 "ok": true
 },
 {
-"t": "The village leader",
+"t": "The village leader, who speaks for the community",
 "ok": false
 },
 {
-"t": "Any neighbor",
+"t": "Any neighbor who is willing to answer the questions",
 "ok": false
 },
 {
@@ -582,15 +582,15 @@
 "ok": true
 },
 {
-"t": "It is used once, at the census",
+"t": "It is used once only, at the census, for past deaths",
 "ok": false
 },
 {
-"t": "It is shorter",
+"t": "It is shorter, and asks only for the date and age",
 "ok": false
 },
 {
-"t": "It is only for adults",
+"t": "It is used only for the deaths of adult women",
 "ok": false
 }
 ]
@@ -608,15 +608,15 @@
 "ok": true
 },
 {
-"t": "Condolences",
+"t": "Words of sympathy",
 "ok": false
 },
 {
-"t": "A pause",
+"t": "Time to pause or to stop",
 "ok": false
 },
 {
-"t": "Thanks",
+"t": "Thanks for what was told",
 "ok": false
 }
 ]
@@ -634,15 +634,15 @@
 "ok": true
 },
 {
-"t": "That the interview is required by law",
+"t": "That the interview is required by law, and that every question on the form must be answered",
 "ok": false
 },
 {
-"t": "That the family will be paid",
+"t": "That the family will be paid for its time, and that the interview will take about an hour",
 "ok": false
 },
 {
-"t": "Nothing. She begins with the date of death",
+"t": "Nothing of that kind. She greets the family, opens the form, and begins with the date of death",
 "ok": false
 }
 ]
@@ -790,15 +790,15 @@
 "ok": true
 },
 {
-"t": "Under delay in recognizing the problem",
+"t": "Under delay in recognizing the problem at home",
 "ok": false
 },
 {
-"t": "Under the census",
+"t": "Under the census record for that household",
 "ok": false
 },
 {
-"t": "It is not recorded",
+"t": "It is not recorded on the form at all",
 "ok": false
 }
 ]
@@ -816,15 +816,15 @@
 "ok": true
 },
 {
-"t": "To assign blame",
+"t": "To find out which member of the family is to blame for a late decision",
 "ok": false
 },
 {
-"t": "To report the family to the authorities",
+"t": "So that the person can be reported to the village leader or the district",
 "ok": false
 },
 {
-"t": "To fill space",
+"t": "The form is a standard one, and the question has no use for the program",
 "ok": false
 }
 ]

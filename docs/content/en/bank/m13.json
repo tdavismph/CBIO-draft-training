@@ -383,15 +383,15 @@
 "ok": true
 },
 {
-"t": "Home visits and group meetings",
+"t": "Home visits, group meetings and referrals",
 "ok": false
 },
 {
-"t": "Immunizations",
+"t": "Immunizations and doses of vitamin A",
 "ok": false
 },
 {
-"t": "Clinic attendances",
+"t": "Attendances at the clinic and births there",
 "ok": false
 }
 ],
@@ -476,15 +476,15 @@
 "ok": true
 },
 {
-"t": "Stillbirths are not recorded at all",
+"t": "Stillbirths are not recorded at all, so the family would be left out of the register",
 "ok": false
 },
 {
-"t": "The family would be upset",
+"t": "The family would be upset to see the word, and might refuse later visits by the CHW",
 "ok": false
 },
 {
-"t": "It would raise the birth rate",
+"t": "A stillbirth adds to the count of live births, so the birth rate would look too high",
 "ok": false
 }
 ],
@@ -507,15 +507,15 @@
 "ok": true
 },
 {
-"t": "The census",
+"t": "The census record for the household",
 "ok": false
 },
 {
-"t": "The budget",
+"t": "The task budget for newborn care",
 "ok": false
 },
 {
-"t": "The verbal autopsy",
+"t": "The verbal autopsy form for the child",
 "ok": false
 }
 ],
@@ -538,15 +538,15 @@
 "ok": true
 },
 {
-"t": "The expected date of delivery",
+"t": "The date on which the delivery was expected",
 "ok": false
 },
 {
-"t": "The birth weight",
+"t": "The weight of the child at the time of birth",
 "ok": false
 },
 {
-"t": "The number of antenatal contacts",
+"t": "The number of the mother's antenatal contacts",
 "ok": false
 }
 ],
@@ -569,11 +569,11 @@
 "ok": true
 },
 {
-"t": "That the family has paid",
+"t": "That the family has been told",
 "ok": false
 },
 {
-"t": "That the census is finished",
+"t": "That the census is complete",
 "ok": false
 },
 {
@@ -631,15 +631,15 @@
 "ok": true
 },
 {
-"t": "Every family",
+"t": "Every family, for itself",
 "ok": false
 },
 {
-"t": "The district office",
+"t": "The district health office",
 "ok": false
 },
 {
-"t": "No one in particular",
+"t": "Whoever hears of the event",
 "ok": false
 }
 ],
@@ -662,15 +662,15 @@
 "ok": true
 },
 {
-"t": "That the CHWs have new uniforms",
+"t": "That the CHWs have the uniforms and bags they were promised",
 "ok": false
 },
 {
-"t": "That the census has been repeated",
+"t": "That the census has been repeated in every part of each area",
 "ok": false
 },
 {
-"t": "That each family has paid a fee",
+"t": "That each family on the record has been visited by a nurse",
 "ok": false
 }
 ],
@@ -693,15 +693,15 @@
 "ok": true
 },
 {
-"t": "It can be done loosely",
+"t": "It can be done loosely at first, since errors in a register even out over the years",
 "ok": false
 },
 {
-"t": "It is the work of outside experts only",
+"t": "It is the work of outside experts only, since local workers are too close to the families",
 "ok": false
 },
 {
-"t": "It is not worth the effort",
+"t": "It is not worth the effort for a small program, which should report coverage instead",
 "ok": false
 }
 ],
@@ -724,15 +724,15 @@
 "ok": true
 },
 {
-"t": "The program was harming families",
+"t": "The program's visits were doing harm, and more children were dying",
 "ok": false
 },
 {
-"t": "The census was wrong",
+"t": "The census had counted too few births, so the rate was too high",
 "ok": false
 },
 {
-"t": "Fewer babies were born",
+"t": "Fewer babies were born, so each death weighed more in the rate",
 "ok": false
 }
 ],
@@ -755,15 +755,15 @@
 "ok": true
 },
 {
-"t": "Whether the family has paid its fee",
+"t": "Whether the family has any complaint about the health facility or its staff since the last visit",
 "ok": false
 },
 {
-"t": "Whether the census is correct",
+"t": "Whether the census record of the family's house, land and animals is still correct since the last visit",
 "ok": false
 },
 {
-"t": "Whether the neighbors are well",
+"t": "Whether any of the neighbors has been ill or has travelled out of the area since the last visit",
 "ok": false
 }
 ],
@@ -786,7 +786,7 @@
 "ok": true
 },
 {
-"t": "They have vehicles",
+"t": "They have bicycles and telephones",
 "ok": false
 },
 {
@@ -848,15 +848,15 @@
 "ok": true
 },
 {
-"t": "The project budget",
+"t": "The project's budget lines",
 "ok": false
 },
 {
-"t": "The map",
+"t": "The map of the houses",
 "ok": false
 },
 {
-"t": "The training schedule",
+"t": "The schedule of training",
 "ok": false
 }
 ],
@@ -879,15 +879,15 @@
 "ok": true
 },
 {
-"t": "Deaths of schoolchildren",
+"t": "Deaths of children of school age",
 "ok": false
 },
 {
-"t": "Deaths in hospital",
+"t": "Deaths that happen in a hospital",
 "ok": false
 },
 {
-"t": "Deaths of old people",
+"t": "Deaths of the oldest people",
 "ok": false
 }
 ],
@@ -910,15 +910,15 @@
 "ok": true
 },
 {
-"t": "Leaving out the birth weight",
+"t": "Leaving out the weight of the baby at birth",
 "ok": false
 },
 {
-"t": "Writing the baby's name later",
+"t": "Writing the baby's name a few weeks later",
 "ok": false
 },
 {
-"t": "Recording the birth on the same day",
+"t": "Recording the birth a day after it took place",
 "ok": false
 }
 ],
@@ -941,15 +941,15 @@
 "ok": true
 },
 {
-"t": "Nothing. The name is enough",
+"t": "Nothing more. The full name is enough",
 "ok": false
 },
 {
-"t": "Which woman is older",
+"t": "Which of the two women is older",
 "ok": false
 },
 {
-"t": "Which woman lives nearer",
+"t": "Which of the two lives nearer",
 "ok": false
 }
 ],
@@ -1024,15 +1024,15 @@
 "ok": true
 },
 {
-"t": "One month is too long",
+"t": "One month is too long a time to wait before acting",
 "ok": false
 },
 {
-"t": "The register is closed each quarter",
+"t": "The register can only be opened once in each quarter",
 "ok": false
 },
 {
-"t": "Months have different names",
+"t": "Months have different numbers of working days",
 "ok": false
 }
 ],
@@ -1055,15 +1055,15 @@
 "ok": true
 },
 {
-"t": "Two CHWs for each house",
+"t": "Two CHWs for each house, each keeping her own register of births and deaths",
 "ok": false
 },
 {
-"t": "Paper and a tablet used together",
+"t": "A paper register and a tablet used together, so that one is a copy of the other",
 "ok": false
 },
 {
-"t": "Registration of births only",
+"t": "Registration of births by the CHW and of deaths by the health facility",
 "ok": false
 }
 ],
@@ -1086,15 +1086,15 @@
 "ok": true
 },
 {
-"t": "The routine system is working well",
+"t": "The routine system is working well for a first year",
 "ok": false
 },
 {
-"t": "The second look is wrong",
+"t": "The second look counted deaths that did not happen",
 "ok": false
 },
 {
-"t": "Deaths have fallen by 40 percent",
+"t": "Deaths in the area have fallen by 40 percent",
 "ok": false
 }
 ],
@@ -1117,15 +1117,15 @@
 "ok": true
 },
 {
-"t": "Who was at fault, and what they should pay",
+"t": "Who was at fault for the death, and what that person should be asked to pay",
 "ok": false
 },
 {
-"t": "The exact medical diagnosis, and the hospital bill",
+"t": "The exact medical diagnosis, and the amount of the family's hospital bill",
 "ok": false
 },
 {
-"t": "The family's income, and its religion",
+"t": "The family's income and religion, and how these shaped its decisions",
 "ok": false
 }
 ],
@@ -1148,15 +1148,15 @@
 "ok": true
 },
 {
-"t": "Deaths in hospital only",
+"t": "Deaths in a hospital or health center only, since staff there can give the cause",
 "ok": false
 },
 {
-"t": "One death in ten, chosen at random",
+"t": "One death in every ten among children and women, chosen at random each quarter",
 "ok": false
 },
 {
-"t": "Deaths the family asks about",
+"t": "Only those deaths for which the family itself asks for an interview",
 "ok": false
 }
 ],
@@ -1179,15 +1179,15 @@
 "ok": true
 },
 {
-"t": "On the day of the death",
+"t": "On the day of the death itself",
 "ok": false
 },
 {
-"t": "At the yearly census update",
+"t": "At the next yearly census update",
 "ok": false
 },
 {
-"t": "Six months later",
+"t": "Not less than six months later",
 "ok": false
 }
 ],
@@ -1210,15 +1210,15 @@
 "ok": true
 },
 {
-"t": "Such a person is paid less",
+"t": "Such a person is paid less than a CHW",
 "ok": false
 },
 {
-"t": "CHWs cannot read the form",
+"t": "CHWs cannot read a form of that length",
 "ok": false
 },
 {
-"t": "The family prefers strangers",
+"t": "Families always prefer to talk to strangers",
 "ok": false
 }
 ],
@@ -1241,11 +1241,11 @@
 "ok": true
 },
 {
-"t": "The village leader",
+"t": "The village leader, who speaks for the community",
 "ok": false
 },
 {
-"t": "Any neighbor",
+"t": "Any neighbor who is willing to answer the questions",
 "ok": false
 },
 {
@@ -1272,15 +1272,15 @@
 "ok": true
 },
 {
-"t": "It is used once, at the census",
+"t": "It is used once only, at the census, for past deaths",
 "ok": false
 },
 {
-"t": "It is shorter",
+"t": "It is shorter, and asks only for the date and age",
 "ok": false
 },
 {
-"t": "It is only for adults",
+"t": "It is used only for the deaths of adult women",
 "ok": false
 }
 ],
@@ -1303,15 +1303,15 @@
 "ok": true
 },
 {
-"t": "Condolences",
+"t": "Words of sympathy",
 "ok": false
 },
 {
-"t": "A pause",
+"t": "Time to pause or to stop",
 "ok": false
 },
 {
-"t": "Thanks",
+"t": "Thanks for what was told",
 "ok": false
 }
 ],
@@ -1334,15 +1334,15 @@
 "ok": true
 },
 {
-"t": "That the interview is required by law",
+"t": "That the interview is required by law, and that every question on the form must be answered",
 "ok": false
 },
 {
-"t": "That the family will be paid",
+"t": "That the family will be paid for its time, and that the interview will take about an hour",
 "ok": false
 },
 {
-"t": "Nothing. She begins with the date of death",
+"t": "Nothing of that kind. She greets the family, opens the form, and begins with the date of death",
 "ok": false
 }
 ],
@@ -1520,15 +1520,15 @@
 "ok": true
 },
 {
-"t": "Under delay in recognizing the problem",
+"t": "Under delay in recognizing the problem at home",
 "ok": false
 },
 {
-"t": "Under the census",
+"t": "Under the census record for that household",
 "ok": false
 },
 {
-"t": "It is not recorded",
+"t": "It is not recorded on the form at all",
 "ok": false
 }
 ],
@@ -1551,15 +1551,15 @@
 "ok": true
 },
 {
-"t": "To assign blame",
+"t": "To find out which member of the family is to blame for a late decision",
 "ok": false
 },
 {
-"t": "To report the family to the authorities",
+"t": "So that the person can be reported to the village leader or the district",
 "ok": false
 },
 {
-"t": "To fill space",
+"t": "The form is a standard one, and the question has no use for the program",
 "ok": false
 }
 ],

@@ -381,15 +381,15 @@
 "ok": true
 },
 {
-"t": "They live nearest",
+"t": "They live nearest to the health worker, so the visits take less time",
 "ok": false
 },
 {
-"t": "They ask most often",
+"t": "They ask for visits most often, and should not be kept waiting",
 "ok": false
 },
 {
-"t": "They are easiest to teach",
+"t": "They are the easiest to teach, so results come more quickly",
 "ok": false
 }
 ]
@@ -511,15 +511,15 @@
 "ok": true
 },
 {
-"t": "Report 76 percent and move on",
+"t": "Report 76 percent to the funder as a good result, and move on to the next indicator",
 "ok": false
 },
 {
-"t": "Ask every CHW to work faster",
+"t": "Ask every CHW in every area to work faster, so that the whole program reaches the target",
 "ok": false
 },
 {
-"t": "Lower the target to 75 percent",
+"t": "Lower the target to 75 percent, so that the program can be shown to have met it this year",
 "ok": false
 }
 ]
@@ -629,15 +629,15 @@
 "ok": true
 },
 {
-"t": "Those nearest her home",
+"t": "Those nearest to her own home",
 "ok": false
 },
 {
-"t": "Those with the newest babies",
+"t": "Those with the youngest babies",
 "ok": false
 },
 {
-"t": "Those of her relatives",
+"t": "Those of her own relatives",
 "ok": false
 }
 ]
@@ -655,15 +655,15 @@
 "ok": true
 },
 {
-"t": "A visit that can wait a month",
+"t": "A routine visit that can safely wait for a month or more",
 "ok": false
 },
 {
-"t": "A family that has moved",
+"t": "A family that has moved out of the area or refused visits",
 "ok": false
 },
 {
-"t": "A completed visit",
+"t": "A visit that has been completed and entered in the register",
 "ok": false
 }
 ]
@@ -707,15 +707,15 @@
 "ok": true
 },
 {
-"t": "Normal for this age",
+"t": "Normal breathing for this age",
 "ok": false
 },
 {
-"t": "Too slow",
+"t": "Breathing that is too slow",
 "ok": false
 },
 {
-"t": "Count again next week",
+"t": "Unclear. Count again next week",
 "ok": false
 }
 ]
@@ -811,15 +811,15 @@
 "ok": true
 },
 {
-"t": "They give medicines for every illness",
+"t": "They give medicines for every common illness",
 "ok": false
 },
 {
-"t": "They diagnose and prescribe",
+"t": "They diagnose, and they prescribe medicines",
 "ok": false
 },
 {
-"t": "They do nothing until a nurse arrives",
+"t": "They do nothing until a nurse has seen the child",
 "ok": false
 }
 ]
@@ -837,15 +837,15 @@
 "ok": true
 },
 {
-"t": "The number of meetings held",
+"t": "The number of meetings and sessions held each month",
 "ok": false
 },
 {
-"t": "The number of staff trained",
+"t": "The number of staff and volunteers who were trained",
 "ok": false
 },
 {
-"t": "The size of the budget",
+"t": "The share of the budget that was spent on home visits",
 "ok": false
 }
 ]
@@ -863,15 +863,15 @@
 "ok": true
 },
 {
-"t": "A new census",
+"t": "A new census of the area, to count the newborns again",
 "ok": false
 },
 {
-"t": "More forms",
+"t": "A second form, on which each newborn visit is entered twice",
 "ok": false
 },
 {
-"t": "Nothing more",
+"t": "Nothing more. The percentage shows all that she needs",
 "ok": false
 }
 ]

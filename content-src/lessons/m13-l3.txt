@@ -29,9 +29,9 @@ N: Try this first.
 A child of fourteen months dies of pneumonia. The clinic records the cause. What can a conversation with the family add that the clinic's record cannot?
 MCQ[13.5]: A child dies of pneumonia and the clinic records the cause. What can an interview with the family add?
 + What happened at home and on the way: when the illness was noticed, when the family decided to go, and what held them back
-- The child's exact temperature
-- A more precise medical diagnosis
-- Nothing
+- The child's exact temperature and breathing rate on each day of the illness, which the clinic did not record
+- A more precise medical diagnosis than the clinic's, since the family saw the whole course of the illness
+- Nothing. When a clinic has recorded the cause of death, an interview with the family repeats what is known
 ! The clinic knows what the child died of. Only the family knows why help came too late. That is what the program can change.
 
 == teach | What a verbal autopsy is for
@@ -141,14 +141,14 @@ The nurse had left for the day => Delay in receiving care at the facility
 ! All four delays appear in one death. Each points to a different action.
 MCQ[13.6]: Which action answers the first delay in Kofi's case?
 + Teach every family that fast breathing in a young child is a danger sign
-- Buy a boat
-- Keep the health center staffed at night
-- Ask fathers not to travel
+- Arrange a boat that is ready to cross the river at night
+- Ask the district to keep the health center staffed at night
+- Ask fathers of young children not to travel in the rains
 ! The first delay was in recognizing the problem. The others need other answers: reaching those who decide, emergency transport, and staff cover.
 MCQ[13.6]: Who held the decision to seek care for Kofi?
 + His father, with his grandmother
-- His mother alone
-- The nurse
+- His mother, by herself
+- The nurse at the center
 - The CHW
 ! The form asks who made each decision. A program that teaches only mothers would not have reached the people who decided here.
 
@@ -178,51 +178,51 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[13.5]: What are the two things a verbal autopsy seeks to establish?
 + The probable cause of death, and the obstacles that kept effective care from being reached
-- Who was at fault, and what they should pay
-- The exact medical diagnosis, and the hospital bill
-- The family's income, and its religion
+- Who was at fault for the death, and what that person should be asked to pay
+- The exact medical diagnosis, and the amount of the family's hospital bill
+- The family's income and religion, and how these shaped its decisions
 ! The cause tells you what to work on. The obstacles tell you where the work is failing.
 MCQ[13.5]: Which deaths does the manual say should be followed by a verbal autopsy?
 + All deaths of children under five, and all deaths of women in pregnancy, at birth or in the weeks after
-- Deaths in hospital only
-- One death in ten, chosen at random
-- Deaths the family asks about
+- Deaths in a hospital or health center only, since staff there can give the cause
+- One death in every ten among children and women, chosen at random each quarter
+- Only those deaths for which the family itself asks for an interview
 ! All of them. A selection would give a false picture, and the numbers are too small to spare any.
 MCQ[13.5]: When does the manual say the interview should be held?
 + Between one week and one month after the death
-- On the day of the death
-- At the yearly census update
-- Six months later
+- On the day of the death itself
+- At the next yearly census update
+- Not less than six months later
 ! Not sooner, out of respect for mourning. Not much later, or details are forgotten.
 MCQ[13.5]: Why does the manual recommend an interviewer who does not have ongoing contact with the family?
 + The family may hold back with someone it sees every month
-- Such a person is paid less
-- CHWs cannot read the form
-- The family prefers strangers
+- Such a person is paid less than a CHW
+- CHWs cannot read a form of that length
+- Families always prefer to talk to strangers
 ! Each project must decide who conducts the interview. Where the CHW's own work is part of the story, someone else should ask.
 MCQ[13.5]: Who should answer the questions about a child's death?
 + The person who was with the child through the illness, the mother if possible
-- The village leader
-- Any neighbor
+- The village leader, who speaks for the community
+- Any neighbor who is willing to answer the questions
 - The CHW
 ! The account must come from someone who saw the illness from beginning to end.
 MCQ[13.5]: How is the verbal autopsy different from the retrospective mortality form of Module 8?
 + It is used for each death during the project, is longer, and follows the path to care
-- It is used once, at the census
-- It is shorter
-- It is only for adults
+- It is used once only, at the census, for past deaths
+- It is shorter, and asks only for the date and age
+- It is used only for the deaths of adult women
 ! The retrospective form gives a first picture at the start. The verbal autopsy is a way of learning from every death as the project goes on.
 MCQ[13.7]: What must the interviewer never offer?
 + Judgments or opinions about what the family did
-- Condolences
-- A pause
-- Thanks
+- Words of sympathy
+- Time to pause or to stop
+- Thanks for what was told
 ! The purpose is to prevent other deaths, never to blame.
 MCQ[13.7]: What does the interviewer say to the family before any question?
 + Why she has come, that she is sorry for their loss, and that they may pause or stop at any time
-- That the interview is required by law
-- That the family will be paid
-- Nothing. She begins with the date of death
+- That the interview is required by law, and that every question on the form must be answered
+- That the family will be paid for its time, and that the interview will take about an hour
+- Nothing of that kind. She greets the family, opens the form, and begins with the date of death
 ! Both Curamericas forms open with the purpose, condolences, and the family's freedom to pause.
 MCQ[13.7]: The person answering begins to weep during the account. What should the interviewer do?
 + Stop writing, wait, and offer a pause
@@ -256,15 +256,15 @@ MCQ[13.6]: A child arrives at the health center and waits six hours because ther
 ! The family did everything in time. The health service did not.
 MCQ[13.6]: A child is treated and sent home. The mother was not told when to return, and the child worsens. Where does the child form record this?
 + Under problems with follow-up or care at home after treatment
-- Under delay in recognizing the problem
-- Under the census
-- It is not recorded
+- Under delay in recognizing the problem at home
+- Under the census record for that household
+- It is not recorded on the form at all
 ! The child form asks whether caregivers knew how to give treatment, what to do if there was no improvement, the danger signs, and when to return.
 MCQ[13.6]: Why does the form ask who made each decision?
 + The person who decides is often not the mother, and the program must reach that person
-- To assign blame
-- To report the family to the authorities
-- To fill space
+- To find out which member of the family is to blame for a late decision
+- So that the person can be reported to the village leader or the district
+- The form is a standard one, and the question has no use for the program
 ! Husbands and grandparents often decide. Lessons must reach them too.
 
 == jobaid | Job aid

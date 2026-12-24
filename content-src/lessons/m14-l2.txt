@@ -152,9 +152,9 @@ ORDER[14.4]: Put the visits in order, most urgent first.
 ! Danger today comes first, then the newborn, then the open referral, then the overdue visit, then the visit that is due.
 MCQ[14.3]: Why are high-risk families contacted first?
 + That is where deaths can still be prevented, and visits are limited
-- They live nearest
-- They ask most often
-- They are easiest to teach
+- They live nearest to the health worker, so the visits take less time
+- They ask for visits most often, and should not be kept waiting
+- They are the easiest to teach, so results come more quickly
 ! Risk decides who is seen first and how often.
 
 == practice | Practice: danger signs
@@ -179,9 +179,9 @@ CALC[14.9]: In Area C, 22 of 45 high-risk families were visited as planned. What
 ! 22 / 45 = 0.489. Times 100 = 49 percent.
 MCQ[14.9]: The whole program's coverage is 76 percent. What should the manager do next?
 + Look at each area, find that Area C is at 49 percent, and ask for the names of the families not visited
-- Report 76 percent and move on
-- Ask every CHW to work faster
-- Lower the target to 75 percent
+- Report 76 percent to the funder as a good result, and move on to the next indicator
+- Ask every CHW in every area to work faster, so that the whole program reaches the target
+- Lower the target to 75 percent, so that the program can be shown to have met it this year
 ! A whole-program figure can hide a failing area. Coverage gives a percentage, and the records give the names.
 
 == whatif | What if?
@@ -208,15 +208,15 @@ MCQ[14.3]: A family lost a baby last year, and the mother is pregnant again. How
 ! The manual lists families in which a mother or a baby has died among those at high risk.
 MCQ[14.3]: Which households is a tired worker most likely to leave for another day?
 + The poorest and farthest, who are also at high risk
-- Those nearest her home
-- Those with the newest babies
-- Those of her relatives
+- Those nearest to her own home
+- Those with the youngest babies
+- Those of her own relatives
 ! Distance must not set the order of visits.
 MCQ[14.4]: On the Register's Due list, what does a red card mean?
 + Urgent, such as an open referral or a baby in the first week of life
-- A visit that can wait a month
-- A family that has moved
-- A completed visit
+- A routine visit that can safely wait for a month or more
+- A family that has moved out of the area or refused visits
+- A visit that has been completed and entered in the register
 ! Red is urgent, amber needs attention, and green is due now.
 MCQ[14.4]: A CHW has two visits left today: a referral from three days ago with no word since, and a nine-month visit due this week. Which comes first?
 + The referral
@@ -226,9 +226,9 @@ MCQ[14.4]: A CHW has two visits left today: a referral from three days ago with 
 ! A referral not yet completed comes before a routine visit that is due.
 MCQ[14.5]: A child of eight months takes 54 breaths in one minute while calm. What does this mean?
 + Fast breathing, a danger sign. Refer now
-- Normal for this age
-- Too slow
-- Count again next week
+- Normal breathing for this age
+- Breathing that is too slow
+- Unclear. Count again next week
 ! From 2 to 11 months, 50 or more breaths a minute is fast.
 MCQ[14.5]: Which of these is a danger sign in a newborn?
 + The baby feels cold and has stopped feeding
@@ -250,21 +250,21 @@ MCQ[14.5]: A worker finds a danger sign in the middle of a visit. What happens t
 ! When a danger sign is tapped, the Register offers no counselling pages. Teaching waits for the next visit.
 MCQ[14.5]: What do volunteers and CHWs do about illness in this program?
 + They assess, refer and counsel. They do not treat
-- They give medicines for every illness
-- They diagnose and prescribe
-- They do nothing until a nurse arrives
+- They give medicines for every common illness
+- They diagnose, and they prescribe medicines
+- They do nothing until a nurse has seen the child
 ! Their task is to find danger early and get the family to care.
 MCQ[14.9]: What is the manual's first measure of coverage for a CBIO program?
 + The percentage of high-risk families contacted as planned
-- The number of meetings held
-- The number of staff trained
-- The size of the budget
+- The number of meetings and sessions held each month
+- The number of staff and volunteers who were trained
+- The share of the budget that was spent on home visits
 ! It shows whether the families who most need visits are receiving them.
 MCQ[14.9]: Coverage of newborn visits within two days is 45 percent. Besides the percentage, what should the supervisor ask for?
 + Which newborns were visited late, where they live, and how the birth was reported
-- A new census
-- More forms
-- Nothing more
+- A new census of the area, to count the newborns again
+- A second form, on which each newborn visit is entered twice
+- Nothing more. The percentage shows all that she needs
 ! The records that give the percentage also give the names and the reasons.
 
 == jobaid | Job aid

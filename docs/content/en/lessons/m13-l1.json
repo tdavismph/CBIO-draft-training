@@ -53,11 +53,11 @@
 "ok": true
 },
 {
-"t": "As a stillbirth",
+"t": "As a stillbirth and nothing else",
 "ok": false
 },
 {
-"t": "As a death only",
+"t": "As a death, with no birth",
 "ok": false
 },
 {
@@ -336,15 +336,15 @@
 "ok": true
 },
 {
-"t": "Delete the entry",
+"t": "Delete the entry, since the pregnancy must have ended",
 "ok": false
 },
 {
-"t": "Assume the baby is well",
+"t": "Enter a live birth, and assume that the baby is well",
 "ok": false
 },
 {
-"t": "Wait for the family to report",
+"t": "Leave the entry open until the family reports an outcome",
 "ok": false
 }
 ]
@@ -362,11 +362,11 @@
 "ok": true
 },
 {
-"t": "As a live birth and a death",
+"t": "As a live birth and a death, both on the same date",
 "ok": false
 },
 {
-"t": "As a miscarriage",
+"t": "As a miscarriage, since the baby was born a month early",
 "ok": false
 },
 {
@@ -428,15 +428,15 @@
 "ok": true
 },
 {
-"t": "Home visits and group meetings",
+"t": "Home visits, group meetings and referrals",
 "ok": false
 },
 {
-"t": "Immunizations",
+"t": "Immunizations and doses of vitamin A",
 "ok": false
 },
 {
-"t": "Clinic attendances",
+"t": "Attendances at the clinic and births there",
 "ok": false
 }
 ]
@@ -506,15 +506,15 @@
 "ok": true
 },
 {
-"t": "Stillbirths are not recorded at all",
+"t": "Stillbirths are not recorded at all, so the family would be left out of the register",
 "ok": false
 },
 {
-"t": "The family would be upset",
+"t": "The family would be upset to see the word, and might refuse later visits by the CHW",
 "ok": false
 },
 {
-"t": "It would raise the birth rate",
+"t": "A stillbirth adds to the count of live births, so the birth rate would look too high",
 "ok": false
 }
 ]
@@ -532,15 +532,15 @@
 "ok": true
 },
 {
-"t": "The census",
+"t": "The census record for the household",
 "ok": false
 },
 {
-"t": "The budget",
+"t": "The task budget for newborn care",
 "ok": false
 },
 {
-"t": "The verbal autopsy",
+"t": "The verbal autopsy form for the child",
 "ok": false
 }
 ]
@@ -558,15 +558,15 @@
 "ok": true
 },
 {
-"t": "The expected date of delivery",
+"t": "The date on which the delivery was expected",
 "ok": false
 },
 {
-"t": "The birth weight",
+"t": "The weight of the child at the time of birth",
 "ok": false
 },
 {
-"t": "The number of antenatal contacts",
+"t": "The number of the mother's antenatal contacts",
 "ok": false
 }
 ]
@@ -584,11 +584,11 @@
 "ok": true
 },
 {
-"t": "That the family has paid",
+"t": "That the family has been told",
 "ok": false
 },
 {
-"t": "That the census is finished",
+"t": "That the census is complete",
 "ok": false
 },
 {
@@ -636,15 +636,15 @@
 "ok": true
 },
 {
-"t": "Every family",
+"t": "Every family, for itself",
 "ok": false
 },
 {
-"t": "The district office",
+"t": "The district health office",
 "ok": false
 },
 {
-"t": "No one in particular",
+"t": "Whoever hears of the event",
 "ok": false
 }
 ]
@@ -662,15 +662,15 @@
 "ok": true
 },
 {
-"t": "That the CHWs have new uniforms",
+"t": "That the CHWs have the uniforms and bags they were promised",
 "ok": false
 },
 {
-"t": "That the census has been repeated",
+"t": "That the census has been repeated in every part of each area",
 "ok": false
 },
 {
-"t": "That each family has paid a fee",
+"t": "That each family on the record has been visited by a nurse",
 "ok": false
 }
 ]
@@ -688,15 +688,15 @@
 "ok": true
 },
 {
-"t": "It can be done loosely",
+"t": "It can be done loosely at first, since errors in a register even out over the years",
 "ok": false
 },
 {
-"t": "It is the work of outside experts only",
+"t": "It is the work of outside experts only, since local workers are too close to the families",
 "ok": false
 },
 {
-"t": "It is not worth the effort",
+"t": "It is not worth the effort for a small program, which should report coverage instead",
 "ok": false
 }
 ]
@@ -714,15 +714,15 @@
 "ok": true
 },
 {
-"t": "The program was harming families",
+"t": "The program's visits were doing harm, and more children were dying",
 "ok": false
 },
 {
-"t": "The census was wrong",
+"t": "The census had counted too few births, so the rate was too high",
 "ok": false
 },
 {
-"t": "Fewer babies were born",
+"t": "Fewer babies were born, so each death weighed more in the rate",
 "ok": false
 }
 ]

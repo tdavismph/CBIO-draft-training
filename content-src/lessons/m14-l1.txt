@@ -144,9 +144,9 @@ CALC[14.8]: A CHW has 150 enrolled households. Each receives 11 scheduled visits
 ! 150 x 11 = 1,650 visits. Divided by 30 months, that is 55 a month, before referrals and other work.
 MCQ[14.8]: A program trains its CHWs to refer every child with a danger sign. What must be agreed before the first visit?
 + With the health facility: how referred children will be received, and how word comes back
-- Nothing. Referral looks after itself
-- That CHWs will treat the children themselves
-- That families will pay the CHW
+- Nothing. Once CHWs refer, the health facility will receive the children
+- With the CHWs: that they will treat the children who cannot travel
+- With the families: that they will pay the CHW for each referral
 ! A referral needs somewhere to go. The link with the facility is part of the system.
 
 == whatif | What if?
@@ -167,15 +167,15 @@ MCQ[14.1]: Over what period do the CHW's scheduled visits run?
 ! The schedule follows mother and child through pregnancy, birth and the first two years.
 MCQ[14.1]: Why do three scheduled visits fall in the first week of life?
 + Most deaths of mothers and newborn babies happen in the first days
-- Families have more time then
-- The CHW is paid more for those visits
-- To finish the schedule quickly
+- Families have more time for visitors in the week after a birth
+- The CHW is paid more for visits made in the first week of life
+- So that the schedule of visits is finished as early as possible
 ! The schedule puts visits where the risk is highest.
 MCQ[14.1]: How does the volunteer's home visit differ from the CHW's scheduled visit?
 + It is every month and short. The CHW's visits are fewer and about an hour each
-- It is yearly
-- It replaces the CHW's visits
-- It is only for sick children
+- It is once a year and long. The CHW's visits are monthly and short
+- It replaces the CHW's visits, which end when volunteers begin
+- It is made only to sick children. The CHW visits the healthy ones
 ! Volunteers visit monthly and hold a group session. CHWs make the scheduled visits and follow up referrals.
 MCQ[14.2]: Which step comes straight after asking how last visit's action went?
 + Checking for danger signs
@@ -191,21 +191,21 @@ MCQ[14.2]: What does closing the visit in the register do?
 ! Each visit closes by fixing the next one.
 MCQ[14.2]: Why does each visit begin by asking about the action agreed last time?
 + It links the visits into one continuing conversation, and shows the family that the promise mattered
-- To fill time
-- To find fault
-- Because the form is long
+- It fills the first minutes of the visit while the family settles and the health worker opens her register
+- It lets the health worker find out which families do not keep their word, and record it in the register
+- The form begins with that question, and the health worker must follow the order in which the form is printed
 ! Looking back at step two and forward at step six joins the visits together.
 MCQ[14.6]: A mother agrees with the CHW at every visit, but nothing changes. What should the CHW ask herself first?
 + Who in this home decides, and have I spoken with that person?
-- Is this mother lazy?
-- Should I stop visiting?
-- Should I speak more loudly?
+- Is this mother too lazy or too busy to change?
+- Should I stop my visits to this family for now?
+- Should I explain it again, and more firmly?
 ! The mother often does not decide alone. Include the person who does.
 MCQ[14.6]: A grandmother says that her way raised strong children. What is the best reply?
 + Thank her for her care, ask what she has noticed, explain the reason for the advice, and ask for her help
-- Tell her that science has proved her wrong
-- Ignore her and speak only to the mother
-- Agree with her to avoid a quarrel
+- Tell her, with respect, that science has proved the old way wrong, and that the mother must now follow the new advice
+- Thank her for her care, then turn to the mother and give the advice to her alone, since it is the mother who feeds the child
+- Agree with her that her way is best, to avoid a quarrel in the home, and leave the advice for a later visit
 ! Respect keeps her open to the message. Dismissing her experience closes the conversation.
 MCQ[14.6]: How many new actions should a family be asked to try at one visit?
 + One small action
@@ -215,9 +215,9 @@ MCQ[14.6]: How many new actions should a family be asked to try at one visit?
 ! One small action that the family agrees to is more likely to be done, and can be checked at the next visit.
 MCQ[14.8]: Which of these must be in place before the first visit?
 + Links with the health facility for referrals
-- A new building
-- A vehicle for every family
-- A second census
+- A new building for the program
+- A vehicle for each community
+- A second census of households
 ! Schedule, transport, guides, supplies, links with the facility, and records.
 MCQ[14.8]: A CHW's load of scheduled visits is far more than she can make. What is the right response?
 + Add a CHW or reduce her area
@@ -227,9 +227,9 @@ MCQ[14.8]: A CHW's load of scheduled visits is far more than she can make. What 
 ! Shorter visits and skipped families remove the benefit. Fit the number of workers to the number of households.
 MCQ[14.8]: Programs often report two supply problems at start-up. Which are they?
 + Supervisors have no transport, and registers and forms arrive after training has started
-- Too many vehicles, and too many forms
-- Families refuse all visits
-- The census is finished too early
+- Supervisors have too many vehicles, and CHWs are given more forms than they can carry
+- Families refuse the first visits, and registers are lost before they reach the CHWs
+- The census is finished too early, and tablets arrive before staff are hired
 ! Plan transport for supervision, and order tablets or forms early.
 
 == jobaid | Job aid

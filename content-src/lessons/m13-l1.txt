@@ -27,8 +27,8 @@ N: Try this first.
 A baby is born at home. He cries once, and dies ten minutes later. The family buries him the same day. How should the program record this?
 MCQ[13.1]: A baby cries once at birth and dies ten minutes later. How is this recorded?
 + As a live birth and as a death
-- As a stillbirth
-- As a death only
+- As a stillbirth and nothing else
+- As a death, with no birth
 - It is not recorded
 ! A baby who breathed, moved or cried was born alive. Both the birth and the death are registered. If such babies are left out, the death rate looks lower than it is.
 
@@ -141,14 +141,14 @@ C: The suspected cause
 ! The pregnancy register follows each pregnancy to its outcome. The birth register starts the child's record and visits. The death register leads to the verbal autopsy.
 MCQ[13.1]: A woman's pregnancy has been on the register for eleven months with no outcome recorded. What should the supervisor do?
 + Ask the CHW to visit and find out, gently, what happened
-- Delete the entry
-- Assume the baby is well
-- Wait for the family to report
+- Delete the entry, since the pregnancy must have ended
+- Enter a live birth, and assume that the baby is well
+- Leave the entry open until the family reports an outcome
 ! Every pregnancy has an outcome. An open entry long past its date may hide a birth, a death, or a move.
 MCQ[13.1]: A baby is born with no breath, no movement and no cry, at eight months of pregnancy. How is this recorded?
 + As a stillbirth. It is not a live birth and not a death in the rates
-- As a live birth and a death
-- As a miscarriage
+- As a live birth and a death, both on the same date
+- As a miscarriage, since the baby was born a month early
 - It is not recorded
 ! There was no sign of life, so the birth was not a live birth. The manual recommends recording stillbirths separately.
 
@@ -164,9 +164,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[13.1]: Which events are called vital events?
 + Births, deaths, and people moving in or out
-- Home visits and group meetings
-- Immunizations
-- Clinic attendances
+- Home visits, group meetings and referrals
+- Immunizations and doses of vitamin A
+- Attendances at the clinic and births there
 ! Dr. Perry gives this as the formal definition. Pregnancies are registered as well, for the program's own purposes.
 MCQ[13.1]: Why are pregnancies registered, though they are not formally vital events?
 + So that each one can be followed to its outcome
@@ -182,26 +182,26 @@ MCQ[13.1]: What makes a birth a live birth?
 ! Any sign of life after delivery. How long the baby lived does not matter.
 MCQ[13.1]: Why must a baby who lived for a few minutes not be recorded as a stillbirth?
 + One live birth and one death would vanish from the figures, and the newborn death rate would look too low
-- Stillbirths are not recorded at all
-- The family would be upset
-- It would raise the birth rate
+- Stillbirths are not recorded at all, so the family would be left out of the register
+- The family would be upset to see the word, and might refuse later visits by the CHW
+- A stillbirth adds to the count of live births, so the birth rate would look too high
 ! Rates use live births. Recording such babies correctly keeps the rates true.
 MCQ[13.1]: What does the birth register start, besides the count of births?
 + The child's schedule of visits, beginning with the newborn visits
-- The census
-- The budget
-- The verbal autopsy
+- The census record for the household
+- The task budget for newborn care
+- The verbal autopsy form for the child
 ! In the Register, recording a birth puts the newborn visits on the CHW's list at once.
 MCQ[13.1]: Which item is on the death register?
 + Whether a verbal autopsy is due, and when it was done
-- The expected date of delivery
-- The birth weight
-- The number of antenatal contacts
+- The date on which the delivery was expected
+- The weight of the child at the time of birth
+- The number of the mother's antenatal contacts
 ! This item makes sure that no death in the chosen groups goes without its interview.
 MCQ[13.1]: When registering the death of a child under one year, what else should be checked?
 + That the child's birth was registered
-- That the family has paid
-- That the census is finished
+- That the family has been told
+- That the census is complete
 - That the child had a card
 ! A death without a birth on record shows that births are being missed.
 MCQ[13.1]: A death is discovered two months after it happened. What does the manual say?
@@ -212,27 +212,27 @@ MCQ[13.1]: A death is discovered two months after it happened. What does the man
 ! Events found late are still entered, as close to the facts as can be learned.
 MCQ[13.1]: Who keeps the local record of vital events for an area, according to the manual?
 + One person, usually the CHW
-- Every family
-- The district office
-- No one in particular
+- Every family, for itself
+- The district health office
+- Whoever hears of the event
 ! One named person keeps each area's record. A supervisor compiles all areas each month.
 MCQ[13.1]: What does the supervisor check every three months?
 + That each area's record is complete, readable and free of duplicates
-- That the CHWs have new uniforms
-- That the census has been repeated
-- That each family has paid a fee
+- That the CHWs have the uniforms and bags they were promised
+- That the census has been repeated in every part of each area
+- That each family on the record has been visited by a nurse
 ! The quarterly review catches gaps and events entered twice.
 MCQ[13.1]: What does Dr. Perry say about registering vital events?
 + It must be done rigorously, with strong supervision, or no one will trust the results
-- It can be done loosely
-- It is the work of outside experts only
-- It is not worth the effort
+- It can be done loosely at first, since errors in a register even out over the years
+- It is the work of outside experts only, since local workers are too close to the families
+- It is not worth the effort for a small program, which should report coverage instead
 ! "You can't do it half-baked." He adds that saving lives, and showing that lives were saved, is worth the effort.
 MCQ[13.1]: In Guatemala, the death rate seemed to rise in the first period of registration. What was the likely reason?
 + Registration was becoming more complete, so more deaths were being recorded
-- The program was harming families
-- The census was wrong
-- Fewer babies were born
+- The program's visits were doing harm, and more children were dying
+- The census had counted too few births, so the rate was too high
+- Fewer babies were born, so each death weighed more in the rate
 ! A rise at the start can mean that events are being found that were missed before.
 
 == jobaid | Job aid
