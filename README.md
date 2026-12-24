@@ -4,9 +4,9 @@ A complete first draft of the CBIO+ asynchronous online course, built from the o
 
 ## Test link
 
-**https://tdavismph.github.io/CBIO-draft-training/**
+**https://tdavismph.github.io/CBIO-draft-training/docs/**
 
-The course is served from the `/docs` folder by GitHub Pages, with no build step. If the link shows a 404 page, turn Pages on for this repository: Settings, Pages, "Deploy from a branch", branch `main`, folder `/docs`. The build environment could not open the link to confirm that Pages is on.
+GitHub Pages is on for this repository and publishes the whole repository, so the course, which is in the `/docs` folder, opens at the address above. The shorter address https://tdavismph.github.io/CBIO-draft-training/ forwards to it. There is no build step. (Checked on 25 December 2026: the course page loads at the `/docs/` address.)
 
 To test: choose a role on the first screen (manager, nurse or supervisor, or CHW), tick any optional modules, and open a lesson. Progress and scores are kept in the browser only. "Change role" in the top bar lets you see another path. To start again from nothing, clear the site's data in the browser.
 
