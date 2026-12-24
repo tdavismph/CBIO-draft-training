@@ -1,0 +1,472 @@
+{
+"id": "ut4",
+"title": "Unit test: vital events and home visits",
+"draw": 10,
+"items": [
+{
+"type": "calc",
+"comp": [
+"13.4"
+],
+"q": "A CHW's area has 3,600 people. The birth rate is 30 for every 1,000 people. How many births are expected in a month?",
+"why": "3,600 x 30 / 1,000 = 108 in a year. 108 / 12 = 9 in a month.",
+"fields": [
+{
+"label": "Births expected in a month",
+"ans": 9.0,
+"tol": 0.1,
+"unit": "births"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "An area expects 9 births a month. Over the last three months it registered 3, 4 and 2. A neighboring area of the same size registered 9, 8 and 10. What should the supervisor do?",
+"why": "Nine births where 27 were expected is not chance. An area that misses births will miss deaths too.",
+"opts": [
+{
+"t": "Visit the first area to find out which births are being missed, and why",
+"ok": true
+},
+{
+"t": "Praise the first area for its low birth rate",
+"ok": false
+},
+{
+"t": "Wait for the yearly census update",
+"ok": false
+},
+{
+"t": "Average the two areas and report that all is well",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.4"
+],
+"q": "A yearly census update finds 14 child deaths in the past year. The death register holds 8 of them. What does this show?",
+"why": "A second, independent look shows what routine registration missed. Find out which deaths, and where.",
+"opts": [
+{
+"t": "The routine system missed almost half the deaths, so the reported death rate is too low",
+"ok": true
+},
+{
+"t": "The census update is wrong",
+"ok": false
+},
+{
+"t": "Deaths fell by almost half",
+"ok": false
+},
+{
+"t": "The register is complete",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "A mother noticed on Monday that her baby had stopped feeding. She thought he was tired. On Tuesday evening she saw that he was very ill and went at once to the health center, where he was treated within minutes. Which delay does this account show?",
+"why": "She did not know that a baby who stops feeding is in danger. Once she recognized it, nothing else held her back.",
+"opts": [
+{
+"t": "Delay in recognizing the problem",
+"ok": true
+},
+{
+"t": "Delay in deciding to seek care",
+"ok": false
+},
+{
+"t": "Delay in reaching a facility",
+"ok": false
+},
+{
+"t": "Delay in receiving care at the facility",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "A family saw at once that their child was in danger and decided to go. The road was flooded and they arrived the next day. Which delay is this?",
+"why": "They recognized and decided in time. The journey was the obstacle.",
+"opts": [
+{
+"t": "Delay in reaching a facility",
+"ok": true
+},
+{
+"t": "Delay in recognizing the problem",
+"ok": false
+},
+{
+"t": "Delay in deciding to seek care",
+"ok": false
+},
+{
+"t": "Delay in receiving care at the facility",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "Three verbal autopsies in one quarter show the same thing: the mother wanted to go, and the family waited a day for the husband or grandfather to agree. What should the program change?",
+"why": "The delay is in deciding. The people who decide have not been reached.",
+"opts": [
+{
+"t": "Include husbands and elders in teaching about danger signs, and help families agree in advance who may decide in an emergency",
+"ok": true
+},
+{
+"t": "Teach mothers the danger signs again",
+"ok": false
+},
+{
+"t": "Buy an ambulance",
+"ok": false
+},
+{
+"t": "Ask the health center to open at night",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "A CHW's list on Monday morning holds: a twelve-month-old with an overdue vaccine; a woman who gave birth on Saturday; a child referred on Thursday with no news; a six-month visit due this week. Whom does she see first?",
+"why": "No danger sign has been reported today, so the newborn in the first week comes first. The open referral is next.",
+"opts": [
+{
+"t": "The woman who gave birth on Saturday, and her baby",
+"ok": true
+},
+{
+"t": "The twelve-month-old with the overdue vaccine",
+"ok": false
+},
+{
+"t": "The six-month visit",
+"ok": false
+},
+{
+"t": "Whoever lives nearest",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "The same CHW finishes the newborn visit. Which is next?",
+"why": "A referral not yet completed comes before overdue and routine visits.",
+"opts": [
+{
+"t": "The child referred on Thursday with no news",
+"ok": true
+},
+{
+"t": "The six-month visit",
+"ok": false
+},
+{
+"t": "The overdue vaccine",
+"ok": false
+},
+{
+"t": "Lunch with the volunteer",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "At a visit, a child of 18 months has had a cough for three days. The CHW counts 46 breaths in one minute while the child is calm. What does she do?",
+"why": "From one year to four years, 40 or more breaths a minute is fast breathing, a danger sign.",
+"opts": [
+{
+"t": "Tells the family this is a danger sign and helps them go to the health facility now",
+"ok": true
+},
+{
+"t": "Teaches about hand-washing and returns next month",
+"ok": false
+},
+{
+"t": "Advises rest and fluids at home",
+"ok": false
+},
+{
+"t": "Counts again tomorrow",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A woman who is eight months pregnant tells the volunteer that her face and hands are swollen and she has had a severe headache since yesterday. What should happen?",
+"why": "Swelling of the face or hands and a severe headache are danger signs in pregnancy.",
+"opts": [
+{
+"t": "She goes to the health facility now, and the volunteer tells her CHW the same day",
+"ok": true
+},
+{
+"t": "She rests and drinks water",
+"ok": false
+},
+{
+"t": "The volunteer notes it for the next group session",
+"ok": false
+},
+{
+"t": "She waits for her next antenatal visit",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A child with diarrhea has sunken eyes. The mother says the health facility is far and asks for advice on what to give at home. What does the CHW do?",
+"why": "Either sign of dehydration with diarrhea is a danger sign. Workers assess, refer and counsel.",
+"opts": [
+{
+"t": "Explains that this is a danger sign, helps the family leave now, and tells the mother to give small sips of rehydration solution on the way",
+"ok": true
+},
+{
+"t": "Gives advice on home fluids and returns in two days",
+"ok": false
+},
+{
+"t": "Tells her to stop all fluids",
+"ok": false
+},
+{
+"t": "Gives her medicine from the market",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "A CHW has told a mother at three visits to stop giving her two-month-old baby porridge. The mother agrees each time, and the baby is still given porridge. The baby's grandmother prepares the food. What should the CHW do at the next visit?",
+"why": "The person who decides has not been part of the conversation.",
+"opts": [
+{
+"t": "Ask to talk with the grandmother too, thank her for her care, explain the reason, and ask for her help",
+"ok": true
+},
+{
+"t": "Tell the mother more firmly",
+"ok": false
+},
+{
+"t": "Report the mother to the village leader",
+"ok": false
+},
+{
+"t": "Stop raising the subject",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.6"
+],
+"q": "A father says: \"We cannot buy soap every week.\" Which reply fits the eight steps of a visit?",
+"why": "Step five asks what makes the practice hard and solves it together. Step six agrees on one small action.",
+"opts": [
+{
+"t": "\"What could we use that you already have? Let us find one thing you can try before I come again.\"",
+"ok": true
+},
+{
+"t": "\"Then your children will be ill, and it will be your fault.\"",
+"ok": false
+},
+{
+"t": "\"Soap is not expensive.\"",
+"ok": false
+},
+{
+"t": "\"I will note that you refused.\"",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"14.8"
+],
+"q": "A program has 720 enrolled households and 6 CHWs who share them equally. Each household receives 11 scheduled visits over about 30 months. About how many scheduled visits does each CHW make in a month?",
+"why": "720 / 6 = 120 households for each CHW. 120 x 11 / 30 = 44 visits a month.",
+"fields": [
+{
+"label": "Scheduled visits for each CHW in a month",
+"ans": 44.0,
+"tol": 1.0,
+"unit": "visits"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "A manager finds that each CHW would need to make 90 scheduled visits a month, each of an hour, with long walks between homes. What should she do?",
+"why": "Shorter visits and skipped newborn visits remove the benefit. Fit the number of workers to the number of households.",
+"opts": [
+{
+"t": "Add CHWs or reduce each CHW's area until the load can be carried",
+"ok": true
+},
+{
+"t": "Cut each visit to fifteen minutes",
+"ok": false
+},
+{
+"t": "Drop the visits in the first week of life",
+"ok": false
+},
+{
+"t": "Ask CHWs to work every day of the month",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.8"
+],
+"q": "A program begins referring sick children. In the first month, six families report that the health center sent them away. What was missing from the set-up?",
+"why": "A referral needs somewhere to go. The link with the facility is part of the visit system.",
+"opts": [
+{
+"t": "An agreement with the health facility on how referred children are received, and how word comes back",
+"ok": true
+},
+{
+"t": "More picture pages",
+"ok": false
+},
+{
+"t": "A longer visit",
+"ok": false
+},
+{
+"t": "A second supervisor",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"14.9"
+],
+"q": "An area has 60 newborns in a quarter. 33 were visited at home within two days of birth. What is the coverage?",
+"why": "33 / 60 x 100 = 55 percent. And 27 newborns were visited late or not at all.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 55.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "Coverage of high-risk families visited as planned is 85 percent for the whole program. By area it is 96, 94, 91 and 58 percent. What is the right reading?",
+"why": "Always look beneath a whole-program figure. Then ask for the names of the families not visited in that area.",
+"opts": [
+{
+"t": "One area is failing its high-risk families, and the overall figure hides it",
+"ok": true
+},
+{
+"t": "The program is doing well everywhere",
+"ok": false
+},
+{
+"t": "The three best areas should be given more households",
+"ok": false
+},
+{
+"t": "The figures must be wrong",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "In the weak area, the families not visited are almost all in the two villages farthest from the CHW's home. What does this suggest?",
+"why": "The farthest homes are easily left for another day. Solve the cause before judging the worker.",
+"opts": [
+{
+"t": "Distance is setting the order of visits. The CHW needs help with transport, or the area needs to be divided",
+"ok": true
+},
+{
+"t": "Those villages have no high-risk families",
+"ok": false
+},
+{
+"t": "The census was wrong",
+"ok": false
+},
+{
+"t": "The CHW should be dismissed at once",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Modules 13 and 14. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}

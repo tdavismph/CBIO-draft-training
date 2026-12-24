@@ -144,7 +144,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 14: Home visits (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut4: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut4: checked.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
@@ -246,5 +246,5 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | Piece | Status | Note |
 |---|---|---|
 | Optional lesson: the values behind CBIO+ | not started |  |
-| Six role-play kits (printable) | in progress | kits 1 (first community meeting), 2 (census interview) and 4 (verbal autopsy) written; kits 3, 5 and 6 follow with their modules |
+| Six role-play kits (printable) | in progress | kits 1 (first community meeting), 2 (census interview), 3 (home visit) and 4 (verbal autopsy) written; kits 5 and 6 follow with their modules |
 | Eight virtual site visit clips | not started |  |

@@ -1512,7 +1512,7 @@
 13,
 14
 ],
-"built": false
+"built": true
 },
 "ut5": {
 "title": "Unit test: quality, data review and sustainability",
@@ -1595,6 +1595,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m14.html",
+"title": "Job aid, Module 14: The home visit",
+"kind": "jobaid"
+},
+{
 "file": "roleplay-1-first-community-meeting.html",
 "title": "Role-play kit 1: The first community meeting",
 "kind": "roleplay"
@@ -1602,6 +1607,11 @@
 {
 "file": "roleplay-2-census-interview.html",
 "title": "Role-play kit 2: The census interview",
+"kind": "roleplay"
+},
+{
+"file": "roleplay-3-home-visit.html",
+"title": "Role-play kit 3: The home visit",
 "kind": "roleplay"
 },
 {
@@ -1662,6 +1672,11 @@
 {
 "file": "study-m13.html",
 "title": "Team study guide, Module 13: Vital events and the verbal autopsy",
+"kind": "study"
+},
+{
+"file": "study-m14.html",
+"title": "Team study guide, Module 14: The home visit",
 "kind": "study"
 }
 ],
@@ -1881,5 +1896,5 @@
 ]
 }
 ],
-"version": "32ee0f6adf"
+"version": "75fab9983b"
 }

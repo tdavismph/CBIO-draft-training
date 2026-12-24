@@ -103,7 +103,7 @@
 {
 "type": "mcq",
 "comp": [
-"14.2"
+"14.7"
 ],
 "q": "What is the last thing you do at a visit?",
 "why": "Close the visit, say when you will return, and say goodbye.",
@@ -117,6 +117,30 @@
 "t": "Teach a second lesson",
 "ok": false,
 "icon": "book"
+}
+],
+"lesson": "m14-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.7"
+],
+"q": "Before you save the visit in your register, what do you check?",
+"why": "Look once more before you save. It is easy to fix a mistake while you are still in the home.",
+"opts": [
+{
+"t": "That every question has an answer",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
 }
 ],
 "lesson": "m14-c1",

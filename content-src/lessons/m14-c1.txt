@@ -136,10 +136,14 @@ MCQ[14.2]: Do you check for danger signs before or after you teach?
 + {warning} Before
 - {book} After
 ! Before. A sick mother or child must get help first.
-MCQ[14.2]: What is the last thing you do at a visit?
+MCQ[14.7]: What is the last thing you do at a visit?
 + {calendar} Tell the family when you will come back, and say goodbye
 - {book} Teach a second lesson
 ! Close the visit, say when you will return, and say goodbye.
+MCQ[14.7]: Before you save the visit in your register, what do you check?
++ {check} That every question has an answer
+- {cross} Nothing
+! Look once more before you save. It is easy to fix a mistake while you are still in the home.
 MCQ[14.6]: A mother says she cannot do what you ask. What do you do?
 + {listen} Ask what makes it hard, and look for an answer together
 - {cross} Tell her she must
