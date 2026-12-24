@@ -211,17 +211,11 @@ MCQ[15.10]: Who keeps the Care Group register?
 - The supervisor, at the office
 - Each neighbor, for herself
 ! Each volunteer keeps, or reports aloud, a similar register for her own neighbors.
-MCQ[15.10]: In the register, what does a dot mean?
-+ The person missed the meeting and was seen at home instead
-- The person was absent from the meeting and was not seen at all
-- The person gave birth in the two weeks before the meeting
-- The person has moved away or has left the program
+BLANK[15.10]: In the register, what does a dot mean?
+? The person missed the meeting and was seen at ___ instead. = home
 ! A tick or a dot counts as reached. A cross does not.
-MCQ[15.10]: Which level of attendance at Care Group meetings is a sign of a problem?
-+ Below 70 percent
-- Below 99 percent
-- Above 80 percent
-- Any level
+BLANK[15.10]: Which level of attendance at Care Group meetings is a sign of a problem?
+? Below ___ percent. = 70
 ! Look for the cause: the day, the place, the CHW, or something in the village.
 MCQ[15.10]: What share of neighbors should be reached each month, at the least?
 + 80 of every 100

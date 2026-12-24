@@ -133,6 +133,16 @@ SCEN[15.11]: Two years to go
 > "We will leave behind our full set of 60 lessons and the project's report forms." -> forms
 # forms (bad): Materials no one owns :: The lessons do not match the Ministry's messages, and the forms do not match its reports. They stay in a cupboard.
 # good (good): A lighter program that the district runs :: In the second year, each government worker leads two groups monthly, using the Ministry's messages. Groups far from any government worker are led by experienced volunteers, who meet the nurse every quarter. Each community holds a ceremony, and everyone knows who to turn to.
+FLIP[15.1]: Recall Module 15. Say each answer aloud before you turn the card.
+What is a Care Group? => About 10 to 15 volunteers who meet regularly with a paid worker => Each volunteer is responsible for a small number of nearby households.
+Which three feelings keep volunteers at work? => Connected, valued and effective => Recognition of the whole group works better than pay.
+Which part of a Care Group lesson is most often skipped? => The discussion of barriers and solutions => It is what most separates a Care Group lesson from a health talk.
+What score should each worker reach on the quality checklist? => 80 percent or more => One low score is one day. Observe again before you conclude anything.
+POLL: How ready are you to run Care Groups that meet the criteria?
+- Not yet => Start again with lesson 1 and the list of criteria in the job aid.
+- I could form and number the groups => Work out the volunteers and the groups for your own number of women, as in lesson 2.
+- I could lead and observe meetings => Observe one meeting with the checklist. Plan your feedback as in lesson 6.
+- I could plan for the groups to last => List what depends on the project today, and who could carry each thing later.
 
 == whatif | What if?
 V: icon | warning
@@ -144,30 +154,14 @@ W: What if another project arrives and wants to use the volunteers for a differe
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[15.11]: Which three kinds of thing can last after a project, according to the manual?
-+ Practices in the home, changes in the community, and activities
-- The vehicles, the offices and the salaries of staff
-- The reports, the budgets and the yearly audits
-- Nothing at all can last once the funding has ended
+BLANK[15.11]: Which three kinds of thing can last after a project, according to the manual?
+? Practices in the home, changes in the community, and ___. = activities / activity
 ! If the practices continue, the main purpose has been met.
-MCQ[15.11]: What did the follow-up studies in Mozambique find?
-+ Most volunteers were still visiting mothers at least monthly, years after the projects ended
-- All the groups had stopped meeting within a month of the projects' end
-- Most volunteers were being paid by the government to go on visiting mothers
-- The practices taught had been forgotten, though the groups still met each month
-! Tom Davis reports 93 percent still visiting.
-MCQ[15.11]: What happened in Burundi when Ministry staff and community health workers led Care Groups?
-+ Results were similar to those in areas led by project staff
-- The groups stopped meeting within months
-- Volunteers would not attend their meetings
-- Coverage was much lower than in project areas
-! The organization had first built up the district health office.
-MCQ[15.11]: What does the Rwanda case show?
-+ Well-organized groups can still fade when policy changes around them
-- Associations of volunteers always last once they are registered
-- Selling bed nets is the way to pay for Care Groups everywhere
-- Care Groups do not suit Rwanda, and should not have been tried
-! About one in nine associations was still active six years later.
+MATCH[15.11]: Match each country to what its experience showed.
+Mozambique => Most volunteers were still visiting mothers at least monthly, years after the projects ended
+Burundi => Care Groups led by Ministry staff and community health workers gave results similar to those led by project staff
+Rwanda => Well-organized groups can still fade when policy changes around them
+! Care Groups can last, and government workers can lead them. They also need a place in policy.
 MCQ[15.11]: Which of these helps Care Groups continue?
 + Light work for volunteers
 - Twenty-five households for each volunteer

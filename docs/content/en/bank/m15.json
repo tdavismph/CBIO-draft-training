@@ -1826,28 +1826,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.8"
 ],
 "q": "How often should each neighbor be seen at home by her volunteer?",
 "why": "Programs differ in how they combine meetings and visits. Contact at least monthly is the rule.",
-"opts": [
+"fields": [
 {
-"t": "At least once a month",
-"ok": true
-},
-{
-"t": "Once a year",
-"ok": false
-},
-{
-"t": "Only when she misses a meeting, in every program",
-"ok": false
-},
-{
-"t": "Every day",
-"ok": false
+"pre": "At least once a",
+"post": ".",
+"ans": [
+"month"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l5",
@@ -1981,28 +1973,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.8"
 ],
-"q": "What is \"negotiating a behavior\"?",
+"q": "A volunteer finds the obstacle with the mother, offers a few ways around it, and lets her choose one to try. What is this called?",
 "why": "She chooses, says it aloud, and the volunteer comes back to ask how it went.",
-"opts": [
+"fields": [
 {
-"t": "Finding the obstacle with the mother, offering a few ways around it, and letting her choose one to try",
-"ok": true
-},
-{
-"t": "Telling the mother the rule firmly, and explaining what will happen to her child if she does not follow it",
-"ok": false
-},
-{
-"t": "Offering the mother a small gift if she agrees to do the behavior, and a larger one when she has done it",
-"ok": false
-},
-{
-"t": "Finding out who decides in the home, and asking the husband or the mother-in-law to order her to do it",
-"ok": false
+"pre": "",
+"post": "a behavior.",
+"ans": [
+"negotiating",
+"negotiate",
+"negotiation"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l5",
@@ -2261,28 +2247,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.9"
 ],
 "q": "What score should each worker reach?",
 "why": "The program's goal is that 80 of every 100 checklists reach 80 or more.",
-"opts": [
+"fields": [
 {
-"t": "80 percent or more",
-"ok": true
-},
-{
-"t": "50 percent",
-"ok": false
-},
-{
-"t": "100 percent every time",
-"ok": false
-},
-{
-"t": "Any score",
-"ok": false
+"pre": "",
+"post": "percent or more.",
+"ans": [
+"80"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l6",
@@ -2354,28 +2332,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.9"
 ],
 "q": "How does feedback begin?",
 "why": "Then the volunteer's own view, then each line marked no, then one agreed next step.",
-"opts": [
+"fields": [
 {
-"t": "With what went well, point by point",
-"ok": true
-},
-{
-"t": "With the score, as a percentage",
-"ok": false
-},
-{
-"t": "With the most serious mistake",
-"ok": false
-},
-{
-"t": "With a word of warning",
-"ok": false
+"pre": "With what went",
+"post": ", point by point.",
+"ans": [
+"well",
+"right"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l6",
@@ -2634,28 +2605,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.10"
 ],
 "q": "In the register, what does a dot mean?",
 "why": "A tick or a dot counts as reached. A cross does not.",
-"opts": [
+"fields": [
 {
-"t": "The person missed the meeting and was seen at home instead",
-"ok": true
-},
-{
-"t": "The person was absent from the meeting and was not seen at all",
-"ok": false
-},
-{
-"t": "The person gave birth in the two weeks before the meeting",
-"ok": false
-},
-{
-"t": "The person has moved away or has left the program",
-"ok": false
+"pre": "The person missed the meeting and was seen at",
+"post": "instead.",
+"ans": [
+"home"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l7",
@@ -2665,28 +2628,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.10"
 ],
 "q": "Which level of attendance at Care Group meetings is a sign of a problem?",
 "why": "Look for the cause: the day, the place, the CHW, or something in the village.",
-"opts": [
+"fields": [
 {
-"t": "Below 70 percent",
-"ok": true
-},
-{
-"t": "Below 99 percent",
-"ok": false
-},
-{
-"t": "Above 80 percent",
-"ok": false
-},
-{
-"t": "Any level",
-"ok": false
+"pre": "Below",
+"post": "percent.",
+"ans": [
+"70"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l7",
@@ -2882,28 +2837,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.11"
 ],
 "q": "Which three kinds of thing can last after a project, according to the manual?",
 "why": "If the practices continue, the main purpose has been met.",
-"opts": [
+"fields": [
 {
-"t": "Practices in the home, changes in the community, and activities",
-"ok": true
-},
-{
-"t": "The vehicles, the offices and the salaries of staff",
-"ok": false
-},
-{
-"t": "The reports, the budgets and the yearly audits",
-"ok": false
-},
-{
-"t": "Nothing at all can last once the funding has ended",
-"ok": false
+"pre": "Practices in the home, changes in the community, and",
+"post": ".",
+"ans": [
+"activities",
+"activity"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l8",
@@ -2913,91 +2861,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "15.11"
 ],
-"q": "What did the follow-up studies in Mozambique find?",
-"why": "Tom Davis reports 93 percent still visiting.",
-"opts": [
-{
-"t": "Most volunteers were still visiting mothers at least monthly, years after the projects ended",
-"ok": true
-},
-{
-"t": "All the groups had stopped meeting within a month of the projects' end",
-"ok": false
-},
-{
-"t": "Most volunteers were being paid by the government to go on visiting mothers",
-"ok": false
-},
-{
-"t": "The practices taught had been forgotten, though the groups still met each month",
-"ok": false
-}
+"q": "Match each country to what its experience showed.",
+"why": "Care Groups can last, and government workers can lead them. They also need a place in policy.",
+"pairs": [
+[
+"Mozambique",
+"Most volunteers were still visiting mothers at least monthly, years after the projects ended"
 ],
-"lesson": "m15-l8",
-"paths": [
-"M",
-"N"
+[
+"Burundi",
+"Care Groups led by Ministry staff and community health workers gave results similar to those led by project staff"
+],
+[
+"Rwanda",
+"Well-organized groups can still fade when policy changes around them"
 ]
-},
-{
-"type": "mcq",
-"comp": [
-"15.11"
-],
-"q": "What happened in Burundi when Ministry staff and community health workers led Care Groups?",
-"why": "The organization had first built up the district health office.",
-"opts": [
-{
-"t": "Results were similar to those in areas led by project staff",
-"ok": true
-},
-{
-"t": "The groups stopped meeting within months",
-"ok": false
-},
-{
-"t": "Volunteers would not attend their meetings",
-"ok": false
-},
-{
-"t": "Coverage was much lower than in project areas",
-"ok": false
-}
-],
-"lesson": "m15-l8",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"15.11"
-],
-"q": "What does the Rwanda case show?",
-"why": "About one in nine associations was still active six years later.",
-"opts": [
-{
-"t": "Well-organized groups can still fade when policy changes around them",
-"ok": true
-},
-{
-"t": "Associations of volunteers always last once they are registered",
-"ok": false
-},
-{
-"t": "Selling bed nets is the way to pay for Care Groups everywhere",
-"ok": false
-},
-{
-"t": "Care Groups do not suit Rwanda, and should not have been tried",
-"ok": false
-}
 ],
 "lesson": "m15-l8",
 "paths": [

@@ -174,11 +174,8 @@ CALC[15.9]: A checklist has 8 yes, 1 no and 1 that did not apply. What is the sc
 CALC[15.9]: A Care Group has 12 volunteers. 9 scored 80 percent or more at their last observation. What percentage is that?
 ? Volunteers at 80 percent or more = 75 ~ 0.5 | percent
 ! 9 / 12 = 75 percent.
-MCQ[15.9]: What score should each worker reach?
-+ 80 percent or more
-- 50 percent
-- 100 percent every time
-- Any score
+BLANK[15.9]: What score should each worker reach?
+? ___ percent or more. = 80
 ! The program's goal is that 80 of every 100 checklists reach 80 or more.
 MCQ[15.9]: Who observes the volunteers?
 + The CHW who leads their Care Group
@@ -192,11 +189,8 @@ MCQ[15.9]: What does the observer do during the meeting?
 - Takes over the lesson if the volunteer loses her place
 - Talks quietly with the neighbors about the volunteer
 ! Feedback comes afterward, in private.
-MCQ[15.9]: How does feedback begin?
-+ With what went well, point by point
-- With the score, as a percentage
-- With the most serious mistake
-- With a word of warning
+BLANK[15.9]: How does feedback begin?
+? With what went ___, point by point. = well / right
 ! Then the volunteer's own view, then each line marked no, then one agreed next step.
 MCQ[15.9]: Five of six volunteers in a Care Group did not ask about barriers. What should the supervisor look at?
 + How the CHW leads that part in her own meetings, and how the lesson plan presents it

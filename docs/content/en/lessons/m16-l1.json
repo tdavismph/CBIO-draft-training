@@ -441,54 +441,40 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.1"
 ],
 "q": "What is a newborn death?",
 "why": "A baby born with no sign of life is a stillbirth.",
-"opts": [
+"fields": [
 {
-"t": "The death of a baby in the first 28 days of life",
-"ok": true
-},
-{
-"t": "The death of a child under five years",
-"ok": false
-},
-{
-"t": "A baby who is born with no sign of life",
-"ok": false
-},
-{
-"t": "The death of a baby in the first year",
-"ok": false
+"pre": "The death of a baby in the first",
+"post": "days of life.",
+"ans": [
+"28"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.1"
 ],
 "q": "What is the maternal mortality ratio?",
 "why": "It lets places and years be compared.",
-"opts": [
+"fields": [
 {
-"t": "Deaths of mothers for every 100,000 live births",
-"ok": true
-},
-{
-"t": "Deaths of mothers for every 100 women",
-"ok": false
-},
-{
-"t": "Births for every 1,000 people",
-"ok": false
-},
-{
-"t": "Deaths of babies for every 1,000 births",
-"ok": false
+"pre": "Deaths of mothers for every",
+"post": "live births.",
+"ans": [
+"100,000",
+"100000",
+"100 000"
+],
+"why": ""
 }
 ]
 },

@@ -162,17 +162,11 @@ MCQ[16.1]: What is a maternal death?
 - The death of a woman during labor or the birth itself, and not in pregnancy or in the weeks after it
 - The death of a woman from any cause at all while she is pregnant, including an accident on the road
 ! Accidents are not counted. The cause must be related to the pregnancy or made worse by it.
-MCQ[16.1]: What is a newborn death?
-+ The death of a baby in the first 28 days of life
-- The death of a child under five years
-- A baby who is born with no sign of life
-- The death of a baby in the first year
+BLANK[16.1]: What is a newborn death?
+? The death of a baby in the first ___ days of life. = 28
 ! A baby born with no sign of life is a stillbirth.
-MCQ[16.1]: What is the maternal mortality ratio?
-+ Deaths of mothers for every 100,000 live births
-- Deaths of mothers for every 100 women
-- Births for every 1,000 people
-- Deaths of babies for every 1,000 births
+BLANK[16.1]: What is the maternal mortality ratio?
+? Deaths of mothers for every ___ live births. = 100,000 / 100000 / 100 000
 ! It lets places and years be compared.
 MCQ[16.1]: Which cause of maternal death does the definition document name first?
 + Heavy bleeding after the birth

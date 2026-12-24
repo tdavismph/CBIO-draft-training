@@ -550,28 +550,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.9"
 ],
 "q": "What score should each worker reach?",
 "why": "The program's goal is that 80 of every 100 checklists reach 80 or more.",
-"opts": [
+"fields": [
 {
-"t": "80 percent or more",
-"ok": true
-},
-{
-"t": "50 percent",
-"ok": false
-},
-{
-"t": "100 percent every time",
-"ok": false
-},
-{
-"t": "Any score",
-"ok": false
+"pre": "",
+"post": "percent or more.",
+"ans": [
+"80"
+],
+"why": ""
 }
 ]
 },
@@ -628,28 +620,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.9"
 ],
 "q": "How does feedback begin?",
 "why": "Then the volunteer's own view, then each line marked no, then one agreed next step.",
-"opts": [
+"fields": [
 {
-"t": "With what went well, point by point",
-"ok": true
-},
-{
-"t": "With the score, as a percentage",
-"ok": false
-},
-{
-"t": "With the most serious mistake",
-"ok": false
-},
-{
-"t": "With a word of warning",
-"ok": false
+"pre": "With what went",
+"post": ", point by point.",
+"ans": [
+"well",
+"right"
+],
+"why": ""
 }
 ]
 },

@@ -191,11 +191,8 @@ MCQ[16.3]: Who defines what good care means in a place?
 - The health staff, by themselves
 - A textbook on care in childbirth
 ! What matters most differs from place to place.
-MCQ[16.3]: In Guatemala, what hangs in the delivery room?
-+ A rope, for women who prefer to kneel or squat
-- A list of fees for each kind of birth
-- A sign that tells visitors to wait outside
-- Nothing
+BLANK[16.3]: In Guatemala, what hangs in the delivery room?
+? A ___, for women who prefer to kneel or squat. = rope
 ! The woman chooses her position.
 MCQ[16.3]: A nurse works alone at night, without supplies, and is rude to women. What does this lesson say?
 + Respectful care needs a facility that respects its staff: enough of them, in teams, with support
@@ -215,11 +212,8 @@ MCQ[16.6]: How does her role change?
 - From delivering alone at home to attending births at the center as a nurse, after a short course
 - It does not change. She delivers at home as before, and reports each birth to the center afterward
 ! The birth is attended by trained staff, and complications are theirs to manage.
-MCQ[16.6]: What happens to her fee in the Guatemala model?
-+ She keeps her usual fee from the family
-- The center collects it
-- She gives up her fee
-- The family pays it twice
+BLANK[16.6]: What happens to her fee in the Guatemala model?
+? She keeps her usual ___ from the family. = fee / payment / pay
 ! She keeps her living and her standing.
 MCQ[16.6]: What are the center's staff asked to teach traditional birth attendants?
 + To know the danger signs and bring or send women at once

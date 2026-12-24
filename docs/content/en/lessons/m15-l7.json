@@ -726,54 +726,38 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.10"
 ],
 "q": "In the register, what does a dot mean?",
 "why": "A tick or a dot counts as reached. A cross does not.",
-"opts": [
+"fields": [
 {
-"t": "The person missed the meeting and was seen at home instead",
-"ok": true
-},
-{
-"t": "The person was absent from the meeting and was not seen at all",
-"ok": false
-},
-{
-"t": "The person gave birth in the two weeks before the meeting",
-"ok": false
-},
-{
-"t": "The person has moved away or has left the program",
-"ok": false
+"pre": "The person missed the meeting and was seen at",
+"post": "instead.",
+"ans": [
+"home"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.10"
 ],
 "q": "Which level of attendance at Care Group meetings is a sign of a problem?",
 "why": "Look for the cause: the day, the place, the CHW, or something in the village.",
-"opts": [
+"fields": [
 {
-"t": "Below 70 percent",
-"ok": true
-},
-{
-"t": "Below 99 percent",
-"ok": false
-},
-{
-"t": "Above 80 percent",
-"ok": false
-},
-{
-"t": "Any level",
-"ok": false
+"pre": "Below",
+"post": "percent.",
+"ans": [
+"70"
+],
+"why": ""
 }
 ]
 },

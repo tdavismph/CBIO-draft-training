@@ -156,11 +156,8 @@ W: What if the mother asks something the volunteer does not know? || She says so
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[15.8]: How often should each neighbor be seen at home by her volunteer?
-+ At least once a month
-- Once a year
-- Only when she misses a meeting, in every program
-- Every day
+BLANK[15.8]: How often should each neighbor be seen at home by her volunteer?
+? At least once a ___. = month
 ! Programs differ in how they combine meetings and visits. Contact at least monthly is the rule.
 MCQ[15.8]: Why does the manual say that group meetings alone are not enough?
 + Few families take up a new practice without follow-up in their own home
@@ -186,11 +183,8 @@ MCQ[15.8]: What should a volunteer bring to a home visit?
 - A questionnaire of fifty questions on what the family knows and does
 - Medicines for fever and diarrhea, in case a child is found to be ill
 ! A visit is not a second full meeting.
-MCQ[15.8]: What is "negotiating a behavior"?
-+ Finding the obstacle with the mother, offering a few ways around it, and letting her choose one to try
-- Telling the mother the rule firmly, and explaining what will happen to her child if she does not follow it
-- Offering the mother a small gift if she agrees to do the behavior, and a larger one when she has done it
-- Finding out who decides in the home, and asking the husband or the mother-in-law to order her to do it
+BLANK[15.8]: A volunteer finds the obstacle with the mother, offers a few ways around it, and lets her choose one to try. What is this called?
+? ___ a behavior. = negotiating / negotiate / negotiation
 ! She chooses, says it aloud, and the volunteer comes back to ask how it went.
 MCQ[15.8]: Which commitment is most likely to be kept?
 + "I will put a piece of soap in a tin by the cooking stones today."

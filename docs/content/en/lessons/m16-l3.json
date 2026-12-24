@@ -532,54 +532,38 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.4"
 ],
 "q": "What is the rule of thumb for the furthest community a birthing center serves?",
 "why": "Usually 8 to 12 kilometers on rural roads.",
-"opts": [
+"fields": [
 {
-"t": "No more than about 30 minutes by vehicle",
-"ok": true
-},
-{
-"t": "No more than about five hours on foot",
-"ok": false
-},
-{
-"t": "Any distance",
-"ok": false
-},
-{
-"t": "Within the same country",
-"ok": false
+"pre": "No more than about",
+"post": "minutes by vehicle.",
+"ans": [
+"30"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.4"
 ],
 "q": "How far should a birthing center be from a referral hospital, at most?",
 "why": "A woman who is stabilized must still reach the hospital in time.",
-"opts": [
+"fields": [
 {
-"t": "About two hours",
-"ok": true
-},
-{
-"t": "About ten hours",
-"ok": false
-},
-{
-"t": "Next door",
-"ok": false
-},
-{
-"t": "It does not matter",
-"ok": false
+"pre": "About",
+"post": "hours.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ]
 },

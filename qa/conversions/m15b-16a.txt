@@ -1,0 +1,41 @@
+@ m15-l5
+B 1: At least once a ___. = month
+B 6: A volunteer finds the obstacle with the mother, offers a few ways around it, and lets her choose one to try. What is this called? || ___ a behavior. = negotiating / negotiate / negotiation
+
+@ m15-l6
+B 1: ___ percent or more. = 80
+B 4: With what went ___, point by point. = well / right
+
+@ m15-l7
+B 2: The person missed the meeting and was seen at ___ instead. = home
+B 3: Below ___ percent. = 70
+
+@ m15-l8
+B 1: Practices in the home, changes in the community, and ___. = activities / activity
+M 2,3,4: Match each country to what its experience showed.
+Mozambique => Most volunteers were still visiting mothers at least monthly, years after the projects ended
+Burundi => Care Groups led by Ministry staff and community health workers gave results similar to those led by project staff
+Rwanda => Well-organized groups can still fade when policy changes around them
+! Care Groups can last, and government workers can lead them. They also need a place in policy.
++ s09 FLIP[15.1]: Recall Module 15. Say each answer aloud before you turn the card.
+What is a Care Group? => About 10 to 15 volunteers who meet regularly with a paid worker => Each volunteer is responsible for a small number of nearby households.
+Which three feelings keep volunteers at work? => Connected, valued and effective => Recognition of the whole group works better than pay.
+Which part of a Care Group lesson is most often skipped? => The discussion of barriers and solutions => It is what most separates a Care Group lesson from a health talk.
+What score should each worker reach on the quality checklist? => 80 percent or more => One low score is one day. Observe again before you conclude anything.
++ s09 POLL: How ready are you to run Care Groups that meet the criteria?
+- Not yet => Start again with lesson 1 and the list of criteria in the job aid.
+- I could form and number the groups => Work out the volunteers and the groups for your own number of women, as in lesson 2.
+- I could lead and observe meetings => Observe one meeting with the checklist. Plan your feedback as in lesson 6.
+- I could plan for the groups to last => List what depends on the project today, and who could carry each thing later.
+
+@ m16-l1
+B 2: The death of a baby in the first ___ days of life. = 28
+B 3: Deaths of mothers for every ___ live births. = 100,000 / 100000 / 100 000
+
+@ m16-l2
+B 6: A ___, for women who prefer to kneel or squat. = rope
+B 10: She keeps her usual ___ from the family. = fee / payment / pay
+
+@ m16-l3
+B 3: No more than about ___ minutes by vehicle. = 30
+B 4: About ___ hours. = 2

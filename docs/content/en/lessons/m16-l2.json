@@ -552,28 +552,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.3"
 ],
 "q": "In Guatemala, what hangs in the delivery room?",
 "why": "The woman chooses her position.",
-"opts": [
+"fields": [
 {
-"t": "A rope, for women who prefer to kneel or squat",
-"ok": true
-},
-{
-"t": "A list of fees for each kind of birth",
-"ok": false
-},
-{
-"t": "A sign that tells visitors to wait outside",
-"ok": false
-},
-{
-"t": "Nothing",
-"ok": false
+"pre": "A",
+"post": ", for women who prefer to kneel or squat.",
+"ans": [
+"rope"
+],
+"why": ""
 }
 ]
 },
@@ -656,28 +648,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.6"
 ],
 "q": "What happens to her fee in the Guatemala model?",
 "why": "She keeps her living and her standing.",
-"opts": [
+"fields": [
 {
-"t": "She keeps her usual fee from the family",
-"ok": true
-},
-{
-"t": "The center collects it",
-"ok": false
-},
-{
-"t": "She gives up her fee",
-"ok": false
-},
-{
-"t": "The family pays it twice",
-"ok": false
+"pre": "She keeps her usual",
+"post": "from the family.",
+"ans": [
+"fee",
+"payment",
+"pay"
+],
+"why": ""
 }
 ]
 },

@@ -183,17 +183,11 @@ MCQ[16.4]: How should distance to a facility be measured?
 - In travel time, by the usual journey on a dry day
 - In travel time, as estimated by the project's driver
 ! Time, in the rains and at night.
-MCQ[16.4]: What is the rule of thumb for the furthest community a birthing center serves?
-+ No more than about 30 minutes by vehicle
-- No more than about five hours on foot
-- Any distance
-- Within the same country
+BLANK[16.4]: What is the rule of thumb for the furthest community a birthing center serves?
+? No more than about ___ minutes by vehicle. = 30
 ! Usually 8 to 12 kilometers on rural roads.
-MCQ[16.4]: How far should a birthing center be from a referral hospital, at most?
-+ About two hours
-- About ten hours
-- Next door
-- It does not matter
+BLANK[16.4]: How far should a birthing center be from a referral hospital, at most?
+? About ___ hours. = 2
 ! A woman who is stabilized must still reach the hospital in time.
 MCQ[16.4]: In the Guatemala study, what most affected whether women gave birth at the Casa Materna?
 + The distance of their community from it

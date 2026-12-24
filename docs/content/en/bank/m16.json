@@ -199,28 +199,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.1"
 ],
 "q": "What is a newborn death?",
 "why": "A baby born with no sign of life is a stillbirth.",
-"opts": [
+"fields": [
 {
-"t": "The death of a baby in the first 28 days of life",
-"ok": true
-},
-{
-"t": "The death of a child under five years",
-"ok": false
-},
-{
-"t": "A baby who is born with no sign of life",
-"ok": false
-},
-{
-"t": "The death of a baby in the first year",
-"ok": false
+"pre": "The death of a baby in the first",
+"post": "days of life.",
+"ans": [
+"28"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l1",
@@ -230,28 +222,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.1"
 ],
 "q": "What is the maternal mortality ratio?",
 "why": "It lets places and years be compared.",
-"opts": [
+"fields": [
 {
-"t": "Deaths of mothers for every 100,000 live births",
-"ok": true
-},
-{
-"t": "Deaths of mothers for every 100 women",
-"ok": false
-},
-{
-"t": "Births for every 1,000 people",
-"ok": false
-},
-{
-"t": "Deaths of babies for every 1,000 births",
-"ok": false
+"pre": "Deaths of mothers for every",
+"post": "live births.",
+"ans": [
+"100,000",
+"100000",
+"100 000"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l1",
@@ -695,28 +681,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.3"
 ],
 "q": "In Guatemala, what hangs in the delivery room?",
 "why": "The woman chooses her position.",
-"opts": [
+"fields": [
 {
-"t": "A rope, for women who prefer to kneel or squat",
-"ok": true
-},
-{
-"t": "A list of fees for each kind of birth",
-"ok": false
-},
-{
-"t": "A sign that tells visitors to wait outside",
-"ok": false
-},
-{
-"t": "Nothing",
-"ok": false
+"pre": "A",
+"post": ", for women who prefer to kneel or squat.",
+"ans": [
+"rope"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l2",
@@ -819,28 +797,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.6"
 ],
 "q": "What happens to her fee in the Guatemala model?",
 "why": "She keeps her living and her standing.",
-"opts": [
+"fields": [
 {
-"t": "She keeps her usual fee from the family",
-"ok": true
-},
-{
-"t": "The center collects it",
-"ok": false
-},
-{
-"t": "She gives up her fee",
-"ok": false
-},
-{
-"t": "The family pays it twice",
-"ok": false
+"pre": "She keeps her usual",
+"post": "from the family.",
+"ans": [
+"fee",
+"payment",
+"pay"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l2",
@@ -974,28 +946,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.4"
 ],
 "q": "What is the rule of thumb for the furthest community a birthing center serves?",
 "why": "Usually 8 to 12 kilometers on rural roads.",
-"opts": [
+"fields": [
 {
-"t": "No more than about 30 minutes by vehicle",
-"ok": true
-},
-{
-"t": "No more than about five hours on foot",
-"ok": false
-},
-{
-"t": "Any distance",
-"ok": false
-},
-{
-"t": "Within the same country",
-"ok": false
+"pre": "No more than about",
+"post": "minutes by vehicle.",
+"ans": [
+"30"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l3",
@@ -1005,28 +969,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.4"
 ],
 "q": "How far should a birthing center be from a referral hospital, at most?",
 "why": "A woman who is stabilized must still reach the hospital in time.",
-"opts": [
+"fields": [
 {
-"t": "About two hours",
-"ok": true
-},
-{
-"t": "About ten hours",
-"ok": false
-},
-{
-"t": "Next door",
-"ok": false
-},
-{
-"t": "It does not matter",
-"ok": false
+"pre": "About",
+"post": "hours.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l3",
