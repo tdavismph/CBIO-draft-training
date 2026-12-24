@@ -11,7 +11,7 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 0. Checks | done | see first message; Drive via connector only |
 | Step 1. Source index | in progress | index written; reading continues module by module |
 | Step 2. Competency framework and assessment plan | done | framework 141 competencies; assessment plan |
-| Step 3. Transcript and activity mapping | not started |  |
+| Step 3. Transcript and activity mapping | done | 78 lessons mapped; 24 marked thin |
 | Step 4. Glossary, lesson template and style sheet | not started |  |
 | Step 5. Lesson player and course shell | not started |  |
 | Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | not started |  |
