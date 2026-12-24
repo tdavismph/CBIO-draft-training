@@ -732,5 +732,377 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "According to the manual, what is the annual work plan the basis for?",
+"why": "One plan serves the work, the supervision of the work and the yearly evaluation.",
+"opts": [
+{
+"t": "All program activity, monitoring and supervision, and evaluation",
+"ok": true
+},
+{
+"t": "The census only",
+"ok": false
+},
+{
+"t": "The funder's report only",
+"ok": false
+},
+{
+"t": "Staff salaries",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Which of these is a part of an implementation plan?",
+"why": "The plan names objectives, who is reached, activities, who is responsible, the schedule, what is needed, and how progress is followed.",
+"opts": [
+{
+"t": "Who is responsible for each activity",
+"ok": true
+},
+{
+"t": "The names of all household members",
+"ok": false
+},
+{
+"t": "The verbal autopsy form",
+"ok": false
+},
+{
+"t": "The map legend",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "How does the manual say an objective should be written?",
+"why": "For example: visit 80 percent of newborns at home within two days of birth by the end of month 12.",
+"opts": [
+{
+"t": "As a sentence that begins with an action verb, with a measurable indicator and a target",
+"ok": true
+},
+{
+"t": "As a single word",
+"ok": false
+},
+{
+"t": "As a question",
+"ok": false
+},
+{
+"t": "Without numbers, to stay flexible",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "What does a community's own plan record?",
+"why": "It follows the six questions of the planning chart and is kept in the community.",
+"opts": [
+{
+"t": "What the community itself will do, who is in charge, when, and how it will know",
+"ok": true
+},
+{
+"t": "The staff's training dates",
+"ok": false
+},
+{
+"t": "The program's budget",
+"ok": false
+},
+{
+"t": "The national health policy",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "In the manual's startup schedule, when is the first evaluation workshop held?",
+"why": "About six months of planning and data collection, services running well within twelve months, and the first evaluation at eighteen.",
+"opts": [
+{
+"t": "At about eighteen months",
+"ok": true
+},
+{
+"t": "In the first month",
+"ok": false
+},
+{
+"t": "After five years",
+"ok": false
+},
+{
+"t": "Before the census",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "In the manual's startup schedule, which comes first?",
+"why": "The relationship with the community comes before the census and all that follows.",
+"opts": [
+{
+"t": "Community mobilization",
+"ok": true
+},
+{
+"t": "Pilot testing",
+"ok": false
+},
+{
+"t": "The evaluation workshop",
+"ok": false
+},
+{
+"t": "Training of volunteers",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "What is a monthly work plan?",
+"why": "The annual plan is divided into quarterly schedules and then into monthly plans for each worker.",
+"opts": [
+{
+"t": "Each worker's own plan of when and where she will visit, meet and report",
+"ok": true
+},
+{
+"t": "The funder's payment schedule",
+"ok": false
+},
+{
+"t": "The list of deaths for the month",
+"ok": false
+},
+{
+"t": "A summary of the census",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "What happens at the annual evaluation workshop?",
+"why": "The manual says it usually takes three to five days, and its results feed the next year's plan.",
+"opts": [
+{
+"t": "The whole team reviews every objective and indicator, and what stood in the way where targets were missed",
+"ok": true
+},
+{
+"t": "The manager reads the plan aloud",
+"ok": false
+},
+{
+"t": "New staff are hired",
+"ok": false
+},
+{
+"t": "The census is repeated",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "The example work plan for the Register advises moving the census away from:",
+"why": "Families are hard to find at home, and teams hard to move, at those times.",
+"opts": [
+{
+"t": "Heavy rains, planting and harvest, holidays and fasting months",
+"ok": true
+},
+{
+"t": "Weekdays",
+"ok": false
+},
+{
+"t": "The dry season",
+"ok": false
+},
+{
+"t": "Months with thirty days",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Dr. Perry says the work plan is drawn from the resources available. What do resources include?",
+"why": "He stresses that resources are not just money.",
+"opts": [
+{
+"t": "Staff, volunteers and what the community can give, as well as funds",
+"ok": true
+},
+{
+"t": "Funds only",
+"ok": false
+},
+{
+"t": "Vehicles only",
+"ok": false
+},
+{
+"t": "Whatever the funder lists",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.7"
+],
+"q": "An objective reads: \"Strengthen immunization.\" What does it lack?",
+"why": "Rewrite it, for example: raise the share of children 12 to 23 months who are fully immunized from 60 to 80 percent by the end of year one.",
+"opts": [
+{
+"t": "A measurable indicator, a target and a date",
+"ok": true
+},
+{
+"t": "A longer title",
+"ok": false
+},
+{
+"t": "The name of the funder",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.7"
+],
+"q": "An activity on the schedule is marked \"everyone\" in the column for who is in charge. What is the risk?",
+"why": "Name one role or one person for each activity.",
+"opts": [
+{
+"t": "No one will take it up, because no one person is responsible",
+"ok": true
+},
+{
+"t": "Too many people will do it",
+"ok": false
+},
+{
+"t": "It will be finished early",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+}
+],
+"lesson": "m09-l3",
+"paths": [
+"M",
+"N"
+]
 }
 ]

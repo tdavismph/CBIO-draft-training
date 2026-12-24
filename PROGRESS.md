@@ -111,13 +111,13 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 9: Interventions and plan (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
 | m09-l1 | Choosing the first interventions | M N | checked | none |
 | m09-l2 | Setting indicators | M N | checked | none |
-| m09-l3 | Writing the implementation plan | M N | not started | none |
+| m09-l3 | Writing the implementation plan | M N | checked | none |
 
 ### Module 10: KPC survey (Level 2)
 

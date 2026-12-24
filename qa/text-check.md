@@ -36,6 +36,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | m08-l3 | data | 1692 | 5.1 | 9.0 | ok |
 | m09-l1 | std | 1910 | 5.9 | 9.0 | ok |
 | m09-l2 | std | 1244 | 5.3 | 9.0 | ok |
+| m09-l3 | std | 1763 | 5.0 | 9.0 | ok |
 
 ## Tests, printable pages and interface text
 
@@ -53,6 +54,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | docs/print/jobaid-m06.html | ok |
 | docs/print/jobaid-m07.html | ok |
 | docs/print/jobaid-m08.html | ok |
+| docs/print/jobaid-m09.html | ok |
 | docs/print/roleplay-1-first-community-meeting.html | ok |
 | docs/print/roleplay-2-census-interview.html | ok |
 | docs/print/study-m01.html | ok |
@@ -63,5 +65,6 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | docs/print/study-m06.html | ok |
 | docs/print/study-m07.html | ok |
 | docs/print/study-m08.html | ok |
+| docs/print/study-m09.html | ok |
 
-32 lessons checked; 0 files with a problem.
+33 lessons checked; 0 files with a problem.

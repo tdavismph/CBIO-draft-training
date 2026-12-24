@@ -1,0 +1,759 @@
+{
+"id": "m09-l3",
+"comps": [
+"9.6",
+"9.7"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 6 (the five results of a planning meeting; objectives written as sentences that begin with an action verb, with measurable indicators and targets; the annual work plan as the basis for activity, monitoring, supervision and evaluation; plans as \"works in progress\"); chapter 8, \"Evaluate and plan annually\" (the yearly evaluation workshop of three to five days and the planning workshop that follows); chapter 9, \"Schedule activities\" (the project startup schedule over 18 months; quarterly work schedules and monthly individual work plans).",
+"CBIO Lecture Transcripts, Lecture 01, 21:18 and Lecture 08, 1:30:10 (Henry Perry): the work plan is drawn from the resources available, which are not only money, and must be modified as things happen.",
+"Example work plan for a 24-month CBIO+ maternal and child health project, CBIO-MCH-Register repository (docs/example-workplan.html): sizes, phases, choices made and the steps for adapting it. It states that it is not a real project.",
+"Ira Stollak's comment 15 on the course outline (the community diagnosis) and the outline of 28 November 2026 (each community has its own plan)."
+],
+"unverified": [
+"No English source describing a community-level plan was found. The Spanish \"Diagnostico Comunitario\" material (Anexo 9) was not read. The parts of the community plan in this lesson are the six questions of the manual's planning chart, written out as a page the community keeps. This is the course's reading and needs review by Ira Stollak and Mario Valdez.",
+"The list of seven parts of an implementation plan was assembled for this lesson from the manual's five results of a planning meeting, its guidance on objectives, and the lectures' point about resources. The manual gives no single list.",
+"The example objective and the example page of a community plan use invented figures.",
+"The times in the manual's startup schedule (three months of community mobilization, one month of mapping and census, and so on) come from the 2005 manual. The example work plan gives different times for a project that uses the Register. The lesson shows both and tells teams to confirm every duration with the people who will do the work."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Priorities chosen, indicators written",
+"Now: the written plan",
+"Two plans: the program's and each community's",
+"At the end: your own first draft"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. You have chosen a small number of priorities with the community. You have written indicators for them.\nThis lesson puts the pieces into a written plan. There are two plans to write. One is the program's implementation plan, which is the plan for carrying out the work. The other is each community's own plan.\nYou will learn the parts of each. You will see how the manual lays out the first eighteen months of a program, and you will look at an example work plan for a project that uses the CBIO-MCH-Register. At the end you will draft two indicators and a schedule on one page for your own first intervention.\nThis lesson is for managers and for nurses and supervisors."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Everyone agreed to visit newborns at home. Six months later nothing has happened. What was most likely missing?",
+"why": "Agreement is not a plan. A plan names the action, the person responsible and the date.",
+"opts": [
+{
+"t": "A written plan that says who does what, and by when",
+"ok": true
+},
+{
+"t": "Enough goodwill",
+"ok": false
+},
+{
+"t": "A larger meeting",
+"ok": false
+},
+{
+"t": "A second census",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA planning meeting has ended well. The community and the staff agreed to visit every newborn baby at home. Six months later, no visits have been made. Each person thought that someone else would begin.\nWhat was missing?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "From the meeting to a written plan",
+"points": [
+"The annual work plan is the basis for all activity",
+"It is also the basis for supervision and for evaluation",
+"Plans are \"works in progress\""
+],
+"visual": {
+"type": "steps",
+"args": [
+"The planning meeting gives the outline ; Staff write objectives, indicators and targets ; Staff set out activities, people and dates ; The plan goes back to the community and partners ; It guides the year, and is revised"
+]
+},
+"nar": "The planning meetings with each community give the broad outline. The manual says plainly that much more work by the team is needed afterward. The details of carrying out the work, and of following it, must now be written.\nThe result is the annual work plan. The manual calls it the basis for all program activity, for monitoring and supervision, and for evaluation. Monitoring means following the work as it goes, to see that it is done. Evaluation means looking back, usually once a year, to judge what was achieved.\nOne plan serves all three because each asks the same question from a different side. What did we say we would do? Supervisors ask it each month. The evaluation asks it each year.\nDr. Perry adds two cautions. The plan is drawn from the resources you have, and resources are not only funds. They are staff, volunteers, and what the community can give. And the plan must be changed as things happen. The manual agrees. It calls plans works in progress, open to change whenever the team and the community agree that change is needed."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The parts of an implementation plan",
+"points": [
+"The first five come from the planning meeting",
+"The numbers come from the census",
+"Each activity has one named person in charge"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Objectives, each with an indicator and a target ; 2. Who is to be reached, and how many ; 3. The main activities ; 4. Who is responsible for each ; 5. When: the schedule ; 6. What is needed: people, training, supplies ; 7. How progress will be followed"
+]
+},
+"nar": "What goes into the plan? The manual lists the results to bring out of each planning meeting: goals and objectives for the year, the groups to be reached, the main activities, who is responsible for each, and how progress will be followed. This course adds two more headings from the manual's other chapters, the schedule and the resources, to make seven parts.\nOne. Objectives. Each has an indicator and a target.\nTwo. Who is to be reached, and how many. The census gives these numbers: so many pregnant women, so many children under two, in each community.\nThree. The main activities. Home visits, group meetings, training, supervision, reviews of deaths.\nFour. Who is responsible for each activity. Name one role, or one person. An activity that belongs to everyone belongs to no one.\nFive. When. This is the schedule.\nSix. What is needed. People, training, supplies, transport.\nSeven. How progress will be followed. Which records, which indicators, reviewed by whom, and how often.\nThe plan need not be long. A few pages that the team uses are worth more than a thick document that no one opens."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Writing an objective",
+"visual": {
+"type": "formula",
+"args": [
+"Objective = action verb + what + for whom + how much + by when"
+]
+},
+"table": [
+[
+"Weak",
+"Stronger"
+],
+[
+"\"Improve newborn care\"",
+"\"Visit 80 percent of newborns at home within two days of birth, in all eight communities, by the end of month 12\""
+],
+[
+"\"Promote hand-washing\"",
+"\"Raise the share of mothers of children under two who wash their hands with soap at key times from 20 percent to 40 percent by the end of year one\""
+]
+],
+"nar": "The manual says how an objective should be written: as a clear sentence that begins with an action verb and carries a measurable indicator and a target.\nCompare two versions. \"Improve newborn care\" is a wish. No one can tell, a year later, whether it was done.\nNow the stronger version. \"Visit eighty percent of newborns at home within two days of birth, in all eight communities, by the end of month twelve.\" It begins with a verb: visit. It says what and for whom. It carries the indicator from the last lesson, the share of newborns visited within two days. It gives the target, eighty percent, and the date.\nThe figures here are invented. Your own will come from your baseline and from what your team can do.\nWrite one objective for each program priority. Under each, list the activities that will achieve it. If an activity serves no objective, ask why it is in the plan. If an objective has no activity beneath it, it will not happen."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "The community's own plan",
+"points": [
+"One page for each community, in its own language",
+"It records what the community itself will do",
+"It is kept and shown in the community"
+],
+"visual": {
+"type": "icon",
+"args": [
+"flipchart ; handshake"
+]
+},
+"table": [
+[
+"Question on the page",
+"Example"
+],
+[
+"What problem did we choose?",
+"Babies dying in the first days of life"
+],
+[
+"Who is most affected?",
+"Newborn babies and their mothers"
+],
+[
+"What will we do?",
+"Tell the CHW of every birth on the same day. Keep a cart ready for emergencies"
+],
+[
+"Who is in charge?",
+"The village health committee. Two families with carts"
+],
+[
+"When?",
+"From this month"
+],
+[
+"How will we know?",
+"The CHW reports at each community meeting how many newborns were visited in time"
+]
+],
+"nar": "The program's plan says what the staff will do. Each community also needs its own plan, which says what the community will do.\nNo English source that we could read describes this plan in detail, so what follows is this course's reading, and it needs review. It uses the six questions of the manual's planning chart, written out as one page that the community keeps.\nWhat problem did we choose? Who is most affected? What will we do? Who is in charge? When? How will we know?\nLook at the example in the table. The community's actions are its own. Families tell the CHW of every birth on the same day. Two families keep a cart ready for emergencies. The health committee is in charge. At each community meeting, the CHW reports how many newborns were visited in time.\nWrite the page in the community's language. Use drawings where many people do not read. Keep it where people can see it, beside the scoreboard from the last lesson.\nThe two plans fit together. The community's page says that families will report births at once. The program's plan says that the CHW will visit within two days. Neither works without the other."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The schedule: the manual's first eighteen months",
+"points": [
+"About six months for the first planning and data collection",
+"Services in place and running well within twelve months",
+"The first evaluation workshop at eighteen months"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Community mobilization: 3 months ; Mapping and census: 1 month ; Baseline health assessment: 1 month ; Feedback to communities and planning: 1 month ; Selecting and training CHWs and volunteers: 6 months ; Pilot testing: 3 months ; Services running in every community: by month 12 ; First yearly review of deaths and evaluation: month 18"
+]
+},
+"nar": "A schedule shows each activity against time. The 2005 manual gives an example for starting a program. It estimates that the first planning and data collection take about six months, that the program can be in place and running well within twelve months, and that the first evaluation workshop is held at eighteen months.\nIts chart runs like this. Community mobilization, which means building the relationship and agreeing to work together, takes three months and continues afterward. Mapping and the census take one month. The baseline health assessment takes one month. Feedback to the communities and planning take one month. Selecting and training CHWs and volunteers takes six months, and overlaps with the steps before and after it. A pilot test of three months follows. Services are running in every community by month twelve. The first yearly review of deaths and the first evaluation come at month eighteen.\nThese are the manual's estimates, from projects that worked on paper. Your times will differ. Module 3 showed that the order of the steps can differ too.\nThe order of the first steps is worth noticing. The plan you are writing now sits in the middle of this chart, after the baseline and before most of the training. It decides what the CHWs will be trained to do."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "The schedule: an example with the Register",
+"points": [
+"An example, not a real project",
+"Each row says what happens, who does it, and why then",
+"Replace every duration with your own"
+],
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; register"
+]
+},
+"links": [
+{
+"t": "Open the example work plan",
+"u": "https://tdavismph.github.io/CBIO-MCH-Register/docs/example-workplan.html"
+}
+],
+"table": [
+[
+"Months",
+"What happens in the example"
+],
+[
+"1 to 5",
+"Set-up: approvals, census, baseline survey, volunteers chosen"
+],
+[
+"3 and 4",
+"Census of about 2,400 households, with the baseline survey"
+],
+[
+"6 to 22",
+"Home visits, group lessons and supervision"
+],
+[
+"22 to 24",
+"Final survey, final report and close-out"
+]
+],
+"nar": "The CBIO-MCH-Register comes with an example work plan for a project of twenty-four months. The button on this slide opens it in a new tab. It is an example for planning and training. It says of itself that it is not a real project.\nThe example is for about twelve thousand people in eight communities, with eight CHWs, ninety-six Care Group Volunteers, one supervisor and one coordinator. Set-up takes the first five months, with the census and baseline survey in months three and four. Home visits, group lessons and supervision run from month six to month twenty-two. The last three months hold the final survey and the report.\nEach row of the chart says what happens, who does it, and why it falls at that time. That is a good model for your own schedule.\nThe page lists what to do to adapt it. Replace month numbers with real dates. Move the census and the first group sessions away from heavy rains, planting and harvest, national holidays and fasting months. Work out the length of the census again from your own number of households and census pairs. And confirm each duration with the people who will do the work.\nIt also gives a warning. Twenty-four months is short for this approach. A project of thirty-six months or more shows its results more fully."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "From the year to the month, and back again",
+"points": [
+"Quarterly: days available, training, workshops",
+"Monthly: where and when each worker visits",
+"Each year: evaluate, then plan again"
+],
+"visual": {
+"type": "cycle",
+"args": [
+"Annual plan ; Quarterly schedule ; Monthly plan for each worker ; Monthly and quarterly review ; Annual evaluation workshop"
+]
+},
+"nar": "An annual plan is too broad to work from day by day. The manual describes two finer levels.\nA quarterly work schedule covers three months. Workers and supervisors count the working days available and place the group events: training, workshops, special studies.\nA monthly work plan belongs to each worker. It shows exactly when and where she will make home visits, hold group meetings and prepare her report. With the CBIO-MCH-Register, the list of visits that are due does much of this for the CHW. Module 14 covers it.\nThe manual gives one warning for these meetings. See that record keeping does not crowd out service. Health workers should spend most of their time with families.\nAt the end of each year the whole team holds an evaluation workshop. The manual says it usually takes three to five days and that all staff and volunteers should take part. They go through every objective and indicator. Was each activity carried out? Was each target reached? Where it was not, what stood in the way? The answers go straight into the planning workshop for the next year.\nSo the plan is a cycle. Plan, act, review, and plan again. Module 18 returns to these reviews."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: two plans and their parts",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"9.6"
+],
+"q": "Program's implementation plan, or the community's plan?",
+"why": "The program's plan says what staff will do. The community's page says what the community will do. The two fit together.",
+"cats": [
+"Program's implementation plan",
+"Community's own plan"
+],
+"items": [
+[
+"The training dates for the eight CHWs",
+0
+],
+[
+"Which supervisor checks the visit records each month",
+0
+],
+[
+"The target for coverage across all eight communities",
+0
+],
+[
+"Which families keep a cart ready for emergencies",
+1
+],
+[
+"The promise that every birth is reported to the CHW the same day",
+1
+],
+[
+"The date the health committee next meets to hear the CHW's report",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Which objective is written best?",
+"why": "It begins with an action verb and carries an indicator, a target and a date.",
+"opts": [
+{
+"t": "\"Visit 80 percent of newborns at home within two days of birth, in all communities, by the end of month 12\"",
+"ok": true
+},
+{
+"t": "\"Improve the health of newborns\"",
+"ok": false
+},
+{
+"t": "\"Newborn care will be strengthened\"",
+"ok": false
+},
+{
+"t": "\"CHWs should try to visit newborns\"",
+"ok": false
+}
+]
+},
+{
+"type": "order",
+"comp": [
+"9.6"
+],
+"q": "Put the manual's startup steps in order.",
+"why": "Trust first, then the count, then the baseline, then feedback and planning. The first yearly evaluation comes at about month 18.",
+"steps": [
+"Community mobilization",
+"Mapping and census",
+"Baseline health assessment",
+"Feedback to communities and program planning",
+"Pilot testing",
+"First yearly review of deaths and evaluation workshop"
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "First, sort each item. Does it belong in the program's implementation plan, or in a community's own plan?"
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Your own first draft",
+"acts": [
+{
+"type": "assign",
+"comp": [
+"9.7"
+],
+"q": "Summarize your objective, your two indicators and your one-page schedule.",
+"why": "",
+"model": "A good draft has one objective that begins with an action verb and gives a target and a date, for example: visit 80 percent of newborns at home within two days of birth in all eight communities by the end of month 12. It has one indicator of services provided, such as the number of newborn home visits made each month, taken from the CHWs' visit records. It has one indicator of coverage, such as the percentage of newborns visited within two days of birth, with the numerator (newborns visited within two days, from visit records) and the denominator (all live births in the period, from the birth register that the census began). The schedule has a row for each activity, for example: agree the plan with each community; train CHWs in the newborn visit; families report births the same day; visits begin; monthly review of the indicator by the supervisor; report to each community each quarter. Each row names one role in charge and the months. The schedule avoids the heaviest weeks of rain or harvest for training and meetings. It says when and by whom progress is reviewed.",
+"rubric": [
+"My objective begins with an action verb and has a target and a date",
+"I wrote one indicator of services provided, with its source",
+"I wrote one indicator of coverage, with numerator, denominator and a source for each",
+"Every activity on my schedule has one role in charge",
+"Every activity has its months marked",
+"I included the community's own action, not only the staff's",
+"I said who reviews progress, and how often"
+],
+"min": 60
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Now draft your own. Choose one intervention that your program is likely to start with. If you do not yet have a program, use newborn home visits in the invented area of Kalemba, with eight communities and about three hundred births a year.\nOn paper, do three things. Write one objective. Write two indicators for it, one of services provided and one of coverage, each with its numerator, denominator and source. Then draw a schedule on one page for the first twelve months, with a row for each activity, the role in charge, and the months.\nWhen you have finished, write a short summary in the box. Then compare it with the model answer and tick the points you covered. Your summary stays on this device."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the funder's proposal already contains a work plan?",
+"a": "Use it as the frame. Then fill in what a proposal leaves out: the numbers from your census, the names of those in charge, real dates, and each community's own page."
+},
+{
+"q": "What if the plan falls behind in the first quarter?",
+"a": "Revise it openly with the team and tell the communities. The manual calls plans works in progress. A plan that no longer matches the work is of no use to supervisors."
+},
+{
+"q": "What if communities choose different priorities from one another?",
+"a": "Each community's page can differ. The program's plan carries the activities common to all, and notes where a community has added its own."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "According to the manual, what is the annual work plan the basis for?",
+"why": "One plan serves the work, the supervision of the work and the yearly evaluation.",
+"opts": [
+{
+"t": "All program activity, monitoring and supervision, and evaluation",
+"ok": true
+},
+{
+"t": "The census only",
+"ok": false
+},
+{
+"t": "The funder's report only",
+"ok": false
+},
+{
+"t": "Staff salaries",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Which of these is a part of an implementation plan?",
+"why": "The plan names objectives, who is reached, activities, who is responsible, the schedule, what is needed, and how progress is followed.",
+"opts": [
+{
+"t": "Who is responsible for each activity",
+"ok": true
+},
+{
+"t": "The names of all household members",
+"ok": false
+},
+{
+"t": "The verbal autopsy form",
+"ok": false
+},
+{
+"t": "The map legend",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "How does the manual say an objective should be written?",
+"why": "For example: visit 80 percent of newborns at home within two days of birth by the end of month 12.",
+"opts": [
+{
+"t": "As a sentence that begins with an action verb, with a measurable indicator and a target",
+"ok": true
+},
+{
+"t": "As a single word",
+"ok": false
+},
+{
+"t": "As a question",
+"ok": false
+},
+{
+"t": "Without numbers, to stay flexible",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "What does a community's own plan record?",
+"why": "It follows the six questions of the planning chart and is kept in the community.",
+"opts": [
+{
+"t": "What the community itself will do, who is in charge, when, and how it will know",
+"ok": true
+},
+{
+"t": "The staff's training dates",
+"ok": false
+},
+{
+"t": "The program's budget",
+"ok": false
+},
+{
+"t": "The national health policy",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "In the manual's startup schedule, when is the first evaluation workshop held?",
+"why": "About six months of planning and data collection, services running well within twelve months, and the first evaluation at eighteen.",
+"opts": [
+{
+"t": "At about eighteen months",
+"ok": true
+},
+{
+"t": "In the first month",
+"ok": false
+},
+{
+"t": "After five years",
+"ok": false
+},
+{
+"t": "Before the census",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "In the manual's startup schedule, which comes first?",
+"why": "The relationship with the community comes before the census and all that follows.",
+"opts": [
+{
+"t": "Community mobilization",
+"ok": true
+},
+{
+"t": "Pilot testing",
+"ok": false
+},
+{
+"t": "The evaluation workshop",
+"ok": false
+},
+{
+"t": "Training of volunteers",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "What is a monthly work plan?",
+"why": "The annual plan is divided into quarterly schedules and then into monthly plans for each worker.",
+"opts": [
+{
+"t": "Each worker's own plan of when and where she will visit, meet and report",
+"ok": true
+},
+{
+"t": "The funder's payment schedule",
+"ok": false
+},
+{
+"t": "The list of deaths for the month",
+"ok": false
+},
+{
+"t": "A summary of the census",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "What happens at the annual evaluation workshop?",
+"why": "The manual says it usually takes three to five days, and its results feed the next year's plan.",
+"opts": [
+{
+"t": "The whole team reviews every objective and indicator, and what stood in the way where targets were missed",
+"ok": true
+},
+{
+"t": "The manager reads the plan aloud",
+"ok": false
+},
+{
+"t": "New staff are hired",
+"ok": false
+},
+{
+"t": "The census is repeated",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "The example work plan for the Register advises moving the census away from:",
+"why": "Families are hard to find at home, and teams hard to move, at those times.",
+"opts": [
+{
+"t": "Heavy rains, planting and harvest, holidays and fasting months",
+"ok": true
+},
+{
+"t": "Weekdays",
+"ok": false
+},
+{
+"t": "The dry season",
+"ok": false
+},
+{
+"t": "Months with thirty days",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.6"
+],
+"q": "Dr. Perry says the work plan is drawn from the resources available. What do resources include?",
+"why": "He stresses that resources are not just money.",
+"opts": [
+{
+"t": "Staff, volunteers and what the community can give, as well as funds",
+"ok": true
+},
+{
+"t": "Funds only",
+"ok": false
+},
+{
+"t": "Vehicles only",
+"ok": false
+},
+{
+"t": "Whatever the funder lists",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.7"
+],
+"q": "An objective reads: \"Strengthen immunization.\" What does it lack?",
+"why": "Rewrite it, for example: raise the share of children 12 to 23 months who are fully immunized from 60 to 80 percent by the end of year one.",
+"opts": [
+{
+"t": "A measurable indicator, a target and a date",
+"ok": true
+},
+{
+"t": "A longer title",
+"ok": false
+},
+{
+"t": "The name of the funder",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"9.7"
+],
+"q": "An activity on the schedule is marked \"everyone\" in the column for who is in charge. What is the risk?",
+"why": "Name one role or one person for each activity.",
+"opts": [
+{
+"t": "No one will take it up, because no one person is responsible",
+"ok": true
+},
+{
+"t": "Too many people will do it",
+"ok": false
+},
+{
+"t": "It will be finished early",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 9 has the seven parts of an implementation plan, the formula for an objective, the page for a community plan, and the manual's startup schedule.\nThis is the end of Module 9. Some of your indicators cannot be worked out from records. They concern what families know and do at home. Module 10 teaches the survey that measures them."
+}
+],
+"module": 9,
+"title": "Writing the implementation plan",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1770
+}

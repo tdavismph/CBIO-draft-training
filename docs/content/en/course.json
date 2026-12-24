@@ -766,7 +766,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1770,
+"audio": [],
+"bankModule": 9
 }
 ]
 },
@@ -1463,6 +1467,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m09.html",
+"title": "Job aid, Module 9: From findings to a plan",
+"kind": "jobaid"
+},
+{
 "file": "roleplay-1-first-community-meeting.html",
 "title": "Role-play kit 1: The first community meeting",
 "kind": "roleplay"
@@ -1510,6 +1519,11 @@
 {
 "file": "study-m08.html",
 "title": "Team study guide, Module 8: The first measure of deaths",
+"kind": "study"
+},
+{
+"file": "study-m09.html",
+"title": "Team study guide, Module 9: From findings to a plan",
 "kind": "study"
 }
 ],
@@ -1729,5 +1743,5 @@
 ]
 }
 ],
-"version": "c99fb83808"
+"version": "74e1bc8422"
 }
