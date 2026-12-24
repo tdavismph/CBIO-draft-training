@@ -186,28 +186,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.2"
 ],
 "q": "Which groups does the manual expect most programs to begin with?",
 "why": "That is where most readily preventable deaths are found.",
-"opts": [
+"fields": [
 {
-"t": "Children under two and women of childbearing age",
-"ok": true
-},
-{
-"t": "Men and women over sixty years of age",
-"ok": false
-},
-{
-"t": "School teachers and their pupils",
-"ok": false
-},
-{
-"t": "Families who live near the main road",
-"ok": false
+"pre": "Children under",
+"post": "and women of childbearing age.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ],
 "lesson": "m09-l1",
@@ -310,28 +302,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.3"
 ],
 "q": "Which is the last of the six questions on the manual's planning chart?",
 "why": "The chart ends with how the action will be followed. This leads to indicators, the subject of the next lesson.",
-"opts": [
+"fields": [
 {
-"t": "How will we know that we are doing it?",
-"ok": true
-},
-{
-"t": "How much will it cost us?",
-"ok": false
-},
-{
-"t": "Who is to blame if it fails?",
-"ok": false
-},
-{
-"t": "Which funder will we ask for it?",
-"ok": false
+"pre": "How will we",
+"post": "that we are doing it?",
+"ans": [
+"know"
+],
+"why": ""
 }
 ],
 "lesson": "m09-l1",
@@ -372,28 +356,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.4"
 ],
-"q": "What is a denominator?",
+"q": "In a coverage indicator, what is the name for all the people who should have received the service?",
 "why": "The numerator is those reached. The denominator is everyone who should have been reached.",
-"opts": [
+"fields": [
 {
-"t": "All the people who should have received the service",
-"ok": true
-},
-{
-"t": "The people who did receive the service",
-"ok": false
-},
-{
-"t": "The number of staff",
-"ok": false
-},
-{
-"t": "The level the program aims for this year",
-"ok": false
+"pre": "The",
+"post": ".",
+"ans": [
+"denominator"
+],
+"why": ""
 }
 ],
 "lesson": "m09-l2",
@@ -403,28 +379,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.4"
 ],
 "q": "In a CBIO program, where does the denominator for most coverage indicators come from?",
 "why": "The census counts everyone, so the program knows the whole group and not only those who came.",
-"opts": [
+"fields": [
 {
-"t": "The census",
-"ok": true
-},
-{
-"t": "The national survey",
-"ok": false
-},
-{
-"t": "An estimate by the manager",
-"ok": false
-},
-{
-"t": "The clinic's attendance book",
-"ok": false
+"pre": "The",
+"post": ".",
+"ans": [
+"census"
+],
+"why": ""
 }
 ],
 "lesson": "m09-l2",
@@ -579,91 +547,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "9.5"
 ],
-"q": "\"Number of group sessions held\" is an indicator of:",
-"why": "It counts work done. It does not show what share of families were reached.",
-"opts": [
-{
-"t": "Services provided",
-"ok": true
-},
-{
-"t": "Coverage",
-"ok": false
-},
-{
-"t": "Impact",
-"ok": false
-},
-{
-"t": "None of these",
-"ok": false
-}
+"q": "Match each indicator to its kind.",
+"why": "Services provided show whether the work is being done. Coverage shows whether it reaches everyone who needs it. Impact shows whether health itself has changed.",
+"pairs": [
+[
+"Number of group sessions held",
+"Services provided"
 ],
-"lesson": "m09-l2",
-"paths": [
-"M",
-"N"
+[
+"Percentage of newborns visited at home within two days of birth",
+"Coverage"
+],
+[
+"Infant mortality rate",
+"Impact"
 ]
-},
-{
-"type": "mcq",
-"comp": [
-"9.5"
-],
-"q": "\"Percentage of newborns visited at home within two days of birth\" is an indicator of:",
-"why": "It is a share of those who need the service who received it.",
-"opts": [
-{
-"t": "Coverage",
-"ok": true
-},
-{
-"t": "Services provided",
-"ok": false
-},
-{
-"t": "Impact",
-"ok": false
-},
-{
-"t": "Cost",
-"ok": false
-}
-],
-"lesson": "m09-l2",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"9.5"
-],
-"q": "\"Infant mortality rate\" is an indicator of:",
-"why": "It shows whether health has changed.",
-"opts": [
-{
-"t": "Impact",
-"ok": true
-},
-{
-"t": "Coverage",
-"ok": false
-},
-{
-"t": "Services provided",
-"ok": false
-},
-{
-"t": "Workload",
-"ok": false
-}
 ],
 "lesson": "m09-l2",
 "paths": [
@@ -734,29 +636,29 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "9.6"
 ],
-"q": "According to the manual, what is the annual work plan the basis for?",
-"why": "One plan serves the work, the supervision of the work and the yearly evaluation.",
-"opts": [
-{
-"t": "All program activity, monitoring and supervision, and evaluation",
-"ok": true
-},
-{
-"t": "The census and the yearly update of the census only",
-"ok": false
-},
-{
-"t": "The yearly report to the funder, and nothing else",
-"ok": false
-},
-{
-"t": "The salaries and stipends of the program's staff",
-"ok": false
-}
+"q": "Match each plan or meeting to what it is.",
+"why": "The plans fit inside one another: the year's plan for the program, the community's plan for its own actions, and each worker's plan for the month.",
+"pairs": [
+[
+"Annual work plan",
+"The basis for all program activity, monitoring, supervision and evaluation"
+],
+[
+"The community's own plan",
+"What the community itself will do, who is in charge, when, and how it will know"
+],
+[
+"Monthly work plan",
+"Each worker's own plan of when and where she will visit, meet and report"
+],
+[
+"Annual evaluation workshop",
+"The whole team reviews every objective and indicator"
+]
 ],
 "lesson": "m09-l3",
 "paths": [
@@ -827,59 +729,20 @@
 ]
 },
 {
-"type": "mcq",
-"comp": [
-"9.6"
-],
-"q": "What does a community's own plan record?",
-"why": "It follows the six questions of the planning chart and is kept in the community.",
-"opts": [
-{
-"t": "What the community itself will do, who is in charge, when, and how it will know",
-"ok": true
-},
-{
-"t": "The dates of training for the program's staff and volunteers",
-"ok": false
-},
-{
-"t": "The program's budget for the year, by category and by funder",
-"ok": false
-},
-{
-"t": "The national health policy, as it applies to the community",
-"ok": false
-}
-],
-"lesson": "m09-l3",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.6"
 ],
 "q": "In the manual's startup schedule, when is the first evaluation workshop held?",
 "why": "About six months of planning and data collection, services running well within twelve months, and the first evaluation at eighteen.",
-"opts": [
+"fields": [
 {
-"t": "At about eighteen months",
-"ok": true
-},
-{
-"t": "In the first month",
-"ok": false
-},
-{
-"t": "After five full years",
-"ok": false
-},
-{
-"t": "Before the census",
-"ok": false
+"pre": "At about",
+"post": "months.",
+"ans": [
+"18"
+],
+"why": ""
 }
 ],
 "lesson": "m09-l3",
@@ -889,59 +752,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.6"
 ],
 "q": "In the manual's startup schedule, which comes first?",
 "why": "The relationship with the community comes before the census and all that follows.",
-"opts": [
+"fields": [
 {
-"t": "Community mobilization",
-"ok": true
-},
-{
-"t": "Pilot testing",
-"ok": false
-},
-{
-"t": "The evaluation workshop",
-"ok": false
-},
-{
-"t": "Training of volunteers",
-"ok": false
-}
+"pre": "Community",
+"post": ".",
+"ans": [
+"mobilization",
+"mobilisation"
 ],
-"lesson": "m09-l3",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"9.6"
-],
-"q": "What is a monthly work plan?",
-"why": "The annual plan is divided into quarterly schedules and then into monthly plans for each worker.",
-"opts": [
-{
-"t": "Each worker's own plan of when and where she will visit, meet and report",
-"ok": true
-},
-{
-"t": "The schedule of the payments that the funder makes to the program",
-"ok": false
-},
-{
-"t": "The list of the births and deaths registered during the month",
-"ok": false
-},
-{
-"t": "A summary of the census for the worker's own communities",
-"ok": false
+"why": ""
 }
 ],
 "lesson": "m09-l3",

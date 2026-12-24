@@ -356,28 +356,21 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "10.1"
 ],
 "q": "What do the letters KPC stand for?",
 "why": "The survey measures what mothers know, what families do, and which services reach them.",
-"opts": [
+"fields": [
 {
-"t": "Knowledge, practices and coverage",
-"ok": true
-},
-{
-"t": "Key performance count",
-"ok": false
-},
-{
-"t": "Kits, people and costs",
-"ok": false
-},
-{
-"t": "Knowledge, planning and census",
-"ok": false
+"pre": "Knowledge,",
+"post": "and coverage.",
+"ans": [
+"practices",
+"practice"
+],
+"why": ""
 }
 ]
 },
@@ -434,29 +427,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "10.1"
 ],
-"q": "How does the KPC differ from the census?",
-"why": "The census gives the denominator. The KPC asks a sample about knowledge, practices and coverage.",
-"opts": [
-{
-"t": "The census goes to every household. The KPC goes to a sample",
-"ok": true
-},
-{
-"t": "The KPC goes to every household. The census goes to a sample",
-"ok": false
-},
-{
-"t": "They are the same",
-"ok": false
-},
-{
-"t": "The census is done by mothers",
-"ok": false
-}
+"q": "Match each tool to what it tells you.",
+"why": "The census goes to every household. The mortality study is done at the households that report a child's death. The KPC survey goes to a sample of mothers of young children.",
+"pairs": [
+[
+"Census",
+"Who lives where: the denominator"
+],
+[
+"Retrospective mortality study",
+"How many children died, at what ages, and of what likely causes"
+],
+[
+"KPC survey",
+"What families know and do, and which services reach them"
+]
 ]
 },
 {
@@ -564,28 +553,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "10.2"
 ],
 "q": "According to Dr. Perry, how many respondents does a simple random sample need to measure an indicator within about 10 percentage points?",
 "why": "A cluster sample needs 210 or 300 for similar precision.",
-"opts": [
+"fields": [
 {
-"t": "96",
-"ok": true
-},
-{
-"t": "30",
-"ok": false
-},
-{
-"t": "300",
-"ok": false
-},
-{
-"t": "1,000",
-"ok": false
+"pre": "",
+"post": "respondents.",
+"ans": [
+"96"
+],
+"why": ""
 }
 ]
 },

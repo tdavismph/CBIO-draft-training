@@ -607,28 +607,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.2"
 ],
 "q": "Which groups does the manual expect most programs to begin with?",
 "why": "That is where most readily preventable deaths are found.",
-"opts": [
+"fields": [
 {
-"t": "Children under two and women of childbearing age",
-"ok": true
-},
-{
-"t": "Men and women over sixty years of age",
-"ok": false
-},
-{
-"t": "School teachers and their pupils",
-"ok": false
-},
-{
-"t": "Families who live near the main road",
-"ok": false
+"pre": "Children under",
+"post": "and women of childbearing age.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ]
 },
@@ -711,28 +703,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.3"
 ],
 "q": "Which is the last of the six questions on the manual's planning chart?",
 "why": "The chart ends with how the action will be followed. This leads to indicators, the subject of the next lesson.",
-"opts": [
+"fields": [
 {
-"t": "How will we know that we are doing it?",
-"ok": true
-},
-{
-"t": "How much will it cost us?",
-"ok": false
-},
-{
-"t": "Who is to blame if it fails?",
-"ok": false
-},
-{
-"t": "Which funder will we ask for it?",
-"ok": false
+"pre": "How will we",
+"post": "that we are doing it?",
+"ans": [
+"know"
+],
+"why": ""
 }
 ]
 },

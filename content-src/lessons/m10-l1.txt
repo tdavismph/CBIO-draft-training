@@ -145,11 +145,8 @@ W: What if our area is very small? || Consider asking a short set of questions a
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[10.1]: What do the letters KPC stand for?
-+ Knowledge, practices and coverage
-- Key performance count
-- Kits, people and costs
-- Knowledge, planning and census
+BLANK[10.1]: What do the letters KPC stand for?
+? Knowledge, ___ and coverage. = practices / practice
 ! The survey measures what mothers know, what families do, and which services reach them.
 MCQ[10.1]: Which is an indicator of practice?
 + Percentage of infants under six months given only breast milk in the past 24 hours
@@ -163,12 +160,11 @@ MCQ[10.1]: Why is a KPC survey not used to measure child death rates?
 - The rules for KPC surveys do not allow questions on deaths
 - A survey gives percentages, and deaths are counted as rates
 ! Dr. Perry explains that measuring mortality by survey needs a far larger sample than visiting every home.
-MCQ[10.1]: How does the KPC differ from the census?
-+ The census goes to every household. The KPC goes to a sample
-- The KPC goes to every household. The census goes to a sample
-- They are the same
-- The census is done by mothers
-! The census gives the denominator. The KPC asks a sample about knowledge, practices and coverage.
+MATCH[10.1]: Match each tool to what it tells you.
+Census => Who lives where: the denominator
+Retrospective mortality study => How many children died, at what ages, and of what likely causes
+KPC survey => What families know and do, and which services reach them
+! The census goes to every household. The mortality study is done at the households that report a child's death. The KPC survey goes to a sample of mothers of young children.
 MCQ[10.1]: Why must later KPC rounds use the same questions and method as the baseline?
 + So that a change in the result reflects a real change, and not a change in the question
 - To save the cost of printing and translating a new questionnaire
@@ -193,11 +189,8 @@ MCQ[10.1]: A survey finds that 40 percent of mothers wash hands with soap. What 
 - How many mothers were asked
 - Which indicator was measured
 ! A survey gives numbers and not reasons. Module 11 covers the studies that find reasons.
-MCQ[10.2]: According to Dr. Perry, how many respondents does a simple random sample need to measure an indicator within about 10 percentage points?
-+ 96
-- 30
-- 300
-- 1,000
+BLANK[10.2]: According to Dr. Perry, how many respondents does a simple random sample need to measure an indicator within about 10 percentage points?
+? ___ respondents. = 96
 ! A cluster sample needs 210 or 300 for similar precision.
 MCQ[10.2]: What does the census provide that makes simple random sampling possible?
 + A list of every household with a young child

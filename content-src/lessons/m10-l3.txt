@@ -138,6 +138,11 @@ MCQ[10.4]: The same survey must be finished in three days. What is the simplest 
 - Interview only the houses nearest to the office and road
 - Drop the training, and use those days for interviews
 ! Divide the interviewer-days by the days allowed: 24 / 3 = 8 interviewers. More people must then be trained and supervised.
+MATCH[10.5]: Match each role in the survey to its work.
+Coordinator => Plans, trains, solves problems and checks quality
+Supervisors => Go to the field with the teams and check every form the same day
+Interviewers => Find the chosen households and conduct the interviews
+Analysis => Tabulating, working out the indicators and writing the report
 
 == practice | Practice: the list in person-days
 V: icon | clipboard
@@ -210,11 +215,8 @@ MCQ[10.5]: Which of these does Ira Stollak ask teams to count for each activity 
 - The number of pages in the report
 - The names of the donors
 ! Teams reach the field on foot, by motorbike or by vehicle. Count vehicles by days, and count fuel.
-MCQ[10.5]: According to the published field guide's estimate, which part of a KPC survey takes the most days?
-+ The preparation before the interviews
-- The days of interviews in the field
-- The work after the interviews end
-- The three parts take equal time
+BLANK[10.5]: According to the published field guide's estimate, which part of a KPC survey takes the most days?
+? The ___ before the interviews. = preparation / preparing / planning
 ! It estimates 18 days before, 4 of interviewing and 6 after.
 MCQ[10.5]: Why should the training of interviewers not be cut short?
 + An interviewer who rewords questions or suggests answers spoils every interview she does

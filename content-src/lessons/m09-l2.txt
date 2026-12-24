@@ -160,17 +160,11 @@ W: What if an indicator cannot be worked out from routine records, such as hand-
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[9.4]: What is a denominator?
-+ All the people who should have received the service
-- The people who did receive the service
-- The number of staff
-- The level the program aims for this year
+BLANK[9.4]: In a coverage indicator, what is the name for all the people who should have received the service?
+? The ___. = denominator
 ! The numerator is those reached. The denominator is everyone who should have been reached.
-MCQ[9.4]: In a CBIO program, where does the denominator for most coverage indicators come from?
-+ The census
-- The national survey
-- An estimate by the manager
-- The clinic's attendance book
+BLANK[9.4]: In a CBIO program, where does the denominator for most coverage indicators come from?
+? The ___. = census
 ! The census counts everyone, so the program knows the whole group and not only those who came.
 MCQ[9.4]: The manual writes each indicator in three columns. What are they?
 + The indicator, the formula, and the source of the information
@@ -199,24 +193,11 @@ MCQ[9.4]: What is a target?
 - The level measured before the program began
 - All the people who should receive a service
 ! An objective carries an indicator and a target, for example from 40 percent to 60 percent in twelve months.
-MCQ[9.5]: "Number of group sessions held" is an indicator of:
-+ Services provided
-- Coverage
-- Impact
-- None of these
-! It counts work done. It does not show what share of families were reached.
-MCQ[9.5]: "Percentage of newborns visited at home within two days of birth" is an indicator of:
-+ Coverage
-- Services provided
-- Impact
-- Cost
-! It is a share of those who need the service who received it.
-MCQ[9.5]: "Infant mortality rate" is an indicator of:
-+ Impact
-- Coverage
-- Services provided
-- Workload
-! It shows whether health has changed.
+MATCH[9.5]: Match each indicator to its kind.
+Number of group sessions held => Services provided
+Percentage of newborns visited at home within two days of birth => Coverage
+Infant mortality rate => Impact
+! Services provided show whether the work is being done. Coverage shows whether it reaches everyone who needs it. Impact shows whether health itself has changed.
 MCQ[9.5]: Why should a program document services provided and coverage as well as mortality?
 + A fall in deaths is more believable when the services and the rise in coverage are shown beside it
 - Because mortality cannot be measured in a program area, so services and coverage take its place

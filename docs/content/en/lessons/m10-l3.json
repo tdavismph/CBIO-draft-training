@@ -339,6 +339,32 @@
 "ok": false
 }
 ]
+},
+{
+"type": "match",
+"comp": [
+"10.5"
+],
+"q": "Match each role in the survey to its work.",
+"why": "",
+"pairs": [
+[
+"Coordinator",
+"Plans, trains, solves problems and checks quality"
+],
+[
+"Supervisors",
+"Go to the field with the teams and check every form the same day"
+],
+[
+"Interviewers",
+"Find the chosen households and conduct the interviews"
+],
+[
+"Analysis",
+"Tabulating, working out the indicators and writing the report"
+]
+]
 }
 ],
 "visual": {
@@ -655,28 +681,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "10.5"
 ],
 "q": "According to the published field guide's estimate, which part of a KPC survey takes the most days?",
 "why": "It estimates 18 days before, 4 of interviewing and 6 after.",
-"opts": [
+"fields": [
 {
-"t": "The preparation before the interviews",
-"ok": true
-},
-{
-"t": "The days of interviews in the field",
-"ok": false
-},
-{
-"t": "The work after the interviews end",
-"ok": false
-},
-{
-"t": "The three parts take equal time",
-"ok": false
+"pre": "The",
+"post": "before the interviews.",
+"ans": [
+"preparation",
+"preparing",
+"planning"
+],
+"why": ""
 }
 ]
 },

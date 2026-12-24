@@ -429,28 +429,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "10.3"
 ],
 "q": "Among which children is full immunization usually measured?",
 "why": "The first vaccines should be complete by the first birthday, so this is the youngest group in which all should have them.",
-"opts": [
+"fields": [
 {
-"t": "Children 12 to 23 months",
-"ok": true
-},
-{
-"t": "Infants under six months",
-"ok": false
-},
-{
-"t": "Children 5 to 9 years",
-"ok": false
-},
-{
-"t": "Newborns in the first week",
-"ok": false
+"pre": "Children",
+"post": "to 23 months.",
+"ans": [
+"12"
+],
+"why": ""
 }
 ]
 },
@@ -533,28 +525,23 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "10.8"
 ],
 "q": "Where should immunization information come from, where possible?",
 "why": "Check a card where you can. It is more reliable than memory.",
-"opts": [
+"fields": [
 {
-"t": "The child's card",
-"ok": true
-},
-{
-"t": "The mother's memory only",
-"ok": false
-},
-{
-"t": "The interviewer's guess",
-"ok": false
-},
-{
-"t": "The village leader",
-"ok": false
+"pre": "The child's",
+"post": ".",
+"ans": [
+"card",
+"health card",
+"vaccination card",
+"immunization card"
+],
+"why": ""
 }
 ]
 },

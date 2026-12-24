@@ -378,6 +378,54 @@
 "I said who reviews progress, and how often"
 ],
 "min": 60
+},
+{
+"type": "flip",
+"comp": [
+"9.1"
+],
+"q": "Recall Module 9. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"How are program priorities reached in CBIO?",
+"By combining the priorities from the data with the community's own",
+"The combining is done together with the community."
+],
+[
+"What are the three kinds of indicator?",
+"Services provided, coverage and impact",
+"A fall in deaths is more believable when the first two are shown beside it."
+],
+[
+"Where does the denominator for most coverage indicators come from?",
+"The census",
+"It lists everyone who should receive the service."
+],
+[
+"An objective reads \"Strengthen immunization.\" What does it lack?",
+"A measurable indicator, a target and a date",
+"Begin the sentence with an action verb."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to write the first plan for your project?",
+"why": "",
+"levels": [
+"Not yet",
+"I could set priorities with the community",
+"I could write the indicators",
+"I could write the plan"
+],
+"tips": [
+"Go back to the planning chart in lesson 1 and its six questions.",
+"Prepare how you will give the baseline findings back, in words such as \"three of every ten\".",
+"Write one indicator in three columns: the indicator, the formula and the source.",
+"Complete your first draft in lesson 3. Ask a colleague to test each objective."
+]
 }
 ],
 "visual": {
@@ -420,29 +468,29 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "9.6"
 ],
-"q": "According to the manual, what is the annual work plan the basis for?",
-"why": "One plan serves the work, the supervision of the work and the yearly evaluation.",
-"opts": [
-{
-"t": "All program activity, monitoring and supervision, and evaluation",
-"ok": true
-},
-{
-"t": "The census and the yearly update of the census only",
-"ok": false
-},
-{
-"t": "The yearly report to the funder, and nothing else",
-"ok": false
-},
-{
-"t": "The salaries and stipends of the program's staff",
-"ok": false
-}
+"q": "Match each plan or meeting to what it is.",
+"why": "The plans fit inside one another: the year's plan for the program, the community's plan for its own actions, and each worker's plan for the month.",
+"pairs": [
+[
+"Annual work plan",
+"The basis for all program activity, monitoring, supervision and evaluation"
+],
+[
+"The community's own plan",
+"What the community itself will do, who is in charge, when, and how it will know"
+],
+[
+"Monthly work plan",
+"Each worker's own plan of when and where she will visit, meet and report"
+],
+[
+"Annual evaluation workshop",
+"The whole team reviews every objective and indicator"
+]
 ]
 },
 {
@@ -498,106 +546,39 @@
 ]
 },
 {
-"type": "mcq",
-"comp": [
-"9.6"
-],
-"q": "What does a community's own plan record?",
-"why": "It follows the six questions of the planning chart and is kept in the community.",
-"opts": [
-{
-"t": "What the community itself will do, who is in charge, when, and how it will know",
-"ok": true
-},
-{
-"t": "The dates of training for the program's staff and volunteers",
-"ok": false
-},
-{
-"t": "The program's budget for the year, by category and by funder",
-"ok": false
-},
-{
-"t": "The national health policy, as it applies to the community",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.6"
 ],
 "q": "In the manual's startup schedule, when is the first evaluation workshop held?",
 "why": "About six months of planning and data collection, services running well within twelve months, and the first evaluation at eighteen.",
-"opts": [
+"fields": [
 {
-"t": "At about eighteen months",
-"ok": true
-},
-{
-"t": "In the first month",
-"ok": false
-},
-{
-"t": "After five full years",
-"ok": false
-},
-{
-"t": "Before the census",
-"ok": false
+"pre": "At about",
+"post": "months.",
+"ans": [
+"18"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.6"
 ],
 "q": "In the manual's startup schedule, which comes first?",
 "why": "The relationship with the community comes before the census and all that follows.",
-"opts": [
+"fields": [
 {
-"t": "Community mobilization",
-"ok": true
-},
-{
-"t": "Pilot testing",
-"ok": false
-},
-{
-"t": "The evaluation workshop",
-"ok": false
-},
-{
-"t": "Training of volunteers",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"9.6"
+"pre": "Community",
+"post": ".",
+"ans": [
+"mobilization",
+"mobilisation"
 ],
-"q": "What is a monthly work plan?",
-"why": "The annual plan is divided into quarterly schedules and then into monthly plans for each worker.",
-"opts": [
-{
-"t": "Each worker's own plan of when and where she will visit, meet and report",
-"ok": true
-},
-{
-"t": "The schedule of the payments that the funder makes to the program",
-"ok": false
-},
-{
-"t": "The list of the births and deaths registered during the month",
-"ok": false
-},
-{
-"t": "A summary of the census for the worker's own communities",
-"ok": false
+"why": ""
 }
 ]
 },

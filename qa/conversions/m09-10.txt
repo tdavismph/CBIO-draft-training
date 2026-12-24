@@ -1,0 +1,67 @@
+@ m09-l1
+B 7: Children under ___ and women of childbearing age. = 2
+B 11: How will we ___ that we are doing it? = know
+
+@ m09-l2
+B 1: In a coverage indicator, what is the name for all the people who should have received the service? || The ___. = denominator
+B 2: The ___. = census
+M 7,8,9: Match each indicator to its kind.
+Number of group sessions held => Services provided
+Percentage of newborns visited at home within two days of birth => Coverage
+Infant mortality rate => Impact
+! Services provided show whether the work is being done. Coverage shows whether it reaches everyone who needs it. Impact shows whether health itself has changed.
+
+@ m09-l3
+M 1,4,7: Match each plan or meeting to what it is.
+Annual work plan => The basis for all program activity, monitoring, supervision and evaluation
+The community's own plan => What the community itself will do, who is in charge, when, and how it will know
+Monthly work plan => Each worker's own plan of when and where she will visit, meet and report
+Annual evaluation workshop => The whole team reviews every objective and indicator
+! The plans fit inside one another: the year's plan for the program, the community's plan for its own actions, and each worker's plan for the month.
+B 5: At about ___ months. = 18
+B 6: Community ___. = mobilization / mobilisation
++ s11 FLIP[9.1]: Recall Module 9. Say each answer aloud before you turn the card.
+How are program priorities reached in CBIO? => By combining the priorities from the data with the community's own => The combining is done together with the community.
+What are the three kinds of indicator? => Services provided, coverage and impact => A fall in deaths is more believable when the first two are shown beside it.
+Where does the denominator for most coverage indicators come from? => The census => It lists everyone who should receive the service.
+An objective reads "Strengthen immunization." What does it lack? => A measurable indicator, a target and a date => Begin the sentence with an action verb.
++ s11 POLL: How ready are you to write the first plan for your project?
+- Not yet => Go back to the planning chart in lesson 1 and its six questions.
+- I could set priorities with the community => Prepare how you will give the baseline findings back, in words such as "three of every ten".
+- I could write the indicators => Write one indicator in three columns: the indicator, the formula and the source.
+- I could write the plan => Complete your first draft in lesson 3. Ask a colleague to test each objective.
+
+@ m10-l1
+B 1: Knowledge, ___ and coverage. = practices / practice
+M 4: Match each tool to what it tells you.
+Census => Who lives where: the denominator
+Retrospective mortality study => How many children died, at what ages, and of what likely causes
+KPC survey => What families know and do, and which services reach them
+! The census goes to every household. The mortality study is done at the households that report a child's death. The KPC survey goes to a sample of mothers of young children.
+B 9: ___ respondents. = 96
+
+@ m10-l2
+B 2: Children ___ to 23 months. = 12
+B 6: The child's ___. = card / health card / vaccination card / immunization card
+
+@ m10-l3
+B 6: The ___ before the interviews. = preparation / preparing / planning
++ s09 MATCH[10.5]: Match each role in the survey to its work.
+Coordinator => Plans, trains, solves problems and checks quality
+Supervisors => Go to the field with the teams and check every form the same day
+Interviewers => Find the chosen households and conduct the interviews
+Analysis => Tabulating, working out the indicators and writing the report
+
+@ m10-l4
+B 1: The ___. = denominator
+B 3: The one with ___ answers. = 80
++ s10 FLIP[10.1]: Recall Module 10. Say each answer aloud before you turn the card.
+What do the letters KPC stand for? => Knowledge, practices and coverage => The survey asks a sample of mothers of young children.
+How does the KPC differ from the census? => The census goes to every household. The KPC goes to a sample => The census list is what makes a simple random sample possible.
+Why must later rounds use the same questions and method as the baseline? => So that a change in the result is a real change => Otherwise the change may come from the question.
+A behavior is low and you do not know why. What is the next step? => Choose it for a closer study of the reasons => If you already know a supply is missing, you need the supply and not another study.
++ s10 POLL: How ready are you to plan a KPC survey and use its results?
+- Not yet => Go through lesson 1 again: what the survey is, and when to do it.
+- I could choose the indicators and the sample => List your key indicators, and who must be asked for each one.
+- I could plan the days and the people => Work out the interviewer-days for your sample, as in lesson 3.
+- I could read and use the results => Take one results table. State two findings and one action.

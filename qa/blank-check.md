@@ -2,6 +2,6 @@
 
 Run by `qa/check_blanks.mjs`.
 
-- Blanks checked: 45
+- Blanks checked: 58
 - Problems: 0
 

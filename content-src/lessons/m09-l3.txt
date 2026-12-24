@@ -167,6 +167,16 @@ min: 60
 - Every activity has its months marked
 - I included the community's own action, not only the staff's
 - I said who reviews progress, and how often
+FLIP[9.1]: Recall Module 9. Say each answer aloud before you turn the card.
+How are program priorities reached in CBIO? => By combining the priorities from the data with the community's own => The combining is done together with the community.
+What are the three kinds of indicator? => Services provided, coverage and impact => A fall in deaths is more believable when the first two are shown beside it.
+Where does the denominator for most coverage indicators come from? => The census => It lists everyone who should receive the service.
+An objective reads "Strengthen immunization." What does it lack? => A measurable indicator, a target and a date => Begin the sentence with an action verb.
+POLL: How ready are you to write the first plan for your project?
+- Not yet => Go back to the planning chart in lesson 1 and its six questions.
+- I could set priorities with the community => Prepare how you will give the baseline findings back, in words such as "three of every ten".
+- I could write the indicators => Write one indicator in three columns: the indicator, the formula and the source.
+- I could write the plan => Complete your first draft in lesson 3. Ask a colleague to test each objective.
 
 == whatif | What if?
 V: icon | warning
@@ -178,12 +188,12 @@ W: What if communities choose different priorities from one another? || Each com
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[9.6]: According to the manual, what is the annual work plan the basis for?
-+ All program activity, monitoring and supervision, and evaluation
-- The census and the yearly update of the census only
-- The yearly report to the funder, and nothing else
-- The salaries and stipends of the program's staff
-! One plan serves the work, the supervision of the work and the yearly evaluation.
+MATCH[9.6]: Match each plan or meeting to what it is.
+Annual work plan => The basis for all program activity, monitoring, supervision and evaluation
+The community's own plan => What the community itself will do, who is in charge, when, and how it will know
+Monthly work plan => Each worker's own plan of when and where she will visit, meet and report
+Annual evaluation workshop => The whole team reviews every objective and indicator
+! The plans fit inside one another: the year's plan for the program, the community's plan for its own actions, and each worker's plan for the month.
 MCQ[9.6]: Which of these is a part of an implementation plan?
 + Who is responsible for each activity
 - The names of all household members
@@ -196,30 +206,12 @@ MCQ[9.6]: How does the manual say an objective should be written?
 - As a question that the team will try to answer by the end of the year
 - As a sentence without numbers or dates, so that the plan stays flexible
 ! For example: visit 80 percent of newborns at home within two days of birth by the end of month 12.
-MCQ[9.6]: What does a community's own plan record?
-+ What the community itself will do, who is in charge, when, and how it will know
-- The dates of training for the program's staff and volunteers
-- The program's budget for the year, by category and by funder
-- The national health policy, as it applies to the community
-! It follows the six questions of the planning chart and is kept in the community.
-MCQ[9.6]: In the manual's startup schedule, when is the first evaluation workshop held?
-+ At about eighteen months
-- In the first month
-- After five full years
-- Before the census
+BLANK[9.6]: In the manual's startup schedule, when is the first evaluation workshop held?
+? At about ___ months. = 18
 ! About six months of planning and data collection, services running well within twelve months, and the first evaluation at eighteen.
-MCQ[9.6]: In the manual's startup schedule, which comes first?
-+ Community mobilization
-- Pilot testing
-- The evaluation workshop
-- Training of volunteers
+BLANK[9.6]: In the manual's startup schedule, which comes first?
+? Community ___. = mobilization / mobilisation
 ! The relationship with the community comes before the census and all that follows.
-MCQ[9.6]: What is a monthly work plan?
-+ Each worker's own plan of when and where she will visit, meet and report
-- The schedule of the payments that the funder makes to the program
-- The list of the births and deaths registered during the month
-- A summary of the census for the worker's own communities
-! The annual plan is divided into quarterly schedules and then into monthly plans for each worker.
 MCQ[9.6]: What happens at the annual evaluation workshop?
 + The whole team reviews every objective and indicator, and what stood in the way where targets were missed
 - The manager reads next year's plan aloud to the staff, and asks whether anyone has a question

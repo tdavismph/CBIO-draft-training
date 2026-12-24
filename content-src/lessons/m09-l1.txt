@@ -209,11 +209,8 @@ MCQ[9.2]: Which is one of the three tests this course uses for a possible interv
 - Was it used with success by a program in at least one other country?
 - Can it be delivered without a vehicle, a tablet or any printed material?
 ! The three tests: it acts on a main cause, we can deliver it, and the community wants or accepts it.
-MCQ[9.2]: Which groups does the manual expect most programs to begin with?
-+ Children under two and women of childbearing age
-- Men and women over sixty years of age
-- School teachers and their pupils
-- Families who live near the main road
+BLANK[9.2]: Which groups does the manual expect most programs to begin with?
+? Children under ___ and women of childbearing age. = 2
 ! That is where most readily preventable deaths are found.
 MCQ[9.2]: The community asks for clean water. The manual suggests that water systems may best be:
 + Managed by another agency, working together with the health program
@@ -233,11 +230,8 @@ MCQ[9.3]: Which is the clearest way to tell a community meeting that 30 percent 
 - "Thirty percent are under two, with a margin of error"
 - Hand out the printed table of the census results
 ! The manual advises plain words, pictures and everyday objects.
-MCQ[9.3]: Which is the last of the six questions on the manual's planning chart?
-+ How will we know that we are doing it?
-- How much will it cost us?
-- Who is to blame if it fails?
-- Which funder will we ask for it?
+BLANK[9.3]: Which is the last of the six questions on the manual's planning chart?
+? How will we ___ that we are doing it? = know
 ! The chart ends with how the action will be followed. This leads to indicators, the subject of the next lesson.
 MCQ[9.3]: Not everyone speaks in a large community meeting. What does the manual suggest?
 + Also meet smaller groups, such as leaders, women's groups and youth groups

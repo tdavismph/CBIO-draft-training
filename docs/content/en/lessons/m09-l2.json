@@ -468,54 +468,38 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.4"
 ],
-"q": "What is a denominator?",
+"q": "In a coverage indicator, what is the name for all the people who should have received the service?",
 "why": "The numerator is those reached. The denominator is everyone who should have been reached.",
-"opts": [
+"fields": [
 {
-"t": "All the people who should have received the service",
-"ok": true
-},
-{
-"t": "The people who did receive the service",
-"ok": false
-},
-{
-"t": "The number of staff",
-"ok": false
-},
-{
-"t": "The level the program aims for this year",
-"ok": false
+"pre": "The",
+"post": ".",
+"ans": [
+"denominator"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "9.4"
 ],
 "q": "In a CBIO program, where does the denominator for most coverage indicators come from?",
 "why": "The census counts everyone, so the program knows the whole group and not only those who came.",
-"opts": [
+"fields": [
 {
-"t": "The census",
-"ok": true
-},
-{
-"t": "The national survey",
-"ok": false
-},
-{
-"t": "An estimate by the manager",
-"ok": false
-},
-{
-"t": "The clinic's attendance book",
-"ok": false
+"pre": "The",
+"post": ".",
+"ans": [
+"census"
+],
+"why": ""
 }
 ]
 },
@@ -640,81 +624,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "9.5"
 ],
-"q": "\"Number of group sessions held\" is an indicator of:",
-"why": "It counts work done. It does not show what share of families were reached.",
-"opts": [
-{
-"t": "Services provided",
-"ok": true
-},
-{
-"t": "Coverage",
-"ok": false
-},
-{
-"t": "Impact",
-"ok": false
-},
-{
-"t": "None of these",
-"ok": false
-}
+"q": "Match each indicator to its kind.",
+"why": "Services provided show whether the work is being done. Coverage shows whether it reaches everyone who needs it. Impact shows whether health itself has changed.",
+"pairs": [
+[
+"Number of group sessions held",
+"Services provided"
+],
+[
+"Percentage of newborns visited at home within two days of birth",
+"Coverage"
+],
+[
+"Infant mortality rate",
+"Impact"
 ]
-},
-{
-"type": "mcq",
-"comp": [
-"9.5"
-],
-"q": "\"Percentage of newborns visited at home within two days of birth\" is an indicator of:",
-"why": "It is a share of those who need the service who received it.",
-"opts": [
-{
-"t": "Coverage",
-"ok": true
-},
-{
-"t": "Services provided",
-"ok": false
-},
-{
-"t": "Impact",
-"ok": false
-},
-{
-"t": "Cost",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"9.5"
-],
-"q": "\"Infant mortality rate\" is an indicator of:",
-"why": "It shows whether health has changed.",
-"opts": [
-{
-"t": "Impact",
-"ok": true
-},
-{
-"t": "Coverage",
-"ok": false
-},
-{
-"t": "Services provided",
-"ok": false
-},
-{
-"t": "Workload",
-"ok": false
-}
 ]
 },
 {

@@ -458,6 +458,54 @@
 "text": "The health posts have been out of packets for months, and grandmothers advise against giving fluids. You raise the supply with the district, and plan lessons that include grandmothers. Other behaviors will be studied later, one at a time."
 }
 }
+},
+{
+"type": "flip",
+"comp": [
+"10.1"
+],
+"q": "Recall Module 10. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What do the letters KPC stand for?",
+"Knowledge, practices and coverage",
+"The survey asks a sample of mothers of young children."
+],
+[
+"How does the KPC differ from the census?",
+"The census goes to every household. The KPC goes to a sample",
+"The census list is what makes a simple random sample possible."
+],
+[
+"Why must later rounds use the same questions and method as the baseline?",
+"So that a change in the result is a real change",
+"Otherwise the change may come from the question."
+],
+[
+"A behavior is low and you do not know why. What is the next step?",
+"Choose it for a closer study of the reasons",
+"If you already know a supply is missing, you need the supply and not another study."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to plan a KPC survey and use its results?",
+"why": "",
+"levels": [
+"Not yet",
+"I could choose the indicators and the sample",
+"I could plan the days and the people",
+"I could read and use the results"
+],
+"tips": [
+"Go through lesson 1 again: what the survey is, and when to do it.",
+"List your key indicators, and who must be asked for each one.",
+"Work out the interviewer-days for your sample, as in lesson 3.",
+"Take one results table. State two findings and one action."
+]
 }
 ],
 "visual": {
@@ -500,28 +548,20 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "10.6"
 ],
 "q": "In a results table, what is the number who answered?",
 "why": "The number counted is the numerator. Dividing gives the percentage.",
-"opts": [
+"fields": [
 {
-"t": "The denominator",
-"ok": true
-},
-{
-"t": "The numerator",
-"ok": false
-},
-{
-"t": "The target",
-"ok": false
-},
-{
-"t": "The range",
-"ok": false
+"pre": "The",
+"post": ".",
+"ans": [
+"denominator"
+],
+"why": ""
 }
 ]
 },
@@ -568,28 +608,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "10.6"
 ],
 "q": "Two results have the same percentage. One rests on 300 answers and the other on 80. Which has the wider range?",
 "why": "Fewer answers give a wider range.",
-"opts": [
+"fields": [
 {
-"t": "The one with 80 answers",
-"ok": true
-},
-{
-"t": "The one with 300 answers",
-"ok": false
-},
-{
-"t": "They are the same",
-"ok": false
-},
-{
-"t": "It cannot be known",
-"ok": false
+"pre": "The one with",
+"post": "answers.",
+"ans": [
+"80"
+],
+"why": ""
 }
 ]
 },

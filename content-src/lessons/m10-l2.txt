@@ -172,11 +172,8 @@ MCQ[10.3]: In a survey, what is the denominator of an indicator?
 - The number of villages in the sample
 - The whole population of the area
 ! Each indicator decides who is asked.
-MCQ[10.3]: Among which children is full immunization usually measured?
-+ Children 12 to 23 months
-- Infants under six months
-- Children 5 to 9 years
-- Newborns in the first week
+BLANK[10.3]: Among which children is full immunization usually measured?
+? Children ___ to 23 months. = 12
 ! The first vaccines should be complete by the first birthday, so this is the youngest group in which all should have them.
 MCQ[10.3]: A question on how diarrhea was treated is asked about:
 + Children who had diarrhea in the past two weeks
@@ -196,11 +193,8 @@ MCQ[10.3]: Exclusive breastfeeding is a key indicator for your project. What sho
 - 96 pregnant women
 - 30 villages
 ! The figure of 96 applies to the group that answers the question.
-MCQ[10.8]: Where should immunization information come from, where possible?
-+ The child's card
-- The mother's memory only
-- The interviewer's guess
-- The village leader
+BLANK[10.8]: Where should immunization information come from, where possible?
+? The child's ___. = card / health card / vaccination card / immunization card
 ! Check a card where you can. It is more reliable than memory.
 MCQ[10.2]: Why must interviewers not choose whom to interview?
 + Every mother on the list must have the same chance, or the sample gives a false picture
