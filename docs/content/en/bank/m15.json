@@ -5,6 +5,510 @@
 "15.1"
 ],
 "q": "What is a Care Group?",
+"why": "A group of about ten to fifteen volunteers. You teach them, and they teach their neighbors.",
+"opts": [
+{
+"t": "A group of volunteers who meet with you to learn a lesson",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "A room in the health center",
+"ok": false,
+"icon": "clinic"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "Who chooses the volunteer?",
+"why": "Her neighbors choose her. People listen to someone they chose.",
+"opts": [
+{
+"t": "Her neighbors",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "The person who pays most",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How long is a Care Group meeting?",
+"why": "Two hours or less. Short meetings respect the volunteers' time.",
+"opts": [
+{
+"t": "Two hours or less",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "All day",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How does one lesson reach every home?",
+"why": "You teach a few. They teach many.",
+"opts": [
+{
+"t": "You teach the volunteers, and each one teaches her neighbors",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "You walk to every home yourself",
+"ok": false,
+"icon": "road"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "Are volunteers paid?",
+"why": "They are not paid. They get respect, learning, and the joy of seeing children grow well.",
+"opts": [
+{
+"t": "No. The work is small and given freely",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Yes, each month",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What does each volunteer tell you at the meeting?",
+"why": "Listen to every volunteer, and write it down.",
+"opts": [
+{
+"t": "Who she reached, and any pregnancy, birth or death",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "The price of food at the market",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "Your group has grown to twenty volunteers. What do you do?",
+"why": "A group has six to sixteen volunteers. A big group leaves no time for each one to practise.",
+"opts": [
+{
+"t": "Tell your supervisor. It is time to make two groups",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Send four of them away",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is step one of a Care Group lesson?",
+"why": "Greet each volunteer by name, say what the lesson is for, and begin with a song or game.",
+"opts": [
+{
+"t": "Greet and sing",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Write the report",
+"ok": false,
+"icon": "register"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In step three, how do you use the pictures?",
+"why": "Ask, do not explain. You learn what the women do now.",
+"opts": [
+{
+"t": "Hold them high and ask what the women see",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "Keep them in your bag",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In step four, who does the new thing with her hands?",
+"why": "Every volunteer. Watching is not doing.",
+"opts": [
+{
+"t": "Every volunteer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Only you, while they watch",
+"ok": false,
+"icon": "guide"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What do you ask in step five?",
+"why": "Ask what is hard, and let the group find ways.",
+"opts": [
+{
+"t": "What would make this hard at home?",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "How much does the project pay?",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is step six?",
+"why": "Each volunteer teaches the lesson once, then says what she will do before the next meeting.",
+"opts": [
+{
+"t": "Practise and promise",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Go home early",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "How long is the whole meeting?",
+"why": "Two hours or less. Keep the story short, so that there is time to do and to practise.",
+"opts": [
+{
+"t": "Two hours or less",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Five hours",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "In step two, what do you write down?",
+"why": "Write it in your register, and tell your supervisor about births and deaths the same day.",
+"opts": [
+{
+"t": "Who came, and any pregnancy, birth or death",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "What each volunteer earns",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m15-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "A volunteer misses one meeting. What do you do?",
+"why": "Her neighbors should not miss the lesson. See her soon.",
+"opts": [
+{
+"t": "Ask why, and give her the lesson soon",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "Why do you visit a volunteer who has missed two meetings?",
+"why": "Go to ask, not to scold. Then look for a way together.",
+"opts": [
+{
+"t": "To ask how she is and what is making it hard",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "To scold her",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "How often do you go with a volunteer to see her work?",
+"why": "One from each group each time. Over time, every volunteer.",
+"opts": [
+{
+"t": "One volunteer from each group after each meeting",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What do you say first after you watch a volunteer?",
+"why": "Praise first, with real things. Then one thing to try.",
+"opts": [
+{
+"t": "What went well",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "What went wrong",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "How many things do you ask her to try next time?",
+"why": "One thing. Show her how, and practise it together.",
+"opts": [
+{
+"t": "One",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Ten",
+"ok": false,
+"icon": "group"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "A volunteer cannot write. How does she report?",
+"why": "She tells you at the meeting. You write it in your register.",
+"opts": [
+{
+"t": "She tells you, and you write it down",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "She does not report",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What helps volunteers stay?",
+"why": "Friendly meetings, real thanks, and good news about their work.",
+"opts": [
+{
+"t": "They feel part of a group, valued, and see that their work helps",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "They are afraid of you",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m15-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is a Care Group?",
 "why": "The volunteers are the Care Group. Their neighbors are the households they serve.",
 "opts": [
 {

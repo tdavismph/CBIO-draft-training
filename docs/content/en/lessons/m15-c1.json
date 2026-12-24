@@ -1,0 +1,462 @@
+{
+"id": "m15-c1",
+"comps": [
+"15.1",
+"15.13"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lessons 2, 3 and 6: what a Care Group is; no more than 15 households for a volunteer; 6 to 16 volunteers in a group; meetings of two hours or less every two weeks; volunteers are chosen by their neighbors and are not paid; the promoter's duties.",
+"CBIO Lecture Transcripts, Lecture 04, 23:45 (volunteers give three to four hours a week) and Lecture 10 (volunteers report births, deaths and pregnancies; volunteers are not paid).",
+"Lessons m04-c1, m15-l1 and m15-l3 of this course."
+],
+"unverified": [
+"The manual calls the worker who leads a Care Group a promoter. This course gives that part to the CHW. In some projects it is a separate worker.",
+"The numbers said aloud in this lesson (about ten to fifteen volunteers in a group, eight to fifteen homes for each volunteer, one or two groups for a CHW who also makes home visits) follow the decisions of this course and the Budget Calculator. They are simplified for listening.",
+"The list of the CHW's four tasks with her Care Group (teach, listen, visit with volunteers, write down what they report) was shortened for this lesson from the manual's list of a promoter's duties."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Care Groups, and your part.",
+"nar": "Hello again. I am your guide.\nYou cannot visit every home every two weeks. No one can. But every home can still hear a health lesson every two weeks. A Care Group makes this possible.\nIn this lesson you will learn what a Care Group is, who the volunteers are, and what your part is.\nThere are two more lessons after this one. One is on how to lead a Care Group lesson. One is on how to support your volunteers.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "In a Care Group program, who teaches the lesson to each family?",
+"why": "A volunteer who lives close by. She is a neighbor, and she comes often.",
+"opts": [
+{
+"t": "A volunteer who lives close to the family",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The doctor at the hospital",
+"ok": false,
+"icon": "clinic"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who teaches the families?",
+"nar": "First, try a question. It is fine to get it wrong.\nIn a Care Group program, who teaches the lesson to each family? Tap one answer.\nThe first answer is: a volunteer who lives close to the family. The second answer is: the doctor at the hospital."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What a Care Group is",
+"visual": {
+"type": "icon",
+"args": [
+"group ; volunteer"
+]
+},
+"cap": "A group of about 10 to 15 volunteers.",
+"nar": "A Care Group is a group of volunteers. There are about ten to fifteen of them. They are women of the village.\nThey meet with you every two weeks. The meeting is two hours or less.\nAt the meeting, you teach them one health lesson. They practise it with each other.\nThen each volunteer goes home and teaches the same lesson to her own neighbors.\nSo you are their teacher. You are also their helper."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The volunteer and her neighbors",
+"visual": {
+"type": "icon",
+"args": [
+"volunteer ; houses"
+]
+},
+"cap": "Each volunteer has 8 to 15 homes near her.",
+"nar": "Each volunteer has her own homes. About eight to fifteen. Never more than fifteen.\nThey are the homes nearest to her. She can walk to each one.\nHer neighbors chose her. This is important. People listen to someone they chose.\nShe is not paid. Her work is small: about three or four hours in a week.\nShe teaches her neighbors the lesson. She visits each home at least once a month. And she tells you what she sees: a new pregnancy, a birth, a death."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "How one lesson reaches every home",
+"visual": {
+"type": "cascade",
+"args": [
+"Your supervisor teaches you ; You teach your volunteers ; Each volunteer teaches her neighbors ; Every home has the lesson"
+]
+},
+"cap": "You, then volunteers, then every home.",
+"nar": "See how the lesson travels.\nFirst, your supervisor teaches the lesson to you.\nThen you teach it to your Care Group.\nThen each volunteer teaches it to her neighbors.\nThink of twelve volunteers. Each has ten homes. That is one hundred and twenty homes. You taught twelve people, and one hundred and twenty families heard the lesson.\nThat is the power of a Care Group. And two weeks later, it happens again with a new lesson."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is the most homes one volunteer should have?",
+"why": "Fifteen is the most. With more, she cannot visit them all, and the work becomes too much.",
+"opts": [
+{
+"t": "Fifteen homes",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Fifty homes",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "One hundred homes",
+"ok": false,
+"icon": "warning"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "How many homes for one volunteer?",
+"nar": "Here is a question.\nWhat is the most homes one volunteer should have? Tap one answer.\nThe first answer is: fifty homes. The second answer is: fifteen homes. The third answer is: one hundred homes."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Your four tasks",
+"visual": {
+"type": "steps",
+"args": [
+"Teach the lesson every two weeks ; Listen to what volunteers report ; Go with volunteers to see their work ; Write it down"
+]
+},
+"cap": "Teach. Listen. Go with them. Write it down.",
+"nar": "You have four tasks with your Care Group.\nOne. Teach. Every two weeks, you lead the meeting and teach the new lesson.\nTwo. Listen. At each meeting, every volunteer tells you who she reached. She tells you about any new pregnancy, birth or death.\nThree. Go with them. Between meetings, you go with one volunteer to watch her teach or visit. Then you help her do it better.\nFour. Write it down. You mark who came to the meeting. You write down each birth and each death, and you tell your supervisor."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Why volunteers are not paid",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; heart"
+]
+},
+"cap": "Small work, given freely.",
+"nar": "Volunteers may ask you: why are we not paid?\nHere is the answer. The work is small. A few neighbors. A few hours in a week. It is help that a woman gives to the families near her.\nA project ends one day. If volunteers were paid, the visits would stop when the money stopped. Work that was never paid can go on.\nBut volunteers must get something. They get your respect. They learn new things. They see children in their village grow well. And their neighbors come to respect them.\nSo thank them. Know each one by name. And never give them more work than was agreed."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "What makes a good Care Group",
+"visual": {
+"type": "icon",
+"args": [
+"check ; group"
+]
+},
+"cap": "Small, near, often, short.",
+"nar": "Four words help you remember what makes a good Care Group.\nSmall. Six to sixteen volunteers in a group. Each with no more than fifteen homes.\nNear. Each volunteer lives close to her homes.\nOften. You meet every two weeks. Each home is seen at least once a month.\nShort. The meeting is two hours or less.\nIf your group grows too big, tell your supervisor. It is time to make two groups."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "A volunteer tells you that a baby was born yesterday in one of her homes. What do you do?",
+"why": "Write it down and visit soon. A new baby needs a visit in the first days. Thank the volunteer for telling you.",
+"opts": [
+{
+"t": "Write it down and plan to visit the home soon",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Wait until next month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Tell her it is not her job",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How often does a Care Group meet?",
+"why": "Every two weeks, for two hours or less.",
+"opts": [
+{
+"t": "Every two weeks",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Once a year",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A volunteer reports a birth.",
+"nar": "Here are two questions.\nAt the meeting, a volunteer tells you that a baby was born yesterday in one of her homes. What do you do? Tap one answer.\nThe first answer is: wait until next month. The second answer is: write it down and plan to visit the home soon. The third answer is: tell her it is not her job."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a volunteer has twenty homes?",
+"a": "That is too many. Tell your supervisor. Some of her neighbors can choose a second volunteer, who joins your group."
+},
+{
+"q": "What if a volunteer wants to stop?",
+"a": "Thank her for her work. Ask her kindly why. Then ask her neighbors to choose another woman. Tell your supervisor."
+},
+{
+"q": "What if a volunteer asks you for pay?",
+"a": "Listen to her. Ask how many hours the work is taking. If it has grown too big, tell your supervisor. Do not promise money."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "What is a Care Group?",
+"why": "A group of about ten to fifteen volunteers. You teach them, and they teach their neighbors.",
+"opts": [
+{
+"t": "A group of volunteers who meet with you to learn a lesson",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "A room in the health center",
+"ok": false,
+"icon": "clinic"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "Who chooses the volunteer?",
+"why": "Her neighbors choose her. People listen to someone they chose.",
+"opts": [
+{
+"t": "Her neighbors",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "The person who pays most",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How long is a Care Group meeting?",
+"why": "Two hours or less. Short meetings respect the volunteers' time.",
+"opts": [
+{
+"t": "Two hours or less",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "All day",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "How does one lesson reach every home?",
+"why": "You teach a few. They teach many.",
+"opts": [
+{
+"t": "You teach the volunteers, and each one teaches her neighbors",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "You walk to every home yourself",
+"ok": false,
+"icon": "road"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.1"
+],
+"q": "Are volunteers paid?",
+"why": "They are not paid. They get respect, learning, and the joy of seeing children grow well.",
+"opts": [
+{
+"t": "No. The work is small and given freely",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Yes, each month",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What does each volunteer tell you at the meeting?",
+"why": "Listen to every volunteer, and write it down.",
+"opts": [
+{
+"t": "Who she reached, and any pregnancy, birth or death",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "The price of food at the market",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "Your group has grown to twenty volunteers. What do you do?",
+"why": "A group has six to sixteen volunteers. A big group leaves no time for each one to practise.",
+"opts": [
+{
+"t": "Tell your supervisor. It is time to make two groups",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Send four of them away",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember four words: small, near, often, short. And remember your four tasks: teach, listen, go with them, write it down.\nIn the next lesson you will learn how to lead a Care Group lesson, step by step."
+}
+],
+"module": 15,
+"title": "What a Care Group is and your part in it",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 827
+}

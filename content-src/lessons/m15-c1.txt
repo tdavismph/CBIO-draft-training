@@ -1,0 +1,160 @@
+comps: 15.1, 15.13
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lessons 2, 3 and 6: what a Care Group is; no more than 15 households for a volunteer; 6 to 16 volunteers in a group; meetings of two hours or less every two weeks; volunteers are chosen by their neighbors and are not paid; the promoter's duties.
+source: CBIO Lecture Transcripts, Lecture 04, 23:45 (volunteers give three to four hours a week) and Lecture 10 (volunteers report births, deaths and pregnancies; volunteers are not paid).
+source: Lessons m04-c1, m15-l1 and m15-l3 of this course.
+unverified: The manual calls the worker who leads a Care Group a promoter. This course gives that part to the CHW. In some projects it is a separate worker.
+unverified: The numbers said aloud in this lesson (about ten to fifteen volunteers in a group, eight to fifteen homes for each volunteer, one or two groups for a CHW who also makes home visits) follow the decisions of this course and the Budget Calculator. They are simplified for listening.
+unverified: The list of the CHW's four tasks with her Care Group (teach, listen, visit with volunteers, write down what they report) was shortened for this lesson from the manual's list of a promoter's duties.
+
+== intro | Welcome
+V: icon | guide
+C: Care Groups, and your part.
+N: Hello again. I am your guide.
+You cannot visit every home every two weeks. No one can. But every home can still hear a health lesson every two weeks. A Care Group makes this possible.
+In this lesson you will learn what a Care Group is, who the volunteers are, and what your part is.
+There are two more lessons after this one. One is on how to lead a Care Group lesson. One is on how to support your volunteers.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Who teaches the families?
+N: First, try a question. It is fine to get it wrong.
+In a Care Group program, who teaches the lesson to each family? Tap one answer.
+The first answer is: a volunteer who lives close to the family. The second answer is: the doctor at the hospital.
+MCQ[15.1]: In a Care Group program, who teaches the lesson to each family?
++ {volunteer} A volunteer who lives close to the family
+- {clinic} The doctor at the hospital
+! A volunteer who lives close by. She is a neighbor, and she comes often.
+
+== teach | What a Care Group is
+V: icon | group ; volunteer
+C: A group of about 10 to 15 volunteers.
+N: A Care Group is a group of volunteers. There are about ten to fifteen of them. They are women of the village.
+They meet with you every two weeks. The meeting is two hours or less.
+At the meeting, you teach them one health lesson. They practise it with each other.
+Then each volunteer goes home and teaches the same lesson to her own neighbors.
+So you are their teacher. You are also their helper.
+
+== teach | The volunteer and her neighbors
+V: icon | volunteer ; houses
+C: Each volunteer has 8 to 15 homes near her.
+N: Each volunteer has her own homes. About eight to fifteen. Never more than fifteen.
+They are the homes nearest to her. She can walk to each one.
+Her neighbors chose her. This is important. People listen to someone they chose.
+She is not paid. Her work is small: about three or four hours in a week.
+She teaches her neighbors the lesson. She visits each home at least once a month. And she tells you what she sees: a new pregnancy, a birth, a death.
+
+== teach | How one lesson reaches every home
+V: cascade | Your supervisor teaches you ; You teach your volunteers ; Each volunteer teaches her neighbors ; Every home has the lesson
+C: You, then volunteers, then every home.
+N: See how the lesson travels.
+First, your supervisor teaches the lesson to you.
+Then you teach it to your Care Group.
+Then each volunteer teaches it to her neighbors.
+Think of twelve volunteers. Each has ten homes. That is one hundred and twenty homes. You taught twelve people, and one hundred and twenty families heard the lesson.
+That is the power of a Care Group. And two weeks later, it happens again with a new lesson.
+
+== practice | Check what you heard
+V: icon | question
+C: How many homes for one volunteer?
+N: Here is a question.
+What is the most homes one volunteer should have? Tap one answer.
+The first answer is: fifty homes. The second answer is: fifteen homes. The third answer is: one hundred homes.
+MCQ[15.1]: What is the most homes one volunteer should have?
++ {houses} Fifteen homes
+- {cross} Fifty homes
+- {warning} One hundred homes
+! Fifteen is the most. With more, she cannot visit them all, and the work becomes too much.
+
+== teach | Your four tasks
+V: steps | Teach the lesson every two weeks ; Listen to what volunteers report ; Go with volunteers to see their work ; Write it down
+C: Teach. Listen. Go with them. Write it down.
+N: You have four tasks with your Care Group.
+One. Teach. Every two weeks, you lead the meeting and teach the new lesson.
+Two. Listen. At each meeting, every volunteer tells you who she reached. She tells you about any new pregnancy, birth or death.
+Three. Go with them. Between meetings, you go with one volunteer to watch her teach or visit. Then you help her do it better.
+Four. Write it down. You mark who came to the meeting. You write down each birth and each death, and you tell your supervisor.
+
+== teach | Why volunteers are not paid
+V: icon | handshake ; heart
+C: Small work, given freely.
+N: Volunteers may ask you: why are we not paid?
+Here is the answer. The work is small. A few neighbors. A few hours in a week. It is help that a woman gives to the families near her.
+A project ends one day. If volunteers were paid, the visits would stop when the money stopped. Work that was never paid can go on.
+But volunteers must get something. They get your respect. They learn new things. They see children in their village grow well. And their neighbors come to respect them.
+So thank them. Know each one by name. And never give them more work than was agreed.
+
+== teach | What makes a good Care Group
+V: icon | check ; group
+C: Small, near, often, short.
+N: Four words help you remember what makes a good Care Group.
+Small. Six to sixteen volunteers in a group. Each with no more than fifteen homes.
+Near. Each volunteer lives close to her homes.
+Often. You meet every two weeks. Each home is seen at least once a month.
+Short. The meeting is two hours or less.
+If your group grows too big, tell your supervisor. It is time to make two groups.
+
+== practice | Check what you heard
+V: icon | question
+C: A volunteer reports a birth.
+N: Here are two questions.
+At the meeting, a volunteer tells you that a baby was born yesterday in one of her homes. What do you do? Tap one answer.
+The first answer is: wait until next month. The second answer is: write it down and plan to visit the home soon. The third answer is: tell her it is not her job.
+MCQ[15.13]: A volunteer tells you that a baby was born yesterday in one of her homes. What do you do?
++ {register} Write it down and plan to visit the home soon
+- {calendar} Wait until next month
+- {cross} Tell her it is not her job
+! Write it down and visit soon. A new baby needs a visit in the first days. Thank the volunteer for telling you.
+MCQ[15.1]: How often does a Care Group meet?
++ {calendar} Every two weeks
+- {cross} Once a year
+! Every two weeks, for two hours or less.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a volunteer has twenty homes? || That is too many. Tell your supervisor. Some of her neighbors can choose a second volunteer, who joins your group.
+W: What if a volunteer wants to stop? || Thank her for her work. Ask her kindly why. Then ask her neighbors to choose another woman. Tell your supervisor.
+W: What if a volunteer asks you for pay? || Listen to her. Ask how many hours the work is taking. If it has grown too big, tell your supervisor. Do not promise money.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[15.1]: What is a Care Group?
++ {group} A group of volunteers who meet with you to learn a lesson
+- {clinic} A room in the health center
+! A group of about ten to fifteen volunteers. You teach them, and they teach their neighbors.
+MCQ[15.1]: Who chooses the volunteer?
++ {family} Her neighbors
+- {money} The person who pays most
+! Her neighbors choose her. People listen to someone they chose.
+MCQ[15.1]: How long is a Care Group meeting?
++ {check} Two hours or less
+- {sun} All day
+! Two hours or less. Short meetings respect the volunteers' time.
+MCQ[15.1]: How does one lesson reach every home?
++ {volunteer} You teach the volunteers, and each one teaches her neighbors
+- {road} You walk to every home yourself
+! You teach a few. They teach many.
+MCQ[15.1]: Are volunteers paid?
++ {handshake} No. The work is small and given freely
+- {money} Yes, each month
+! They are not paid. They get respect, learning, and the joy of seeing children grow well.
+MCQ[15.13]: What does each volunteer tell you at the meeting?
++ {talk} Who she reached, and any pregnancy, birth or death
+- {money} The price of food at the market
+! Listen to every volunteer, and write it down.
+MCQ[15.13]: Your group has grown to twenty volunteers. What do you do?
++ {group} Tell your supervisor. It is time to make two groups
+- {cross} Send four of them away
+! A group has six to sixteen volunteers. A big group leaves no time for each one to practise.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember four words: small, near, often, short. And remember your four tasks: teach, listen, go with them, write it down.
+In the next lesson you will learn how to lead a Care Group lesson, step by step.

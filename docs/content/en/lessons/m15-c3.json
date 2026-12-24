@@ -1,0 +1,460 @@
+{
+"id": "m15-c3",
+"comps": [
+"15.13"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 7 (what keeps volunteers at work), Lesson 11 (the promoter observes volunteers at work), Lesson 12 (the checklist; feedback that begins with what went well), Lesson 14 (the registers: who attended, who was reached, births and deaths; volunteers may report by word of mouth).",
+"Lessons m15-l3, m15-l5, m15-l6, m15-l7 and m17-c1 of this course."
+],
+"unverified": [
+"The four ways to support a volunteer in this lesson (follow up when she is absent, go with her, praise first and then one thing to try, take her report every meeting) were chosen and worded for this lesson from the manual and from the manager lessons of this module.",
+"The rule \"after two missed meetings, visit her at home\" was written for this course. The manual says only that low attendance is a sign of a problem.",
+"How a volunteer who does not read keeps her record (she tells the CHW, who writes) follows Lecture 04 and the manual. Projects may use picture registers instead."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Support your volunteers.",
+"nar": "Hello again. I am your guide.\nYour volunteers are not paid. They work because they care, and because someone cares about them. That someone is you.\nIn this lesson you will learn four ways to support your volunteers between meetings. Find out why one is absent. Go with them on their visits. Tell them what they do well. And take their reports at every meeting.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "One of your volunteers has missed two meetings. What do you do?",
+"why": "Visit her. She may be sick, or have trouble at home. And her neighbors have had no lesson.",
+"opts": [
+{
+"t": "Visit her at home and ask how she is",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Take her name off the list",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A volunteer missed two meetings.",
+"nar": "First, try a question. It is fine to get it wrong.\nOne of your volunteers has missed two meetings. What do you do? Tap one answer.\nThe first answer is: visit her at home and ask how she is. The second answer is: take her name off the list."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "When a volunteer is absent",
+"visual": {
+"type": "icon",
+"args": [
+"houses ; listen"
+]
+},
+"cap": "Missed one: ask. Missed two: visit.",
+"nar": "When a volunteer misses one meeting, ask the others if they know why. See her soon and give her the lesson, so that her neighbors do not miss it.\nWhen she misses two meetings, go to her home.\nDo not go to scold. Go to ask. How are you? What is making it hard to come?\nShe may be sick. She may be pregnant. Her husband may not want her to go. The meeting day may be bad for her. Or she may want to stop, and not know how to tell you.\nListen first. Then look for a way together.\nIf she wants to stop, thank her. Then her neighbors can choose another woman."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Go with your volunteers",
+"visual": {
+"type": "icon",
+"args": [
+"houses ; volunteer"
+]
+},
+"cap": "Go with one volunteer from each group.",
+"nar": "Between meetings, go with your volunteers to see their work.\nAfter each meeting, choose one volunteer from each group. Go with her when she teaches her neighbors, or when she visits a home.\nTell her before. Say: I am coming to help you, not to test you.\nSit to one side. Let her lead. Do not take over, and do not correct her in front of her neighbors.\nWatch for a few things. Does she ask about pregnancies and births? Does she show the pictures? Do the women try the new thing? Does she ask what is hard? Does each woman say what she will do?\nOver time, go with every volunteer. Go more often with those who are new, or who find it hard."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Praise first",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; heart"
+]
+},
+"cap": "What went well. Then one thing to try.",
+"nar": "After you have watched, talk with her alone. On the path home is a good place.\nFirst, say what went well. Say real things. You held the pictures so that all could see. You waited for the quiet mother to answer.\nThen ask her: how did it feel to you? She will often name the weak point herself.\nThen choose one thing to try next time. Only one. Show her how. Practise it together.\nEnd with thanks.\nA volunteer who feels small will not teach better. A volunteer who knows what she does well, and one thing to try, will."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "You watched a volunteer teach. She forgot one step. When do you tell her?",
+"why": "Later and alone, after praise. Her neighbors must keep their respect for her.",
+"opts": [
+{
+"t": "Later, alone, after you say what went well",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "At once, in front of her neighbors",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "After you watch a volunteer.",
+"nar": "Here is a question.\nYou watched a volunteer teach. She forgot one step. When do you tell her? Tap one answer.\nThe first answer is: at once, in front of her neighbors. The second answer is: later, alone, after you say what went well. The third answer is: never."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Take her report",
+"visual": {
+"type": "icon",
+"args": [
+"register ; talk"
+]
+},
+"cap": "Who was reached? Any pregnancy, birth or death?",
+"nar": "At every meeting, each volunteer gives you her report.\nShe tells you two things.\nOne. Who she reached. Which neighbors came to her lesson. Which ones she saw at home. And which ones she did not reach at all.\nTwo. What has happened. A new pregnancy. A birth. A death.\nSome volunteers cannot write. That is fine. She tells you, and you write it down.\nWrite it in your register at the meeting. Tell your supervisor about each birth and each death the same day."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "An honest report",
+"visual": {
+"type": "icon",
+"args": [
+"check ; heart"
+]
+},
+"cap": "An honest \"no\" is better than a false \"yes\".",
+"nar": "A report helps only if it is true.\nSo make it easy for a volunteer to tell you the truth. If she says, I did not reach three of my neighbors, do not scold her. Thank her for telling you. Then ask which three, and why.\nMaybe one has moved away. Maybe one is far, across the river. Maybe one does not open her door.\nNow you know who is being missed. You can go with the volunteer to that home.\nIf you are angry at bad news, volunteers will bring you only good news. Then you will not know which families are left out."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Thank your volunteers",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; group"
+]
+},
+"cap": "Know each name. Thank each one.",
+"nar": "Volunteers stay when three things are true.\nThey feel part of a group. So make your meetings friendly. Give them time to talk with each other.\nThey feel valued. So know each one by name. Greet her children. Thank her for a real thing she did.\nThey can see that their work helps. So tell them good news. More babies were visited this month. A sick child was sent to the health center in time, and is well.\nOnce a year, ask your supervisor to help you hold a small celebration with the village."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "A volunteer tells you she did not reach three of her neighbors. What do you say?",
+"why": "Thank her, and ask which and why. Now you can help her reach them.",
+"opts": [
+{
+"t": "Thank you for telling me. Which three, and why?",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "You have failed",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Write that you reached them all",
+"ok": false,
+"icon": "register"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "When you go with a volunteer, who leads the lesson?",
+"why": "She leads. You sit to one side, watch, and help her afterward.",
+"opts": [
+{
+"t": "The volunteer",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "You",
+"ok": false,
+"icon": "guide"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "She did not reach three neighbors.",
+"nar": "Here are two questions.\nA volunteer tells you she did not reach three of her neighbors. What do you say? Tap one answer.\nThe first answer is: you have failed. The second answer is: write that you reached them all. The third answer is: thank you for telling me. Which three, and why?"
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a volunteer's husband does not want her to come?",
+"a": "Visit the family, with a leader if that helps. Explain the work and how little time it takes. Tell your supervisor."
+},
+{
+"q": "What if a volunteer always says she reached everyone?",
+"a": "Go with her on her visits. Ask two or three neighbors, kindly, when they last saw her. If something is wrong, talk with her alone."
+},
+{
+"q": "What if you have no time to go with volunteers?",
+"a": "Tell your supervisor. Going with volunteers is part of your work. She will help you plan your days."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "A volunteer misses one meeting. What do you do?",
+"why": "Her neighbors should not miss the lesson. See her soon.",
+"opts": [
+{
+"t": "Ask why, and give her the lesson soon",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "Why do you visit a volunteer who has missed two meetings?",
+"why": "Go to ask, not to scold. Then look for a way together.",
+"opts": [
+{
+"t": "To ask how she is and what is making it hard",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "To scold her",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "How often do you go with a volunteer to see her work?",
+"why": "One from each group each time. Over time, every volunteer.",
+"opts": [
+{
+"t": "One volunteer from each group after each meeting",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What do you say first after you watch a volunteer?",
+"why": "Praise first, with real things. Then one thing to try.",
+"opts": [
+{
+"t": "What went well",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "What went wrong",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "How many things do you ask her to try next time?",
+"why": "One thing. Show her how, and practise it together.",
+"opts": [
+{
+"t": "One",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Ten",
+"ok": false,
+"icon": "group"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "A volunteer cannot write. How does she report?",
+"why": "She tells you at the meeting. You write it in your register.",
+"opts": [
+{
+"t": "She tells you, and you write it down",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "She does not report",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.13"
+],
+"q": "What helps volunteers stay?",
+"why": "Friendly meetings, real thanks, and good news about their work.",
+"opts": [
+{
+"t": "They feel part of a group, valued, and see that their work helps",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "They are afraid of you",
+"ok": false,
+"icon": "warning"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished the lessons on Care Groups.\nRemember four things. When a volunteer is absent, ask, and then visit. Go with your volunteers. Praise first, then one thing to try. And take an honest report at every meeting.\nYour supervisor will watch you lead a Care Group lesson, and will help you in the same way."
+}
+],
+"module": 15,
+"title": "Supporting your Care Group Volunteers",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 948
+}

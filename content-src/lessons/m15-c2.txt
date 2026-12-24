@@ -1,0 +1,163 @@
+comps: 15.7, 15.12
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 8 with Handout 2: the parts of a Care Group lesson (objectives; game or song; attendance, vital events and troubleshooting; the story with pictures; an activity; barriers and solutions; practice and coaching; a commitment) and a total time of two hours or less.
+source: Lessons m15-l4 and m15-c1 of this course. Course assessment plan, supervisor checklist F (leading a Care Group lesson).
+unverified: The manual gives eight parts. This lesson gives CHWs six steps, with short names made for this course: greet and sing; who is here and what happened; the story; do it together; what is hard; practise and promise. The first joins the manual's objectives and song. The last joins practice and commitment.
+unverified: The example lesson (a place to wash hands by the cooking place, with a hanging can) was made for this lesson.
+unverified: The advice on how to hold the pictures, how to ask questions and what to do when a volunteer gives a wrong answer was written for this lesson. It follows the manual's checklist for leading a meeting in general terms.
+unverified: Competency 15.12 is a field skill, shown when a supervisor watches a real lesson with a checklist. The questions tagged 15.12 here test knowledge of the steps only.
+
+== intro | Welcome
+V: icon | guide
+C: How to lead a Care Group lesson.
+N: Hello again. I am your guide.
+Every two weeks you lead a Care Group meeting. It is not a talk. In a good meeting, the volunteers speak more than you do. They sing, they tell, they try the new thing with their hands, and they practise teaching it.
+In this lesson you will learn six steps for leading a Care Group lesson.
+Your supervisor will watch you lead a lesson one day, with a list of these steps. So learn them well.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Who should speak most?
+N: First, try a question. It is fine to get it wrong.
+In a good Care Group meeting, who speaks most? Tap one answer.
+The first answer is: you, the whole time. The second answer is: the volunteers.
+MCQ[15.7]: In a good Care Group meeting, who speaks most?
++ {group} The volunteers
+- {talk} You, the whole time
+! The volunteers. They learn by telling, doing and practising.
+
+== teach | Step one and step two
+V: steps | 1. Greet and sing ; 2. Who is here, and what happened?
+C: Greet and sing. Then: who is here, and what happened?
+N: Step one. Greet and sing.
+Welcome each volunteer by name. Say what today's lesson is for. Then begin with a song or a game. When women have laughed together, they speak more freely.
+Step two. Who is here, and what happened?
+Mark who came. Then ask each volunteer three things.
+Is anyone newly pregnant among your neighbors? Has a baby been born? Has anyone died? Write down what she tells you.
+Did you teach the last lesson? What was hard about teaching it?
+Did your neighbors try what you taught?
+Do not hurry this step. It shows the volunteers that their work matters.
+
+== teach | Step three: the story
+V: icon | flipchart ; listen
+C: Tell the story. Ask what they see.
+N: Step three. The story.
+Hold the pictures high, so that every woman can see.
+Do not explain each picture yourself. Ask. What do you see here? What is this mother doing? What do mothers in our village do?
+Listen to the answers. You will learn what the women do now.
+If an answer is wrong, do not say "no". Say: thank you. What do the others think? Let the group find the right answer. Then say it clearly yourself, so that no one is left unsure.
+
+== teach | Step four: do it together
+V: icon | water ; check
+C: Every woman does it with her hands.
+N: Step four. Do it together.
+People learn by doing. So in this step, every volunteer does the new thing with her own hands.
+If the lesson is a place to wash hands, each one helps to make a hanging can and washes her hands with soap.
+If the lesson is the drink for a child with diarrhea, each one mixes it.
+Do not do it alone while they watch. Watching is not doing.
+Use real things from the village: a can, a string, a cup, soap.
+
+== practice | Check what you heard
+V: icon | question
+C: A wrong answer.
+N: Here is a question.
+You ask what the women see in the picture. One volunteer gives a wrong answer. What do you do? Tap one answer.
+The first answer is: thank her, and ask what the others think. The second answer is: tell her she is wrong. The third answer is: laugh.
+MCQ[15.12]: A volunteer gives a wrong answer about the picture. What do you do?
++ {handshake} Thank her, and ask what the others think
+- {cross} Tell her she is wrong
+- {warning} Laugh
+! Thank her and ask the others. Then say the right answer clearly. No one should feel shame for speaking.
+
+== teach | Step five: what is hard?
+V: icon | question ; talk
+C: What would make this hard at home?
+N: Step five. What is hard?
+Ask the volunteers: when your neighbors try this at home, what will make it hard?
+They may say: there is no soap. The husband will say it wastes water. The mother forgets.
+Do not answer for them. Ask: has anyone found a way? Often one woman has already solved it. Let her tell the others.
+This step is easy to skip when time is short. Do not skip it. A mother who knows what to do, but cannot do it at home, has not been helped.
+
+== teach | Step six: practise and promise
+V: icon | group ; handshake
+C: Practise in pairs. Then each one makes a promise.
+N: Step six. Practise and promise.
+First, practise. Put the volunteers in pairs. One plays the volunteer. One plays the neighbor. The first teaches the lesson with the pictures. Then they change places.
+Walk around. Watch and help. Say what each one does well.
+Every volunteer must teach the lesson once before she leaves. In two weeks she will teach it alone.
+Then, promise. Ask each volunteer: what will you do before we meet again? She says it out loud. I will make a hanging can at my home. I will teach my ten neighbors by Friday.
+Last, agree the day of the next meeting. Thank them.
+
+== teach | Keep the time
+V: icon | calendar ; check
+C: Two hours or less.
+N: The whole meeting is two hours or less.
+If you talk for a long time in step three, there is no time left for steps four, five and six. And those are the steps where the volunteers learn most.
+So keep the story short. Ask, do not explain.
+Before each meeting, get ready. Read the lesson. Bring the pictures and the things for step four. Bring your register.
+After each meeting, tell your supervisor about any birth or death the same day.
+
+== practice | Check what you heard
+V: icon | question
+C: Time is short.
+N: Here are two questions.
+Your meeting is running late. Which step must you still do before the volunteers go home? Tap one answer.
+The first answer is: a second song. The second answer is: a long talk from you. The third answer is: each volunteer practises teaching the lesson.
+MCQ[15.12]: Your meeting is running late. Which step must you still do before the volunteers go home?
++ {group} Each volunteer practises teaching the lesson
+- {talk} A long talk from you
+- {sun} A second song
+! Each volunteer practises. In two weeks she must teach it alone.
+MCQ[15.7]: What is step two?
++ {register} Who is here, and what happened?
+- {flipchart} The story
+! Mark who came. Ask about pregnancies, births and deaths, and about the last lesson.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if only a few volunteers come? || Hold the meeting for those who came. Then find out why the others did not come. Visit them, so that their neighbors still get the lesson.
+W: What if one volunteer talks all the time? || Thank her. Then say: let us hear from someone who has not spoken yet. Ask a quiet volunteer by name, kindly.
+W: What if you do not have the pictures? || Tell the story in your own words and use real things. Do not cancel the meeting. Tell your supervisor the same day.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[15.7]: What is step one of a Care Group lesson?
++ {group} Greet and sing
+- {register} Write the report
+! Greet each volunteer by name, say what the lesson is for, and begin with a song or game.
+MCQ[15.7]: In step three, how do you use the pictures?
++ {question} Hold them high and ask what the women see
+- {book} Keep them in your bag
+! Ask, do not explain. You learn what the women do now.
+MCQ[15.7]: In step four, who does the new thing with her hands?
++ {group} Every volunteer
+- {guide} Only you, while they watch
+! Every volunteer. Watching is not doing.
+MCQ[15.7]: What do you ask in step five?
++ {question} What would make this hard at home?
+- {money} How much does the project pay?
+! Ask what is hard, and let the group find ways.
+MCQ[15.7]: What is step six?
++ {handshake} Practise and promise
+- {sun} Go home early
+! Each volunteer teaches the lesson once, then says what she will do before the next meeting.
+MCQ[15.12]: How long is the whole meeting?
++ {check} Two hours or less
+- {warning} Five hours
+! Two hours or less. Keep the story short, so that there is time to do and to practise.
+MCQ[15.12]: In step two, what do you write down?
++ {register} Who came, and any pregnancy, birth or death
+- {money} What each volunteer earns
+! Write it in your register, and tell your supervisor about births and deaths the same day.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember the six steps. Greet and sing. Who is here, and what happened? The story. Do it together. What is hard? Practise and promise.
+In the next lesson you will learn how to support your volunteers between meetings.

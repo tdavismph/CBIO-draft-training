@@ -224,9 +224,9 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | m15-l6 | Supervision and quality checklists | M N | checked | none |
 | m15-l7 | Registers and reports | M N | checked | none |
 | m15-l8 | Sustaining Care Groups | M N | checked | none |
-| m15-c1 | What a Care Group is and your part in it | C | not started | none |
-| m15-c2 | Leading a Care Group lesson | C | not started | none |
-| m15-c3 | Supporting your Care Group Volunteers | C | not started | none |
+| m15-c1 | What a Care Group is and your part in it | C | checked | none |
+| m15-c2 | Leading a Care Group lesson | C | checked | none |
+| m15-c3 | Supporting your Care Group Volunteers | C | checked | none |
 
 ### Module 16: Birthing centers (Level 3, optional)
 

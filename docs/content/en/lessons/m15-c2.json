@@ -1,0 +1,462 @@
+{
+"id": "m15-c2",
+"comps": [
+"15.7",
+"15.12"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 8 with Handout 2: the parts of a Care Group lesson (objectives; game or song; attendance, vital events and troubleshooting; the story with pictures; an activity; barriers and solutions; practice and coaching; a commitment) and a total time of two hours or less.",
+"Lessons m15-l4 and m15-c1 of this course. Course assessment plan, supervisor checklist F (leading a Care Group lesson)."
+],
+"unverified": [
+"The manual gives eight parts. This lesson gives CHWs six steps, with short names made for this course: greet and sing; who is here and what happened; the story; do it together; what is hard; practise and promise. The first joins the manual's objectives and song. The last joins practice and commitment.",
+"The example lesson (a place to wash hands by the cooking place, with a hanging can) was made for this lesson.",
+"The advice on how to hold the pictures, how to ask questions and what to do when a volunteer gives a wrong answer was written for this lesson. It follows the manual's checklist for leading a meeting in general terms.",
+"Competency 15.12 is a field skill, shown when a supervisor watches a real lesson with a checklist. The questions tagged 15.12 here test knowledge of the steps only."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "How to lead a Care Group lesson.",
+"nar": "Hello again. I am your guide.\nEvery two weeks you lead a Care Group meeting. It is not a talk. In a good meeting, the volunteers speak more than you do. They sing, they tell, they try the new thing with their hands, and they practise teaching it.\nIn this lesson you will learn six steps for leading a Care Group lesson.\nYour supervisor will watch you lead a lesson one day, with a list of these steps. So learn them well.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In a good Care Group meeting, who speaks most?",
+"why": "The volunteers. They learn by telling, doing and practising.",
+"opts": [
+{
+"t": "The volunteers",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "You, the whole time",
+"ok": false,
+"icon": "talk"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who should speak most?",
+"nar": "First, try a question. It is fine to get it wrong.\nIn a good Care Group meeting, who speaks most? Tap one answer.\nThe first answer is: you, the whole time. The second answer is: the volunteers."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Step one and step two",
+"visual": {
+"type": "steps",
+"args": [
+"1. Greet and sing ; 2. Who is here, and what happened?"
+]
+},
+"cap": "Greet and sing. Then: who is here, and what happened?",
+"nar": "Step one. Greet and sing.\nWelcome each volunteer by name. Say what today's lesson is for. Then begin with a song or a game. When women have laughed together, they speak more freely.\nStep two. Who is here, and what happened?\nMark who came. Then ask each volunteer three things.\nIs anyone newly pregnant among your neighbors? Has a baby been born? Has anyone died? Write down what she tells you.\nDid you teach the last lesson? What was hard about teaching it?\nDid your neighbors try what you taught?\nDo not hurry this step. It shows the volunteers that their work matters."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Step three: the story",
+"visual": {
+"type": "icon",
+"args": [
+"flipchart ; listen"
+]
+},
+"cap": "Tell the story. Ask what they see.",
+"nar": "Step three. The story.\nHold the pictures high, so that every woman can see.\nDo not explain each picture yourself. Ask. What do you see here? What is this mother doing? What do mothers in our village do?\nListen to the answers. You will learn what the women do now.\nIf an answer is wrong, do not say \"no\". Say: thank you. What do the others think? Let the group find the right answer. Then say it clearly yourself, so that no one is left unsure."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Step four: do it together",
+"visual": {
+"type": "icon",
+"args": [
+"water ; check"
+]
+},
+"cap": "Every woman does it with her hands.",
+"nar": "Step four. Do it together.\nPeople learn by doing. So in this step, every volunteer does the new thing with her own hands.\nIf the lesson is a place to wash hands, each one helps to make a hanging can and washes her hands with soap.\nIf the lesson is the drink for a child with diarrhea, each one mixes it.\nDo not do it alone while they watch. Watching is not doing.\nUse real things from the village: a can, a string, a cup, soap."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "A volunteer gives a wrong answer about the picture. What do you do?",
+"why": "Thank her and ask the others. Then say the right answer clearly. No one should feel shame for speaking.",
+"opts": [
+{
+"t": "Thank her, and ask what the others think",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell her she is wrong",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Laugh",
+"ok": false,
+"icon": "warning"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A wrong answer.",
+"nar": "Here is a question.\nYou ask what the women see in the picture. One volunteer gives a wrong answer. What do you do? Tap one answer.\nThe first answer is: thank her, and ask what the others think. The second answer is: tell her she is wrong. The third answer is: laugh."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Step five: what is hard?",
+"visual": {
+"type": "icon",
+"args": [
+"question ; talk"
+]
+},
+"cap": "What would make this hard at home?",
+"nar": "Step five. What is hard?\nAsk the volunteers: when your neighbors try this at home, what will make it hard?\nThey may say: there is no soap. The husband will say it wastes water. The mother forgets.\nDo not answer for them. Ask: has anyone found a way? Often one woman has already solved it. Let her tell the others.\nThis step is easy to skip when time is short. Do not skip it. A mother who knows what to do, but cannot do it at home, has not been helped."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Step six: practise and promise",
+"visual": {
+"type": "icon",
+"args": [
+"group ; handshake"
+]
+},
+"cap": "Practise in pairs. Then each one makes a promise.",
+"nar": "Step six. Practise and promise.\nFirst, practise. Put the volunteers in pairs. One plays the volunteer. One plays the neighbor. The first teaches the lesson with the pictures. Then they change places.\nWalk around. Watch and help. Say what each one does well.\nEvery volunteer must teach the lesson once before she leaves. In two weeks she will teach it alone.\nThen, promise. Ask each volunteer: what will you do before we meet again? She says it out loud. I will make a hanging can at my home. I will teach my ten neighbors by Friday.\nLast, agree the day of the next meeting. Thank them."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Keep the time",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; check"
+]
+},
+"cap": "Two hours or less.",
+"nar": "The whole meeting is two hours or less.\nIf you talk for a long time in step three, there is no time left for steps four, five and six. And those are the steps where the volunteers learn most.\nSo keep the story short. Ask, do not explain.\nBefore each meeting, get ready. Read the lesson. Bring the pictures and the things for step four. Bring your register.\nAfter each meeting, tell your supervisor about any birth or death the same day."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "Your meeting is running late. Which step must you still do before the volunteers go home?",
+"why": "Each volunteer practises. In two weeks she must teach it alone.",
+"opts": [
+{
+"t": "Each volunteer practises teaching the lesson",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "A long talk from you",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "A second song",
+"ok": false,
+"icon": "sun"
+}
+],
+"fixed": [
+2,
+1,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is step two?",
+"why": "Mark who came. Ask about pregnancies, births and deaths, and about the last lesson.",
+"opts": [
+{
+"t": "Who is here, and what happened?",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "The story",
+"ok": false,
+"icon": "flipchart"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Time is short.",
+"nar": "Here are two questions.\nYour meeting is running late. Which step must you still do before the volunteers go home? Tap one answer.\nThe first answer is: a second song. The second answer is: a long talk from you. The third answer is: each volunteer practises teaching the lesson."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if only a few volunteers come?",
+"a": "Hold the meeting for those who came. Then find out why the others did not come. Visit them, so that their neighbors still get the lesson."
+},
+{
+"q": "What if one volunteer talks all the time?",
+"a": "Thank her. Then say: let us hear from someone who has not spoken yet. Ask a quiet volunteer by name, kindly."
+},
+{
+"q": "What if you do not have the pictures?",
+"a": "Tell the story in your own words and use real things. Do not cancel the meeting. Tell your supervisor the same day."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is step one of a Care Group lesson?",
+"why": "Greet each volunteer by name, say what the lesson is for, and begin with a song or game.",
+"opts": [
+{
+"t": "Greet and sing",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Write the report",
+"ok": false,
+"icon": "register"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In step three, how do you use the pictures?",
+"why": "Ask, do not explain. You learn what the women do now.",
+"opts": [
+{
+"t": "Hold them high and ask what the women see",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "Keep them in your bag",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "In step four, who does the new thing with her hands?",
+"why": "Every volunteer. Watching is not doing.",
+"opts": [
+{
+"t": "Every volunteer",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "Only you, while they watch",
+"ok": false,
+"icon": "guide"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What do you ask in step five?",
+"why": "Ask what is hard, and let the group find ways.",
+"opts": [
+{
+"t": "What would make this hard at home?",
+"ok": true,
+"icon": "question"
+},
+{
+"t": "How much does the project pay?",
+"ok": false,
+"icon": "money"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.7"
+],
+"q": "What is step six?",
+"why": "Each volunteer teaches the lesson once, then says what she will do before the next meeting.",
+"opts": [
+{
+"t": "Practise and promise",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Go home early",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "How long is the whole meeting?",
+"why": "Two hours or less. Keep the story short, so that there is time to do and to practise.",
+"opts": [
+{
+"t": "Two hours or less",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Five hours",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.12"
+],
+"q": "In step two, what do you write down?",
+"why": "Write it in your register, and tell your supervisor about births and deaths the same day.",
+"opts": [
+{
+"t": "Who came, and any pregnancy, birth or death",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "What each volunteer earns",
+"ok": false,
+"icon": "money"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember the six steps. Greet and sing. Who is here, and what happened? The story. Do it together. What is hard? Practise and promise.\nIn the next lesson you will learn how to support your volunteers between meetings."
+}
+],
+"module": 15,
+"title": "Leading a Care Group lesson",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 868
+}

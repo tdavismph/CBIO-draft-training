@@ -1,0 +1,160 @@
+comps: 15.13
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 7 (what keeps volunteers at work), Lesson 11 (the promoter observes volunteers at work), Lesson 12 (the checklist; feedback that begins with what went well), Lesson 14 (the registers: who attended, who was reached, births and deaths; volunteers may report by word of mouth).
+source: Lessons m15-l3, m15-l5, m15-l6, m15-l7 and m17-c1 of this course.
+unverified: The four ways to support a volunteer in this lesson (follow up when she is absent, go with her, praise first and then one thing to try, take her report every meeting) were chosen and worded for this lesson from the manual and from the manager lessons of this module.
+unverified: The rule "after two missed meetings, visit her at home" was written for this course. The manual says only that low attendance is a sign of a problem.
+unverified: How a volunteer who does not read keeps her record (she tells the CHW, who writes) follows Lecture 04 and the manual. Projects may use picture registers instead.
+
+== intro | Welcome
+V: icon | guide
+C: Support your volunteers.
+N: Hello again. I am your guide.
+Your volunteers are not paid. They work because they care, and because someone cares about them. That someone is you.
+In this lesson you will learn four ways to support your volunteers between meetings. Find out why one is absent. Go with them on their visits. Tell them what they do well. And take their reports at every meeting.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: A volunteer missed two meetings.
+N: First, try a question. It is fine to get it wrong.
+One of your volunteers has missed two meetings. What do you do? Tap one answer.
+The first answer is: visit her at home and ask how she is. The second answer is: take her name off the list.
+MCQ[15.13]: One of your volunteers has missed two meetings. What do you do?
++ {houses} Visit her at home and ask how she is
+- {cross} Take her name off the list
+! Visit her. She may be sick, or have trouble at home. And her neighbors have had no lesson.
+
+== teach | When a volunteer is absent
+V: icon | houses ; listen
+C: Missed one: ask. Missed two: visit.
+N: When a volunteer misses one meeting, ask the others if they know why. See her soon and give her the lesson, so that her neighbors do not miss it.
+When she misses two meetings, go to her home.
+Do not go to scold. Go to ask. How are you? What is making it hard to come?
+She may be sick. She may be pregnant. Her husband may not want her to go. The meeting day may be bad for her. Or she may want to stop, and not know how to tell you.
+Listen first. Then look for a way together.
+If she wants to stop, thank her. Then her neighbors can choose another woman.
+
+== teach | Go with your volunteers
+V: icon | houses ; volunteer
+C: Go with one volunteer from each group.
+N: Between meetings, go with your volunteers to see their work.
+After each meeting, choose one volunteer from each group. Go with her when she teaches her neighbors, or when she visits a home.
+Tell her before. Say: I am coming to help you, not to test you.
+Sit to one side. Let her lead. Do not take over, and do not correct her in front of her neighbors.
+Watch for a few things. Does she ask about pregnancies and births? Does she show the pictures? Do the women try the new thing? Does she ask what is hard? Does each woman say what she will do?
+Over time, go with every volunteer. Go more often with those who are new, or who find it hard.
+
+== teach | Praise first
+V: icon | handshake ; heart
+C: What went well. Then one thing to try.
+N: After you have watched, talk with her alone. On the path home is a good place.
+First, say what went well. Say real things. You held the pictures so that all could see. You waited for the quiet mother to answer.
+Then ask her: how did it feel to you? She will often name the weak point herself.
+Then choose one thing to try next time. Only one. Show her how. Practise it together.
+End with thanks.
+A volunteer who feels small will not teach better. A volunteer who knows what she does well, and one thing to try, will.
+
+== practice | Check what you heard
+V: icon | question
+C: After you watch a volunteer.
+N: Here is a question.
+You watched a volunteer teach. She forgot one step. When do you tell her? Tap one answer.
+The first answer is: at once, in front of her neighbors. The second answer is: later, alone, after you say what went well. The third answer is: never.
+MCQ[15.13]: You watched a volunteer teach. She forgot one step. When do you tell her?
++ {handshake} Later, alone, after you say what went well
+- {warning} At once, in front of her neighbors
+- {cross} Never
+! Later and alone, after praise. Her neighbors must keep their respect for her.
+
+== teach | Take her report
+V: icon | register ; talk
+C: Who was reached? Any pregnancy, birth or death?
+N: At every meeting, each volunteer gives you her report.
+She tells you two things.
+One. Who she reached. Which neighbors came to her lesson. Which ones she saw at home. And which ones she did not reach at all.
+Two. What has happened. A new pregnancy. A birth. A death.
+Some volunteers cannot write. That is fine. She tells you, and you write it down.
+Write it in your register at the meeting. Tell your supervisor about each birth and each death the same day.
+
+== teach | An honest report
+V: icon | check ; heart
+C: An honest "no" is better than a false "yes".
+N: A report helps only if it is true.
+So make it easy for a volunteer to tell you the truth. If she says, I did not reach three of my neighbors, do not scold her. Thank her for telling you. Then ask which three, and why.
+Maybe one has moved away. Maybe one is far, across the river. Maybe one does not open her door.
+Now you know who is being missed. You can go with the volunteer to that home.
+If you are angry at bad news, volunteers will bring you only good news. Then you will not know which families are left out.
+
+== teach | Thank your volunteers
+V: icon | heart ; group
+C: Know each name. Thank each one.
+N: Volunteers stay when three things are true.
+They feel part of a group. So make your meetings friendly. Give them time to talk with each other.
+They feel valued. So know each one by name. Greet her children. Thank her for a real thing she did.
+They can see that their work helps. So tell them good news. More babies were visited this month. A sick child was sent to the health center in time, and is well.
+Once a year, ask your supervisor to help you hold a small celebration with the village.
+
+== practice | Check what you heard
+V: icon | question
+C: She did not reach three neighbors.
+N: Here are two questions.
+A volunteer tells you she did not reach three of her neighbors. What do you say? Tap one answer.
+The first answer is: you have failed. The second answer is: write that you reached them all. The third answer is: thank you for telling me. Which three, and why?
+MCQ[15.13]: A volunteer tells you she did not reach three of her neighbors. What do you say?
++ {listen} Thank you for telling me. Which three, and why?
+- {warning} You have failed
+- {register} Write that you reached them all
+! Thank her, and ask which and why. Now you can help her reach them.
+MCQ[15.13]: When you go with a volunteer, who leads the lesson?
++ {volunteer} The volunteer
+- {guide} You
+! She leads. You sit to one side, watch, and help her afterward.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a volunteer's husband does not want her to come? || Visit the family, with a leader if that helps. Explain the work and how little time it takes. Tell your supervisor.
+W: What if a volunteer always says she reached everyone? || Go with her on her visits. Ask two or three neighbors, kindly, when they last saw her. If something is wrong, talk with her alone.
+W: What if you have no time to go with volunteers? || Tell your supervisor. Going with volunteers is part of your work. She will help you plan your days.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[15.13]: A volunteer misses one meeting. What do you do?
++ {talk} Ask why, and give her the lesson soon
+- {cross} Nothing
+! Her neighbors should not miss the lesson. See her soon.
+MCQ[15.13]: Why do you visit a volunteer who has missed two meetings?
++ {listen} To ask how she is and what is making it hard
+- {warning} To scold her
+! Go to ask, not to scold. Then look for a way together.
+MCQ[15.13]: How often do you go with a volunteer to see her work?
++ {calendar} One volunteer from each group after each meeting
+- {cross} Never
+! One from each group each time. Over time, every volunteer.
+MCQ[15.13]: What do you say first after you watch a volunteer?
++ {heart} What went well
+- {cross} What went wrong
+! Praise first, with real things. Then one thing to try.
+MCQ[15.13]: How many things do you ask her to try next time?
++ {check} One
+- {group} Ten
+! One thing. Show her how, and practise it together.
+MCQ[15.13]: A volunteer cannot write. How does she report?
++ {talk} She tells you, and you write it down
+- {cross} She does not report
+! She tells you at the meeting. You write it in your register.
+MCQ[15.13]: What helps volunteers stay?
++ {heart} They feel part of a group, valued, and see that their work helps
+- {warning} They are afraid of you
+! Friendly meetings, real thanks, and good news about their work.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished the lessons on Care Groups.
+Remember four things. When a volunteer is absent, ask, and then visit. Go with your volunteers. Praise first, then one thing to try. And take an honest report at every meeting.
+Your supervisor will watch you lead a Care Group lesson, and will help you in the same way.
