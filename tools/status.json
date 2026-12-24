@@ -9,7 +9,7 @@
  },
  "step2": {
   "status": "done",
-  "note": "framework 141 competencies; assessment plan"
+  "note": "framework 142 competencies; assessment plan"
  },
  "step3": {
   "status": "done",
@@ -207,5 +207,11 @@
   "jobaid": "done",
   "guide": "done",
   "bank": "done"
+ },
+ "m10-l1": {
+  "status": "checked"
+ },
+ "m10-l2": {
+  "status": "checked"
  }
 }

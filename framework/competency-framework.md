@@ -192,6 +192,7 @@ Manager path only.
 | 10.5 | Build the KPC budget from its own variables, without a calculator tool | D | M | Calculation exercise | Ira's feedback note |
 | 10.6 | Read a results table: percentage, numerator, denominator and confidence interval | D | M | Practice dataset | Manual 2005, ch. 6, "Presenting quantitative results" |
 | 10.7 | Decide which results call for action and which behaviors to study further | D | M | Scenario | Ira's comment 26 on the outline |
+| 10.8 | Build a short questionnaire from the indicators: standard questions, clear skips, translation checked by translating back, and a field test | K | M | Quiz | Manual 2005, ch. 5; KIKOP KPC survey report 2018; KPC2000 modules |
 
 Manager path only. Thin source: the library holds no KPC manual. The lessons cite published KPC guidance and are marked for review.
 
@@ -361,9 +362,9 @@ This course uses maternal and child health examples. CBIO+ can be applied to oth
 | Level | Modules | Competencies | Knowledge | Decision | Applied task | Field skill |
 |---|---|---|---|---|---|---|
 | 1 | 1 to 4 | 28 | 17 | 10 | 1 | 0 |
-| 2 | 5 to 10, 13, 14, 17 to 19 | 80 | 30 | 39 | 4 | 7 |
+| 2 | 5 to 10, 13, 14, 17 to 19 | 81 | 31 | 39 | 4 | 7 |
 | 3 | 11, 12, 15, 16 | 33 | 12 | 19 | 1 | 1 |
-| All | | 141 | 59 | 68 | 6 | 8 |
+| All | | 142 | 60 | 68 | 6 | 8 |
 
 The counts are checked by `qa/check_items.py`, which also confirms that every competency has at least one item.
 

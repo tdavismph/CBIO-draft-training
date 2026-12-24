@@ -1,0 +1,772 @@
+[
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "What do the letters KPC stand for?",
+"why": "The survey measures what mothers know, what families do, and which services reach them.",
+"opts": [
+{
+"t": "Knowledge, practices and coverage",
+"ok": true
+},
+{
+"t": "Key performance count",
+"ok": false
+},
+{
+"t": "Kits, people and costs",
+"ok": false
+},
+{
+"t": "Knowledge, planning and census",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Which is an indicator of practice?",
+"why": "A practice is something a family does. Knowing danger signs is knowledge.",
+"opts": [
+{
+"t": "Percentage of infants under six months given only breast milk in the past 24 hours",
+"ok": true
+},
+{
+"t": "Percentage of mothers who know two danger signs",
+"ok": false
+},
+{
+"t": "Number of households in the census",
+"ok": false
+},
+{
+"t": "Under-five mortality rate",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Why is a KPC survey not used to measure child death rates?",
+"why": "Dr. Perry explains that measuring mortality by survey needs a far larger sample than visiting every home.",
+"opts": [
+{
+"t": "Deaths are uncommon, so a survey would need a very large sample",
+"ok": true
+},
+{
+"t": "Mothers refuse to answer",
+"ok": false
+},
+{
+"t": "It is against the rules",
+"ok": false
+},
+{
+"t": "Surveys cannot count",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "How does the KPC differ from the census?",
+"why": "The census gives the denominator. The KPC asks a sample about knowledge, practices and coverage.",
+"opts": [
+{
+"t": "The census goes to every household. The KPC goes to a sample",
+"ok": true
+},
+{
+"t": "The KPC goes to every household. The census goes to a sample",
+"ok": false
+},
+{
+"t": "They are the same",
+"ok": false
+},
+{
+"t": "The census is done by mothers",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Why must later KPC rounds use the same questions and method as the baseline?",
+"why": "Results can only be compared when they were measured in the same way.",
+"opts": [
+{
+"t": "So that a change in the result reflects a real change, and not a change in the question",
+"ok": true
+},
+{
+"t": "To save paper",
+"ok": false
+},
+{
+"t": "Because questions cannot be translated",
+"ok": false
+},
+{
+"t": "So that interviewers can memorize them",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "What is a mini-KPC?",
+"why": "World Relief built it into supervisors' routine visits. Each indicator comes round about once a year.",
+"opts": [
+{
+"t": "A few questions on one indicator, asked of a small random sample each quarter as part of routine work",
+"ok": true
+},
+{
+"t": "A KPC with only ten interviews in total",
+"ok": false
+},
+{
+"t": "A census of one village",
+"ok": false
+},
+{
+"t": "A KPC done by telephone",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "What does the 2005 manual warn about the KPC questionnaire?",
+"why": "Keep it to the indicators you will use. Opinions are often better gathered in group discussions.",
+"opts": [
+{
+"t": "Too many questions lower the quality of answers and lengthen the analysis",
+"ok": true
+},
+{
+"t": "It should include every possible topic",
+"ok": false
+},
+{
+"t": "It must be at least two hours long",
+"ok": false
+},
+{
+"t": "It should not be translated",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "A survey finds that 40 percent of mothers wash hands with soap. What does it not tell you?",
+"why": "A survey gives numbers and not reasons. Module 11 covers the studies that find reasons.",
+"opts": [
+{
+"t": "Why the other 60 percent do not",
+"ok": true
+},
+{
+"t": "The percentage who do",
+"ok": false
+},
+{
+"t": "How many mothers were asked",
+"ok": false
+},
+{
+"t": "Which indicator was measured",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "According to Dr. Perry, how many respondents does a simple random sample need to measure an indicator within about 10 percentage points?",
+"why": "A cluster sample needs 210 or 300 for similar precision.",
+"opts": [
+{
+"t": "96",
+"ok": true
+},
+{
+"t": "30",
+"ok": false
+},
+{
+"t": "300",
+"ok": false
+},
+{
+"t": "1,000",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "What does the census provide that makes simple random sampling possible?",
+"why": "Each mother can be drawn at random from the list.",
+"opts": [
+{
+"t": "A list of every household with a young child",
+"ok": true
+},
+{
+"t": "A larger budget",
+"ok": false
+},
+{
+"t": "More vehicles",
+"ok": false
+},
+{
+"t": "A national permit",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why are KPC interviews in the Register done by census pairs and not by CHWs?",
+"why": "A worker asking her own families about her own work will hear kind answers.",
+"opts": [
+{
+"t": "So that the survey stays independent of the workers whose results it checks",
+"ok": true
+},
+{
+"t": "CHWs cannot read",
+"ok": false
+},
+{
+"t": "Census pairs are paid less",
+"ok": false
+},
+{
+"t": "CHWs do not know the households",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Ira Stollak notes that doing the KPC after the census:",
+"why": "With a list to draw from, about 96 interviews can do the work of 300.",
+"opts": [
+{
+"t": "Allows a smaller sample and so less work for the survey",
+"ok": true
+},
+{
+"t": "Makes the census unnecessary",
+"ok": false
+},
+{
+"t": "Doubles the number of interviews",
+"ok": false
+},
+{
+"t": "Removes the need for a questionnaire",
+"ok": false
+}
+],
+"lesson": "m10-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "In a survey, what is the denominator of an indicator?",
+"why": "Each indicator decides who is asked.",
+"opts": [
+{
+"t": "The group of people who are asked that question",
+"ok": true
+},
+{
+"t": "The number of interviewers",
+"ok": false
+},
+{
+"t": "The number of villages",
+"ok": false
+},
+{
+"t": "The whole population",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "Among which children is full immunization usually measured?",
+"why": "The first vaccines should be complete by the first birthday, so this is the youngest group in which all should have them.",
+"opts": [
+{
+"t": "Children 12 to 23 months",
+"ok": true
+},
+{
+"t": "Infants under six months",
+"ok": false
+},
+{
+"t": "Children 5 to 9 years",
+"ok": false
+},
+{
+"t": "Newborns in the first week",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "A question on how diarrhea was treated is asked about:",
+"why": "Only they needed the care.",
+"opts": [
+{
+"t": "Children who had diarrhea in the past two weeks",
+"ok": true
+},
+{
+"t": "Every child in the sample",
+"ok": false
+},
+{
+"t": "Children who have never had diarrhea",
+"ok": false
+},
+{
+"t": "Children over five",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "In the Kenya survey, 301 mothers were interviewed but the exclusive breastfeeding result rested on 88. Why?",
+"why": "Some questions apply only to part of the sample.",
+"opts": [
+{
+"t": "Only 88 had an infant under six months",
+"ok": true
+},
+{
+"t": "The others refused",
+"ok": false
+},
+{
+"t": "The others were not at home",
+"ok": false
+},
+{
+"t": "A mistake was made",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "Exclusive breastfeeding is a key indicator for your project. What should the sample contain?",
+"why": "The figure of 96 applies to the group that answers the question.",
+"opts": [
+{
+"t": "Enough infants under six months, about 96",
+"ok": true
+},
+{
+"t": "96 mothers of any child under five",
+"ok": false
+},
+{
+"t": "96 pregnant women",
+"ok": false
+},
+{
+"t": "30 villages",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Where should immunization information come from, where possible?",
+"why": "Check a card where you can. It is more reliable than memory.",
+"opts": [
+{
+"t": "The child's card",
+"ok": true
+},
+{
+"t": "The mother's memory only",
+"ok": false
+},
+{
+"t": "The interviewer's guess",
+"ok": false
+},
+{
+"t": "The village leader",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why must interviewers not choose whom to interview?",
+"why": "Choice by the interviewer favors homes that are near and mothers who are easy to find.",
+"opts": [
+{
+"t": "Every mother on the list must have the same chance, or the sample gives a false picture",
+"ok": true
+},
+{
+"t": "It would take them too long",
+"ok": false
+},
+{
+"t": "They do not know the mothers",
+"ok": false
+},
+{
+"t": "The mothers would be offended",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.2"
+],
+"q": "A list has 1,500 households with a child under two. You want to draw 100 at intervals. What is the interval?",
+"why": "1,500 divided by 100 is 15.",
+"fields": [
+{
+"label": "Interval",
+"ans": 15.0,
+"tol": 0.0,
+"unit": "households"
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why add about a tenth to the number drawn?",
+"why": "The allowance keeps the final number of interviews close to what you need.",
+"opts": [
+{
+"t": "Some mothers will be away, will have moved, or will decline",
+"ok": true
+},
+{
+"t": "To please the funder",
+"ok": false
+},
+{
+"t": "Because ten is a round number",
+"ok": false
+},
+{
+"t": "To make the survey longer",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "In Kenya, how were the ten mothers in each cluster chosen?",
+"why": "Volunteers and elders made the list. The tablets drew the names at random.",
+"opts": [
+{
+"t": "At random, from a list of households with a child under two in that village",
+"ok": true
+},
+{
+"t": "The ten nearest the road",
+"ok": false
+},
+{
+"t": "By the village elder",
+"ok": false
+},
+{
+"t": "The first ten to arrive",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Why translate the questionnaire back into the first language?",
+"why": "If the back translation differs from the original, the question will be understood differently.",
+"opts": [
+{
+"t": "To see whether the meaning survived the translation",
+"ok": true
+},
+{
+"t": "To make it longer",
+"ok": false
+},
+{
+"t": "Because mothers read both languages",
+"ok": false
+},
+{
+"t": "To train the translator",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Why test the questionnaire in the field before the survey?",
+"why": "The Kenya team tested twice.",
+"opts": [
+{
+"t": "To find questions that mothers do not understand, while there is time to change them",
+"ok": true
+},
+{
+"t": "To collect extra data",
+"ok": false
+},
+{
+"t": "To pay the interviewers",
+"ok": false
+},
+{
+"t": "To meet the leaders",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "A question in the draft questionnaire feeds none of your indicators. What should you do?",
+"why": "Every question must feed an indicator you will use. Extra questions lower the quality of the answers.",
+"opts": [
+{
+"t": "Remove it",
+"ok": true
+},
+{
+"t": "Keep it, in case it is useful one day",
+"ok": false
+},
+{
+"t": "Move it to the front",
+"ok": false
+},
+{
+"t": "Ask it only of fathers",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Why use a standard KPC question where one exists?",
+"why": "The published modules give each indicator with its question, numerator and denominator.",
+"opts": [
+{
+"t": "It has been tested, and it lets you compare your result with other surveys",
+"ok": true
+},
+{
+"t": "It is always shorter",
+"ok": false
+},
+{
+"t": "It needs no translation",
+"ok": false
+},
+{
+"t": "Funders forbid new questions",
+"ok": false
+}
+],
+"lesson": "m10-l2",
+"paths": [
+"M"
+]
+}
+]

@@ -1,0 +1,783 @@
+{
+"id": "m10-l2",
+"comps": [
+"10.2",
+"10.3",
+"10.8"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 08, 1:01:41 to 1:04:29 (Henry Perry): cluster samples; lot quality assurance sampling; 96 respondents with simple random sampling for plus or minus 10 percent.",
+"KIKOP (Kisii, Kenya) KPC survey report, Curamericas, 18 August 2018: https://old.curamericas.org/wp-content/uploads/2022/06/Kisii-KPC-survey-report-18.08.2018.docx (mothers of children 0 to 23 months; the youngest child where there were several; 30 clusters chosen at an interval of 1,664 from a population of 49,910; 10 mothers in each cluster drawn at random from village lists; the questionnaire's topics; translation and two pilot tests; denominators of 301, 88, 176 and 130 for different indicators).",
+"KPC2000 Module 4B, Sick Child (Child Survival Technical Support Project and CORE Monitoring and Evaluation Working Group, draft of 14 October 2000): the indicator on knowledge of signs of childhood illness, with its numerator and denominator.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5 (mothers with a child 12 to 23 months; the danger of too many questions); chapter 8 (immunization measured among children 12 to 23 months).",
+"CBIO+ MCH Register user manual (version 0.57), sections 7.3 and 9.5 (households chosen at intervals during the census for the baseline; \"Draw the sample\" for later rounds; households that declined are not drawn).",
+"Ira Stollak, comment 18 on the course outline (simple random sampling after the census)."
+],
+"unverified": [
+"Figures from the Kenya report were taken from the report by a reading tool and should be checked against the original document before the lesson is used.",
+"The table of indicators and the group asked for each follows usual KPC practice and the Kenya report's denominators. The exact age groups should be taken from the Ministry of Health's or the funder's indicator definitions.",
+"The lesson applies Dr. Perry's figure of 96 to each sub-group (for example, about 96 infants under six months for the breastfeeding indicator). This follows from the arithmetic of sampling but is the course's application, and the advice to add about one tenth for absences and refusals is a common rule of thumb. For review by a survey specialist.",
+"The steps for drawing a sample by hand (numbered list, interval, random start, numbered slips) are standard methods written out for this lesson. The KPC2000+ Field Guide, which was not read in full, has the authoritative versions.",
+"The eight points on building a questionnaire were written for this lesson from the manual's warning, the Kenya report's account of translation and pilot testing, and general survey practice."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Who is asked, for each indicator",
+"How to draw a sample from the census list",
+"How to build a short questionnaire"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you saw what a KPC survey measures, and why a census lets you use a small sample.\nThis lesson is practical. It has three parts. First, you will decide which mothers must be asked for each indicator. Second, you will learn to draw a sample from your census list, by hand if need be. Third, you will see how to build a questionnaire that is short enough to be answered well.\nYou will need paper and a pencil."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "To measure exclusive breastfeeding, which mothers should be asked?",
+"why": "The practice applies to babies under six months, so the question is asked about them. A mother of an older child would have to remember back, and memory of feeding is poor.",
+"opts": [
+{
+"t": "Mothers of infants under six months",
+"ok": true
+},
+{
+"t": "Mothers of children aged 12 to 23 months",
+"ok": false
+},
+{
+"t": "All women aged 15 to 49",
+"ok": false
+},
+{
+"t": "Mothers of children aged two to four",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nYou want to measure exclusive breastfeeding. That means that a baby is given only breast milk, with no water, other liquids or food. It is advised for the first six months of life.\nWhich mothers should be asked?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "The indicator decides who is asked",
+"visual": {
+"type": "icon",
+"args": [
+"mother ; baby"
+]
+},
+"table": [
+[
+"Indicator",
+"Asked about",
+"Why"
+],
+[
+"Exclusive breastfeeding",
+"Infants 0 to 5 months",
+"The practice applies only at that age"
+],
+[
+"Full immunization",
+"Children 12 to 23 months",
+"First vaccines should be complete by the first birthday"
+],
+[
+"Birth in a health facility",
+"Mothers of children 0 to 23 months",
+"A recent birth is remembered well"
+],
+[
+"Care for diarrhea",
+"Children who had diarrhea in the past two weeks",
+"Only they needed the care"
+],
+[
+"Knowledge of danger signs",
+"All mothers in the sample",
+"Every mother should know them"
+]
+],
+"nar": "In Module 9 you learned that the numerator and the denominator must describe the same group. In a survey, the denominator is the group of people who are asked a question. So each indicator decides who is asked.\nThe table gives five examples.\nExclusive breastfeeding is asked about infants under six months, because the practice applies only at that age.\nFull immunization is asked about children aged twelve to twenty-three months. The manual explains that the first vaccines should be complete by the first birthday, so this is the youngest group in which every child should have them.\nBirth in a health facility is asked of mothers of children under two. A recent birth is remembered well.\nCare for diarrhea is asked only about children who had diarrhea in the two weeks before the survey. Only they needed the care.\nKnowledge of danger signs is asked of every mother in the sample.\nSo one survey holds several groups. An interviewer asks some questions of every mother and others only when they apply. The questionnaire must tell her clearly when to skip."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Small groups inside the sample",
+"points": [
+"Not every question is answered by the whole sample",
+"The smaller the group, the less precise the result",
+"Plan the sample for the smallest group that matters"
+],
+"visual": {
+"type": "bars",
+"args": [
+"Birth in a health facility: all mothers = 301 ; Full immunization: children 12 months and over = 176 ; Care for diarrhea: children with diarrhea = 130 ; Exclusive breastfeeding: infants under 6 months = 88",
+"mothers answering, KIKOP survey, Kenya 2018"
+]
+},
+"nar": "This has a consequence that catches many teams.\nThe KIKOP project's survey in Kenya in 2018 interviewed three hundred and one mothers of children under two. All of them could answer about the place of birth. About one hundred and seventy-six had a child old enough for the immunization indicator. One hundred and thirty had a child who had been ill with diarrhea. And only eighty-eight had a baby under six months.\nSo the result for exclusive breastfeeding rested on eighty-eight answers, not three hundred and one. A result from fewer answers is less precise. Lesson four shows how to read that.\nWhat does this mean for planning? Dr. Perry's figure of ninety-six is for one indicator in one group. If exclusive breastfeeding is one of your key indicators, you need about ninety-six infants under six months in the sample. This is the course's reading of his figure, and a survey specialist should confirm it for your case.\nIn a CBIO program there is a clean way to do this. The census lists children with their dates of birth. You can draw one sample from the infants under six months, and another from the children aged twelve to twenty-three months. Each group then has enough answers."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Drawing a simple random sample from a list",
+"points": [
+"Every mother on the list must have the same chance",
+"Do not let interviewers choose",
+"The Register draws the sample for you"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Make the list: every household with a child of the right age ; Number it from 1 to the end ; Decide how many to draw, and add about a tenth for absences ; Draw the numbers at random ; Give each interviewer her households, with directions"
+]
+},
+"nar": "Here is how to draw a simple random sample.\nStep one. Make the list. From the census, list every household with a child in the age group you need. Leave out households that asked at the census not to be visited.\nStep two. Number the list, from one to the end.\nStep three. Decide how many to draw. Start from ninety-six. Add about a tenth, because some mothers will be away and a few will decline. That gives about one hundred and six.\nStep four. Draw the numbers at random. A tablet or a phone can produce random numbers. The Kenya survey used the tablets for this. With no device, write each number on a slip of paper, mix the slips in a bag, and draw. The method must give every mother on the list the same chance.\nStep five. Give each interviewer her households, with the house number and directions.\nOne rule protects the whole survey. Interviewers do not choose whom to interview. If a mother is away, the interviewer returns later. She does not take the neighbor in her place. Mothers who are easy to find at home differ from those who are not, and a sample of the easy ones gives a false picture.\nIn the CBIO-MCH-Register, the Administrator taps Draw the sample. The Register chooses the households at random and shares them among the census pairs."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Sampling at intervals",
+"points": [
+"Choose a starting point at random, between 1 and the interval",
+"Then take every household at that interval",
+"Useful on paper, and while the census is still going on"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Interval = number on the list / number to draw"
+]
+},
+"nar": "There is a second method that is easy on paper. It is called systematic sampling, which means sampling at fixed intervals.\nDivide the number on the list by the number you want to draw. The result is the interval. Suppose the list has one thousand two hundred households with a child under two, and you want one hundred. One thousand two hundred divided by one hundred is twelve.\nChoose a starting point at random between one and twelve. Say it is five. Take household five on the list, then seventeen, then twenty-nine, adding twelve each time until the list ends.\nThe random start matters. Without it, the first household on every list would always be chosen.\nThe Kenya survey used an interval at its first stage. The area had a population of forty-nine thousand nine hundred and ten, and thirty clusters were wanted. The interval was one thousand six hundred and sixty-four.\nThe CBIO-MCH-Register uses intervals for the baseline round. While the census is still going on there is no complete list to draw from, so households are chosen at intervals as the census proceeds."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "If you must use clusters",
+"points": [
+"A funder or a very large area may require a cluster sample",
+"Thirty clusters, with seven or ten mothers in each",
+"Use the census list to choose the mothers within each cluster at random"
+],
+"visual": {
+"type": "icon",
+"args": [
+"map ; houses"
+]
+},
+"nar": "Sometimes a cluster sample is required. A funder may ask for it, so that results can be compared with other projects. Or the area may be so large that reaching ninety-six scattered homes would take too long.\nDr. Perry describes the standard design: thirty clusters, with seven or ten mothers in each.\nEven then, the census improves the survey. In the older method, the team picks one house in the village and then goes from door to door nearby until it has enough mothers. In Kenya, the team did better. In each of the thirty villages, community health volunteers and village elders listed every household with a child under two. Ten mothers were then drawn from that list at random.\nA third design is called lot quality assurance sampling. Dr. Perry mentions it as a way to find which parts of a program area are doing less well. It needs each household to be chosen independently, which a census list allows. This course does not teach it.\nIf you are asked to design a cluster sample or to use lot quality assurance sampling, work with someone who has done it before. The published KPC field guide has a full section on sampling choices."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Building the questionnaire",
+"points": [
+"Every question must feed an indicator you will use",
+"A standard question lets you compare with other surveys",
+"A test in the field finds the questions that do not work"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Start from your indicators ; Use standard questions where they exist ; Keep it short ; Put easy questions first and sensitive ones later ; Mark clearly when to skip ; Translate, and translate back ; Check cards and look, where you can ; Test it, twice"
+]
+},
+"nar": "Now the questionnaire. Eight points will keep it sound.\nStart from your indicators. Write the list of indicators first. Then find the questions that each one needs. If a question feeds no indicator, remove it.\nUse standard questions where they exist. The KPC has published sets of questions, called modules, for each subject: breastfeeding, the sick child, immunization, care at birth. Each module gives the indicator with its numerator and denominator. A standard question has been tested, and it lets you compare your result with other surveys. Use your Ministry of Health's definitions where it has them.\nKeep it short. The manual's warning from the last lesson applies here most of all.\nPut easy questions first. Begin with the child's age and name. Leave sensitive subjects, such as family planning, until trust has grown.\nMark clearly when to skip. If the child has not had diarrhea, the interviewer passes over the diarrhea questions.\nTranslate, and translate back. In Kenya, the questionnaire was put into Kiswahili and Kisii during the training. Have a second person translate it back, to see whether the meaning survived.\nCheck a card and look where you can. Read immunizations from the child's card. Ask to see where hands are washed.\nTest it. The Kenya team tested its questionnaire in the field twice before the survey began. A test finds the questions that mothers do not understand.\nBegin every interview by explaining its purpose and asking whether the mother agrees to take part. She may decline, and she may stop at any time."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: who is asked?",
+"acts": [
+{
+"type": "match",
+"comp": [
+"10.3"
+],
+"q": "Match each indicator to the group asked.",
+"why": "The indicator sets the denominator, and the denominator is the group that is asked.",
+"pairs": [
+[
+"Exclusive breastfeeding",
+"Infants under six months"
+],
+[
+"Full immunization from the card",
+"Children 12 to 23 months"
+],
+[
+"Given extra fluids during diarrhea",
+"Children who had diarrhea in the past two weeks"
+],
+[
+"Knows two danger signs in a newborn",
+"Every mother in the sample"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "A survey of 300 mothers of children under two finds 80 infants under six months. On how many answers does the exclusive breastfeeding result rest?",
+"why": "Only mothers of infants under six months answer that question. The result is less precise than one that rests on all 300.",
+"opts": [
+{
+"t": "80",
+"ok": true
+},
+{
+"t": "300",
+"ok": false
+},
+{
+"t": "220",
+"ok": false
+},
+{
+"t": "150",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "An interviewer finds that a chosen mother is away at the market. What should she do?",
+"why": "Mothers who are easy to find differ from those who are not. Replacing them gives a false picture.",
+"opts": [
+{
+"t": "Return later, and not replace her with a neighbor",
+"ok": true
+},
+{
+"t": "Interview the neighbor",
+"ok": false
+},
+{
+"t": "Interview the child's older sister",
+"ok": false
+},
+{
+"t": "Fill in the answers she expects",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Match each indicator to the group that must be asked."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: drawing the sample",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"10.2"
+],
+"q": "960 households on the list. You want to draw 120. What is the interval?",
+"why": "960 divided by 120 is 8. Take every eighth household.",
+"fields": [
+{
+"label": "Interval",
+"ans": 8.0,
+"tol": 0.0,
+"unit": "households"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "The interval is 8. How should the first household be chosen?",
+"why": "A random start gives every household the same chance.",
+"opts": [
+{
+"t": "At random, from the first 8 on the list",
+"ok": true
+},
+{
+"t": "Always the first on the list",
+"ok": false
+},
+{
+"t": "The nearest to the office",
+"ok": false
+},
+{
+"t": "The one the supervisor prefers",
+"ok": false
+}
+]
+},
+{
+"type": "order",
+"comp": [
+"10.2"
+],
+"q": "Put the steps for a simple random sample in order.",
+"why": "List, number, decide, draw, assign.",
+"steps": [
+"List every household with a child of the right age",
+"Number the list",
+"Decide how many to draw, with an allowance for absences",
+"Draw the numbers at random",
+"Give each interviewer her households"
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Work these out by hand.\nA census lists nine hundred and sixty households with a child under two. You want to draw one hundred and twenty households at fixed intervals."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a chosen household has moved away since the census?",
+"a": "Record it as moved. This is why you drew about a tenth more than you need. Do not add a household of your own choosing."
+},
+{
+"q": "What if a mother has two children in the age group?",
+"a": "Decide the rule beforehand and apply it to all. The Kenya survey asked about the youngest. The Register chooses one at random."
+},
+{
+"q": "What if a question does not work in the test?",
+"a": "Change the wording, test again, and record the change. If it still fails, ask whether the indicator can be measured another way."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "In a survey, what is the denominator of an indicator?",
+"why": "Each indicator decides who is asked.",
+"opts": [
+{
+"t": "The group of people who are asked that question",
+"ok": true
+},
+{
+"t": "The number of interviewers",
+"ok": false
+},
+{
+"t": "The number of villages",
+"ok": false
+},
+{
+"t": "The whole population",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "Among which children is full immunization usually measured?",
+"why": "The first vaccines should be complete by the first birthday, so this is the youngest group in which all should have them.",
+"opts": [
+{
+"t": "Children 12 to 23 months",
+"ok": true
+},
+{
+"t": "Infants under six months",
+"ok": false
+},
+{
+"t": "Children 5 to 9 years",
+"ok": false
+},
+{
+"t": "Newborns in the first week",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "A question on how diarrhea was treated is asked about:",
+"why": "Only they needed the care.",
+"opts": [
+{
+"t": "Children who had diarrhea in the past two weeks",
+"ok": true
+},
+{
+"t": "Every child in the sample",
+"ok": false
+},
+{
+"t": "Children who have never had diarrhea",
+"ok": false
+},
+{
+"t": "Children over five",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "In the Kenya survey, 301 mothers were interviewed but the exclusive breastfeeding result rested on 88. Why?",
+"why": "Some questions apply only to part of the sample.",
+"opts": [
+{
+"t": "Only 88 had an infant under six months",
+"ok": true
+},
+{
+"t": "The others refused",
+"ok": false
+},
+{
+"t": "The others were not at home",
+"ok": false
+},
+{
+"t": "A mistake was made",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.3"
+],
+"q": "Exclusive breastfeeding is a key indicator for your project. What should the sample contain?",
+"why": "The figure of 96 applies to the group that answers the question.",
+"opts": [
+{
+"t": "Enough infants under six months, about 96",
+"ok": true
+},
+{
+"t": "96 mothers of any child under five",
+"ok": false
+},
+{
+"t": "96 pregnant women",
+"ok": false
+},
+{
+"t": "30 villages",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Where should immunization information come from, where possible?",
+"why": "Check a card where you can. It is more reliable than memory.",
+"opts": [
+{
+"t": "The child's card",
+"ok": true
+},
+{
+"t": "The mother's memory only",
+"ok": false
+},
+{
+"t": "The interviewer's guess",
+"ok": false
+},
+{
+"t": "The village leader",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why must interviewers not choose whom to interview?",
+"why": "Choice by the interviewer favors homes that are near and mothers who are easy to find.",
+"opts": [
+{
+"t": "Every mother on the list must have the same chance, or the sample gives a false picture",
+"ok": true
+},
+{
+"t": "It would take them too long",
+"ok": false
+},
+{
+"t": "They do not know the mothers",
+"ok": false
+},
+{
+"t": "The mothers would be offended",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"10.2"
+],
+"q": "A list has 1,500 households with a child under two. You want to draw 100 at intervals. What is the interval?",
+"why": "1,500 divided by 100 is 15.",
+"fields": [
+{
+"label": "Interval",
+"ans": 15.0,
+"tol": 0.0,
+"unit": "households"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why add about a tenth to the number drawn?",
+"why": "The allowance keeps the final number of interviews close to what you need.",
+"opts": [
+{
+"t": "Some mothers will be away, will have moved, or will decline",
+"ok": true
+},
+{
+"t": "To please the funder",
+"ok": false
+},
+{
+"t": "Because ten is a round number",
+"ok": false
+},
+{
+"t": "To make the survey longer",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "In Kenya, how were the ten mothers in each cluster chosen?",
+"why": "Volunteers and elders made the list. The tablets drew the names at random.",
+"opts": [
+{
+"t": "At random, from a list of households with a child under two in that village",
+"ok": true
+},
+{
+"t": "The ten nearest the road",
+"ok": false
+},
+{
+"t": "By the village elder",
+"ok": false
+},
+{
+"t": "The first ten to arrive",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Why translate the questionnaire back into the first language?",
+"why": "If the back translation differs from the original, the question will be understood differently.",
+"opts": [
+{
+"t": "To see whether the meaning survived the translation",
+"ok": true
+},
+{
+"t": "To make it longer",
+"ok": false
+},
+{
+"t": "Because mothers read both languages",
+"ok": false
+},
+{
+"t": "To train the translator",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Why test the questionnaire in the field before the survey?",
+"why": "The Kenya team tested twice.",
+"opts": [
+{
+"t": "To find questions that mothers do not understand, while there is time to change them",
+"ok": true
+},
+{
+"t": "To collect extra data",
+"ok": false
+},
+{
+"t": "To pay the interviewers",
+"ok": false
+},
+{
+"t": "To meet the leaders",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "A question in the draft questionnaire feeds none of your indicators. What should you do?",
+"why": "Every question must feed an indicator you will use. Extra questions lower the quality of the answers.",
+"opts": [
+{
+"t": "Remove it",
+"ok": true
+},
+{
+"t": "Keep it, in case it is useful one day",
+"ok": false
+},
+{
+"t": "Move it to the front",
+"ok": false
+},
+{
+"t": "Ask it only of fathers",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.8"
+],
+"q": "Why use a standard KPC question where one exists?",
+"why": "The published modules give each indicator with its question, numerator and denominator.",
+"opts": [
+{
+"t": "It has been tested, and it lets you compare your result with other surveys",
+"ok": true
+},
+{
+"t": "It is always shorter",
+"ok": false
+},
+{
+"t": "It needs no translation",
+"ok": false
+},
+{
+"t": "Funders forbid new questions",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 10 has the table of who is asked for each indicator, the steps for drawing a sample, and the eight points for a questionnaire.\nIn the next lesson you will plan the survey by hand: how many interviewers, for how many days."
+}
+],
+"module": 10,
+"title": "Sampling and the questionnaire",
+"paths": [
+"M"
+],
+"kind": "data",
+"words": 1486
+}

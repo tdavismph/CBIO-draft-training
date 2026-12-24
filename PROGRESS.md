@@ -10,7 +10,7 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 |---|---|---|
 | Step 0. Checks | done | see first message; Drive via connector only |
 | Step 1. Source index | in progress | index written; reading continues module by module |
-| Step 2. Competency framework and assessment plan | done | framework 141 competencies; assessment plan |
+| Step 2. Competency framework and assessment plan | done | framework 142 competencies; assessment plan |
 | Step 3. Transcript and activity mapping | done | 78 lessons mapped; 24 marked thin |
 | Step 4. Glossary, lesson template and style sheet | done |  |
 | Step 5. Lesson player and course shell | done |  |
@@ -125,8 +125,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m10-l1 | What a KPC survey is and when to do it | M | not started | none |
-| m10-l2 | Sampling and the questionnaire | M | not started | none |
+| m10-l1 | What a KPC survey is and when to do it | M | checked | none |
+| m10-l2 | Sampling and the questionnaire | M | checked | none |
 | m10-l3 | Planning and budgeting a KPC survey | M | not started | none |
 | m10-l4 | Reading KPC results and using them | M | not started | none |
 

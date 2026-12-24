@@ -1,0 +1,694 @@
+{
+"id": "m10-l1",
+"comps": [
+"10.1",
+"10.2"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5, \"Establish a community KPC baseline\" (a KPC survey among a representative sample of mothers of young children, as a baseline and again later; the danger of too many questions; group discussions alongside); chapter 6 (illness in the two weeks before the survey).",
+"CBIO Lecture Transcripts, Lecture 08, 58:22 to 1:08:34 (Henry Perry): what household surveys measure well; why they do not suit mortality; cluster samples of 210 or 300; 96 respondents with simple random sampling for plus or minus 10 percent; the mini-KPC of World Relief and the Cambodia example. Lecture 07, 10:03 (a small project that returned to every household).",
+"Ira Stollak, comments 6 and 18 on the course outline (KPC surveys are costly; a KPC after the census allows simple random sampling, a smaller sample and a lower cost) and Zoom meeting of 25 November 2026, 17:35 to 17:41 (which comes first, and how the KPC shows which behaviors to work on).",
+"CBIO+ MCH Register user manual (version 0.57), sections 7.3, 9.5 and 10: the sample is drawn from the Register; interviews are done by census pairs only; each round is set beside the figures from home-visit records.",
+"KPC2000+ Field Guide (Child Survival Technical Support Project and CORE Monitoring and Evaluation Working Group, 2001), as summarized by the SPRING project: https://spring-nutrition.org/publications/tool-summaries/knowledge-practice-and-coverage-survey-kpc-2000-field-guide (a management tool; usable at any point in a project; limits).",
+"KIKOP (Kisii, Kenya) KPC survey report, Curamericas, 18 August 2018: https://old.curamericas.org/wp-content/uploads/2022/06/Kisii-KPC-survey-report-18.08.2018.docx (who was interviewed; the note that mothers may report what they know and not what they do)."
+],
+"unverified": [
+"The KPC2000+ Field Guide itself was not read in full. Statements about it rest on a published summary. The guide should be read and the lesson checked against it.",
+"The 2005 manual says the sample is of mothers with a child 12 to 23 months. The KPC modules and the Kenya report use mothers of children 0 to 23 months. The Register interviews about one child in each of two age groups. The lesson reports all three. A decision on the course's standard is needed.",
+"The table comparing the census, the retrospective mortality study and the KPC survey was written for this lesson.",
+"The statement that knowledge can be high while practice stays low, and the example of oral rehydration, are general teaching points. In the meeting of 25 November Tom Davis said that behavior often changes without knowledge changing and that he would keep the Register's survey at the level of behavior."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"points": [
+"Module 9: priorities, indicators and a plan",
+"Some indicators cannot come from records",
+"Module 10: the survey that measures them",
+"This lesson: what it is, and when to do it"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 10. This module is for managers.\nIn Module 9 you wrote indicators. Some can be worked out from the records your team keeps: visits made, children immunized, births attended. Others cannot. Does a mother wash her hands with soap before she feeds her child? Does she know the signs that a sick baby needs care at once? No register holds the answers. Someone has to go and ask.\nThe survey that asks is called a KPC survey. The letters stand for knowledge, practices and coverage.\nModule 10 has four lessons. This one explains what a KPC survey measures, how it differs from the census and the mortality study, and when to do it. The next covers the sample and the questionnaire. The third covers planning the survey by hand. The fourth covers reading the results."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Which of these can only a household survey answer?",
+"why": "The census counts households and children. Visit records count visits. Only asking a sample of mothers shows what families do at home.",
+"opts": [
+{
+"t": "What share of mothers wash their hands with soap before feeding a child",
+"ok": true
+},
+{
+"t": "How many households are in the area",
+"ok": false
+},
+{
+"t": "How many home visits CHWs made last month",
+"ok": false
+},
+{
+"t": "How many children under two are on the register",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nHere are four things a manager wants to know. Which one can only a household survey tell her?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Knowledge, practices and coverage",
+"visual": {
+"type": "steps",
+"args": [
+"Knowledge: what a mother knows ; Practices: what she and her family do ; Coverage: which services she and her child received"
+]
+},
+"table": [
+[
+"Letter",
+"Example of an indicator"
+],
+[
+"K",
+"Percentage of mothers who know at least two signs that a sick child needs treatment"
+],
+[
+"P",
+"Percentage of infants under six months given only breast milk in the past 24 hours"
+],
+[
+"C",
+"Percentage of mothers who gave birth in a health facility"
+]
+],
+"nar": "A KPC survey is a household survey of a sample of mothers of young children. A sample is a part of the group, chosen so that it stands for the whole.\nIt measures three kinds of thing.\nKnowledge is what a mother knows. One standard KPC indicator is the percentage of mothers who know at least two signs that a sick child needs treatment.\nPractices are what she and her family do. Is the baby given only breast milk? Are hands washed with soap at key times? What was done when the child last had diarrhea?\nCoverage is which services reached her and her child. Did she give birth in a health facility? Is the child immunized, according to the card?\nThe 2005 manual calls the KPC the usual way of collecting survey data in CBIO. Published guidance describes it as a management tool. It is there to help the team decide what to do, and later to estimate what the work achieved.\nPractices matter most. Tom Davis points out that behavior often changes without knowledge changing, and the reverse is also true. A mother may know that a child with diarrhea needs fluids, and still not give them. For that reason a short KPC can stay at the level of what families do."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Three tools, three questions",
+"visual": {
+"type": "icon",
+"args": [
+"clipboard ; chart ; talk"
+]
+},
+"table": [
+[
+"",
+"Census",
+"Retrospective mortality study",
+"KPC survey"
+],
+[
+"Who is asked",
+"Every household",
+"Households that report a child's death",
+"A sample of mothers of young children"
+],
+[
+"What it tells you",
+"Who lives where: the denominator",
+"How many children died, at what ages, of what likely causes",
+"What families know and do, and which services reach them"
+],
+[
+"How often",
+"Once, then kept up to date",
+"Once, at the census",
+"At the start, and again later"
+]
+],
+"nar": "You now have three tools for the baseline. Each answers a different question.\nThe census goes to every household. It tells you who lives where. It gives the denominator.\nThe retrospective mortality study, from Module 8, is filled in where a household reports the death of a child. It tells you how many children died, at what ages, and of what likely causes.\nThe KPC survey goes to a sample of mothers. It tells you what families know and do, and which services reach them.\nWhy not measure deaths with a survey as well? Dr. Perry explains. A death is an uncommon event, so a survey would need a very large sample to measure a death rate. Visiting every home is the better way. Practices and coverage are different. Most mothers can answer, so a small sample is enough.\nAnd why not ask the KPC questions at every house, during the census? In a small area a project can. One project in the lectures went back to every household for exactly this. In most areas it would take too long. A sample gives an answer that is good enough for decisions, with far less work."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Who is interviewed",
+"points": [
+"The mother, or the person who cares for the child",
+"About herself and one young child",
+"The age group is set by the indicators"
+],
+"visual": {
+"type": "icon",
+"args": [
+"mother ; baby"
+]
+},
+"nar": "The person interviewed is the mother of a young child, or the person who cares for the child each day. She answers about herself, her pregnancy and birth, and one child.\nWhich children? The sources differ, and you should know all three answers.\nThe 2005 manual speaks of mothers with a child aged twelve to twenty-three months. That age group suits immunization, because a child's first vaccines should be complete by the first birthday.\nThe published KPC modules, and the survey that the KIKOP project carried out in Kenya in 2018, use mothers of children from birth to twenty-three months. That wider group allows questions about newborn care and breastfeeding. Where a mother had more than one child of that age, the Kenya survey asked about the youngest.\nThe CBIO-MCH-Register asks about one child chosen at random in each of two age groups, under two years and two to four years.\nThe rule behind all three is the same. The indicators decide who is asked. The next lesson returns to this."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "When to do it",
+"points": [
+"The baseline sets the starting level of each indicator",
+"Later rounds use the same questions, so that results can be compared",
+"A mini-KPC follows one indicator at a time"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Baseline: before services begin ; During the project: a short survey on one or two indicators ; Midway, in a longer project ; At the end: the same questions, asked the same way"
+]
+},
+"nar": "When is a KPC survey done?\nThe manual says it is applied as a baseline and applied again later, to estimate progress toward the objectives. The questions and the method must be the same each time. Otherwise a change in the result may only reflect a change in the question.\nA project of three years or more often adds a survey at the middle.\nBetween these, some programs use a mini-KPC. Dr. Perry describes it from World Relief's Care Group projects. Each quarter, a supervisor who is already visiting the area is given a short list of households chosen at random, and asks three or four questions about one indicator. The next quarter covers another indicator. In a project in Cambodia, the results of the mini-KPC matched the trend that the full surveys later confirmed.\nThere is a puzzle about the first survey. You need the KPC to choose behaviors to work on, and you need your priorities to choose the KPC questions. Ira Stollak calls it the old chicken and egg. The way through is this. The mortality study and other people's data point to the broad areas: diarrhea, say, and newborn care. The KPC then asks about the behaviors within those areas. Is the problem with diarrhea a matter of breastfeeding, of water, of hand-washing, of treatment? As Tom Davis puts it, that is where the KPC helps you know what to do."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Why the KPC comes after the census",
+"points": [
+"The census gives a list of every household with a young child",
+"With a list, each mother can be chosen at random",
+"That needs far fewer interviews"
+],
+"visual": {
+"type": "bars",
+"args": [
+"Simple random sample, drawn from a list = 96 ; Cluster sample, 30 places x 7 = 210 ; Cluster sample, 30 places x 10 = 300",
+"interviews, for a result within about 10 points"
+]
+},
+"nar": "In CBIO the KPC is done after the census, or with it. Ira Stollak gives the reason, and it saves a great deal of work.\nMost programs have no list of households. They cannot choose mothers one by one. So they use a cluster sample. They choose thirty places at random, and in each place they interview a cluster of seven or ten mothers who live near one another. Dr. Perry gives the totals: two hundred and ten interviews, or three hundred.\nNeighbors resemble one another. Ten mothers in one village tell you less than ten mothers scattered across the area. That is why a cluster sample needs more interviews to reach the same precision.\nA CBIO program has something better. The census has produced a list of every household, and it shows which ones have a young child. From a list, each mother can be chosen at random, on her own. This is called a simple random sample.\nDr. Perry gives the number. With a simple random sample you need only ninety-six respondents to measure an indicator to within about ten percentage points either way.\nNinety-six interviews in place of three hundred. Ira Stollak notes that KPC surveys are costly, and that this is how a census pays some of its own way.\nThe CBIO-MCH-Register uses the same idea. For each later round, it draws households at random from the Register and lists them for the interviewers."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Who asks, and what the survey cannot do",
+"points": [
+"Interviewers should not be the workers whose results are measured",
+"Answers are what mothers say, which may differ from what they do",
+"A survey gives numbers. It does not give reasons",
+"Too many questions spoil the answers"
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning ; listen"
+]
+},
+"nar": "Two cautions complete the picture.\nThe first is about who asks the questions. A CHW who asks her own families whether they follow her advice will hear a kind answer. In the Register, KPC interviews are done by the census pairs only. CHWs and volunteers never receive them, so that the survey stays independent of the workers whose results it checks. The Register's report then sets each survey result beside the figure from home-visit records. A large gap between them is a sign that visits are being recorded too generously, or too sparingly.\nThe second is about what a survey can tell you.\nIt records what mothers say. The Kenya report notes that mothers may be reporting what they know they should do, and not what they do. Where possible, check a card or look for the soap.\nIt gives numbers and not reasons. If only four mothers in ten wash their hands with soap, the survey does not say why. Module 11 covers the studies that find the reasons.\nIt mostly describes individuals. It says little about the health service or the community as a whole.\nAnd it is easily overloaded. The manual warns that there is always a danger of putting too many questions into the KPC, which lowers the quality of the answers and lengthens the analysis. Opinions and preferences are often better gathered in group discussions."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: which tool?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"10.1"
+],
+"q": "Census, retrospective mortality study, or KPC survey?",
+"why": "The census counts everyone. The mortality study looks at deaths. The KPC asks a sample of mothers what they know and do.",
+"cats": [
+"Census",
+"Retrospective mortality study",
+"KPC survey"
+],
+"items": [
+[
+"How many children under two live in each community?",
+0
+],
+[
+"Which houses have a pregnant woman?",
+0
+],
+[
+"At what ages did children die in the period before the project?",
+1
+],
+[
+"What were the likely causes of those deaths?",
+1
+],
+[
+"What share of mothers gave a child with diarrhea extra fluids?",
+2
+],
+[
+"What share of mothers know two danger signs in a newborn?",
+2
+],
+[
+"What share of children slept under a bed net last night?",
+2
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "A program has finished its census. Why can it now use a simple random sample for its KPC?",
+"why": "A simple random sample needs a list to draw from. The census provides it.",
+"opts": [
+{
+"t": "It has a list of every household with a young child, so each mother can be chosen at random",
+"ok": true
+},
+{
+"t": "Its staff are better trained",
+"ok": false
+},
+{
+"t": "Its area is larger",
+"ok": false
+},
+{
+"t": "The Ministry requires it",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why does a cluster sample need more interviews than a simple random sample for the same precision?",
+"why": "Ten neighbors tell you less than ten mothers spread across the whole area.",
+"opts": [
+{
+"t": "Mothers who live near one another tend to give similar answers, so each adds less information",
+"ok": true
+},
+{
+"t": "Cluster interviews are shorter",
+"ok": false
+},
+{
+"t": "Clusters are chosen by the community",
+"ok": false
+},
+{
+"t": "Because 30 is a large number",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each question by the tool that answers it."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the funder requires a cluster sample of 300?",
+"a": "Do it as required. You can still use the census list to choose the mothers within each cluster at random, as the Kenya survey did."
+},
+{
+"q": "What if the census is not finished when the baseline survey is due?",
+"a": "Either wait, or interview at set intervals as the census proceeds. The Register chooses households at intervals during the census for the baseline round."
+},
+{
+"q": "What if our area is very small?",
+"a": "Consider asking a short set of questions at every household. One project in the lectures did this. With every household asked, there is no sampling error at all."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three questions."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "What do the letters KPC stand for?",
+"why": "The survey measures what mothers know, what families do, and which services reach them.",
+"opts": [
+{
+"t": "Knowledge, practices and coverage",
+"ok": true
+},
+{
+"t": "Key performance count",
+"ok": false
+},
+{
+"t": "Kits, people and costs",
+"ok": false
+},
+{
+"t": "Knowledge, planning and census",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Which is an indicator of practice?",
+"why": "A practice is something a family does. Knowing danger signs is knowledge.",
+"opts": [
+{
+"t": "Percentage of infants under six months given only breast milk in the past 24 hours",
+"ok": true
+},
+{
+"t": "Percentage of mothers who know two danger signs",
+"ok": false
+},
+{
+"t": "Number of households in the census",
+"ok": false
+},
+{
+"t": "Under-five mortality rate",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Why is a KPC survey not used to measure child death rates?",
+"why": "Dr. Perry explains that measuring mortality by survey needs a far larger sample than visiting every home.",
+"opts": [
+{
+"t": "Deaths are uncommon, so a survey would need a very large sample",
+"ok": true
+},
+{
+"t": "Mothers refuse to answer",
+"ok": false
+},
+{
+"t": "It is against the rules",
+"ok": false
+},
+{
+"t": "Surveys cannot count",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "How does the KPC differ from the census?",
+"why": "The census gives the denominator. The KPC asks a sample about knowledge, practices and coverage.",
+"opts": [
+{
+"t": "The census goes to every household. The KPC goes to a sample",
+"ok": true
+},
+{
+"t": "The KPC goes to every household. The census goes to a sample",
+"ok": false
+},
+{
+"t": "They are the same",
+"ok": false
+},
+{
+"t": "The census is done by mothers",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "Why must later KPC rounds use the same questions and method as the baseline?",
+"why": "Results can only be compared when they were measured in the same way.",
+"opts": [
+{
+"t": "So that a change in the result reflects a real change, and not a change in the question",
+"ok": true
+},
+{
+"t": "To save paper",
+"ok": false
+},
+{
+"t": "Because questions cannot be translated",
+"ok": false
+},
+{
+"t": "So that interviewers can memorize them",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "What is a mini-KPC?",
+"why": "World Relief built it into supervisors' routine visits. Each indicator comes round about once a year.",
+"opts": [
+{
+"t": "A few questions on one indicator, asked of a small random sample each quarter as part of routine work",
+"ok": true
+},
+{
+"t": "A KPC with only ten interviews in total",
+"ok": false
+},
+{
+"t": "A census of one village",
+"ok": false
+},
+{
+"t": "A KPC done by telephone",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "What does the 2005 manual warn about the KPC questionnaire?",
+"why": "Keep it to the indicators you will use. Opinions are often better gathered in group discussions.",
+"opts": [
+{
+"t": "Too many questions lower the quality of answers and lengthen the analysis",
+"ok": true
+},
+{
+"t": "It should include every possible topic",
+"ok": false
+},
+{
+"t": "It must be at least two hours long",
+"ok": false
+},
+{
+"t": "It should not be translated",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.1"
+],
+"q": "A survey finds that 40 percent of mothers wash hands with soap. What does it not tell you?",
+"why": "A survey gives numbers and not reasons. Module 11 covers the studies that find reasons.",
+"opts": [
+{
+"t": "Why the other 60 percent do not",
+"ok": true
+},
+{
+"t": "The percentage who do",
+"ok": false
+},
+{
+"t": "How many mothers were asked",
+"ok": false
+},
+{
+"t": "Which indicator was measured",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "According to Dr. Perry, how many respondents does a simple random sample need to measure an indicator within about 10 percentage points?",
+"why": "A cluster sample needs 210 or 300 for similar precision.",
+"opts": [
+{
+"t": "96",
+"ok": true
+},
+{
+"t": "30",
+"ok": false
+},
+{
+"t": "300",
+"ok": false
+},
+{
+"t": "1,000",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "What does the census provide that makes simple random sampling possible?",
+"why": "Each mother can be drawn at random from the list.",
+"opts": [
+{
+"t": "A list of every household with a young child",
+"ok": true
+},
+{
+"t": "A larger budget",
+"ok": false
+},
+{
+"t": "More vehicles",
+"ok": false
+},
+{
+"t": "A national permit",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Why are KPC interviews in the Register done by census pairs and not by CHWs?",
+"why": "A worker asking her own families about her own work will hear kind answers.",
+"opts": [
+{
+"t": "So that the survey stays independent of the workers whose results it checks",
+"ok": true
+},
+{
+"t": "CHWs cannot read",
+"ok": false
+},
+{
+"t": "Census pairs are paid less",
+"ok": false
+},
+{
+"t": "CHWs do not know the households",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"10.2"
+],
+"q": "Ira Stollak notes that doing the KPC after the census:",
+"why": "With a list to draw from, about 96 interviews can do the work of 300.",
+"opts": [
+{
+"t": "Allows a smaller sample and so less work for the survey",
+"ok": true
+},
+{
+"t": "Makes the census unnecessary",
+"ok": false
+},
+{
+"t": "Doubles the number of interviews",
+"ok": false
+},
+{
+"t": "Removes the need for a questionnaire",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 10 has the table of three tools, the points on when to survey, and the two cautions.\nIn the next lesson you will choose who to interview for each indicator, draw a sample from a list, and shape a questionnaire."
+}
+],
+"module": 10,
+"title": "What a KPC survey is and when to do it",
+"paths": [
+"M"
+],
+"kind": "data",
+"words": 1509
+}
