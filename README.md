@@ -52,7 +52,7 @@ No person has listened to the recorded voice, since the build environment cannot
 ## What was not built
 
 - **A listening check of the narration and a viewing check of the clips.** The build environment cannot play sound or video.
-- **An edit of the quiz answers in Modules 5 to 19 and in the CHW lessons**, so that the correct answer cannot be found by its length. This was done for the unit tests and for Modules 1 to 4 (`DECISIONS.md`, entry 39).
+- **A second reading of the quiz answers.** After the independent review, about 1,900 wrong answers in the unit tests and the manager lessons were rewritten so that the correct answer cannot be found by its length (`DECISIONS.md`, entries 39 and 40). They have not been read by a second person, and the CHW lessons were not changed, because their answers are in the recorded narration.
 - **A check of every lesson against its sources by a second reader.** Five lessons drawn at random were checked, and each had errors, which were corrected.
 - Left out of this run, as the brief directs: the French version, generated video, the dashboard and organization report, sending completion records to any service, and changes to any other repository.
 - Marking of assignments by a person. Assignments are self-checked against a model answer.

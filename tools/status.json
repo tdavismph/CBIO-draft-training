@@ -497,7 +497,7 @@
  },
  "step8": {
   "status": "done",
-  "note": "whole-course checks pass with all narration and clips (qa/whole-course-check.md). Independent review of five random lessons done; findings and fixes in qa/independent-review.md. Wrong answers rewritten in the unit tests and in Modules 1 to 4 (DECISIONS 39)"
+  "note": "whole-course checks pass with all narration and clips (qa/whole-course-check.md). Independent review of five random lessons done; findings and fixes in qa/independent-review.md. Wrong answers rewritten in the unit tests and in every manager lesson (DECISIONS 39 and 40)"
  },
  "step9": {
   "status": "done",

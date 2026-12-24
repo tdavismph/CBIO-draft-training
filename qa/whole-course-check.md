@@ -1,6 +1,6 @@
 # Whole-course checks (Step 8)
 
-Run on 2026-12-24 at commit 9e39e3e. Script: `qa/check_all.sh`.
+Run on 2026-12-24 at commit 955fee8. Script: `qa/check_all.sh`.
 
 | Check | Result |
 |---|---|
@@ -23,10 +23,8 @@ A learner should not be able to find the correct answer by its length. This tabl
 |---|---|---|---|
 | unit tests and final cases | 118 | 71 (60%) | 6 (5%) |
 | CHW lessons | 87 | 65 (75%) | 48 (55%) |
-| manager and nurse lessons | 835 | 696 (83%) | 550 (66%) |
-| All | 1040 | 832 (80%) | 604 (58%) |
-
-The table was updated after the quizzes of Modules 1 to 4 were rewritten (DECISIONS.md, entry 39). The ten lessons changed were run again and passed.
+| manager and nurse lessons | 835 | 619 (74%) | 151 (18%) |
+| All | 1040 | 755 (73%) | 205 (20%) |
 
 ## Failures
 
@@ -136,21 +134,21 @@ PASS ut7 role N (10 items, score 100%)
 PASS final role M (20 items, score 100%) 
 PASS final role N (20 items, score 100%) 
 PASS final role C (10 items, score 100%) 
-PASS ut1 role M (10 items, score 18%, wrong answers given) 
+PASS ut1 role M (10 items, score 25%, wrong answers given) 
 PASS ut1 role N (8 items, score 69%, wrong answers given) 
 PASS ut2 role M (10 items, score 38%, wrong answers given) 
 PASS ut2 role N (10 items, score 0%, wrong answers given) 
-PASS ut3 role M (10 items, score 38%, wrong answers given) 
+PASS ut3 role M (10 items, score 53%, wrong answers given) 
 PASS ut3 role N (8 items, score 13%, wrong answers given) 
 PASS ut4 role M (10 items, score 20%, wrong answers given) 
-PASS ut4 role N (10 items, score 10%, wrong answers given) 
+PASS ut4 role N (10 items, score 20%, wrong answers given) 
 PASS ut5 role M (10 items, score 10%, wrong answers given) 
 PASS ut5 role N (10 items, score 20%, wrong answers given) 
-PASS ut6 role M (10 items, score 40%, wrong answers given) 
-PASS ut6 role N (10 items, score 40%, wrong answers given) 
-PASS ut7 role M (10 items, score 10%, wrong answers given) 
-PASS ut7 role N (10 items, score 10%, wrong answers given) 
-PASS final role M (20 items, score 5%, wrong answers given) 
-PASS final role N (20 items, score 15%, wrong answers given) 
+PASS ut6 role M (10 items, score 10%, wrong answers given) 
+PASS ut6 role N (10 items, score 20%, wrong answers given) 
+PASS ut7 role M (10 items, score 0%, wrong answers given) 
+PASS ut7 role N (10 items, score 0%, wrong answers given) 
+PASS final role M (20 items, score 18%, wrong answers given) 
+PASS final role N (20 items, score 10%, wrong answers given) 
 PASS final role C (10 items, score 0%, wrong answers given) 
 ```

@@ -175,7 +175,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 18,
+  "best": 25,
   "note": "",
   "date": "2026-12-24"
  },
@@ -215,7 +215,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 38,
+  "best": 53,
   "note": "",
   "date": "2026-12-24"
  },
@@ -245,7 +245,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 10,
+  "best": 20,
   "note": "",
   "date": "2026-12-24"
  },
@@ -275,7 +275,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 40,
+  "best": 10,
   "note": "",
   "date": "2026-12-24"
  },
@@ -285,7 +285,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 40,
+  "best": 20,
   "note": "",
   "date": "2026-12-24"
  },
@@ -295,7 +295,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 10,
+  "best": 0,
   "note": "",
   "date": "2026-12-24"
  },
@@ -305,7 +305,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 10,
+  "best": 0,
   "note": "",
   "date": "2026-12-24"
  },
@@ -315,7 +315,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 20,
-  "best": 5,
+  "best": 18,
   "note": "",
   "date": "2026-12-24"
  },
@@ -325,7 +325,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 20,
-  "best": 15,
+  "best": 10,
   "note": "",
   "date": "2026-12-24"
  },
