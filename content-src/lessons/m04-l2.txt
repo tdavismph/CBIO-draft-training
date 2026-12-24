@@ -224,6 +224,16 @@ limit: chwPerSup <= 10 :: Each supervisor supports no more than 10 CHWs and prom
 limit: visits <= 20 :: Each CHW makes no more than 20 scheduled visits a month
 model: hhPerCHV=130 commPerCoord=8 womenPerCGV=12
 ! No single ratio does it. One plan that works has 130 households for each CHW, 8 communities for each supervisor and 12 enrolled women for each volunteer. Giving each CHW 200 households lowers the cost by about as much, but each CHW would then owe about 28 visits a month. Volunteers are not paid, so changing their ratio moves the cost only a little. If no plan inside the limits fits the funds, begin with a smaller area.
+FLIP[4.3]: Recall Module 4. Say each answer aloud before you turn the card.
+In the planning ratios, how many households does one CHW serve? => About 100 => Often one CHW for each community. Use your own figure after the census.
+Why are Care Group Volunteers not paid? => Their work is kept to three or four hours a week, close to home => Paying a worker is appropriate from about eight hours a week.
+Homes are far apart and workers travel on foot. What do you do to the ratios? => Give each worker fewer households => Then check that the project can fund the larger number of workers.
+What happens to the staffing structure after the census? => It is tested again and adjusted => The census replaces every estimate with a count.
+POLL: How ready are you to build a staffing structure for your own area?
+- Not yet => Work through the practice for 30,000 people again, with the job aid beside you.
+- With the job aid open => Do the five steps for your own population, using the planning ratios.
+- For my own area => Put your structure through the five tests. Then show it to a colleague.
+- Well enough to teach it => Lead your team through the five steps at the next study session.
 
 == whatif | What if?
 V: icon | warning
@@ -249,16 +259,16 @@ MCQ[4.3]: A division gives 7.5 supervisors. How many do you plan for?
 - 7
 - 7 full-time and none part-time
 ! Round up. If you round down, some workers have no supervisor.
-MCQ[4.3]: What is the greatest number of households one Care Group Volunteer should serve?
-+ 15
-- 30
-- 50
+BLANK[4.3]: What is the greatest number of households one Care Group Volunteer should serve?
+? No more than ___ households. = 15
 ! Fifteen is the ceiling. Ten to twelve works better.
-MCQ[4.3]: How many volunteers should a Care Group have?
-+ Between 6 and 16
-- Between 2 and 4
-- Between 25 and 40
-! A group of 6 to 16 lets every volunteer take part in the lesson.
+MATCH[4.3]: Match each planning ratio to its figure.
+People in a household => 5
+Households for one CHW => 100
+CHWs for one supervisor => 8 to 10
+Enrolled women for one Care Group Volunteer => 8 to 15
+Volunteers in one Care Group => 6 to 16
+! These are starting points. Each project replaces them with its own figures after the census, and keeps inside the limits.
 MCQ[4.3]: Where does staffing start in CBIO+?
 + From the families to be reached and the services each level gives
 - From the amount of money that the funder has made available
@@ -269,10 +279,8 @@ MCQ[4.4]: Homes in your area are far apart and workers travel on foot. What do y
 - Give each worker more households
 - Leave them as they are
 ! Travel takes time. With fewer households, each worker can still make every visit.
-MCQ[4.4]: What is the furthest a Care Group Volunteer should have to walk to a household she serves?
-+ About 45 minutes
-- About 3 hours
-- There is no limit
+BLANK[4.4]: What is the furthest a Care Group Volunteer should have to walk to a household she serves?
+? About ___ minutes. = 45
 ! If a home is further than about 45 minutes' walk, choose another volunteer who lives nearer.
 MCQ[4.4]: Which of these does NOT change how many households one CHW can serve?
 + The name the project gives to its CHWs

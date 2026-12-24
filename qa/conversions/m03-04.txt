@@ -1,0 +1,55 @@
+@ m03-l1
+M 1,3: Match each of the four conditions to the reason for it.
+A clearly defined and fairly stable population => A census cannot follow people who move in and out all the time
+A commitment of at least five years => The full effect takes five to ten years to see
+Funding that is secure for that time => Most of the expense is staff, training and supervision, so cuts break the system
+The government health service involved from the start => Referrals go to its facilities, and it is the body most likely to continue the work
+! CBIO+ needs all four: a population it can list and follow, enough years, steady funding, and the government as a partner from the first day.
+B 2: At least ___ years. = 5
+B 5: A highly ___ population, where people move in and out all the time. = mobile
+
+@ m03-l2
+B 4: About one ___. = year
+B 6: Spend the least time collecting data, more time analyzing it, and the most time ___ it. = using / use
++ s10 FLIP[3.1]: Recall Module 3. Say each answer aloud before you turn the card.
+What four conditions does CBIO+ need? => A defined and stable population, at least five years, secure funding, and the government involved from the start => If one is missing, deal with it before you begin.
+What is the largest resource that CBIO needs? => People => Front-line workers or volunteers, supervisors and managers.
+What does it mean to "flip the pyramid" of information? => Least time collecting data, more analyzing it, most using it => Collect only the data you will use.
+How should a new project begin? => Small => Try the approach in a block or two, run a larger pilot, then expand.
++ s10 POLL: How close is your organization to starting CBIO+?
+- We are only exploring => Share the four conditions with your leaders. Ask which ones you meet today.
+- We meet some of the conditions => List the conditions you do not yet meet, and who could help with each one.
+- We meet all four conditions => Complete the readiness check in this lesson together with your team.
+- We have chosen an area => Go and look, and talk with people there, before you write the plan.
+
+@ m04-l1
+M 1,2,5: Match each role to its main work.
+Community Health Worker => Makes the scheduled home visits and keeps the registers
+Care Group Volunteer => Passes one lesson at a time to nearby households and reports pregnancies, births and deaths
+Supervisor => Works mostly in the field, watching work with a checklist and giving feedback
+Community health committee => Helps to choose volunteers and shares results with the community
+! Each level has its own work, and each supports the level below it. The committee stands beside the line and works with every level.
+B 3: Eight to ___ CHWs. = 10
+B 7: ___ hours a week or more. = 8
+B 12: The Leader ___. = Neighbor / Neighbour
+
+@ m04-l2
+B 2: No more than ___ households. = 15
+M 3: Match each planning ratio to its figure.
+People in a household => 5
+Households for one CHW => 100
+CHWs for one supervisor => 8 to 10
+Enrolled women for one Care Group Volunteer => 8 to 15
+Volunteers in one Care Group => 6 to 16
+! These are starting points. Each project replaces them with its own figures after the census, and keeps inside the limits.
+B 6: About ___ minutes. = 45
++ s14 FLIP[4.3]: Recall Module 4. Say each answer aloud before you turn the card.
+In the planning ratios, how many households does one CHW serve? => About 100 => Often one CHW for each community. Use your own figure after the census.
+Why are Care Group Volunteers not paid? => Their work is kept to three or four hours a week, close to home => Paying a worker is appropriate from about eight hours a week.
+Homes are far apart and workers travel on foot. What do you do to the ratios? => Give each worker fewer households => Then check that the project can fund the larger number of workers.
+What happens to the staffing structure after the census? => It is tested again and adjusted => The census replaces every estimate with a count.
++ s14 POLL: How ready are you to build a staffing structure for your own area?
+- Not yet => Work through the practice for 30,000 people again, with the job aid beside you.
+- With the job aid open => Do the five steps for your own population, using the planning ratios.
+- For my own area => Put your structure through the five tests. Then show it to a colleague.
+- Well enough to teach it => Lead your team through the five steps at the next study session.

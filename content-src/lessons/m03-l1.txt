@@ -153,26 +153,16 @@ W: What if a leader in our organization wants CBIO+ mainly because a donor likes
 == check | Knowledge check
 draw: 5
 N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
-MCQ[3.1]: Which of these is one of the four conditions CBIO+ needs?
-+ A clearly defined and fairly stable population
-- A hospital inside the project area itself
-- A population of at least one million people
-- A donor from outside the country concerned
-! The four conditions are a defined and fairly stable population, a commitment of at least five years, secure funding, and government involvement.
+MATCH[3.1]: Match each of the four conditions to the reason for it.
+A clearly defined and fairly stable population => A census cannot follow people who move in and out all the time
+A commitment of at least five years => The full effect takes five to ten years to see
+Funding that is secure for that time => Most of the expense is staff, training and supervision, so cuts break the system
+The government health service involved from the start => Referrals go to its facilities, and it is the body most likely to continue the work
+! CBIO+ needs all four: a population it can list and follow, enough years, steady funding, and the government as a partner from the first day.
 
-MCQ[3.1]: How long a commitment does CBIO+ need from the organization?
-+ At least five years, and five to ten to see the full effect
-- Six months, to complete the census and baseline
-- One year, to carry out one full cycle of the work
-- Two years at most, so that families do not come to depend on it
+BLANK[3.1]: How long a commitment does CBIO+ need from the organization?
+? At least ___ years. = 5
 ! The trainer's guide and the working paper both give five to ten years. Trust and measured results take time.
-
-MCQ[3.1]: Why does unsteady funding do so much harm to a CBIO+ project?
-+ Most of the expense is staff, training and supervision, so cuts break the system and discourage workers
-- The census must be repeated every month, and each round has to be paid for when it is done
-- Volunteers are paid high wages, and they leave for other work as soon as a payment is late
-- Registers and forms must be ordered and printed abroad, and paid for a full year in advance
-! The trainer's guide says full funding is a prerequisite because the investment is mainly in people.
 
 MCQ[3.1]: Why is government involvement one of the four conditions?
 + Referrals go to government facilities, and the government is the body most likely to continue the work
@@ -181,11 +171,8 @@ MCQ[3.1]: Why is government involvement one of the four conditions?
 - Projects are not allowed to keep registers of births and deaths unless a government officer signs them
 ! The health service receives the patients CBIO+ refers and is the most likely long-term home for the work.
 
-MCQ[3.2]: According to the trainer's guide, which setting is a poor fit for a census-based approach?
-+ A highly mobile population where people move in and out all the time
-- Isolated rural communities
-- Very poor families far from health facilities
-- A stable community with a partner committed for many years
+BLANK[3.2]: According to the trainer's guide, which setting is a poor fit for a census-based approach?
+? A highly ___ population, where people move in and out all the time. = mobile
 ! The guide compares a constantly changing population to a river. The census and registers cannot be kept true.
 
 MCQ[3.2]: A district has government clinics, but a quarter of families never use them and most births are at home. What does this tell you about fit?

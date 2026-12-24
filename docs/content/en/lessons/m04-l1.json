@@ -480,68 +480,46 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "4.1"
 ],
-"q": "Who makes the scheduled home visits and keeps the registers in a CBIO+ maternal and child health project?",
-"why": "The CHW is paid to do the work that takes many hours and needs records.",
-"opts": [
-{
-"t": "The Community Health Worker",
-"ok": true
-},
-{
-"t": "The Care Group Volunteer",
-"ok": false
-},
-{
-"t": "The manager",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"4.1"
+"q": "Match each role to its main work.",
+"why": "Each level has its own work, and each supports the level below it. The committee stands beside the line and works with every level.",
+"pairs": [
+[
+"Community Health Worker",
+"Makes the scheduled home visits and keeps the registers"
 ],
-"q": "What is the main work of a Care Group Volunteer?",
-"why": "The volunteer has a small job close to home: teaching and reporting.",
-"opts": [
-{
-"t": "To pass one lesson at a time to nearby households and to report pregnancies, births and deaths",
-"ok": true
-},
-{
-"t": "To treat sick children at home with medicines, and to refer those who do not get better",
-"ok": false
-},
-{
-"t": "To supervise the Community Health Workers and to check their registers each month",
-"ok": false
-}
+[
+"Care Group Volunteer",
+"Passes one lesson at a time to nearby households and reports pregnancies, births and deaths"
+],
+[
+"Supervisor",
+"Works mostly in the field, watching work with a checklist and giving feedback"
+],
+[
+"Community health committee",
+"Helps to choose volunteers and shares results with the community"
+]
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "4.1"
 ],
 "q": "About how many CHWs does one supervisor support?",
 "why": "With about eight to ten CHWs, a supervisor can visit each one often enough.",
-"opts": [
+"fields": [
 {
-"t": "Eight to ten",
-"ok": true
-},
-{
-"t": "Two to three",
-"ok": false
-},
-{
-"t": "Thirty to forty",
-"ok": false
+"pre": "Eight to",
+"post": "CHWs.",
+"ans": [
+"10"
+],
+"why": ""
 }
 ]
 },
@@ -570,28 +548,6 @@
 {
 "type": "mcq",
 "comp": [
-"4.1"
-],
-"q": "Which of these is a role of the community health committee?",
-"why": "The committee is chosen by the community. It supports the workers and speaks for the community.",
-"opts": [
-{
-"t": "Helping to choose volunteers and sharing results with the community",
-"ok": true
-},
-{
-"t": "Paying the salaries of the CHWs and their supervisors",
-"ok": false
-},
-{
-"t": "Attending births at the birthing center with the nurse",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
 "4.2"
 ],
 "q": "About how many hours a week does a Care Group Volunteer generally work?",
@@ -612,24 +568,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "4.2"
 ],
 "q": "At about how many hours a week is it appropriate to pay a worker?",
 "why": "The course's guide is that work of eight hours a week or more should be paid.",
-"opts": [
+"fields": [
 {
-"t": "Eight hours or more",
-"ok": true
-},
-{
-"t": "One hour",
-"ok": false
-},
-{
-"t": "Only at forty hours",
-"ok": false
+"pre": "",
+"post": "hours a week or more.",
+"ans": [
+"8"
+],
+"why": ""
 }
 ]
 },
@@ -728,24 +680,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "4.1"
 ],
 "q": "In the cardiometabolic project, which role does the work of a Care Group Volunteer?",
 "why": "The Leader Neighbor serves the households near her home. The Leader Neighbor Trainer leads the group, as the CHW does.",
-"opts": [
+"fields": [
 {
-"t": "The Leader Neighbor",
-"ok": true
-},
-{
-"t": "The Community Health Officer",
-"ok": false
-},
-{
-"t": "The Leader Neighbor Trainer",
-"ok": false
+"pre": "The Leader",
+"post": ".",
+"ans": [
+"Neighbor",
+"Neighbour"
+],
+"why": ""
 }
 ]
 }

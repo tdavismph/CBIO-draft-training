@@ -412,80 +412,46 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "3.1"
 ],
-"q": "Which of these is one of the four conditions CBIO+ needs?",
-"why": "The four conditions are a defined and fairly stable population, a commitment of at least five years, secure funding, and government involvement.",
-"opts": [
-{
-"t": "A clearly defined and fairly stable population",
-"ok": true
-},
-{
-"t": "A hospital inside the project area itself",
-"ok": false
-},
-{
-"t": "A population of at least one million people",
-"ok": false
-},
-{
-"t": "A donor from outside the country concerned",
-"ok": false
-}
+"q": "Match each of the four conditions to the reason for it.",
+"why": "CBIO+ needs all four: a population it can list and follow, enough years, steady funding, and the government as a partner from the first day.",
+"pairs": [
+[
+"A clearly defined and fairly stable population",
+"A census cannot follow people who move in and out all the time"
+],
+[
+"A commitment of at least five years",
+"The full effect takes five to ten years to see"
+],
+[
+"Funding that is secure for that time",
+"Most of the expense is staff, training and supervision, so cuts break the system"
+],
+[
+"The government health service involved from the start",
+"Referrals go to its facilities, and it is the body most likely to continue the work"
+]
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "3.1"
 ],
 "q": "How long a commitment does CBIO+ need from the organization?",
 "why": "The trainer's guide and the working paper both give five to ten years. Trust and measured results take time.",
-"opts": [
+"fields": [
 {
-"t": "At least five years, and five to ten to see the full effect",
-"ok": true
-},
-{
-"t": "Six months, to complete the census and baseline",
-"ok": false
-},
-{
-"t": "One year, to carry out one full cycle of the work",
-"ok": false
-},
-{
-"t": "Two years at most, so that families do not come to depend on it",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"3.1"
+"pre": "At least",
+"post": "years.",
+"ans": [
+"5"
 ],
-"q": "Why does unsteady funding do so much harm to a CBIO+ project?",
-"why": "The trainer's guide says full funding is a prerequisite because the investment is mainly in people.",
-"opts": [
-{
-"t": "Most of the expense is staff, training and supervision, so cuts break the system and discourage workers",
-"ok": true
-},
-{
-"t": "The census must be repeated every month, and each round has to be paid for when it is done",
-"ok": false
-},
-{
-"t": "Volunteers are paid high wages, and they leave for other work as soon as a payment is late",
-"ok": false
-},
-{
-"t": "Registers and forms must be ordered and printed abroad, and paid for a full year in advance",
-"ok": false
+"why": ""
 }
 ]
 },
@@ -516,28 +482,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "3.2"
 ],
 "q": "According to the trainer's guide, which setting is a poor fit for a census-based approach?",
 "why": "The guide compares a constantly changing population to a river. The census and registers cannot be kept true.",
-"opts": [
+"fields": [
 {
-"t": "A highly mobile population where people move in and out all the time",
-"ok": true
-},
-{
-"t": "Isolated rural communities",
-"ok": false
-},
-{
-"t": "Very poor families far from health facilities",
-"ok": false
-},
-{
-"t": "A stable community with a partner committed for many years",
-"ok": false
+"pre": "A highly",
+"post": "population, where people move in and out all the time.",
+"ans": [
+"mobile"
+],
+"why": ""
 }
 ]
 },

@@ -118,6 +118,16 @@ min: 60
 - I said whether community leaders already know and trust us, and how I know.
 - I named my organization's two weakest points.
 - I wrote a first action for each weak point.
+FLIP[3.1]: Recall Module 3. Say each answer aloud before you turn the card.
+What four conditions does CBIO+ need? => A defined and stable population, at least five years, secure funding, and the government involved from the start => If one is missing, deal with it before you begin.
+What is the largest resource that CBIO needs? => People => Front-line workers or volunteers, supervisors and managers.
+What does it mean to "flip the pyramid" of information? => Least time collecting data, more analyzing it, most using it => Collect only the data you will use.
+How should a new project begin? => Small => Try the approach in a block or two, run a larger pilot, then expand.
+POLL: How close is your organization to starting CBIO+?
+- We are only exploring => Share the four conditions with your leaders. Ask which ones you meet today.
+- We meet some of the conditions => List the conditions you do not yet meet, and who could help with each one.
+- We meet all four conditions => Complete the readiness check in this lesson together with your team.
+- We have chosen an area => Go and look, and talk with people there, before you write the plan.
 
 == whatif | What if?
 V: icon | question
@@ -150,11 +160,8 @@ MCQ[3.4]: Who needs training in a CBIO+ project?
 - Only the people who enter data, since errors come from them
 ! The guide says training begins at the grass roots and goes all the way up to the Ministry of Health level, and continues with regular sessions.
 
-MCQ[3.4]: About how long does the trainer's guide estimate it takes to put the system in place?
-+ About a year
-- About two weeks
-- About one month
-- About ten years
+BLANK[3.4]: About how long does the trainer's guide estimate it takes to put the system in place?
+? About one ___. = year
 ! The guide says the system can be in place within about a year, with a first workshop to review deaths at the end of that year.
 
 MCQ[3.4]: What does the trainer's guide advise about computers?
@@ -164,11 +171,8 @@ MCQ[3.4]: What does the trainer's guide advise about computers?
 - Have a specialist write new software for each project, so that it fits the project's own forms and indicators exactly
 ! Computers add training and support needs and can distance data from the community. A warning sign in the guide is a specialist "reinventing the wheel".
 
-MCQ[3.5]: What does it mean to "flip the pyramid" of information?
-+ Spend the least time collecting data, more analyzing it, and the most using it
-- Collect data only at the top level of the organization, and none in the field
-- Send all forms to the capital city, to be analyzed and used there
-- Collect twice as much data, so that more can be analyzed and used
+BLANK[3.5]: What does it mean to "flip the pyramid" of information?
+? Spend the least time collecting data, more time analyzing it, and the most time ___ it. = using / use
 ! Many projects spend most of their time collecting. The guide advises the reverse.
 
 MCQ[3.5]: Fewer births are being registered than expected. What does the trainer's guide recommend?

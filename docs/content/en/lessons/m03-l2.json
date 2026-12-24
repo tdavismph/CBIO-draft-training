@@ -242,6 +242,54 @@
 "I wrote a first action for each weak point."
 ],
 "min": 60
+},
+{
+"type": "flip",
+"comp": [
+"3.1"
+],
+"q": "Recall Module 3. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What four conditions does CBIO+ need?",
+"A defined and stable population, at least five years, secure funding, and the government involved from the start",
+"If one is missing, deal with it before you begin."
+],
+[
+"What is the largest resource that CBIO needs?",
+"People",
+"Front-line workers or volunteers, supervisors and managers."
+],
+[
+"What does it mean to \"flip the pyramid\" of information?",
+"Least time collecting data, more analyzing it, most using it",
+"Collect only the data you will use."
+],
+[
+"How should a new project begin?",
+"Small",
+"Try the approach in a block or two, run a larger pilot, then expand."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How close is your organization to starting CBIO+?",
+"why": "",
+"levels": [
+"We are only exploring",
+"We meet some of the conditions",
+"We meet all four conditions",
+"We have chosen an area"
+],
+"tips": [
+"Share the four conditions with your leaders. Ask which ones you meet today.",
+"List the conditions you do not yet meet, and who could help with each one.",
+"Complete the readiness check in this lesson together with your team.",
+"Go and look, and talk with people there, before you write the plan."
+]
 }
 ],
 "visual": {
@@ -362,28 +410,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "3.4"
 ],
 "q": "About how long does the trainer's guide estimate it takes to put the system in place?",
 "why": "The guide says the system can be in place within about a year, with a first workshop to review deaths at the end of that year.",
-"opts": [
+"fields": [
 {
-"t": "About a year",
-"ok": true
-},
-{
-"t": "About two weeks",
-"ok": false
-},
-{
-"t": "About one month",
-"ok": false
-},
-{
-"t": "About ten years",
-"ok": false
+"pre": "About one",
+"post": ".",
+"ans": [
+"year"
+],
+"why": ""
 }
 ]
 },
@@ -414,28 +454,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "3.5"
 ],
 "q": "What does it mean to \"flip the pyramid\" of information?",
 "why": "Many projects spend most of their time collecting. The guide advises the reverse.",
-"opts": [
+"fields": [
 {
-"t": "Spend the least time collecting data, more analyzing it, and the most using it",
-"ok": true
-},
-{
-"t": "Collect data only at the top level of the organization, and none in the field",
-"ok": false
-},
-{
-"t": "Send all forms to the capital city, to be analyzed and used there",
-"ok": false
-},
-{
-"t": "Collect twice as much data, so that more can be analyzed and used",
-"ok": false
+"pre": "Spend the least time collecting data, more time analyzing it, and the most time",
+"post": "it.",
+"ans": [
+"using",
+"use"
+],
+"why": ""
 }
 ]
 },

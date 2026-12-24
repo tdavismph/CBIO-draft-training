@@ -567,6 +567,54 @@
 },
 "target": 100.0,
 "tol": 3.0
+},
+{
+"type": "flip",
+"comp": [
+"4.3"
+],
+"q": "Recall Module 4. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"In the planning ratios, how many households does one CHW serve?",
+"About 100",
+"Often one CHW for each community. Use your own figure after the census."
+],
+[
+"Why are Care Group Volunteers not paid?",
+"Their work is kept to three or four hours a week, close to home",
+"Paying a worker is appropriate from about eight hours a week."
+],
+[
+"Homes are far apart and workers travel on foot. What do you do to the ratios?",
+"Give each worker fewer households",
+"Then check that the project can fund the larger number of workers."
+],
+[
+"What happens to the staffing structure after the census?",
+"It is tested again and adjusted",
+"The census replaces every estimate with a count."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to build a staffing structure for your own area?",
+"why": "",
+"levels": [
+"Not yet",
+"With the job aid open",
+"For my own area",
+"Well enough to teach it"
+],
+"tips": [
+"Work through the practice for 30,000 people again, with the job aid beside you.",
+"Do the five steps for your own population, using the planning ratios.",
+"Put your structure through the five tests. Then show it to a colleague.",
+"Lead your team through the five steps at the next study session."
+]
 }
 ],
 "visual": {
@@ -679,47 +727,51 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "4.3"
 ],
 "q": "What is the greatest number of households one Care Group Volunteer should serve?",
 "why": "Fifteen is the ceiling. Ten to twelve works better.",
-"opts": [
+"fields": [
 {
-"t": "15",
-"ok": true
-},
-{
-"t": "30",
-"ok": false
-},
-{
-"t": "50",
-"ok": false
+"pre": "No more than",
+"post": "households.",
+"ans": [
+"15"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "4.3"
 ],
-"q": "How many volunteers should a Care Group have?",
-"why": "A group of 6 to 16 lets every volunteer take part in the lesson.",
-"opts": [
-{
-"t": "Between 6 and 16",
-"ok": true
-},
-{
-"t": "Between 2 and 4",
-"ok": false
-},
-{
-"t": "Between 25 and 40",
-"ok": false
-}
+"q": "Match each planning ratio to its figure.",
+"why": "These are starting points. Each project replaces them with its own figures after the census, and keeps inside the limits.",
+"pairs": [
+[
+"People in a household",
+"5"
+],
+[
+"Households for one CHW",
+"100"
+],
+[
+"CHWs for one supervisor",
+"8 to 10"
+],
+[
+"Enrolled women for one Care Group Volunteer",
+"8 to 15"
+],
+[
+"Volunteers in one Care Group",
+"6 to 16"
+]
 ]
 },
 {
@@ -767,24 +819,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "4.4"
 ],
 "q": "What is the furthest a Care Group Volunteer should have to walk to a household she serves?",
 "why": "If a home is further than about 45 minutes' walk, choose another volunteer who lives nearer.",
-"opts": [
+"fields": [
 {
-"t": "About 45 minutes",
-"ok": true
-},
-{
-"t": "About 3 hours",
-"ok": false
-},
-{
-"t": "There is no limit",
-"ok": false
+"pre": "About",
+"post": "minutes.",
+"ans": [
+"45"
+],
+"why": ""
 }
 ]
 },

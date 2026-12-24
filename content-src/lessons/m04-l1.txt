@@ -207,40 +207,27 @@ W: What if a community has no health committee? || Help the community form one, 
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-MCQ[4.1]: Who makes the scheduled home visits and keeps the registers in a CBIO+ maternal and child health project?
-+ The Community Health Worker
-- The Care Group Volunteer
-- The manager
-! The CHW is paid to do the work that takes many hours and needs records.
-MCQ[4.1]: What is the main work of a Care Group Volunteer?
-+ To pass one lesson at a time to nearby households and to report pregnancies, births and deaths
-- To treat sick children at home with medicines, and to refer those who do not get better
-- To supervise the Community Health Workers and to check their registers each month
-! The volunteer has a small job close to home: teaching and reporting.
-MCQ[4.1]: About how many CHWs does one supervisor support?
-+ Eight to ten
-- Two to three
-- Thirty to forty
+MATCH[4.1]: Match each role to its main work.
+Community Health Worker => Makes the scheduled home visits and keeps the registers
+Care Group Volunteer => Passes one lesson at a time to nearby households and reports pregnancies, births and deaths
+Supervisor => Works mostly in the field, watching work with a checklist and giving feedback
+Community health committee => Helps to choose volunteers and shares results with the community
+! Each level has its own work, and each supports the level below it. The committee stands beside the line and works with every level.
+BLANK[4.1]: About how many CHWs does one supervisor support?
+? Eight to ___ CHWs. = 10
 ! With about eight to ten CHWs, a supervisor can visit each one often enough.
 MCQ[4.1]: Where does a supervisor do most of his or her work?
 + In the field, watching work with a checklist and giving feedback
 - In the office, checking registers and typing reports
 - At the district health office, in meetings with partners
 ! Supervision means going with workers, watching, and coaching. Reports matter, but they are not the main work.
-MCQ[4.1]: Which of these is a role of the community health committee?
-+ Helping to choose volunteers and sharing results with the community
-- Paying the salaries of the CHWs and their supervisors
-- Attending births at the birthing center with the nurse
-! The committee is chosen by the community. It supports the workers and speaks for the community.
 MCQ[4.2]: About how many hours a week does a Care Group Volunteer generally work?
 + Three to four
 - Ten to twelve
 - Twenty or more
 ! Three to four hours a week is a fair amount to ask of a volunteer.
-MCQ[4.2]: At about how many hours a week is it appropriate to pay a worker?
-+ Eight hours or more
-- One hour
-- Only at forty hours
+BLANK[4.2]: At about how many hours a week is it appropriate to pay a worker?
+? ___ hours a week or more. = 8
 ! The course's guide is that work of eight hours a week or more should be paid.
 MCQ[4.2]: In one project area, volunteers were paid a small sum for each lesson. What happened?
 + Jealousy and rumors grew, and the payments had to stop
@@ -262,10 +249,8 @@ MCQ[4.5|M]: A manager wants volunteers to do more. What should the manager check
 - That the volunteers own a phone
 - That the volunteers have finished secondary school
 ! If volunteers are not paid, the job must stay small.
-MCQ[4.1]: In the cardiometabolic project, which role does the work of a Care Group Volunteer?
-+ The Leader Neighbor
-- The Community Health Officer
-- The Leader Neighbor Trainer
+BLANK[4.1]: In the cardiometabolic project, which role does the work of a Care Group Volunteer?
+? The Leader ___. = Neighbor / Neighbour
 ! The Leader Neighbor serves the households near her home. The Leader Neighbor Trainer leads the group, as the CHW does.
 
 == jobaid | Job aid
