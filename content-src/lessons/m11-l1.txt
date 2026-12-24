@@ -1,0 +1,228 @@
+comps: 11.1, 11.7
+source: Kittle BL. A Practical Guide to Conducting a Barrier Analysis, second edition. Helen Keller International, 2017. Lessons 2 to 5 and 11, and Annex 5: what a Barrier Analysis is; the Designing for Behavior Change framework; Doers and Non-Doers; the twelve determinants; the seven steps; the sample of 45 and 45; the time and people needed; the Doer/Non-Doer study; what to do when there are almost no Doers.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), p. 106, "Barrier analysis" (Davis 2004). Sillan D. CBIO Methodology Trainers Guide (2004), Module 4, Session B.
+source: CBIO Lecture Transcripts, Lecture 03, 11:50 to 12:25 (Mali): patients and community members mapped out the barriers for the team.
+source: Ira Stollak's Zoom meeting transcript, 25 November 2026, 17:35 to 17:37 (Tom Davis): the behavior must be known before it is studied; the mortality study and the KPC survey come first. Ira Stollak's comment 26 on the course outline: do not overload the team with research.
+unverified: The Kittle guide was read through a reading tool, in four parts and in paraphrase. Page references, the wording of definitions and the figures for time and staff (about two weeks for one behavior; 15 to 20 interviewers and supervisors; half a day of field work) should be checked against the guide.
+unverified: The four tests for choosing which behaviors to study (matters for mortality, low coverage, the reason is unknown, the team can act on the answer) were written for this lesson from Tom Davis's remarks and Ira Stollak's comment. For review by Tom Davis, who developed the method.
+unverified: The cases in the practice and the knowledge check are invented.
+
+== intro | Welcome
+V: icon | guide
+* An optional module, in four lessons
+* Why people do, or do not do, a behavior
+* Doers and Non-Doers
+* Which behaviors deserve a study
+N: Welcome to Module 11. This is an optional module, for managers, nurses and supervisors.
+Your home visits and group lessons promote behaviors: breastfeeding only, handwashing with soap, giving birth with a skilled attendant. Some families take them up. Many do not. Why?
+The usual answer is that they do not know enough. So projects teach more. Often that answer is wrong.
+Barrier Analysis is a short survey that finds out what really stands in the way. Tom Davis developed it, and it is now used around the world.
+This module has four lessons. This one explains what Barrier Analysis is and when to use it. The next three cover the questionnaire, the interviews and coding, and the results.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A survey shows that eight of ten mothers know that a baby should have only breast milk for six months. Only three of ten do it. What should the project do?
+MCQ[11.1]: Eight of ten mothers know about exclusive breastfeeding. Three of ten do it. What should the project do first?
++ Find out what stops the mothers who know and do not do it
+- Teach the benefits again, more often
+- Give up on this behavior
+- Tell mothers that it is the rule
+! Knowing is not the gap here. Something else stands in the way. Barrier Analysis is one way to find it.
+
+== teach | Knowing is not doing
+V: steps | A behavior is something a person does, that can be seen ; A barrier makes the behavior hard ; An enabler makes it easier ; To change a behavior, lower the barriers and strengthen the enablers
+* Lack of knowledge is usually not the biggest barrier
+* Planners often guess, and guess wrong
+* Ask the people themselves
+N: A behavior is something a person does, that another person could see. Washing hands with soap before preparing food is a behavior. Knowing that germs cause diarrhea is not.
+Between knowing and doing there are barriers. A barrier is anything that makes the behavior hard. There may be no soap near the cooking place. A mother-in-law may disapprove. The mother may simply forget.
+There are also enablers. An enabler is anything that makes the behavior easier. A husband who buys the soap. A neighbor who does it too.
+The Barrier Analysis guide makes a point that surprises many planners. Lack of knowledge is usually not the biggest barrier. Yet projects spend most of their effort on teaching benefits.
+Planners also guess. They sit in an office and decide why mothers do not do something. A project in Mali learned the other way. Patients and community members mapped out the barriers for the team, and the team built its program on what they said.
+Barrier Analysis is a disciplined way of asking the people themselves.
+
+== teach | Doers and Non-Doers
+V: compare | Doers: People in the group who do the behavior, About 45 are interviewed || Non-Doers: People in the same group who do not, About 45 are interviewed
+* Same questions to both groups
+* Look for answers that differ
+* An answer both groups give does not explain the difference
+N: The idea at the heart of the method is simple.
+In almost every community, some people already do the behavior. They are called Doers. Others, living in the same conditions, do not. They are called Non-Doers.
+Barrier Analysis asks both groups the same questions. Then it looks for the answers that differ.
+Suppose that eight of ten Doers say their husband approves, and only two of ten Non-Doers say so. The husband's approval matters here.
+Now suppose that eight of ten Doers say handwashing prevents diarrhea, and eight of ten Non-Doers say the same. Both groups know it. So this knowledge does not explain why one group acts and the other does not. Teaching it again will change little.
+This is why two groups are needed. If you asked only the Non-Doers, you would not know which of their answers matter.
+The guide recommends about 45 Doers and 45 Non-Doers. With fewer, important differences can be missed. With many more, the survey finds small differences that are not worth acting on.
+
+== teach | What the questions look for
+V: cascade | Always asked: Can I do it? Who approves? What good comes of it? What bad comes of it? ; Often added: access, reminders, risk, how serious, does it work, divine will, policy, culture
+| The four that are always studied | The question behind it |
+| Self-efficacy | Can I do this, with what I know and have? |
+| Social norms | Do the people who matter to me approve? |
+| Positive consequences | What good things happen if I do it? |
+| Negative consequences | What bad things happen if I do it? |
+N: What do the questions ask about? They ask about determinants. A determinant is a kind of reason that shapes whether a person does a behavior.
+The guide lists twelve. Four are studied every time, because they are most often found to matter for health and nutrition behaviors.
+The first is self-efficacy. It is the person's belief that she can do the behavior, with the knowledge, skills and things she has now.
+The second is social norms. Do the people who matter to her think she should do it?
+The third is positive consequences. What good things does she expect if she does it?
+The fourth is negative consequences. What bad things does she expect?
+Eight more can be added: access to what is needed, reminders, how much at risk she feels, how serious she thinks the problem is, whether she believes the behavior works, what she believes God wants, laws and rules, and culture. The next lesson takes each in turn.
+A short survey with only the first four is called a Doer and Non-Doer study. A Barrier Analysis asks the four, and as many of the other eight as fit.
+
+== teach | Seven steps
+V: steps | 1. Write the behavior statement ; 2. Write the screening questions ; 3. Write, translate and test the questionnaire ; 4. Organize the field work ; 5. Interview Doers and Non-Doers ; 6. Code, count and compare the answers ; 7. Use the results to plan activities
+* About two weeks for one behavior
+* Half a day of interviews
+* About 15 to 20 interviewers and supervisors
+N: The guide sets out seven steps.
+One. Write the behavior statement. It says exactly who should do what.
+Two. Write the screening questions. They sort each person into Doer or Non-Doer.
+Three. Write the questionnaire, translate it and test it.
+Four. Organize the field work. Train interviewers, choose communities, obtain permission, make copies, arrange transport.
+Five. Interview the Doers and the Non-Doers.
+Six. Code the answers, count them, and compare the two groups.
+Seven. Use the results to plan activities.
+How much work is this? The guide suggests about two weeks in all for one behavior. Translation takes the longest. The interviews themselves can be done in half a day, by a team of about fifteen to twenty interviewers and supervisors. Each interview takes about fifteen to twenty minutes.
+That is small for a survey. It is still two weeks of a team's attention, for one behavior. So a project cannot study everything.
+
+== teach | When to use it, and when not
+V: steps | First: the mortality study shows what children and mothers die of ; Then: the team chooses interventions and behaviors ; Then: the KPC survey shows which behaviors are rare ; Then: Barrier Analysis asks why, for a few of them
+| Study a behavior when | Do not study it when |
+| It matters for the deaths you want to prevent | It has little to do with your priorities |
+| Few people do it | Most people already do it |
+| You do not know why | The reason is plain, such as no vaccine at the health post |
+| You can act on the answer | You could not change your activities anyway |
+N: When should a project do a Barrier Analysis?
+Tom Davis puts the order plainly. You need to know what behavior you are studying. So first decide which interventions will bring down deaths. The mortality study of Module 8 shows what children and mothers die of. The team then chooses its interventions and the behaviors that go with them. The KPC survey of Module 10 shows which of those behaviors are rare. Only then does Barrier Analysis ask why.
+Not every behavior deserves a study. Ira Stollak warns against loading a team with research. This course suggests four tests.
+Does the behavior matter for the deaths you want to prevent?
+Do few people do it?
+Is the reason unknown? Sometimes it is plain. If the health post has no vaccine, you do not need a survey to learn why children are not vaccinated.
+Can you act on the answer?
+Choose two or three behaviors that pass all four. Study them one at a time.
+One more limit. Barrier Analysis needs Doers. If a behavior is so new that almost no one does it, the guide advises another method, such as asking a few families to try the practice and report what happened.
+
+== practice | Practice: is it a barrier, an enabler, or neither?
+V: icon | question
+N: A team asks about giving birth at the health center. Sort each finding.
+SORT[11.1]: Sort each finding about giving birth at the health center.
+@ Likely a barrier to act on | Likely an enabler to strengthen | Does not explain the difference
+A: Non-Doers far more often say the midwife is rude
+A: Non-Doers far more often say they cannot find transport at night
+B: Doers far more often say their husband approves
+B: Doers far more often say a neighbor went with them
+C: Both groups say that birth at the center is safer for the baby
+C: Both groups say the center is clean
+! An answer that one group gives far more often than the other points to a barrier or an enabler. An answer both groups give equally does not explain why one group acts.
+MCQ[11.1]: Why does Barrier Analysis interview Doers as well as Non-Doers?
++ To see which answers differ between the two groups
+- To praise the Doers
+- To double the size of the survey
+- Because Doers are easier to find
+! Without Doers you cannot tell which of the Non-Doers' answers matter.
+
+== practice | Practice: which behaviors deserve a study?
+V: scene | review
+N: You manage a project. The KPC survey is in. Your supervisors each want a study. Choose what you do.
+SCEN[11.7]: Six requests
+# start: The supervisors list six behaviors: exclusive breastfeeding (31 percent), handwashing with soap (22 percent), birth at the health center (38 percent), measles vaccination (58 percent, and the health post has had no vaccine for four months), sleeping under a bed net (84 percent), and care-seeking for fast breathing (35 percent). :: A supervisor :: "Let us do a Barrier Analysis on all six this quarter."
+> "Six studies would take the team out of the field for most of the quarter. Let us choose two or three, by what matters most for deaths here." -> choose
+> "Good. Six studies, beginning Monday." -> all
+# all (bad): The team stops visiting :: Twelve weeks of translation, interviews and counting. Home visits fall behind. The results arrive together, and no one has time to change six sets of lessons.
+# choose: Half of the child deaths in your mortality study were in the first month, and pneumonia was the leading cause after that. :: The supervisor :: "Then which do we drop? And surely vaccination, at 58 percent, needs a study?"
+> "Bed nets are already at 84 percent. For vaccination we know the reason: no vaccine. That is a matter to raise with the district. We study birth at the health center and care-seeking for fast breathing first." -> good
+> "Vaccination and bed nets first, since those have the clearest figures." -> wrong
+# wrong (bad): Two studies, little learned :: The bed net study finds almost no Non-Doers to interview. The vaccination study confirms that there was no vaccine. The causes behind most deaths have not been looked at.
+# good (good): Two studies that can change the program :: The team studies the two behaviors tied to the deaths it found, one after the other. The lack of vaccine goes to the district health office. Breastfeeding and handwashing are placed next in line.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if we cannot find 45 Doers? || The guide allows about twice as many Non-Doers, such as 30 Doers and 60 Non-Doers, with the results worked out on its spreadsheet. If there are almost no Doers at all, use another method.
+W: What if we have no time for two weeks of study? || Consider the shorter Doer and Non-Doer study, with only the four main determinants. Or ask whether another project nearby has already studied the same behavior among similar families.
+W: What if the team is sure it already knows the reason? || Then write the reason down before the study. Teams are often surprised. If the study agrees, you have lost little. If it does not, you have saved months of the wrong lessons.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[11.1]: What is Barrier Analysis for?
++ Finding what stops people from doing a behavior, and what helps them
+- Counting how many people do a behavior
+- Measuring death rates
+- Testing what mothers know
+! It asks why. The KPC survey counts how many.
+MCQ[11.1]: Who are the Doers?
++ People in the group who already do the behavior
+- The interviewers
+- The project's staff
+- People who promise to do the behavior
+! Non-Doers are people in the same group who do not do it.
+MCQ[11.1]: Both Doers and Non-Doers say that handwashing prevents diarrhea. What does this tell the team?
++ This knowledge does not explain why one group washes and the other does not
+- The team should teach it more
+- The survey has failed
+- Handwashing does not prevent diarrhea
+! Look for answers that differ between the groups.
+MCQ[11.1]: About how many people does the guide recommend interviewing?
++ About 45 Doers and 45 Non-Doers
+- 10 of each
+- 300 mothers chosen at random
+- Every household
+! About 90 interviews in all.
+MCQ[11.1]: Which four determinants are studied every time?
++ Self-efficacy, social norms, positive consequences and negative consequences
+- Age, sex, income and schooling
+- Access, policy, culture and divine will
+- Knowledge, attitude, practice and coverage
+! The other eight are added as they fit the behavior.
+MCQ[11.1]: What does the guide say about lack of knowledge?
++ It is usually not the biggest barrier
+- It is always the main barrier
+- It cannot be studied
+- It matters only for men
+! Planners often put too much effort into teaching benefits.
+MCQ[11.1]: Where does Barrier Analysis come in the order of a project's studies?
++ After the mortality study, the choice of interventions and the KPC survey
+- Before anything else
+- Only at the final evaluation
+- In place of the census
+! You need to know which behavior you are studying, and that few people do it.
+ORDER[11.1]: Put these steps of a Barrier Analysis in order.
+1. Write the behavior statement
+2. Write the screening questions
+3. Write, translate and test the questionnaire
+4. Interview Doers and Non-Doers
+5. Code, count and compare the answers
+6. Use the results to plan activities
+! The behavior comes first. Everything else depends on saying exactly who should do what.
+MCQ[11.7]: Nine of ten families already sleep under a bed net. Should the project do a Barrier Analysis on this behavior?
++ No. Most people already do it, and Non-Doers would be hard to find
+- Yes, since the figure is high
+- Yes, every behavior needs a study
+- Only if a funder asks
+! Study behaviors that few people do and that matter for the deaths you want to prevent.
+MCQ[11.7]: Few children are vaccinated, and the health post has had no vaccine for months. What should the team do?
++ Raise the supply problem with the district. A survey is not needed to find the reason
+- Do a Barrier Analysis
+- Teach mothers the benefits of vaccines
+- Stop promoting vaccination
+! When the reason is plain, act on it.
+MCQ[11.7]: A team has time for two studies this year. Which pair should it choose?
++ Two rare behaviors linked to the leading causes of death in its area
+- The two behaviors with the highest coverage
+- The two that are easiest to ask about
+- Whichever the newest staff member suggests
+! Matters for deaths, few do it, the reason is unknown, and the team can act.
+MCQ[11.7]: Almost no one in the area does a new behavior. What does the guide advise?
++ Another method, since Barrier Analysis needs Doers to compare
+- Interview Non-Doers only
+- Invent the Doers' answers
+- Interview 90 Non-Doers and call half of them Doers
+! One other method asks a few families to try the practice and report back.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 11 has the seven steps, the twelve determinants and the four tests for choosing a behavior to study.
+In the next lesson you will write a behavior statement and look at the questionnaire.

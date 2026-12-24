@@ -1,0 +1,224 @@
+comps: 11.4
+source: Kittle BL. A Practical Guide to Conducting a Barrier Analysis, second edition. Helen Keller International, 2017. Lessons 5, 10, 11 and 12: the sample and where it is drawn; the number of interviewers and supervisors; rules for interviewers and common errors; probing; coding answers into categories; counting each person once for a code; the totals of Doers and Non-Doers as the base for percentages.
+unverified: The Kittle guide was read through a reading tool, in four parts and in paraphrase. The figures (5 Doers and 5 Non-Doers from each of 9 communities as an example; one supervisor for four to five interviewers; codes built from answers found on two or more questionnaires; interviews of 15 to 20 minutes) should be checked against the guide. The guide's full list of dos and don'ts for interviewers and its list of probes were not visible to the reading tool.
+unverified: The answers to be coded in the practice and the knowledge check are invented, on the guide's pattern of a coding exercise.
+unverified: The advice to code as a group on the same day as the interviews summarizes the guide's method as a classroom activity. The guide's finger-count method of tallying is described in simplified form.
+
+== intro | Welcome back
+V: icon | guide
+* Who is interviewed, and where
+* How to ask, and how to probe
+* Turning many answers into a few codes
+* Counting each group
+N: Welcome back. You have a behavior statement and a tested questionnaire. Now the team goes to the field.
+This lesson covers two skills.
+The first is the interview. A Barrier Analysis depends on open questions, and open questions depend on the interviewer. You will see how to ask, how to probe, and what to avoid.
+The second is coding. Ninety people will give several hundred answers in their own words. Coding turns them into a short list that can be counted.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+An interviewer asks, "What makes it difficult for you to wash your hands with soap?" The mother is silent for a moment. What should the interviewer do?
+MCQ[11.4]: The mother is silent after an open question. What should the interviewer do?
++ Wait, and give her time to think
+- Suggest an answer, such as "Is it the cost of soap?"
+- Move to the next question
+- Repeat the question more loudly
+! Suggesting an answer puts the interviewer's idea on the form. Silence usually means she is thinking.
+
+== teach | Who is interviewed, and where
+V: steps | About 45 Doers and 45 Non-Doers ; From several communities, not one ; For example, 5 and 5 from each of 9 communities ; Each interviewer talks with both Doers and Non-Doers ; One supervisor for every four or five interviewers
+* Not a random sample
+* A mix of places: near and far from the health center
+* One person, one behavior
+N: A Barrier Analysis is not a survey of coverage. It does not need a random sample. It needs enough Doers and enough Non-Doers from the Priority Group, found in a sensible mix of places.
+The guide recommends about 45 of each. Small differences do not matter: 42 and 47 will do.
+Draw them from several communities, not one. For example, five Doers and five Non-Doers from each of nine communities. Choose communities that are fairly easy to reach, some near the health center and some far, and that reflect the main groups of people in the area.
+Each interviewer should talk with both Doers and Non-Doers. If one interviewer met only Doers, her way of asking could look like a difference between the groups.
+Plan one supervisor for every four or five interviewers. The supervisor checks each form before the team leaves the community.
+Ask one person about one behavior only. If the project is studying two behaviors, use different people for each.
+One caution from the guide. A team once could not find any Non-Doers for birth at a health facility. A local leader was fining families for home births, so no one would admit to one. Ask about local rules before you choose where to go.
+
+== teach | The interview
+V: scene | visit
+| Do | Do not |
+| Interview one person, alone if possible | Interview a group together |
+| Read the introduction and each question as written | Explain or reword the question |
+| Wait. Then ask "What else?" | Suggest answers or give examples |
+| Write what she says, in her words | React to answers, or give advice |
+| Ask her to explain an unclear answer | Write her name |
+* About 15 to 20 minutes
+* Classify her first, then ask Section B
+N: Interviews are held one person at a time. The guide prefers this to a group discussion, because in a group people follow the first speaker.
+Begin with the introduction, read as written. Ask the screening questions. Classify the person as Doer, Non-Doer or not to be interviewed, and tick the box. Then ask the research questions for her group.
+Read each question as it is written. Do not explain it in other words, and do not give examples. An example becomes the answer.
+After an open question, wait. Give her time to think. When she has answered, ask, "What else?" Ask again until she has nothing to add. This is called probing. Most of what the study learns comes from the second and third answers.
+If an answer is unclear, ask her to say more. "It is hard" tells you nothing. "It is hard because the soap is kept in the house and I cook outside" tells you what to change.
+If an answer does not fit the question, do not write it there. Ask the question again.
+Write what she says, in her words, quickly and so that others can read it.
+Do not react. Do not praise an answer or look surprised. And do not teach during the interview. Advice can wait until the end.
+The guide trains interviewers by practice in threes: one asks, one answers, and one observes with a checklist. You know that method from Module 17.
+
+== teach | What coding is
+V: steps | Read all the answers to one question ; Put answers with the same meaning together ; Give each group a short label, in the people's own words ; Count how many Doers and how many Non-Doers gave it
+| What three mothers said | Code |
+| "The soap is right by the cooking stones." | Soap kept near the cooking place |
+| "I keep soap beside the fire." | Soap kept near the cooking place |
+| "My husband buys soap every market day." | Husband buys the soap |
+* A code is a short label for answers with the same meaning
+* Be specific
+* The same code only when you are sure the meaning is the same
+N: After the interviews, the team has ninety forms. Under each open question there are a hundred or more answers, each in different words. To compare Doers with Non-Doers, you must be able to count. Coding makes that possible.
+To code is to put answers with the same meaning together, and to give each group a short label. The label is the code.
+One mother says, "The soap is right by the cooking stones." Another says, "I keep soap beside the fire." They mean the same thing. The code might be: soap kept near the cooking place.
+A third says, "My husband buys soap every market day." That is a different meaning, and a different code.
+The guide gives rules.
+Use the people's own words for the label where you can.
+Be specific. "Access" is too vague to act on. "No water near the cooking place" tells you what to do.
+Give two answers the same code only when you are reasonably sure they mean the same thing. If in doubt, keep them apart. You can join codes later. You cannot split them without reading every form again.
+Make a code for an answer that appears on two or more forms. An answer given by one person alone is not counted.
+
+== teach | Counting the codes
+V: steps | Count the Doer forms and the Non-Doer forms: these are the totals ; Take one question at a time ; Code the Doers' answers first ; Then the Non-Doers', with the same codes, adding new ones as needed ; A person counts once for a code
+| "What makes it easier?" | Doers (of 45) | Non-Doers (of 45) |
+| Soap kept near the cooking place | 27 | 9 |
+| Husband buys the soap | 12 | 10 |
+| Water close to the house | 20 | 18 |
+* Code as a team, the same day
+* Each interviewer reads her own forms
+N: The guide codes as a team, on the day of the interviews or the day after, while the interviewers still remember what people meant.
+First, count the forms. How many Doers were interviewed, and how many Non-Doers? Write the two totals down. Every percentage will be worked out from them.
+Then take one question at a time. Begin with the Doers. Each interviewer reads out the answers on her own forms, since she can read her own writing. The group agrees on a code for each kind of answer and writes the list where all can see.
+Then count. For each code, how many Doers gave an answer of that kind?
+Next, do the same for the Non-Doers, using the same list of codes. Add a new code when Non-Doers say something the Doers did not.
+One rule prevents a common mistake. A person counts once for a code. If one mother says, "Soap is by the fire, and I keep a piece near the pots too", that is one person giving the code "soap kept near the cooking place". It is not two.
+One person can still count under several different codes for the same question, if she gave several different answers.
+The result is a table like the one shown: each code, with the number of Doers and the number of Non-Doers who gave it. In the next lesson you turn those numbers into findings.
+
+== practice | Practice: code the answers
+V: icon | clipboard
+N: Mothers were asked, "What makes it difficult for you to wash your hands with soap before preparing food?" Sort each answer under its code.
+SORT[11.4]: Sort each answer under its code.
+@ No soap in the house | Forgets | Water is far away
+A: "We finish the soap and there is none until market day."
+A: "Soap is for washing clothes. There is none left for hands."
+A: "We do not buy soap."
+B: "I am in a hurry and it does not come to mind."
+B: "I only think of it after I have started cooking."
+C: "The well is a long walk. I save the water for cooking."
+C: "In the dry season I must fetch water from the river."
+! Answers with the same meaning share a code, whatever the words. Each code is specific enough to act on.
+MCQ[11.4]: A mother says, "It is hard." What should the interviewer have done?
++ Asked her to say more about what makes it hard
+- Written "It is hard" and moved on
+- Chosen the most likely code herself
+- Left the question blank
+! An answer that cannot be coded is lost. Ask her to explain, in the interview.
+MCQ[11.4]: One mother says, "My husband complains that I use too much soap, and he says soap is for clothes." How is she counted?
++ Once, under "husband disapproves"
+- Twice, under "husband disapproves"
+- Not at all
+- Once for each word
+! A person counts once for a code, however many ways she says it.
+
+== practice | Practice: a day of interviews
+V: scene | census
+N: You supervise four interviewers on the day of the study. Choose what you do.
+SCEN[11.4]: Checking the forms
+# start: At midday you look through the forms. One interviewer has six forms, all Doers. Under most open questions she has one short answer, such as "soap" or "time". :: The interviewer :: "The mothers do not say much. Shall I go on?"
+> "Let us look at one form together. After each answer, did you ask 'What else?' And what did she mean by 'time'?" -> coach
+> "Yes, go on. We need the numbers." -> goon
+# goon (bad): Forms that cannot be coded :: By evening she has fifteen forms with one-word answers. At coding, no one can say what "time" or "soap" meant. A sixth of the study is lost.
+# coach: She says she did not probe, because she did not want to tire the mothers. You practise two questions with her. :: The interviewer :: "And should I keep to the Doers? They are easier to find near the market."
+> "No. Each of us interviews both groups. This afternoon, look for Non-Doers, and I will come with you for the first two." -> good
+> "Yes, you take the Doers and the others take the Non-Doers." -> split
+# split (bad): A difference made by the interviewer :: Her Doers give short answers and the others' Non-Doers give long ones. At counting, Non-Doers seem to name many more barriers. No one can tell whether the difference is real.
+# good (good): Forms the team can use :: Her afternoon forms have three or four clear answers to each open question, from Doers and Non-Doers. You check every form before the team leaves, and send one interviewer back to ask a mother what she meant.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if other family members gather during the interview? || Ask politely to speak with the mother alone, and explain that the questions are short. If that is not possible, note on the form who was present.
+W: What if the mother asks the interviewer what the right answer is? || Say that there is no right answer and that you want to know what she thinks. If she has questions about health, answer them at the end.
+W: What if two coders disagree about whether two answers mean the same? || Keep them as two codes for now. The interviewer who heard the answer says what the person meant. Codes can be joined later if the counts show the same pattern.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[11.4]: What is a code?
++ A short label for answers that have the same meaning
+- A secret number for each mother
+- The number of the household
+- A mark given to the interviewer
+! Coding turns many answers in different words into a short list that can be counted.
+MCQ[11.4]: Two answers: "My mother-in-law says it wastes soap" and "My husband's mother does not like it." How should they be coded?
++ Together, as "mother-in-law disapproves"
+- Separately, since the words differ
+- Under "no soap in the house"
+- They should not be coded
+! The same meaning takes the same code.
+MCQ[11.4]: Which code is specific enough to act on?
++ "No water near the cooking place"
+- "Access"
+- "Problems"
+- "Resources"
+! A vague code does not tell the team what to change.
+MCQ[11.4]: A mother gives three different answers to one question. How is she counted?
++ Once under each of the three codes
+- Once only, under her first answer
+- Three times under one code
+- Not at all
+! One person can count under several codes, and once only for each.
+MCQ[11.4]: What is counted before any coding begins?
++ The number of Doer forms and the number of Non-Doer forms
+- The number of words on each form
+- The number of households in the area
+- The number of interviewers
+! These totals are the base for every percentage.
+MCQ[11.4]: Why should each interviewer talk with both Doers and Non-Doers?
++ So that one person's way of asking does not look like a difference between the groups
+- So that she walks less
+- So that the forms are easier to sort
+- Because Doers are shy
+! Mix the groups among the interviewers.
+MCQ[11.4]: What is probing?
++ Asking "What else?" until the person has nothing to add
+- Suggesting answers
+- Asking the same question of the neighbors
+- Checking the soap
+! Most of what the study learns comes from the second and third answers.
+MCQ[11.4]: Which of these is an interviewer's error?
++ Giving an example of an answer
+- Waiting in silence
+- Reading the question as written
+- Asking the mother to explain
+! An example becomes the answer.
+MCQ[11.4]: Why does the guide prefer interviews with one person at a time to a group discussion?
++ In a group, people tend to follow the first speaker
+- Groups take less time
+- Groups are not allowed
+- One person gives shorter answers
+! Each person's own reasons are what the study needs.
+MCQ[11.4]: From where should the 45 Doers and 45 Non-Doers be drawn?
++ From several communities, near and far from the health center
+- From one community
+- From the project's staff
+- From the health center's waiting room only
+! A mix of places gives a fuller picture of the Priority Group.
+MCQ[11.4]: Only one mother out of ninety mentions a certain reason. What does the guide do with it?
++ It is not made into a code
+- It becomes the main finding
+- It is counted as ten
+- The study is repeated
+! Codes are made from answers found on two or more forms.
+MCQ[11.4]: When should the team code the answers?
++ Together, on the day of the interviews or soon after, while interviewers remember what people meant
+- A month later, by one person
+- Never
+- Before the interviews
+! The interviewer who heard the answer can say what was meant.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 11 has the rules for interviewers and the steps of coding.
+In the next lesson you will compare Doers with Non-Doers, find the answers that matter, and turn them into activities.

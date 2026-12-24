@@ -1,0 +1,1491 @@
+[
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "What is Barrier Analysis for?",
+"why": "It asks why. The KPC survey counts how many.",
+"opts": [
+{
+"t": "Finding what stops people from doing a behavior, and what helps them",
+"ok": true
+},
+{
+"t": "Counting how many people do a behavior",
+"ok": false
+},
+{
+"t": "Measuring death rates",
+"ok": false
+},
+{
+"t": "Testing what mothers know",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Who are the Doers?",
+"why": "Non-Doers are people in the same group who do not do it.",
+"opts": [
+{
+"t": "People in the group who already do the behavior",
+"ok": true
+},
+{
+"t": "The interviewers",
+"ok": false
+},
+{
+"t": "The project's staff",
+"ok": false
+},
+{
+"t": "People who promise to do the behavior",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Both Doers and Non-Doers say that handwashing prevents diarrhea. What does this tell the team?",
+"why": "Look for answers that differ between the groups.",
+"opts": [
+{
+"t": "This knowledge does not explain why one group washes and the other does not",
+"ok": true
+},
+{
+"t": "The team should teach it more",
+"ok": false
+},
+{
+"t": "The survey has failed",
+"ok": false
+},
+{
+"t": "Handwashing does not prevent diarrhea",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "About how many people does the guide recommend interviewing?",
+"why": "About 90 interviews in all.",
+"opts": [
+{
+"t": "About 45 Doers and 45 Non-Doers",
+"ok": true
+},
+{
+"t": "10 of each",
+"ok": false
+},
+{
+"t": "300 mothers chosen at random",
+"ok": false
+},
+{
+"t": "Every household",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Which four determinants are studied every time?",
+"why": "The other eight are added as they fit the behavior.",
+"opts": [
+{
+"t": "Self-efficacy, social norms, positive consequences and negative consequences",
+"ok": true
+},
+{
+"t": "Age, sex, income and schooling",
+"ok": false
+},
+{
+"t": "Access, policy, culture and divine will",
+"ok": false
+},
+{
+"t": "Knowledge, attitude, practice and coverage",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "What does the guide say about lack of knowledge?",
+"why": "Planners often put too much effort into teaching benefits.",
+"opts": [
+{
+"t": "It is usually not the biggest barrier",
+"ok": true
+},
+{
+"t": "It is always the main barrier",
+"ok": false
+},
+{
+"t": "It cannot be studied",
+"ok": false
+},
+{
+"t": "It matters only for men",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.1"
+],
+"q": "Where does Barrier Analysis come in the order of a project's studies?",
+"why": "You need to know which behavior you are studying, and that few people do it.",
+"opts": [
+{
+"t": "After the mortality study, the choice of interventions and the KPC survey",
+"ok": true
+},
+{
+"t": "Before anything else",
+"ok": false
+},
+{
+"t": "Only at the final evaluation",
+"ok": false
+},
+{
+"t": "In place of the census",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "order",
+"comp": [
+"11.1"
+],
+"q": "Put these steps of a Barrier Analysis in order.",
+"why": "The behavior comes first. Everything else depends on saying exactly who should do what.",
+"steps": [
+"Write the behavior statement",
+"Write the screening questions",
+"Write, translate and test the questionnaire",
+"Interview Doers and Non-Doers",
+"Code, count and compare the answers",
+"Use the results to plan activities"
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "Nine of ten families already sleep under a bed net. Should the project do a Barrier Analysis on this behavior?",
+"why": "Study behaviors that few people do and that matter for the deaths you want to prevent.",
+"opts": [
+{
+"t": "No. Most people already do it, and Non-Doers would be hard to find",
+"ok": true
+},
+{
+"t": "Yes, since the figure is high",
+"ok": false
+},
+{
+"t": "Yes, every behavior needs a study",
+"ok": false
+},
+{
+"t": "Only if a funder asks",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "Few children are vaccinated, and the health post has had no vaccine for months. What should the team do?",
+"why": "When the reason is plain, act on it.",
+"opts": [
+{
+"t": "Raise the supply problem with the district. A survey is not needed to find the reason",
+"ok": true
+},
+{
+"t": "Do a Barrier Analysis",
+"ok": false
+},
+{
+"t": "Teach mothers the benefits of vaccines",
+"ok": false
+},
+{
+"t": "Stop promoting vaccination",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "A team has time for two studies this year. Which pair should it choose?",
+"why": "Matters for deaths, few do it, the reason is unknown, and the team can act.",
+"opts": [
+{
+"t": "Two rare behaviors linked to the leading causes of death in its area",
+"ok": true
+},
+{
+"t": "The two behaviors with the highest coverage",
+"ok": false
+},
+{
+"t": "The two that are easiest to ask about",
+"ok": false
+},
+{
+"t": "Whichever the newest staff member suggests",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.7"
+],
+"q": "Almost no one in the area does a new behavior. What does the guide advise?",
+"why": "One other method asks a few families to try the practice and report back.",
+"opts": [
+{
+"t": "Another method, since Barrier Analysis needs Doers to compare",
+"ok": true
+},
+{
+"t": "Interview Non-Doers only",
+"ok": false
+},
+{
+"t": "Invent the Doers' answers",
+"ok": false
+},
+{
+"t": "Interview 90 Non-Doers and call half of them Doers",
+"ok": false
+}
+],
+"lesson": "m11-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "What are the three parts of a behavior statement?",
+"why": "Who does what, and how, when, where or how often.",
+"opts": [
+{
+"t": "The Priority Group, an action verb in the present, and the details",
+"ok": true
+},
+{
+"t": "The problem, the cause and the solution",
+"ok": false
+},
+{
+"t": "The goal, the budget and the date",
+"ok": false
+},
+{
+"t": "The Doers, the Non-Doers and the interviewers",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "Which of these is a behavior?",
+"why": "A behavior is an action that another person could see.",
+"opts": [
+{
+"t": "Giving a child with diarrhea oral rehydration solution",
+"ok": true
+},
+{
+"t": "Knowing that oral rehydration solution helps",
+"ok": false
+},
+{
+"t": "Believing that diarrhea is serious",
+"ok": false
+},
+{
+"t": "Being aware of dehydration",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "Who is the Priority Group?",
+"why": "Those who support or block the behavior are the Influencing Group.",
+"opts": [
+{
+"t": "The people who should do the behavior, or who make sure a child does",
+"ok": true
+},
+{
+"t": "The people who approve or disapprove",
+"ok": false
+},
+{
+"t": "The project's staff",
+"ok": false
+},
+{
+"t": "The interviewers",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "In the classification table, who is a Doer?",
+"why": "A Non-Doer fails any one condition.",
+"opts": [
+{
+"t": "A person who meets every condition of the behavior statement",
+"ok": true
+},
+{
+"t": "A person who meets at least one condition",
+"ok": false
+},
+{
+"t": "A person who says she agrees with the behavior",
+"ok": false
+},
+{
+"t": "Anyone the interviewer chooses",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "Which screening question follows the guide's rules?",
+"why": "Closed, about the person herself, about a set time, and not leading.",
+"opts": [
+{
+"t": "\"Yesterday, did you wash your hands before preparing food?\"",
+"ok": true
+},
+{
+"t": "\"Do people here wash their hands?\"",
+"ok": false
+},
+{
+"t": "\"You always use soap, don't you?\"",
+"ok": false
+},
+{
+"t": "\"Why is handwashing important?\"",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "What does it mean to relax the definition of the behavior?",
+"why": "Relax it only as far as needed. The project still promotes the full behavior.",
+"opts": [
+{
+"t": "To accept a slightly easier version on the day of the study only, so that enough Doers can be found",
+"ok": true
+},
+{
+"t": "To promote an easier behavior from now on",
+"ok": false
+},
+{
+"t": "To count Non-Doers as Doers",
+"ok": false
+},
+{
+"t": "To drop the screening questions",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.3"
+],
+"q": "Which determinant asks \"Who approves, and who disapproves?\"",
+"why": "Social norms are about the people who matter to the person.",
+"opts": [
+{
+"t": "Social norms",
+"ok": true
+},
+{
+"t": "Self-efficacy",
+"ok": false
+},
+{
+"t": "Access",
+"ok": false
+},
+{
+"t": "Severity",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.3"
+],
+"q": "What is self-efficacy?",
+"why": "It is asked with two questions: what makes it easy, and what makes it difficult.",
+"opts": [
+{
+"t": "A person's belief that she can do the behavior with the knowledge, skills and things she has",
+"ok": true
+},
+{
+"t": "Her belief that the problem is serious",
+"ok": false
+},
+{
+"t": "Her income",
+"ok": false
+},
+{
+"t": "The approval of her family",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.3"
+],
+"q": "\"If you wash your hands with soap, how likely is it that your child will avoid diarrhea?\" Which determinant is this?",
+"why": "Susceptibility asks how likely the problem is. Action efficacy asks whether the behavior prevents it.",
+"opts": [
+{
+"t": "Action efficacy: whether the behavior works",
+"ok": true
+},
+{
+"t": "Susceptibility: whether she feels at risk",
+"ok": false
+},
+{
+"t": "Cues for action",
+"ok": false
+},
+{
+"t": "Policy",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.3"
+],
+"q": "Which determinants are asked with open questions?",
+"why": "The other eight are mostly closed questions with set answers.",
+"opts": [
+{
+"t": "The four main ones: self-efficacy, social norms, positive and negative consequences",
+"ok": true
+},
+{
+"t": "All twelve",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "Only divine will and culture",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.3"
+],
+"q": "What is a cue for action?",
+"why": "The question asks how difficult it is to remember.",
+"opts": [
+{
+"t": "A reminder to do the behavior",
+"ok": true
+},
+{
+"t": "A law about the behavior",
+"ok": false
+},
+{
+"t": "A reward for the behavior",
+"ok": false
+},
+{
+"t": "A person who disapproves",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.2"
+],
+"q": "With how many people does the guide suggest testing the questionnaire before copying it?",
+"why": "Test in the local language, correct, and then copy.",
+"opts": [
+{
+"t": "Six to ten people from the Priority Group",
+"ok": true
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "All ninety",
+"ok": false
+},
+{
+"t": "Two members of staff",
+"ok": false
+}
+],
+"lesson": "m11-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "What is a code?",
+"why": "Coding turns many answers in different words into a short list that can be counted.",
+"opts": [
+{
+"t": "A short label for answers that have the same meaning",
+"ok": true
+},
+{
+"t": "A secret number for each mother",
+"ok": false
+},
+{
+"t": "The number of the household",
+"ok": false
+},
+{
+"t": "A mark given to the interviewer",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Two answers: \"My mother-in-law says it wastes soap\" and \"My husband's mother does not like it.\" How should they be coded?",
+"why": "The same meaning takes the same code.",
+"opts": [
+{
+"t": "Together, as \"mother-in-law disapproves\"",
+"ok": true
+},
+{
+"t": "Separately, since the words differ",
+"ok": false
+},
+{
+"t": "Under \"no soap in the house\"",
+"ok": false
+},
+{
+"t": "They should not be coded",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Which code is specific enough to act on?",
+"why": "A vague code does not tell the team what to change.",
+"opts": [
+{
+"t": "\"No water near the cooking place\"",
+"ok": true
+},
+{
+"t": "\"Access\"",
+"ok": false
+},
+{
+"t": "\"Problems\"",
+"ok": false
+},
+{
+"t": "\"Resources\"",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "A mother gives three different answers to one question. How is she counted?",
+"why": "One person can count under several codes, and once only for each.",
+"opts": [
+{
+"t": "Once under each of the three codes",
+"ok": true
+},
+{
+"t": "Once only, under her first answer",
+"ok": false
+},
+{
+"t": "Three times under one code",
+"ok": false
+},
+{
+"t": "Not at all",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "What is counted before any coding begins?",
+"why": "These totals are the base for every percentage.",
+"opts": [
+{
+"t": "The number of Doer forms and the number of Non-Doer forms",
+"ok": true
+},
+{
+"t": "The number of words on each form",
+"ok": false
+},
+{
+"t": "The number of households in the area",
+"ok": false
+},
+{
+"t": "The number of interviewers",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Why should each interviewer talk with both Doers and Non-Doers?",
+"why": "Mix the groups among the interviewers.",
+"opts": [
+{
+"t": "So that one person's way of asking does not look like a difference between the groups",
+"ok": true
+},
+{
+"t": "So that she walks less",
+"ok": false
+},
+{
+"t": "So that the forms are easier to sort",
+"ok": false
+},
+{
+"t": "Because Doers are shy",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "What is probing?",
+"why": "Most of what the study learns comes from the second and third answers.",
+"opts": [
+{
+"t": "Asking \"What else?\" until the person has nothing to add",
+"ok": true
+},
+{
+"t": "Suggesting answers",
+"ok": false
+},
+{
+"t": "Asking the same question of the neighbors",
+"ok": false
+},
+{
+"t": "Checking the soap",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Which of these is an interviewer's error?",
+"why": "An example becomes the answer.",
+"opts": [
+{
+"t": "Giving an example of an answer",
+"ok": true
+},
+{
+"t": "Waiting in silence",
+"ok": false
+},
+{
+"t": "Reading the question as written",
+"ok": false
+},
+{
+"t": "Asking the mother to explain",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Why does the guide prefer interviews with one person at a time to a group discussion?",
+"why": "Each person's own reasons are what the study needs.",
+"opts": [
+{
+"t": "In a group, people tend to follow the first speaker",
+"ok": true
+},
+{
+"t": "Groups take less time",
+"ok": false
+},
+{
+"t": "Groups are not allowed",
+"ok": false
+},
+{
+"t": "One person gives shorter answers",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "From where should the 45 Doers and 45 Non-Doers be drawn?",
+"why": "A mix of places gives a fuller picture of the Priority Group.",
+"opts": [
+{
+"t": "From several communities, near and far from the health center",
+"ok": true
+},
+{
+"t": "From one community",
+"ok": false
+},
+{
+"t": "From the project's staff",
+"ok": false
+},
+{
+"t": "From the health center's waiting room only",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "Only one mother out of ninety mentions a certain reason. What does the guide do with it?",
+"why": "Codes are made from answers found on two or more forms.",
+"opts": [
+{
+"t": "It is not made into a code",
+"ok": true
+},
+{
+"t": "It becomes the main finding",
+"ok": false
+},
+{
+"t": "It is counted as ten",
+"ok": false
+},
+{
+"t": "The study is repeated",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.4"
+],
+"q": "When should the team code the answers?",
+"why": "The interviewer who heard the answer can say what was meant.",
+"opts": [
+{
+"t": "Together, on the day of the interviews or soon after, while interviewers remember what people meant",
+"ok": true
+},
+{
+"t": "A month later, by one person",
+"ok": false
+},
+{
+"t": "Never",
+"ok": false
+},
+{
+"t": "Before the interviews",
+"ok": false
+}
+],
+"lesson": "m11-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"11.5"
+],
+"q": "18 of 45 Doers and 9 of 45 Non-Doers give an answer. What is the difference in percentage points?",
+"why": "18 / 45 = 40 percent. 9 / 45 = 20 percent. 40 - 20 = 20 points.",
+"fields": [
+{
+"label": "Difference",
+"ans": 20.0,
+"tol": 0.6,
+"unit": "points"
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"11.5"
+],
+"q": "21 of 42 Doers give an answer. What percent is that?",
+"why": "Each group is worked out on its own total: 21 / 42 = 50 percent.",
+"fields": [
+{
+"label": "Doers",
+"ans": 50.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.5"
+],
+"q": "By the hand rule, which difference between Doers and Non-Doers is treated as important?",
+"why": "The spreadsheet gives a better test where it is available.",
+"opts": [
+{
+"t": "15 percentage points or more",
+"ok": true
+},
+{
+"t": "Any difference at all",
+"ok": false
+},
+{
+"t": "50 percentage points or more",
+"ok": false
+},
+{
+"t": "5 percentage points",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.5"
+],
+"q": "Which result is a finding by the hand rule?",
+"why": "56 - 24 = 32 points. The others differ by 5 points or fewer.",
+"opts": [
+{
+"t": "Doers 56 percent, Non-Doers 24 percent",
+"ok": true
+},
+{
+"t": "Doers 80 percent, Non-Doers 76 percent",
+"ok": false
+},
+{
+"t": "Doers 31 percent, Non-Doers 36 percent",
+"ok": false
+},
+{
+"t": "Doers 9 percent, Non-Doers 11 percent",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.5"
+],
+"q": "On the spreadsheet, which p-value marks a finding?",
+"why": "Below 0.05 means the difference is unlikely to be due to chance.",
+"opts": [
+{
+"t": "Below 0.05",
+"ok": true
+},
+{
+"t": "Above 0.50",
+"ok": false
+},
+{
+"t": "Exactly 1",
+"ok": false
+},
+{
+"t": "Any value",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.5"
+],
+"q": "The spreadsheet shows a p-value of 0.02 and an Estimated Relative Risk of 4.0 for \"husband buys the soap\". How do you say this?",
+"why": "Above 1, Doers are more likely, by that many times.",
+"opts": [
+{
+"t": "Doers are 4 times more likely than Non-Doers to give this answer",
+"ok": true
+},
+{
+"t": "Non-Doers are 4 times more likely to give it",
+"ok": false
+},
+{
+"t": "Four percent of Doers gave it",
+"ok": false
+},
+{
+"t": "It is not a finding",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.5"
+],
+"q": "60 percent of the Doers in a study keep soap near the cooking place. Can the team report that 60 percent of mothers in the area do so?",
+"why": "Coverage comes from the KPC survey or the registers.",
+"opts": [
+{
+"t": "No. The people were not chosen at random, and the percentages serve only to compare the two groups",
+"ok": true
+},
+{
+"t": "Yes",
+"ok": false
+},
+{
+"t": "Yes, if the study had 90 people",
+"ok": false
+},
+{
+"t": "Only for Doers",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "What is a Bridge to Activities?",
+"why": "It says what must change, not how.",
+"opts": [
+{
+"t": "A short statement of what must change for the Priority Group, written before the activity is chosen",
+"ok": true
+},
+{
+"t": "A list of activities",
+"ok": false
+},
+{
+"t": "A budget line",
+"ok": false
+},
+{
+"t": "A percentage",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "Which is a well-written bridge?",
+"why": "A word of direction, then \"the perception that\", with no activity and no percentage.",
+"opts": [
+{
+"t": "Increase the perception that mothers-in-law approve of giving only breast milk",
+"ok": true
+},
+{
+"t": "Hold three meetings for mothers-in-law",
+"ok": false
+},
+{
+"t": "40 percent of Non-Doers said mothers-in-law disapprove",
+"ok": false
+},
+{
+"t": "Teach mothers about breastfeeding",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "Non-Doers far more often say they cannot remember how to count a child's breaths. Which bridge fits?",
+"why": "The finding is about remembering. That is the determinant called cues for action.",
+"opts": [
+{
+"t": "Increase the ability of mothers to remember how to check a child's breathing",
+"ok": true
+},
+{
+"t": "Decrease the perception that pneumonia is serious",
+"ok": false
+},
+{
+"t": "Increase the perception that husbands approve",
+"ok": false
+},
+{
+"t": "Increase the availability of soap",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "The bridge is \"increase the perception that husbands approve\". Which activity fits?",
+"why": "The activity must reach the people the bridge is about.",
+"opts": [
+{
+"t": "Talks with men's groups, and husbands who support the behavior speaking in public",
+"ok": true
+},
+{
+"t": "Another lesson for mothers on benefits",
+"ok": false
+},
+{
+"t": "A poster about germs at the health center",
+"ok": false
+},
+{
+"t": "Free soap for one month",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "Why write the bridge before choosing the activity?",
+"why": "Many different activities could serve one bridge.",
+"opts": [
+{
+"t": "So that the team looks at what must change, and does not fall back on the activity it knows best",
+"ok": true
+},
+{
+"t": "To make the report longer",
+"ok": false
+},
+{
+"t": "Because funders ask for it",
+"ok": false
+},
+{
+"t": "To delay the work",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"11.6"
+],
+"q": "After the new activities have run for a time, how does the team know whether the bridges were sound?",
+"why": "Measure, act, and measure again.",
+"opts": [
+{
+"t": "It watches whether the behavior rises, in its registers and its next survey",
+"ok": true
+},
+{
+"t": "It repeats the same lessons",
+"ok": false
+},
+{
+"t": "It asks the supervisors",
+"ok": false
+},
+{
+"t": "It cannot know",
+"ok": false
+}
+],
+"lesson": "m11-l4",
+"paths": [
+"M",
+"N"
+]
+}
+]

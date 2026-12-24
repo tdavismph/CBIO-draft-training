@@ -916,7 +916,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 12,
+"words": 1125,
+"audio": [],
+"bankModule": 11
 },
 {
 "id": "m11-l2",
@@ -926,7 +930,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 12,
+"words": 1177,
+"audio": [],
+"bankModule": 11
 },
 {
 "id": "m11-l3",
@@ -936,7 +944,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 11,
+"words": 1095,
+"audio": [],
+"bankModule": 11
 },
 {
 "id": "m11-l4",
@@ -946,7 +958,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 12,
+"words": 1257,
+"audio": [],
+"bankModule": 11
 }
 ]
 },
@@ -1722,6 +1738,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m11.html",
+"title": "Job aid, Module 11: Barrier Analysis",
+"kind": "jobaid"
+},
+{
 "file": "jobaid-m13.html",
 "title": "Job aid, Module 13: Vital events and the verbal autopsy",
 "kind": "jobaid"
@@ -1824,6 +1845,11 @@
 {
 "file": "study-m10.html",
 "title": "Team study guide, Module 10: The KPC survey",
+"kind": "study"
+},
+{
+"file": "study-m11.html",
+"title": "Team study guide, Module 11: Barrier Analysis",
 "kind": "study"
 },
 {
@@ -2073,5 +2099,5 @@
 ]
 }
 ],
-"version": "382db9e0c6"
+"version": "cd966cb7e6"
 }

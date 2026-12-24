@@ -1,0 +1,239 @@
+comps: 11.5, 11.6
+source: Kittle BL. A Practical Guide to Conducting a Barrier Analysis, second edition. Helen Keller International, 2017. Lessons 12 and 13 and Annexes 12 to 14: working out percentages for each group; the difference of 15 percentage points; the Barrier Analysis Tabulation Sheet, its p-value below 0.05 and its Estimated Relative Risk; what to do when one group has no answers of a kind; reading results; writing Bridges to Activities; choosing activities after the bridges; examples of bridges.
+source: Lessons m10-l4 (ranges and chance) and m11-l1 to m11-l3 of this course.
+unverified: The Kittle guide was read through a reading tool, in four parts and in paraphrase. The rules of the Tabulation Sheet (a p-value below 0.05 shown in blue; an Estimated Relative Risk above 1 read as "Doers are that many times more likely"; below 1 read by dividing 1 by the figure; a default of 10 percent for how common the behavior is) should be checked against Annex 13 of the guide and against the current version of the sheet.
+unverified: The table of results on handwashing and every figure in the practice and the knowledge check are invented. The activities suggested for each bridge were written for this lesson and are examples only.
+unverified: The guide's notes on reading results (an approving person named by Non-Doers and not by Doers; barriers named by Doers) are summarized briefly. A reviewer who knows the method should check the summary.
+
+== intro | Welcome back
+V: icon | guide
+* Turn counts into percentages
+* Find the answers that differ
+* Write a bridge for each
+* Choose activities
+N: Welcome back. The interviews are done and the answers are coded. For each code you have two numbers: how many Doers gave it, and how many Non-Doers.
+In this last lesson of the module you find which answers matter, and you turn them into activities.
+There are three steps. Work out percentages. Find the differences that are large enough to trust. Then, for each one, write a short statement called a bridge, which says what must change. The activity comes last.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+In a study of handwashing, 36 of 45 Doers say that washing hands prevents diarrhea. So do 34 of 45 Non-Doers. Should the project put more effort into teaching that handwashing prevents diarrhea?
+MCQ[11.5]: 36 of 45 Doers and 34 of 45 Non-Doers say handwashing prevents diarrhea. Should the project teach this more?
++ No. Both groups already say it, so it does not explain why Non-Doers do not wash
+- Yes. It is the answer most often given
+- Yes. Non-Doers gave it slightly less often
+- No. Handwashing does not prevent diarrhea
+! An answer that is common in both groups is not a finding. Look for the answers that differ.
+
+== teach | From counts to percentages
+V: formula | People in the group who gave the answer, divided by all the people interviewed in that group, times 100
+| "What makes it easier?" | Doers (of 45) | Percent | Non-Doers (of 45) | Percent | Difference |
+| Soap kept near the cooking place | 27 | 60 | 9 | 20 | 40 |
+| Husband buys the soap | 12 | 27 | 10 | 22 | 5 |
+| Water close to the house | 20 | 44 | 18 | 40 | 4 |
+* Work out each group on its own total
+* Then subtract
+* The difference is in percentage points
+N: Start with one code. Twenty-seven of the 45 Doers said that soap is kept near the cooking place. Twenty-seven divided by 45, times 100, is 60 percent.
+Nine of the 45 Non-Doers said so. Nine divided by 45, times 100, is 20 percent.
+Now subtract. Sixty minus 20 is 40. The difference is 40 percentage points.
+Each group is worked out on its own total. If you interviewed 42 Doers and 47 Non-Doers, divide the Doers' count by 42 and the Non-Doers' count by 47.
+Do this for every code under every question.
+A word of caution about what the percentages mean. They do not describe the community. Sixty percent of the Doers in your study is not sixty percent of mothers. The people were not chosen at random, and half of them were chosen because they are Doers. The percentages have one use: to compare the two groups.
+
+== teach | Which differences matter
+V: bars | Soap near cooking place, Doers = 60 ; Soap near cooking place, Non-Doers = 20 ; Husband buys soap, Doers = 27 ; Husband buys soap, Non-Doers = 22 ; Forgets, Doers = 11 ; Forgets, Non-Doers = 44 | percent of each group giving the answer
+* By hand: a difference of 15 percentage points or more
+* Only the gap matters, not how common the answer is
+* The spreadsheet is the better test
+N: Which differences are large enough to act on?
+When working by hand, the guide gives a simple rule. A difference of 15 percentage points or more between Doers and Non-Doers is treated as important.
+Soap kept near the cooking place: 60 against 20, a difference of 40. Important.
+Husband buys the soap: 27 against 22, a difference of 5. Not important.
+Notice what the rule ignores. It does not ask how common an answer is. An answer given by nearly everyone in both groups is not a finding. An answer given by few people can be one, if the two groups differ enough.
+The guide is honest about the rule. With 45 people in each group, some differences of 15 points are due to chance, and some smaller ones are real. You met this in Module 10, with the range around a survey result.
+So the guide offers a better test: a spreadsheet called the Barrier Analysis Tabulation Sheet. You enter the two totals, each code, and the two counts. You also enter roughly how common the behavior is in the area, from your KPC survey. The sheet does the rest.
+Where the hand rule and the sheet disagree, the guide says to trust the sheet.
+
+== teach | Reading the spreadsheet
+V: steps | Look at the p-value first ; Below 0.05: the difference is unlikely to be chance ; 0.05 or above: ignore the answer ; Then read how many times more likely
+| What the sheet shows | How to say it |
+| p-value below 0.05, Estimated Relative Risk 5.0 | Doers are 5 times more likely to give this answer |
+| p-value below 0.05, Estimated Relative Risk 0.33 | Non-Doers are 3 times more likely to give this answer (1 divided by 0.33) |
+| p-value 0.05 or above | Not a finding, whatever the other figure says |
+N: The sheet gives two figures for each code.
+The first is the p-value. It is the chance of seeing a difference this large if Doers and Non-Doers were really alike. A p-value below 0.05 means less than five chances in a hundred. The sheet shows these in blue. Treat them as findings. Where the p-value is 0.05 or more, ignore the answer, whatever else the sheet shows.
+The second is called the Estimated Relative Risk. Read it as "how many times more likely".
+If the figure is above 1, Doers are more likely to give the answer. A figure of 5 means: Doers are five times more likely to say this than Non-Doers.
+If the figure is below 1, Non-Doers are more likely to give it. Divide 1 by the figure. For 0.33, 1 divided by 0.33 is 3. Non-Doers are three times more likely to say this.
+The further the figure is from 1, in either direction, the more the answer matters.
+One special case. If no one at all in one group gave an answer, the sheet cannot work out this figure. Use the difference in percentage points instead.
+In both methods the sentence you want is the same: Doers are much more likely to say this, or Non-Doers are much more likely to say this.
+
+== teach | From a finding to a bridge
+V: formula | Increase, decrease, improve or reinforce, plus "the perception that", "the ability to" or "the availability of", plus what the finding says
+| Finding | Determinant | Bridge to Activities |
+| Doers far more often keep soap near the cooking place | Self-efficacy | Increase the ability of mothers to keep soap at the cooking place |
+| Non-Doers far more often say they forget | Cues for action | Increase the ability of mothers to remember to wash hands before preparing food |
+| Doers far more often say their husband approves | Social norms | Increase the perception that husbands approve of using soap for handwashing |
+| Non-Doers far more often say it uses up water | Negative consequences | Decrease the perception that handwashing uses too much water |
+* A bridge says what must change, not how
+* About the Priority Group
+* No percentages, and no activity hidden in it
+N: A finding is not yet a plan. Between the finding and the activity, the guide places one more step: the Bridge to Activities.
+A bridge is a short statement of what must change for the Priority Group. It does not yet say how.
+The guide gives a pattern. Begin with a word of direction: increase, decrease, improve or reinforce. Follow it with "the perception that", "the ability to", or "the availability of". Then say what the finding was about.
+Non-Doers far more often say they forget. The bridge: increase the ability of mothers to remember to wash their hands before preparing food.
+Doers far more often say their husband approves. The bridge: increase the perception that husbands approve of using soap for handwashing.
+Non-Doers far more often say that handwashing uses up water. The bridge: decrease the perception that handwashing uses too much water.
+Why not go straight to the activity? Because teams fall back on the activity they know best, which is a talk about benefits. The bridge keeps the team's eye on what must change. Many different activities could then serve it.
+Three rules. A bridge is about the Priority Group. It holds no percentages. And it is written before anyone has an activity in mind. Write at least one bridge for each determinant with an important finding. If two questions gave the same finding, one bridge is enough.
+
+== teach | From a bridge to an activity
+V: steps | Read the bridge ; Ask: what would bring this change about, here? ; Choose an activity that fits the determinant ; Add it to lessons, home visits or community work ; Check later whether the behavior rose
+| Bridge | An activity that fits |
+| Increase the ability to keep soap at the cooking place | Volunteers help each mother hang a piece of soap in a net by the cooking place |
+| Increase the ability to remember | A handwashing place set up beside the cooking place, where it is seen each time |
+| Increase the perception that husbands approve | Talks with men's groups, and men who buy soap speaking at community meetings |
+| Decrease the perception that it uses too much water | Demonstration of a tippy tap, which washes hands with very little water |
+N: Now choose activities. For each bridge, ask what would bring that change about in this place.
+The activity must fit the determinant. If the barrier is that mothers forget, another talk on diarrhea will not help. A handwashing place beside the cooking place, where she sees it each time, might.
+If husbands' approval matters, the activity is with husbands. The guide gives this very example: where husbands who encourage the buying of soap stand out among Doers, work with men.
+If the barrier is the belief that handwashing uses too much water, show a way that uses little. The guide mentions the tippy tap, a simple hanging container that lets out a small stream.
+Some findings are not about the mother's beliefs at all. If soap or water truly cannot be had, the bridge is "increase the availability of", and the activity may lie with a market, a savings group or a water committee.
+Most activities fit into what you already do: a Care Group lesson, a home visit, a community meeting. Change the content of those. You rarely need a new program.
+Then close the loop, as CBIO always does. Watch the indicator for that behavior in your registers and your next survey. If it rises, the bridges were sound. If it does not, look again.
+
+== practice | Practice: find the differences
+V: icon | chart
+| "What makes it difficult?" | Doers (of 45) | Non-Doers (of 45) |
+| Forgets | 5 | 20 |
+| No money for soap | 14 | 16 |
+| Uses up water | 6 | 18 |
+N: Here are counts from the same study, for the question "What makes it difficult?" Work out the figures. Round to the nearest whole number.
+CALC[11.5]: Work out the percentages for "Forgets": 5 of 45 Doers, and 20 of 45 Non-Doers.
+? Doers = 11 ~ 0.6 | percent
+? Non-Doers = 44 ~ 0.6 | percent
+? Difference = 33 ~ 1.1 | points
+! 5 / 45 = 11 percent. 20 / 45 = 44 percent. 44 - 11 = 33 points. Far above 15, so this is a finding.
+MCQ[11.5]: "No money for soap": 14 of 45 Doers (31 percent) and 16 of 45 Non-Doers (36 percent). What does this show?
++ A difference of 5 points. Both groups say it about equally, so it does not explain who washes
+- Money is the main barrier, since many people say it
+- Doers are richer
+- The study failed
+! Many Doers lack money too, and wash anyway. Giving out soap would not address what separates the groups.
+MCQ[11.5]: "Uses up water": 6 of 45 Doers (13 percent) and 18 of 45 Non-Doers (40 percent). Is this a finding by the hand rule?
++ Yes. The difference is 27 points, and Non-Doers say it more
+- No. Fewer than half of either group said it
+- No. The difference must be 50 points
+- Yes, because Doers say it more
+! Only the gap matters. 40 - 13 = 27 points.
+MCQ[11.5]: The spreadsheet shows, for "mother-in-law disapproves", a p-value of 0.01 and an Estimated Relative Risk of 0.25. How do you say this?
++ Non-Doers are 4 times more likely than Doers to say their mother-in-law disapproves
+- Doers are 4 times more likely to say it
+- Doers are 25 percent more likely to say it
+- It is not a finding
+! Below 1, divide 1 by the figure: 1 / 0.25 = 4. Non-Doers are more likely to give the answer.
+
+== practice | Practice: bridges and activities
+V: scene | meeting
+N: Your team has three findings on handwashing. Non-Doers far more often forget. Non-Doers far more often say it uses up water. Doers far more often say their husband approves. Choose what you do.
+SCEN[11.6]: What will change?
+# start: The team meets to plan. A supervisor speaks first. :: A supervisor :: "It is clear. We need a strong new lesson on how germs cause diarrhea, with pictures."
+> "Both groups already told us handwashing prevents diarrhea. Let us write a bridge for each of the three findings first, and then choose activities." -> bridges
+> "Agreed. Let us write the lesson on germs." -> germs
+# germs (bad): The lesson everyone already knows :: Volunteers teach about germs for three months. Mothers nod. They knew this. Handwashing with soap does not rise, and the study's findings stay in a drawer.
+# bridges: The team writes: increase the ability to remember; decrease the perception that handwashing uses too much water; increase the perception that husbands approve. :: The supervisor :: "For the husbands, shall we tell the mothers in their Care Group lesson that husbands approve?"
+> "The bridge is about what husbands think and say. Let us work with the men: talks with men's groups, and a few husbands who already buy soap speaking at the community meeting." -> good
+> "Yes. A message to mothers is the simplest." -> mothers
+# mothers (bad): The wrong audience :: Mothers hear that husbands approve. At home, their husbands still complain that soap is for clothes. The activity did not reach the people whose approval matters.
+# good (good): Activities that fit each bridge :: Volunteers help each mother set up a handwashing place with a tippy tap beside the cooking place, which serves the first two bridges. Men's groups discuss soap. The team adds handwashing with soap to the indicators it watches each quarter.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if nothing reaches 15 points? || Check the coding. Codes that are too broad hide differences. Check that Doers and Non-Doers were sorted correctly. If the work is sound, the barriers may lie in a determinant you did not ask about.
+W: What if there are twelve findings? || Begin with the largest differences and with those you can act on. You do not need an activity for every one in the first year.
+W: What if a finding points outside the project, such as no soap in the local shops? || Write the bridge all the same: increase the availability of soap. Then look for who can act: traders, a savings group, the local government. Some activities are another body's to carry out.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+CALC[11.5]: 18 of 45 Doers and 9 of 45 Non-Doers give an answer. What is the difference in percentage points?
+? Difference = 20 ~ 0.6 | points
+! 18 / 45 = 40 percent. 9 / 45 = 20 percent. 40 - 20 = 20 points.
+CALC[11.5]: 21 of 42 Doers give an answer. What percent is that?
+? Doers = 50 ~ 0.5 | percent
+! Each group is worked out on its own total: 21 / 42 = 50 percent.
+MCQ[11.5]: By the hand rule, which difference between Doers and Non-Doers is treated as important?
++ 15 percentage points or more
+- Any difference at all
+- 50 percentage points or more
+- 5 percentage points
+! The spreadsheet gives a better test where it is available.
+MCQ[11.5]: Which result is a finding by the hand rule?
++ Doers 56 percent, Non-Doers 24 percent
+- Doers 80 percent, Non-Doers 76 percent
+- Doers 31 percent, Non-Doers 36 percent
+- Doers 9 percent, Non-Doers 11 percent
+! 56 - 24 = 32 points. The others differ by 5 points or fewer.
+MCQ[11.5]: On the spreadsheet, which p-value marks a finding?
++ Below 0.05
+- Above 0.50
+- Exactly 1
+- Any value
+! Below 0.05 means the difference is unlikely to be due to chance.
+MCQ[11.5]: The spreadsheet shows a p-value of 0.02 and an Estimated Relative Risk of 4.0 for "husband buys the soap". How do you say this?
++ Doers are 4 times more likely than Non-Doers to give this answer
+- Non-Doers are 4 times more likely to give it
+- Four percent of Doers gave it
+- It is not a finding
+! Above 1, Doers are more likely, by that many times.
+MCQ[11.5]: 60 percent of the Doers in a study keep soap near the cooking place. Can the team report that 60 percent of mothers in the area do so?
++ No. The people were not chosen at random, and the percentages serve only to compare the two groups
+- Yes
+- Yes, if the study had 90 people
+- Only for Doers
+! Coverage comes from the KPC survey or the registers.
+MCQ[11.6]: What is a Bridge to Activities?
++ A short statement of what must change for the Priority Group, written before the activity is chosen
+- A list of activities
+- A budget line
+- A percentage
+! It says what must change, not how.
+MCQ[11.6]: Which is a well-written bridge?
++ Increase the perception that mothers-in-law approve of giving only breast milk
+- Hold three meetings for mothers-in-law
+- 40 percent of Non-Doers said mothers-in-law disapprove
+- Teach mothers about breastfeeding
+! A word of direction, then "the perception that", with no activity and no percentage.
+MCQ[11.6]: Non-Doers far more often say they cannot remember how to count a child's breaths. Which bridge fits?
++ Increase the ability of mothers to remember how to check a child's breathing
+- Decrease the perception that pneumonia is serious
+- Increase the perception that husbands approve
+- Increase the availability of soap
+! The finding is about remembering. That is the determinant called cues for action.
+MCQ[11.6]: The bridge is "increase the perception that husbands approve". Which activity fits?
++ Talks with men's groups, and husbands who support the behavior speaking in public
+- Another lesson for mothers on benefits
+- A poster about germs at the health center
+- Free soap for one month
+! The activity must reach the people the bridge is about.
+MCQ[11.6]: Why write the bridge before choosing the activity?
++ So that the team looks at what must change, and does not fall back on the activity it knows best
+- To make the report longer
+- Because funders ask for it
+- To delay the work
+! Many different activities could serve one bridge.
+MCQ[11.6]: After the new activities have run for a time, how does the team know whether the bridges were sound?
++ It watches whether the behavior rises, in its registers and its next survey
+- It repeats the same lessons
+- It asks the supervisors
+- It cannot know
+! Measure, act, and measure again.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 11 has the steps from counts to findings, the pattern for a bridge and examples of activities that fit each kind of finding.
+This is the end of Module 11. The team study guide helps you choose your first behavior and plan the study.

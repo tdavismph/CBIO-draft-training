@@ -88,7 +88,7 @@ Name one person who is responsible for the protection of data in the program. Wh
 What happens to records when the project ends? This course found no guidance in its sources. The handover plan should say who will hold the records, for how long, and under what agreement, and it should follow the country's law and what families agreed to.
 
 == teach | Rule four: what is shared
-V: compare | May be shared: Totals and percentages; Results by area, where no family can be identified; A referral, with the facility that will give care || Shared only with the family's agreement: An account of a death; A photograph; A name, in any report; Any record passed to another organization
+V: compare | May be shared: Totals and percentages, Results by area where no family can be identified, A referral to the facility that will give care || Only with the family's agreement: An account of a death, A photograph, A name in any report, Any record passed to another organization
 * Share figures freely, and names hardly ever
 * A referral shares what the facility needs to give care
 * Ask before any story or picture is used

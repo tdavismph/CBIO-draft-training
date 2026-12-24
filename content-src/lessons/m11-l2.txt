@@ -1,0 +1,255 @@
+comps: 11.2, 11.3
+source: Kittle BL. A Practical Guide to Conducting a Barrier Analysis, second edition. Helen Keller International, 2017. Lessons 2 to 4, 6, 8 and 9: the parts of a behavior statement; the Priority Group and the Influencing Group; Doers and Non-Doers; relaxing the definition for the study; screening questions and the classification table; the twelve determinants and the pattern of question for each; wording for Doers and for Non-Doers; translation; the pretest.
+unverified: The Kittle guide was read through a reading tool, in four parts and in paraphrase. The definitions of the determinants, the pattern of the questions, the figures for translation (one to two weeks) and the pretest (6 to 10 people) and the example of relaxing a definition should be checked against the guide.
+unverified: The behavior statements in the practice, the screening questions for handwashing and the sample questions for each determinant were written for this lesson on the guide's pattern. They are not copied from the guide and have not been tested.
+unverified: The guide's own example of a screening section (treating drinking water with chlorine) uses seven questions. This lesson shows a shorter one.
+
+== intro | Welcome back
+V: icon | guide
+* Say exactly who should do what
+* Sort people into Doers and Non-Doers
+* Twelve determinants
+* The questionnaire
+N: Welcome back. In the last lesson you saw what Barrier Analysis is, and how to choose a behavior to study.
+In this lesson you prepare the study. You will write a behavior statement, which says exactly who should do what. You will see how screening questions sort people into Doers and Non-Doers. You will meet all twelve determinants. And you will see how the questionnaire is built, translated and tested.
+One behavior runs through the lesson as an example: washing hands with soap before preparing food.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A team wants to study handwashing. Which of these is the best statement of the behavior?
+MCQ[11.2]: Which is the best behavior statement?
++ Mothers of children under two wash their hands with soap before preparing food
+- Mothers should know about hygiene
+- Better handwashing in the community
+- Families do not wash their hands
+! It names who, uses an action that can be seen, and gives the details: with soap, before preparing food.
+
+== teach | The behavior statement
+V: formula | Who, plus does what, plus the details: how, when, where, how often
+| Part | Example |
+| The Priority Group | Mothers of children under two |
+| An action verb, in the present | wash their hands |
+| The details: how, when, where, how often | with soap, before preparing food |
+* Positive: what to do, not what to avoid
+* Specific, and able to be seen
+* One behavior only
+N: Everything in a Barrier Analysis rests on the behavior statement. If it is vague, the screening questions will be vague, and Doers and Non-Doers will be mixed.
+The guide gives it three parts.
+First, the Priority Group. These are the people who should do the behavior, or who make sure a child does. Here: mothers of children under two.
+Second, an action verb in the present. Here: wash their hands.
+Third, the details. How, when, where, how often, for how long, as they apply. Here: with soap, before preparing food.
+Together: mothers of children under two wash their hands with soap before preparing food.
+The guide adds four tests. The statement is positive: it says what to do, not what to stop. It is specific. It can be seen or measured. And it holds one behavior only. "Wash hands before preparing food and after using the latrine" is two behaviors, with different barriers. Study one at a time.
+"Know", "understand" and "be aware" are not behaviors. No one can see them.
+Besides the Priority Group there is often an Influencing Group: the people who can support the behavior or block it, such as husbands or mothers-in-law. The study itself often shows who they are.
+
+== teach | Doers, Non-Doers and screening
+V: steps | Is this person in the Priority Group? ; Does she do the behavior? ; Does she do it as the statement says? ; Classify: Doer, Non-Doer, or do not interview
+| Screening question | Doer | Non-Doer | Do not interview |
+| How old is your youngest child? | Under two | Under two | Two or older |
+| Yesterday, did you wash your hands before preparing food? | Yes | No | Does not remember |
+| What did you use? | Soap | Water only, or ash | |
+| May I see the soap? | Soap is shown | | |
+* A Doer meets every condition
+* A Non-Doer fails any one
+* Questions are closed, about the person herself, and about a set time
+N: The first section of the questionnaire is the screening. It decides, for each person, one of three things: Doer, Non-Doer, or do not interview.
+The questions follow the behavior statement, part by part.
+Is she in the Priority Group? How old is your youngest child?
+Does she do the action? Yesterday, did you wash your hands before preparing food?
+Does she do it as the statement says? What did you use? May I see the soap?
+Then a small table classifies her. A Doer meets every condition. A Non-Doer fails any one of them. A person outside the Priority Group, or who cannot answer, is thanked and not interviewed.
+The guide gives rules for these questions. They are closed, with set answers. They ask about the person herself, not about people in general. They name a time, such as yesterday. And they do not lead: "You wash your hands with soap, don't you?" invites a yes.
+Sometimes Doers are very hard to find. The guide then allows the team to relax the definition, for the day of the study only. If the full behavior is exercise for thirty minutes five times a week, the study might accept four times. Relax it only as far as needed to find enough Doers. The behavior the project promotes stays the same.
+
+== teach | The four determinants that are always asked
+V: icon | talk ; listen
+| Determinant | Questions to a Doer |
+| Self-efficacy | What makes it easy for you to wash your hands with soap before preparing food? What makes it difficult? |
+| Positive consequences | What are the advantages of washing your hands with soap before preparing food? |
+| Negative consequences | What are the disadvantages? |
+| Social norms | Who are the people who approve of you doing this? Who are the people who disapprove? |
+* Open questions: the person answers in her own words
+* For a Non-Doer, the wording uses "would"
+* After each answer: "What else?"
+N: The second section holds the research questions. Each question belongs to one determinant.
+The four main determinants are asked with open questions. An open question has no set answers. The person replies in her own words, and the interviewer writes down what she says.
+For self-efficacy there are two questions. What makes it easy for you to wash your hands with soap before preparing food? And what makes it difficult?
+For positive consequences: what are the advantages of doing this?
+For negative consequences: what are the disadvantages?
+For social norms: who are the people who approve of you doing this? And who are the people who disapprove?
+A Doer is asked about what she does. A Non-Doer cannot be, so her questions use "would". What would make it easy for you? What would be the advantages? The guide warns that "would" needs care in translation, since some languages have no simple form for it.
+After each answer the interviewer asks, "What else?" until the person has nothing to add. One person often gives three or four answers to a question.
+
+== teach | The other eight determinants
+V: icon | clipboard
+| Determinant | What it asks |
+| Access | How hard is it to get what you need, such as soap and water? |
+| Cues for action | How hard is it to remember to do it? |
+| Susceptibility | How likely is it that your child will get diarrhea? |
+| Severity | How serious would it be? |
+| Action efficacy | If you do this, how likely is it that your child will avoid diarrhea? |
+| Divine will | Do you think God approves of this? |
+| Policy | Are there laws or rules that make it easier or harder? |
+| Culture | Are there customs or taboos against it? |
+* Closed questions with set answers
+* Add only those that fit the behavior
+N: The other eight determinants are mostly asked with closed questions. The person chooses among set answers, such as very difficult, somewhat difficult, or not difficult.
+Access. Can she get what the behavior needs? How difficult is it to get soap and water?
+Cues for action. A cue is a reminder. How difficult is it to remember to wash your hands each time?
+Susceptibility. Does she feel at risk? How likely is it that your child will get diarrhea in the coming months?
+Severity. How serious would it be if he did?
+Action efficacy. Does she believe the behavior works? If you wash your hands with soap, how likely is it that your child will avoid diarrhea?
+Divine will. Do you think God approves of mothers washing their hands with soap?
+Policy. Are there any laws or community rules that make it more likely, or less likely, that you do this?
+Culture. Are there customs or taboos against it?
+You need not ask all eight. Add those that fit the behavior. Keep the questionnaire short enough for an interview of fifteen to twenty minutes.
+The guide's own example ends with one last open question about what the person most wants in life. The answers help to shape messages later.
+
+== teach | Building and testing the questionnaire
+V: steps | Front page: Doer or Non-Doer box, the behavior statement, no name ; An introduction, read word for word ; Section A: screening and classification ; Section B: research questions ; Translate. Test with 6 to 10 people. Correct. Copy
+* No names are recorded
+* Translation takes the most time
+* Test before you copy
+N: Now put the questionnaire together.
+The front page has a box to tick for Doer or Non-Doer, the behavior statement, and a few facts about the person, such as her age. It has no place for her name. No names are recorded.
+Next comes a short introduction, which the interviewer reads word for word. It says who she is, what the questions are about, and that the person is free to decline.
+Section A is the screening. Section B is the research questions, in two versions side by side: one for Doers, one for Non-Doers.
+Then translate. The guide advises a native speaker who is used to written translation, and allows one to two weeks. Translation is the slowest step of the whole study. Print the local language first, in larger letters.
+Then test. Try the questionnaire with six to ten people from the Priority Group, in their language. Do they understand each question as you meant it? Does the screening sort them correctly? Correct what fails, and only then make the copies.
+Prepare a few more copies than you need. For 90 interviews, the guide suggests about a hundred.
+
+== practice | Practice: fix the statement
+V: icon | question
+N: Each statement has a fault. Choose the best correction.
+MCQ[11.2]: "Mothers will be aware of the danger signs in newborns." What is the best correction?
++ Mothers of newborns take the baby to the health center the same day they see a danger sign
+- Mothers will understand the danger signs in newborns
+- Mothers and fathers will be more aware of danger signs
+- Newborn danger signs are known
+! "Be aware" cannot be seen. The correction names an action, with its details.
+MCQ[11.2]: "Families do not let children defecate in the open." What is the best correction?
++ Caregivers of children under five put the child's feces in a latrine each time
+- Families stop open defecation
+- Children are discouraged from defecating in the open
+- Families do not want dirty yards
+! State the behavior positively: what to do, who does it, and when.
+MCQ[11.2]: "Pregnant women attend antenatal care and give birth at the health center." What is the fault?
++ It holds two behaviors, which have different barriers. Study one at a time
+- It is too short
+- It does not name a group
+- It uses the present
+! One behavior for each study.
+MCQ[11.2]: The behavior is: mothers of children 6 to 23 months give the child food from four or more food groups each day. Who is a Non-Doer?
++ A mother of a child of ten months who gave food from two groups yesterday
+- A mother of a child of four years
+- A mother of a child of three months who gives only breast milk
+- A grandmother with no young child in her care
+! A Non-Doer is in the Priority Group and does not do the behavior as stated. The others are not in the group and are not interviewed.
+
+== practice | Practice: which determinant?
+V: icon | question
+N: Match each question to the determinant it studies.
+MATCH[11.3]: Match each question to its determinant.
+What makes it difficult for you to do this? => Self-efficacy
+Who are the people who disapprove of you doing this? => Social norms
+What are the disadvantages of doing this? => Negative consequences
+How difficult is it to remember to do this each time? => Cues for action
+How serious would it be if your child got diarrhea? => Severity
+How difficult is it to get the soap you need? => Access
+! Each question belongs to one determinant. That is how the results can later be turned into activities.
+MCQ[11.3]: A Non-Doer is asked about advantages. Which wording is correct?
++ "What would be the advantages of washing your hands with soap before preparing food?"
+- "What are the advantages you get from washing your hands with soap?"
+- "Why don't you wash your hands with soap?"
+- "You know the advantages of handwashing, don't you?"
+! A Non-Doer does not do the behavior, so the question uses "would". "Why don't you" blames, and the last one leads.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if the pretest shows that almost everyone is a Non-Doer? || Check the screening questions first. If they are right, Doers are rare. Relax the definition a little for the study, or plan for about twice as many Non-Doers as Doers.
+W: What if our language has no word for "would"? || Work with the translator on a natural phrase, such as "if you were to do this". Test it. The Non-Doer must understand that you ask what she expects, since she has not done it.
+W: What if the team wants to add twenty more questions? || Each added question lengthens ninety interviews and the counting afterward. Keep the four main determinants, add only the others that fit, and leave the rest for another study.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[11.2]: What are the three parts of a behavior statement?
++ The Priority Group, an action verb in the present, and the details
+- The problem, the cause and the solution
+- The goal, the budget and the date
+- The Doers, the Non-Doers and the interviewers
+! Who does what, and how, when, where or how often.
+MCQ[11.2]: Which of these is a behavior?
++ Giving a child with diarrhea oral rehydration solution
+- Knowing that oral rehydration solution helps
+- Believing that diarrhea is serious
+- Being aware of dehydration
+! A behavior is an action that another person could see.
+MCQ[11.2]: Who is the Priority Group?
++ The people who should do the behavior, or who make sure a child does
+- The people who approve or disapprove
+- The project's staff
+- The interviewers
+! Those who support or block the behavior are the Influencing Group.
+MCQ[11.2]: In the classification table, who is a Doer?
++ A person who meets every condition of the behavior statement
+- A person who meets at least one condition
+- A person who says she agrees with the behavior
+- Anyone the interviewer chooses
+! A Non-Doer fails any one condition.
+MCQ[11.2]: Which screening question follows the guide's rules?
++ "Yesterday, did you wash your hands before preparing food?"
+- "Do people here wash their hands?"
+- "You always use soap, don't you?"
+- "Why is handwashing important?"
+! Closed, about the person herself, about a set time, and not leading.
+MCQ[11.2]: What does it mean to relax the definition of the behavior?
++ To accept a slightly easier version on the day of the study only, so that enough Doers can be found
+- To promote an easier behavior from now on
+- To count Non-Doers as Doers
+- To drop the screening questions
+! Relax it only as far as needed. The project still promotes the full behavior.
+MCQ[11.3]: Which determinant asks "Who approves, and who disapproves?"
++ Social norms
+- Self-efficacy
+- Access
+- Severity
+! Social norms are about the people who matter to the person.
+MCQ[11.3]: What is self-efficacy?
++ A person's belief that she can do the behavior with the knowledge, skills and things she has
+- Her belief that the problem is serious
+- Her income
+- The approval of her family
+! It is asked with two questions: what makes it easy, and what makes it difficult.
+MCQ[11.3]: "If you wash your hands with soap, how likely is it that your child will avoid diarrhea?" Which determinant is this?
++ Action efficacy: whether the behavior works
+- Susceptibility: whether she feels at risk
+- Cues for action
+- Policy
+! Susceptibility asks how likely the problem is. Action efficacy asks whether the behavior prevents it.
+MCQ[11.3]: Which determinants are asked with open questions?
++ The four main ones: self-efficacy, social norms, positive and negative consequences
+- All twelve
+- None
+- Only divine will and culture
+! The other eight are mostly closed questions with set answers.
+MCQ[11.3]: What is a cue for action?
++ A reminder to do the behavior
+- A law about the behavior
+- A reward for the behavior
+- A person who disapproves
+! The question asks how difficult it is to remember.
+MCQ[11.2]: With how many people does the guide suggest testing the questionnaire before copying it?
++ Six to ten people from the Priority Group
+- None
+- All ninety
+- Two members of staff
+! Test in the local language, correct, and then copy.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 11 has the parts of a behavior statement, the classification table and the question for each determinant.
+In the next lesson you will see how the interviews are done, and you will code a set of answers.
