@@ -742,5 +742,1183 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which four questions does an assessment of the local situation answer?",
+"why": "Three can be answered with the methods of this course. The fourth has its own tool.",
+"opts": [
+{
+"t": "Where and with whom women give birth, why, how far skilled care is, and what the nearest facility offers",
+"ok": true
+},
+{
+"t": "Who pays, who signs, who reports and who audits",
+"ok": false
+},
+{
+"t": "What staff earn, what they wear, where they live and when they retire",
+"ok": false
+},
+{
+"t": "None in particular",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "How should distance to a facility be measured?",
+"why": "Time, in the rains and at night.",
+"opts": [
+{
+"t": "In travel time, by the worst journey a woman may have to make",
+"ok": true
+},
+{
+"t": "In kilometers on the map",
+"ok": false
+},
+{
+"t": "By the time on a dry day",
+"ok": false
+},
+{
+"t": "By asking the driver to guess",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "What is the rule of thumb for the furthest community a birthing center serves?",
+"why": "Usually 8 to 12 kilometers on rural roads.",
+"opts": [
+{
+"t": "No more than about 30 minutes by vehicle",
+"ok": true
+},
+{
+"t": "No more than about five hours on foot",
+"ok": false
+},
+{
+"t": "Any distance",
+"ok": false
+},
+{
+"t": "Within the same country",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "How far should a birthing center be from a referral hospital, at most?",
+"why": "A woman who is stabilized must still reach the hospital in time.",
+"opts": [
+{
+"t": "About two hours",
+"ok": true
+},
+{
+"t": "About ten hours",
+"ok": false
+},
+{
+"t": "Next door",
+"ok": false
+},
+{
+"t": "It does not matter",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "In the Guatemala study, what most affected whether women gave birth at the Casa Materna?",
+"why": "The further the community, the fewer women came.",
+"opts": [
+{
+"t": "The distance of their community from it",
+"ok": true
+},
+{
+"t": "The family's wealth",
+"ok": false
+},
+{
+"t": "The mother's schooling",
+"ok": false
+},
+{
+"t": "The season",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "What are the three possible answers for a criterion in the assessment tool?",
+"why": "With a note of how it was checked and what was found.",
+"opts": [
+{
+"t": "Met, not met, or not determined",
+"ok": true
+},
+{
+"t": "Good, bad or average",
+"ok": false
+},
+{
+"t": "A, B or C",
+"ok": false
+},
+{
+"t": "True or false",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "The staff say the post is open at all hours. How is this checked?",
+"why": "Check one source against another.",
+"opts": [
+{
+"t": "By the duty roster and by asking women who came at night",
+"ok": true
+},
+{
+"t": "It is not checked",
+"ok": false
+},
+{
+"t": "By asking the same staff again",
+"ok": false
+},
+{
+"t": "By reading the sign on the door",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which is a criterion on staffing in the tool?",
+"why": "Also: enough staff, shifts that cover day and night, and Ministry certification.",
+"opts": [
+{
+"t": "Every birth is attended by a team, never by one person alone",
+"ok": true
+},
+{
+"t": "Staff wear a blue uniform",
+"ok": false
+},
+{
+"t": "Staff own a vehicle",
+"ok": false
+},
+{
+"t": "Staff are from the capital",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "How often should the assessment be repeated?",
+"why": "It follows whether improvements are on track.",
+"opts": [
+{
+"t": "Each year, with a lighter look each quarter",
+"ok": true
+},
+{
+"t": "Never",
+"ok": false
+},
+{
+"t": "Every ten years",
+"ok": false
+},
+{
+"t": "Every day",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "A fine facility stands empty because the far villages cannot reach it at night. Where is the gap?",
+"why": "A perfect facility does not help a woman who cannot reach it.",
+"opts": [
+{
+"t": "Between the facility and the villages: transport and distance",
+"ok": true
+},
+{
+"t": "Inside the facility",
+"ok": false
+},
+{
+"t": "In the registers",
+"ok": false
+},
+{
+"t": "Nowhere",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "With whom should findings be shared before conclusions are drawn?",
+"why": "They will correct what was misunderstood, and they must own what comes next.",
+"opts": [
+{
+"t": "The community and the health office",
+"ok": true
+},
+{
+"t": "No one",
+"ok": false
+},
+{
+"t": "Only the funder",
+"ok": false
+},
+{
+"t": "Only the project's staff",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Why look at births village by village and not only at the total?",
+"why": "The far villages are where the need is greatest.",
+"opts": [
+{
+"t": "The average hides the far villages, where few women use the facility",
+"ok": true
+},
+{
+"t": "To make the report longer",
+"ok": false
+},
+{
+"t": "Villages compete for prizes",
+"ok": false
+},
+{
+"t": "There is no reason",
+"ok": false
+}
+],
+"lesson": "m16-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What is essential to a community birthing center, according to its definition?",
+"why": "Without that engagement, women do not come.",
+"opts": [
+{
+"t": "The communities are fully engaged in designing, creating and running it",
+"ok": true
+},
+{
+"t": "It is built of concrete",
+"ok": false
+},
+{
+"t": "It has an operating room",
+"ok": false
+},
+{
+"t": "It is run by a foreign organization",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "In the first model, who owns the building?",
+"why": "Communities give land and labor. Others give materials, training and equipment.",
+"opts": [
+{
+"t": "The communities that built it",
+"ok": true
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "The nurses",
+"ok": false
+},
+{
+"t": "A private company",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "In the second model, what is the starting point?",
+"why": "Its building and its way of working are both changed.",
+"opts": [
+{
+"t": "An existing Ministry of Health clinic that is near enough to the villages",
+"ok": true
+},
+{
+"t": "An empty field",
+"ok": false
+},
+{
+"t": "A hospital in the capital",
+"ok": false
+},
+{
+"t": "A private house",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What is the main advantage of upgrading a Ministry clinic?",
+"why": "It is also faster, and already has its place in the chain of referral.",
+"opts": [
+{
+"t": "Its staff belong to the health system and will remain after the project",
+"ok": true
+},
+{
+"t": "It needs no change",
+"ok": false
+},
+{
+"t": "It needs no community",
+"ok": false
+},
+{
+"t": "It is always closer",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What is the hard part of upgrading a clinic?",
+"why": "Habits change more slowly than buildings.",
+"opts": [
+{
+"t": "Changing how the clinic works with women, families and the community",
+"ok": true
+},
+{
+"t": "Installing a solar panel",
+"ok": false
+},
+{
+"t": "Painting the walls",
+"ok": false
+},
+{
+"t": "Finding the clinic",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "No facility lies within two hours of a group of villages. Their leaders offer land and labor. Which model fits?",
+"why": "Travel time defines the area a center can serve.",
+"opts": [
+{
+"t": "A center of their own, tied to the Ministry from the start",
+"ok": true
+},
+{
+"t": "Upgrading a clinic that is three hours away",
+"ok": false
+},
+{
+"t": "Doing nothing",
+"ok": false
+},
+{
+"t": "Telling women to walk to the hospital",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A clinic is 15 minutes from all its villages, and the district supports change. Which model fits?",
+"why": "Build on staff and a system that will last.",
+"opts": [
+{
+"t": "Upgrade the clinic",
+"ok": true
+},
+{
+"t": "Build a second center beside it",
+"ok": false
+},
+{
+"t": "Close the clinic",
+"ok": false
+},
+{
+"t": "Move the villages",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Neither the communities nor the Ministry are ready. What does this lesson advise?",
+"why": "A building without partnership stands empty.",
+"opts": [
+{
+"t": "Do not build. Begin with outreach, birth plans and transport, and build the partnership first",
+"ok": true
+},
+{
+"t": "Build quickly and persuade them later",
+"ok": false
+},
+{
+"t": "Abandon the area",
+"ok": false
+},
+{
+"t": "Pay the leaders to agree",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Is a community birthing center a small hospital?",
+"why": "It is the link between the household and the hospital.",
+"opts": [
+{
+"t": "No. It attends normal births and sends complications on",
+"ok": true
+},
+{
+"t": "Yes. It performs operations",
+"ok": false
+},
+{
+"t": "Yes. It treats all illnesses",
+"ok": false
+},
+{
+"t": "It is a pharmacy",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "In two Casas Maternas over a year, about what share of women were sent on to the hospital?",
+"why": "19 of 118. All accepted, and none of them died.",
+"opts": [
+{
+"t": "About one in six",
+"ok": true
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "All of them",
+"ok": false
+},
+{
+"t": "Nine in ten",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What should be compared for each possible site, besides distance from the villages?",
+"why": "The link to the hospital decides whether the center saves lives.",
+"opts": [
+{
+"t": "How a woman in danger will reach a hospital from there, and how long it takes",
+"ok": true
+},
+{
+"t": "The view",
+"ok": false
+},
+{
+"t": "The color of the roof",
+"ok": false
+},
+{
+"t": "The price of land only",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A building is finished and there are no staff the Ministry recognizes. What does this show?",
+"why": "Plan the people first.",
+"opts": [
+{
+"t": "Staff should have been planned before the building",
+"ok": true
+},
+{
+"t": "The building is too small",
+"ok": false
+},
+{
+"t": "The community failed",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m16-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "Why can an organization not create a birthing center alone?",
+"why": "Where a center was built without the communities as partners, it stood unused.",
+"opts": [
+{
+"t": "The center belongs to a community and a health system, and women come only where both are part of it",
+"ok": true
+},
+{
+"t": "It has too little equipment",
+"ok": false
+},
+{
+"t": "It is against the law",
+"ok": false
+},
+{
+"t": "It can",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What do the communities give?",
+"why": "Without their trust no woman comes.",
+"opts": [
+{
+"t": "Land, labor, a committee, a transport plan, and their trust",
+"ok": true
+},
+{
+"t": "The nurses' salaries",
+"ok": false
+},
+{
+"t": "The hospital",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What does the Ministry of Health give?",
+"why": "A center without staff the health system recognizes has no future.",
+"opts": [
+{
+"t": "Staff, medicines, rules of practice, supervision, and a place in the health system",
+"ok": true
+},
+{
+"t": "The land",
+"ok": false
+},
+{
+"t": "The birth attendants",
+"ok": false
+},
+{
+"t": "The village assemblies",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "Whom should village assemblies include?",
+"why": "Husbands and mothers-in-law decide much about where a woman gives birth.",
+"opts": [
+{
+"t": "Men and women, together or apart as custom requires",
+"ok": true
+},
+{
+"t": "Men only",
+"ok": false
+},
+{
+"t": "Children only",
+"ok": false
+},
+{
+"t": "Project staff only",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What does the definition document warn against when meeting communities?",
+"why": "Say what you can give, and for how long.",
+"opts": [
+{
+"t": "Promising too much",
+"ok": true
+},
+{
+"t": "Listening too long",
+"ok": false
+},
+{
+"t": "Meeting women",
+"ok": false
+},
+{
+"t": "Signing agreements",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What does the community's committee do?",
+"why": "It meets every month or quarter, and reviews the year.",
+"opts": [
+{
+"t": "Shares in running the center, sees its figures, organizes transport, and speaks for it in the villages",
+"ok": true
+},
+{
+"t": "Attends the births",
+"ok": false
+},
+{
+"t": "Pays the Ministry",
+"ok": false
+},
+{
+"t": "Writes the Ministry's protocols",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What does an emergency transport plan settle in advance?",
+"why": "It answers the third delay, and can begin before any center opens.",
+"opts": [
+{
+"t": "Who is called, which vehicle, who goes with her, and how it is paid for",
+"ok": true
+},
+{
+"t": "The name of the baby",
+"ok": false
+},
+{
+"t": "The price of the building",
+"ok": false
+},
+{
+"t": "The nurse's holiday",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "In Guatemala, how did communities make transport to hospital possible for families?",
+"why": "The communities set it up with help from Curamericas.",
+"opts": [
+{
+"t": "A fund that families pay into, which pays half the transport if needed",
+"ok": true
+},
+{
+"t": "The hospital paid",
+"ok": false
+},
+{
+"t": "Families sold their land",
+"ok": false
+},
+{
+"t": "They did not",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What are the first three steps this lesson suggests?",
+"why": "And begin at once with what needs no building.",
+"opts": [
+{
+"t": "Share the assessment, form or strengthen the committee, and agree in writing what each partner will do",
+"ok": true
+},
+{
+"t": "Build, equip, and open",
+"ok": false
+},
+{
+"t": "Hire, pay, and report",
+"ok": false
+},
+{
+"t": "Wait, watch, and see",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "Which question should be asked from the start, as in Module 19?",
+"why": "A center staffed by the Ministry and watched over by its community can go on.",
+"opts": [
+{
+"t": "What will remain when the project ends?",
+"ok": true
+},
+{
+"t": "Who will get the credit?",
+"ok": false
+},
+{
+"t": "How large will the sign be?",
+"ok": false
+},
+{
+"t": "Which color should the walls be?",
+"ok": false
+}
+],
+"lesson": "m16-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "A nurse at a birthing center sees a danger sign. What is the reasoning?",
+"paths": [
+"M",
+"N"
+],
+"why": "When in doubt, send early.",
+"opts": [
+{
+"t": "Act now: stabilize, call the hospital and the driver, and send her with someone who can help",
+"ok": true
+},
+{
+"t": "Wait to see whether it passes",
+"ok": false
+},
+{
+"t": "Send the family home",
+"ok": false
+},
+{
+"t": "Finish the paperwork first",
+"ok": false
+}
+],
+"lesson": "m16-l5"
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "A family refuses referral. What does the nurse do first?",
+"paths": [
+"M",
+"N"
+],
+"why": "A refusal is recorded only after every effort.",
+"opts": [
+{
+"t": "Explains again, and asks a committee member or the birth attendant to help",
+"ok": true
+},
+{
+"t": "Hands them a form to sign at once",
+"ok": false
+},
+{
+"t": "Leaves the room",
+"ok": false
+},
+{
+"t": "Calls the police",
+"ok": false
+}
+],
+"lesson": "m16-l5"
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "Why does the nurse call the hospital before the woman leaves?",
+"paths": [
+"M",
+"N"
+],
+"why": "Calling ahead shortens the fourth delay at the hospital.",
+"opts": [
+{
+"t": "So that staff there are ready when she arrives",
+"ok": true
+},
+{
+"t": "To ask permission to go home",
+"ok": false
+},
+{
+"t": "To report the family",
+"ok": false
+},
+{
+"t": "There is no need",
+"ok": false
+}
+],
+"lesson": "m16-l5"
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "What happens after every referral?",
+"paths": [
+"M",
+"N"
+],
+"why": "The definition document asks for every referral to be reviewed, and the chain rehearsed.",
+"opts": [
+{
+"t": "The team reviews it: what went well, and what was slow",
+"ok": true
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "The nurse is blamed",
+"ok": false
+},
+{
+"t": "The register is closed",
+"ok": false
+}
+],
+"lesson": "m16-l5"
 }
 ]

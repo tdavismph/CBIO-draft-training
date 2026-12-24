@@ -1,0 +1,795 @@
+{
+"id": "m16-l4",
+"comps": [
+"16.5"
+],
+"sources": [
+"Stollak I. The Community Birthing Center: definition and description (Curamericas Global, January 2018; project document): the definition; the original Casa Materna Rural of Huehuetenango, built and owned by partner communities; the micro-region of 6 to 15 communities and 2,500 to 3,500 people; the committee that co-manages it; Casas built beside Ministry of Health posts in a four-way partnership; the adaptation of existing Ministry clinics in Guatemala and in Kisii County, Kenya; core services; staffing; why \"build it and they will come\" fails.",
+"Stollak I and others. Casas Maternas in the rural highlands of Guatemala (2016; CBIO Library): births in health facilities among women of partner communities and of other communities; deliveries and referrals over twelve months in two Casas. Zoom meeting of 25 November 2026, 17:43 to 17:45 (Ira Stollak): the Kenya clinic as a rehabilitation of an existing facility; the choice between building from scratch and working with what exists. CBIO Lecture Transcripts, Lecture 10 and Lecture 15 (Kenya: government birthing facilities upgraded to care day and night).",
+"Lesson m16-l3 of this course."
+],
+"unverified": [
+"The definition document describes three arrangements (a community-built Casa Materna; a Casa beside a Ministry post; an existing Ministry clinic adapted). This lesson teaches two models, as the course outline asks, and treats the second arrangement as a form of the first. The table comparing the two models, and the five questions for choosing, were written for this lesson.",
+"Figures from the 2016 paper (70 percent of women in partner communities gave birth in a facility against 30 percent elsewhere; 118 deliveries and 19 referrals in two Casas in twelve months, with no maternal death among those referred) are from the paper's results and should be checked against it. The failure in Chiapas, Mexico, is as the definition document reports it from Tucker and others (2013), which was not read.",
+"What the Kenya project provided to the clinic (light, water, equipment, a nurse at night) is as described in the Zoom meeting. The Kenya project's own documents were not read.",
+"The suggestions for villages too far from an upgraded clinic (a second site, or a place to stay near the clinic in the last days before the birth) and for a place where neither partner is ready (outreach first) were written for this lesson. The documents read do not discuss them.",
+"The two cases in the practice and the cases in the knowledge check are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"What every community birthing center has in common",
+"Model one: a center built and owned by the communities",
+"Model two: a Ministry clinic that is upgraded",
+"Choosing for your area"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. You have assessed your area. Now comes the question Ira Stollak puts this way: if we are going to fix this, what are the options?\nThere are two main models. In one, communities build and own a birthing center of their own, as in the highlands of Guatemala. In the other, an existing Ministry of Health clinic is upgraded, in its building and in the way it works, as in Kisii County in Kenya.\nThis lesson sets out what the two have in common, how they differ, and how to choose between them for a described area."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A well-equipped birthing center is built without involving the communities. What is likely?",
+"why": "\"If you build it, they will come\" does not work. The definition document reports a center in Mexico that failed for this reason.",
+"opts": [
+{
+"t": "Few women use it",
+"ok": true
+},
+{
+"t": "Every woman uses it at once",
+"ok": false
+},
+{
+"t": "Home births end",
+"ok": false
+},
+{
+"t": "The communities take over its costs",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nAn organization builds a well-equipped birthing center in a rural area. It does not involve the communities in planning it. What is likely to happen?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What every community birthing center has",
+"points": [
+"The communities are engaged in design, creation and operation",
+"Its first task: safe normal births",
+"Its second: recognize, stabilize and refer"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Close to the communities it serves ; Managed or co-managed by them ; Skilled staff of the culture, who speak the language ; Respectful care, with family and birth attendant ; Open day and night, and free ; A way to send women on to a hospital ; Outreach in every village"
+]
+},
+"nar": "Whatever the model, a community birthing center has certain features. They come from the definition written for Curamericas, after the idea of Dr. Mario Valdez in Guatemala.\nIt is close to the communities it serves.\nIt is managed, or co-managed, by those communities. They take part in designing it, creating it and running it. The document calls this essential.\nIts staff are health professionals who are of the culture, or at least speak the language.\nCare is respectful, as you saw in the second lesson, with family and the traditional birth attendant present.\nIt is open day and night, every day, and care is free.\nIt is linked to the villages and to a referral hospital by a way of moving a woman quickly.\nAnd it does not wait for women to come. Volunteers and health workers visit homes, teach danger signs, and help each family plan for the birth.\nWhat does it do? Its first task is to attend normal births safely. Its second is to recognize a complication, stabilize the woman, and send her on. The document calls the center the vital link between the household and the hospital.\nA birthing center is not a small hospital. It does not operate."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Model one: built and owned by the communities",
+"points": [
+"Strongest ownership",
+"Takes longest, and needs staff to be found and kept"
+],
+"visual": {
+"type": "scene",
+"args": [
+"village"
+]
+},
+"table": [
+[
+"The Casa Materna Rural, Guatemala",
+""
+],
+[
+"Who builds",
+"The partner communities, with their own labor"
+],
+[
+"Who owns",
+"The communities"
+],
+[
+"Who manages",
+"A committee of the communities, with the organization"
+],
+[
+"Area served",
+"6 to 15 communities, about 2,500 to 3,500 people"
+],
+[
+"Staff",
+"Nurses of the culture, support women, with traditional birth attendants"
+],
+[
+"The building",
+"Like a home of the place, with a kitchen for the family"
+]
+],
+"nar": "The first model is the Casa Materna Rural of the Guatemalan highlands.\nHere there was no facility near enough. So the communities built one. A group of neighboring communities, six to fifteen of them, with about two thousand five hundred to three thousand five hundred people in all, formed a committee. They gave the land and the labor. Curamericas and others gave materials that could not be had locally, training and equipment. The building belongs to the communities.\nIt looks like a home of the place. There is a delivery room, a room to recover, and a kitchen where the family cooks.\nThe committee manages the Casa together with the organization. It sees that the building is kept, helps with food and cleaning, and organizes transport for emergencies.\nBirths are attended by nurses who are of the culture, working in teams, with local women employed as support women and with the mother's own birth attendant.\nWhat did it achieve? In a study over one year, seven of every ten women in the partner communities gave birth in a health facility. In nearby communities that were not partners, three of every ten did.\nA later form places the Casa beside a Ministry health post, in a partnership of four: the communities, the organization, the Ministry and the local government.\nThe strength of this model is ownership. Its cost is time, and the need to find, train and keep staff where the Ministry has none."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Model two: upgrading a Ministry clinic",
+"points": [
+"Faster, and the staff belong to the health system",
+"The hard part is changing how the clinic works"
+],
+"visual": {
+"type": "scene",
+"args": [
+"clinic"
+]
+},
+"table": [
+[
+"An existing Ministry of Health clinic",
+"Before",
+"After"
+],
+[
+"Hours",
+"Daytime",
+"Day and night"
+],
+[
+"Building",
+"No light, poor water",
+"Light, water, a room where family can stay"
+],
+[
+"Staff",
+"One nurse alone",
+"A team, with support women and birth attendants"
+],
+[
+"Care",
+"By the rules of the clinic",
+"Respectful, in the woman's language, with her customs"
+],
+[
+"Management",
+"Ministry alone",
+"Ministry with a community committee"
+],
+[
+"Outreach",
+"Little",
+"Home visits, Care Groups, birth plans"
+]
+],
+"nar": "The second model starts from what exists. Where a Ministry clinic stands near enough to the villages, it can be upgraded into a community birthing center.\nThis is what was done in Kisii County, in Kenya. Ira Stollak describes it as a rehabilitation. The clinic was there, with its nurses. Births were being attended by the light of a hand torch. The project brought light from solar panels, work on the water supply, equipment, and a nurse to be present at night.\nBut the building is the smaller part. The larger part is how the clinic works. Care becomes respectful, in the ways of the second lesson. Family and birth attendants are let in. A committee of community members shares in running the clinic. Volunteers and health workers go out to the homes.\nThe document speaks of design, creation and management all shared between the community and the Ministry.\nThe advantages are plain. It is faster. The staff are already employed by the health system, and will still be there when the project ends. The clinic already has its place in the Ministry's chain of referral.\nThe difficulty is also plain. The clinic has its habits, and its staff answer to the Ministry, not to the community. Changing how people work takes longer than installing a solar panel. And the clinic may simply be too far from some villages."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Choosing between them",
+"visual": {
+"type": "steps",
+"args": [
+"Is a facility near enough: about 30 minutes from the furthest village? ; Can it be staffed day and night? ; Are its staff and the Ministry willing to change how it works? ; Do the communities want it, and will they help to run it? ; What will remain when the project ends?"
+]
+},
+"table": [
+[
+"If",
+"Then consider"
+],
+[
+"A clinic is near enough, and the Ministry is willing",
+"Upgrade it"
+],
+[
+"No facility is near enough, and communities are ready to build",
+"A center of their own, tied to the Ministry from the start"
+],
+[
+"A clinic is near for some villages and far for others",
+"Upgrade it, and plan a second site or a place to stay for the far villages"
+],
+[
+"Communities or the Ministry are not ready",
+"Begin with outreach and birth plans, and build the partnership first"
+]
+],
+"nar": "How do you choose? The assessment of the last lesson gives most of the answer. This course suggests five questions.\nIs there a facility near enough, about thirty minutes by vehicle from the furthest village?\nCan it be staffed day and night, by a team?\nAre its staff and the Ministry willing to change how it works: to let families in, to share its management with a committee?\nDo the communities want it, and will they help to run it?\nAnd what will remain when the project ends?\nIf a clinic is near enough and the Ministry is willing, upgrade it. You build on staff and a system that will last.\nIf nothing is near enough and communities are ready to give land and labor, a center of their own may be the only way. Tie it to the Ministry from the first day, so that its staff and supplies have a future.\nOften the answer is mixed. A clinic is near for six villages and far for three. Upgrade it, and plan something else for the three: a second site, or a room near the clinic where women from far away can stay in the last days before the birth.\nAnd sometimes neither the communities nor the Ministry are ready. Then do not build. Begin with what needs no building: home visits, danger signs, birth plans, transport. Build the partnership first. The next lesson is about that."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "What the center does not do alone",
+"points": [
+"In two Casas over a year: 118 births, 19 women sent on",
+"All 19 accepted. None of them died",
+"The link to the hospital must be planned and rehearsed"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Normal births: at the center ; A complication: recognize, stabilize, call ahead, send on ; On arrival too late to send: manage with help by telephone ; Afterward: review every referral"
+]
+},
+"nar": "Whichever model you choose, one feature decides whether it saves lives: the link to the hospital.\nIn the two Casas Maternas studied over twelve months, there were one hundred and eighteen births. Nineteen women, about one in six, were sent on to the hospital. The reasons included bleeding, labor that went on too long, a baby lying across the womb, and very high blood pressure. Every one of the nineteen accepted the referral. None of them died.\nThat does not happen by chance. The definition document asks for a system: a telephone that works, a vehicle or an ambulance on call, an agreement with the hospital so that staff there are warned and ready, and word sent back afterward on what was done. It advises rehearsing the whole chain before it is needed, and reviewing every referral afterward.\nIn Guatemala each Casa has a telephone that works by satellite, drivers on call in the community, and a volunteer ambulance crew at the foot of the mountain.\nSometimes a woman arrives too late to be sent. Then staff manage as best they can, with a senior nurse or doctor guiding them by telephone. Which complications staff may manage in a Ministry clinic is set by the Ministry's rules.\nSo when you compare models, compare this as well. From each possible site, how will a woman in danger reach a hospital, and how long will it take?"
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: which model?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"16.5"
+],
+"q": "Which model does each feature describe?",
+"why": "The two models differ in who builds, who owns and who employs the staff. The way of working, the committee and the link to the hospital are the same.",
+"cats": [
+"A center built and owned by communities",
+"An upgraded Ministry clinic",
+"Both"
+],
+"items": [
+[
+"Communities give the land and the labor to build",
+0
+],
+[
+"Staff must be found and trained where the Ministry has none",
+0
+],
+[
+"The building and its nurses are already there",
+1
+],
+[
+"Staff are already employed by the health system",
+1
+],
+[
+"A community committee shares in managing it",
+2
+],
+[
+"Family and the birth attendant may stay with the woman",
+2
+],
+[
+"A woman with a complication is stabilized and sent on",
+2
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What is a community birthing center's first task?",
+"why": "Its second task is to recognize a complication, stabilize, and send the woman on.",
+"opts": [
+{
+"t": "To attend normal births safely",
+"ok": true
+},
+{
+"t": "To perform operations",
+"ok": false
+},
+{
+"t": "To replace the hospital",
+"ok": false
+},
+{
+"t": "To train doctors",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "In the Guatemala study, what share of women in partner communities gave birth in a health facility, against other communities nearby?",
+"why": "Partnership, closeness and respectful care more than doubled births in facilities.",
+"opts": [
+{
+"t": "About 70 percent, against about 30 percent",
+"ok": true
+},
+{
+"t": "10 percent, against 90 percent",
+"ok": false
+},
+{
+"t": "The same in both",
+"ok": false
+},
+{
+"t": "None in either",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each feature under the model it describes."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: two areas",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"16.5"
+],
+"q": "Area A and Area B",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "Area A has a Ministry clinic with two nurses, 20 minutes from all eight of its villages. It has no light at night, and families say they must wait outside. The district officer supports change. Area B is three hours from any facility. Its leaders have offered land and labor.",
+"who": "District health officer",
+"say": "\"We have funds for one new building. Shall we put it in Area A, where the clinic is poor?\"",
+"ch": [
+[
+"\"Area A has a building and nurses, close to every village. It needs light, a team at night, and a new way of working with families. The new building is needed in Area B, where nothing is near.\"",
+"right"
+],
+[
+"\"Yes. A new center in Area A will show results quickly.\"",
+"wrong"
+]
+]
+},
+"wrong": {
+"id": "wrong",
+"end": "bad",
+"title": "Two buildings in one place, none in the other",
+"text": "Area A now has a new center beside its old clinic, and the same two nurses. In Area B, three hours away, women go on giving birth with no skilled help in reach."
+},
+"right": {
+"id": "right",
+"ctx": "The officer agrees. He asks about staff for Area B.",
+"who": "District health officer",
+"say": "\"A building in Area B is no use without nurses. We have none to send.\"",
+"ch": [
+[
+"\"Then we plan the staff before the building. Could two women from Area B who have finished school be trained as auxiliary nurses, with the Ministry's agreement to employ them? Meanwhile we begin birth plans and a transport fund there.\"",
+"good"
+],
+[
+"\"Let the community build it first. Staff can be found later.\"",
+"later"
+]
+]
+},
+"later": {
+"id": "later",
+"end": "bad",
+"title": "A building without staff",
+"text": "The communities of Area B finish the building in a year. No nurse comes. It stands empty, and their trust in the project is spent."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "Each area gets what fits",
+"text": "In Area A the clinic gains light, a third nurse, a companion's bench in the delivery room and a committee. In Area B, two local women begin training with a promise of posts, families start a transport fund, and the building is planned for when the staff are ready."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"meeting"
+]
+},
+"nar": "You advise a district on two areas. Choose what you recommend."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the community wants a center and the Ministry will not staff it?",
+"a": "Do not build yet. A center without staff the health system recognizes has no future. Keep the Ministry in every discussion, look for local people it would agree to train and employ, and strengthen outreach and transport meanwhile."
+},
+{
+"q": "What if the clinic's staff do not want families in the delivery room?",
+"a": "Ask what worries them: crowding, blame, infection. Agree limits, such as one or two family members and the birth attendant, and try it for three months. Show them the Guatemala experience."
+},
+{
+"q": "What if the nearest hospital is more than two hours away?",
+"a": "The center can still help most women, since most births are normal. But the plan for sending women on must be very strong, staff need more training in stabilizing, and the Ministry must agree what they may do."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What is essential to a community birthing center, according to its definition?",
+"why": "Without that engagement, women do not come.",
+"opts": [
+{
+"t": "The communities are fully engaged in designing, creating and running it",
+"ok": true
+},
+{
+"t": "It is built of concrete",
+"ok": false
+},
+{
+"t": "It has an operating room",
+"ok": false
+},
+{
+"t": "It is run by a foreign organization",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "In the first model, who owns the building?",
+"why": "Communities give land and labor. Others give materials, training and equipment.",
+"opts": [
+{
+"t": "The communities that built it",
+"ok": true
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "The nurses",
+"ok": false
+},
+{
+"t": "A private company",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "In the second model, what is the starting point?",
+"why": "Its building and its way of working are both changed.",
+"opts": [
+{
+"t": "An existing Ministry of Health clinic that is near enough to the villages",
+"ok": true
+},
+{
+"t": "An empty field",
+"ok": false
+},
+{
+"t": "A hospital in the capital",
+"ok": false
+},
+{
+"t": "A private house",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What is the main advantage of upgrading a Ministry clinic?",
+"why": "It is also faster, and already has its place in the chain of referral.",
+"opts": [
+{
+"t": "Its staff belong to the health system and will remain after the project",
+"ok": true
+},
+{
+"t": "It needs no change",
+"ok": false
+},
+{
+"t": "It needs no community",
+"ok": false
+},
+{
+"t": "It is always closer",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What is the hard part of upgrading a clinic?",
+"why": "Habits change more slowly than buildings.",
+"opts": [
+{
+"t": "Changing how the clinic works with women, families and the community",
+"ok": true
+},
+{
+"t": "Installing a solar panel",
+"ok": false
+},
+{
+"t": "Painting the walls",
+"ok": false
+},
+{
+"t": "Finding the clinic",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "No facility lies within two hours of a group of villages. Their leaders offer land and labor. Which model fits?",
+"why": "Travel time defines the area a center can serve.",
+"opts": [
+{
+"t": "A center of their own, tied to the Ministry from the start",
+"ok": true
+},
+{
+"t": "Upgrading a clinic that is three hours away",
+"ok": false
+},
+{
+"t": "Doing nothing",
+"ok": false
+},
+{
+"t": "Telling women to walk to the hospital",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A clinic is 15 minutes from all its villages, and the district supports change. Which model fits?",
+"why": "Build on staff and a system that will last.",
+"opts": [
+{
+"t": "Upgrade the clinic",
+"ok": true
+},
+{
+"t": "Build a second center beside it",
+"ok": false
+},
+{
+"t": "Close the clinic",
+"ok": false
+},
+{
+"t": "Move the villages",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Neither the communities nor the Ministry are ready. What does this lesson advise?",
+"why": "A building without partnership stands empty.",
+"opts": [
+{
+"t": "Do not build. Begin with outreach, birth plans and transport, and build the partnership first",
+"ok": true
+},
+{
+"t": "Build quickly and persuade them later",
+"ok": false
+},
+{
+"t": "Abandon the area",
+"ok": false
+},
+{
+"t": "Pay the leaders to agree",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "Is a community birthing center a small hospital?",
+"why": "It is the link between the household and the hospital.",
+"opts": [
+{
+"t": "No. It attends normal births and sends complications on",
+"ok": true
+},
+{
+"t": "Yes. It performs operations",
+"ok": false
+},
+{
+"t": "Yes. It treats all illnesses",
+"ok": false
+},
+{
+"t": "It is a pharmacy",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "In two Casas Maternas over a year, about what share of women were sent on to the hospital?",
+"why": "19 of 118. All accepted, and none of them died.",
+"opts": [
+{
+"t": "About one in six",
+"ok": true
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "All of them",
+"ok": false
+},
+{
+"t": "Nine in ten",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "What should be compared for each possible site, besides distance from the villages?",
+"why": "The link to the hospital decides whether the center saves lives.",
+"opts": [
+{
+"t": "How a woman in danger will reach a hospital from there, and how long it takes",
+"ok": true
+},
+{
+"t": "The view",
+"ok": false
+},
+{
+"t": "The color of the roof",
+"ok": false
+},
+{
+"t": "The price of land only",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.5"
+],
+"q": "A building is finished and there are no staff the Ministry recognizes. What does this show?",
+"why": "Plan the people first.",
+"opts": [
+{
+"t": "Staff should have been planned before the building",
+"ok": true
+},
+{
+"t": "The building is too small",
+"ok": false
+},
+{
+"t": "The community failed",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 16 has the features every center shares, the two models side by side, and the five questions for choosing.\nIn the last lesson of this module you will plan the partnerships, and nurses will practise deciding when to refer."
+}
+],
+"module": 16,
+"title": "Models: the Casa Materna and upgrading a Ministry of Health clinic",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1351
+}

@@ -1,0 +1,863 @@
+{
+"id": "m16-l5",
+"comps": [
+"16.7",
+"16.8"
+],
+"sources": [
+"Stollak I. The Community Birthing Center: definition and description (Curamericas Global, January 2018; project document), section 7 (community partnership: beginning with committees and leaders; village assemblies of men and women; not promising too much; a written memorandum of understanding and its signing; the committee that co-manages the center; the community's plan for emergency transport; births and emergencies as community events; volunteer labor; sharing data with the community), section 8 (women on committees) and section 2.2 (referral: telephone, transport, agreement with the hospital, rehearsal, review of every referral; staff never alone; the register of complications; a signed record when a family refuses referral).",
+"Community Birthing Center Training Manual (Curamericas Guatemala; project document): danger signs in pregnancy and after birth; the four delays. Stollak I and others, Casas Maternas in the rural highlands of Guatemala (2016): the communities' fund that pays half the cost of transport to hospital; reasons for referral.",
+"Documento popular de la metodologia de base comunitaria orientada al impacto (Curamericas Guatemala, 2014; project file, in Spanish): the steps a community took, from choosing a solution to forming a Casa Materna committee, arranging the building, building and running it. Ira Stollak's notes on the asynchronous training (lesson 5: local solution, partnerships needed, building them). Lessons m06 and m19-l1 of this course."
+],
+"unverified": [
+"The table of partners and what each gives, the six parts of a local plan and the \"first three steps\" were written for this lesson from section 7 of the definition document and from Module 6. The Spanish document was read only in the two pages returned by the project's search.",
+"The part of this lesson for nurses on when to refer gives no clinical detail, as decided for this course. Its rule (\"a danger sign, or labor that is not going as it should: stabilize, call, send, go with her\") is a plain summary. The danger signs listed are those of the Guatemala training manual and are examples. Each country's Ministry of Health protocol decides. The paper by Olivas and others (2023) named in the course framework was not read. A clinician must review this part.",
+"The district of \"Kalemba\" and all cases are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Who is needed, and what each gives",
+"Building the partnership, step by step",
+"A local plan",
+"For nurses: deciding when to refer"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. This is the last lesson of the module.\nYou have studied why mothers and newborns die, what respectful care is, how to assess your area, and two models. All of it comes to nothing without partners. A birthing center belongs to a community and to a health system, and an organization that tries to create one alone will fail.\nIn this lesson you will see who is needed and what each can give, how the partnership is built, and what a local plan contains. You will draft one for a case.\nNurses and supervisors have one further part, on deciding when a woman must be sent on from a birthing center. It gives the reasoning, not clinical instruction."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "An organization wants to open a birthing center. Whom should it meet first?",
+"why": "The center will belong to the community and the health system. They come first, before any plan is fixed.",
+"opts": [
+{
+"t": "The community's leaders and health committee, and the district health office",
+"ok": true
+},
+{
+"t": "A building contractor",
+"ok": false
+},
+{
+"t": "A supplier of equipment",
+"ok": false
+},
+{
+"t": "A journalist",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nAn organization wants to open a birthing center. Whom should it meet first?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Who is needed, and what each gives",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; group"
+]
+},
+"table": [
+[
+"Partner",
+"What each can give"
+],
+[
+"Communities and their leaders",
+"Land, labor, a committee, a transport plan, their trust"
+],
+[
+"Traditional birth attendants",
+"Their standing with families. They bring women in"
+],
+[
+"Women, and a women's committee",
+"What good care means here. Members of the committee"
+],
+[
+"Ministry of Health, district office",
+"Staff, medicines, rules, supervision, a place in the health system"
+],
+[
+"The facility's staff",
+"Skill, and willingness to work in a new way"
+],
+[
+"The referral hospital",
+"Readiness to receive women, and word sent back"
+],
+[
+"Local government",
+"A vehicle or ambulance, a road, a share of running costs"
+],
+[
+"The organization",
+"Training, equipment, help in bringing the others together"
+]
+],
+"nar": "Who has to be part of this?\nThe communities and their leaders. They give land and labor where a center is built. They form the committee that helps to run it. They organize transport. Above all they give their trust, without which no woman comes.\nThe traditional birth attendants. You saw in the second lesson why.\nWomen themselves. They know what good care means here. The definition document asks for women on the committee, and for a women's committee where custom keeps women silent in mixed meetings.\nThe Ministry of Health and its district office. They give staff, medicines, the rules of practice, supervision, and a place in the health system.\nThe staff of the facility. They give their skill, and their willingness to work in a new way.\nThe referral hospital. It must be ready to receive a woman who is sent, and to send word back.\nThe local government. It may give a vehicle, mend a road, or carry part of the running costs.\nAnd your organization. It gives training and equipment, and it brings the others together. In Guatemala, communities gave labor and what they could. Organizations gave the materials that could not be had locally, training, and help with monitoring.\nThe organization is the smallest part of this list, and the first to leave."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Building the partnership",
+"points": [
+"Start from the problem the community has seen",
+"An agreement names what each will give, how it is checked, and how disputes are settled",
+"What was done for Module 6, done again for this purpose"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Meet leaders, the health committee and the district office ; 2. Hold assemblies in each village, with men and with women ; 3. Present the findings and listen ; 4. Do not promise too much ; 5. Write an agreement: what each side will do ; 6. Sign it in public"
+]
+},
+"nar": "How is such a partnership built? Much as you entered the community in Module 6. Ira Stollak calls it a repetition of that work, for a new purpose.\nOne. Meet the leaders and the community health committee, and meet the district health office. Bring the findings of your assessment.\nTwo. Hold assemblies in each village. Meet men and women, together or apart as custom requires. Husbands and mothers-in-law decide much, as you have seen.\nThree. Present what you found, in plain words, and listen. In one area of Guatemala, a community looked at its own problems beside the health data and put deaths of mothers and infants at the top of its list. From there it chose a solution, formed a committee for a Casa Materna, arranged the building, built it, and ran it.\nFour. Do not promise too much. The definition document warns against it by name. Say what your organization can give and for how long. A broken promise costs more than a modest one.\nFive. Write an agreement. The document calls it a memorandum of understanding. It lists what each side commits to, how this will be followed, and how disagreements will be settled.\nSix. Sign it in public, at a ceremony.\nThe warning from the last lesson belongs here. \"If you build it, they will come\" does not work. Where a center was built without the communities as partners, it stood unused."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "The committee, and transport",
+"visual": {
+"type": "steps",
+"args": [
+"A committee of the communities shares in running the center ; It meets every month or quarter, and reviews the year ; It sees the center's figures ; It organizes transport for emergencies ; A member is called when a woman is in danger"
+]
+},
+"table": [
+[
+"An emergency transport plan",
+""
+],
+[
+"Who is called",
+"A named person in each village, with a telephone"
+],
+[
+"Which vehicle",
+"An owner who has agreed, day or night"
+],
+[
+"How it is paid for",
+"A fund that families pay into"
+],
+[
+"Who goes with her",
+"A family member, and the birth attendant"
+]
+],
+"nar": "Two things in the partnership deserve a closer look.\nThe first is the committee. The communities served by the center choose a committee that shares in running it with the staff. In Guatemala it is called the micro-regional committee. It meets every month or every quarter, and once a year it reviews the whole year. It sees the center's figures: births, referrals, deaths. It looks after the building and helps with food and cleaning. It hears complaints from families, and it speaks for the center in the villages.\nThe document describes births and emergencies as community events. When a woman is in danger, a member of the committee is called, and the community acts.\nThe second is transport. Every community needs a plan for moving a woman in an emergency, made before it is needed. Who is called? Which vehicle, whose, by day and by night? Who goes with her? And how is it paid for?\nIn Guatemala the journey to the hospital was beyond the means of a family. With help from Curamericas, the communities set up a fund. Families pay in a small amount during pregnancy, and the fund pays half of the transport if it is needed. In another country, birth attendants formed clubs for the same purpose.\nA transport plan answers the third delay. It can be started long before any center opens."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "A local plan",
+"visual": {
+"type": "steps",
+"args": [
+"1. The problem here, from the assessment ; 2. The model chosen, and why ; 3. Partners: what each gives, and has agreed ; 4. Staff, building, equipment, and the link to the hospital ; 5. Work in the villages: danger signs, birth plans, transport ; 6. How we will know: births at the center, referrals, respectful care, deaths"
+]
+},
+"table": [
+[
+"First three steps",
+""
+],
+[
+"1",
+"Share the assessment with leaders, women, birth attendants and the district office"
+],
+[
+"2",
+"Form or strengthen the committee, with women on it"
+],
+[
+"3",
+"Agree in writing what each partner will do, and begin with what needs no building"
+]
+],
+"nar": "Put everything into a local plan. This course suggests six parts.\nOne. The problem here. Where women give birth, the delays you found, in the words of your assessment.\nTwo. The model chosen, and why: an upgraded clinic, a center of the communities' own, or outreach first.\nThree. The partners. For each, what it will give, and whether it has agreed.\nFour. The center itself. Staff, and who employs them. The building and its light and water. Equipment. And the link to the hospital: telephone, vehicle, agreement.\nFive. The work in the villages. Home visits and Care Groups that teach danger signs. A birth plan with every pregnant woman. A transport plan in every village.\nSix. How we will know. The share of births at the center, village by village. Women sent on, and what became of them. The share of births that met the points of respectful care. And deaths of mothers and newborns, each one studied.\nThen name the first three steps. Share the assessment. Form or strengthen the committee, with women on it. Agree in writing what each partner will do, and begin at once with what needs no building.\nRemember the lesson of Module 19. Ask from the start what will remain when the project ends. A center staffed and supplied by the Ministry and watched over by its community can go on. One that depends on your organization cannot."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "For nurses: when to send a woman on",
+"points": [
+"When in doubt, send early",
+"Never decide alone: call a senior colleague",
+"If the family refuses: explain, involve the committee, record it"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Know the danger signs of your Ministry's protocol ; A danger sign, or labor not going as it should: act now ; Stabilize, as you were trained ; Call the hospital and the driver ; Go with her, or send someone who can help ; Record it. Review it afterward"
+]
+},
+"nar": "This part is for nurses and supervisors who will work in or beside a birthing center. It gives the reasoning. It does not replace your clinical training or your Ministry's protocol.\nA birthing center attends normal births. Its staff must know when a birth is no longer normal.\nYour Ministry's protocol lists the danger signs. The training manual used in Guatemala gives examples: bleeding, severe headache or blurred vision, swelling of the hands and face, high blood pressure, fever, the baby moving less, the waters breaking early. After the birth: heavy bleeding, fever, foul-smelling discharge, severe pain, trouble breathing. Labor that is not advancing as it should is watched with a chart that the manual also teaches.\nThe reasoning is simple. A danger sign, or labor that is not going as it should, means: act now.\nStabilize her, as you were trained. Call the hospital, so that it is ready, and call the driver. Send her with someone who can help on the way, and with a note of what you found and did. Tell the family clearly why.\nWhen in doubt, send early. A woman sent who did not need it has lost a day. A woman sent too late may lose her life.\nDo not decide alone. You work in a team, and a senior nurse or doctor can be reached by telephone.\nIf the family refuses, explain again, ask a committee member or the birth attendant to help, and record the refusal. Afterward, review every referral with your team: what went well, and what was slow?"
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: who gives what?",
+"acts": [
+{
+"type": "match",
+"comp": [
+"16.7"
+],
+"q": "Match each contribution to the partner.",
+"why": "Each partner gives what only it can give. The organization's part is the smallest, and the first to end.",
+"pairs": [
+[
+"Land, labor and a committee",
+"The communities"
+],
+[
+"Staff, medicines and rules of practice",
+"The Ministry of Health"
+],
+[
+"Readiness to receive a woman, and word sent back",
+"The referral hospital"
+],
+[
+"Bringing women in, and staying with them",
+"Traditional birth attendants"
+],
+[
+"Training, equipment, and bringing the partners together",
+"The organization"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What does a written agreement between the partners contain?",
+"why": "It is signed in public, so that everyone knows what was agreed.",
+"opts": [
+{
+"t": "What each side commits to, how it will be followed, and how disagreements will be settled",
+"ok": true
+},
+{
+"t": "The organization's promises only",
+"ok": false
+},
+{
+"t": "A list of the community's faults",
+"ok": false
+},
+{
+"t": "Nothing specific",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "Which part of a local plan can begin before any building or equipment?",
+"why": "These answer the second and third delays, and need only people.",
+"opts": [
+{
+"t": "A transport plan in every village, and a birth plan with every pregnant woman",
+"ok": true
+},
+{
+"t": "The delivery room",
+"ok": false
+},
+{
+"t": "The solar panels",
+"ok": false
+},
+{
+"t": "The ambulance",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Match each contribution to the partner who gives it."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Your own partnership plan",
+"acts": [
+{
+"type": "assign",
+"comp": [
+"16.7"
+],
+"q": "Summarize your partnership plan.",
+"why": "",
+"model": "A good plan names the partners and what each gives. For Kalemba: the leaders and health committees of the nine villages (a committee to share in running the post, a transport plan and fund in each village, a companion's place prepared with their labor); the traditional birth attendants (following pregnancies, bringing women in early, staying with them); women of the villages (saying what good care means here, and sitting on the committee); the district health office (a third nurse so that the post is staffed at night, medicines, agreement to let a family member and the birth attendant stay, supervision); the two nurses (willingness to work in a new way, with training and support); the hospital (a telephone number that is answered, readiness to receive, word sent back); local government (help with a vehicle or the road); the organization (light and water for the post, training, help in bringing the partners together, for a stated time). It says whether each has agreed, or how it will be asked. It gives three first steps: share the assessment with leaders, women, birth attendants, staff and the district office; form the committee, with women on it; write and sign an agreement on what each will do, and begin at once with birth plans and transport plans. It says something for the three far villages, such as a second site later or a place to stay near the post before the birth. It promises only what can be given, and says what should remain when the project ends.",
+"rubric": [
+"I named the communities, the birth attendants and the women as partners",
+"I named the Ministry of Health and the facility's staff",
+"I named the referral hospital and how a woman will reach it",
+"I said what each partner would give",
+"I said whether each has agreed, or how it will be asked",
+"I gave three first steps, beginning with sharing the findings",
+"I included something that needs no building, such as birth plans or transport",
+"I promised only what can be given"
+],
+"min": 70
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Now draft a partnership plan for a case. Use your own area. If you do not have one, use Kalemba: a health post with two nurses and no one at night, six villages within thirty minutes and three much further, a hospital ninety minutes away, and families who say they must wait outside.\nOn paper, list the partners, what each would give, and the first three steps. Then write a short summary in the box, compare it with the model answer, and tick the points you covered. Your summary stays on this device."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice for nurses: when to refer",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"16.8"
+],
+"q": "A night at the center",
+"paths": [
+"N"
+],
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "Her labor has stopped advancing, by the chart you keep. Her birth attendant is with her. The hospital is ninety minutes away.",
+"who": "The husband",
+"say": "\"She is strong. My mother says to wait until morning. The road is bad at night.\"",
+"ch": [
+[
+"\"I understand the worry about the road. Her labor is not going as it should, and waiting is the greater danger. I am calling my supervisor and the hospital now. May I explain to you and your mother what I see?\"",
+"explain"
+],
+[
+"\"Very well. We will wait until morning and see.\"",
+"wait"
+]
+]
+},
+"wait": {
+"id": "wait",
+"end": "bad",
+"title": "The delay is now inside the center",
+"text": "By morning she is exhausted and the baby is in distress. The journey that was hard at night is now too late. A birthing center that waits has become the fourth delay."
+},
+"explain": {
+"id": "explain",
+"ctx": "Your supervisor agrees by telephone. The husband's mother is still against it. The birth attendant is listening.",
+"who": "The husband's mother",
+"say": "\"In my day we did not run to hospitals.\"",
+"ch": [
+[
+"\"You have brought many children safely into the world, and you know when something is not right. I am asking the birth attendant and the committee member to come with us. I will go with her myself, the hospital is expecting us, and the village fund pays half the transport.\"",
+"good"
+],
+[
+"\"Then I cannot be responsible. Sign here that you refuse.\"",
+"sign"
+]
+]
+},
+"sign": {
+"id": "sign",
+"end": "bad",
+"title": "A form in place of an effort",
+"text": "A refusal is recorded only after every effort to explain and to bring in people the family trusts. Handing over a form at the first objection protects the nurse and abandons the woman."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "She is sent in time",
+"text": "The birth attendant tells the family she agrees. The committee member calls the driver. You travel with her, with your notes. The hospital is ready. Two days later the team reviews the referral, and word comes back that mother and baby are well."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"clinic"
+]
+},
+"nar": "This practice is for nurses and supervisors. You are on duty at a birthing center at night, with a support woman. A woman has been in labor since morning. Choose what you do."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a partner does not keep its commitment?",
+"a": "Go back to the agreement, which says how disagreements are settled. Raise it at the committee, with the facts. Ask what has made it hard. A commitment may need to be changed to one that can be kept."
+},
+{
+"q": "What if the committee is all men?",
+"a": "Ask the leaders how women's voices will be heard on a matter that concerns women most. Propose seats for women, and a women's committee that reports to it. Meet women separately as well."
+},
+{
+"q": "What if the hospital treats referred women badly?",
+"a": "This is the fourth delay, one step further on. Meet the hospital's staff, bring them into the partnership, agree how you will call ahead, and ask for word back on each woman. Raise repeated problems with the district."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "Why can an organization not create a birthing center alone?",
+"why": "Where a center was built without the communities as partners, it stood unused.",
+"opts": [
+{
+"t": "The center belongs to a community and a health system, and women come only where both are part of it",
+"ok": true
+},
+{
+"t": "It has too little equipment",
+"ok": false
+},
+{
+"t": "It is against the law",
+"ok": false
+},
+{
+"t": "It can",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What do the communities give?",
+"why": "Without their trust no woman comes.",
+"opts": [
+{
+"t": "Land, labor, a committee, a transport plan, and their trust",
+"ok": true
+},
+{
+"t": "The nurses' salaries",
+"ok": false
+},
+{
+"t": "The hospital",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What does the Ministry of Health give?",
+"why": "A center without staff the health system recognizes has no future.",
+"opts": [
+{
+"t": "Staff, medicines, rules of practice, supervision, and a place in the health system",
+"ok": true
+},
+{
+"t": "The land",
+"ok": false
+},
+{
+"t": "The birth attendants",
+"ok": false
+},
+{
+"t": "The village assemblies",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "Whom should village assemblies include?",
+"why": "Husbands and mothers-in-law decide much about where a woman gives birth.",
+"opts": [
+{
+"t": "Men and women, together or apart as custom requires",
+"ok": true
+},
+{
+"t": "Men only",
+"ok": false
+},
+{
+"t": "Children only",
+"ok": false
+},
+{
+"t": "Project staff only",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What does the definition document warn against when meeting communities?",
+"why": "Say what you can give, and for how long.",
+"opts": [
+{
+"t": "Promising too much",
+"ok": true
+},
+{
+"t": "Listening too long",
+"ok": false
+},
+{
+"t": "Meeting women",
+"ok": false
+},
+{
+"t": "Signing agreements",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What does the community's committee do?",
+"why": "It meets every month or quarter, and reviews the year.",
+"opts": [
+{
+"t": "Shares in running the center, sees its figures, organizes transport, and speaks for it in the villages",
+"ok": true
+},
+{
+"t": "Attends the births",
+"ok": false
+},
+{
+"t": "Pays the Ministry",
+"ok": false
+},
+{
+"t": "Writes the Ministry's protocols",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What does an emergency transport plan settle in advance?",
+"why": "It answers the third delay, and can begin before any center opens.",
+"opts": [
+{
+"t": "Who is called, which vehicle, who goes with her, and how it is paid for",
+"ok": true
+},
+{
+"t": "The name of the baby",
+"ok": false
+},
+{
+"t": "The price of the building",
+"ok": false
+},
+{
+"t": "The nurse's holiday",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "In Guatemala, how did communities make transport to hospital possible for families?",
+"why": "The communities set it up with help from Curamericas.",
+"opts": [
+{
+"t": "A fund that families pay into, which pays half the transport if needed",
+"ok": true
+},
+{
+"t": "The hospital paid",
+"ok": false
+},
+{
+"t": "Families sold their land",
+"ok": false
+},
+{
+"t": "They did not",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "What are the first three steps this lesson suggests?",
+"why": "And begin at once with what needs no building.",
+"opts": [
+{
+"t": "Share the assessment, form or strengthen the committee, and agree in writing what each partner will do",
+"ok": true
+},
+{
+"t": "Build, equip, and open",
+"ok": false
+},
+{
+"t": "Hire, pay, and report",
+"ok": false
+},
+{
+"t": "Wait, watch, and see",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.7"
+],
+"q": "Which question should be asked from the start, as in Module 19?",
+"why": "A center staffed by the Ministry and watched over by its community can go on.",
+"opts": [
+{
+"t": "What will remain when the project ends?",
+"ok": true
+},
+{
+"t": "Who will get the credit?",
+"ok": false
+},
+{
+"t": "How large will the sign be?",
+"ok": false
+},
+{
+"t": "Which color should the walls be?",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "A nurse at a birthing center sees a danger sign. What is the reasoning?",
+"paths": [
+"N"
+],
+"why": "When in doubt, send early.",
+"opts": [
+{
+"t": "Act now: stabilize, call the hospital and the driver, and send her with someone who can help",
+"ok": true
+},
+{
+"t": "Wait to see whether it passes",
+"ok": false
+},
+{
+"t": "Send the family home",
+"ok": false
+},
+{
+"t": "Finish the paperwork first",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "A family refuses referral. What does the nurse do first?",
+"paths": [
+"N"
+],
+"why": "A refusal is recorded only after every effort.",
+"opts": [
+{
+"t": "Explains again, and asks a committee member or the birth attendant to help",
+"ok": true
+},
+{
+"t": "Hands them a form to sign at once",
+"ok": false
+},
+{
+"t": "Leaves the room",
+"ok": false
+},
+{
+"t": "Calls the police",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "Why does the nurse call the hospital before the woman leaves?",
+"paths": [
+"N"
+],
+"why": "Calling ahead shortens the fourth delay at the hospital.",
+"opts": [
+{
+"t": "So that staff there are ready when she arrives",
+"ok": true
+},
+{
+"t": "To ask permission to go home",
+"ok": false
+},
+{
+"t": "To report the family",
+"ok": false
+},
+{
+"t": "There is no need",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.8"
+],
+"q": "What happens after every referral?",
+"paths": [
+"N"
+],
+"why": "The definition document asks for every referral to be reviewed, and the chain rehearsed.",
+"opts": [
+{
+"t": "The team reviews it: what went well, and what was slow",
+"ok": true
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "The nurse is blamed",
+"ok": false
+},
+{
+"t": "The register is closed",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 16 has the partners and what each gives, the steps of building a partnership, the parts of a local plan, and the reasoning for referral.\nThis is the end of Module 16 for managers, nurses and supervisors. Unit test 7 follows. The team study guide helps you assess your own area and draft your plan."
+}
+],
+"module": 16,
+"title": "Partnerships and a local plan",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1518
+}

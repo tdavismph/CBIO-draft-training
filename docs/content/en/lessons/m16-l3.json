@@ -1,0 +1,819 @@
+{
+"id": "m16-l3",
+"comps": [
+"16.4"
+],
+"sources": [
+"Rapid Community Birthing Center Assessment tool (Curamericas Global, 29 December 2017; project document): its sections (location; services; staffing and support; the building; respectful and culturally appropriate care; health information; community partnership), its criteria, the methods listed for each, and the three answers (met, not met, not determined).",
+"Stollak I. The Community Birthing Center: definition and description (January 2018; project document), sections 1, 2 and 4.4.4: a center no more than about 30 minutes by vehicle from its furthest community and no more than about two hours from a referral hospital; services day and night; staff who never attend a birth alone; the referral system; the assessment made jointly by staff and community and repeated each year.",
+"Stollak I and others. Casas Maternas in the rural highlands of Guatemala (2016; CBIO Library): the effect of distance on where women give birth; the cost of transport to the referral hospital. Zoom meeting of 25 November 2026, 17:43: the clinic in Kenya that needed light, water, equipment and a nurse at night.",
+"Lessons m07 (map), m10 (KPC survey), m13 (registers) and m16-l1 of this course."
+],
+"unverified": [
+"The assessment tool was read in part, through the project's search. Sections 4 and 7 and many single criteria were not seen. This lesson names the sections and gives examples of criteria. It does not reproduce the tool, which a team should obtain in full.",
+"The four questions for an assessment of the local situation (where and with whom women give birth; why; how far and at what cost; what the nearest facility offers) follow the wording of competency 16.4. The table of where to find each answer was written for this lesson.",
+"The 30 minutes and the two hours are the definition document's rules of thumb. The document says that travel time, not population, defines the area a center serves.",
+"The district of \"Kalemba\", its figures and the findings in the practice are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Four questions about the local situation",
+"Where to find the answers",
+"A tool for assessing a facility",
+"Reading the findings"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. You know the four delays, and you know why respect matters. Before you propose any answer, you need the facts of your own area.\nThis lesson gives four questions to ask, and shows where the answers are found. Much of what you need you already have, from your census, your map and your registers.\nThen it introduces a tool made for this purpose: the Rapid Community Birthing Center Assessment. It is a list of criteria for judging whether a facility is, or could become, a place where women will choose to give birth and will be safe.\nYou will practise reading a set of findings and deciding what they call for."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "A road takes 25 minutes when dry and 90 minutes in the rains. Which figure should be used to judge whether the health post is close enough?",
+"why": "Emergencies do not wait for good weather. Judge by the worst journey a woman may have to make.",
+"opts": [
+{
+"t": "The time in the rains, and at night, when a woman may have to travel",
+"ok": true
+},
+{
+"t": "The time on a dry day",
+"ok": false
+},
+{
+"t": "The distance in kilometers",
+"ok": false
+},
+{
+"t": "The average of the two",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA health post is fifteen kilometers from the furthest village in its area. On a dry day, a vehicle covers the road in twenty-five minutes. In the rains it takes ninety minutes. Which figure should the team use to judge whether the post is close enough?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Four questions",
+"visual": {
+"type": "steps",
+"args": [
+"1. Where do women give birth, and with whom? ; 2. Why there? ; 3. How far is skilled care, in time and in what it takes to get there? ; 4. What can the nearest facility really offer, day and night?"
+]
+},
+"table": [
+[
+"Question",
+"Where the answer is found"
+],
+[
+"Where, and with whom?",
+"Census and registers; KPC survey; Ministry of Health records"
+],
+[
+"Why there?",
+"Talks with women, husbands, birth attendants; verbal autopsies"
+],
+[
+"How far?",
+"The map; a timed drive, in the rains and at night; what families pay for transport"
+],
+[
+"What does the facility offer?",
+"An assessment of the facility, with its staff and the community"
+]
+],
+"nar": "An assessment of the local situation answers four questions.\nOne. Where do women give birth, and with whom? At home with a birth attendant, at home with family only, at a health post, at a hospital? You can find this in your birth register, in the KPC survey of Module 10, and in the Ministry's records. Look at it village by village. The average hides the far villages.\nTwo. Why there? This needs talk, not counting. Sit with women who gave birth at home and women who went to a facility. Sit with husbands, mothers-in-law and birth attendants. The verbal autopsies of the first lesson belong here too.\nThree. How far is skilled care? Measure it in time, not kilometers, and by the worst journey. Find out how families travel, whether a vehicle can be found at night, and what the journey takes from a household.\nFour. What can the nearest facility really offer, day and night? Not what is written on its sign. What a woman would find if she arrived at two in the morning.\nThe first three questions you can answer with the methods of this course. The fourth has its own tool."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Distance, and what it does",
+"points": [
+"In Guatemala, distance had a strong effect on where women gave birth",
+"Perceived distance matters as well as real distance",
+"Rule of thumb: furthest community within about 30 minutes by vehicle"
+],
+"visual": {
+"type": "icon",
+"args": [
+"road ; map"
+]
+},
+"nar": "Take distance first, since it shapes everything else.\nIn the study of the Casas Maternas in Guatemala, the wealth and schooling of a family made little difference to where a woman gave birth. Distance made a great difference. The further a community lay from the Casa Materna, the fewer of its women gave birth there.\nFamilies also spoke of distance as they felt it. A path that takes forty minutes by day can seem impossible at night, in labor, in the rain.\nFrom that experience the definition document offers a rule of thumb. A birthing center should be no more than about thirty minutes by vehicle from the furthest community it serves. That is usually eight to twelve kilometers on rural roads. And the center itself should be no more than about two hours from a hospital that can operate and give blood.\nSo it is travel time that defines the area a center can serve, not the number of people.\nHow do you measure it? Use your map from Module 7. Then drive it, with a watch, from the furthest village, in the rainy season and after dark if you can. Ask what vehicles exist, who owns them, and what happens when a woman needs one at night.\nIn Guatemala the journey from the Casa Materna to the hospital was so costly for a family that the communities set up a common fund, to which families contribute and which pays half."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "The assessment tool",
+"points": [
+"Made for judging a facility against the birthing center model",
+"Each point is checked in more than one way"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Location ; 2. Services ; 3. Staffing and support ; 4. The building and its equipment ; 5. Respectful, culturally appropriate care ; 6. Records ; 7. Partnership with the community"
+]
+},
+"table": [
+[
+"For each criterion",
+""
+],
+[
+"How was it checked?",
+"Records, observation, interviews with staff, interviews with women, a timed drive"
+],
+[
+"Is it met?",
+"Yes, no, or not determined"
+],
+[
+"Comments",
+"What was found"
+]
+],
+"nar": "For the fourth question, Curamericas made the Rapid Community Birthing Center Assessment. It sets out the features of a community birthing center as a list of criteria, in sections.\nLocation. Is the area one with many maternal deaths and few births in facilities? Is the facility within thirty minutes of its furthest community, and within two hours of a referral hospital?\nServices. Are births attended day and night, every day of the year? Is there help in planning for the birth as part of care in pregnancy? Is care free?\nStaffing. Are there enough staff for the births expected? Do they work in shifts, so that someone is always there? Is every birth attended by a team, never by one person alone? Are those who attend births certified by the Ministry?\nThe building and its equipment. Water, light, a clean delivery room, a place to recover, a telephone.\nRespectful care. Are the woman's customs allowed? Is she cared for in her own language?\nRecords. Is there a register of births, a register of complications, a file for each woman, and registers of pregnancies, births and deaths for the communities?\nPartnership. Is the community involved in running the facility?\nFor each criterion the assessors record how it was checked, and whether it is met, not met, or not determined."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "How the assessment is done",
+"points": [
+"Check what staff say against what women say",
+"\"Not determined\" is an honest answer",
+"The assessment is the start of the partnership"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Staff and community representatives assess together ; Look, read the records, and ask the staff ; Then check with the women who used the facility ; Mark each criterion: met, not met, not determined ; Write a plan for what is not met ; Repeat each year"
+]
+},
+"nar": "Who does the assessment, and how?\nThe definition document says it can be done by an outside body, but that ideally it is done jointly, by the facility's staff and representatives of the communities it serves. Doing it together is the first act of the partnership. Staff see their facility through the community's eyes. Community members see what the staff lack.\nThe tool lists several ways to check each criterion. Look for yourself. Read the records and the duty roster. Ask the staff. Then check again with the people who used the facility. A sign may say that the post is open at all hours. The women will tell you whether the door was open at night.\nThis checking of one source against another is what gives the assessment its worth. It is the same habit you learned for registers and surveys.\nMark each criterion honestly. \"Not determined\" is a proper answer, and better than a guess.\nThen turn the result into a plan. List what is not met. For each item, say what would be needed: a repair, equipment, staff, training, a change of practice, an agreement.\nThe assessment is not done once. The document asks for it to be repeated each year, with a lighter look each quarter by staff and community together, to see that improvements are on track.\nA clinic in Kenya shows what such an assessment can find. Births were being attended by the light of a hand torch. The needs were plain: light, water, equipment, and a nurse at night."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Reading the findings",
+"visual": {
+"type": "steps",
+"args": [
+"Where are births happening, village by village? ; Which delay does each finding belong to? ; Which gaps are in the facility, and which between it and the villages? ; What could be put right soon, at little cost? ; What needs a partner?"
+]
+},
+"table": [
+[
+"Finding",
+"Points to"
+],
+[
+"Far villages rarely use the post",
+"Distance and transport: delay 3"
+],
+[
+"Women say they are scolded there",
+"Respect: delays 2 and 4"
+],
+[
+"One nurse, no one at night",
+"Staffing: delay 4"
+],
+[
+"No way to send a woman to hospital",
+"Referral: delays 3 and 4"
+]
+],
+"nar": "When the four questions are answered, read the findings together.\nWhere are births happening, village by village? Are the far villages the ones that never use the facility?\nTo which delay does each finding belong? Far villages and no vehicle at night: the third. Scolding and locked doors: the second and fourth. A family that waited: the first and second.\nWhich gaps lie inside the facility, and which lie between the facility and the villages? A perfect facility does not help a woman who cannot reach it. A good road does not help if the door is locked.\nWhat could be put right soon, at little cost? Allowing a companion. A mat for women who wish to kneel. A duty list posted on the door with a telephone number.\nAnd what needs a partner: more staff, a building, an ambulance, an agreement with the hospital?\nThis reading prepares the choice you will meet in the next lesson. If a facility exists, is near enough, and can be improved, the answer may be to upgrade it. If nothing is near enough, the communities may need a center of their own.\nShare the findings with the community and the health office before you draw conclusions. They will correct what you misunderstood, and they must own what comes next."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: where is the answer found?",
+"acts": [
+{
+"type": "match",
+"comp": [
+"16.4"
+],
+"q": "Match each question to the best source.",
+"why": "Count what can be counted. Ask what must be asked. Check what staff say against what women say.",
+"pairs": [
+[
+"What share of births last year were at home, in each village?",
+"The birth register and the KPC survey"
+],
+[
+"Why do families here avoid the health post?",
+"Talks with women, husbands and birth attendants"
+],
+[
+"How long does the journey take at night in the rains?",
+"A timed drive"
+],
+[
+"Is a nurse really present at two in the morning?",
+"The duty roster, checked with women who came at night"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "An assessor cannot find out whether the post was staffed at night last year. What should she mark?",
+"why": "An honest \"not determined\" is better than a guess, and shows what still has to be found out.",
+"opts": [
+{
+"t": "Not determined, with a note of what was tried",
+"ok": true
+},
+{
+"t": "Met",
+"ok": false
+},
+{
+"t": "Not met",
+"ok": false
+},
+{
+"t": "Leave it blank",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Who should carry out the assessment of a facility, ideally?",
+"why": "Doing it together is the first act of the partnership.",
+"opts": [
+{
+"t": "Its staff and representatives of the communities, together",
+"ok": true
+},
+{
+"t": "An inspector from the capital, alone",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "The project's driver",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Match each question to the best way of finding the answer."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: read the findings",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"16.4"
+],
+"q": "Of 240 births in the area, 48 were at the post. What percentage is that?",
+"why": "48 / 240 = 20 percent. Four of every five women gave birth elsewhere.",
+"fields": [
+{
+"label": "Births at the post",
+"ans": 20.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which finding most directly explains why a woman in labor at night would not come to the post?",
+"why": "Most labors do not keep office hours. A post that is closed at night cannot be relied on.",
+"opts": [
+{
+"t": "No one is on duty at night",
+"ok": true
+},
+{
+"t": "Births are recorded",
+"ok": false
+},
+{
+"t": "Staff speak the local language",
+"ok": false
+},
+{
+"t": "The hospital is 90 minutes away",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Three villages are 70 to 100 minutes from the post in the rains. What does this mean for planning?",
+"why": "Travel time defines the area a center can serve.",
+"opts": [
+{
+"t": "The post cannot serve them as a birthing center. They need another answer, such as a second site or a place to stay near the post before the birth",
+"ok": true
+},
+{
+"t": "They should be ignored",
+"ok": false
+},
+{
+"t": "The women there should walk faster",
+"ok": false
+},
+{
+"t": "Nothing. The average distance is acceptable",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which gap could be put right soonest, at little cost?",
+"why": "Some changes need only a decision. Others need partners and time.",
+"opts": [
+{
+"t": "Allowing a family member and the birth attendant to stay with the woman",
+"ok": true
+},
+{
+"t": "Building a new hospital",
+"ok": false
+},
+{
+"t": "Buying an ambulance",
+"ok": false
+},
+{
+"t": "Moving the villages",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"map"
+]
+},
+"table": [
+[
+"Kalemba health post",
+"Finding"
+],
+[
+"Births in the area last year",
+"240"
+],
+[
+"Births at the post",
+"48"
+],
+[
+"Villages within 30 minutes by vehicle in the rains",
+"6 of 9"
+],
+[
+"The other 3 villages",
+"70 to 100 minutes"
+],
+[
+"Staff",
+"2 nurses. No one on duty at night"
+],
+[
+"Referral hospital",
+"90 minutes away. No vehicle at the post"
+],
+[
+"Women's accounts",
+"\"Family must wait outside.\" \"They speak our language.\""
+],
+[
+"Registers",
+"Births recorded. No register of complications"
+]
+],
+"nar": "Here are findings for the area of the Kalemba health post. Answer the questions."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if staff are afraid the assessment will be used against them?",
+"a": "Do it with them, not to them. Begin with what they lack: staff, light, supplies. Agree beforehand that the findings go first to them and to the committee, and are for making a plan."
+},
+{
+"q": "What if the Ministry's figures show many more facility births than women report?",
+"a": "Look at how each was counted and for which area. Women from outside may give birth at the facility, or records may be incomplete. Your own registers, village by village, settle it."
+},
+{
+"q": "What if no facility lies within two hours of a hospital?",
+"a": "Record it plainly. It does not rule out a birthing center, but the center's staff will have to manage more themselves, and the plan for sending women on becomes the most important part. Discuss it with the Ministry."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which four questions does an assessment of the local situation answer?",
+"why": "Three can be answered with the methods of this course. The fourth has its own tool.",
+"opts": [
+{
+"t": "Where and with whom women give birth, why, how far skilled care is, and what the nearest facility offers",
+"ok": true
+},
+{
+"t": "Who pays, who signs, who reports and who audits",
+"ok": false
+},
+{
+"t": "What staff earn, what they wear, where they live and when they retire",
+"ok": false
+},
+{
+"t": "None in particular",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "How should distance to a facility be measured?",
+"why": "Time, in the rains and at night.",
+"opts": [
+{
+"t": "In travel time, by the worst journey a woman may have to make",
+"ok": true
+},
+{
+"t": "In kilometers on the map",
+"ok": false
+},
+{
+"t": "By the time on a dry day",
+"ok": false
+},
+{
+"t": "By asking the driver to guess",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "What is the rule of thumb for the furthest community a birthing center serves?",
+"why": "Usually 8 to 12 kilometers on rural roads.",
+"opts": [
+{
+"t": "No more than about 30 minutes by vehicle",
+"ok": true
+},
+{
+"t": "No more than about five hours on foot",
+"ok": false
+},
+{
+"t": "Any distance",
+"ok": false
+},
+{
+"t": "Within the same country",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "How far should a birthing center be from a referral hospital, at most?",
+"why": "A woman who is stabilized must still reach the hospital in time.",
+"opts": [
+{
+"t": "About two hours",
+"ok": true
+},
+{
+"t": "About ten hours",
+"ok": false
+},
+{
+"t": "Next door",
+"ok": false
+},
+{
+"t": "It does not matter",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "In the Guatemala study, what most affected whether women gave birth at the Casa Materna?",
+"why": "The further the community, the fewer women came.",
+"opts": [
+{
+"t": "The distance of their community from it",
+"ok": true
+},
+{
+"t": "The family's wealth",
+"ok": false
+},
+{
+"t": "The mother's schooling",
+"ok": false
+},
+{
+"t": "The season",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "What are the three possible answers for a criterion in the assessment tool?",
+"why": "With a note of how it was checked and what was found.",
+"opts": [
+{
+"t": "Met, not met, or not determined",
+"ok": true
+},
+{
+"t": "Good, bad or average",
+"ok": false
+},
+{
+"t": "A, B or C",
+"ok": false
+},
+{
+"t": "True or false",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "The staff say the post is open at all hours. How is this checked?",
+"why": "Check one source against another.",
+"opts": [
+{
+"t": "By the duty roster and by asking women who came at night",
+"ok": true
+},
+{
+"t": "It is not checked",
+"ok": false
+},
+{
+"t": "By asking the same staff again",
+"ok": false
+},
+{
+"t": "By reading the sign on the door",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Which is a criterion on staffing in the tool?",
+"why": "Also: enough staff, shifts that cover day and night, and Ministry certification.",
+"opts": [
+{
+"t": "Every birth is attended by a team, never by one person alone",
+"ok": true
+},
+{
+"t": "Staff wear a blue uniform",
+"ok": false
+},
+{
+"t": "Staff own a vehicle",
+"ok": false
+},
+{
+"t": "Staff are from the capital",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "How often should the assessment be repeated?",
+"why": "It follows whether improvements are on track.",
+"opts": [
+{
+"t": "Each year, with a lighter look each quarter",
+"ok": true
+},
+{
+"t": "Never",
+"ok": false
+},
+{
+"t": "Every ten years",
+"ok": false
+},
+{
+"t": "Every day",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "A fine facility stands empty because the far villages cannot reach it at night. Where is the gap?",
+"why": "A perfect facility does not help a woman who cannot reach it.",
+"opts": [
+{
+"t": "Between the facility and the villages: transport and distance",
+"ok": true
+},
+{
+"t": "Inside the facility",
+"ok": false
+},
+{
+"t": "In the registers",
+"ok": false
+},
+{
+"t": "Nowhere",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "With whom should findings be shared before conclusions are drawn?",
+"why": "They will correct what was misunderstood, and they must own what comes next.",
+"opts": [
+{
+"t": "The community and the health office",
+"ok": true
+},
+{
+"t": "No one",
+"ok": false
+},
+{
+"t": "Only the funder",
+"ok": false
+},
+{
+"t": "Only the project's staff",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.4"
+],
+"q": "Why look at births village by village and not only at the total?",
+"why": "The far villages are where the need is greatest.",
+"opts": [
+{
+"t": "The average hides the far villages, where few women use the facility",
+"ok": true
+},
+{
+"t": "To make the report longer",
+"ok": false
+},
+{
+"t": "Villages compete for prizes",
+"ok": false
+},
+{
+"t": "There is no reason",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 16 has the four questions, the sections of the assessment tool and a guide to reading the findings.\nIn the next lesson you will compare two models: a center built and owned by the communities, and a Ministry clinic that is upgraded."
+}
+],
+"module": 16,
+"title": "Assessing the local situation",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1375
+}
