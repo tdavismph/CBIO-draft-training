@@ -317,10 +317,10 @@
   "status": "checked"
  },
  "m20-l1": {
-  "status": "built"
+  "status": "checked"
  },
  "m20-c1": {
-  "status": "built"
+  "status": "checked"
  },
  "mod20": {
   "jobaid": "done",

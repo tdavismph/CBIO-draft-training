@@ -188,8 +188,8 @@ Plan: not started. Job aid: done. Study guide: done. Question bank: not started.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m20-l1 | Final assessment for managers, nurses and supervisors | M N | built | none |
-| m20-c1 | Final check for CHWs | C | built | none |
+| m20-l1 | Final assessment for managers, nurses and supervisors | M N | checked | none |
+| m20-c1 | Final check for CHWs | C | checked | none |
 
 ### Module 11: Barrier Analysis (Level 3, optional)
 
