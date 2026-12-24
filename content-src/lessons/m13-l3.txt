@@ -1,0 +1,261 @@
+comps: 13.5, 13.6
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Vital events" and "Verbal autopsies" (pp. 64 to 67): verbal autopsies of all deaths under five and of maternal deaths, within one week to one month; the purpose (probable cause and the obstacles on "the road to survival"); the two sections of the form; the steps; who is interviewed; the interviewer's manner; the recommendation of a trained person without ongoing contact with the family; review at the facility and by a supervisor or physician; the mortality analysis workshop.
+source: Curamericas Child Verbal Autopsy Form and Curamericas Maternal Verbal Autopsy Form (CBIO Library): the opening words to the family; the items; the narrative with its prompts; the timed questions on recognizing the problem, deciding to seek care, reaching a facility and receiving care; the questions on follow-up and home care (child form); the supervisor's signature; the instruction to be ready to tell the story at the mortality review session.
+source: CBIO+ MCH Register user manual (version 0.57), section 5.5: the death record and verbal autopsy on the tablet; "visit the family when they are ready"; the four delays and the question on home care or follow-up.
+source: CBIO Lecture Transcripts, Lecture 12, 13:35 to 15:13 (Henry Perry): local programs' own verbal autopsies; no method is perfect; most deaths are from a few causes. Lecture 15, 08:00 (Guatemala): a verbal autopsy for every death.
+source: Handover note of 22 December 2026, as recorded in the task brief: the verbal autopsy is a separate tool from the retrospective mortality form; teach the child form and the Curamericas maternal form.
+unverified: The 2007 Food for the Hungry training material from Mozambique, which the outline names as the source for the delays, the timing and the method of sentinel Care Groups, was not available. The delays here are taken from the Curamericas forms and the Register. Sentinel Care Groups are not taught.
+unverified: Sources differ on the number of delays. The Curamericas forms and the Register ask about four (recognizing, deciding, reaching, receiving care), and the child form and the Register add a question on follow-up or home care after treatment. Some project documents speak of five delays. The lesson teaches four delays and the further question. A decision on the course's standard is needed.
+unverified: Sources differ on who conducts the interview. The 2005 manual recommends a trained person who does not have ongoing contact with the family. The Register asks the CHW to do it. The course framework assigns the skill to nurses and supervisors. The lesson reports all three and says each project must decide. For review.
+unverified: The period after delivery in which a woman's death counts as maternal is given as 30 days in the 2005 manual and as six weeks in the Register's census form. The lesson says "in the weeks after" and tells teams to use the Ministry of Health's definition.
+unverified: The reasons for holding a verbal autopsy for every death in the chosen groups, and not for a selection, were reasoned for this lesson. The sources say "all deaths" and "every death" without giving the reasons.
+unverified: The case of the child "Kofi" is invented for teaching.
+
+== intro | Welcome back
+V: icon | guide
+* What a verbal autopsy is for
+* Which deaths, when, and who asks
+* The forms for a child and for a mother
+* The delays on the way to care
+N: Welcome back. This lesson is about what a program does after a child or a mother has died.
+A verbal autopsy is an interview with the family, held some days after a death. Its purpose is to learn the likely cause, and what happened on the way to care. The word autopsy usually means a medical examination of a body. A verbal autopsy involves no examination. It is a conversation.
+In Module 8 you met a shorter form used once, at the census, for deaths before the project began. The verbal autopsy is a separate tool. It is used throughout the project, for each death as it occurs.
+This lesson covers its purpose, which deaths it follows, its timing, and the forms. Then you will learn to find the delays in a family's account. Nurses and supervisors will practise the interview itself with a role-play kit.
+This is a sober subject. Take it at your own pace.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A child of fourteen months dies of pneumonia. The clinic records the cause. What can a conversation with the family add that the clinic's record cannot?
+MCQ[13.5]: A child dies of pneumonia and the clinic records the cause. What can an interview with the family add?
++ What happened at home and on the way: when the illness was noticed, when the family decided to go, and what held them back
+- The child's exact temperature
+- A more precise medical diagnosis
+- Nothing
+! The clinic knows what the child died of. Only the family knows why help came too late. That is what the program can change.
+
+== teach | What a verbal autopsy is for
+V: steps | To learn the probable cause of death ; To find the obstacles on the road to survival ; To act, so that the next family is not stopped at the same place
+* Two findings: the cause, and the obstacles
+* The purpose is to prevent, never to blame
+* Each interview feeds the review of deaths
+N: The 2005 manual gives the verbal autopsy two tasks.
+The first is to establish the probable cause of death. In the places where CBIO works, few deaths happen in a hospital where a doctor can make a diagnosis. The family's account of the illness is often the only evidence there is. Dr. Perry is frank that no method here is perfect. It is the best that can be done. He adds that in most settings, most child deaths come from a small number of causes, such as pneumonia, diarrhea and malaria, and that these can often be recognized from the family's story.
+The second task is to find what the manual calls the blockage on the road to survival. A sick child must travel a road. Someone must see that the child is in danger. Someone must decide to seek help. The family must reach a place of care. And the care must be given, and be right. A child can be stopped at any of these points.
+The cause tells you what to work on. The obstacles tell you where the work is failing.
+A third purpose follows from the first two: to act. The manual says that by understanding what contributed to a death, staff can design ways to keep the same blockage from stopping the next child.
+One thing a verbal autopsy is never for is blame. It does not ask who was at fault. Families and health workers must both be able to trust that.
+
+== teach | Which deaths, and why all of them
+V: icon | baby ; mother
+* Every death of a child under five
+* Every death of a woman in pregnancy, at birth, or in the weeks after
+* All of them, not a selection
+N: Which deaths are followed by a verbal autopsy?
+The manual names two groups. The first is all deaths of children under five. The second is all deaths of women during pregnancy, in childbirth, or in the weeks after delivery. A project may set other groups on the strength of its own findings.
+The word that matters is all. In Guatemala, the program says the same: for every death, we do a verbal autopsy with the family.
+Why not choose a few, to save time? This course sees three reasons.
+A selection gives a false picture. If interviews are held only where the family is easy to reach, the deaths in the farthest homes are left out, and those are the deaths where distance mattered most.
+The numbers are small. A program area may see three or four deaths in a month. Each one is needed to see a pattern.
+And every family is treated alike. No family is left to wonder why it was chosen, or why it was passed over.
+Deaths of older children and adults are registered too. They do not usually receive a verbal autopsy in a maternal and child health project.
+
+== teach | When, who asks, and who answers
+V: steps | When: one week to one month after the death, when the family is ready ; Who asks: a trained person, gentle, who offers no judgment ; Who answers: the person who was with the child or the woman through the illness
+* Not in the first days of mourning
+* Not so late that details are lost
+* For a child, the mother if possible
+N: When is the interview held? The manual says between one week and one month after the death. It does not recommend going sooner, out of respect for the family's mourning. And it warns that after thirty days, details begin to be forgotten. Local custom decides the exact day. The Register puts it simply: visit the family when they are ready.
+Who asks the questions? Here the sources differ, and your project must decide.
+The 2005 manual recommends a trained person who does not have ongoing contact with the family. Its reason is that a family may hold back with someone it will see again every month, and most of all if the story touches on that person's own work.
+The CBIO-MCH-Register asks the CHW to carry out the verbal autopsy. The CHW knows the family and is trusted by them.
+This course gives the skill to nurses and supervisors, who stand between the two. A supervisor is known to the community but is not the family's own visitor. Where the CHW's own visits are part of the story, someone else should certainly ask.
+Whoever it is, the manual describes the manner needed: gentle, skilled, willing to take time, and offering no judgments or opinions.
+Who answers? The family member who was with the person through the illness and at the death. For a child, this is the mother wherever possible. For a woman, it may be her husband, her mother, or the person who attended the birth.
+
+== teach | The forms: the opening and the first part
+V: icon | register ; talk
+| Child form | Maternal form |
+| Name, dates of birth and death, age at death | Name, dates, age at death |
+| Who is answering, and their relationship | Who is answering, and their relationship |
+| Growth and weight at the last check | Month of pregnancy at death, or days after delivery |
+| What the mother had been taught, and when | What the woman had been taught: nutrition, hygiene, emergency plan |
+| Recent pneumonia or diarrhea, and whether follow-up visits were made | Earlier pregnancies, losses, living children, time since the last pregnancy |
+| Who was with the child, and where the child died | Who attended the birth or emergency, and where she died |
+N: This course teaches two forms: the Curamericas child form and the Curamericas maternal form. Both begin with words to say to the family before any question.
+The purpose of the visit is to talk with them about the child, or the woman, who died. It is to understand better why she died, so that other deaths might be prevented. The interviewer offers condolences. And the interviewer says that the family may stop for a few minutes at any point.
+The first part of each form gathers facts. Much of it can be filled in from records before the visit.
+For a child, the form asks the name, the dates of birth and of death, and the age at death. It asks who is answering. It then looks at the child's history with the program. What was the child's growth at the last weighing? Which lessons had the mother received, and when? Did the child have pneumonia or diarrhea in the month before death, and were the follow-up visits made? Who was with the child, and where did the child die?
+For a woman, the form asks at what month of pregnancy she died, or how many days after delivery. It asks about earlier pregnancies and losses, and how many children she leaves. It asks who attended the birth or the emergency: a trained or untrained birth attendant, her husband, a relative, a nurse, a doctor.
+Notice what these questions do. They examine the program as well as the family. Was this mother taught the danger signs? Was the follow-up visit made?
+
+== teach | The forms: the family's account
+V: icon | listen ; heart
+* "Tell me exactly what happened, from the time you noticed the illness"
+* Dates and times, signs, eating and drinking
+* Who made each decision
+* Write the full account
+N: The heart of both forms is the narrative. A narrative is the family's own account, told from beginning to end.
+For a child, the interviewer says: I need you to tell me exactly what happened, from the time you noticed that the child was sick until the day he or she died. For a woman, the account begins at the start of the pregnancy.
+The interviewer explains why the detail matters: so that similar deaths can be prevented. She reminds the family once more that they may pause.
+Then she listens, and writes the whole account. The form lists what to be sure to ask about. The dates and times of each event. The signs seen at each point. Whether the child was eating and drinking. Any other health problems. Any delays. And one question that is easy to forget: who made, or helped to make, each decision.
+That last question matters. In many homes the mother does not decide alone whether a child is taken for care. A husband, a mother-in-law or a grandfather may decide. A program that teaches only mothers has not reached the person who holds the decision.
+The form tells the interviewer to be ready to relate the whole story at the next meeting where deaths are reviewed. She carries the family's account into the room where the program decides what to change.
+
+== teach | The delays on the road to care
+V: steps | 1. Recognizing that the problem needs care ; 2. Deciding to seek care ; 3. Reaching a health facility ; 4. Receiving care at the facility
+| Delay | The form asks | Examples of causes |
+| 1. Recognizing | When did the caregiver see that the child needed medical attention? | Danger signs not known. The illness seemed mild |
+| 2. Deciding | When was the decision made to seek care? | The person who decides was away. Fear of the expense. Trying home remedies first |
+| 3. Reaching | When did the child reach a facility? | Distance. No transport. No funds. Not knowing where to go. Past treatment by staff |
+| 4. Receiving care | When did treatment begin? | No staff on duty. No medicine. A long wait |
+* For each: at what day and hour, and was there a delay?
+* For a child, one more question: was care at home after treatment as it should be?
+N: After the narrative, the forms return to the road to survival and mark four points on it. At each, the interviewer writes the day and the hour, and answers one question. Was there a delay?
+The first is recognizing the problem. When did the caregiver see that the child needed medical attention?
+The second is deciding to seek care. When was that decision made? The form suggests asking about expense and distance.
+The third is reaching a health facility. When did the child arrive? If there was a delay, the form asks whether it was related to distance, to the availability of funds, to knowing where to go, or to problems with the facility's staff.
+The fourth is receiving care at the facility. When did a health professional begin treatment?
+The times do the work. The mother noticed fast breathing on Monday evening. The family decided on Wednesday morning. The gap between is the delay in deciding, and it is nearly two days.
+The child form asks one thing more. After care was given, were there problems with follow-up or care at home? Did the caregivers know how to give the treatment, what to do if the child did not improve, which signs meant danger, and when to return? Was a follow-up visit by the health worker due, and was it made on time?
+The CBIO-MCH-Register asks the same four delays and the same further question.
+A supervisor signs the form. Later, a supervisor or a doctor reviews it against the health records and gives a probable cause.
+
+== practice | Practice: find the delays
+V: icon | clipboard
+* Monday evening: Kofi, 14 months, has a cough and is breathing fast. His mother thinks it is a cold
+* Tuesday: he is worse and will not feed. She wants to take him to the health center
+* Tuesday: his father is away. His grandmother says to wait for the father
+* Wednesday noon: the father returns and agrees
+* Wednesday: the river is high. They wait for the boat until evening
+* Wednesday night: they reach the health center. The nurse has left for the day
+* Thursday morning: the nurse returns and begins treatment. Kofi dies that afternoon
+N: Read this account of an invented case. Kofi was fourteen months old.
+On Monday evening he had a cough and was breathing fast. His mother thought it was a cold. On Tuesday he was worse and would not feed. She wanted to take him to the health center. His father was away, and his grandmother said to wait for the father. On Wednesday at noon the father returned and agreed. The river was high, and they waited for the boat until evening. They reached the health center on Wednesday night. The nurse had left for the day. On Thursday morning the nurse returned and began treatment. Kofi died that afternoon.
+Match each part of the account to the delay it shows.
+MATCH[13.6]: Match each event to the delay.
+His mother thought fast breathing was a cold => Delay in recognizing the problem
+His grandmother said to wait for the father => Delay in deciding to seek care
+They waited for the boat until evening => Delay in reaching a facility
+The nurse had left for the day => Delay in receiving care at the facility
+! All four delays appear in one death. Each points to a different action.
+MCQ[13.6]: Which action answers the first delay in Kofi's case?
++ Teach every family that fast breathing in a young child is a danger sign
+- Buy a boat
+- Keep the health center staffed at night
+- Ask fathers not to travel
+! The first delay was in recognizing the problem. The others need other answers: reaching those who decide, emergency transport, and staff cover.
+MCQ[13.6]: Who held the decision to seek care for Kofi?
++ His father, with his grandmother
+- His mother alone
+- The nurse
+- The CHW
+! The form asks who made each decision. A program that teaches only mothers would not have reached the people who decided here.
+
+== practice | Practice: timing and respect
+V: scene | visit
+N: You are a supervisor. A child in one of your CHW's areas died three days ago. Choose what you do.
+SCEN[13.5]: After a death
+# start: The CHW reports the death. The burial was yesterday. The verbal autopsy form is in your bag. :: CHW :: "Shall we go today, while everything is fresh in their minds?"
+> "Not yet. Let us visit today only to offer condolences, and ask when we may come to talk." -> wait
+> "Yes. Let us do the interview now." -> early
+# early (bad): The family cannot speak :: The mother weeps and the father asks you to leave. The manual advises against interviewing in the first days, out of respect for mourning. It will now be harder to return.
+# wait: You visit briefly and offer condolences. Ten days later you return, as agreed. The mother begins her account, then stops. :: Mother :: "If I had taken him on Monday he would be alive. It is my fault."
+> "You did what you knew to do. We are here to learn, so that other children can be helped sooner. Would you like to rest a moment?" -> kind
+> "Yes, Monday would have been better. Why did you wait?" -> blame
+# blame (bad): She says no more :: You gave a judgment. The manual says the interviewer offers no judgments or opinions. The rest of the account is lost, and so is what the program could have learned.
+# kind (good): After a pause she tells the rest :: You write the full account, with the days and hours and who decided at each point. You thank the family. At the review meeting you tell their story, and the team sees two delays it can act on.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if the family's account shows that the CHW missed a visit? || Write it down as it was told. The verbal autopsy examines the program as well as the family. Raise it with the CHW in private, as a matter to learn from. This is one reason for the interviewer to be someone other than the family's own CHW.
+W: What if the family declines the interview? || Respect that. Offer to return another day if they wish. Record the death, and note that no interview was held.
+W: What if the mother herself has died and no one saw the whole illness? || Speak with whoever was present at each stage: the husband, a relative, the birth attendant. Several short accounts can be joined.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[13.5]: What are the two things a verbal autopsy seeks to establish?
++ The probable cause of death, and the obstacles that kept effective care from being reached
+- Who was at fault, and what they should pay
+- The exact medical diagnosis, and the hospital bill
+- The family's income, and its religion
+! The cause tells you what to work on. The obstacles tell you where the work is failing.
+MCQ[13.5]: Which deaths does the manual say should be followed by a verbal autopsy?
++ All deaths of children under five, and all deaths of women in pregnancy, at birth or in the weeks after
+- Deaths in hospital only
+- One death in ten, chosen at random
+- Deaths the family asks about
+! All of them. A selection would give a false picture, and the numbers are too small to spare any.
+MCQ[13.5]: When does the manual say the interview should be held?
++ Between one week and one month after the death
+- On the day of the death
+- At the yearly census update
+- Six months later
+! Not sooner, out of respect for mourning. Not much later, or details are forgotten.
+MCQ[13.5]: Why does the manual recommend an interviewer who does not have ongoing contact with the family?
++ The family may hold back with someone it sees every month
+- Such a person is paid less
+- CHWs cannot read the form
+- The family prefers strangers
+! Each project must decide who conducts the interview. Where the CHW's own work is part of the story, someone else should ask.
+MCQ[13.5]: Who should answer the questions about a child's death?
++ The person who was with the child through the illness, the mother if possible
+- The village leader
+- Any neighbor
+- The CHW
+! The account must come from someone who saw the illness from beginning to end.
+MCQ[13.5]: How is the verbal autopsy different from the retrospective mortality form of Module 8?
++ It is used for each death during the project, is longer, and follows the path to care
+- It is used once, at the census
+- It is shorter
+- It is only for adults
+! The retrospective form gives a first picture at the start. The verbal autopsy is a way of learning from every death as the project goes on.
+MCQ[13.5]: What must the interviewer never offer?
++ Judgments or opinions about what the family did
+- Condolences
+- A pause
+- Thanks
+! The purpose is to prevent other deaths, never to blame.
+MCQ[13.6]: A mother sees that her baby is breathing fast but thinks it is normal. Which delay is this?
++ Delay in recognizing the problem
+- Delay in deciding to seek care
+- Delay in reaching a facility
+- Delay in receiving care
+! She did not know that fast breathing is a danger sign.
+MCQ[13.6]: A family knows the child is in danger but waits a day because the person who decides is away. Which delay is this?
++ Delay in deciding to seek care
+- Delay in recognizing the problem
+- Delay in reaching a facility
+- Delay in receiving care
+! The problem was recognized. The decision was held up.
+MCQ[13.6]: A family sets out at once but the only vehicle has no fuel. Which delay is this?
++ Delay in reaching a facility
+- Delay in recognizing the problem
+- Delay in deciding to seek care
+- Delay in receiving care
+! The form lists distance, funds, knowing where to go, and problems with facility staff under this delay.
+MCQ[13.6]: A child arrives at the health center and waits six hours because there is no medicine. Which delay is this?
++ Delay in receiving care at the facility
+- Delay in recognizing the problem
+- Delay in deciding to seek care
+- Delay in reaching a facility
+! The family did everything in time. The health service did not.
+MCQ[13.6]: A child is treated and sent home. The mother was not told when to return, and the child worsens. Where does the child form record this?
++ Under problems with follow-up or care at home after treatment
+- Under delay in recognizing the problem
+- Under the census
+- It is not recorded
+! The child form asks whether caregivers knew how to give treatment, what to do if there was no improvement, the danger signs, and when to return.
+MCQ[13.6]: Why does the form ask who made each decision?
++ The person who decides is often not the mother, and the program must reach that person
+- To assign blame
+- To report the family to the authorities
+- To fill space
+! Husbands and grandparents often decide. Lessons must reach them too.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 13 has the opening words to the family, the four delays with the questions for each, and the points on timing and manner. Role-play kit 4 lets nurses and supervisors practise the interview.
+What is done with the completed forms is the subject of Module 18, on reviewing deaths and data. In the next module you will turn to the routine home visit.

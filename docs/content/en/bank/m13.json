@@ -732,5 +732,408 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "What are the two things a verbal autopsy seeks to establish?",
+"why": "The cause tells you what to work on. The obstacles tell you where the work is failing.",
+"opts": [
+{
+"t": "The probable cause of death, and the obstacles that kept effective care from being reached",
+"ok": true
+},
+{
+"t": "Who was at fault, and what they should pay",
+"ok": false
+},
+{
+"t": "The exact medical diagnosis, and the hospital bill",
+"ok": false
+},
+{
+"t": "The family's income, and its religion",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "Which deaths does the manual say should be followed by a verbal autopsy?",
+"why": "All of them. A selection would give a false picture, and the numbers are too small to spare any.",
+"opts": [
+{
+"t": "All deaths of children under five, and all deaths of women in pregnancy, at birth or in the weeks after",
+"ok": true
+},
+{
+"t": "Deaths in hospital only",
+"ok": false
+},
+{
+"t": "One death in ten, chosen at random",
+"ok": false
+},
+{
+"t": "Deaths the family asks about",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "When does the manual say the interview should be held?",
+"why": "Not sooner, out of respect for mourning. Not much later, or details are forgotten.",
+"opts": [
+{
+"t": "Between one week and one month after the death",
+"ok": true
+},
+{
+"t": "On the day of the death",
+"ok": false
+},
+{
+"t": "At the yearly census update",
+"ok": false
+},
+{
+"t": "Six months later",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "Why does the manual recommend an interviewer who does not have ongoing contact with the family?",
+"why": "Each project must decide who conducts the interview. Where the CHW's own work is part of the story, someone else should ask.",
+"opts": [
+{
+"t": "The family may hold back with someone it sees every month",
+"ok": true
+},
+{
+"t": "Such a person is paid less",
+"ok": false
+},
+{
+"t": "CHWs cannot read the form",
+"ok": false
+},
+{
+"t": "The family prefers strangers",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "Who should answer the questions about a child's death?",
+"why": "The account must come from someone who saw the illness from beginning to end.",
+"opts": [
+{
+"t": "The person who was with the child through the illness, the mother if possible",
+"ok": true
+},
+{
+"t": "The village leader",
+"ok": false
+},
+{
+"t": "Any neighbor",
+"ok": false
+},
+{
+"t": "The CHW",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "How is the verbal autopsy different from the retrospective mortality form of Module 8?",
+"why": "The retrospective form gives a first picture at the start. The verbal autopsy is a way of learning from every death as the project goes on.",
+"opts": [
+{
+"t": "It is used for each death during the project, is longer, and follows the path to care",
+"ok": true
+},
+{
+"t": "It is used once, at the census",
+"ok": false
+},
+{
+"t": "It is shorter",
+"ok": false
+},
+{
+"t": "It is only for adults",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.5"
+],
+"q": "What must the interviewer never offer?",
+"why": "The purpose is to prevent other deaths, never to blame.",
+"opts": [
+{
+"t": "Judgments or opinions about what the family did",
+"ok": true
+},
+{
+"t": "Condolences",
+"ok": false
+},
+{
+"t": "A pause",
+"ok": false
+},
+{
+"t": "Thanks",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "A mother sees that her baby is breathing fast but thinks it is normal. Which delay is this?",
+"why": "She did not know that fast breathing is a danger sign.",
+"opts": [
+{
+"t": "Delay in recognizing the problem",
+"ok": true
+},
+{
+"t": "Delay in deciding to seek care",
+"ok": false
+},
+{
+"t": "Delay in reaching a facility",
+"ok": false
+},
+{
+"t": "Delay in receiving care",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "A family knows the child is in danger but waits a day because the person who decides is away. Which delay is this?",
+"why": "The problem was recognized. The decision was held up.",
+"opts": [
+{
+"t": "Delay in deciding to seek care",
+"ok": true
+},
+{
+"t": "Delay in recognizing the problem",
+"ok": false
+},
+{
+"t": "Delay in reaching a facility",
+"ok": false
+},
+{
+"t": "Delay in receiving care",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "A family sets out at once but the only vehicle has no fuel. Which delay is this?",
+"why": "The form lists distance, funds, knowing where to go, and problems with facility staff under this delay.",
+"opts": [
+{
+"t": "Delay in reaching a facility",
+"ok": true
+},
+{
+"t": "Delay in recognizing the problem",
+"ok": false
+},
+{
+"t": "Delay in deciding to seek care",
+"ok": false
+},
+{
+"t": "Delay in receiving care",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "A child arrives at the health center and waits six hours because there is no medicine. Which delay is this?",
+"why": "The family did everything in time. The health service did not.",
+"opts": [
+{
+"t": "Delay in receiving care at the facility",
+"ok": true
+},
+{
+"t": "Delay in recognizing the problem",
+"ok": false
+},
+{
+"t": "Delay in deciding to seek care",
+"ok": false
+},
+{
+"t": "Delay in reaching a facility",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "A child is treated and sent home. The mother was not told when to return, and the child worsens. Where does the child form record this?",
+"why": "The child form asks whether caregivers knew how to give treatment, what to do if there was no improvement, the danger signs, and when to return.",
+"opts": [
+{
+"t": "Under problems with follow-up or care at home after treatment",
+"ok": true
+},
+{
+"t": "Under delay in recognizing the problem",
+"ok": false
+},
+{
+"t": "Under the census",
+"ok": false
+},
+{
+"t": "It is not recorded",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.6"
+],
+"q": "Why does the form ask who made each decision?",
+"why": "Husbands and grandparents often decide. Lessons must reach them too.",
+"opts": [
+{
+"t": "The person who decides is often not the mother, and the program must reach that person",
+"ok": true
+},
+{
+"t": "To assign blame",
+"ok": false
+},
+{
+"t": "To report the family to the authorities",
+"ok": false
+},
+{
+"t": "To fill space",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
 }
 ]

@@ -1021,7 +1021,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1846,
+"audio": [],
+"bankModule": 13
 },
 {
 "id": "m13-c1",
@@ -1834,5 +1838,5 @@
 ]
 }
 ],
-"version": "56292316d2"
+"version": "1a995a518b"
 }
