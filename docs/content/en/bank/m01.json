@@ -482,5 +482,594 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What does the \"plus\" in CBIO+ add to the CBIO foundation?",
+"why": "Dr. Perry defines CBIO+ as CBIO with two parts added: Care Groups and local birthing centers.",
+"opts": [
+{
+"t": "Care Groups and community birthing centers",
+"ok": true
+},
+{
+"t": "A second census and a national survey",
+"ok": false
+},
+{
+"t": "Hospitals and ambulances",
+"ok": false
+},
+{
+"t": "Paid volunteers and school health clubs",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What is a Care Group?",
+"why": "Volunteers, mostly mothers, meet to learn a lesson and then teach it to the households near them.",
+"opts": [
+{
+"t": "A group of volunteers who learn one lesson with a paid worker and then teach it to their neighbors at home",
+"ok": true
+},
+{
+"t": "A group of sick children cared for together at a clinic",
+"ok": false
+},
+{
+"t": "A committee of leaders who manage the health facility",
+"ok": false
+},
+{
+"t": "A team of paid nurses who visit homes after a birth",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "About how many households does this course teach for one Care Group Volunteer?",
+"why": "A volunteer with about 8 to 15 nearby households can visit them in a few hours a week. Fifteen is the ceiling.",
+"opts": [
+{
+"t": "About 8 to 15, with 15 as the upper limit",
+"ok": true
+},
+{
+"t": "About 30 to 40",
+"ok": false
+},
+{
+"t": "Exactly 100",
+"ok": false
+},
+{
+"t": "As many as the volunteer is willing to take",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "Besides teaching, what second job do Care Group Volunteers do?",
+"why": "Volunteers learn of vital events when they visit and report them at the next Care Group meeting.",
+"opts": [
+{
+"t": "They report pregnancies, births and deaths in their households",
+"ok": true
+},
+{
+"t": "They give injections to children",
+"ok": false
+},
+{
+"t": "They collect fees from families",
+"ok": false
+},
+{
+"t": "They attend births at home",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "According to Dr. Perry, about how much time does a Care Group Volunteer generally give?",
+"why": "He says three to four hours a week is a reasonable request of a volunteer, and that work of eight hours or more a week should be paid.",
+"opts": [
+{
+"t": "Three to four hours a week",
+"ok": true
+},
+{
+"t": "Eight hours a day",
+"ok": false
+},
+{
+"t": "One full day a week",
+"ok": false
+},
+{
+"t": "One hour a month",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What is the main purpose of a community birthing center?",
+"why": "A community birthing center is near the community, attends normal births, and refers complications. A maternity waiting home, beside a hospital, is a different thing.",
+"opts": [
+{
+"t": "To give women a place close to home to give birth with trained staff, with quick referral if there is danger",
+"ok": true
+},
+{
+"t": "To house pregnant women beside a hospital for weeks before the birth",
+"ok": false
+},
+{
+"t": "To train traditional birth attendants to attend births at home",
+"ok": false
+},
+{
+"t": "To replace the district hospital",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "In the Guatemala birthing centers, what is the role of the traditional birth attendant?",
+"why": "The attendant accompanies her client to the center and assists. This keeps a trusted person at the woman's side and helped families accept the centers.",
+"opts": [
+{
+"t": "She comes with the woman and takes part in the birth beside the trained staff",
+"ok": true
+},
+{
+"t": "She is asked to stay away so that staff can work",
+"ok": false
+},
+{
+"t": "She runs the center alone at night",
+"ok": false
+},
+{
+"t": "She attends the birth at home and reports it afterwards",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "A volunteer reports that a neighbor is pregnant. Which part of CBIO+ records this and follows it up with home visits?",
+"why": "Registers and routine home visits belong to the CBIO foundation. The Care Group found the pregnancy, and the birthing center will attend the birth.",
+"opts": [
+{
+"t": "The CBIO foundation, through the register and the CHW's visits",
+"ok": true
+},
+{
+"t": "The community birthing center, through its night staff",
+"ok": false
+},
+{
+"t": "The Care Group, through its next lesson",
+"ok": false
+},
+{
+"t": "The district hospital, through its records office",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "A birthing center was built in one region without involving the communities, and few women used it. Which feature of a community birthing center was missing?",
+"why": "Stollak describes community engagement as essential. Building a center does not, by itself, bring women to it.",
+"opts": [
+{
+"t": "Partnership with the community in designing and managing the center",
+"ok": true
+},
+{
+"t": "A location beside a large hospital",
+"ok": false
+},
+{
+"t": "Fees high enough to pay for the staff",
+"ok": false
+},
+{
+"t": "A rule against traditional customs",
+"ok": false
+}
+],
+"lesson": "m01-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "In Dr. Wyon's picture of three kinds of public health work, which kind is CBIO?",
+"why": "CBIO is a form of community-oriented public health: working with communities to help them improve their own health. Dr. Perry says this is the weakest of the three legs worldwide.",
+"opts": [
+{
+"t": "Community-oriented",
+"ok": true
+},
+{
+"t": "Disease-oriented",
+"ok": false
+},
+{
+"t": "Services-oriented",
+"ok": false
+},
+{
+"t": "Hospital-oriented",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "According to Dr. Ari Johnson, when does a census-based program's responsibility for a person begin?",
+"why": "Most systems act as if responsibility begins at the clinic door. A census-based program is responsible for everyone in its area, including those who never reach the door.",
+"opts": [
+{
+"t": "As soon as the person needs care, wherever they are",
+"ok": true
+},
+{
+"t": "When the person arrives at the clinic",
+"ok": false
+},
+{
+"t": "When the person pays the registration fee",
+"ok": false
+},
+{
+"t": "When the district office adds the person to its records",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "Which statement is true of CBIO+ and not of a program that only waits for patients?",
+"why": "A program that knows every household can see its own gaps. Treating children, employing workers and reporting are common to most programs.",
+"opts": [
+{
+"t": "It can say which households were not reached last month",
+"ok": true
+},
+{
+"t": "It treats sick children",
+"ok": false
+},
+{
+"t": "It employs trained health workers",
+"ok": false
+},
+{
+"t": "It reports to the Ministry of Health",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "What is \"elite capture\"?",
+"why": "Dr. Perry warns that a few influential people can take control of decisions. Reaching every home and hearing women in every home helps prevent it.",
+"opts": [
+{
+"t": "A few people with influence steering a program's benefits toward themselves",
+"ok": true
+},
+{
+"t": "Hiring the best-educated people as health workers",
+"ok": false
+},
+{
+"t": "Recording the names of community leaders in the census",
+"ok": false
+},
+{
+"t": "Collecting data on the richest households first",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.7"
+],
+"q": "A program reports that 80 percent of children are fully vaccinated. Which level of result is this?",
+"why": "Coverage is the share of those who need a service who received it. Impact would be a change in health itself, such as deaths per 1,000 live births.",
+"opts": [
+{
+"t": "Coverage",
+"ok": true
+},
+{
+"t": "Services counted",
+"ok": false
+},
+{
+"t": "Impact",
+"ok": false
+},
+{
+"t": "Community priority",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.6"
+],
+"q": "How does CBIO+ relate to health facilities?",
+"why": "The lectures describe CBIO as a complement to health facilities. It raises the right use of services and lowers the load of preventable disease.",
+"opts": [
+{
+"t": "It works with them: it sends people to facilities when needed and prevents illness they would have to treat",
+"ok": true
+},
+{
+"t": "It replaces them with home visits",
+"ok": false
+},
+{
+"t": "It competes with them for patients",
+"ok": false
+},
+{
+"t": "It has no contact with them",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.6"
+],
+"q": "Why does a CBIO+ program need a working referral hospital?",
+"why": "CBIO+ finds people who need care and refers them. The facility must then provide the care, so the partnership runs both ways.",
+"opts": [
+{
+"t": "Home visitors and birthing centers send on patients they cannot treat, and a referral helps only if the patient is received and treated",
+"ok": true
+},
+{
+"t": "So that the hospital can carry out the census",
+"ok": false
+},
+{
+"t": "Because all births must take place in a hospital",
+"ok": false
+},
+{
+"t": "So that volunteers can be paid by the hospital",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.6"
+],
+"q": "Which of these is an effect of Care Groups that helps health facilities?",
+"why": "Care Groups change practices in the home. Less preventable disease means facilities with few resources have fewer cases to treat.",
+"opts": [
+{
+"t": "Families practise hand washing and immunize their children, so fewer children arrive with preventable illness",
+"ok": true
+},
+{
+"t": "Volunteers take over the nurses' clinical work",
+"ok": false
+},
+{
+"t": "Families stop using the facility for births",
+"ok": false
+},
+{
+"t": "The facility no longer needs to keep records",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.8"
+],
+"q": "Which is an example of CBIO+ principles applied outside maternal and child health?",
+"why": "Dr. Perry gives high blood pressure as the clearest example: every adult in a known population is checked at home. The Ghana CMD project applies CBIO+ to cardiometabolic disease.",
+"opts": [
+{
+"t": "Workers going home to home to measure adults' blood pressure and help those with high readings start treatment",
+"ok": true
+},
+{
+"t": "A hospital opening a new operating theatre",
+"ok": false
+},
+{
+"t": "A national television campaign about road safety",
+"ok": false
+},
+{
+"t": "A clinic lengthening its opening hours",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.8"
+],
+"q": "Why can the CBIO method be used for health problems other than those of mothers and children?",
+"why": "The method follows the epidemiological and community priorities. When they change, the program's work changes.",
+"opts": [
+{
+"t": "It starts by asking which conditions are most frequent, serious, and preventable or treatable in the population, whatever they are",
+"ok": true
+},
+{
+"t": "It was first designed for adult diseases",
+"ok": false
+},
+{
+"t": "It uses the same list of diseases in every country",
+"ok": false
+},
+{
+"t": "It works only where child deaths are already rare",
+"ok": false
+}
+],
+"lesson": "m01-l3",
+"paths": [
+"M",
+"N"
+]
 }
 ]

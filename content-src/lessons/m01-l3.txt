@@ -1,0 +1,213 @@
+comps: 1.6, 1.7, 1.8
+source: CBIO Lecture Transcripts, Lecture 01 (Henry Perry), 04:23 to 08:38 (three types of public health practice) and 34:20 (use for noncommunicable diseases such as hypertension).
+source: CBIO Lecture Transcripts, Lecture 03 (Ari Johnson, Muso), 06:16 to 13:44 (where responsibility begins; learning from patients; proactive door-to-door case finding; removal of fees at the point of care).
+source: CBIO Lecture Transcripts, Lecture 08, 23:18 to 26:13 (elite capture; reaching every home counters it).
+source: CBIO Lecture Transcripts, Lecture 10, 05:56 (Tom Davis: visiting people who do not come to meetings).
+source: CBIO Lecture Transcripts, Lecture 15 (slides by Ira Stollak, read by Henry Perry), 01:16 ("everyone counts and everyone is counted"), 07:14 (most projects show coverage; CBIO can show reduced mortality), 09:19 to 10:42 (CBIO as a complement to health facilities).
+source: CBIO Lecture Transcripts, Lecture 16, 07:27 to 09:50 (CHWs measuring blood pressure at home in Bangladesh; a study in Nepal; BRAC and postpartum depression).
+source: Handover note of 22 December 2026 (the Ghana CMD project as the example; names of the roles in that project).
+unverified: The list of features of "a typical CHW program" in the sorting activity was written for this course from contrasts made in Lectures 01, 03, 10 and 15. No source lists these features side by side. Many CHW programs do some of the things placed under CBIO+. Ira Stollak was asked which features to use and has not yet answered.
+unverified: The Ghana cardiometabolic disease (CMD) project is named as an example, but no document about that project was supplied. The lesson states only that the project applies CBIO+ to CMD and gives the names of its roles. Everything else about CMD in this lesson comes from Lecture 16, which describes work in Bangladesh and Nepal.
+unverified: "Hypertension is the leading preventable cause of death and disability in the world today" is Dr. Perry's statement in Lecture 16 at 08:35. It was not checked against a published source.
+
+== intro | Welcome back
+V: icon | guide
+* Three kinds of public health work
+* Where responsibility begins
+* Coverage and impact
+* Working with health facilities
+* CBIO+ beyond mothers and children
+N: Welcome back. In the last lesson you learned the three parts of CBIO+: the CBIO foundation, Care Groups and community birthing centers. You saw how one pregnancy is found by a volunteer, registered and followed by the CHW, and cared for at the birthing center.
+Many countries already have community health workers. So a fair question is: what is different about CBIO+? This lesson answers it.
+You will learn about three kinds of public health work, and where CBIO fits. You will compare CBIO+ with a typical community health worker program on a few plain points. You will see how CBIO+ works with health facilities. And you will see how the same method is being used for health problems other than those of mothers and children.
+
+== try | Try it first
+V: icon | clinic ; houses
+N: Try this first. Two programs work in similar districts. Read what each one reports at the end of the year, and decide which report tells you more about whether children's lives were saved.
+MCQ[1.7]: Program A reports: "Our health workers treated 2,400 sick children and 85 percent of children are fully vaccinated." Program B reports: "We know every household. 36 children under five died last year, against 54 the year before, and we reviewed each death." Which report tells you more about whether lives were saved?
++ Program B, because it counts deaths in the whole population and can compare years
+- Program A, because treating many children always means fewer deaths
+- Program A, because vaccination coverage is the same thing as deaths prevented
+- Neither, because deaths can only be measured by a national survey
+! Services and coverage are needed, but they do not show what happened to the children who were missed. Program B knows every household and counts every death, so it can see whether fewer children are dying.
+
+== teach | Three kinds of public health work
+V: compare | Disease-oriented: One disease or condition, Planned from the top, Example: an immunization campaign || Services-oriented: Basic services for those who need them, Clinics and health workers, Example: primary health care || Community-oriented: Works with the community on its own health, The weakest of the three, CBIO belongs here
+* All three are needed
+* The community-oriented kind is the weakest
+* CBIO strengthens it
+N: Dr. Perry learned from Dr. John Wyon that there are three kinds of public health work.
+The first is disease-oriented. It aims to control one disease or condition. Immunization campaigns and programs against tuberculosis or HIV are examples. This kind of work is usually planned from the top and paid for by donors, and the community has a small part in it.
+The second is services-oriented. It aims to get basic services to the people who need them. Primary health care is an example. Community health workers are an important part of it.
+The third is community-oriented. It aims to work with communities to help them improve their own health. CBIO is one form of this.
+Dr. Wyon compared the three to the legs of a stool. A stool needs all three legs. If one is weak, the stool is weak. Dr. Perry says that across the world the disease-oriented leg is strong, the services leg is weaker, and the community-oriented leg is very weak.
+He is clear that the three do not compete. A country needs campaigns and it needs services. It also needs the third leg. A stronger community-oriented leg makes the other two work better.
+
+== teach | Where does responsibility begin?
+V: compare | Begins at the clinic door: Cares for those who arrive, Does not see those who never come, Counts patients treated || Begins at the household: Responsible for everyone in the area, Goes to find those in need, Counts results for the whole population
+* Most systems start caring when a patient arrives
+* A census-based program is responsible for everyone
+N: Dr. Ari Johnson leads Muso, an organization in Mali. In the CBIO lectures he asks a question. When does the responsibility of a health system begin?
+Most health systems act as if it begins when a patient walks through the clinic door. Staff measure themselves by how well they care for the patients who come. Dr. Johnson calls this a passive approach. It fails the patients who never reach the door, and those who reach it too late. He tells of a child who died because the family could not afford the fees and the clinic was many miles away.
+He says CBIO points to a different answer. Responsibility begins when the health worker walks through the family's door, or as soon as someone needs care, wherever they are. A census-based program is responsible for everyone in its area. It judges itself by results for the whole population, and it cares most for the people who would otherwise be missed.
+His team then asked patients and neighbors to describe every obstacle between them and care. The people did not name one disease as their problem. They named fees they could not pay, distances they could not travel, and services without trained staff or supplies. From this, Muso built a system in which community health workers go door to door looking for sick people, and fees at the point of care were removed.
+
+== teach | Everyone counts, and no one is left out
+V: scene | village
+* Reaching every home is a matter of fairness
+* Meetings and clinics miss the poorest
+* Leaders matter, and so do quiet voices
+N: A phrase runs through the CBIO lectures: everyone counts, and everyone is counted.
+A program that waits for people to come will serve those who find it easiest to come. Dr. Tom Davis describes who stays away from meetings and clinics. They are often the mothers in the poorest households. They have more children to look after, less money for transport, and less freedom to leave home. A program that goes to every home reaches them.
+Dr. Perry adds a warning about what he calls elite capture. This happens when a few people with influence steer a program's benefits toward themselves. In many communities a small number of people, usually men, make most decisions. He says programs must work with community leaders. They must also make sure that people whose voices are seldom heard, above all women, take part. Visiting every home, and giving the women in every home a chance to speak, is one protection against elite capture.
+So in CBIO+, reaching every household is more than a way to collect data. It is how the program keeps its promise to treat every family as equally important.
+
+== teach | Coverage and impact
+V: steps | Level 1: services counted (visits made, children treated) ; Level 2: coverage (share of all children vaccinated) ; Level 3: impact (deaths per 1,000 live births)
+* Most programs report services and coverage
+* CBIO+ also measures deaths
+* Each death is reviewed to learn its cause
+N: Programs can report results at three levels.
+The first level is services counted. How many visits were made? How many children were treated?
+The second level is coverage. Coverage is the share of the people who need a service who received it. To know it, you must know how many people need the service. A census gives that number.
+The third level is impact. Impact is the change in health itself, such as the number of deaths for every 1,000 live births.
+The slides of Ira Stollak, shown in the lectures, state the difference. Most projects use monitoring and evaluation to show changes in coverage. They can rarely show that they reduced deaths. A CBIO program can, because Care Group Volunteers and home visitors report every birth and every death. Knowing the births and the deaths, the program can calculate its own mortality rates and follow them from year to year. And for each death, staff talk with the family to learn the cause. This interview is called a verbal autopsy. You will study it in Module 13.
+The next module looks at what programs have found when they measured in this way.
+
+== teach | Working with health facilities
+V: icon | clinic ; handshake
+* CBIO+ does not replace clinics and hospitals
+* It brings people to facilities when they need them
+* It prevents illness that facilities would have to treat
+N: Does CBIO+ compete with clinics and hospitals? No. It works with them, and it needs them.
+Stollak's slides describe CBIO as a complement to efforts to strengthen health facilities. A complement is something that completes another thing. Two effects are named.
+First, CBIO and Care Groups increase the use of facility services when they are needed. Home visitors and volunteers teach families the danger signs. They refer sick children and women with complications. They encourage care in pregnancy and birth in a facility. A clinic that used to wait for patients now has a community sending them at the right time.
+Second, they prevent disease. Hand washing, breastfeeding and immunization mean fewer sick children. Facilities with few staff and supplies then have fewer preventable cases to treat.
+The partnership runs both ways. A referral helps only if the facility receives the patient well and treats her. A community birthing center depends on a hospital that will accept its referrals. For this reason the Ministry of Health is involved from the start. Module 6 covers how.
+Many programs built on these principles also employ nurses and other facility staff. Module 4 explains the roles.
+
+== teach | Beyond mothers and children
+V: icon | heart ; chw
+* The method follows the priorities, whatever they are
+* Example: high blood pressure found and treated at home
+* The Ghana CMD project
+N: CBIO began with the health of mothers and children, and most examples in this course come from there. The method itself is not tied to one health problem. It asks which conditions are most frequent, serious, and preventable or treatable in this population. When the answer changes, the program's work changes.
+Dr. Perry gives high blood pressure as the clearest example. A person with high blood pressure usually feels well and does not know they have it. A community health worker who goes from home to home can measure the blood pressure of every adult, find those in whom it is high, and help them start and stay on treatment, following a plan supervised by doctors. He describes workers doing this in Bangladesh and a study of it in Nepal. He says high blood pressure is now the leading preventable cause of death and disability in the world, and that long-term diseases of adults are becoming epidemiological priorities in many places.
+CBIO+ can be applied to other areas such as cardiometabolic disease, or CMD. CMD means diseases of the heart and blood vessels and related conditions, such as high blood pressure and diabetes. A project in Ghana is applying CBIO+ to CMD. It uses the same roles under different names: CHWs (called Leader Neighbor Trainers in the Ghana CMD project) and Care Group Volunteers (CGVs, called Leader Neighbours in the Ghana CMD project).
+When staff of a CMD project take this course, the steps are the same. The census lists adults at risk. The visits, the registers and the measures of impact follow the conditions that project works on.
+
+== practice | Practice: CBIO+ or a typical CHW program?
+N: Now practise. Each card describes a feature of a program. Decide whether it describes CBIO+ or a typical community health worker program that does not use the CBIO method. Drag each card to its group, or tap the card and then tap the group.
+A note of caution. Real programs differ. Many good programs do some of the things on the CBIO+ side. The exercise is about the method, and what sets it apart.
+SORT[1.7]: Sort each feature: CBIO+, or a typical CHW program that does not use the CBIO method?
+@ CBIO+ | Typical CHW program
+A: The program lists every household in a defined area and is responsible for all of them.
+A: Workers visit every home on a schedule, without waiting to be called.
+A: Every pregnancy, birth and death in the area is registered.
+A: Success is judged by the change in deaths in the whole population.
+A: Priorities are set from local data and from what the community says.
+B: Responsibility begins when a sick person comes to the worker or the clinic.
+B: Reports show services delivered and coverage, and deaths are not counted.
+B: Priorities and targets are set nationally, for one disease or service at a time.
+B: Deaths are known only from a national survey every few years.
+! CBIO+ starts from a known population, goes to every home, registers vital events, sets local priorities and measures deaths. A program that waits for patients and reports only services cannot see who it is missing.
+
+== practice | Practice: a district officer's question
+N: Here is a second practice. A district health officer asks you a direct question. Choose your answers and see where they lead. If an answer does not work out, go back and try another.
+SCEN[1.6]: The district health officer's question
+# start: You are presenting CBIO+ to the district health team. The district health officer speaks first. :: District health officer :: "We already have health centers and trained nurses. If your workers go house to house, will people stop coming to our facilities?"
+> Say that home visits will replace most clinic visits, so the facilities will be less crowded. -> a
+> Explain that home visitors refer the sick and the pregnant to her facilities, and prevent illness the facilities would otherwise treat. -> b
+> Say that the project is run by an organization, so the question does not concern the district. -> c
+# a (bad): This is not what CBIO+ does. :: The officer hears that you plan a parallel service. Home visits do not replace facilities. Workers refer sick children and women with complications, and encourage care in pregnancy and at birth.
+# c (bad): The officer is offended, with reason. :: The Ministry of Health is a partner from the start. A project that sets itself apart loses referrals, supervision and any chance that the work continues after it ends.
+# b: The officer nods and asks a second question. :: District health officer :: "Then my nurses will have more patients, not fewer. What do we gain?"
+> Say that more patients means more reports, which donors like to see. -> b1
+> Say that patients will arrive earlier and when they truly need care, that preventable illness will fall, and offer to share the project's data on births, deaths and referrals with her team. -> b2
+# b1 (bad): This misses her concern. :: She is thinking about her staff's workload and her patients, not about reports.
+# b2 (good): You have a partner. :: You described CBIO+ as a complement to her facilities. It increases the right use of services, prevents disease, and gives her team information on every birth and death in the area, which facility records alone cannot give.
+
+== whatif | What if?
+V: icon | question
+N: Here are three situations you may meet when you explain CBIO+ to others. Open each box.
+W: What if someone says, "We already have CHWs, so we already do this"? || Ask three questions. Does the program have a list of every household? Do workers visit every home on a schedule, including families who never ask? Does the program count every birth and death and review each death? If any answer is no, CBIO+ would add something.
+W: What if a donor funds only one disease? || Disease-oriented work is one of the three legs and is needed. A CBIO+ program can carry a single-disease activity to every household very well. Explain that the census, the visits and the registers also show what else is killing people in the area, and report that honestly.
+W: What if the main health problem in our area is among adults? || The method follows the priorities. Where high blood pressure or diabetes is a leading problem, the census lists adults, and visits and registers follow those conditions. The Ghana CMD project is doing this.
+
+== check | Knowledge check
+draw: 5
+N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
+MCQ[1.7]: In Dr. Wyon's picture of three kinds of public health work, which kind is CBIO?
++ Community-oriented
+- Disease-oriented
+- Services-oriented
+- Hospital-oriented
+! CBIO is a form of community-oriented public health: working with communities to help them improve their own health. Dr. Perry says this is the weakest of the three legs worldwide.
+
+MCQ[1.7]: According to Dr. Ari Johnson, when does a census-based program's responsibility for a person begin?
++ As soon as the person needs care, wherever they are
+- When the person arrives at the clinic
+- When the person pays the registration fee
+- When the district office adds the person to its records
+! Most systems act as if responsibility begins at the clinic door. A census-based program is responsible for everyone in its area, including those who never reach the door.
+
+MCQ[1.7]: Which statement is true of CBIO+ and not of a program that only waits for patients?
++ It can say which households were not reached last month
+- It treats sick children
+- It employs trained health workers
+- It reports to the Ministry of Health
+! A program that knows every household can see its own gaps. Treating children, employing workers and reporting are common to most programs.
+
+MCQ[1.7]: What is "elite capture"?
++ A few people with influence steering a program's benefits toward themselves
+- Hiring the best-educated people as health workers
+- Recording the names of community leaders in the census
+- Collecting data on the richest households first
+! Dr. Perry warns that a few influential people can take control of decisions. Reaching every home and hearing women in every home helps prevent it.
+
+MCQ[1.7]: A program reports that 80 percent of children are fully vaccinated. Which level of result is this?
++ Coverage
+- Services counted
+- Impact
+- Community priority
+! Coverage is the share of those who need a service who received it. Impact would be a change in health itself, such as deaths per 1,000 live births.
+
+MCQ[1.6]: How does CBIO+ relate to health facilities?
++ It works with them: it sends people to facilities when needed and prevents illness they would have to treat
+- It replaces them with home visits
+- It competes with them for patients
+- It has no contact with them
+! The lectures describe CBIO as a complement to health facilities. It raises the right use of services and lowers the load of preventable disease.
+
+MCQ[1.6]: Why does a CBIO+ program need a working referral hospital?
++ Home visitors and birthing centers send on patients they cannot treat, and a referral helps only if the patient is received and treated
+- So that the hospital can carry out the census
+- Because all births must take place in a hospital
+- So that volunteers can be paid by the hospital
+! CBIO+ finds people who need care and refers them. The facility must then provide the care, so the partnership runs both ways.
+
+MCQ[1.6]: Which of these is an effect of Care Groups that helps health facilities?
++ Families practise hand washing and immunize their children, so fewer children arrive with preventable illness
+- Volunteers take over the nurses' clinical work
+- Families stop using the facility for births
+- The facility no longer needs to keep records
+! Care Groups change practices in the home. Less preventable disease means facilities with few resources have fewer cases to treat.
+
+MCQ[1.8]: Which is an example of CBIO+ principles applied outside maternal and child health?
++ Workers going home to home to measure adults' blood pressure and help those with high readings start treatment
+- A hospital opening a new operating theatre
+- A national television campaign about road safety
+- A clinic lengthening its opening hours
+! Dr. Perry gives high blood pressure as the clearest example: every adult in a known population is checked at home. The Ghana CMD project applies CBIO+ to cardiometabolic disease.
+
+MCQ[1.8]: Why can the CBIO method be used for health problems other than those of mothers and children?
++ It starts by asking which conditions are most frequent, serious, and preventable or treatable in the population, whatever they are
+- It was first designed for adult diseases
+- It uses the same list of diseases in every country
+- It works only where child deaths are already rare
+! The method follows the epidemiological and community priorities. When they change, the program's work changes.
+
+== jobaid | Job aid
+V: icon | book
+N: You have finished Module 1. You can explain what CBIO is, what CBIO+ adds, and how it differs from other approaches. The job aid for Module 1 has a side-by-side table you can use when you explain CBIO+ to a colleague or a district officer. The team study guide has questions to discuss with your colleagues.
+Module 2 looks at the evidence. What happened to deaths of mothers and children where programs worked this way?

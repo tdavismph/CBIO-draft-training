@@ -9,7 +9,7 @@ Birth plan :: A family's plan for where a woman will give birth, who will go wit
 Birth registry :: The list of every birth in the program area, kept up to date during the project.
 Branching scenario :: An exercise in which each choice leads to a different result.
 Bridge to activities :: A sentence that states what a program must change about a determinant found in a Barrier Analysis.
-Care Group :: A group of about 10 to 15 volunteers who meet regularly with a paid worker to learn one lesson, then teach it to their neighbors at home.
+Care Group :: A group of 6 to 16 volunteers who meet regularly with a paid worker to learn one lesson, then teach it to their neighbors at home.
 Care Group Volunteer (CGV) :: A community member, usually a mother, chosen by her neighbors, who visits about 8 to 15 nearby households to share health lessons and report births, deaths and pregnancies. She is not paid.
 Casa Materna :: A community birthing center of the kind used in Guatemala, close to home, where trained staff attend births and traditional birth attendants are welcome.
 Catchment area :: The defined area, and the people living in it, that a program or health facility is responsible for.

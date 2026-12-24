@@ -1,0 +1,540 @@
+{
+"id": "m01-l2",
+"comps": [
+"1.4"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 01 (Henry Perry), 23:42 to 30:23 (Care Groups, the cascade, \"CBIO-lite\", volunteers reporting births and deaths, casas maternas and traditional birth attendants).",
+"CBIO Lecture Transcripts, Lecture 10, 00:03 (\"CBIO Plus\" defined) and 04:56 to 05:56 (Tom Davis: Care Groups are census-based; visiting those who do not come to meetings).",
+"CBIO Lecture Transcripts, Lecture 04, 23:45 (volunteers work three to four hours a week and are not paid) and Lecture 11, 00:03 to 02:28 (when a local birthing center makes sense; how it differs from a maternity waiting home).",
+"Stollak I. The Community Birthing Center: An Innovative Approach to Reducing Maternal and Neonatal Mortality in Low Resource Contexts. December 2017. Definition (page 7), Location (1.3), Services (2.1, 2.2), Traditional Birth Attendants (3.6), Community Partnership (7).",
+"Stollak I, Valdez M, Rivas K, Perry H. Casas Maternas in the Rural Highlands of Guatemala. Global Health: Science and Practice 2016; 4(1): 114 to 131. Abstract (facility deliveries in partner and non-partner communities).",
+"Food Security and Nutrition Network SBC Task Force. Care Groups: A Training Manual for Program Design and Implementation. TOPS, 2014. Lesson 3 (criteria: no more than 15 households for each volunteer; 6 to 16 members in a group).",
+"Handover note of 22 December 2026 (about 8 to 15 households for each Care Group Volunteer)."
+],
+"unverified": [
+"The lesson says Care Groups meet \"about every two weeks\". Lecture 01 describes the volunteer delivering the message \"during the following two weeks\". The 2014 TOPS criteria say volunteers contact their households at least monthly and ideally twice a month.",
+"The statement that a project may use the CBIO foundation with one, both or neither of the two additions follows the course design (optional modules). No source document states it in these words."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"The CBIO foundation",
+"Care Groups",
+"Community birthing centers",
+"How the three fit together"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you learned what CBIO means. Census-based means every household takes part. Impact-oriented means the program measures whether health improved. You learned about community priorities and epidemiological priorities, the seven steps of the cycle, and why every home is visited.\nThis lesson is about the plus in CBIO+. Dr. Henry Perry defines CBIO+ as CBIO with two parts added: Care Groups and local birthing centers. In this course we call the original method the CBIO foundation.\nYou will learn what each of the two additions is, what problem it solves, and how the three parts work together. Later modules teach each one in detail. Care Groups and birthing centers are optional modules, because not every project uses them."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "match",
+"comp": [
+"1.4"
+],
+"q": "Match each problem to the part of CBIO+ that answers it.",
+"why": "The census and registers tell the program who lives in its area. Care Groups multiply teaching through volunteers who each visit a few neighbors. A birthing center brings skilled, respectful care at birth close to home.",
+"pairs": [
+[
+"The program does not know how many pregnant women and young children live in its area.",
+"The CBIO foundation: census, home visits and registers"
+],
+[
+"A few paid workers cannot teach every mother in 3,000 households often enough to change daily practices.",
+"Care Groups"
+],
+[
+"Women give birth at home because the hospital is hours away and they do not feel welcome there.",
+"A community birthing center"
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first, using what you know from the last lesson. Here are three problems a program might face. For each one, choose the part of CBIO+ that you think answers it. Tap a problem on the left, then tap its match on the right."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Three parts, one system",
+"points": [
+"The foundation finds and follows every household",
+"Care Groups change practices in the home",
+"The birthing center gives skilled care at birth, close by"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"CBIO foundation: census, home visits, registers, community diagnosis ; Plus Care Groups: volunteers teach their neighbors ; Plus a community birthing center: skilled, respectful care at birth"
+]
+},
+"nar": "CBIO+ has three parts.\nThe first part is the CBIO foundation. It is everything you met in the last lesson. The program builds trust, maps its area, lists every household in a census, visits every home on a schedule, registers every pregnancy, birth and death, and makes a community diagnosis.\nThe second part is Care Groups. A Care Group is a group of volunteers who meet with a paid worker to learn one lesson, and then teach it to their neighbors at home.\nThe third part is a community birthing center. This is a place close to the community where women can give birth with trained staff, in a way that respects their customs.\nEach addition answers a need that the foundation alone leaves open. Home visits by paid workers cannot reach every mother often enough to change daily habits. Care Groups can. And a home visitor cannot attend a birth or treat heavy bleeding. A birthing center can attend the birth and send the woman on quickly if there is danger.\nA project may use the foundation with both additions, with one, or with neither. Module 3 looks at how to decide, and in which order to start."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What a Care Group is",
+"points": [
+"Volunteers chosen from the community, mostly mothers",
+"One lesson at each meeting",
+"Each volunteer teaches about 8 to 15 nearby households"
+],
+"visual": {
+"type": "scene",
+"args": [
+"caregroup"
+]
+},
+"nar": "Here is how a Care Group works.\nCommunity members, mostly mothers, serve as Care Group Volunteers. In this course we shorten that to CGV. A volunteer is chosen by the mothers she will serve or by community leaders.\nBetween 6 and 16 volunteers form one Care Group. Dr. Perry describes a usual group as about 10 women. They meet regularly, about every two weeks, with a paid worker. In this course that worker is usually the community health worker, or CHW. Some programs call this worker a promoter.\nAt each meeting the group learns one lesson. The lessons are about healthy practices at home, such as giving a baby only breast milk for the first six months, and washing hands. They also teach families when to use health services: why immunization matters, and how to recognize danger signs such as fast breathing in a child with pneumonia.\nAfter the meeting, each volunteer visits the households near her own home and teaches them the same lesson. This course teaches about 8 to 15 households for each volunteer. Fifteen is the upper limit, because a volunteer with more households cannot visit them all well.\nThe households one volunteer visits are close to her, so she knows the families, and they know her."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "The Care Group cascade",
+"points": [
+"One lesson passes down to every home",
+"Volunteers visit those who do not come to meetings",
+"Volunteers report pregnancies, births and deaths"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Program staff write the lesson ; Supervisors ; CHWs or promoters ; Care Group Volunteers ; Every household"
+]
+},
+"nar": "Dr. Perry calls this a cascade. A cascade passes something down from level to level. Program staff prepare the lesson. They teach it to supervisors. Supervisors teach the CHWs or promoters. Each of them teaches several Care Groups. Each volunteer then teaches her households. In this way a small paid team can reach thousands of homes with the same lesson in two weeks.\nDr. Tom Davis, who helped spread the approach, makes a point about fairness. Many programs call people to a meeting or to the clinic. The poorest mothers often do not come. They may have many children, no money for transport, or a husband who does not let them go. A Care Group Volunteer goes to them. Like CBIO, Care Groups start from a list of every household to be served, so no one is left behind.\nVolunteers do a second job. When they visit, they learn of any new pregnancy, birth or death in their households. They report these at the next Care Group meeting. Dr. Perry describes this as a simple way to have up-to-date information on vital events, even where volunteers cannot read or write, because they report by word of mouth."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Volunteers, time and pay",
+"points": [
+"A few hours a week is a fair request of a volunteer",
+"Much more than that should be paid work"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Care Group Volunteer: Not paid, About three to four hours a week, About 8 to 15 nearby households, Teaches and reports",
+"",
+"CHW: Usually paid, A regular job, Trains and supports volunteers, Visits homes and keeps records"
+]
+},
+"nar": "Care Group Volunteers are not paid. Is that fair? Dr. Perry addresses the question directly.\nHe says a Care Group Volunteer generally works only three to four hours a week. The program feels this is a reasonable amount to ask of a volunteer. He adds that if the work grows to eight hours or more a week, it is right to pay for it. He also notes that this is a debated matter, and that relying on volunteers can become unjust if programs ask too much.\nThis is why the number of households matters. A volunteer with about 8 to 15 households near her home can do her visits in a few hours. A volunteer given 40 households has been given a job without a wage.\nVolunteers gain other things. Many speakers in the CBIO lectures describe women who became respected in their communities through this work. Module 15 covers what keeps volunteers motivated.\nOne more term. Dr. Perry sometimes calls Care Groups used without the rest of the method \"CBIO-lite\". They can be started quickly, without the full census, and they keep several CBIO principles: every household is listed and visited, and births and deaths are reported."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Why a birthing center",
+"points": [
+"Many women give birth at home because the hospital is too far",
+"Help is hard to reach when something goes wrong",
+"The Guatemala program found very high numbers of maternal deaths"
+],
+"visual": {
+"type": "icon",
+"args": [
+"road ; bed"
+]
+},
+"nar": "Now the third part.\nIn many rural areas there is no good place nearby to give birth. The hospital is hours away over bad roads. Transport costs money the family may not have. Women may also stay away because they were treated without respect, or because staff do not speak their language or allow their customs. So most women give birth at home.\nMost births go well. When one goes wrong, for example with heavy bleeding, minutes matter and help is far away.\nCuramericas met this situation in the rural highlands of Guatemala, among the Maya people. Dr. Perry says the program found very high numbers of deaths of mothers there, which had not been widely recognized. There was no workable option for a woman to give birth in a health facility. The program and the communities answered by building local birthing centers. In Guatemala they are called casas maternas.\nA community birthing center is not the same as a maternity waiting home. A waiting home stands beside a hospital. A woman from a remote place travels there before her due date and waits. A community birthing center is in or near her own community. She goes there when labor begins."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "What makes a community birthing center",
+"points": [
+"Close to home and open day and night",
+"Trained staff, and fast referral when there is danger",
+"Respectful care, with the traditional birth attendant present",
+"Built and managed with the community"
+],
+"visual": {
+"type": "icon",
+"args": [
+"bed ; nurse"
+]
+},
+"nar": "Ira Stollak, who worked with the Guatemala program, wrote a description of the community birthing center. Four features stand out.\nFirst, it is close and always open. As a guide, the most distant community should be no more than about 30 minutes away by vehicle. The center attends births 24 hours a day, every day.\nSecond, it has trained staff and a link to a hospital. Staff attend normal births. They recognize a complication, steady the woman, and send her on to a referral hospital. A complication is a problem in pregnancy or birth that puts the mother or baby in danger.\nThird, care is respectful and fits the woman's culture. She is cared for in her own language. In Guatemala she chooses the position in which she gives birth, and her family can prepare traditional food. Her traditional birth attendant, called a comadrona in Guatemala, comes with her and takes part in the birth beside the trained staff. A traditional birth attendant is a community member who helps women give birth and has no formal clinical training. In Guatemala these attendants became strong supporters of the centers.\nFourth, the community is a partner. The communities help design, build and manage the center. Stollak reports a case in Mexico where a center was built without this partnership, and few women used it.\nIn one study area in Guatemala, 70 percent of women in partner communities gave birth in a health facility, against 30 percent in nearby communities that were not partners."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "How the three parts work together",
+"points": [
+"Each part feeds the others",
+"Every pregnancy is known early",
+"Every birth and death is counted"
+],
+"visual": {
+"type": "steps",
+"args": [
+"A volunteer learns that a neighbor is pregnant and reports it ; The CHW registers the pregnancy and visits ; The family makes a birth plan ; The woman gives birth at the birthing center ; The birth is registered and home visits to mother and baby begin"
+]
+},
+"nar": "The three parts are strongest together. Follow one pregnancy to see how.\nA Care Group Volunteer visits her households and learns that a neighbor is pregnant. She reports it at her next Care Group meeting.\nThe CHW records the pregnancy in the register. This is the CBIO foundation at work. The CHW visits the woman at home and encourages care during pregnancy.\nThe volunteer and the CHW help the family make a birth plan. A birth plan says where the woman will give birth, how she will travel, how the costs will be met, and who will go with her.\nWhen labor begins, she goes to the community birthing center with her traditional birth attendant. If there is a complication, staff send her on to the hospital.\nThe birth is recorded. Home visits to the mother and newborn begin. If a death occurs, it is recorded and reviewed, so the program can learn from it.\nEach part depends on the others. The birthing center needs families who know the danger signs and have a plan. Care Groups teach that. Both need to know who is pregnant. The register shows that. And the program can measure its effect because every birth and death is counted."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: which part does what?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"1.4"
+],
+"q": "Which part of CBIO+ does each task belong to?",
+"why": "The foundation finds and follows every household and measures health. Care Groups carry lessons into every home through volunteers. The birthing center gives skilled, respectful care at birth and refers complications.",
+"cats": [
+"CBIO foundation",
+"Care Groups",
+"Community birthing center"
+],
+"items": [
+[
+"Listing every household in a census",
+0
+],
+[
+"Keeping registers of pregnancies, births and deaths",
+0
+],
+[
+"Making the community diagnosis",
+0
+],
+[
+"Volunteers meeting to learn one lesson",
+1
+],
+[
+"A volunteer teaching about 8 to 15 nearby households",
+1
+],
+[
+"Trained staff attending a birth, day or night",
+2
+],
+[
+"Sending a woman with a complication on to a hospital",
+2
+],
+[
+"Welcoming the traditional birth attendant at the birth",
+2
+]
+]
+}
+],
+"nar": "Now practise. Put each task with the part of CBIO+ that does it. Drag each task to its group, or tap the task and then tap the group. Then press Check."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if our project cannot build a birthing center?",
+"a": "Then do not plan one. The birthing center is an optional part. Where a Ministry of Health clinic already exists, another route is to work with the clinic and the communities to make its care close, respectful and always available. Module 16 describes both routes."
+},
+{
+"q": "What if volunteers are asked to do more and more tasks?",
+"a": "Count the hours. Dr. Perry's guide is three to four hours a week for a volunteer. If the work is reaching eight hours or more a week, it is no longer volunteer work, and the program should pay for it or reduce the tasks."
+},
+{
+"q": "What if we start Care Groups before doing a full census?",
+"a": "Some programs do. Dr. Perry calls this \"CBIO-lite\". Care Groups still require a list of every household to be served. Module 3 compares starting with the foundation, starting with Care Groups, and starting everything together."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Here are three questions that managers often ask about the additions. Open each box."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What does the \"plus\" in CBIO+ add to the CBIO foundation?",
+"why": "Dr. Perry defines CBIO+ as CBIO with two parts added: Care Groups and local birthing centers.",
+"opts": [
+{
+"t": "Care Groups and community birthing centers",
+"ok": true
+},
+{
+"t": "A second census and a national survey",
+"ok": false
+},
+{
+"t": "Hospitals and ambulances",
+"ok": false
+},
+{
+"t": "Paid volunteers and school health clubs",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What is a Care Group?",
+"why": "Volunteers, mostly mothers, meet to learn a lesson and then teach it to the households near them.",
+"opts": [
+{
+"t": "A group of volunteers who learn one lesson with a paid worker and then teach it to their neighbors at home",
+"ok": true
+},
+{
+"t": "A group of sick children cared for together at a clinic",
+"ok": false
+},
+{
+"t": "A committee of leaders who manage the health facility",
+"ok": false
+},
+{
+"t": "A team of paid nurses who visit homes after a birth",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "About how many households does this course teach for one Care Group Volunteer?",
+"why": "A volunteer with about 8 to 15 nearby households can visit them in a few hours a week. Fifteen is the ceiling.",
+"opts": [
+{
+"t": "About 8 to 15, with 15 as the upper limit",
+"ok": true
+},
+{
+"t": "About 30 to 40",
+"ok": false
+},
+{
+"t": "Exactly 100",
+"ok": false
+},
+{
+"t": "As many as the volunteer is willing to take",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "Besides teaching, what second job do Care Group Volunteers do?",
+"why": "Volunteers learn of vital events when they visit and report them at the next Care Group meeting.",
+"opts": [
+{
+"t": "They report pregnancies, births and deaths in their households",
+"ok": true
+},
+{
+"t": "They give injections to children",
+"ok": false
+},
+{
+"t": "They collect fees from families",
+"ok": false
+},
+{
+"t": "They attend births at home",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "According to Dr. Perry, about how much time does a Care Group Volunteer generally give?",
+"why": "He says three to four hours a week is a reasonable request of a volunteer, and that work of eight hours or more a week should be paid.",
+"opts": [
+{
+"t": "Three to four hours a week",
+"ok": true
+},
+{
+"t": "Eight hours a day",
+"ok": false
+},
+{
+"t": "One full day a week",
+"ok": false
+},
+{
+"t": "One hour a month",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What is the main purpose of a community birthing center?",
+"why": "A community birthing center is near the community, attends normal births, and refers complications. A maternity waiting home, beside a hospital, is a different thing.",
+"opts": [
+{
+"t": "To give women a place close to home to give birth with trained staff, with quick referral if there is danger",
+"ok": true
+},
+{
+"t": "To house pregnant women beside a hospital for weeks before the birth",
+"ok": false
+},
+{
+"t": "To train traditional birth attendants to attend births at home",
+"ok": false
+},
+{
+"t": "To replace the district hospital",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "In the Guatemala birthing centers, what is the role of the traditional birth attendant?",
+"why": "The attendant accompanies her client to the center and assists. This keeps a trusted person at the woman's side and helped families accept the centers.",
+"opts": [
+{
+"t": "She comes with the woman and takes part in the birth beside the trained staff",
+"ok": true
+},
+{
+"t": "She is asked to stay away so that staff can work",
+"ok": false
+},
+{
+"t": "She runs the center alone at night",
+"ok": false
+},
+{
+"t": "She attends the birth at home and reports it afterwards",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "A volunteer reports that a neighbor is pregnant. Which part of CBIO+ records this and follows it up with home visits?",
+"why": "Registers and routine home visits belong to the CBIO foundation. The Care Group found the pregnancy, and the birthing center will attend the birth.",
+"opts": [
+{
+"t": "The CBIO foundation, through the register and the CHW's visits",
+"ok": true
+},
+{
+"t": "The community birthing center, through its night staff",
+"ok": false
+},
+{
+"t": "The Care Group, through its next lesson",
+"ok": false
+},
+{
+"t": "The district hospital, through its records office",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "A birthing center was built in one region without involving the communities, and few women used it. Which feature of a community birthing center was missing?",
+"why": "Stollak describes community engagement as essential. Building a center does not, by itself, bring women to it.",
+"opts": [
+{
+"t": "Partnership with the community in designing and managing the center",
+"ok": true
+},
+{
+"t": "A location beside a large hospital",
+"ok": false
+},
+{
+"t": "Fees high enough to pay for the staff",
+"ok": false
+},
+{
+"t": "A rule against traditional customs",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "You can now name the three parts of CBIO+ and say what each adds. The job aid for Module 1 has a one-page picture of how the parts fit together.\nIn the next lesson you will compare CBIO+ with other ways of running community health programs, and see how the same principles apply to health problems beyond maternal and child health."
+}
+],
+"module": 1,
+"title": "What CBIO+ adds: Care Groups and community birthing centers",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1766
+}

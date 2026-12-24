@@ -33,5 +33,20 @@
  },
  "m01-c1": {
   "status": "checked"
+ },
+ "m01-l2": {
+  "status": "checked"
+ },
+ "m01-l3": {
+  "status": "checked"
+ },
+ "mod01": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done",
+  "bank": "done"
+ },
+ "step7": {
+  "status": "in progress"
  }
 }

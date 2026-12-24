@@ -15,7 +15,7 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 4. Glossary, lesson template and style sheet | done |  |
 | Step 5. Lesson player and course shell | done |  |
 | Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | done | m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16 |
-| Step 7. All modules | not started |  |
+| Step 7. All modules | in progress |  |
 | Step 7a. Narration | not started |  |
 | Step 7b. Eight virtual site visit clips | not started |  |
 | Step 8. Checks on the whole course | not started |  |
@@ -25,13 +25,13 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 
 ### Module 1: What CBIO+ is (Level 1)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
 | m01-l1 | What CBIO is | M N | checked | none |
-| m01-l2 | What CBIO+ adds: Care Groups and community birthing centers | M N | not started | none |
-| m01-l3 | How CBIO+ differs from other approaches | M N | not started | none |
+| m01-l2 | What CBIO+ adds: Care Groups and community birthing centers | M N | checked | none |
+| m01-l3 | How CBIO+ differs from other approaches | M N | checked | none |
 | m01-c1 | What CBIO+ is | C | checked | none |
 
 ### Module 2: The evidence (Level 1)
