@@ -1,0 +1,23 @@
+# How narration is produced (Step 7a)
+
+Conditions set in the brief: ElevenLabs model `eleven_multilingual_v2`; voice "Richard - Calm Ghanaian Professional" (voice id `dInDfi2rwzYkrgMV18kn`); one audio file per slide; one take per slide; a lesson is narrated only after it is marked checked; order: Level 1, every CHW lesson, Level 2 in module order, Level 3; read the remaining credits before each module and stop when 50,000 remain.
+
+Cost: about half a credit for each character. `python3 tools/narration.py report` lists the characters left in each built lesson.
+
+## Steps for one lesson
+
+1. `python3 tools/narration.py todo <lesson> --json` prints the scripts of the slides that have no audio yet, as a list.
+2. Add a text list to a new flow with the ElevenLabs connector (`creative_add_flow_list_node`, modality `text`, the list from step 1, result saved to a file).
+3. `python3 tools/narr_verify.py <lesson> <saved result>` confirms that every script sent matches the lesson. Do not run the flow if any differ.
+4. Add a speech step fed by the list (`creative_add_flow_node`, node type `tts`, the model and voice above, `connect_from` the list node). The connector wires the list in "each" mode, so the step runs once for each slide.
+5. Start it with one take (`creative_run_flow_nodes`, `generations_count: 1`). Note the flow id and session id.
+6. After about two minutes, read the run status once (`creative_get_flow_run_status`, result saved to a file).
+7. `python3 tools/narration.py fetch <lesson> <saved status file>` matches each take to its slide by its text, downloads it, re-encodes it to mono MP3 (32 kbps, 24 kHz), saves it as `docs/audio/en/<lesson>/<slide>.mp3` and records the script, length and date in `docs/audio/en/manifest.json`.
+8. `python3 tools/build_lessons.py` lists the audio files in `course.json`, and the player then plays them.
+
+## Notes
+
+- The text sent to the voice writes "CBIO" as "C-B-I-O" and "CBIO+" as "C-B-I-O plus" (DECISIONS.md, entry 20). The manifest holds the text as sent.
+- A slide whose narration is changed after recording keeps its old audio until the file is deleted and the slide is narrated again. `tools/narration.py report` does not detect this. Compare the manifest text with the lesson before a release.
+- Knowledge-check questions and "what if" answers are not part of the recorded narration. In CHW lessons the device voice reads them (DECISIONS.md, entry 22).
+- A French version would use `docs/audio/fr/` with the same file names.
