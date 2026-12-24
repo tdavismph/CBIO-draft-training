@@ -183,3 +183,8 @@ select{font:calc(17px*var(--fs,1)) system-ui;padding:8px;border:1.5px solid var(
 .seg input:checked+span{border-color:var(--blue);background:var(--blueSoft);font-weight:700}.seg input:focus-visible+span{outline:3px solid var(--amber);outline-offset:2px}
 dialog.setdlg{border:1.5px solid var(--line);border-radius:16px;padding:18px;width:min(640px,94vw);max-height:90vh;background:var(--bg);color:var(--ink)}dialog.setdlg::backdrop{background:rgba(10,14,30,.55)}
 .ltop .gear{min-height:36px;padding:2px 9px;font-size:calc(20px*var(--fs,1));line-height:1;border-color:var(--line)}
+/* Register practice */
+.regl{list-style:none;margin:0;padding:6px 10px 10px}.regl li{display:flex;gap:10px;align-items:baseline;padding:7px 4px;border-bottom:1px solid var(--line)}.regl li:last-child{border:0}
+.regl .no{flex:none;min-width:3.2em;font-weight:700;color:var(--blue)}.regl .t{flex:1}
+.panel.reg{border:1.5px solid var(--blue);margin-top:16px}.panel.reg h3{color:var(--blue)}
+a.linkbtn{display:inline-block;text-decoration:none;padding:11px 18px;border-radius:10px;font:600 calc(16px*var(--fs,1)) system-ui,sans-serif}a.btn.linkbtn{color:#fff}

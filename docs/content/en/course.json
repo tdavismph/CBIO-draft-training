@@ -3035,7 +3035,21 @@
 "setLangNote": "The course is in English only for now. Other languages will be added here.",
 "setSaved": "Your choices are saved on this device only.",
 "setDone": "Done",
-"speedBtn": "Speed {0}"
+"speedBtn": "Speed {0}",
+"regNav": "Register practice",
+"regTitle": "Practice with the CBIO-MCH-Register",
+"regIntro": "The CBIO-MCH-Register is the register that this course teaches. It has its own training manual, with hands-on lessons for each role. In each lesson you read a step on one side of the screen and do it in the Register on the other side, with example data. Do the Register lessons below alongside the course lessons they go with.",
+"regPilot": "The Register is a pilot build. Use its example data for practice. Do not enter the records of real families.",
+"regNote": "A tick shows a lesson that you have finished in the Register training in this browser. The Register training keeps that record itself. This course only reads it, and sends nothing anywhere.",
+"regOpenTraining": "Open the Register training",
+"regOpenRegister": "Open the Register with example data",
+"regOpenManual": "Open the Register user manual",
+"regPanelTitle": "Practise this in the CBIO-MCH-Register",
+"regPanelText": "These lessons of the Register training go with this lesson. Open the training, choose your role, and do them with the example data.",
+"regDone": "Done",
+"minutes": "{0} min",
+"regGoesWith": "Goes with: {0}",
+"regVideoTitle": "Video: the Register in use"
 },
 "values": {
 "id": "values",
@@ -5694,5 +5708,693 @@
 }
 }
 ],
-"version": "754d6ebe77"
+"register": {
+"about": "Snapshot of the CBIO+ MCH Register Training (tdavismph/MCH-registry-training, commit 2ec2385, Register build 0.57), taken on 25 December 2026. The course links to that training; it does not copy it. The map from course lessons to Register lessons was made from the lesson titles.",
+"training": "https://tdavismph.github.io/MCH-registry-training/",
+"register": "https://tdavismph.github.io/CBIO-MCH-Register/#example",
+"manual": "https://tdavismph.github.io/CBIO-MCH-Register/docs/CBIO_MCH_Register_User_Manual.pdf",
+"key": "mchtrain1",
+"video": null,
+"roles": {
+"M": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"E",
+"K",
+"F"
+],
+"N": [
+"1",
+"2",
+"3",
+"4",
+"E",
+"F"
+],
+"C": [
+"1",
+"2",
+"3",
+"E"
+]
+},
+"parts": {
+"1": [
+"Starting out",
+"Everyone"
+],
+"2": [
+"Home visits",
+"Care Group Volunteer"
+],
+"3": [
+"The CHW's visits and her Care Group",
+"CHW"
+],
+"4": [
+"Supervision and reports",
+"Supervisor"
+],
+"5": [
+"Setting up and running the programme",
+"Administrator"
+],
+"F": [
+"Facility staff",
+"Facility staff"
+],
+"E": [
+"Census",
+"Enumerators"
+],
+"K": [
+"The KPC survey",
+"Enumerators"
+],
+"T": [
+"Translating the Register",
+"Translator"
+]
+},
+"lessons": [
+{
+"id": "1.1",
+"part": "1",
+"title": "How this manual works",
+"mins": 5
+},
+{
+"id": "1.2",
+"part": "1",
+"title": "Opening the Register",
+"mins": 5
+},
+{
+"id": "1.3",
+"part": "1",
+"title": "Finding a household and a person",
+"mins": 10
+},
+{
+"id": "2.1",
+"part": "2",
+"title": "The Due list",
+"mins": 5
+},
+{
+"id": "2.2",
+"part": "2",
+"title": "A home visit in pregnancy",
+"mins": 15
+},
+{
+"id": "2.3",
+"part": "2",
+"title": "A home visit to a child",
+"mins": 15
+},
+{
+"id": "2.4",
+"part": "2",
+"title": "Danger signs",
+"mins": 10
+},
+{
+"id": "2.5",
+"part": "2",
+"title": "Following up a referral",
+"mins": 10
+},
+{
+"id": "2.6",
+"part": "2",
+"title": "Counselling pages",
+"mins": 5
+},
+{
+"id": "2.7",
+"part": "2",
+"title": "Adding a pregnant woman or a child",
+"mins": 10
+},
+{
+"id": "2.8",
+"part": "2",
+"title": "A birth and a death",
+"mins": 10
+},
+{
+"id": "2.9",
+"part": "2",
+"title": "A new household",
+"mins": 10
+},
+{
+"id": "2.10",
+"part": "2",
+"title": "The household map",
+"mins": 5
+},
+{
+"id": "2.11",
+"part": "2",
+"title": "My results",
+"mins": 5
+},
+{
+"id": "2.12",
+"part": "2",
+"title": "A child over 24 months",
+"mins": 5
+},
+{
+"id": "2.13",
+"part": "2",
+"title": "Volunteer check",
+"mins": 10
+},
+{
+"id": "3.1",
+"part": "3",
+"title": "The CHW's ten visits and her Due list",
+"mins": 10
+},
+{
+"id": "3.2",
+"part": "3",
+"title": "A newborn visit with measurements",
+"mins": 15
+},
+{
+"id": "3.3",
+"part": "3",
+"title": "A reading that means a referral",
+"mins": 10
+},
+{
+"id": "3.4",
+"part": "3",
+"title": "A request for support, and the follow-up visit",
+"mins": 10
+},
+{
+"id": "3.5",
+"part": "3",
+"title": "Referrals: arrival, counter-referral and closing",
+"mins": 10
+},
+{
+"id": "3.6",
+"part": "3",
+"title": "The verbal autopsy",
+"mins": 15
+},
+{
+"id": "3.7",
+"part": "3",
+"title": "Confirming households added by volunteers",
+"mins": 5
+},
+{
+"id": "3.8",
+"part": "3",
+"title": "Observing a volunteer's home visit (QIVC)",
+"mins": 20
+},
+{
+"id": "3.9",
+"part": "3",
+"title": "QIVC results and your supervision list",
+"mins": 5
+},
+{
+"id": "3.10",
+"part": "3",
+"title": "CHW check",
+"mins": 10
+},
+{
+"id": "4.1",
+"part": "4",
+"title": "The Supervisor's Due list",
+"mins": 5
+},
+{
+"id": "4.2",
+"part": "4",
+"title": "Observing a CHW's Care Group meeting (QIVC)",
+"mins": 20
+},
+{
+"id": "4.3",
+"part": "4",
+"title": "Closing a referral",
+"mins": 10
+},
+{
+"id": "4.4",
+"part": "4",
+"title": "Reports",
+"mins": 10
+},
+{
+"id": "4.5",
+"part": "4",
+"title": "The census map and the boundary of the project area",
+"mins": 15
+},
+{
+"id": "4.6",
+"part": "4",
+"title": "Supervisor check",
+"mins": 5
+},
+{
+"id": "5.1",
+"part": "5",
+"title": "The Overview",
+"mins": 10
+},
+{
+"id": "5.2",
+"part": "5",
+"title": "Workers, sign-in names and PINs",
+"mins": 10
+},
+{
+"id": "5.3",
+"part": "5",
+"title": "Settings",
+"mins": 10
+},
+{
+"id": "5.4",
+"part": "5",
+"title": "The census and the map area",
+"mins": 10
+},
+{
+"id": "5.5",
+"part": "5",
+"title": "Neighbor Groups and Care Group areas",
+"mins": 10
+},
+{
+"id": "5.6",
+"part": "5",
+"title": "Indicators and the Model",
+"mins": 10
+},
+{
+"id": "5.7",
+"part": "5",
+"title": "Administrator check",
+"mins": 5
+},
+{
+"id": "F.1",
+"part": "F",
+"title": "What the community team does",
+"mins": 10
+},
+{
+"id": "F.2",
+"part": "F",
+"title": "A referred child arrives",
+"mins": 10
+},
+{
+"id": "F.3",
+"part": "F",
+"title": "The census map and Reports",
+"mins": 5
+},
+{
+"id": "E.1",
+"part": "E",
+"title": "At the door",
+"mins": 10
+},
+{
+"id": "E.2",
+"part": "E",
+"title": "The household interview",
+"mins": 15
+},
+{
+"id": "E.3",
+"part": "E",
+"title": "Call-backs, refusals and empty houses",
+"mins": 10
+},
+{
+"id": "E.4",
+"part": "E",
+"title": "The edge of the project area",
+"mins": 6
+},
+{
+"id": "K.1",
+"part": "K",
+"title": "How to treat the person you interview",
+"mins": 15
+},
+{
+"id": "K.2",
+"part": "K",
+"title": "When an answer is not clear",
+"mins": 15
+},
+{
+"id": "K.3",
+"part": "K",
+"title": "Find the mistakes",
+"mins": 15
+},
+{
+"id": "K.4",
+"part": "K",
+"title": "A KPC interview on the Register",
+"mins": 20
+},
+{
+"id": "5.8",
+"part": "5",
+"title": "Setting up the KPC survey",
+"mins": 15
+},
+{
+"id": "T.1",
+"part": "T",
+"title": "Translating the Register",
+"mins": 15
+},
+{
+"id": "5.9",
+"part": "5",
+"title": "Pulse surveys",
+"mins": 12
+},
+{
+"id": "2.6b",
+"part": "2",
+"title": "Looking ahead in counselling",
+"mins": 8
+},
+{
+"id": "2.6c",
+"part": "2",
+"title": "Your monthly group session",
+"mins": 6
+},
+{
+"id": "3.9b",
+"part": "3",
+"title": "Care Group meetings",
+"mins": 7
+},
+{
+"id": "2.6d",
+"part": "2",
+"title": "Asking permission, and when a family wants visits to stop",
+"mins": 12
+},
+{
+"id": "2.6e",
+"part": "2",
+"title": "Where you are when you save a visit",
+"mins": 8
+},
+{
+"id": "2.6e",
+"part": "2",
+"title": "A phone number, and agreeing to messages",
+"mins": 10
+},
+{
+"id": "E.5",
+"part": "E",
+"title": "Phone numbers and messages at the census",
+"mins": 5
+},
+{
+"id": "3.11",
+"part": "3",
+"title": "The Contact page: texts and calls",
+"mins": 15
+},
+{
+"id": "5.10",
+"part": "5",
+"title": "Phone numbers and the Contact page: the Settings",
+"mins": 6
+},
+{
+"id": "2.3b",
+"part": "2",
+"title": "A child who is ill today, and a sick brother or sister",
+"mins": 15
+},
+{
+"id": "5.6b",
+"part": "5",
+"title": "Project costs, and lives saved measured from deaths recorded",
+"mins": 10
+},
+{
+"id": "3.4b",
+"part": "3",
+"title": "The next step on each Due list card",
+"mins": 10
+},
+{
+"id": "F.4",
+"part": "F",
+"title": "Patients: a person's record",
+"mins": 5
+},
+{
+"id": "2.6f",
+"part": "2",
+"title": "My own check",
+"mins": 10
+},
+{
+"id": "3.9c",
+"part": "3",
+"title": "Your volunteers' own checks",
+"mins": 10
+},
+{
+"id": "2.3c",
+"part": "2",
+"title": "Swelling, dehydration, food groups, and a new pregnancy",
+"mins": 15
+}
+],
+"map": {
+"m07-l1": [
+"4.5",
+"5.4"
+],
+"m07-l2": [
+"E.1"
+],
+"m07-l3": [
+"E.1",
+"E.2",
+"E.3"
+],
+"m07-l4": [
+"1.2",
+"1.3",
+"E.1",
+"E.2",
+"E.3",
+"E.4",
+"E.5",
+"4.5",
+"5.4",
+"2.9",
+"3.7"
+],
+"m07-c1": [
+"2.10"
+],
+"m07-c2": [
+"E.1",
+"E.2",
+"E.3"
+],
+"m07-c3": [
+"1.1",
+"1.2",
+"1.3",
+"E.1",
+"E.2",
+"E.3",
+"E.4"
+],
+"m09-l2": [
+"5.6"
+],
+"m10-l1": [
+"K.4",
+"5.9"
+],
+"m10-l2": [
+"5.8",
+"K.1",
+"K.2"
+],
+"m10-l3": [
+"5.8"
+],
+"m10-l4": [
+"K.3",
+"5.6"
+],
+"m13-l1": [
+"2.7",
+"2.8"
+],
+"m13-l2": [
+"2.7",
+"2.8",
+"2.9",
+"3.7"
+],
+"m13-l3": [
+"3.6"
+],
+"m13-c1": [
+"2.7",
+"2.8"
+],
+"m13-c2": [
+"3.6"
+],
+"m14-l1": [
+"1.1",
+"1.2",
+"1.3",
+"2.1",
+"2.2",
+"2.3",
+"2.6",
+"3.1",
+"3.2"
+],
+"m14-l2": [
+"2.4",
+"2.5",
+"2.3b",
+"2.3c",
+"3.3",
+"3.4",
+"3.4b",
+"3.5"
+],
+"m14-c1": [
+"1.1",
+"1.2",
+"1.3",
+"2.2",
+"2.3",
+"2.6",
+"2.6b",
+"3.2"
+],
+"m14-c2": [
+"2.4",
+"2.5",
+"2.3b",
+"2.3c",
+"3.3",
+"3.5"
+],
+"m14-c3": [
+"2.1",
+"3.1",
+"3.4",
+"3.4b"
+],
+"m15-l2": [
+"5.5"
+],
+"m15-l4": [
+"2.6c",
+"3.9b"
+],
+"m15-l5": [
+"2.2",
+"2.3",
+"2.6",
+"2.6b",
+"2.6d"
+],
+"m15-l6": [
+"3.8",
+"3.9",
+"3.9c",
+"4.2"
+],
+"m15-l7": [
+"2.11",
+"4.4"
+],
+"m15-c2": [
+"2.6c",
+"3.9b"
+],
+"m15-c3": [
+"3.8",
+"3.9",
+"3.9c",
+"3.7"
+],
+"m16-c1": [
+"3.5"
+],
+"m16-l5": [
+"F.1",
+"F.2",
+"F.4",
+"3.5",
+"4.3"
+],
+"m17-l1": [
+"4.1"
+],
+"m17-l2": [
+"3.8",
+"3.9",
+"4.2"
+],
+"m18-l1": [
+"3.6",
+"4.4"
+],
+"m18-l2": [
+"4.4",
+"5.1",
+"5.6",
+"5.6b",
+"5.9"
+],
+"m18-c1": [
+"2.11"
+],
+"m19-l2": [
+"5.2",
+"5.3",
+"5.10",
+"2.6d"
+]
+}
+},
+"version": "45c667ee26"
 }

@@ -490,6 +490,9 @@ def main():
     if os.path.exists(clips):
         course["clips"] = json.load(open(clips, encoding="utf8"))
     ver = hashlib.sha1(json.dumps(course, sort_keys=True).encode()).hexdigest()[:10]
+    regp = os.path.join(SRC, "register.json")
+    if os.path.exists(regp):
+        course["register"] = json.load(open(regp, encoding="utf8"))
     course["version"] = ver
     json.dump(course, open(os.path.join(OUT, "course.json"), "w", encoding="utf8"), ensure_ascii=False, indent=0)
     # offline file list for the CHW path

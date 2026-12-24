@@ -240,5 +240,19 @@
  "setLangNote": "The course is in English only for now. Other languages will be added here.",
  "setSaved": "Your choices are saved on this device only.",
  "setDone": "Done",
- "speedBtn": "Speed {0}"
+ "speedBtn": "Speed {0}",
+ "regNav": "Register practice",
+ "regTitle": "Practice with the CBIO-MCH-Register",
+ "regIntro": "The CBIO-MCH-Register is the register that this course teaches. It has its own training manual, with hands-on lessons for each role. In each lesson you read a step on one side of the screen and do it in the Register on the other side, with example data. Do the Register lessons below alongside the course lessons they go with.",
+ "regPilot": "The Register is a pilot build. Use its example data for practice. Do not enter the records of real families.",
+ "regNote": "A tick shows a lesson that you have finished in the Register training in this browser. The Register training keeps that record itself. This course only reads it, and sends nothing anywhere.",
+ "regOpenTraining": "Open the Register training",
+ "regOpenRegister": "Open the Register with example data",
+ "regOpenManual": "Open the Register user manual",
+ "regPanelTitle": "Practise this in the CBIO-MCH-Register",
+ "regPanelText": "These lessons of the Register training go with this lesson. Open the training, choose your role, and do them with the example data.",
+ "regDone": "Done",
+ "minutes": "{0} min",
+ "regGoesWith": "Goes with: {0}",
+ "regVideoTitle": "Video: the Register in use"
 }

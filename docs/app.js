@@ -369,7 +369,7 @@ const LOGOS = [{ f: 'img/logo-cbioigh', w: 184, h: 96, k: 'logo1' }, { f: 'img/l
 const logoImg = (n, cls) => `<span class="logo ${cls || ''}"><img src="${LOGOS[n].f}.png" width="${LOGOS[n].w}" height="${LOGOS[n].h}" alt="${T(LOGOS[n].k)}"></span>`;
 function shell(inner, o = {}) {
   hush(); CUR = null; SETHOOK = null; document.body.classList.toggle('chw', ST.role === 'C');
-  app().innerHTML = `<div class="draft"><div class="wrap">${T('draftBanner')}</div></div><header class="top"><div class="wrap">${logoImg(0)}<h1>${T('appTitle')}</h1>${logoImg(1)}</div>${ST.role && !o.bare ? `<div class="wrap small" style="margin-top:8px"><a href="#/">${T('home')}</a><a href="#/materials">${T('materials')}</a><a href="#/glossary">${T('glossary')}</a><a href="#/clips">${T('clipsNav')}</a><a href="#/practice">${T('practiceNav')}</a><a href="#/cert">${T('certificate')}</a><a href="#/setup">${T('changeRole')}</a><a href="#/settings">${T('settings')}</a></div>` : `<div class="wrap small" style="margin-top:8px"><a href="#/settings">${T('settings')}</a></div>`}</header><main><div class="wrap" id="view">${inner}</div></main>`;
+  app().innerHTML = `<div class="draft"><div class="wrap">${T('draftBanner')}</div></div><header class="top"><div class="wrap">${logoImg(0)}<h1>${T('appTitle')}</h1>${logoImg(1)}</div>${ST.role && !o.bare ? `<div class="wrap small" style="margin-top:8px"><a href="#/">${T('home')}</a><a href="#/materials">${T('materials')}</a><a href="#/glossary">${T('glossary')}</a><a href="#/clips">${T('clipsNav')}</a>${C.register ? `<a href="#/register">${T('regNav')}</a>` : ''}<a href="#/practice">${T('practiceNav')}</a><a href="#/cert">${T('certificate')}</a><a href="#/setup">${T('changeRole')}</a><a href="#/settings">${T('settings')}</a></div>` : `<div class="wrap small" style="margin-top:8px"><a href="#/settings">${T('settings')}</a></div>`}</header><main><div class="wrap" id="view">${inner}</div></main>`;
   window.scrollTo(0, 0);
 }
 
@@ -453,6 +453,7 @@ async function viewLesson(id, at) {
     if (s.links) host.appendChild(el('div', 'row', s.links.map(l => `<a class="btn" style="text-decoration:none;color:#fff;padding:12px 18px;border-radius:10px" target="_blank" rel="noopener" href="${esc(l.u)}">${esc(l.t)}</a>`).join('')));
     if (s.sec === 'check' && s.acts) drawCheck(host, s);
     else (s.acts || []).filter(forRole).forEach((a, k) => host.appendChild(renderAct(a, r => { if (r.done) { st.pts[s.id + '_' + k] = [r.pts, r.max]; save(); } }, { chw, key: id + s.id + k })));
+    if (i === main.length - 1) { const rp = regPanel(id); if (rp) host.appendChild(rp); }
     if (s.sec === 'jobaid' && L.module) host.appendChild(el('div', 'row', `<a class="btn" style="text-decoration:none;color:#fff;padding:12px 18px;border-radius:10px" href="print/jobaid-m${String(L.module).padStart(2, '0')}.html">${T('jobaidOpen')}</a><a class="ghost" style="text-decoration:none;padding:11px 16px;border-radius:10px" href="print/study-m${String(L.module).padStart(2, '0')}.html">${T('studyOpen')}</a>`));
     if (i === main.length - 1 && faith.length) { const f = el('div', 'faith', `<button class="ghost" id="fbtn">${T('seeFaith')}</button> <span class="small muted">${T('faithNote')}</span><div id="fbody" hidden></div>`); host.appendChild(f); $('#fbtn').onclick = () => { $('#fbody').hidden = false; $('#fbody').innerHTML = faith.map(x => `<h3>${esc(x.title)}</h3><div class="subs">${esc(x.nar)}</div>`).join(''); }; }
     $('#bk').onclick = () => { if (i > 0) { i--; draw(); window.scrollTo(0, 0); } };
@@ -575,6 +576,21 @@ function viewClips(id) {
   v.onended = () => { $('#csub').textContent = T('clipEnd'); };
 }
 
+/* ---------- the CBIO-MCH-Register and its training manual (a separate site; this course links to it and reads its record of finished lessons) ---------- */
+function regDone() { try { const j = JSON.parse(localStorage.getItem((C.register || {}).key) || 'null'); return (j && j.done) || {}; } catch (e) { return {}; } }
+const regRow = (R, id, done, extra) => { const l = R.lessons.find(x => x.id === id) || { title: '', mins: 0 }; return `<li><span class="no">${esc(id)}</span><span class="t">${esc(l.title)}${extra || ''}</span><span class="small muted">${T('minutes', l.mins)}</span>${done[id] ? `<span class="pill ok">&#10003; ${T('regDone')}</span>` : ''}</li>`; };
+const regVideo = R => !R.video ? '' : `<div class="card"><h3>${esc(R.video.title || T('regVideoTitle'))}</h3>${R.video.youtube ? `<div class="clipscreen"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(R.video.youtube)}" title="${esc(R.video.title || T('regVideoTitle'))}" allowfullscreen style="width:100%;height:100%;border:0"></iframe></div>` : `<div class="clipscreen"><video src="${esc(R.video.src)}" controls playsinline style="width:100%;height:100%"></video></div>`}</div>`;
+function regPanel(lid) {
+  const R = C.register, ids = R && R.map && R.map[lid]; if (!ids) return null; const done = regDone(), box = el('div', 'panel reg');
+  box.innerHTML = `<h3>${T('regPanelTitle')}</h3><p class="small">${T('regPanelText')}</p><ul class="regl">${ids.map(id => regRow(R, id, done)).join('')}</ul><div class="row"><a class="btn linkbtn" href="${R.training}" target="_blank" rel="noopener">${T('regOpenTraining')}</a><a href="#/register">${T('regNav')}</a></div>`;
+  return box;
+}
+function viewRegister() {
+  const R = C.register; if (!R) { location.hash = '#/'; return; } const done = regDone(), parts = R.roles[ST.role] || Object.keys(R.parts), all = allMyLessons(), goes = {};
+  Object.keys(R.map).forEach(lid => { const l = all.find(x => x.id === lid); if (l) R.map[lid].forEach(id => (goes[id] = goes[id] || []).push(l)); });
+  shell(`<h2>${T('regTitle')}</h2><p>${T('regIntro')}</p><p class="small muted">${T('regPilot')}</p>${regVideo(R)}<div class="row" style="margin:12px 0"><a class="btn linkbtn" href="${R.training}" target="_blank" rel="noopener">${T('regOpenTraining')}</a><a class="ghost linkbtn" href="${R.register}" target="_blank" rel="noopener">${T('regOpenRegister')}</a><a class="ghost linkbtn" href="${R.manual}" target="_blank" rel="noopener">${T('regOpenManual')}</a></div><p class="small muted">${T('regNote')}</p>` +
+    parts.map(p => { const ls = R.lessons.filter(l => l.part === p), ids = [...new Set(ls.map(l => l.id))], n = ids.filter(id => done[id]).length; return `<details class="mod" open><summary><span class="num">${esc(p)}</span><span class="mt">${esc(R.parts[p][0])} <span class="small muted">(${esc(R.parts[p][1])})</span></span><span class="pill ${n === ids.length ? 'ok' : ''}">${n}/${ids.length}</span></summary><ul class="regl">${ls.map(l => regRow(R, l.id, done, goes[l.id] ? `<div class="small muted">${T('regGoesWith', goes[l.id].map(x => `<a href="#/lesson/${x.id}">${esc(x.title)}</a>`).join(', '))}</div>` : '')).join('')}</ul></details>`; }).join(''));
+}
 /* ---------- router ---------- */
 async function route() {
   const h = location.hash.replace(/^#\/?/, '').split('/');
@@ -590,6 +606,7 @@ async function route() {
   if (h[0] === 'materials') return viewMaterials();
   if (h[0] === 'practice') return viewPractice();
   if (h[0] === 'clips') return viewClips(h[1]);
+  if (h[0] === 'register') return viewRegister();
   return viewHome();
 }
 window.addEventListener('hashchange', route);
