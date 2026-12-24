@@ -4,5 +4,6 @@
 {"id":"C","title":"C. Routine home visit (competencies 14.7 and 14.5)","roles":["C"]},
 {"id":"D","title":"D. Reporting vital events (competency 13.8)","roles":["C"]},
 {"id":"E","title":"E. Verbal autopsy interview (competency 13.7)","roles":["N"]},
+{"id":"F","title":"F. Leading a Care Group lesson (competency 15.12, optional module)","roles":["C"],"opt":"cg"},
 {"id":"G","title":"G. Supervision feedback (competency 17.6)","roles":["N"]}
 ]

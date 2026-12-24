@@ -1,0 +1,135 @@
+title: Unit test 6: Care Groups
+draw: 10
+comps: 15.3, 15.4, 15.5, 15.8, 15.9, 15.10
+source: The lessons of Module 15 and the sources listed in them. Every case in this test was written for the course.
+unverified: The cases and their figures are invented. The keyed answers apply what the lessons teach. The answers on planning a volunteer's home visits (15.8) and on reading registers and reports (15.10) rest in part on rules written for the course.
+
+== intro | Unit test 6
+N: This test covers Module 15, on Care Groups. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases.
+
+== check | Cases
+N: Read each case and choose or work out the best answer.
+MCQ[15.3]: A program has groups of 14 volunteers. Each volunteer has 11 nearby households, was chosen by them, and visits them monthly. Groups meet every two weeks for 90 minutes. Attendance, births and deaths are recorded. Is this a Care Group program?
++ Yes. It meets the main criteria
+- No. Fourteen volunteers is too many
+- No. Meetings must last three hours
+- No. Volunteers must be chosen by staff
+! Six to sixteen volunteers, no more than 15 households, chosen by neighbors, short regular meetings, and records.
+
+MCQ[15.3]: A program calls itself a Care Group program. Each volunteer covers 35 households in two villages and attends a monthly meeting of 30 volunteers. Which criteria are broken?
++ The number of households for each volunteer, their closeness, and the size of the group
+- None
+- Only the frequency of meetings
+- Only the name
+! No more than 15 nearby households, and 6 to 16 volunteers in a group.
+
+MCQ[15.3]: A manager wants to save staff by giving each full-time promoter 15 Care Groups. What is the best answer?
++ No more than nine. A promoter cannot know and support more than about 150 volunteers
+- Agree. More groups for each promoter is more efficient
+- Agree, if meetings are shortened to 30 minutes
+- Refuse to have promoters at all
+! The ceiling of nine groups protects the promoter's relationship with each volunteer.
+
+CALC[15.4]: 1,560 women are to be served. Each volunteer serves 12. How many volunteers are needed?
+? Volunteers = 130 ~ 0 | volunteers
+! 1,560 / 12 = 130.
+
+CALC[15.4]: 130 volunteers are to be formed into groups of about 12. How many Care Groups, rounded up?
+? Care Groups = 11 ~ 0 | groups
+! 130 / 12 = 10.8, so 11 groups.
+
+CALC[15.4]: 11 Care Groups, with CHWs who each lead 2 beside their other work. How many CHWs, rounded up?
+? CHWs = 6 ~ 0 | CHWs
+! 11 / 2 = 5.5, so 6.
+
+MCQ[15.4]: A plan for 900 women gives 45 volunteers. What is wrong?
++ 900 divided by 45 is 20 women for each volunteer, above the ceiling of 15. At least 60 volunteers are needed
+- Nothing
+- There are too many volunteers
+- Volunteers should number 9
+! Check each result against the criteria.
+
+MCQ[15.5]: What does the number 2.7.C.11 mean?
++ The eleventh neighbor of volunteer C, in the seventh Care Group of CHW number 2
+- The second neighbor of the seventh volunteer
+- Village 2, house 7
+- The eleventh Care Group
+! CHW, group, volunteer letter, neighbor number.
+
+MCQ[15.5]: CHW number 6 starts her third Care Group. Its fourth volunteer has nine neighbors. What are their numbers?
++ 6.3.D.1 to 6.3.D.9
+- 6.3.4.1 to 6.3.4.9
+- 3.6.D.1 to 3.6.D.9
+- D.6.3.1 to D.6.3.9
+! The fourth letter is D.
+
+MCQ[15.5]: A report shows that 4.2.B reached 4 of her 12 neighbors. Where does the supervisor go?
++ To CHW number 4, to ask about volunteer B in her second group
+- To CHW number 2
+- To the fourth supervisor
+- To neighbor B
+! The number leads to the CHW, the group and the volunteer.
+
+MCQ[15.8]: A volunteer has 11 neighbors. The lesson was on preparing for birth. Eight came to her meeting. Among the three who did not: one is eight months pregnant, one has a child of 20 months, one has a child of 15 months. Whom does she visit first?
++ The woman who is eight months pregnant
+- The mother of the child of 20 months
+- Her nearest neighbor who attended
+- No one. Eight of eleven is enough
+! First those who missed the lesson, and among them the one for whom it matters now.
+
+MCQ[15.8]: On a home visit a mother says she did not try the last behavior. What does the volunteer do next?
++ Asks what stood in the way, offers two or three ways around it, and lets her choose one
+- Repeats the whole lesson
+- Tells her she must do it
+- Leaves and reports her
+! One small step, chosen by the mother, and a date to come back.
+
+MCQ[15.8]: The lesson needs the husband's agreement. He is at home only in the evening. What should the volunteer do?
++ Arrange with the mother to visit in the evening, when he is there
+- Visit in the morning as usual
+- Ask the CHW to order him to agree
+- Skip this family
+! The person who decides needs to hear, and the obstacle may be his to remove.
+
+CALC[15.9]: A volunteer's checklist has 7 yes, 2 no and 1 that did not apply. What is her score, to the nearest whole number?
+? Score = 78 ~ 0.6 | percent
+! 7 / 9 = 78 percent. The line that did not apply is left out.
+
+MCQ[15.9]: A volunteer scored 60 percent. She greeted everyone warmly and told the story well. She did not ask about vital events, barriers or commitments. How should the CHW plan the feedback?
++ Begin with the two things done well, ask her own view, then take the missed lines and agree one to work on first
+- Begin with the score and the three faults
+- Say nothing, to spare her feelings
+- Tell the Care Group at the next meeting
+! More praise than correction, each "no" discussed, and one agreed next step.
+
+MCQ[15.9]: In one Care Group, eight of ten volunteers did not have their neighbors practise the behavior. What should the supervisor do first?
++ Watch the CHW lead a meeting, to see whether she has the volunteers practise it themselves
+- Coach each of the eight volunteers separately
+- Lower the target
+- Remove the line from the checklist
+! When nearly everyone misses the same line, look at how it was taught.
+
+CALC[15.10]: A Care Group has 13 volunteers registered. 9 attended the first meeting of the month and 11 the second. What is the average attendance, to the nearest whole number?
+? Average attendance = 77 ~ 1.1 | percent
+! 9 / 13 = 69 percent. 11 / 13 = 85 percent. The average is 77 percent.
+
+MCQ[15.10]: A volunteer's register shows 11 of 12 neighbors reached at each of six lessons. The same neighbor has a cross every time. What should the CHW do?
++ Go with the volunteer to that neighbor's home
+- Praise the coverage of 92 percent and move on
+- Remove the neighbor from the list
+- Wait another six lessons
+! Read across the lines. One family has never been reached.
+
+MCQ[15.10]: A CHW's report shows Group 1 with 95 percent attendance and 88 percent of neighbors reached, and Group 2 with 62 percent attendance and 55 percent reached. Group 2 reported no births in three months. What is the most useful next step?
++ Visit Group 2 to learn why volunteers are not coming, and check for pregnancies and births that were missed
+- Average the two groups and report 78 percent attendance
+- Praise Group 1 and wait
+- Replace all the volunteers of Group 2
+! A figure shows where to look. Go and ask before deciding.
+
+MCQ[15.10]: Coverage in a group seems to have fallen from 85 to 70 percent in one month. The CHW finds that 20 newly pregnant women were added to the lists that month. What does this show?
++ The lists are now more complete, and the new women have not yet all been reached
+- Volunteers have stopped working
+- The earlier figure was false
+- The new women should be taken off the lists
+! Always look at the number registered as well as the number reached.

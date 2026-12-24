@@ -398,7 +398,7 @@ function certStatus() {
   const mods = myModules(), done = lv => mods.filter(m => m.level === lv && !m.opt && m.n !== 20).every(m => lessonsOf(m).every(l => passed(l.id))), tests = myTests().filter(t => !C.modules.find(m => m.test === t).opt);
   const l1 = done(1) && (ST.role === 'C' || !!(ST.tests.ut1 && ST.tests.ut1.passed));
   const p1 = l1 && done(2) && tests.every(t => ST.tests[t] && ST.tests[t].passed) && !!(ST.tests.final && ST.tests.final.passed);
-  const need = (C.checklists || []).filter(c => c.roles.includes(ST.role)), p2 = p1 && need.length > 0 && need.every(c => ST.sup[c.id] && +ST.sup[c.id].score >= PASS);
+  const need = (C.checklists || []).filter(c => c.roles.includes(ST.role) && (!c.opt || (ST.opts || {})[c.opt])), p2 = p1 && need.length > 0 && need.every(c => ST.sup[c.id] && +ST.sup[c.id].score >= PASS);
   const add = mods.filter(m => m.opt && lessonsOf(m).every(l => passed(l.id)) && (!m.test || ST.role === 'C' || (ST.tests[m.test] && ST.tests[m.test].passed))).map(m => m.short);
   return { l1, p1, p2, add };
 }
@@ -436,7 +436,7 @@ function viewMaterials() {
   shell(`<h2>${T('materials')}</h2><p>${T('materialsIntro')}</p>` + Object.keys(kinds).map(k => `<h3>${T(UI['kind_' + k] ? 'kind_' + k : 'kind_other')}</h3><ul>${kinds[k].map(p => `<li><a href="print/${p.file}">${esc(p.title)}</a></li>`).join('')}</ul>`).join(''));
 }
 function viewPractice() {
-  const list = (C.checklists || []).filter(c => c.roles.includes(ST.role));
+  const list = (C.checklists || []).filter(c => c.roles.includes(ST.role) && (!c.opt || (ST.opts || {})[c.opt]));
   shell(`<h2>${T('practiceNav')}</h2><p>${T('practiceIntro')}</p><p><a href="print/checklists.html">${T('kind_checklists')}</a></p>` + list.map(c => { const r = ST.sup[c.id] || {}; return `<div class="card" data-c="${c.id}"><h3>${esc(c.title)}</h3><div class="row"><label>${T('practiceScore')} <input type="number" min="0" max="100" class="sc" value="${esc(r.score || '')}" style="width:5em;font:17px system-ui;padding:6px"></label><label>${T('practiceBy')} <input class="by" value="${esc(r.by || '')}" style="font:17px system-ui;padding:6px"></label><label>${T('practiceDate')} <input type="date" class="dt" value="${esc(r.date || '')}" style="font:17px system-ui;padding:6px"></label><button class="btn sv">${T('save')}</button><span class="small ok"></span></div></div>`; }).join(''));
   $$('.card[data-c]').forEach(c => $('.sv', c).onclick = () => { ST.sup[c.dataset.c] = { score: $('.sc', c).value, by: $('.by', c).value, date: $('.dt', c).value }; save(); $('.ok', c).textContent = T('saved'); });
 }

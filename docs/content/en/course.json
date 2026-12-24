@@ -1719,7 +1719,7 @@
 "modules": [
 15
 ],
-"built": false
+"built": true
 },
 "ut7": {
 "title": "Unit test: community birthing centers",
@@ -1806,6 +1806,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m15.html",
+"title": "Job aid, Module 15: Care Groups",
+"kind": "jobaid"
+},
+{
 "file": "jobaid-m17.html",
 "title": "Job aid, Module 17: Supervision and quality",
 "kind": "jobaid"
@@ -1843,6 +1848,11 @@
 {
 "file": "roleplay-4-verbal-autopsy.html",
 "title": "Role-play kit 4: The verbal autopsy interview",
+"kind": "roleplay"
+},
+{
+"file": "roleplay-5-care-group-lesson.html",
+"title": "Role-play kit 5: Leading a Care Group lesson",
 "kind": "roleplay"
 },
 {
@@ -1918,6 +1928,11 @@
 {
 "file": "study-m14.html",
 "title": "Team study guide, Module 14: The home visit",
+"kind": "study"
+},
+{
+"file": "study-m15.html",
+"title": "Team study guide, Module 15: Care Groups",
 "kind": "study"
 },
 {
@@ -2150,6 +2165,14 @@
 ]
 },
 {
+"id": "F",
+"title": "F. Leading a Care Group lesson (competency 15.12, optional module)",
+"roles": [
+"C"
+],
+"opt": "cg"
+},
+{
 "id": "G",
 "title": "G. Supervision feedback (competency 17.6)",
 "roles": [
@@ -2157,5 +2180,5 @@
 ]
 }
 ],
-"version": "a5511b3145"
+"version": "31301410ee"
 }

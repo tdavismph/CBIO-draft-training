@@ -1,0 +1,478 @@
+{
+"id": "ut6",
+"title": "Unit test: Care Groups",
+"draw": 10,
+"items": [
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A program has groups of 14 volunteers. Each volunteer has 11 nearby households, was chosen by them, and visits them monthly. Groups meet every two weeks for 90 minutes. Attendance, births and deaths are recorded. Is this a Care Group program?",
+"why": "Six to sixteen volunteers, no more than 15 households, chosen by neighbors, short regular meetings, and records.",
+"opts": [
+{
+"t": "Yes. It meets the main criteria",
+"ok": true
+},
+{
+"t": "No. Fourteen volunteers is too many",
+"ok": false
+},
+{
+"t": "No. Meetings must last three hours",
+"ok": false
+},
+{
+"t": "No. Volunteers must be chosen by staff",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A program calls itself a Care Group program. Each volunteer covers 35 households in two villages and attends a monthly meeting of 30 volunteers. Which criteria are broken?",
+"why": "No more than 15 nearby households, and 6 to 16 volunteers in a group.",
+"opts": [
+{
+"t": "The number of households for each volunteer, their closeness, and the size of the group",
+"ok": true
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "Only the frequency of meetings",
+"ok": false
+},
+{
+"t": "Only the name",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.3"
+],
+"q": "A manager wants to save staff by giving each full-time promoter 15 Care Groups. What is the best answer?",
+"why": "The ceiling of nine groups protects the promoter's relationship with each volunteer.",
+"opts": [
+{
+"t": "No more than nine. A promoter cannot know and support more than about 150 volunteers",
+"ok": true
+},
+{
+"t": "Agree. More groups for each promoter is more efficient",
+"ok": false
+},
+{
+"t": "Agree, if meetings are shortened to 30 minutes",
+"ok": false
+},
+{
+"t": "Refuse to have promoters at all",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "1,560 women are to be served. Each volunteer serves 12. How many volunteers are needed?",
+"why": "1,560 / 12 = 130.",
+"fields": [
+{
+"label": "Volunteers",
+"ans": 130.0,
+"tol": 0.0,
+"unit": "volunteers"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "130 volunteers are to be formed into groups of about 12. How many Care Groups, rounded up?",
+"why": "130 / 12 = 10.8, so 11 groups.",
+"fields": [
+{
+"label": "Care Groups",
+"ans": 11.0,
+"tol": 0.0,
+"unit": "groups"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.4"
+],
+"q": "11 Care Groups, with CHWs who each lead 2 beside their other work. How many CHWs, rounded up?",
+"why": "11 / 2 = 5.5, so 6.",
+"fields": [
+{
+"label": "CHWs",
+"ans": 6.0,
+"tol": 0.0,
+"unit": "CHWs"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.4"
+],
+"q": "A plan for 900 women gives 45 volunteers. What is wrong?",
+"why": "Check each result against the criteria.",
+"opts": [
+{
+"t": "900 divided by 45 is 20 women for each volunteer, above the ceiling of 15. At least 60 volunteers are needed",
+"ok": true
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "There are too many volunteers",
+"ok": false
+},
+{
+"t": "Volunteers should number 9",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "What does the number 2.7.C.11 mean?",
+"why": "CHW, group, volunteer letter, neighbor number.",
+"opts": [
+{
+"t": "The eleventh neighbor of volunteer C, in the seventh Care Group of CHW number 2",
+"ok": true
+},
+{
+"t": "The second neighbor of the seventh volunteer",
+"ok": false
+},
+{
+"t": "Village 2, house 7",
+"ok": false
+},
+{
+"t": "The eleventh Care Group",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "CHW number 6 starts her third Care Group. Its fourth volunteer has nine neighbors. What are their numbers?",
+"why": "The fourth letter is D.",
+"opts": [
+{
+"t": "6.3.D.1 to 6.3.D.9",
+"ok": true
+},
+{
+"t": "6.3.4.1 to 6.3.4.9",
+"ok": false
+},
+{
+"t": "3.6.D.1 to 3.6.D.9",
+"ok": false
+},
+{
+"t": "D.6.3.1 to D.6.3.9",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.5"
+],
+"q": "A report shows that 4.2.B reached 4 of her 12 neighbors. Where does the supervisor go?",
+"why": "The number leads to the CHW, the group and the volunteer.",
+"opts": [
+{
+"t": "To CHW number 4, to ask about volunteer B in her second group",
+"ok": true
+},
+{
+"t": "To CHW number 2",
+"ok": false
+},
+{
+"t": "To the fourth supervisor",
+"ok": false
+},
+{
+"t": "To neighbor B",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "A volunteer has 11 neighbors. The lesson was on preparing for birth. Eight came to her meeting. Among the three who did not: one is eight months pregnant, one has a child of 20 months, one has a child of 15 months. Whom does she visit first?",
+"why": "First those who missed the lesson, and among them the one for whom it matters now.",
+"opts": [
+{
+"t": "The woman who is eight months pregnant",
+"ok": true
+},
+{
+"t": "The mother of the child of 20 months",
+"ok": false
+},
+{
+"t": "Her nearest neighbor who attended",
+"ok": false
+},
+{
+"t": "No one. Eight of eleven is enough",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "On a home visit a mother says she did not try the last behavior. What does the volunteer do next?",
+"why": "One small step, chosen by the mother, and a date to come back.",
+"opts": [
+{
+"t": "Asks what stood in the way, offers two or three ways around it, and lets her choose one",
+"ok": true
+},
+{
+"t": "Repeats the whole lesson",
+"ok": false
+},
+{
+"t": "Tells her she must do it",
+"ok": false
+},
+{
+"t": "Leaves and reports her",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "The lesson needs the husband's agreement. He is at home only in the evening. What should the volunteer do?",
+"why": "The person who decides needs to hear, and the obstacle may be his to remove.",
+"opts": [
+{
+"t": "Arrange with the mother to visit in the evening, when he is there",
+"ok": true
+},
+{
+"t": "Visit in the morning as usual",
+"ok": false
+},
+{
+"t": "Ask the CHW to order him to agree",
+"ok": false
+},
+{
+"t": "Skip this family",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A volunteer's checklist has 7 yes, 2 no and 1 that did not apply. What is her score, to the nearest whole number?",
+"why": "7 / 9 = 78 percent. The line that did not apply is left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 78.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A volunteer scored 60 percent. She greeted everyone warmly and told the story well. She did not ask about vital events, barriers or commitments. How should the CHW plan the feedback?",
+"why": "More praise than correction, each \"no\" discussed, and one agreed next step.",
+"opts": [
+{
+"t": "Begin with the two things done well, ask her own view, then take the missed lines and agree one to work on first",
+"ok": true
+},
+{
+"t": "Begin with the score and the three faults",
+"ok": false
+},
+{
+"t": "Say nothing, to spare her feelings",
+"ok": false
+},
+{
+"t": "Tell the Care Group at the next meeting",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "In one Care Group, eight of ten volunteers did not have their neighbors practise the behavior. What should the supervisor do first?",
+"why": "When nearly everyone misses the same line, look at how it was taught.",
+"opts": [
+{
+"t": "Watch the CHW lead a meeting, to see whether she has the volunteers practise it themselves",
+"ok": true
+},
+{
+"t": "Coach each of the eight volunteers separately",
+"ok": false
+},
+{
+"t": "Lower the target",
+"ok": false
+},
+{
+"t": "Remove the line from the checklist",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Care Group has 13 volunteers registered. 9 attended the first meeting of the month and 11 the second. What is the average attendance, to the nearest whole number?",
+"why": "9 / 13 = 69 percent. 11 / 13 = 85 percent. The average is 77 percent.",
+"fields": [
+{
+"label": "Average attendance",
+"ans": 77.0,
+"tol": 1.1,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A volunteer's register shows 11 of 12 neighbors reached at each of six lessons. The same neighbor has a cross every time. What should the CHW do?",
+"why": "Read across the lines. One family has never been reached.",
+"opts": [
+{
+"t": "Go with the volunteer to that neighbor's home",
+"ok": true
+},
+{
+"t": "Praise the coverage of 92 percent and move on",
+"ok": false
+},
+{
+"t": "Remove the neighbor from the list",
+"ok": false
+},
+{
+"t": "Wait another six lessons",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A CHW's report shows Group 1 with 95 percent attendance and 88 percent of neighbors reached, and Group 2 with 62 percent attendance and 55 percent reached. Group 2 reported no births in three months. What is the most useful next step?",
+"why": "A figure shows where to look. Go and ask before deciding.",
+"opts": [
+{
+"t": "Visit Group 2 to learn why volunteers are not coming, and check for pregnancies and births that were missed",
+"ok": true
+},
+{
+"t": "Average the two groups and report 78 percent attendance",
+"ok": false
+},
+{
+"t": "Praise Group 1 and wait",
+"ok": false
+},
+{
+"t": "Replace all the volunteers of Group 2",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Coverage in a group seems to have fallen from 85 to 70 percent in one month. The CHW finds that 20 newly pregnant women were added to the lists that month. What does this show?",
+"why": "Always look at the number registered as well as the number reached.",
+"opts": [
+{
+"t": "The lists are now more complete, and the new women have not yet all been reached",
+"ok": true
+},
+{
+"t": "Volunteers have stopped working",
+"ok": false
+},
+{
+"t": "The earlier figure was false",
+"ok": false
+},
+{
+"t": "The new women should be taken off the lists",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Module 15, on Care Groups. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}
