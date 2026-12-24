@@ -13,6 +13,9 @@ qa/serve.sh node qa/run_tests.mjs --wrong ut1 ut2 ut3 ut4 ut5 ut6 ut7 final 2>&1
 python3 qa/check_text.py > /tmp/text.txt 2>&1; T=$?
 python3 qa/check_items.py > /tmp/items.txt 2>&1; I=$?
 python3 qa/check_links.py > /tmp/links.txt 2>&1; L=$?
+qa/serve.sh node qa/run_clips.mjs 2>&1 | grep -E "^(PASS|FAIL)" > /tmp/clips.txt
+python3 tools/narration.py report | tail -1 > /tmp/audio.txt; python3 tools/narr_stale.py | tail -1 >> /tmp/audio.txt
+python3 qa/check_keys.py > /tmp/keys.txt 2>&1
 {
 echo "# Whole-course checks (Step 8)"
 echo
@@ -28,10 +31,18 @@ echo "| Unit tests and final assessment, wrong answers (a fail must be recorded)
 echo "| Reading level, money, em dash, Home Visit Register, source notes (\`qa/text-check.md\`) | $(tail -1 /tmp/text.txt) |"
 echo "| Keyed answer and competency on every item; every competency has an item (\`qa/item-check.md\`) | $(tail -1 /tmp/items.txt) |"
 echo "| Files and internal links (\`qa/link-check.md\`) | $(tail -1 /tmp/links.txt) |"
+echo "| Site-visit clips: video loads, subtitles present, every question stop appears | $(grep -c '^PASS' /tmp/clips.txt) pass, $(grep -c '^FAIL' /tmp/clips.txt) fail |"
+echo "| Recorded narration: slides still without audio; recordings whose slide text has changed since | $(head -1 /tmp/audio.txt); $(tail -1 /tmp/audio.txt) |"
+echo
+echo "## Length of the correct answer (\`qa/check_keys.py\`)"
+echo
+echo "A learner should not be able to find the correct answer by its length. This table is a measure, not a pass or fail."
+echo
+cat /tmp/keys.txt
 echo
 echo "## Failures"
 echo
-F=$(cat /tmp/lessons.txt /tmp/lessons-n.txt /tmp/tests.txt /tmp/tests-wrong.txt | grep '^FAIL')
+F=$(cat /tmp/lessons.txt /tmp/lessons-n.txt /tmp/tests.txt /tmp/tests-wrong.txt /tmp/clips.txt | grep '^FAIL')
 if [ -z "$F" ]; then echo "None."; else echo '```'; echo "$F"; echo '```'; fi
 echo
 echo "## Lesson runs"

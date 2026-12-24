@@ -1,17 +1,30 @@
 # Whole-course checks (Step 8)
 
-Run on 2026-12-24 at commit c12e239. Script: `qa/check_all.sh`.
+Run on 2026-12-24 at commit 9e39e3e. Script: `qa/check_all.sh`.
 
 | Check | Result |
 |---|---|
-| Build | built 79 lessons, 7 tests, 47 print pages; course version 3e5c6b9081 |
+| Build | built 79 lessons, 7 tests, 55 print pages; course version 1768f11519 |
 | Lessons completed start to finish in headless Chrome (each in its own role path) | 79 pass, 0 fail |
 | The same run with the nurse role where a lesson allows it | 45 pass, 0 fail |
 | Unit tests and final assessment, right answers | 17 pass, 0 fail |
 | Unit tests and final assessment, wrong answers (a fail must be recorded) | 17 pass, 0 fail |
 | Reading level, money, em dash, Home Visit Register, source notes (`qa/text-check.md`) | 79 lessons checked; 0 files with a problem |
 | Keyed answer and competency on every item; every competency has an item (`qa/item-check.md`) | 1333 items; 0 problems; 142 of 142 competencies covered; uncovered in built modules: none |
-| Files and internal links (`qa/link-check.md`) | 580 references checked; 0 missing |
+| Files and internal links (`qa/link-check.md`) | 1260 references checked; 0 missing |
+| Site-visit clips: video loads, subtitles present, every question stop appears | 8 pass, 0 fail |
+| Recorded narration: slides still without audio; recordings whose slide text has changed since | characters left in built lessons: 0; 0 stale of 1026 recorded slides |
+
+## Length of the correct answer (`qa/check_keys.py`)
+
+A learner should not be able to find the correct answer by its length. This table is a measure, not a pass or fail.
+
+| Where | Multiple-choice items | Correct answer is the longest option | Longest by a quarter or more |
+|---|---|---|---|
+| unit tests and final cases | 118 | 71 (60%) | 6 (5%) |
+| CHW lessons | 87 | 65 (75%) | 48 (55%) |
+| manager and nurse lessons | 835 | 709 (85%) | 621 (74%) |
+| All | 1040 | 845 (81%) | 675 (65%) |
 
 ## Failures
 
@@ -121,21 +134,21 @@ PASS ut7 role N (10 items, score 100%)
 PASS final role M (20 items, score 100%) 
 PASS final role N (20 items, score 100%) 
 PASS final role C (10 items, score 100%) 
-PASS ut1 role M (10 items, score 50%, wrong answers given) 
+PASS ut1 role M (10 items, score 18%, wrong answers given) 
 PASS ut1 role N (8 items, score 69%, wrong answers given) 
-PASS ut2 role M (10 items, score 33%, wrong answers given) 
+PASS ut2 role M (10 items, score 38%, wrong answers given) 
 PASS ut2 role N (10 items, score 0%, wrong answers given) 
-PASS ut3 role M (10 items, score 27%, wrong answers given) 
+PASS ut3 role M (10 items, score 38%, wrong answers given) 
 PASS ut3 role N (8 items, score 13%, wrong answers given) 
 PASS ut4 role M (10 items, score 20%, wrong answers given) 
 PASS ut4 role N (10 items, score 10%, wrong answers given) 
 PASS ut5 role M (10 items, score 10%, wrong answers given) 
 PASS ut5 role N (10 items, score 20%, wrong answers given) 
-PASS ut6 role M (10 items, score 20%, wrong answers given) 
-PASS ut6 role N (10 items, score 20%, wrong answers given) 
+PASS ut6 role M (10 items, score 40%, wrong answers given) 
+PASS ut6 role N (10 items, score 40%, wrong answers given) 
 PASS ut7 role M (10 items, score 10%, wrong answers given) 
 PASS ut7 role N (10 items, score 10%, wrong answers given) 
-PASS final role M (20 items, score 10%, wrong answers given) 
-PASS final role N (20 items, score 5%, wrong answers given) 
+PASS final role M (20 items, score 5%, wrong answers given) 
+PASS final role N (20 items, score 15%, wrong answers given) 
 PASS final role C (10 items, score 0%, wrong answers given) 
 ```

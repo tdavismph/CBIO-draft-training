@@ -20,12 +20,162 @@
   "date": "2026-12-24"
  },
  {
+  "id": "ut2",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut2",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut3",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut3",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 8,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut4",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut4",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut5",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut5",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut6",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut6",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut7",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut7",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "final",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 20,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "final",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 20,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "final",
+  "role": "C",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
   "id": "ut1",
   "role": "M",
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 53,
+  "best": 18,
   "note": "",
   "date": "2026-12-24"
  },
@@ -42,30 +192,10 @@
  {
   "id": "ut2",
   "role": "M",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut2",
-  "role": "N",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut2",
-  "role": "M",
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 18,
+  "best": 38,
   "note": "",
   "date": "2026-12-24"
  },
@@ -82,30 +212,10 @@
  {
   "id": "ut3",
   "role": "M",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut3",
-  "role": "N",
-  "mode": "right answers",
-  "ok": true,
-  "items": 8,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut3",
-  "role": "M",
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 50,
+  "best": 38,
   "note": "",
   "date": "2026-12-24"
  },
@@ -122,26 +232,6 @@
  {
   "id": "ut4",
   "role": "M",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut4",
-  "role": "N",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut4",
-  "role": "M",
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
@@ -155,43 +245,13 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 30,
+  "best": 10,
   "note": "",
   "date": "2026-12-24"
  },
  {
   "id": "ut5",
   "role": "M",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut5",
-  "role": "N",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut5",
-  "role": "M",
-  "mode": "wrong answers",
-  "ok": true,
-  "items": 10,
-  "best": 0,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut5",
-  "role": "N",
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
@@ -200,28 +260,8 @@
   "date": "2026-12-24"
  },
  {
-  "id": "ut6",
-  "role": "M",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut6",
+  "id": "ut5",
   "role": "N",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut6",
-  "role": "M",
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
@@ -231,31 +271,21 @@
  },
  {
   "id": "ut6",
+  "role": "M",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 10,
+  "best": 40,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "ut6",
   "role": "N",
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 30,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut7",
-  "role": "M",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "ut7",
-  "role": "N",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
+  "best": 40,
   "note": "",
   "date": "2026-12-24"
  },
@@ -265,7 +295,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 0,
+  "best": 10,
   "note": "",
   "date": "2026-12-24"
  },
@@ -276,36 +306,6 @@
   "ok": true,
   "items": 10,
   "best": 10,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "final",
-  "role": "M",
-  "mode": "right answers",
-  "ok": true,
-  "items": 20,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "final",
-  "role": "N",
-  "mode": "right answers",
-  "ok": true,
-  "items": 20,
-  "best": 100,
-  "note": "",
-  "date": "2026-12-24"
- },
- {
-  "id": "final",
-  "role": "C",
-  "mode": "right answers",
-  "ok": true,
-  "items": 10,
-  "best": 100,
   "note": "",
   "date": "2026-12-24"
  },
@@ -325,7 +325,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 20,
-  "best": 5,
+  "best": 15,
   "note": "",
   "date": "2026-12-24"
  },
@@ -335,7 +335,7 @@
   "mode": "wrong answers",
   "ok": true,
   "items": 10,
-  "best": 10,
+  "best": 0,
   "note": "",
   "date": "2026-12-24"
  }
