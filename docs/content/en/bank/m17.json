@@ -93,28 +93,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "17.1"
 ],
 "q": "What does the Care Groups manual say about surprise visits?",
 "why": "Workers are told from the first day that both kinds of visit are part of the plan.",
-"opts": [
+"fields": [
 {
-"t": "They are routine and not a sign of distrust",
-"ok": true
-},
-{
-"t": "They should never be made",
-"ok": false
-},
-{
-"t": "They are only for workers who are suspected",
-"ok": false
-},
-{
-"t": "They replace scheduled visits",
-"ok": false
+"pre": "They are",
+"post": ", and not a sign of distrust.",
+"ans": [
+"routine",
+"normal"
+],
+"why": ""
 }
 ],
 "lesson": "m17-l1",
@@ -186,91 +179,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "17.2"
 ],
-"q": "In the Care Groups manual, how often does a supervisor see each paid field worker?",
-"why": "One scheduled visit and one surprise visit each month.",
-"opts": [
-{
-"t": "Twice a month",
-"ok": true
-},
-{
-"t": "Once a year",
-"ok": false
-},
-{
-"t": "Every day",
-"ok": false
-},
-{
-"t": "Only on request",
-"ok": false
-}
+"q": "Match each person to how often she is observed or seen.",
+"why": "These are the frequencies of the Care Groups manual. A plan that cannot fit them into the working days of a month has too many workers for each supervisor, or too little transport.",
+"pairs": [
+[
+"Each paid field worker",
+"Twice a month"
 ],
-"lesson": "m17-l1",
-"paths": [
-"M",
-"N"
+[
+"Each volunteer",
+"At least once every six months"
+],
+[
+"A worker who scores under 80 percent",
+"Every month, until she reaches 80 percent or more twice in a row"
 ]
-},
-{
-"type": "mcq",
-"comp": [
-"17.2"
-],
-"q": "How often should each volunteer be observed at work, at the least?",
-"why": "The field worker observes one volunteer from each Care Group every two weeks, so that each is seen at least every six months.",
-"opts": [
-{
-"t": "Once every six months",
-"ok": true
-},
-{
-"t": "Never",
-"ok": false
-},
-{
-"t": "Once every five years",
-"ok": false
-},
-{
-"t": "Every day",
-"ok": false
-}
-],
-"lesson": "m17-l1",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"17.2"
-],
-"q": "A worker scores under 80 percent on her checklist. How often should she be observed?",
-"why": "More support goes to those who need it. A good score earns fewer visits.",
-"opts": [
-{
-"t": "Every month, until she reaches 80 percent or more twice in a row",
-"ok": true
-},
-{
-"t": "Once a year",
-"ok": false
-},
-{
-"t": "Not again, since she has already been scored",
-"ok": false
-},
-{
-"t": "Only when she herself asks to be observed",
-"ok": false
-}
 ],
 "lesson": "m17-l1",
 "paths": [
@@ -404,28 +331,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "17.3"
 ],
 "q": "What score should each worker reach on each checklist, according to the Care Groups manual?",
 "why": "The program goal is that 80 percent of checklists in a quarter reach 80 percent or more.",
-"opts": [
+"fields": [
 {
-"t": "80 percent or more",
-"ok": true
-},
-{
-"t": "50 percent or more",
-"ok": false
-},
-{
-"t": "100 percent, always",
-"ok": false
-},
-{
-"t": "Any score",
-"ok": false
+"pre": "",
+"post": "percent or more.",
+"ans": [
+"80"
+],
+"why": ""
 }
 ],
 "lesson": "m17-l2",
@@ -466,28 +385,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "17.4"
 ],
 "q": "Where and when is feedback given?",
 "why": "Private feedback, soon after the visit, is heard and remembered.",
-"opts": [
+"fields": [
 {
-"t": "In private, the same day",
-"ok": true
-},
-{
-"t": "In front of the family, at once",
-"ok": false
-},
-{
-"t": "At the yearly meeting",
-"ok": false
-},
-{
-"t": "By letter",
-"ok": false
+"pre": "In private, the same",
+"post": ".",
+"ans": [
+"day"
+],
+"why": ""
 }
 ],
 "lesson": "m17-l2",
@@ -528,28 +439,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "17.4"
 ],
 "q": "How many good points does the manual ask for with each point to improve?",
 "why": "Focusing on what people do well helps them learn faster.",
-"opts": [
+"fields": [
 {
-"t": "Three",
-"ok": true
-},
-{
-"t": "None",
-"ok": false
-},
-{
-"t": "One",
-"ok": false
-},
-{
-"t": "Ten",
-"ok": false
+"pre": "",
+"post": "good points for each point to improve.",
+"ans": [
+"3"
+],
+"why": ""
 }
 ],
 "lesson": "m17-l2",

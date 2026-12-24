@@ -165,6 +165,16 @@ SCEN[19.5]: What can we claim?
 > "Very well. We will leave out what did not improve." -> hide
 # hide (bad): The next project repeats the mistake :: The team that follows never learns that the breastfeeding lessons failed to reach grandmothers. The district, which saw the survey, notices the omission.
 # honest (good): The report is trusted, and used :: It says that the fall in deaths is consistent with the program's work and faster than the national fall, and that it does not prove cause. It names the limits. It reports what did not improve. The district office asks for the methods, and adopts newborn home visits in two more areas.
+FLIP[19.1]: Recall Module 19. Say each answer aloud before you turn the card.
+When should planning for handover begin? => In the first months => In the first agreement with the Ministry.
+Which part can a district most easily take over? => A task that fits the duties of staff it already has => And that those staff have already been doing with the project.
+What are the four rules for protecting household data? => Consent, who may see, storage, and what is shared => A family may decline, and may ask for visits to stop.
+Which three lines of evidence belong together in a final evaluation? => Services given, coverage, and deaths => An indicator that did not improve is reported too, with the likely reason.
+POLL: How ready are you to plan the handover and the final evaluation?
+- Not yet => Go through lesson 1 again, and list what continues and who could carry it.
+- I could test what the district can take over => Apply the tests of lesson 1 to one part of your program.
+- I could write the handover plan => Complete your own handover plan in lesson 1, and review it with the district.
+- I could plan the final evaluation => List the three lines of evidence you will have, and how each was gathered at the start.
 
 == whatif | What if?
 V: icon | warning
@@ -200,11 +210,8 @@ MCQ[19.4]: Why may a mother ask that messages to her phone stay general?
 - The network requires it
 - She cannot read
 ! A message that mentions a pregnancy can reveal it to whoever holds the phone.
-MCQ[19.4]: What does a volunteer see in the Register?
-+ Her own households
-- Every household in the country
-- Only totals
-- The supervisor's reports
+BLANK[19.4]: What does a volunteer see in the Register?
+? Her own ___. = households / household / houses
 ! Each person sees what she needs for her work.
 MCQ[19.4]: What does the international office that supports the Register receive?
 + A copy without names, villages, locations or written notes
@@ -224,11 +231,8 @@ MCQ[19.5]: Why must the final KPC survey use the same questions and method as th
 - Because the interviewers know them by heart
 - It need not. Better questions give better data
 ! Results can be compared only when they were measured in the same way.
-MCQ[19.5]: What are the three lines of evidence that belong together in a final evaluation?
-+ Services given, coverage, and deaths
-- Budget, staff and vehicles
-- Photographs, stories and songs
-- Census, map and numbering
+BLANK[19.5]: What are the three lines of evidence that belong together in a final evaluation?
+? Services given, ___, and deaths. = coverage
 ! A fall in deaths is far more believable when services and coverage are shown beside it.
 MCQ[19.5]: Why is a comparison with national figures the weakest of the manual's four?
 + The national figures were gathered in a different way

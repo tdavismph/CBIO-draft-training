@@ -169,11 +169,8 @@ MCQ[16.5]: What is essential to a community birthing center, according to its de
 - It has an operating room and a doctor, so that no woman need be sent on
 - It is managed by an outside organization that has experience of birth care
 ! Without that engagement, women do not come.
-MCQ[16.5]: In the first model, who owns the building?
-+ The communities that built it
-- The funder that paid for it
-- The nurses who work in it
-- The Ministry of Health
+BLANK[16.5]: In the first model, who owns the building?
+? The ___ that built it. = communities / community
 ! Communities give land and labor. Others give materials, training and equipment.
 MCQ[16.5]: In the second model, what is the starting point?
 + An existing Ministry of Health clinic that is near enough to the villages
@@ -193,35 +190,19 @@ MCQ[16.5]: What is the hard part of upgrading a clinic?
 - Finding trained nurses who are willing to work the day shift
 - Finding a clinic that the Ministry is willing to have upgraded
 ! Habits change more slowly than buildings.
-MCQ[16.5]: No facility lies within two hours of a group of villages. Their leaders offer land and labor. Which model fits?
-+ A center of their own, tied to the Ministry from the start
-- Upgrading a Ministry clinic that is three hours away
-- Doing nothing until the Ministry builds a clinic
-- Telling women to stay near the hospital
-! Travel time defines the area a center can serve.
-MCQ[16.5]: A clinic is 15 minutes from all its villages, and the district supports change. Which model fits?
-+ Upgrade the clinic
-- Build a second center beside it
-- Close the clinic
-- Close the clinic and send women to the hospital
-! Build on staff and a system that will last.
-MCQ[16.5]: Neither the communities nor the Ministry are ready. What does this lesson advise?
-+ Do not build. Begin with outreach, birth plans and transport, and build the partnership first
-- Build quickly while the funds are there, and persuade the communities and the Ministry afterward
-- Abandon the area, and choose another where the communities and the Ministry are already willing
-- Offer the leaders and the district officers a payment or a post at the center if they will agree
-! A building without partnership stands empty.
+MATCH[16.5]: Match each situation to the plan that fits it.
+No facility within two hours, and leaders who offer land and labor => A center of their own, tied to the Ministry from the start
+A clinic 15 minutes from all its villages, in a district that supports change => Upgrade the clinic
+Neither the communities nor the Ministry are ready => Do not build yet. Begin with outreach, birth plans and transport
+! The model follows from the place. Where the partnership is not ready, building comes later.
 MCQ[16.5]: Is a community birthing center a small hospital?
 + No. It attends normal births and sends complications on
 - Yes. It performs operations
 - Yes. It treats all illnesses
 - No. It only gives advice and attends no births
 ! It is the link between the household and the hospital.
-MCQ[16.5]: In two Casas Maternas over a year, about what share of women were sent on to the hospital?
-+ About one in six
-- About one in sixty
-- About one in two
-- About nine in ten
+BLANK[16.5]: In two Casas Maternas over a year, about what share of women were sent on to the hospital?
+? About one in ___. = 6
 ! 19 of 118. All accepted, and no mother died. Three babies were stillborn and one newborn died.
 MCQ[16.5]: What should be compared for each possible site, besides distance from the villages?
 + How a woman in danger will reach a hospital from there, and how long it takes

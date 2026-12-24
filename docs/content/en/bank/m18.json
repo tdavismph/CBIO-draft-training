@@ -266,28 +266,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "18.1"
 ],
 "q": "Which is the last of the manual's five steps?",
 "why": "The meeting ends with a plan: what will change, who, and by when.",
-"opts": [
+"fields": [
 {
-"t": "Create a work plan for corrective action",
-"ok": true
-},
-{
-"t": "Count the deaths by age and by cause",
-"ok": false
-},
-{
-"t": "Choose some cases to study in depth",
-"ok": false
-},
-{
-"t": "Draw conclusions from the cases",
-"ok": false
+"pre": "Create a work",
+"post": "for corrective action.",
+"ans": [
+"plan"
+],
+"why": ""
 }
 ],
 "lesson": "m18-l1",
@@ -359,28 +351,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "18.2"
 ],
 "q": "How many findings should the team try to state from one table?",
 "why": "A team with two clear findings will act.",
-"opts": [
+"fields": [
 {
-"t": "Two clear ones",
-"ok": true
-},
-{
-"t": "As many as possible",
-"ok": false
-},
-{
-"t": "None",
-"ok": false
-},
-{
-"t": "One for each cell",
-"ok": false
+"pre": "",
+"post": "clear ones.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ],
 "lesson": "m18-l1",
@@ -545,28 +529,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "18.4"
 ],
 "q": "Which four questions does this lesson ask of every indicator?",
 "why": "Where it stands, which way it is moving, which areas, and how many people.",
-"opts": [
+"fields": [
 {
-"t": "Level, direction, place, and the numbers behind it",
-"ok": true
-},
-{
-"t": "Cost, staff, vehicles, and the fuel used",
-"ok": false
-},
-{
-"t": "Who, what, where, and at what time",
-"ok": false
-},
-{
-"t": "Baseline, midline, endline, and target",
-"ok": false
+"pre": "Level, direction,",
+"post": ", and the numbers behind it.",
+"ans": [
+"place"
+],
+"why": ""
 }
 ],
 "lesson": "m18-l2",
@@ -700,28 +676,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "18.4"
 ],
 "q": "What is the manual's rule about collecting data?",
 "why": "If a figure is never looked at, stop gathering it.",
-"opts": [
+"fields": [
 {
-"t": "Only collect what you use, and use what you collect",
-"ok": true
-},
-{
-"t": "Collect everything, in case it is useful later",
-"ok": false
-},
-{
-"t": "Collect nothing that takes a worker's time",
-"ok": false
-},
-{
-"t": "Collect only what the funder has asked for",
-"ok": false
+"pre": "Collect only what you will",
+"post": ".",
+"ans": [
+"use"
+],
+"why": ""
 }
 ],
 "lesson": "m18-l2",

@@ -569,28 +569,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "3.7"
 ],
 "q": "In all three sequences, what comes first?",
 "why": "Trust is the first step of the CBIO cycle in every sequence.",
-"opts": [
+"fields": [
 {
-"t": "Building trust, and meeting community leaders and the Ministry of Health",
-"ok": true
-},
-{
-"t": "The baseline survey of knowledge, practices and coverage",
-"ok": false
-},
-{
-"t": "Choosing the Care Group Volunteers and forming the groups",
-"ok": false
-},
-{
-"t": "Building or upgrading a birthing center with the community",
-"ok": false
+"pre": "Building",
+"post": ", and meeting community leaders and the Ministry of Health.",
+"ans": [
+"trust"
+],
+"why": ""
 }
 ],
 "lesson": "m03-l3",
@@ -599,29 +591,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "3.7"
 ],
-"q": "What is a main gain of starting with the CBIO foundation?",
-"why": "The census, baseline and community diagnosis give a full picture first. The price is a slower start for household teaching.",
-"opts": [
-{
-"t": "The program knows its whole population and its local priorities before it chooses what to teach",
-"ok": true
-},
-{
-"t": "Households receive Care Group lessons from the first month of the project",
-"ok": false
-},
-{
-"t": "No census is needed, since the foundation rests on a survey of a sample",
-"ok": false
-},
-{
-"t": "The paid team has less work to do in the first year than in any other sequence",
-"ok": false
-}
+"q": "Match each sequence to a main point about it.",
+"why": "Each sequence has a gain and a risk. Whichever is chosen, trust and the first meetings with leaders and the Ministry come first.",
+"pairs": [
+[
+"The CBIO foundation first",
+"The program knows its whole population and its local priorities before it chooses what to teach"
+],
+[
+"Care Groups first",
+"A quick start, with no need for a complete census, a map or a community diagnosis beforehand"
+],
+[
+"All parts together",
+"Fits an organization with experienced leadership, full funding and a partner who has done it before"
+]
 ],
 "lesson": "m03-l3",
 "paths": [
@@ -663,36 +651,6 @@
 "comp": [
 "3.7"
 ],
-"q": "Why can Care Groups be started more quickly than the full CBIO approach?",
-"why": "The working paper says Care Groups are much easier and quicker to implement. They still need a list of the households they serve, and trained promoters.",
-"opts": [
-{
-"t": "They do not need a complete census, a map or a community diagnosis before starting",
-"ok": true
-},
-{
-"t": "They do not need any list of households or of women at any stage",
-"ok": false
-},
-{
-"t": "They do not need trained workers, since volunteers teach each other",
-"ok": false
-},
-{
-"t": "They do not involve the community or its leaders in choosing volunteers",
-"ok": false
-}
-],
-"lesson": "m03-l3",
-"paths": [
-"M"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"3.7"
-],
 "q": "A project starts with Care Groups alone. What does it lack until the census is done?",
 "why": "Volunteers teach and report from the start. Without the census, the program cannot see the households no one is reaching.",
 "opts": [
@@ -710,36 +668,6 @@
 },
 {
 "t": "Any regular contact with the families who are in the groups",
-"ok": false
-}
-],
-"lesson": "m03-l3",
-"paths": [
-"M"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"3.7"
-],
-"q": "Which organization is best placed to start all parts together?",
-"why": "Starting everything together puts the heaviest load on managers. It needs experience and secure funding, and is best tried first in a small pilot area.",
-"opts": [
-{
-"t": "One with experienced leadership, full funding and a partner who has done it before",
-"ok": true
-},
-{
-"t": "One that is new to CBIO and to Care Groups, with long and secure funding",
-"ok": false
-},
-{
-"t": "One with funding for 12 months, which must show results in every part",
-"ok": false
-},
-{
-"t": "One with staff in every community, but with no supervisors as yet",
 "ok": false
 }
 ],

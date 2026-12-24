@@ -183,6 +183,16 @@ MCQ[18.6]: The district health officer doubts the program's figures. What is the
 - Stop sharing figures with the district until the doubt has passed
 - Change the program's figures to match the district's own records
 ! Data that others can verify for themselves win trust.
+FLIP[18.1]: Recall Module 18. Say each answer aloud before you turn the card.
+What is the purpose of the mortality review meeting? => To find what contributes to deaths, and to decide on actions that may prevent others => It ends with a work plan for corrective action.
+What is the first item at the next review? => What became of the last plan => A plan that nobody follows up changes nothing.
+Which four questions are asked of every indicator? => Level, direction, place, and the numbers behind it => With small numbers, one family can move a percentage a long way.
+What must never be shown at a community meeting? => A figure or an account that could identify a family, without its leave => Report activities, problems and successes.
+POLL: How ready are you to lead a review of deaths and of coverage with your team?
+- Not yet => Go through the five steps of the review meeting in lesson 1 again.
+- I could read the tables => Take one table. State two clear findings from it.
+- I could lead the meeting => Plan who should attend, and which records the meeting will use.
+- I could turn findings into changes => For one finding, write the action, who owns it, and when it will be checked.
 
 == whatif | What if?
 V: icon | warning
@@ -194,11 +204,8 @@ W: What if the community meeting is poorly attended? || Go to where people alrea
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[18.4]: Which four questions does this lesson ask of every indicator?
-+ Level, direction, place, and the numbers behind it
-- Cost, staff, vehicles, and the fuel used
-- Who, what, where, and at what time
-- Baseline, midline, endline, and target
+BLANK[18.4]: Which four questions does this lesson ask of every indicator?
+? Level, direction, ___, and the numbers behind it. = place
 ! Where it stands, which way it is moving, which areas, and how many people.
 MCQ[18.4]: An indicator stands at 82 percent, above target. Last quarter it was 91. What should the team do?
 + Find out why it is falling, before it drops below target
@@ -224,11 +231,8 @@ MCQ[18.4]: After finding a gap, what comes before deciding what to change?
 - Changing the target to fit the result
 - Replacing the CHW of the weakest area
 ! A figure does not say why. The workers usually know.
-MCQ[18.4]: What is the manual's rule about collecting data?
-+ Only collect what you use, and use what you collect
-- Collect everything, in case it is useful later
-- Collect nothing that takes a worker's time
-- Collect only what the funder has asked for
+BLANK[18.4]: What is the manual's rule about collecting data?
+? Collect only what you will ___. = use
 ! If a figure is never looked at, stop gathering it.
 MCQ[18.4]: Why does the Register set home-visit records beside the KPC survey?
 + The records are made by the workers themselves, and the survey is an independent check

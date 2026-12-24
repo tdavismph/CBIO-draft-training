@@ -180,6 +180,16 @@ MCQ[17.5]: What should the CHW do about volunteer 6?
 CALC[17.5]: How many of the six checklists reached 80 percent or more, as a percentage of all six?
 ? Checklists at 80 percent or more = 50 ~ 0.5 | percent
 ! Three of six: volunteers 1, 2 and 3. 3 / 6 = 50 percent, below the program goal of 80 percent.
+FLIP[17.1]: Recall Module 17. Say each answer aloud before you turn the card.
+How does the Care Groups manual define supportive supervision? => Mentoring and coaching, so that the worker gains independence, confidence and skill => Records are still checked. The purpose is to help the worker reach the standard.
+What score should each worker reach on each checklist? => 80 percent or more => Items that did not apply are left out of the score.
+How does the feedback conversation begin? => By asking the worker how she thinks it went => It is held in private, the same day.
+Five of six workers miss the same item on the checklist. What does this suggest? => A gap in training or in the system => Address it for the whole team.
+POLL: How ready are you to supervise with a quality checklist?
+- Not yet => Go through lesson 1 again: supervision that supports, and the plan for a month.
+- I could observe and score => Score one observed visit. Leave out the items that did not apply.
+- I could give feedback => Practise the feedback conversation with a colleague, as in this lesson.
+- I could read my team's scores => Look at your team's scores item by item. Find what several workers miss.
 
 == whatif | What if?
 V: icon | warning
@@ -197,11 +207,8 @@ CALC[17.3]: A checklist has 16 yes and 4 no. What is the score?
 CALC[17.3]: A checklist has 14 yes, 6 no and 5 that did not apply. What is the score?
 ? Score = 70 ~ 0.5 | percent
 ! 14 / (14 + 6) = 0.7. The five that did not apply are left out.
-MCQ[17.3]: What score should each worker reach on each checklist, according to the Care Groups manual?
-+ 80 percent or more
-- 50 percent or more
-- 100 percent, always
-- Any score
+BLANK[17.3]: What score should each worker reach on each checklist, according to the Care Groups manual?
+? ___ percent or more. = 80
 ! The program goal is that 80 percent of checklists in a quarter reach 80 percent or more.
 MCQ[17.3]: Why are items that did not apply left out of the score?
 + A worker cannot be marked down for something that did not arise
@@ -209,11 +216,8 @@ MCQ[17.3]: Why are items that did not apply left out of the score?
 - So that every worker can reach a score of 100 percent
 - Because the checklist counts each of them as a "no"
 ! Only items that could be marked yes or no are counted.
-MCQ[17.4]: Where and when is feedback given?
-+ In private, the same day
-- In front of the family, at once
-- At the yearly meeting
-- By letter
+BLANK[17.4]: Where and when is feedback given?
+? In private, the same ___. = day
 ! Private feedback, soon after the visit, is heard and remembered.
 MCQ[17.4]: How does the feedback conversation begin?
 + By asking the worker how she thinks it went
@@ -221,11 +225,8 @@ MCQ[17.4]: How does the feedback conversation begin?
 - With the most serious mistake
 - With a warning about the score
 ! Most workers name their own weak points, and hear them better in their own voice.
-MCQ[17.4]: How many good points does the manual ask for with each point to improve?
-+ Three
-- None
-- One
-- Ten
+BLANK[17.4]: How many good points does the manual ask for with each point to improve?
+? ___ good points for each point to improve. = 3
 ! Focusing on what people do well helps them learn faster.
 MCQ[17.4]: Which is the most useful praise?
 + "You asked the grandmother what she had noticed, and she began to talk"

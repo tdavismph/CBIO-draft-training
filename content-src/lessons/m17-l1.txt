@@ -194,11 +194,8 @@ MCQ[17.1]: What are the two questions of supervision in the 2005 manual?
 - How much has been spent, and who has spent it?
 - Who came late, and who was absent this month?
 ! The first is about the plan. The second is about quality.
-MCQ[17.1]: What does the Care Groups manual say about surprise visits?
-+ They are routine and not a sign of distrust
-- They should never be made
-- They are only for workers who are suspected
-- They replace scheduled visits
+BLANK[17.1]: What does the Care Groups manual say about surprise visits?
+? They are ___, and not a sign of distrust. = routine / normal
 ! Workers are told from the first day that both kinds of visit are part of the plan.
 MCQ[17.1]: Besides the registers, what should a supervisor always try to see?
 + The worker at work, in a home visit or a group session
@@ -212,24 +209,11 @@ MCQ[17.1]: Does supportive supervision mean that records are no longer checked?
 - Yes. Only praise is given, and errors are left for training
 - Records are checked only once, at the end of the project
 ! Standards stay. The manner and the purpose change.
-MCQ[17.2]: In the Care Groups manual, how often does a supervisor see each paid field worker?
-+ Twice a month
-- Once a year
-- Every day
-- Only on request
-! One scheduled visit and one surprise visit each month.
-MCQ[17.2]: How often should each volunteer be observed at work, at the least?
-+ Once every six months
-- Never
-- Once every five years
-- Every day
-! The field worker observes one volunteer from each Care Group every two weeks, so that each is seen at least every six months.
-MCQ[17.2]: A worker scores under 80 percent on her checklist. How often should she be observed?
-+ Every month, until she reaches 80 percent or more twice in a row
-- Once a year
-- Not again, since she has already been scored
-- Only when she herself asks to be observed
-! More support goes to those who need it. A good score earns fewer visits.
+MATCH[17.2]: Match each person to how often she is observed or seen.
+Each paid field worker => Twice a month
+Each volunteer => At least once every six months
+A worker who scores under 80 percent => Every month, until she reaches 80 percent or more twice in a row
+! These are the frequencies of the Care Groups manual. A plan that cannot fit them into the working days of a month has too many workers for each supervisor, or too little transport.
 CALC[17.2]: A supervisor has five CHWs and sees each twice a month. She needs three days for reports and two for meetings. How many working days does that take, at one visit a day?
 ? Days needed = 15 ~ 0 | days
 ! 5 x 2 = 10 visits. 10 + 3 + 2 = 15 days.

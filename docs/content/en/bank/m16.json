@@ -801,7 +801,7 @@
 "comp": [
 "16.6"
 ],
-"q": "What happens to her fee in the Guatemala model?",
+"q": "In the Guatemala model, what does the traditional birth attendant keep?",
 "why": "She keeps her living and her standing.",
 "fields": [
 {
@@ -1271,28 +1271,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.5"
 ],
 "q": "In the first model, who owns the building?",
 "why": "Communities give land and labor. Others give materials, training and equipment.",
-"opts": [
+"fields": [
 {
-"t": "The communities that built it",
-"ok": true
-},
-{
-"t": "The funder that paid for it",
-"ok": false
-},
-{
-"t": "The nurses who work in it",
-"ok": false
-},
-{
-"t": "The Ministry of Health",
-"ok": false
+"pre": "The",
+"post": "that built it.",
+"ans": [
+"communities",
+"community"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l4",
@@ -1395,91 +1388,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "16.5"
 ],
-"q": "No facility lies within two hours of a group of villages. Their leaders offer land and labor. Which model fits?",
-"why": "Travel time defines the area a center can serve.",
-"opts": [
-{
-"t": "A center of their own, tied to the Ministry from the start",
-"ok": true
-},
-{
-"t": "Upgrading a Ministry clinic that is three hours away",
-"ok": false
-},
-{
-"t": "Doing nothing until the Ministry builds a clinic",
-"ok": false
-},
-{
-"t": "Telling women to stay near the hospital",
-"ok": false
-}
+"q": "Match each situation to the plan that fits it.",
+"why": "The model follows from the place. Where the partnership is not ready, building comes later.",
+"pairs": [
+[
+"No facility within two hours, and leaders who offer land and labor",
+"A center of their own, tied to the Ministry from the start"
 ],
-"lesson": "m16-l4",
-"paths": [
-"M",
-"N"
+[
+"A clinic 15 minutes from all its villages, in a district that supports change",
+"Upgrade the clinic"
+],
+[
+"Neither the communities nor the Ministry are ready",
+"Do not build yet. Begin with outreach, birth plans and transport"
 ]
-},
-{
-"type": "mcq",
-"comp": [
-"16.5"
-],
-"q": "A clinic is 15 minutes from all its villages, and the district supports change. Which model fits?",
-"why": "Build on staff and a system that will last.",
-"opts": [
-{
-"t": "Upgrade the clinic",
-"ok": true
-},
-{
-"t": "Build a second center beside it",
-"ok": false
-},
-{
-"t": "Close the clinic",
-"ok": false
-},
-{
-"t": "Close the clinic and send women to the hospital",
-"ok": false
-}
-],
-"lesson": "m16-l4",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"16.5"
-],
-"q": "Neither the communities nor the Ministry are ready. What does this lesson advise?",
-"why": "A building without partnership stands empty.",
-"opts": [
-{
-"t": "Do not build. Begin with outreach, birth plans and transport, and build the partnership first",
-"ok": true
-},
-{
-"t": "Build quickly while the funds are there, and persuade the communities and the Ministry afterward",
-"ok": false
-},
-{
-"t": "Abandon the area, and choose another where the communities and the Ministry are already willing",
-"ok": false
-},
-{
-"t": "Offer the leaders and the district officers a payment or a post at the center if they will agree",
-"ok": false
-}
 ],
 "lesson": "m16-l4",
 "paths": [
@@ -1519,28 +1446,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.5"
 ],
 "q": "In two Casas Maternas over a year, about what share of women were sent on to the hospital?",
 "why": "19 of 118. All accepted, and no mother died. Three babies were stillborn and one newborn died.",
-"opts": [
+"fields": [
 {
-"t": "About one in six",
-"ok": true
-},
-{
-"t": "About one in sixty",
-"ok": false
-},
-{
-"t": "About one in two",
-"ok": false
-},
-{
-"t": "About nine in ten",
-"ok": false
+"pre": "About one in",
+"post": ".",
+"ans": [
+"6"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l4",
@@ -1736,28 +1655,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.7"
 ],
 "q": "What does the definition document warn against when meeting communities?",
 "why": "Say what you can give, and for how long.",
-"opts": [
+"fields": [
 {
-"t": "Promising too much",
-"ok": true
-},
-{
-"t": "Listening too long",
-"ok": false
-},
-{
-"t": "Meeting women",
-"ok": false
-},
-{
-"t": "Signing agreements",
-"ok": false
+"pre": "",
+"post": "too much.",
+"ans": [
+"promising",
+"promise",
+"promises"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l5",
@@ -1829,28 +1742,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.7"
 ],
 "q": "In Guatemala, how did communities make transport to hospital possible for families?",
 "why": "The communities set it up with help from Curamericas.",
-"opts": [
+"fields": [
 {
-"t": "A fund that families pay into, which pays half the transport if needed",
-"ok": true
-},
-{
-"t": "The hospital paid for the transport of every woman",
-"ok": false
-},
-{
-"t": "Each family sold land or animals when the need came",
-"ok": false
-},
-{
-"t": "They did not. Families found the money themselves",
-"ok": false
+"pre": "A fund that families pay into, which pays",
+"post": "the transport if needed.",
+"ans": [
+"half"
+],
+"why": ""
 }
 ],
 "lesson": "m16-l5",

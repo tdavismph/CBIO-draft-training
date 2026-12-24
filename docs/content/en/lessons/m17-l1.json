@@ -518,28 +518,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "17.1"
 ],
 "q": "What does the Care Groups manual say about surprise visits?",
 "why": "Workers are told from the first day that both kinds of visit are part of the plan.",
-"opts": [
+"fields": [
 {
-"t": "They are routine and not a sign of distrust",
-"ok": true
-},
-{
-"t": "They should never be made",
-"ok": false
-},
-{
-"t": "They are only for workers who are suspected",
-"ok": false
-},
-{
-"t": "They replace scheduled visits",
-"ok": false
+"pre": "They are",
+"post": ", and not a sign of distrust.",
+"ans": [
+"routine",
+"normal"
+],
+"why": ""
 }
 ]
 },
@@ -596,81 +589,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "17.2"
 ],
-"q": "In the Care Groups manual, how often does a supervisor see each paid field worker?",
-"why": "One scheduled visit and one surprise visit each month.",
-"opts": [
-{
-"t": "Twice a month",
-"ok": true
-},
-{
-"t": "Once a year",
-"ok": false
-},
-{
-"t": "Every day",
-"ok": false
-},
-{
-"t": "Only on request",
-"ok": false
-}
+"q": "Match each person to how often she is observed or seen.",
+"why": "These are the frequencies of the Care Groups manual. A plan that cannot fit them into the working days of a month has too many workers for each supervisor, or too little transport.",
+"pairs": [
+[
+"Each paid field worker",
+"Twice a month"
+],
+[
+"Each volunteer",
+"At least once every six months"
+],
+[
+"A worker who scores under 80 percent",
+"Every month, until she reaches 80 percent or more twice in a row"
 ]
-},
-{
-"type": "mcq",
-"comp": [
-"17.2"
-],
-"q": "How often should each volunteer be observed at work, at the least?",
-"why": "The field worker observes one volunteer from each Care Group every two weeks, so that each is seen at least every six months.",
-"opts": [
-{
-"t": "Once every six months",
-"ok": true
-},
-{
-"t": "Never",
-"ok": false
-},
-{
-"t": "Once every five years",
-"ok": false
-},
-{
-"t": "Every day",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"17.2"
-],
-"q": "A worker scores under 80 percent on her checklist. How often should she be observed?",
-"why": "More support goes to those who need it. A good score earns fewer visits.",
-"opts": [
-{
-"t": "Every month, until she reaches 80 percent or more twice in a row",
-"ok": true
-},
-{
-"t": "Once a year",
-"ok": false
-},
-{
-"t": "Not again, since she has already been scored",
-"ok": false
-},
-{
-"t": "Only when she herself asks to be observed",
-"ok": false
-}
 ]
 },
 {

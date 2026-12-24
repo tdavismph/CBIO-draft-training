@@ -384,6 +384,54 @@
 "text": "It says that the fall in deaths is consistent with the program's work and faster than the national fall, and that it does not prove cause. It names the limits. It reports what did not improve. The district office asks for the methods, and adopts newborn home visits in two more areas."
 }
 }
+},
+{
+"type": "flip",
+"comp": [
+"19.1"
+],
+"q": "Recall Module 19. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"When should planning for handover begin?",
+"In the first months",
+"In the first agreement with the Ministry."
+],
+[
+"Which part can a district most easily take over?",
+"A task that fits the duties of staff it already has",
+"And that those staff have already been doing with the project."
+],
+[
+"What are the four rules for protecting household data?",
+"Consent, who may see, storage, and what is shared",
+"A family may decline, and may ask for visits to stop."
+],
+[
+"Which three lines of evidence belong together in a final evaluation?",
+"Services given, coverage, and deaths",
+"An indicator that did not improve is reported too, with the likely reason."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to plan the handover and the final evaluation?",
+"why": "",
+"levels": [
+"Not yet",
+"I could test what the district can take over",
+"I could write the handover plan",
+"I could plan the final evaluation"
+],
+"tips": [
+"Go through lesson 1 again, and list what continues and who could carry it.",
+"Apply the tests of lesson 1 to one part of your program.",
+"Complete your own handover plan in lesson 1, and review it with the district.",
+"List the three lines of evidence you will have, and how each was gathered at the start."
+]
 }
 ],
 "visual": {
@@ -530,28 +578,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "19.4"
 ],
 "q": "What does a volunteer see in the Register?",
 "why": "Each person sees what she needs for her work.",
-"opts": [
+"fields": [
 {
-"t": "Her own households",
-"ok": true
-},
-{
-"t": "Every household in the country",
-"ok": false
-},
-{
-"t": "Only totals",
-"ok": false
-},
-{
-"t": "The supervisor's reports",
-"ok": false
+"pre": "Her own",
+"post": ".",
+"ans": [
+"households",
+"household",
+"houses"
+],
+"why": ""
 }
 ]
 },
@@ -634,28 +676,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "19.5"
 ],
 "q": "What are the three lines of evidence that belong together in a final evaluation?",
 "why": "A fall in deaths is far more believable when services and coverage are shown beside it.",
-"opts": [
+"fields": [
 {
-"t": "Services given, coverage, and deaths",
-"ok": true
-},
-{
-"t": "Budget, staff and vehicles",
-"ok": false
-},
-{
-"t": "Photographs, stories and songs",
-"ok": false
-},
-{
-"t": "Census, map and numbering",
-"ok": false
+"pre": "Services given,",
+"post": ", and deaths.",
+"ans": [
+"coverage"
+],
+"why": ""
 }
 ]
 },

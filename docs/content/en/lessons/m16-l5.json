@@ -341,6 +341,54 @@
 "I promised only what can be given"
 ],
 "min": 70
+},
+{
+"type": "flip",
+"comp": [
+"16.1"
+],
+"q": "Recall Module 16. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What are the four delays?",
+"Recognizing the danger, deciding to seek help, reaching the facility, and receiving good care",
+"A center that deals only with the fourth will see few women, and those in danger will arrive late."
+],
+[
+"Why are facilities that are near and free sometimes little used?",
+"Care there is disrespectful, in an unfamiliar language, or closed to the family and the birth attendant",
+"Respectful care is part of what makes a center used."
+],
+[
+"How far should a birthing center be from a referral hospital, at most?",
+"About two hours",
+"And no more than about 30 minutes by vehicle from the furthest community it serves."
+],
+[
+"Is a community birthing center a small hospital?",
+"No",
+"It attends normal births and sends complications on."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to plan a community birthing center with your partners?",
+"why": "",
+"levels": [
+"Not yet",
+"I could assess the local situation",
+"I could choose a model",
+"I could draft the partnership plan"
+],
+"tips": [
+"Start again with lesson 1: the delays, and where deaths happen in your area.",
+"Use the four questions of lesson 3 for one group of villages.",
+"Compare the possible sites, and how a woman in danger would reach a hospital from each.",
+"Complete your own partnership plan in this lesson. Share it with the committee and the health office."
+]
 }
 ],
 "visual": {
@@ -564,28 +612,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.7"
 ],
 "q": "What does the definition document warn against when meeting communities?",
 "why": "Say what you can give, and for how long.",
-"opts": [
+"fields": [
 {
-"t": "Promising too much",
-"ok": true
-},
-{
-"t": "Listening too long",
-"ok": false
-},
-{
-"t": "Meeting women",
-"ok": false
-},
-{
-"t": "Signing agreements",
-"ok": false
+"pre": "",
+"post": "too much.",
+"ans": [
+"promising",
+"promise",
+"promises"
+],
+"why": ""
 }
 ]
 },
@@ -642,28 +684,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "16.7"
 ],
 "q": "In Guatemala, how did communities make transport to hospital possible for families?",
 "why": "The communities set it up with help from Curamericas.",
-"opts": [
+"fields": [
 {
-"t": "A fund that families pay into, which pays half the transport if needed",
-"ok": true
-},
-{
-"t": "The hospital paid for the transport of every woman",
-"ok": false
-},
-{
-"t": "Each family sold land or animals when the need came",
-"ok": false
-},
-{
-"t": "They did not. Families found the money themselves",
-"ok": false
+"pre": "A fund that families pay into, which pays",
+"post": "the transport if needed.",
+"ans": [
+"half"
+],
+"why": ""
 }
 ]
 },

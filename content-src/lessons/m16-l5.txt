@@ -146,6 +146,16 @@ min: 70
 - I gave three first steps, beginning with sharing the findings
 - I included something that needs no building, such as birth plans or transport
 - I promised only what can be given
+FLIP[16.1]: Recall Module 16. Say each answer aloud before you turn the card.
+What are the four delays? => Recognizing the danger, deciding to seek help, reaching the facility, and receiving good care => A center that deals only with the fourth will see few women, and those in danger will arrive late.
+Why are facilities that are near and free sometimes little used? => Care there is disrespectful, in an unfamiliar language, or closed to the family and the birth attendant => Respectful care is part of what makes a center used.
+How far should a birthing center be from a referral hospital, at most? => About two hours => And no more than about 30 minutes by vehicle from the furthest community it serves.
+Is a community birthing center a small hospital? => No => It attends normal births and sends complications on.
+POLL: How ready are you to plan a community birthing center with your partners?
+- Not yet => Start again with lesson 1: the delays, and where deaths happen in your area.
+- I could assess the local situation => Use the four questions of lesson 3 for one group of villages.
+- I could choose a model => Compare the possible sites, and how a woman in danger would reach a hospital from each.
+- I could draft the partnership plan => Complete your own partnership plan in this lesson. Share it with the committee and the health office.
 
 == practice | Practice for nurses: when to refer
 V: scene | clinic
@@ -195,11 +205,8 @@ MCQ[16.7]: Whom should village assemblies include?
 - Leaders and elders, and no one else
 - Project staff and nurses, without families
 ! Husbands and mothers-in-law decide much about where a woman gives birth.
-MCQ[16.7]: What does the definition document warn against when meeting communities?
-+ Promising too much
-- Listening too long
-- Meeting women
-- Signing agreements
+BLANK[16.7]: What does the definition document warn against when meeting communities?
+? ___ too much. = promising / promise / promises
 ! Say what you can give, and for how long.
 MCQ[16.7]: What does the community's committee do?
 + Shares in running the center, sees its figures, organizes transport, and speaks for it in the villages
@@ -213,11 +220,8 @@ MCQ[16.7]: What does an emergency transport plan settle in advance?
 - How much the center cost, and who paid for each part of it
 - When the nurse is on leave, and who replaces her on those days
 ! It answers the third delay, and can begin before any center opens.
-MCQ[16.7]: In Guatemala, how did communities make transport to hospital possible for families?
-+ A fund that families pay into, which pays half the transport if needed
-- The hospital paid for the transport of every woman
-- Each family sold land or animals when the need came
-- They did not. Families found the money themselves
+BLANK[16.7]: In Guatemala, how did communities make transport to hospital possible for families?
+? A fund that families pay into, which pays ___ the transport if needed. = half
 ! The communities set it up with help from Curamericas.
 MCQ[16.7]: What are the first three steps this lesson suggests?
 + Share the assessment, form or strengthen the committee, and agree in writing what each partner will do

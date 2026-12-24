@@ -478,6 +478,54 @@
 "unit": "percent"
 }
 ]
+},
+{
+"type": "flip",
+"comp": [
+"17.1"
+],
+"q": "Recall Module 17. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"How does the Care Groups manual define supportive supervision?",
+"Mentoring and coaching, so that the worker gains independence, confidence and skill",
+"Records are still checked. The purpose is to help the worker reach the standard."
+],
+[
+"What score should each worker reach on each checklist?",
+"80 percent or more",
+"Items that did not apply are left out of the score."
+],
+[
+"How does the feedback conversation begin?",
+"By asking the worker how she thinks it went",
+"It is held in private, the same day."
+],
+[
+"Five of six workers miss the same item on the checklist. What does this suggest?",
+"A gap in training or in the system",
+"Address it for the whole team."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to supervise with a quality checklist?",
+"why": "",
+"levels": [
+"Not yet",
+"I could observe and score",
+"I could give feedback",
+"I could read my team's scores"
+],
+"tips": [
+"Go through lesson 1 again: supervision that supports, and the plan for a month.",
+"Score one observed visit. Leave out the items that did not apply.",
+"Practise the feedback conversation with a colleague, as in this lesson.",
+"Look at your team's scores item by item. Find what several workers miss."
+]
 }
 ],
 "visual": {
@@ -603,28 +651,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "17.3"
 ],
 "q": "What score should each worker reach on each checklist, according to the Care Groups manual?",
 "why": "The program goal is that 80 percent of checklists in a quarter reach 80 percent or more.",
-"opts": [
+"fields": [
 {
-"t": "80 percent or more",
-"ok": true
-},
-{
-"t": "50 percent or more",
-"ok": false
-},
-{
-"t": "100 percent, always",
-"ok": false
-},
-{
-"t": "Any score",
-"ok": false
+"pre": "",
+"post": "percent or more.",
+"ans": [
+"80"
+],
+"why": ""
 }
 ]
 },
@@ -655,28 +695,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "17.4"
 ],
 "q": "Where and when is feedback given?",
 "why": "Private feedback, soon after the visit, is heard and remembered.",
-"opts": [
+"fields": [
 {
-"t": "In private, the same day",
-"ok": true
-},
-{
-"t": "In front of the family, at once",
-"ok": false
-},
-{
-"t": "At the yearly meeting",
-"ok": false
-},
-{
-"t": "By letter",
-"ok": false
+"pre": "In private, the same",
+"post": ".",
+"ans": [
+"day"
+],
+"why": ""
 }
 ]
 },
@@ -707,28 +739,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "17.4"
 ],
 "q": "How many good points does the manual ask for with each point to improve?",
 "why": "Focusing on what people do well helps them learn faster.",
-"opts": [
+"fields": [
 {
-"t": "Three",
-"ok": true
-},
-{
-"t": "None",
-"ok": false
-},
-{
-"t": "One",
-"ok": false
-},
-{
-"t": "Ten",
-"ok": false
+"pre": "",
+"post": "good points for each point to improve.",
+"ans": [
+"3"
+],
+"why": ""
 }
 ]
 },

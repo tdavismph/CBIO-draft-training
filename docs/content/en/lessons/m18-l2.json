@@ -503,6 +503,54 @@
 "ok": false
 }
 ]
+},
+{
+"type": "flip",
+"comp": [
+"18.1"
+],
+"q": "Recall Module 18. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What is the purpose of the mortality review meeting?",
+"To find what contributes to deaths, and to decide on actions that may prevent others",
+"It ends with a work plan for corrective action."
+],
+[
+"What is the first item at the next review?",
+"What became of the last plan",
+"A plan that nobody follows up changes nothing."
+],
+[
+"Which four questions are asked of every indicator?",
+"Level, direction, place, and the numbers behind it",
+"With small numbers, one family can move a percentage a long way."
+],
+[
+"What must never be shown at a community meeting?",
+"A figure or an account that could identify a family, without its leave",
+"Report activities, problems and successes."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to lead a review of deaths and of coverage with your team?",
+"why": "",
+"levels": [
+"Not yet",
+"I could read the tables",
+"I could lead the meeting",
+"I could turn findings into changes"
+],
+"tips": [
+"Go through the five steps of the review meeting in lesson 1 again.",
+"Take one table. State two clear findings from it.",
+"Plan who should attend, and which records the meeting will use.",
+"For one finding, write the action, who owns it, and when it will be checked."
+]
 }
 ],
 "visual": {
@@ -545,28 +593,20 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "18.4"
 ],
 "q": "Which four questions does this lesson ask of every indicator?",
 "why": "Where it stands, which way it is moving, which areas, and how many people.",
-"opts": [
+"fields": [
 {
-"t": "Level, direction, place, and the numbers behind it",
-"ok": true
-},
-{
-"t": "Cost, staff, vehicles, and the fuel used",
-"ok": false
-},
-{
-"t": "Who, what, where, and at what time",
-"ok": false
-},
-{
-"t": "Baseline, midline, endline, and target",
-"ok": false
+"pre": "Level, direction,",
+"post": ", and the numbers behind it.",
+"ans": [
+"place"
+],
+"why": ""
 }
 ]
 },
@@ -675,28 +715,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "18.4"
 ],
 "q": "What is the manual's rule about collecting data?",
 "why": "If a figure is never looked at, stop gathering it.",
-"opts": [
+"fields": [
 {
-"t": "Only collect what you use, and use what you collect",
-"ok": true
-},
-{
-"t": "Collect everything, in case it is useful later",
-"ok": false
-},
-{
-"t": "Collect nothing that takes a worker's time",
-"ok": false
-},
-{
-"t": "Collect only what the funder has asked for",
-"ok": false
+"pre": "Collect only what you will",
+"post": ".",
+"ans": [
+"use"
+],
+"why": ""
 }
 ]
 },

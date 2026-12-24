@@ -212,7 +212,7 @@ MCQ[16.6]: How does her role change?
 - From delivering alone at home to attending births at the center as a nurse, after a short course
 - It does not change. She delivers at home as before, and reports each birth to the center afterward
 ! The birth is attended by trained staff, and complications are theirs to manage.
-BLANK[16.6]: What happens to her fee in the Guatemala model?
+BLANK[16.6]: In the Guatemala model, what does the traditional birth attendant keep?
 ? She keeps her usual ___ from the family. = fee / payment / pay
 ! She keeps her living and her standing.
 MCQ[16.6]: What are the center's staff asked to teach traditional birth attendants?

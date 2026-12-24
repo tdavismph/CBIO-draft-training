@@ -173,11 +173,8 @@ W: What if volunteers ask what they will receive when the project ends? || Tell 
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[19.1]: When should planning for handover begin?
-+ In the first months, in the first agreement with the Ministry
-- In the final three months of the project
-- After the final evaluation has reported
-- When the project's funds begin to run out
+BLANK[19.1]: When should planning for handover begin?
+? In the first ___, in the first agreement with the Ministry. = months / month
 ! Handover is built throughout the project. What is done together for years goes on.
 MCQ[19.1]: What did the studies in Mozambique find, years after projects had ended?
 + Most volunteers were still visiting mothers at least once a month
@@ -191,11 +188,8 @@ MCQ[19.1]: Which of these helps volunteer work to last?
 - A small payment for each lesson taught and each birth reported
 - Independence from the health service and from its staff
 ! Do not overwork volunteers. Keep them known, thanked and linked to the health service.
-MCQ[19.1]: What should volunteers be told from the first day?
-+ That the project will train them and will then leave
-- That the project will stay for as long as they work
-- That the best of them will be employed one day
-- Nothing about what happens when the project ends
+BLANK[19.1]: What should volunteers be told from the first day?
+? That the project will train them and will then ___. = leave / go / end
 ! Honesty at the start prevents disappointment at the end.
 MCQ[19.1]: Be honest about what will stop. Which is most likely to be more than anyone can take on?
 + A full census every year by hired teams

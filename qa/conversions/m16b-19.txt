@@ -1,0 +1,89 @@
+@ m03-l3
+B 2: Building ___, and meeting community leaders and the Ministry of Health. = trust
+M 3,5,7: Match each sequence to a main point about it.
+The CBIO foundation first => The program knows its whole population and its local priorities before it chooses what to teach
+Care Groups first => A quick start, with no need for a complete census, a map or a community diagnosis beforehand
+All parts together => Fits an organization with experienced leadership, full funding and a partner who has done it before
+! Each sequence has a gain and a risk. Whichever is chosen, trust and the first meetings with leaders and the Ministry come first.
+
+@ m16-l4
+B 2: The ___ that built it. = communities / community
+M 6,7,8: Match each situation to the plan that fits it.
+No facility within two hours, and leaders who offer land and labor => A center of their own, tied to the Ministry from the start
+A clinic 15 minutes from all its villages, in a district that supports change => Upgrade the clinic
+Neither the communities nor the Ministry are ready => Do not build yet. Begin with outreach, birth plans and transport
+! The model follows from the place. Where the partnership is not ready, building comes later.
+B 10: About one in ___. = 6
+
+@ m16-l5
+B 5: ___ too much. = promising / promise / promises
+B 8: A fund that families pay into, which pays ___ the transport if needed. = half
++ s09 FLIP[16.1]: Recall Module 16. Say each answer aloud before you turn the card.
+What are the four delays? => Recognizing the danger, deciding to seek help, reaching the facility, and receiving good care => A center that deals only with the fourth will see few women, and those in danger will arrive late.
+Why are facilities that are near and free sometimes little used? => Care there is disrespectful, in an unfamiliar language, or closed to the family and the birth attendant => Respectful care is part of what makes a center used.
+How far should a birthing center be from a referral hospital, at most? => About two hours => And no more than about 30 minutes by vehicle from the furthest community it serves.
+Is a community birthing center a small hospital? => No => It attends normal births and sends complications on.
++ s09 POLL: How ready are you to plan a community birthing center with your partners?
+- Not yet => Start again with lesson 1: the delays, and where deaths happen in your area.
+- I could assess the local situation => Use the four questions of lesson 3 for one group of villages.
+- I could choose a model => Compare the possible sites, and how a woman in danger would reach a hospital from each.
+- I could draft the partnership plan => Complete your own partnership plan in this lesson. Share it with the committee and the health office.
+
+@ m17-l1
+B 4: They are ___, and not a sign of distrust. = routine / normal
+M 7,8,9: Match each person to how often she is observed or seen.
+Each paid field worker => Twice a month
+Each volunteer => At least once every six months
+A worker who scores under 80 percent => Every month, until she reaches 80 percent or more twice in a row
+! These are the frequencies of the Care Groups manual. A plan that cannot fit them into the working days of a month has too many workers for each supervisor, or too little transport.
+
+@ m17-l2
+B 1: ___ percent or more. = 80
+B 3: In private, the same ___. = day
+B 5: ___ good points for each point to improve. = 3
++ s11 FLIP[17.1]: Recall Module 17. Say each answer aloud before you turn the card.
+How does the Care Groups manual define supportive supervision? => Mentoring and coaching, so that the worker gains independence, confidence and skill => Records are still checked. The purpose is to help the worker reach the standard.
+What score should each worker reach on each checklist? => 80 percent or more => Items that did not apply are left out of the score.
+How does the feedback conversation begin? => By asking the worker how she thinks it went => It is held in private, the same day.
+Five of six workers miss the same item on the checklist. What does this suggest? => A gap in training or in the system => Address it for the whole team.
++ s11 POLL: How ready are you to supervise with a quality checklist?
+- Not yet => Go through lesson 1 again: supervision that supports, and the plan for a month.
+- I could observe and score => Score one observed visit. Leave out the items that did not apply.
+- I could give feedback => Practise the feedback conversation with a colleague, as in this lesson.
+- I could read my team's scores => Look at your team's scores item by item. Find what several workers miss.
+
+@ m18-l1
+B 4: Create a work ___ for corrective action. = plan
+B 7: ___ clear ones. = 2
+
+@ m18-l2
+B 1: Level, direction, ___, and the numbers behind it. = place
+B 6: Collect only what you will ___. = use
++ s11 FLIP[18.1]: Recall Module 18. Say each answer aloud before you turn the card.
+What is the purpose of the mortality review meeting? => To find what contributes to deaths, and to decide on actions that may prevent others => It ends with a work plan for corrective action.
+What is the first item at the next review? => What became of the last plan => A plan that nobody follows up changes nothing.
+Which four questions are asked of every indicator? => Level, direction, place, and the numbers behind it => With small numbers, one family can move a percentage a long way.
+What must never be shown at a community meeting? => A figure or an account that could identify a family, without its leave => Report activities, problems and successes.
++ s11 POLL: How ready are you to lead a review of deaths and of coverage with your team?
+- Not yet => Go through the five steps of the review meeting in lesson 1 again.
+- I could read the tables => Take one table. State two clear findings from it.
+- I could lead the meeting => Plan who should attend, and which records the meeting will use.
+- I could turn findings into changes => For one finding, write the action, who owns it, and when it will be checked.
+
+@ m19-l1
+B 1: In the first ___, in the first agreement with the Ministry. = months / month
+B 4: That the project will train them and will then ___. = leave / go / end
+
+@ m19-l2
+B 5: Her own ___. = households / household / houses
+B 9: Services given, ___, and deaths. = coverage
++ s11 FLIP[19.1]: Recall Module 19. Say each answer aloud before you turn the card.
+When should planning for handover begin? => In the first months => In the first agreement with the Ministry.
+Which part can a district most easily take over? => A task that fits the duties of staff it already has => And that those staff have already been doing with the project.
+What are the four rules for protecting household data? => Consent, who may see, storage, and what is shared => A family may decline, and may ask for visits to stop.
+Which three lines of evidence belong together in a final evaluation? => Services given, coverage, and deaths => An indicator that did not improve is reported too, with the likely reason.
++ s11 POLL: How ready are you to plan the handover and the final evaluation?
+- Not yet => Go through lesson 1 again, and list what continues and who could carry it.
+- I could test what the district can take over => Apply the tests of lesson 1 to one part of your program.
+- I could write the handover plan => Complete your own handover plan in lesson 1, and review it with the district.
+- I could plan the final evaluation => List the three lines of evidence you will have, and how each was gathered at the start.

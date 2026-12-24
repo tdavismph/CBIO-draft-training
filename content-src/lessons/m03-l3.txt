@@ -148,19 +148,15 @@ MCQ[3.7]: What are the three sequences this lesson sets out?
 - Managers first, nurses first, or volunteers first
 ! The course sets out these three orders with their trade-offs and does not prescribe one.
 
-MCQ[3.7]: In all three sequences, what comes first?
-+ Building trust, and meeting community leaders and the Ministry of Health
-- The baseline survey of knowledge, practices and coverage
-- Choosing the Care Group Volunteers and forming the groups
-- Building or upgrading a birthing center with the community
+BLANK[3.7]: In all three sequences, what comes first?
+? Building ___, and meeting community leaders and the Ministry of Health. = trust
 ! Trust is the first step of the CBIO cycle in every sequence.
 
-MCQ[3.7]: What is a main gain of starting with the CBIO foundation?
-+ The program knows its whole population and its local priorities before it chooses what to teach
-- Households receive Care Group lessons from the first month of the project
-- No census is needed, since the foundation rests on a survey of a sample
-- The paid team has less work to do in the first year than in any other sequence
-! The census, baseline and community diagnosis give a full picture first. The price is a slower start for household teaching.
+MATCH[3.7]: Match each sequence to a main point about it.
+The CBIO foundation first => The program knows its whole population and its local priorities before it chooses what to teach
+Care Groups first => A quick start, with no need for a complete census, a map or a community diagnosis beforehand
+All parts together => Fits an organization with experienced leadership, full funding and a partner who has done it before
+! Each sequence has a gain and a risk. Whichever is chosen, trust and the first meetings with leaders and the Ministry come first.
 
 MCQ[3.7]: What is a main risk of starting with the CBIO foundation?
 + Households wait many months for regular teaching, and the team may be worn out by studies before services begin
@@ -169,26 +165,12 @@ MCQ[3.7]: What is a main risk of starting with the CBIO foundation?
 - The Ministry of Health will be left out until the census and the baseline are finished
 ! Ira Stollak warns of research overload at the start. Results that communities and donors can see come later.
 
-MCQ[3.7]: Why can Care Groups be started more quickly than the full CBIO approach?
-+ They do not need a complete census, a map or a community diagnosis before starting
-- They do not need any list of households or of women at any stage
-- They do not need trained workers, since volunteers teach each other
-- They do not involve the community or its leaders in choosing volunteers
-! The working paper says Care Groups are much easier and quicker to implement. They still need a list of the households they serve, and trained promoters.
-
 MCQ[3.7]: A project starts with Care Groups alone. What does it lack until the census is done?
 + A list of every household in the area, including those outside the groups
 - Any way to teach mothers, since lessons need a census first
 - Any report of births and deaths from the households in groups
 - Any regular contact with the families who are in the groups
 ! Volunteers teach and report from the start. Without the census, the program cannot see the households no one is reaching.
-
-MCQ[3.7]: Which organization is best placed to start all parts together?
-+ One with experienced leadership, full funding and a partner who has done it before
-- One that is new to CBIO and to Care Groups, with long and secure funding
-- One with funding for 12 months, which must show results in every part
-- One with staff in every community, but with no supervisors as yet
-! Starting everything together puts the heaviest load on managers. It needs experience and secure funding, and is best tried first in a small pilot area.
 
 MCQ[3.7]: Why is a community birthing center usually added after the other parts are working?
 + It depends on a community that is already a partner, on families who know danger signs and have birth plans, and on data showing that birth care is a priority

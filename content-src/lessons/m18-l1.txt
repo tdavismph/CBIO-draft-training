@@ -222,11 +222,8 @@ MCQ[18.1]: How often is the meeting held?
 - Once only, at the end of the whole project
 - Only after a mother dies, and never for a child
 ! Often enough to review every death and every verbal autopsy with care.
-MCQ[18.1]: Which is the last of the manual's five steps?
-+ Create a work plan for corrective action
-- Count the deaths by age and by cause
-- Choose some cases to study in depth
-- Draw conclusions from the cases
+BLANK[18.1]: Which is the last of the manual's five steps?
+? Create a work ___ for corrective action. = plan
 ! The meeting ends with a plan: what will change, who, and by when.
 MCQ[18.1]: Which sources does the meeting use?
 + The death register, the verbal autopsy forms and health records
@@ -240,11 +237,8 @@ MCQ[18.2]: When reading a table of deaths by age and cause, what should you read
 - The notes below the table only
 - The title, and nothing further
 ! Totals show which ages and which causes account for most deaths.
-MCQ[18.2]: How many findings should the team try to state from one table?
-+ Two clear ones
-- As many as possible
-- None
-- One for each cell
+BLANK[18.2]: How many findings should the team try to state from one table?
+? ___ clear ones. = 2
 ! A team with two clear findings will act.
 MCQ[18.3]: Accounts show that families knew the danger but had no transport at night. Which action fits?
 + A community transport plan with named owners

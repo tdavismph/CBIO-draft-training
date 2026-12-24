@@ -444,28 +444,21 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "19.1"
 ],
 "q": "When should planning for handover begin?",
 "why": "Handover is built throughout the project. What is done together for years goes on.",
-"opts": [
+"fields": [
 {
-"t": "In the first months, in the first agreement with the Ministry",
-"ok": true
-},
-{
-"t": "In the final three months of the project",
-"ok": false
-},
-{
-"t": "After the final evaluation has reported",
-"ok": false
-},
-{
-"t": "When the project's funds begin to run out",
-"ok": false
+"pre": "In the first",
+"post": ", in the first agreement with the Ministry.",
+"ans": [
+"months",
+"month"
+],
+"why": ""
 }
 ]
 },
@@ -522,28 +515,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "19.1"
 ],
 "q": "What should volunteers be told from the first day?",
 "why": "Honesty at the start prevents disappointment at the end.",
-"opts": [
+"fields": [
 {
-"t": "That the project will train them and will then leave",
-"ok": true
-},
-{
-"t": "That the project will stay for as long as they work",
-"ok": false
-},
-{
-"t": "That the best of them will be employed one day",
-"ok": false
-},
-{
-"t": "Nothing about what happens when the project ends",
-"ok": false
+"pre": "That the project will train them and will then",
+"post": ".",
+"ans": [
+"leave",
+"go",
+"end"
+],
+"why": ""
 }
 ]
 },
