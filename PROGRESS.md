@@ -184,12 +184,12 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut5
 
 ### Module 20: Final assessment (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: not started. Job aid: done. Study guide: done. Question bank: not started.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m20-l1 | Final assessment for managers, nurses and supervisors | M N | not started | none |
-| m20-c1 | Final check for CHWs | C | not started | none |
+| m20-l1 | Final assessment for managers, nurses and supervisors | M N | built | none |
+| m20-c1 | Final check for CHWs | C | built | none |
 
 ### Module 11: Barrier Analysis (Level 3, optional)
 

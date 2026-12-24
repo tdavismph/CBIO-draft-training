@@ -1562,7 +1562,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 6,
+"words": 600,
+"audio": [],
+"bankModule": 20
 },
 {
 "id": "m20-c1",
@@ -1571,7 +1575,11 @@
 "C"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 5,
+"words": 303,
+"audio": [],
+"bankModule": 20
 }
 ]
 }
@@ -1638,6 +1646,11 @@
 }
 },
 "print": [
+{
+"file": "checklists.html",
+"title": "Supervised practice checklists",
+"kind": "checklists"
+},
 {
 "file": "jobaid-m01.html",
 "title": "Job aid, Module 1: What CBIO+ is",
@@ -1711,6 +1724,11 @@
 {
 "file": "jobaid-m19.html",
 "title": "Job aid, Module 19: Handover, data protection and the final evaluation",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m20.html",
+"title": "Job aid, Module 20: The final assessment and the certificates",
 "kind": "jobaid"
 },
 {
@@ -1811,6 +1829,11 @@
 {
 "file": "study-m19.html",
 "title": "Team study guide, Module 19: Handover, data protection and the final evaluation",
+"kind": "study"
+},
+{
+"file": "study-m20.html",
+"title": "Team study guide, Module 20: Planning supervised practice",
 "kind": "study"
 }
 ],
@@ -2030,5 +2053,5 @@
 ]
 }
 ],
-"version": "eee36fd96f"
+"version": "c72a276d40"
 }

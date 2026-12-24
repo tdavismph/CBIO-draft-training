@@ -1,0 +1,40 @@
+comps:
+source: Course assessment plan (framework/assessment-plan.md): ten spoken questions drawn from the CHW lessons, with a pass standard of 80 percent.
+unverified: The pass standard and the supervised practice checklists for CHWs are default decisions of this draft. They need the agreement of CBIO-IGH and IGHA.
+
+== intro | Your final check
+V: icon | guide
+C: Your final check
+N: Welcome. You have come to the end of the course. Well done.
+You have learned about the map and the house numbers. You have learned about the count of every home. You have learned how to tell your supervisor about a birth or a death. You have learned the steps of a home visit and the danger signs.
+Now there is one last check.
+
+== teach | Ten questions
+V: icon | question
+C: Ten questions. Listen, then tap.
+N: The final check has ten questions. They come from the lessons you have done.
+It works like the checks at the end of each lesson. Listen to the question. Listen to the answers. Then tap the answer you think is best.
+You have one try at each question. Then you will hear if it was right, and why.
+
+== teach | To pass
+V: icon | check
+C: Eight right out of ten
+N: To pass, you need eight right answers out of ten.
+Do not worry if you do not pass the first time. You can try again right away. The questions will change.
+If a question is hard, go back and listen to that lesson again.
+
+== teach | Your work is watched too
+V: scene | visit
+C: Your supervisor will watch you work
+N: Some things cannot be shown on a phone or a tablet.
+So your supervisor will also watch you at work. She will watch you greet a family. She will watch you make a home visit. She will see how you tell her about births and deaths.
+She has a list. She marks each step yes or no. Then she tells you what you did well, and one thing to do better.
+This is not to catch you out. It is to help you grow.
+
+== teach | After the check
+V: icon | heart
+C: Keep learning. Keep visiting.
+N: When you pass, you can get a paper that says you finished the course. Ask your supervisor to help you print it.
+You can come back to any lesson at any time.
+Thank you for the work you do for mothers and children. Every visit matters.
+Tap Next to start the final check.

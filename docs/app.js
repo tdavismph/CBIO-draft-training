@@ -361,7 +361,7 @@ async function viewLesson(id, at) {
     go();
   }
   function end() {
-    stopAudio(); const hasCheck = main.some(s => s.sec === 'check' && s.acts); if (!hasCheck) { st.passed = true; } st.done = true; st.slide = 0; save();
+    stopAudio(); const hasCheck = main.some(s => s.sec === 'check' && s.acts); if (!hasCheck && !/^m20-/.test(id)) { st.passed = true; } st.done = true; st.slide = 0; save();
     if (/^m20-/.test(id)) { location.hash = '#/final'; return; }
     const nx = nextLesson(id);
     shell(`<div class="card" style="text-align:center">${icon(st.passed ? 'check' : 'warning', 110)}<h2>${T('lessonDone')}</h2><p>${st.passed ? T('checkPass') : T('checkFail')} ${T('lessonDoneTxt')}</p><div class="row" style="justify-content:center">${!st.passed ? `<a class="btn" style="text-decoration:none;color:#fff;padding:12px 18px;border-radius:10px" href="#/lesson/${id}/${Math.max(0, main.findIndex(s => s.sec === 'check'))}">${T('tryAgain')}</a>` : ''}${nx && nx.built ? `<a class="btn" style="text-decoration:none;color:#fff;padding:12px 18px;border-radius:10px" href="#/lesson/${nx.id}/0">${T('nextLesson')}: ${esc(nx.title)}</a>` : ''}<a class="ghost" style="text-decoration:none;padding:11px 16px;border-radius:10px" href="#/">${T('backHome')}</a></div></div>`);

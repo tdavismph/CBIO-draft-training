@@ -178,5 +178,65 @@
   "best": 30,
   "note": "",
   "date": "2026-12-24"
+ },
+ {
+  "id": "final",
+  "role": "M",
+  "mode": "right answers",
+  "ok": true,
+  "items": 20,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "final",
+  "role": "N",
+  "mode": "right answers",
+  "ok": true,
+  "items": 20,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "final",
+  "role": "C",
+  "mode": "right answers",
+  "ok": true,
+  "items": 10,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "final",
+  "role": "M",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 20,
+  "best": 0,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "final",
+  "role": "N",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 20,
+  "best": 0,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "final",
+  "role": "C",
+  "mode": "wrong answers",
+  "ok": true,
+  "items": 10,
+  "best": 0,
+  "note": "",
+  "date": "2026-12-24"
  }
 ]

@@ -484,5 +484,23 @@
   "best": 100,
   "note": "",
   "date": "2026-12-24"
+ },
+ {
+  "id": "m20-c1",
+  "ok": true,
+  "slides": 5,
+  "activities": 0,
+  "best": null,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "m20-l1",
+  "ok": true,
+  "slides": 6,
+  "activities": 0,
+  "best": null,
+  "note": "",
+  "date": "2026-12-24"
  }
 ]

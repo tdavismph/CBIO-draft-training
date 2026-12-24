@@ -1,0 +1,84 @@
+{
+"id": "m20-c1",
+"comps": [],
+"sources": [
+"Course assessment plan (framework/assessment-plan.md): ten spoken questions drawn from the CHW lessons, with a pass standard of 80 percent."
+],
+"unverified": [
+"The pass standard and the supervised practice checklists for CHWs are default decisions of this draft. They need the agreement of CBIO-IGH and IGHA."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Your final check",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Your final check",
+"nar": "Welcome. You have come to the end of the course. Well done.\nYou have learned about the map and the house numbers. You have learned about the count of every home. You have learned how to tell your supervisor about a birth or a death. You have learned the steps of a home visit and the danger signs.\nNow there is one last check."
+},
+{
+"id": "s02",
+"sec": "teach",
+"title": "Ten questions",
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Ten questions. Listen, then tap.",
+"nar": "The final check has ten questions. They come from the lessons you have done.\nIt works like the checks at the end of each lesson. Listen to the question. Listen to the answers. Then tap the answer you think is best.\nYou have one try at each question. Then you will hear if it was right, and why."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "To pass",
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Eight right out of ten",
+"nar": "To pass, you need eight right answers out of ten.\nDo not worry if you do not pass the first time. You can try again right away. The questions will change.\nIf a question is hard, go back and listen to that lesson again."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Your work is watched too",
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"cap": "Your supervisor will watch you work",
+"nar": "Some things cannot be shown on a phone or a tablet.\nSo your supervisor will also watch you at work. She will watch you greet a family. She will watch you make a home visit. She will see how you tell her about births and deaths.\nShe has a list. She marks each step yes or no. Then she tells you what you did well, and one thing to do better.\nThis is not to catch you out. It is to help you grow."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "After the check",
+"visual": {
+"type": "icon",
+"args": [
+"heart"
+]
+},
+"cap": "Keep learning. Keep visiting.",
+"nar": "When you pass, you can get a paper that says you finished the course. Ask your supervisor to help you print it.\nYou can come back to any lesson at any time.\nThank you for the work you do for mothers and children. Every visit matters.\nTap Next to start the final check."
+}
+],
+"module": 20,
+"title": "Final check for CHWs",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 303
+}

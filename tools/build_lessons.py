@@ -327,7 +327,7 @@ def build_print():
             continue
         md = open(os.path.join(src, f), encoding="utf8").read()
         title = re.search(r"^#\s+(.*)$", md, re.M).group(1)
-        kind = f.split("-")[0]
+        kind = f[:-3].split("-")[0]
         open(os.path.join(out, f[:-3] + ".html"), "w", encoding="utf8").write(PRINT_TMPL % (html.escape(title), html.escape(title), md_to_html(md)))
         idx.append({"file": f[:-3] + ".html", "title": title, "kind": kind})
     return idx

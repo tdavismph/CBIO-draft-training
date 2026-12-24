@@ -315,5 +315,15 @@
  },
  "ut5": {
   "status": "checked"
+ },
+ "m20-l1": {
+  "status": "built"
+ },
+ "m20-c1": {
+  "status": "built"
+ },
+ "mod20": {
+  "jobaid": "done",
+  "guide": "done"
  }
 }
