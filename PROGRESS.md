@@ -79,10 +79,10 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m06-l1 | Building trust before the work begins | M N | checked | none |
-| m06-l2 | First meetings with community leaders and members | M N | checked | none |
-| m06-l3 | Working with the Ministry of Health, partnerships and cost-sharing | M N | checked | none |
-| m06-l4 | Written agreements and health committees | M N | checked | none |
+| m06-l1 | Building trust before the work begins | M N | checked | all 14 slides |
+| m06-l2 | First meetings with community leaders and members | M N | checked | all 13 slides |
+| m06-l3 | Working with the Ministry of Health, partnerships and cost-sharing | M N | checked | all 14 slides |
+| m06-l4 | Written agreements and health committees | M N | checked | all 15 slides |
 | m06-c1 | Entering a community with respect | C | checked | all 14 slides |
 
 ### Module 7: Mapping and census (Level 2)
