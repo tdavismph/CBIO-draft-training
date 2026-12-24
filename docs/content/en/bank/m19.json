@@ -1,0 +1,752 @@
+[
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "When should planning for handover begin?",
+"why": "Handover is built throughout the project. What is done together for years goes on.",
+"opts": [
+{
+"t": "In the first months, in the first agreement with the Ministry",
+"ok": true
+},
+{
+"t": "In the final three months",
+"ok": false
+},
+{
+"t": "After the final evaluation",
+"ok": false
+},
+{
+"t": "When funds run out",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "What did the studies in Mozambique find, years after projects had ended?",
+"why": "Tom Davis reports 93 percent still visiting, and practices holding.",
+"opts": [
+{
+"t": "Most volunteers were still visiting mothers at least once a month",
+"ok": true
+},
+{
+"t": "All volunteers had stopped",
+"ok": false
+},
+{
+"t": "Volunteers were being paid by the government",
+"ok": false
+},
+{
+"t": "The projects had restarted",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "Which of these helps volunteer work to last?",
+"why": "Do not overwork volunteers. Keep them known, thanked and linked to the health service.",
+"opts": [
+{
+"t": "Light work, of a few hours a week, with a small number of households",
+"ok": true
+},
+{
+"t": "Twenty households for each volunteer",
+"ok": false
+},
+{
+"t": "Payment for each lesson",
+"ok": false
+},
+{
+"t": "No contact with the health service",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "What should volunteers be told from the first day?",
+"why": "Honesty at the start prevents disappointment at the end.",
+"opts": [
+{
+"t": "That the project will train them and will then leave",
+"ok": true
+},
+{
+"t": "That the project will stay for ever",
+"ok": false
+},
+{
+"t": "That they will be employed one day",
+"ok": false
+},
+{
+"t": "Nothing about the future",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "Be honest about what will stop. Which is most likely to be more than anyone can take on?",
+"why": "Hand over a smaller program that will live.",
+"opts": [
+{
+"t": "A full census every year by hired teams",
+"ok": true
+},
+{
+"t": "Volunteers' group sessions",
+"ok": false
+},
+{
+"t": "A village transport plan",
+"ok": false
+},
+{
+"t": "Reporting births to the health post",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "What happened when the Ministry in Bolivia tried to copy the model?",
+"why": "Quality was admired. The conditions made copying it very hard. A lighter version was discussed.",
+"opts": [
+{
+"t": "It trained staff but could not put the method in place, for lack of people and resources",
+"ok": true
+},
+{
+"t": "It copied it in every district within a year",
+"ok": false
+},
+{
+"t": "It rejected the model as poor in quality",
+"ok": false
+},
+{
+"t": "It asked the project to leave",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "According to Dr. Perry, what does a Ministry need in order to support Care Groups?",
+"why": "Governments have found it hard to give that time.",
+"opts": [
+{
+"t": "A person with time given to it: a new post, or part of a community health worker's time",
+"ok": true
+},
+{
+"t": "A new hospital",
+"ok": false
+},
+{
+"t": "A vehicle for each volunteer",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "Which part can a district most easily take over?",
+"why": "Fit with existing duties, means to do it, and practice alongside the project.",
+"opts": [
+{
+"t": "A task that fits the duties of staff it already has, and that those staff have already been doing with the project",
+"ok": true
+},
+{
+"t": "A task that needs a new kind of worker",
+"ok": false
+},
+{
+"t": "A task that needs transport it does not have",
+"ok": false
+},
+{
+"t": "A task no one in the district has seen",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "A part of the program fails the tests. What does the course advise?",
+"why": "A streamlined version that lasts is better than a full one that stops.",
+"opts": [
+{
+"t": "Make it lighter, and test the lighter version with the Ministry",
+"ok": true
+},
+{
+"t": "Hand it over anyway",
+"ok": false
+},
+{
+"t": "Hide it from the Ministry",
+"ok": false
+},
+{
+"t": "End the whole program",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "How should monthly reports be shared during the project?",
+"why": "Sharing at two levels builds ownership in the health service, and avoids a second system of records.",
+"opts": [
+{
+"t": "Each CHW's with the local health facility, and the manager's with the district",
+"ok": true
+},
+{
+"t": "With the funder only",
+"ok": false
+},
+{
+"t": "With no one until the end",
+"ok": false
+},
+{
+"t": "With the community only",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.2"
+],
+"q": "Which is a part of a handover plan?",
+"why": "What continues, who carries it, what they need, the timetable, what is handed over, and how we will know.",
+"opts": [
+{
+"t": "How we will know it is working after we leave",
+"ok": true
+},
+{
+"t": "The project's staff holiday list",
+"ok": false
+},
+{
+"t": "The price of the vehicles",
+"ok": false
+},
+{
+"t": "The names of all household members",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.2"
+],
+"q": "In which order do the phases of a handover run?",
+"why": "Each phase gives district staff more of the lead while help is still at hand.",
+"opts": [
+{
+"t": "Together, then the district leads with the project beside it, then the district alone",
+"ok": true
+},
+{
+"t": "The district alone, then together",
+"ok": false
+},
+{
+"t": "The project alone until the last day",
+"ok": false
+},
+{
+"t": "No order is needed",
+"ok": false
+}
+],
+"lesson": "m19-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "What are the four rules for protecting household data in this lesson?",
+"why": "Ask and respect the answer. Limit access. Keep records safe. Share figures, and names hardly ever.",
+"opts": [
+{
+"t": "Consent, who may see, storage, and what is shared",
+"ok": true
+},
+{
+"t": "Speed, cost, size and color",
+"ok": false
+},
+{
+"t": "Census, survey, register and report",
+"ok": false
+},
+{
+"t": "Plan, act, review and plan again",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "A family declines at the census. What is recorded about it in the Register?",
+"why": "\"No\" means that nothing about the family is recorded.",
+"opts": [
+{
+"t": "Nothing about the family. The house is counted as a refusal",
+"ok": true
+},
+{
+"t": "Everything, in case it changes its mind",
+"ok": false
+},
+{
+"t": "The names of the children only",
+"ok": false
+},
+{
+"t": "The reason, with the family's name, for the leaders",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "A mother has agreed to visits, and then asks for them to stop. What happens?",
+"why": "A family may stop at any time. A danger sign is still acted on, and a referral is still followed.",
+"opts": [
+{
+"t": "Visits stop, and workers no longer receive her earlier health records",
+"ok": true
+},
+{
+"t": "Visits go on until the child is two",
+"ok": false
+},
+{
+"t": "Her records are shown to the village leader",
+"ok": false
+},
+{
+"t": "She is pressed to change her mind",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "Why may a mother ask that messages to her phone stay general?",
+"why": "A message that mentions a pregnancy can reveal it to whoever holds the phone.",
+"opts": [
+{
+"t": "Others may read a shared phone",
+"ok": true
+},
+{
+"t": "General messages are shorter",
+"ok": false
+},
+{
+"t": "The network requires it",
+"ok": false
+},
+{
+"t": "She cannot read",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "What does a volunteer see in the Register?",
+"why": "Each person sees what she needs for her work.",
+"opts": [
+{
+"t": "Her own households",
+"ok": true
+},
+{
+"t": "Every household in the country",
+"ok": false
+},
+{
+"t": "Only totals",
+"ok": false
+},
+{
+"t": "The supervisor's reports",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "What does the international office that supports the Register receive?",
+"why": "Beyond the program, the rule is totals and records that cannot identify anyone.",
+"opts": [
+{
+"t": "A copy without names, villages, locations or written notes",
+"ok": true
+},
+{
+"t": "Every record with names",
+"ok": false
+},
+{
+"t": "Nothing at all",
+"ok": false
+},
+{
+"t": "Photographs of each family",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "Before records of real families are entered into any system, what must the manager know?",
+"why": "The Register's own manual sets these three conditions.",
+"opts": [
+{
+"t": "Where the data are stored, what the country's law requires, and whether the system's security has been reviewed",
+"ok": true
+},
+{
+"t": "The color of the tablets",
+"ok": false
+},
+{
+"t": "The funder's preferences only",
+"ok": false
+},
+{
+"t": "Nothing. The system looks after it",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Why must the final KPC survey use the same questions and method as the baseline?",
+"why": "Results can be compared only when they were measured in the same way.",
+"opts": [
+{
+"t": "So that a change in the result reflects a real change",
+"ok": true
+},
+{
+"t": "To save printing",
+"ok": false
+},
+{
+"t": "Because interviewers know them by heart",
+"ok": false
+},
+{
+"t": "It need not",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "What are the three lines of evidence that belong together in a final evaluation?",
+"why": "A fall in deaths is far more believable when services and coverage are shown beside it.",
+"opts": [
+{
+"t": "Services given, coverage, and deaths",
+"ok": true
+},
+{
+"t": "Budget, staff and vehicles",
+"ok": false
+},
+{
+"t": "Photographs, stories and songs",
+"ok": false
+},
+{
+"t": "Census, map and numbering",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Why is a comparison with national figures the weakest of the manual's four?",
+"why": "It is still useful. It shows whether deaths were falling everywhere.",
+"opts": [
+{
+"t": "The national figures were gathered in a different way",
+"ok": true
+},
+{
+"t": "National figures are always wrong",
+"ok": false
+},
+{
+"t": "It takes too long",
+"ok": false
+},
+{
+"t": "It is not allowed",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Why does the manual reject leaving one group of families without services in order to compare?",
+"why": "The manual calls for alternatives that do not withhold care.",
+"opts": [
+{
+"t": "It is not acceptable to withhold care from people who need it",
+"ok": true
+},
+{
+"t": "It would take too many staff",
+"ok": false
+},
+{
+"t": "Families would not notice",
+"ok": false
+},
+{
+"t": "It gives the wrong answer",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Which statement about a fall in deaths is most accurate?",
+"why": "Say what you measured, how, and what else could explain it.",
+"opts": [
+{
+"t": "\"The fall is consistent with the program's work and was faster than the national fall. It does not prove the program was the cause.\"",
+"ok": true
+},
+{
+"t": "\"The program caused the fall.\"",
+"ok": false
+},
+{
+"t": "\"Nothing can be said.\"",
+"ok": false
+},
+{
+"t": "\"The fall was caused by the weather.\"",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "An indicator did not improve. What should the report do?",
+"why": "An evaluation that reports its failures is believed, and teaches the next team.",
+"opts": [
+{
+"t": "Include it, with the likely reason",
+"ok": true
+},
+{
+"t": "Leave it out",
+"ok": false
+},
+{
+"t": "Change the baseline",
+"ok": false
+},
+{
+"t": "Blame the community",
+"ok": false
+}
+],
+"lesson": "m19-l2",
+"paths": [
+"M"
+]
+}
+]

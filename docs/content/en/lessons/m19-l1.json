@@ -1,0 +1,782 @@
+{
+"id": "m19-l1",
+"comps": [
+"19.1",
+"19.2",
+"19.3"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 05, 36:43 (KIKOP, Kenya): the government must be involved because the project will not be there for ever. Lecture 10, 29:45 to 45:12 (Tom Davis, Henry Perry and speakers from Guatemala and Kenya): two studies in Mozambique that found volunteers still at work years after projects ended; what keeps volunteers engaged; why volunteers are not paid; items supplied by government and distributed through volunteers; savings groups; telling volunteers from the start that the project will leave; what a Ministry needs in order to support Care Groups. Lecture 03, 25:17 (Mali): nothing done in parallel, and work co-owned with the Ministry. Lecture 16, 22:16: start small.",
+"Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach. Working paper (draft of 27 September 2026), as used in Modules 2 and 3: Montero, Bolivia, funded by the town government, the Ministry of Health and local income; the Ministry of Health providing about one third of the support of the project in Kisii, Kenya.",
+"Sillan D. CBIO Methodology Trainers Guide (2004), Module 5, Session A, \"Scaling Up\": going to scale gradually with monitoring; sharing monthly reports with the health facility and the district; avoiding a parallel system; the Bolivian Ministry's experience of trying to copy the model; a streamlined version.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4: time-limited, renewable written agreements with communities and with the Ministry of Health; local contributions.",
+"Food Security and Nutrition Network Social and Behavioral Change Task Force (2014), Care Groups: A Training Manual for Program Design and Implementation, Lesson 16, named in the course framework as a source on sustainability. It was not read for this lesson."
+],
+"unverified": [
+"No source read describes, step by step, the handover of a CBIO+ project to a Ministry of Health. The table of what continues and who carries it, the three tests of what a district can take over, the parts of a handover plan and the three phases were written for this lesson. For review by people who have handed projects over.",
+"The Mozambique findings (93 percent of volunteers still visiting after about two and a half and four and a half years, and results maintained for four or five years) are as told in Lecture 10. The published studies were not read.",
+"The statement about the Bolivian Ministry (one doctor and one nurse for an area of 32,000 people) is from the 2004 trainers guide and describes that time.",
+"The case of the \"Kalemba\" district in the practice and the assignment is invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"points": [
+"A project has an end. The need does not",
+"What should go on, and who will carry it",
+"What a district health office can take over",
+"A handover plan"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 19. This module is for managers.\nEvery project has a last day. The families will still be there the day after, with new pregnancies and new babies.\nA manager in Kenya put it this way. We need to involve the government, because we might not be there for ever, and they need to continue with this.\nThis module has two lessons. This one is about what should go on after the project, who will carry each part, and how to plan the handover to the Ministry of Health. The second covers the protection of household data and the final evaluation.\nOne idea runs through this lesson. Handover is not something done in the last three months. It begins in the first."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "In its last six months, a project asks the district for the first time to take over 40 CHWs, their supervision and the registers. What is the likely answer?",
+"why": "A health office plans its staff and budget years ahead. What was never part of its plan cannot be added in six months.",
+"opts": [
+{
+"t": "The district has no posts, no budget and no plan for them, and cannot",
+"ok": true
+},
+{
+"t": "The district agrees at once",
+"ok": false
+},
+{
+"t": "The district takes the registers and dismisses the CHWs",
+"ok": false
+},
+{
+"t": "The district asks for forty more",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA four-year project is entering its last six months. Its manager now visits the district health office for the first time, to ask it to take over forty CHWs, their supervision and the registers. What is the most likely answer?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Begin with the end",
+"points": [
+"A written agreement from the first months",
+"Nothing done in parallel",
+"Shared reports, shared reviews, shared credit"
+],
+"visual": {
+"type": "steps",
+"args": [
+"At the start: agree with the Ministry what the project is for, and what may continue ; During: work inside the health system, not beside it ; From the middle: hand over one part at a time ; At the end: the Ministry and the communities are already doing the work"
+]
+},
+"nar": "The 2005 manual asks for a written agreement with the Ministry of Health before work begins. It is for a set time, and can be renewed. That first agreement is the place to ask the question that most projects leave to the end. If this works, what will continue, and who will carry it?\nThen work inside the health system, not beside it. A project in Mali describes its rule: nothing was done in parallel. Its studies were written together with colleagues from the Ministry. In its words, the work was co-owned. When the results came, they belonged to the Ministry too, and they found their way into national policy.\nThe 2004 trainers guide gives two practical habits. Share your monthly reports at two levels: each CHW's report goes to her local health facility, and the manager's report goes to the district. And do not build a second system of records beside the Ministry's. Collect each figure once, and share it.\nYou have met others in this course. Supervisors from the health office in the survey. Health facility staff in the review of deaths. District staff walking door to door to check the figures.\nEach of these is a piece of handover, done early. By the last year, the district is not being asked to adopt a stranger. It is being asked to go on with work it already knows."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What should go on, and who can carry it",
+"points": [
+"Not everything will continue",
+"Decide what matters most",
+"Each part needs someone who has agreed to carry it"
+],
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; group"
+]
+},
+"table": [
+[
+"What should go on",
+"Who can carry it"
+],
+[
+"Volunteers visiting and teaching their neighbors",
+"The volunteers themselves, with a little support"
+],
+[
+"Scheduled visits to pregnant women and young children",
+"Government community health workers, where they exist"
+],
+[
+"Registration of pregnancies, births and deaths",
+"Volunteers and health workers, reporting to the health facility"
+],
+[
+"Supervision",
+"Health facility and district staff"
+],
+[
+"Review of deaths and of coverage",
+"The district health office, with the communities"
+],
+[
+"Emergency transport plans, health committees",
+"The communities"
+],
+[
+"Supplies and teaching materials",
+"The Ministry, and other programs that arrive"
+]
+],
+"nar": "What should go on after the project? Not everything can. So the first step is to decide what matters most, and to find for each part someone who has agreed to carry it.\nThe table is a starting list, written for this course.\nThe volunteers. They were never paid, and they live among the families they serve. Of all the parts of a CBIO plus program, this is the one most likely to last.\nThe scheduled visits. These took a paid worker's time. They can continue where the government has its own community health workers, and where the visit schedule fits their duties.\nRegistration of pregnancies, births and deaths. Volunteers and health workers can go on reporting them to the health facility.\nSupervision and the review of data. These belong with the health facility and the district.\nTransport plans and health committees belong to the communities, and were theirs from the start.\nSupplies and teaching materials must come from the Ministry, or from other programs.\nSome programs find other carriers. In Montero, in Bolivia, the program came to be paid for by the town government, the Ministry of Health and its own local income. In Kisii, in Kenya, the Ministry provides about a third of the project's support.\nBe honest about what will stop. A full census every year, or eleven hour-long visits, may be more than anyone can take on. It is better to hand over a smaller program that will live."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What makes volunteer work last",
+"points": [
+"In Mozambique, most volunteers were still visiting years later",
+"Paying some volunteers brought jealousy, and failed",
+"Government can return to trained volunteers with new subjects"
+],
+"visual": {
+"type": "steps",
+"args": [
+"The work is light: a few households, a few hours a week ; No payment, from the first day ; Volunteers are known, thanked and shown their results ; They are told at the start that the project will leave ; They stay linked to the health service"
+]
+},
+"nar": "Will volunteers go on when the project has gone? There is evidence that they do.\nTom Davis describes two studies in Mozambique. One group went back about two and a half years, and again about four and a half years, after a project had ended. Ninety-three of every hundred volunteers were still visiting mothers at least once a month, and the practices the project had promoted were holding. A second study, in another province, found much the same.\nWhat made it last? He names several things.\nThe work was light. Keep the number of households for each volunteer reasonable, and the work under eight hours a week. Where families are under great pressure to earn, make the groups smaller still.\nThere was no payment. Where one project tried paying volunteers, jealousy and suspicion grew among the women they served, and the scheme was closed.\nVolunteers were valued. A colleague from Guatemala adds that training should be short, keep to essentials, and make volunteers feel how much they matter.\nThey were told from the start. We will train you to do this, and then we will leave.\nAnd they stayed linked to the health service. In Kenya, the government supplies items for some lessons, such as water treatment tablets and bed nets, and the volunteers hand them out. A Ministry can come back to trained volunteers with a new subject whenever it has one.\nMothers enter the groups when they are pregnant and leave when their children are two. So a Care Group renews itself."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "What a district can take over",
+"points": [
+"In Bolivia, the Ministry admired the model and could not copy it",
+"Supporting volunteers needs someone's time",
+"A lighter version that lasts is better than a full one that stops"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Does it fit the duties of staff the district already has? ; Can it be done with the people, transport and supplies the district has? ; Has someone in the district been doing it already, alongside the project?"
+]
+},
+"nar": "What can a district health office really take over? The sources give two warnings.\nThe first is from Bolivia. The 2004 trainers guide reports that the Ministry of Health found the model's quality very high, and found it extremely difficult to copy without outside funds. In the area it describes, one doctor and one nurse served thirty-two thousand people. The Ministry trained its staff in the method in several districts, and did not put it in place, for lack of people and resources.\nThe second is from Dr. Perry. Care Groups need a person whose job it is to support them. A Ministry would have to create a new post, or give half of a community health worker's time. Governments have found that hard.\nSo this course suggests three tests for each part you hope to hand over.\nDoes it fit the duties of staff the district already has? A new task for an existing nurse is possible. A new kind of worker is a matter for national policy.\nCan it be done with the people, transport and supplies the district has?\nHas someone in the district been doing it already, alongside the project? What has been done together for two years will go on. What is handed over on the last day will not.\nWhere a part fails these tests, do not give up. Make it lighter. The trainers guide suggests testing a streamlined version of CBIO with the Ministry. It also advises going to scale gradually, with close watching, so that problems are found and put right."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "A handover plan",
+"visual": {
+"type": "steps",
+"args": [
+"1. What will continue, and what will stop ; 2. Who carries each part, and has agreed ; 3. What each needs: training, tools, supplies, supervision ; 4. The timetable, in phases ; 5. What is handed over: maps, registers, materials ; 6. How we will know it is working after we leave"
+]
+},
+"table": [
+[
+"Phase",
+"Who leads",
+"The project's part"
+],
+[
+"Together",
+"The project, with district staff beside it",
+"Does the work and shows how"
+],
+[
+"District leads",
+"District staff, with the project beside them",
+"Coaches, and fills gaps"
+],
+[
+"District alone",
+"District staff",
+"Visits now and then, and keeps in touch"
+]
+],
+"nar": "A handover plan puts all this on paper. This course suggests six parts.\nOne. What will continue, and what will stop. Say both plainly.\nTwo. Who carries each part. Each name is of a person or an office that has agreed.\nThree. What each of them needs: training, tools, supplies, supervision.\nFour. The timetable. Handover works best in phases. In the first, the project leads and district staff work beside it. In the second, district staff lead and the project stands beside them. In the third, the district works alone, and the project visits from time to time.\nFive. What is handed over. Maps, registers, teaching materials, equipment. Records of households are handed over only as the families agreed. The next lesson returns to that.\nSix. How we will know. Choose two or three indicators to follow for a year after the handover, and agree who will look at them.\nSign it. The 2005 manual made the first agreement a public event. Do the same for this one, with the communities present. They are being told who to turn to from now on.\nThen tell every volunteer and every family what will change, and what will not."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: who can carry it?",
+"acts": [
+{
+"type": "match",
+"comp": [
+"19.1"
+],
+"q": "Match each part to who can carry it.",
+"why": "Each part needs someone who has agreed to carry it. Volunteers and communities carry what was always theirs. The health service carries supervision and supplies.",
+"pairs": [
+[
+"Monthly visits to neighbors, and group sessions",
+"Volunteers"
+],
+[
+"Supervision of community health workers",
+"Health facility and district staff"
+],
+[
+"Emergency transport plan in each village",
+"The community"
+],
+[
+"Supplies for lessons, such as bed nets",
+"The Ministry of Health and other programs"
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "Which part of a CBIO+ program is most likely to last without outside funds?",
+"why": "In Mozambique, most volunteers were still visiting years after projects ended.",
+"opts": [
+{
+"t": "Unpaid volunteers visiting and teaching their neighbors",
+"ok": true
+},
+{
+"t": "A full census every year by hired teams",
+"ok": false
+},
+{
+"t": "Eleven hour-long visits by paid workers",
+"ok": false
+},
+{
+"t": "The project's vehicles",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "Why does this course advise against paying volunteers?",
+"why": "Light work, recognition, visible results and a link to the health service keep volunteers engaged.",
+"opts": [
+{
+"t": "Where it was tried, it brought jealousy and suspicion, and it cannot be kept up after the project",
+"ok": true
+},
+{
+"t": "Volunteers do not want recognition",
+"ok": false
+},
+{
+"t": "Volunteers work too few hours",
+"ok": false
+},
+{
+"t": "The Ministry forbids all recognition",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Match each part of the program to the one most able to carry it after the project."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: what can the district take over?",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"19.3"
+],
+"q": "Two years to go",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "The district has six nurses at three health posts and twenty government community health workers. It has no post for a supervisor of volunteers.",
+"who": "District health officer",
+"say": "\"Your work is excellent. When you leave, give us everything, and we will continue it all.\"",
+"ch": [
+[
+"\"Thank you. Let us go through it part by part, and see which parts fit the staff you have. Some may need to be lighter.\"",
+"parts"
+],
+[
+"\"Wonderful. We will hand it all over in the final month.\"",
+"all"
+]
+]
+},
+"all": {
+"id": "all",
+"end": "bad",
+"title": "Nothing continues",
+"text": "In the final month the district receives forty registers and a set of tablets. No one has been trained, no post exists for supervision, and the government workers have their own duties. Within a year only the volunteers are still at work, unsupported."
+},
+"parts": {
+"id": "parts",
+"ctx": "You go through the list. The nurses could supervise volunteers on their monthly outreach days, if they were trained. The government workers could make five of the eleven visits.",
+"who": "District health officer",
+"say": "\"That is less than you do now. Should we not wait until we have funds to do all of it?\"",
+"ch": [
+[
+"\"A lighter program that the district runs is worth more than a full one that stops. Let us begin now: your nurses join our supervisors next month, and lead by next year.\"",
+"phased"
+],
+[
+"\"You are right. Let us wait until the last year, in case funds arrive.\"",
+"wait"
+]
+]
+},
+"wait": {
+"id": "wait",
+"end": "bad",
+"title": "The funds do not arrive",
+"text": "A year is lost. In the final months there is time for one training and no time to work side by side. What was never practised together does not last."
+},
+"phased": {
+"id": "phased",
+"end": "good",
+"title": "The handover begins two years early",
+"text": "The nurses join supervision visits next month. Within a year they lead them, with your supervisors beside them. In the final six months they work alone, and you visit monthly. The agreement is signed in front of the communities, and three indicators are followed for a year afterward."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"meeting"
+]
+},
+"nar": "You manage a project in the invented district of Kalemba. Two years remain. You meet the district health officer. Choose what you do."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Your own handover plan",
+"acts": [
+{
+"type": "assign",
+"comp": [
+"19.2"
+],
+"q": "Summarize your handover plan.",
+"why": "",
+"model": "A good plan says what will continue and what will stop. For example: volunteers' monthly visits and group sessions continue; scheduled visits continue in a lighter form, with fewer visits made by government community health workers; registration of births and deaths continues, reported to the health posts; the yearly census by hired teams stops, and volunteers keep the household list up to date. It names who carries each part, and says that each has agreed: volunteers; government community health workers; nurses at the health posts for supervision; the district office for the review of deaths and coverage; village committees for transport plans. It lists what each needs: training for nurses in supportive supervision and the checklist; picture pages and registers; a small supply of materials; transport for outreach days. It gives a timetable in three phases over the two years: working together, district leading with the project beside it, and district alone with occasional visits. It says what is handed over, including maps and registers, and that household records are passed on only as families agreed. It names two or three indicators to follow for a year afterward, such as newborns visited within two days and volunteers active, and who will look at them. It says that the agreement will be signed with the communities present, and that volunteers and families will be told what changes.",
+"rubric": [
+"I said what will continue and what will stop",
+"I named who carries each part, and that each has agreed",
+"I listed what each of them needs",
+"My timetable has phases, and begins well before the last months",
+"I said what is handed over, and how household records are treated",
+"I named indicators to follow after the handover, and who will look at them",
+"I included telling the communities and the volunteers"
+],
+"min": 70
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "Now draft a handover plan for a case. Use your own project. If you do not yet have one, use Kalemba, with six nurses at three health posts, twenty government community health workers, sixty volunteers, and two years remaining.\nOn paper, write the six parts. Then write a short summary in the box, compare it with the model answer, and tick the points you covered. Your summary stays on this device."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the district officer who supported the project is transferred?",
+"a": "This happens often. Keep the agreement in writing, with the office and not the person. Brief the new officer in the first week, and take her to see the work."
+},
+{
+"q": "What if the Ministry will take over only if the project pays its staff a top-up?",
+"a": "Be careful. Payments that end with the project end the work with them. Look for what the Ministry can do within its own means, even if it is less."
+},
+{
+"q": "What if volunteers ask what they will receive when the project ends?",
+"a": "Tell them the truth, as you did at the start. The project leaves. Their knowledge stays, the groups are theirs, and the health post knows them. Mark the handover with a ceremony and a certificate."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "When should planning for handover begin?",
+"why": "Handover is built throughout the project. What is done together for years goes on.",
+"opts": [
+{
+"t": "In the first months, in the first agreement with the Ministry",
+"ok": true
+},
+{
+"t": "In the final three months",
+"ok": false
+},
+{
+"t": "After the final evaluation",
+"ok": false
+},
+{
+"t": "When funds run out",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "What did the studies in Mozambique find, years after projects had ended?",
+"why": "Tom Davis reports 93 percent still visiting, and practices holding.",
+"opts": [
+{
+"t": "Most volunteers were still visiting mothers at least once a month",
+"ok": true
+},
+{
+"t": "All volunteers had stopped",
+"ok": false
+},
+{
+"t": "Volunteers were being paid by the government",
+"ok": false
+},
+{
+"t": "The projects had restarted",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "Which of these helps volunteer work to last?",
+"why": "Do not overwork volunteers. Keep them known, thanked and linked to the health service.",
+"opts": [
+{
+"t": "Light work, of a few hours a week, with a small number of households",
+"ok": true
+},
+{
+"t": "Twenty households for each volunteer",
+"ok": false
+},
+{
+"t": "Payment for each lesson",
+"ok": false
+},
+{
+"t": "No contact with the health service",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "What should volunteers be told from the first day?",
+"why": "Honesty at the start prevents disappointment at the end.",
+"opts": [
+{
+"t": "That the project will train them and will then leave",
+"ok": true
+},
+{
+"t": "That the project will stay for ever",
+"ok": false
+},
+{
+"t": "That they will be employed one day",
+"ok": false
+},
+{
+"t": "Nothing about the future",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.1"
+],
+"q": "Be honest about what will stop. Which is most likely to be more than anyone can take on?",
+"why": "Hand over a smaller program that will live.",
+"opts": [
+{
+"t": "A full census every year by hired teams",
+"ok": true
+},
+{
+"t": "Volunteers' group sessions",
+"ok": false
+},
+{
+"t": "A village transport plan",
+"ok": false
+},
+{
+"t": "Reporting births to the health post",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "What happened when the Ministry in Bolivia tried to copy the model?",
+"why": "Quality was admired. The conditions made copying it very hard. A lighter version was discussed.",
+"opts": [
+{
+"t": "It trained staff but could not put the method in place, for lack of people and resources",
+"ok": true
+},
+{
+"t": "It copied it in every district within a year",
+"ok": false
+},
+{
+"t": "It rejected the model as poor in quality",
+"ok": false
+},
+{
+"t": "It asked the project to leave",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "According to Dr. Perry, what does a Ministry need in order to support Care Groups?",
+"why": "Governments have found it hard to give that time.",
+"opts": [
+{
+"t": "A person with time given to it: a new post, or part of a community health worker's time",
+"ok": true
+},
+{
+"t": "A new hospital",
+"ok": false
+},
+{
+"t": "A vehicle for each volunteer",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "Which part can a district most easily take over?",
+"why": "Fit with existing duties, means to do it, and practice alongside the project.",
+"opts": [
+{
+"t": "A task that fits the duties of staff it already has, and that those staff have already been doing with the project",
+"ok": true
+},
+{
+"t": "A task that needs a new kind of worker",
+"ok": false
+},
+{
+"t": "A task that needs transport it does not have",
+"ok": false
+},
+{
+"t": "A task no one in the district has seen",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "A part of the program fails the tests. What does the course advise?",
+"why": "A streamlined version that lasts is better than a full one that stops.",
+"opts": [
+{
+"t": "Make it lighter, and test the lighter version with the Ministry",
+"ok": true
+},
+{
+"t": "Hand it over anyway",
+"ok": false
+},
+{
+"t": "Hide it from the Ministry",
+"ok": false
+},
+{
+"t": "End the whole program",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "How should monthly reports be shared during the project?",
+"why": "Sharing at two levels builds ownership in the health service, and avoids a second system of records.",
+"opts": [
+{
+"t": "Each CHW's with the local health facility, and the manager's with the district",
+"ok": true
+},
+{
+"t": "With the funder only",
+"ok": false
+},
+{
+"t": "With no one until the end",
+"ok": false
+},
+{
+"t": "With the community only",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.2"
+],
+"q": "Which is a part of a handover plan?",
+"why": "What continues, who carries it, what they need, the timetable, what is handed over, and how we will know.",
+"opts": [
+{
+"t": "How we will know it is working after we leave",
+"ok": true
+},
+{
+"t": "The project's staff holiday list",
+"ok": false
+},
+{
+"t": "The price of the vehicles",
+"ok": false
+},
+{
+"t": "The names of all household members",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.2"
+],
+"q": "In which order do the phases of a handover run?",
+"why": "Each phase gives district staff more of the lead while help is still at hand.",
+"opts": [
+{
+"t": "Together, then the district leads with the project beside it, then the district alone",
+"ok": true
+},
+{
+"t": "The district alone, then together",
+"ok": false
+},
+{
+"t": "The project alone until the last day",
+"ok": false
+},
+{
+"t": "No order is needed",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 19 has the list of what can continue and who can carry it, the three tests, and the six parts of a handover plan.\nIn the next lesson you will look at how household data are protected, and at the final evaluation."
+}
+],
+"module": 19,
+"title": "Sustainability and handover to the Ministry of Health",
+"paths": [
+"M"
+],
+"kind": "std",
+"words": 1521
+}

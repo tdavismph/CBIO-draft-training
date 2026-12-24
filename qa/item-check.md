@@ -2,16 +2,16 @@
 
 Run by `qa/check_items.py`.
 
-- Items checked: 872
+- Items checked: 907
 - Competencies in the framework: 142
-- Competencies with at least one item: 104
+- Competencies with at least one item: 109
 - Items with a problem: 0
 
 ## Competencies with no item yet
 
 In modules that have at least one built lesson: none
 
-In modules not yet built: 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 12.1, 12.2, 12.3, 12.4, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10, 15.11, 15.12, 15.13, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8, 16.9, 19.1, 19.2, 19.3, 19.4, 19.5
+In modules not yet built: 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 12.1, 12.2, 12.3, 12.4, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10, 15.11, 15.12, 15.13, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8, 16.9
 
 ## Items per competency
 
@@ -154,8 +154,8 @@ In modules not yet built: 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 12.1, 12.2, 
 | 18.5 | D | 4 |
 | 18.6 | K | 8 |
 | 18.7 | D | 11 |
-| 19.1 | K | 0 |
-| 19.2 | A | 0 |
-| 19.3 | D | 0 |
-| 19.4 | K | 0 |
-| 19.5 | D | 0 |
+| 19.1 | K | 8 |
+| 19.2 | A | 3 |
+| 19.3 | D | 7 |
+| 19.4 | K | 10 |
+| 19.5 | D | 7 |

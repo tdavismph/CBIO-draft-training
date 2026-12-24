@@ -300,5 +300,16 @@
   "jobaid": "done",
   "guide": "done",
   "bank": "done"
+ },
+ "m19-l1": {
+  "status": "built"
+ },
+ "m19-l2": {
+  "status": "built"
+ },
+ "mod19": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done"
  }
 }

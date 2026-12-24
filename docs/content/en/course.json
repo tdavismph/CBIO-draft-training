@@ -1520,7 +1520,11 @@
 "M"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1521,
+"audio": [],
+"bankModule": 19
 },
 {
 "id": "m19-l2",
@@ -1529,7 +1533,11 @@
 "M"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1852,
+"audio": [],
+"bankModule": 19
 }
 ]
 },
@@ -1612,7 +1620,7 @@
 18,
 19
 ],
-"built": false
+"built": true
 },
 "ut6": {
 "title": "Unit test: Care Groups",
@@ -1698,6 +1706,11 @@
 {
 "file": "jobaid-m18.html",
 "title": "Job aid, Module 18: Reviewing deaths and coverage",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m19.html",
+"title": "Job aid, Module 19: Handover, data protection and the final evaluation",
 "kind": "jobaid"
 },
 {
@@ -1793,6 +1806,11 @@
 {
 "file": "study-m18.html",
 "title": "Team study guide, Module 18: Reviewing deaths and coverage",
+"kind": "study"
+},
+{
+"file": "study-m19.html",
+"title": "Team study guide, Module 19: Handover, data protection and the final evaluation",
 "kind": "study"
 }
 ],
@@ -2012,5 +2030,5 @@
 ]
 }
 ],
-"version": "0f7d56c045"
+"version": "eee36fd96f"
 }

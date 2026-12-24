@@ -1,0 +1,790 @@
+{
+"id": "m19-l2",
+"comps": [
+"19.4",
+"19.5"
+],
+"sources": [
+"CBIO+ MCH Register user manual (version 0.57), the status note on its first page and sections 2, 3, 9 and 11: the three answers at the census and the four answers before the first home visit; \"do not press for a yes\"; stopping visits and what workers then see; permission for a phone number and for messages, which may stay general because a phone may be shared; sign-in names and PINs; what each kind of user sees; what happens when a tablet is lost; a separate database for each country and a copy without names, villages, locations or free text for the international office; the three matters to settle before real families are entered (where the data are hosted, the country's data protection requirements, an independent security review).",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5 (confidentiality at the census), chapter 8, \"Attributing mortality impact\" (pp. 81 to 83: forces outside the program; why a group denied services is not acceptable; a comparison group, a cohort study, other projects, and local and national data, with the limits of each) and \"Evaluate and plan annually\".",
+"CBIO Lecture Transcripts, Lecture 09, 00:04 to 02:57 (Henry Perry): a fall in deaths does not by itself prove the program caused it; the case is strengthened by documenting services and coverage and by a comparison area. Lecture 12, 11:25 to 13:35 and 21:16: small numbers and combining years.",
+"Lessons m08-l3, m10-l4 and m18-l1 of this course."
+],
+"unverified": [
+"The course framework marks data protection as thin: no project document sets out rules beyond the Register's consent and access functions. The four rules in this lesson (consent, who may see, storage, what is shared) follow the wording of competency 19.4. The detail for paper records, the advice on records at the end of a project, and the advice to name one person responsible were written for this lesson. Each country's law comes first, and a person who knows that law should review this lesson.",
+"The list of harms from a breach of confidence was written for this lesson.",
+"The six parts of a final evaluation and the \"three lines of evidence\" (services, coverage, deaths) were assembled for this lesson from Lecture 09, the 2005 manual and Modules 8 and 10. The advice to include someone from outside the project was written for this lesson.",
+"The figures in the practice scenario are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"A program holds private facts about every family",
+"Four rules for protecting them",
+"The final evaluation: what changed",
+"What can honestly be claimed"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. This is the last teaching lesson for managers in the core course.\nIt has two subjects. Both are about trust.\nThe first is the protection of household data. Your program knows which women are pregnant, which children have died, which families declined a visit. Families told you these things because they trusted you. This lesson gives four rules for keeping that trust.\nThe second is the final evaluation. At the end of a project, people will ask what changed. You will plan how to answer: by repeating the survey, by comparing death rates, and by saying plainly what the comparison can and cannot show."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "An official asks for the names of all pregnant women in a village. What should the supervisor do?",
+"why": "Totals can be shared. Names are shared only as families agreed, and only with those who need them to give care.",
+"opts": [
+{
+"t": "Offer the number of pregnant women, without names, and refer the request for names to the manager",
+"ok": true
+},
+{
+"t": "Hand over the list",
+"ok": false
+},
+{
+"t": "Read the names aloud to him",
+"ok": false
+},
+{
+"t": "Refuse to speak with him",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA local official asks a supervisor for the list of all pregnant women in one village, with their names, so that his office can plan. What should the supervisor do?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why household data need protecting",
+"points": [
+"Families tell health workers what they tell no one else",
+"One careless word can end a family's trust, and a village's",
+"Each country has laws on personal data"
+],
+"visual": {
+"type": "steps",
+"args": [
+"A pregnancy that the woman has not yet told ; A death the family does not speak of ; A test result or an illness ; A family that said no to visits ; Where a household is, and who lives there"
+]
+},
+"nar": "Why does this matter so much?\nThink of what a CBIO program holds. A pregnancy that a woman has not yet told her neighbors about. The death of a baby that the family does not speak of. The result of a test. A family's answer when asked whether it wanted visits. The exact place of every house, and who lives in it.\nIn the wrong hands, or in a careless conversation, any of these can do harm. A woman may be shamed. A family may be blamed for a death. And one story of a secret told will travel through a village faster than any health message. After that, families answer with care, and the registers fill with half-truths.\nThere is also the law. Most countries now have rules on personal data, and health data are held to the strictest standard.\nThe CBIO-MCH-Register is a useful example of caution. Its own manual says on its first page that records of real families should not be entered until three matters are settled: where the data are stored, since storing them in another country counts as sending personal data abroad; what the country's data protection rules require of the project; and an independent review of the system's security.\nAsk the same three questions of whatever system you use, on paper or on tablets."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Rule one: consent",
+"points": [
+"Do not press for a yes",
+"A danger sign is acted on, whatever the answer",
+"Ask separately for a phone number and for messages"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Explain what is recorded, and why ; Ask. Wait for the answer ; Record the answer ; Respect \"no\" and \"not now\" ; A family may stop at any time"
+]
+},
+"nar": "Rule one is consent. Consent means that a person agrees, freely, after being told what she is agreeing to.\nIn the Register, the family is asked twice. At the census, it may agree to be counted and visited, agree to be counted only, or decline. If it declines, nothing about the family is recorded.\nBefore the first home visit, the mother is asked again. She may agree to visits and group meetings, to group meetings only, say \"not now\", or say no. The manual's instruction to workers is short: do not press for a yes.\nA family may stop at any time. After that, the workers see only its name, its place and its answer. Its earlier health records are no longer sent to their tablets.\nOne thing overrides the question. If a mother or child has a danger sign, the worker acts at once.\nA phone number is asked for separately, and the mother may decline. If she agrees to receive messages, she is asked whether they may mention her pregnancy or her child's health, or must stay general. The reason given is a practical one: others may read a shared phone.\nOn paper, the same rule holds. Explain, ask, record the answer, and respect it."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Rule two: who may see what",
+"points": [
+"Each person sees what she needs for her work",
+"Health facility staff see the people referred to them",
+"Everyone else sees totals"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Volunteer: her own households ; CHW: the households of her area ; Supervisor: her CHWs and their volunteers ; Manager: the whole program ; Others: totals without names"
+]
+},
+"nar": "Rule two is that each person sees only what she needs for her work.\nThe Register shows this clearly. A volunteer sees her own households. A CHW sees the households of her area. A supervisor sees those of her CHWs and volunteers. Health facility staff see the people referred to them. The program's administrator sees the program.\nEach worker signs in with her own name and a secret number. She does not share it, and she does not lend her tablet.\nBeyond the program, the rule is totals without names. The international office that supports the Register is to receive a copy with no names, no villages, no locations and no written notes. Funders, researchers and local officials receive figures.\nThree cases need care.\nThe review of deaths. Accounts are told without names where community members are present, as you saw in Module 18.\nThe community meeting. No figure is shown that could point to one family.\nAnd requests from people in authority. An official, a police officer, a husband, a village leader may ask what a woman told her health worker. The worker does not decide this alone. She refers the request to the manager, who knows the law and the family's consent.\nTrain every worker in one sentence: what I learn in a home, I share only with my supervisor, for the work."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Rule three: storage",
+"points": [
+"Report a loss at once",
+"One named person is responsible"
+],
+"visual": {
+"type": "icon",
+"args": [
+"register ; phone"
+]
+},
+"table": [
+[
+"On tablets",
+"On paper"
+],
+[
+"A sign-in name and secret number for each worker",
+"Registers and forms locked away when not in use"
+],
+[
+"The tablet is never lent",
+"Forms are never left in a home or a vehicle"
+],
+[
+"A lost tablet is reported the same day",
+"A lost register is reported the same day"
+],
+[
+"The manager knows where the data are stored, and under which country's law",
+"The manager knows who holds the key"
+]
+],
+"nar": "Rule three is safe storage.\nOn tablets, each worker has her own sign-in. The Register locks an account for a time after several wrong tries. A tablet is for the work only, and is not lent to family or friends.\nA lost tablet is reported the same day. In the Register, the administrator then sets a new secret number for that worker, and the lost tablet can no longer send or receive records. But the Register's manual is frank about a limit. Records already on the lost tablet can still be opened there with the old number, and the tablet cannot be wiped from a distance. This is why a loss must be reported at once, and why the secret number must be truly secret.\nOn paper, registers and forms are locked away when not in use. They are not left in a home, on a motorbike or in a vehicle. Completed verbal autopsy forms are kept apart, with the supervisor.\nThe manager must be able to answer two questions. Where are our data stored, and under which country's law? Who can reach them?\nName one person who is responsible for the protection of data in the program. When everyone is responsible, no one is.\nWhat happens to records when the project ends? This course found no guidance in its sources. The handover plan should say who will hold the records, for how long, and under what agreement, and it should follow the country's law and what families agreed to."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Rule four: what is shared",
+"points": [
+"Share figures freely, and names hardly ever",
+"A referral shares what the facility needs to give care",
+"Ask before any story or picture is used"
+],
+"visual": {
+"type": "compare",
+"args": [
+"May be shared: Totals and percentages; Results by area, where no family can be identified; A referral, with the facility that will give care",
+"",
+"Shared only with the family's agreement: An account of a death; A photograph; A name, in any report; Any record passed to another organization"
+]
+},
+"nar": "Rule four is about what leaves the program.\nFigures may be shared, and should be. The whole purpose of CBIO is to use data. Totals and percentages go to communities, to the Ministry and to funders.\nA referral shares information about one person with the health facility, because the facility needs it to give care. That is part of what the family agreed to.\nEverything else that names or could identify a person needs that person's agreement. A family's account of a death, used in a report or a training. A photograph. A name in a newsletter. Any record passed to another organization, including at handover.\nBe especially careful with stories. Programs love to tell them, and funders love to hear them. A story about \"a mother in one of our villages\" is fine if no one could tell which mother. A story with her name, her village and her picture needs her clear agreement, given freely, and she may say no.\nIn this course, the videos use drawings and the cases use invented families, for this reason."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "The final evaluation: what is compared",
+"points": [
+"Plan it from the first year",
+"Three lines of evidence: services, coverage, deaths",
+"Include someone from outside the project"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Repeat the KPC survey: same questions, same groups, same method ; 2. Compare coverage with the baseline, using the ranges ; 3. Compare death rates, with care ; 4. Set out the services given ; 5. Ask families, workers and the health service what changed ; 6. State the limits"
+]
+},
+"nar": "Now the final evaluation. It answers one question: what changed while the project was at work?\nThis course suggests six parts.\nOne. Repeat the KPC survey. Use the same questions, the same groups of mothers and the same method as at the baseline. Module 10 explained why.\nTwo. Compare coverage with the baseline. Use the ranges. Where the ranges do not overlap, the change is very likely real.\nThree. Compare death rates. This needs the most care, and the next slide takes it up.\nFour. Set out the services given. How many visits were made, how many families were reached, how many referrals were completed, year by year.\nFive. Ask people. What do families, volunteers, CHWs and health facility staff say has changed? Numbers do not show everything.\nSix. State the limits, plainly.\nDr. Perry explains why parts two, three and four belong together. A fall in deaths does not prove that the program caused it. But the case becomes far stronger when you can also show the services you provided and the rise in coverage that fits the fall in deaths. Think of them as three lines of evidence that point the same way.\nTwo practical points. Plan the evaluation in the first year, because it depends on a baseline measured well. And include someone from outside the project, such as a colleague from the district office or another organization. People believe a result more readily when the project did not measure it alone."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Comparing mortality, and the limits",
+"visual": {
+"type": "steps",
+"args": [
+"The baseline was recalled. Later rates were registered ; Numbers are small: combine years ; Registration improved over time ; Other things changed too ; A comparison helps, and each kind has limits"
+]
+},
+"table": [
+[
+"Comparison",
+"Limit"
+],
+[
+"The same area, before and after",
+"Other things changed in those years"
+],
+[
+"A similar area nearby",
+"It is never identical"
+],
+[
+"Other similar projects",
+"Their conditions differ"
+],
+[
+"National or regional figures",
+"They were collected in a different way"
+]
+],
+"nar": "Comparing death rates at the end with those at the start is the heart of \"impact-oriented\". It is also where claims most often go beyond the evidence. Keep five limits in view.\nThe baseline was recalled by families. Later rates came from registration. You learned in Module 8 that a recalled baseline is probably too low.\nThe numbers are small. Combine years, as in Module 18: the first two years together against the last two.\nRegistration improved over time. Early rates may be too low for that reason, and may even seem to rise.\nOther things changed. The 2005 manual lists forces outside the program. Deaths may have been falling across the whole country.\nAnd there is no perfect comparison. The manual is firm that leaving one group of families without services, in order to compare, is not acceptable. It offers four alternatives. Compare with a similar area nearby whose services are documented. Study pairs of similar children, one who died and one who lived. Compare with other similar projects. Or compare with national and regional figures. It says that each of these is weaker, and that the last is the weakest, because the figures were gathered in a different way.\nSo what may be said? Dr. Perry's own words are a model. Of a fall in mortality in Bolivia that was faster than the national fall, he says that it does not prove the program was the cause, but that it is consistent with all that is known about the program's services.\nWrite your conclusions in that spirit. Say what you measured, how, and what else could explain it. Report what did not improve as well. An evaluation that hides its failures teaches no one, and is soon doubted."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: four rules",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"19.4"
+],
+"q": "Keeps the rules, or breaks them?",
+"why": "Consent is asked and respected. Each person sees what she needs. Records are kept safe. Figures are shared, and names hardly ever.",
+"cats": [
+"Keeps the rules",
+"Breaks the rules"
+],
+"items": [
+[
+"Recording a family's \"no\", and making no visits",
+0
+],
+[
+"Giving the district the number of births by area",
+0
+],
+[
+"Reporting a lost tablet the same day",
+0
+],
+[
+"Telling an account of a death without names at a review",
+0
+],
+[
+"Lending the work tablet to a relative for the evening",
+1
+],
+[
+"Giving a village leader the names of families who declined visits",
+1
+],
+[
+"Printing a mother's photograph in a report without asking her",
+1
+],
+[
+"Pressing a mother until she agrees to visits",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "A tablet is lost on a bus. What must happen, and when?",
+"why": "A lost tablet can no longer send or receive once the number is changed. Records already on it remain there, so speed matters.",
+"opts": [
+{
+"t": "It is reported the same day, and the worker's secret number is changed at once",
+"ok": true
+},
+{
+"t": "It is reported at the monthly meeting",
+"ok": false
+},
+{
+"t": "Nothing, since the tablet has a secret number",
+"ok": false
+},
+{
+"t": "The worker buys another and says nothing",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each action. Does it keep the rules, or break them?"
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: the final evaluation",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"19.5"
+],
+"q": "What can we claim?",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "The under-five mortality rate was 88 at the recalled baseline. For the last two years together it is 56, from 64 deaths. Newborn home visits rose from 12 to 78 percent, with ranges that do not overlap. In the country as a whole, the rate fell from 80 to 72 over the same years.",
+"who": "Your communications officer",
+"say": "\"Let us write: the project reduced child deaths by 36 percent.\"",
+"ch": [
+[
+"\"Let us write what we measured: the rate fell from about 88 to about 56 while coverage rose sharply, and the fall was faster than the national one. Then the limits.\"",
+"careful"
+],
+[
+"\"Yes. The figures speak for themselves.\"",
+"strong"
+]
+]
+},
+"strong": {
+"id": "strong",
+"end": "bad",
+"title": "The claim is challenged",
+"text": "A reviewer notes that the baseline was recalled and the later rate registered, that deaths were falling nationally, and that the report does not mention either. The funder asks what else has been left out."
+},
+"careful": {
+"id": "careful",
+"ctx": "The report sets out services, coverage and deaths together. A board member objects.",
+"who": "Board member",
+"say": "\"This is too modest. And why mention that exclusive breastfeeding did not improve? Leave that out.\"",
+"ch": [
+[
+"\"We keep it. We say what improved, what did not, and what we think the reason is. That is why the rest will be believed.\"",
+"honest"
+],
+[
+"\"Very well. We will leave out what did not improve.\"",
+"hide"
+]
+]
+},
+"hide": {
+"id": "hide",
+"end": "bad",
+"title": "The next project repeats the mistake",
+"text": "The team that follows never learns that the breastfeeding lessons failed to reach grandmothers. The district, which saw the survey, notices the omission."
+},
+"honest": {
+"id": "honest",
+"end": "good",
+"title": "The report is trusted, and used",
+"text": "It says that the fall in deaths is consistent with the program's work and faster than the national fall, and that it does not prove cause. It names the limits. It reports what did not improve. The district office asks for the methods, and adopts newborn home visits in two more areas."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"review"
+]
+},
+"nar": "You manage a project of four years in a population of twenty thousand. The evaluation is in. Choose what you do."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a researcher asks for the full household records?",
+"a": "Refer the request to the manager. Records with names leave the program only with the families' agreement and under the country's rules. A copy without names, villages or locations may be possible, with a written agreement."
+},
+{
+"q": "What if no baseline survey was done?",
+"a": "Say so. Compare with the earliest figures you have, and with regional figures, and state the limit plainly. Do not invent a baseline."
+},
+{
+"q": "What if the evaluation shows no change in deaths?",
+"a": "Report it. Look at the other two lines of evidence. Did coverage rise? Were services delivered? Were deaths well registered at the start? The answers show what to change, here and elsewhere."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "What are the four rules for protecting household data in this lesson?",
+"why": "Ask and respect the answer. Limit access. Keep records safe. Share figures, and names hardly ever.",
+"opts": [
+{
+"t": "Consent, who may see, storage, and what is shared",
+"ok": true
+},
+{
+"t": "Speed, cost, size and color",
+"ok": false
+},
+{
+"t": "Census, survey, register and report",
+"ok": false
+},
+{
+"t": "Plan, act, review and plan again",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "A family declines at the census. What is recorded about it in the Register?",
+"why": "\"No\" means that nothing about the family is recorded.",
+"opts": [
+{
+"t": "Nothing about the family. The house is counted as a refusal",
+"ok": true
+},
+{
+"t": "Everything, in case it changes its mind",
+"ok": false
+},
+{
+"t": "The names of the children only",
+"ok": false
+},
+{
+"t": "The reason, with the family's name, for the leaders",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "A mother has agreed to visits, and then asks for them to stop. What happens?",
+"why": "A family may stop at any time. A danger sign is still acted on, and a referral is still followed.",
+"opts": [
+{
+"t": "Visits stop, and workers no longer receive her earlier health records",
+"ok": true
+},
+{
+"t": "Visits go on until the child is two",
+"ok": false
+},
+{
+"t": "Her records are shown to the village leader",
+"ok": false
+},
+{
+"t": "She is pressed to change her mind",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "Why may a mother ask that messages to her phone stay general?",
+"why": "A message that mentions a pregnancy can reveal it to whoever holds the phone.",
+"opts": [
+{
+"t": "Others may read a shared phone",
+"ok": true
+},
+{
+"t": "General messages are shorter",
+"ok": false
+},
+{
+"t": "The network requires it",
+"ok": false
+},
+{
+"t": "She cannot read",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "What does a volunteer see in the Register?",
+"why": "Each person sees what she needs for her work.",
+"opts": [
+{
+"t": "Her own households",
+"ok": true
+},
+{
+"t": "Every household in the country",
+"ok": false
+},
+{
+"t": "Only totals",
+"ok": false
+},
+{
+"t": "The supervisor's reports",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "What does the international office that supports the Register receive?",
+"why": "Beyond the program, the rule is totals and records that cannot identify anyone.",
+"opts": [
+{
+"t": "A copy without names, villages, locations or written notes",
+"ok": true
+},
+{
+"t": "Every record with names",
+"ok": false
+},
+{
+"t": "Nothing at all",
+"ok": false
+},
+{
+"t": "Photographs of each family",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.4"
+],
+"q": "Before records of real families are entered into any system, what must the manager know?",
+"why": "The Register's own manual sets these three conditions.",
+"opts": [
+{
+"t": "Where the data are stored, what the country's law requires, and whether the system's security has been reviewed",
+"ok": true
+},
+{
+"t": "The color of the tablets",
+"ok": false
+},
+{
+"t": "The funder's preferences only",
+"ok": false
+},
+{
+"t": "Nothing. The system looks after it",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Why must the final KPC survey use the same questions and method as the baseline?",
+"why": "Results can be compared only when they were measured in the same way.",
+"opts": [
+{
+"t": "So that a change in the result reflects a real change",
+"ok": true
+},
+{
+"t": "To save printing",
+"ok": false
+},
+{
+"t": "Because interviewers know them by heart",
+"ok": false
+},
+{
+"t": "It need not",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "What are the three lines of evidence that belong together in a final evaluation?",
+"why": "A fall in deaths is far more believable when services and coverage are shown beside it.",
+"opts": [
+{
+"t": "Services given, coverage, and deaths",
+"ok": true
+},
+{
+"t": "Budget, staff and vehicles",
+"ok": false
+},
+{
+"t": "Photographs, stories and songs",
+"ok": false
+},
+{
+"t": "Census, map and numbering",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Why is a comparison with national figures the weakest of the manual's four?",
+"why": "It is still useful. It shows whether deaths were falling everywhere.",
+"opts": [
+{
+"t": "The national figures were gathered in a different way",
+"ok": true
+},
+{
+"t": "National figures are always wrong",
+"ok": false
+},
+{
+"t": "It takes too long",
+"ok": false
+},
+{
+"t": "It is not allowed",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Why does the manual reject leaving one group of families without services in order to compare?",
+"why": "The manual calls for alternatives that do not withhold care.",
+"opts": [
+{
+"t": "It is not acceptable to withhold care from people who need it",
+"ok": true
+},
+{
+"t": "It would take too many staff",
+"ok": false
+},
+{
+"t": "Families would not notice",
+"ok": false
+},
+{
+"t": "It gives the wrong answer",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "Which statement about a fall in deaths is most accurate?",
+"why": "Say what you measured, how, and what else could explain it.",
+"opts": [
+{
+"t": "\"The fall is consistent with the program's work and was faster than the national fall. It does not prove the program was the cause.\"",
+"ok": true
+},
+{
+"t": "\"The program caused the fall.\"",
+"ok": false
+},
+{
+"t": "\"Nothing can be said.\"",
+"ok": false
+},
+{
+"t": "\"The fall was caused by the weather.\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "An indicator did not improve. What should the report do?",
+"why": "An evaluation that reports its failures is believed, and teaches the next team.",
+"opts": [
+{
+"t": "Include it, with the likely reason",
+"ok": true
+},
+{
+"t": "Leave it out",
+"ok": false
+},
+{
+"t": "Change the baseline",
+"ok": false
+},
+{
+"t": "Blame the community",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 19 has the four rules for protecting data, the six parts of a final evaluation, and the limits to state.\nThis is the end of the core course for managers. Unit test 5 follows. It covers Modules 17, 18 and 19. After it comes the final assessment."
+}
+],
+"module": 19,
+"title": "Data protection and the final evaluation",
+"paths": [
+"M"
+],
+"kind": "std",
+"words": 1852
+}

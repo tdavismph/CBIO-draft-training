@@ -1,0 +1,603 @@
+{
+"id": "ut5",
+"title": "Unit test: quality, data review and sustainability",
+"draw": 10,
+"items": [
+{
+"type": "calc",
+"comp": [
+"17.2"
+],
+"q": "A supervisor has six CHWs. She sees each one twice a month, at one visit a day. She needs three days for reports and two days for meetings. How many working days does this take?",
+"why": "6 x 2 = 12 visits. 12 + 3 + 2 = 17 days.",
+"fields": [
+{
+"label": "Days needed",
+"ans": 17.0,
+"tol": 0.0,
+"unit": "days"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "A supervisor has five CHWs and time for twelve visits this month. Four CHWs scored above 85 percent on their last checklist. The fifth is new and scored 62 percent. How should she use her visits?",
+"why": "Everyone is seen. A worker who is new or under 80 percent is seen more often.",
+"opts": [
+{
+"t": "Two visits to each of the four, and four to the new CHW",
+"ok": true
+},
+{
+"t": "Twelve visits shared equally, with the remainder left unused",
+"ok": false
+},
+{
+"t": "All twelve visits to the new CHW",
+"ok": false
+},
+{
+"t": "No visits to the new CHW until she improves",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "A supervisor's plan for the month needs 27 days. The month has 22 working days. What should she do?",
+"why": "A plan that does not fit is a finding for the manager. It is not a private problem for the supervisor.",
+"opts": [
+{
+"t": "Show the plan to her manager, so that the number of workers or the travel can be changed",
+"ok": true
+},
+{
+"t": "Shorten each observation to ten minutes",
+"ok": false
+},
+{
+"t": "Stop writing reports",
+"ok": false
+},
+{
+"t": "Record the visits as made",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A checklist of 30 items has 22 answers of \"yes\", 6 of \"no\" and 2 that did not apply. What is the score, to the nearest whole number?",
+"why": "Yes divided by yes plus no: 22 / 28 = 79 percent. Items that did not apply are left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 79.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A checklist has 17 answers of \"yes\" and 3 of \"no\". What is the score?",
+"why": "17 / 20 = 85 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 85.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.3"
+],
+"q": "A supervisor marks 15 \"yes\", 5 \"no\" and 10 \"does not apply\" on a checklist of 30 items, and reports a score of 50 percent. What went wrong?",
+"why": "Only the items answered \"yes\" or \"no\" are counted.",
+"opts": [
+{
+"t": "She divided by all 30 items. The score is 15 out of 20, which is 75 percent",
+"ok": true
+},
+{
+"t": "Nothing. The score is 50 percent",
+"ok": false
+},
+{
+"t": "She should have counted \"does not apply\" as \"yes\"",
+"ok": false
+},
+{
+"t": "She should have counted \"does not apply\" as \"no\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.5"
+],
+"q": "Six CHWs were observed on home visits. Their scores were 91, 88, 86, 84, 82 and 58. All six checked for danger signs. Which action fits?",
+"why": "One low score among good ones is a matter for one worker. Find out what she needs.",
+"opts": [
+{
+"t": "Extra visits and coaching for the one CHW",
+"ok": true
+},
+{
+"t": "Train all six again on the whole visit",
+"ok": false
+},
+{
+"t": "Change the checklist",
+"ok": false
+},
+{
+"t": "Dismiss the one CHW",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.5"
+],
+"q": "Eight volunteers were observed. Seven scored above 80 percent. Seven of the eight did not ask the mother what makes the practice hard. Which action fits?",
+"why": "When nearly everyone misses the same item, the cause is in the training or the materials.",
+"opts": [
+{
+"t": "Train the whole group on asking about barriers, and look at how that step was taught",
+"ok": true
+},
+{
+"t": "Coach the one low scorer only",
+"ok": false
+},
+{
+"t": "Take no action, since scores are high",
+"ok": false
+},
+{
+"t": "Remove the item from the checklist",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "A table of 28 child deaths in a year shows 15 in the first month of life, 8 from one to eleven months and 5 from one to four years. Of the 15, 9 died in the first two days. What is the most important finding?",
+"why": "Read the totals, then find the largest cell. Counts can be read even where a rate cannot be worked out.",
+"opts": [
+{
+"t": "More than half the deaths were of newborns, most of them in the first two days",
+"ok": true
+},
+{
+"t": "Deaths are spread evenly across ages",
+"ok": false
+},
+{
+"t": "Older children are at greatest risk",
+"ok": false
+},
+{
+"t": "Nothing can be said from 28 deaths",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.2"
+],
+"q": "A table of 32 child deaths by cause shows 11 from pneumonia, 9 from causes around birth, 6 from diarrhea, 3 from malaria and 3 unknown. Which pair of findings should be stated first?",
+"why": "State the two largest groups in plain words. They show where to look first.",
+"opts": [
+{
+"t": "Pneumonia and causes around birth account for 20 of the 32 deaths",
+"ok": true
+},
+{
+"t": "Malaria and unknown causes account for 6 deaths",
+"ok": false
+},
+{
+"t": "Diarrhea is the leading cause",
+"ok": false
+},
+{
+"t": "No cause stands out",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "A review finds that in 7 of 10 newborn deaths the family saw a danger sign and waited a day or more before deciding to seek care. Which action fits this blockage?",
+"why": "The delay was in deciding. The action must fit the blockage: families, and whoever decides in the household.",
+"opts": [
+{
+"t": "Teach danger signs and prompt care-seeking again at home visits in pregnancy and the first week, and ask in each area who decides",
+"ok": true
+},
+{
+"t": "Ask the health center to buy more medicines",
+"ok": false
+},
+{
+"t": "Hire a vehicle for referrals",
+"ok": false
+},
+{
+"t": "Hold the review less often",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.3"
+],
+"q": "A plan from the last review reads: \"Improve referral.\" At this review no one can say whether anything was done. What was missing?",
+"why": "Each action has four parts: what will change, who, by when, and how we will know.",
+"opts": [
+{
+"t": "Who would do what, by when, and how the team would know",
+"ok": true
+},
+{
+"t": "A longer discussion",
+"ok": false
+},
+{
+"t": "A larger budget",
+"ok": false
+},
+{
+"t": "More deaths to study",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "A table shows four indicators in three areas. Newborn visits within two days stand at 81, 78 and 39 percent. In the third area, the other three indicators are also the lowest. What does this pattern show?",
+"why": "A weak column is an area in trouble. A weak row is an indicator in trouble.",
+"opts": [
+{
+"t": "An area in trouble: look at that area's team, distances and workload",
+"ok": true
+},
+{
+"t": "An indicator in trouble across the program",
+"ok": false
+},
+{
+"t": "A mistake in one cell",
+"ok": false
+},
+{
+"t": "Nothing, without a survey",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.4"
+],
+"q": "Exclusive breastfeeding stands at 34, 31 and 36 percent in three areas, against a target of 60. Every other indicator is at or above target in all three. Where is the problem?",
+"why": "A weak row across all areas points to the method, the message or a barrier that families share.",
+"opts": [
+{
+"t": "In that indicator, across the whole program: look at how it is taught and what stops families",
+"ok": true
+},
+{
+"t": "In the third area",
+"ok": false
+},
+{
+"t": "In the first area's team",
+"ok": false
+},
+{
+"t": "Nowhere, since the areas are alike",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "A program of 9,000 people recorded 11 child deaths last year and 7 this year. A board member says deaths fell by more than a third. What is the best reply?",
+"paths": [
+"M"
+],
+"why": "Under about 30 deaths, do not work out a rate. Small numbers move by chance.",
+"opts": [
+{
+"t": "With so few deaths, the difference may be chance. Report the counts, combine years, and look for a trend that lasts",
+"ok": true
+},
+{
+"t": "Yes. The program reduced deaths by 36 percent",
+"ok": false
+},
+{
+"t": "The registers must be wrong",
+"ok": false
+},
+{
+"t": "Deaths will fall by the same amount next year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"18.5"
+],
+"q": "The death rate in a program's first year of registration was lower than in its second year. Coverage rose throughout. What is the most likely explanation?",
+"paths": [
+"M"
+],
+"why": "A rise at the start often means better counting. Check the registers against a second source.",
+"opts": [
+{
+"t": "Registration was less complete in the first year, so early deaths were missed",
+"ok": true
+},
+{
+"t": "The program caused more deaths",
+"ok": false
+},
+{
+"t": "Coverage does harm",
+"ok": false
+},
+{
+"t": "The population doubled",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "A district has nurses who hold outreach days in the villages each month. A project wants its supervision of volunteers to continue. Which arrangement is the district most able to carry?",
+"paths": [
+"M"
+],
+"why": "Fit with existing duties, means the district has, and practice alongside the project.",
+"opts": [
+{
+"t": "Nurses observe volunteers on their outreach days, after working beside the project's supervisors for a year",
+"ok": true
+},
+{
+"t": "The district creates ten new posts for supervisors of volunteers",
+"ok": false
+},
+{
+"t": "The project's supervisors go on working without pay",
+"ok": false
+},
+{
+"t": "The district takes over in the final week",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "A project's CHWs make eleven visits of an hour to each mother. The government's community health workers have many other duties. What should the handover plan propose for the visits?",
+"paths": [
+"M"
+],
+"why": "A lighter version that lasts is better than a full one that stops. Payments that end with the project end the work.",
+"opts": [
+{
+"t": "A lighter schedule that the government workers have agreed to and tried, with the most important visits kept",
+"ok": true
+},
+{
+"t": "All eleven visits, since fewer would be a failure",
+"ok": false
+},
+{
+"t": "No visits at all",
+"ok": false
+},
+{
+"t": "That the project pays the government workers to make them",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.3"
+],
+"q": "Eighteen months remain. The district officer says: \"Give us everything in the last month.\" What is the best reply?",
+"paths": [
+"M"
+],
+"why": "Handover in phases: together, district leading, district alone.",
+"opts": [
+{
+"t": "\"Let us start now with one part. Your staff work beside ours this year, lead next year, and work alone in the last months.\"",
+"ok": true
+},
+{
+"t": "\"Agreed. We will prepare the boxes.\"",
+"ok": false
+},
+{
+"t": "\"Then we will hand over nothing.\"",
+"ok": false
+},
+{
+"t": "\"We will ask the funder to stay for ever.\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "A final survey used a new, shorter set of questions on breastfeeding. It shows 68 percent against 41 percent at the baseline. What can be said?",
+"paths": [
+"M"
+],
+"why": "Use the same questions, the same groups and the same method as at the baseline.",
+"opts": [
+{
+"t": "The two results cannot be compared with confidence, because the questions changed",
+"ok": true
+},
+{
+"t": "Breastfeeding rose by 27 points",
+"ok": false
+},
+{
+"t": "The baseline was wrong",
+"ok": false
+},
+{
+"t": "The final survey was wrong",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "The under-five mortality rate fell from 95 at a recalled baseline to 60 for the last two years together. Nationally it fell from 90 to 70. Home visits and coverage rose sharply. Which statement is best supported?",
+"paths": [
+"M"
+],
+"why": "Services, coverage and deaths point the same way. State the comparison and its limits.",
+"opts": [
+{
+"t": "\"Mortality fell faster than the national fall while services and coverage rose. This is consistent with the program's work and does not prove it was the cause.\"",
+"ok": true
+},
+{
+"t": "\"The program cut child deaths by 37 percent.\"",
+"ok": false
+},
+{
+"t": "\"The fall was due to national trends only.\"",
+"ok": false
+},
+{
+"t": "\"Nothing changed.\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "A funder suggests leaving two villages without services for the life of the project, to serve as a comparison. What should the manager answer?",
+"paths": [
+"M"
+],
+"why": "The 2005 manual rejects a group denied services and offers weaker alternatives, each with limits.",
+"opts": [
+{
+"t": "That withholding care is not acceptable, and offer a comparison with a similar area whose services are documented, with other projects, or with regional figures",
+"ok": true
+},
+{
+"t": "Agree, since it gives the strongest evidence",
+"ok": false
+},
+{
+"t": "Agree, if the villages are small",
+"ok": false
+},
+{
+"t": "Refuse to evaluate at all",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"19.5"
+],
+"q": "The final evaluation finds that three indicators rose and one, handwashing, did not. The draft report leaves handwashing out. What should the manager do?",
+"paths": [
+"M"
+],
+"why": "A report that includes what did not improve is believed, and teaches the next team.",
+"opts": [
+{
+"t": "Put it back, with the likely reason",
+"ok": true
+},
+{
+"t": "Leave it out, since the report is long",
+"ok": false
+},
+{
+"t": "Change the target",
+"ok": false
+},
+{
+"t": "Remove the baseline figure",
+"ok": false
+}
+]
+}
+],
+"intro": "This test covers Modules 17, 18 and 19. Each question is a short case from the field. Some need a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases."
+}
