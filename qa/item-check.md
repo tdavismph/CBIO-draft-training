@@ -2,14 +2,14 @@
 
 Run by `qa/check_items.py`.
 
-- Items checked: 436
+- Items checked: 469
 - Competencies in the framework: 141
-- Competencies with at least one item: 54
+- Competencies with at least one item: 59
 - Items with a problem: 0
 
 ## Competencies with no item yet
 
-In modules that have at least one built lesson: 8.1, 8.2, 8.4, 8.5, 8.7
+In modules that have at least one built lesson: none
 
 In modules not yet built: 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 12.1, 12.2, 12.3, 12.4, 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 14.9, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10, 15.11, 15.12, 15.13, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8, 16.9, 17.1, 17.2, 17.3, 17.4, 17.5, 17.6, 18.1, 18.2, 18.3, 18.4, 18.5, 18.6, 18.7, 19.1, 19.2, 19.3, 19.4, 19.5
 
@@ -69,13 +69,13 @@ In modules not yet built: 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 10.1, 10.2, 10.3, 1
 | 7.7 | S | 16 |
 | 7.8 | D | 10 |
 | 7.9 | K | 4 |
-| 8.1 | K | 0 |
-| 8.2 | K | 0 |
+| 8.1 | K | 6 |
+| 8.2 | K | 7 |
 | 8.3 | D | 9 |
-| 8.4 | D | 0 |
-| 8.5 | K | 0 |
-| 8.6 | K | 4 |
-| 8.7 | D | 0 |
+| 8.4 | D | 7 |
+| 8.5 | K | 3 |
+| 8.6 | K | 9 |
+| 8.7 | D | 5 |
 | 9.1 | D | 0 |
 | 9.2 | D | 0 |
 | 9.3 | K | 0 |

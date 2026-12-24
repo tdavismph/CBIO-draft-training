@@ -684,7 +684,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 16,
+"words": 2347,
+"audio": [],
+"bankModule": 8
 },
 {
 "id": "m08-l2",
@@ -706,7 +710,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1699,
+"audio": [],
+"bankModule": 8
 }
 ]
 },
@@ -1442,6 +1450,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m08.html",
+"title": "Job aid, Module 8: The first measure of deaths",
+"kind": "jobaid"
+},
+{
 "file": "roleplay-1-first-community-meeting.html",
 "title": "Role-play kit 1: The first community meeting",
 "kind": "roleplay"
@@ -1484,6 +1497,11 @@
 {
 "file": "study-m07.html",
 "title": "Team study guide, Module 7: The map, house numbers and the census",
+"kind": "study"
+},
+{
+"file": "study-m08.html",
+"title": "Team study guide, Module 8: The first measure of deaths",
 "kind": "study"
 }
 ],
@@ -1703,5 +1721,5 @@
 ]
 }
 ],
-"version": "97d7291c5d"
+"version": "26cae39907"
 }

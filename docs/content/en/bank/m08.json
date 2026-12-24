@@ -1,5 +1,365 @@
 [
 {
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "What does \"retrospective\" mean in \"retrospective mortality study\"?",
+"why": "The study asks about deaths in a past period, at the time of the census.",
+"opts": [
+{
+"t": "Looking back at deaths that have already happened",
+"ok": true
+},
+{
+"t": "Looking forward to future deaths",
+"ok": false
+},
+{
+"t": "A study done by a hospital",
+"ok": false
+},
+{
+"t": "A study of adults only",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "Why does a project measure deaths before it has given any service?",
+"why": "The baseline is the diagnosis. Later rates are compared with it, and it guides what the project works on first.",
+"opts": [
+{
+"t": "To have a starting point, and to learn at what ages and of what causes children die",
+"ok": true
+},
+{
+"t": "To delay the start of services",
+"ok": false
+},
+{
+"t": "To satisfy the tablet supplier",
+"ok": false
+},
+{
+"t": "To count the staff",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "What is the weakness of waiting to register deaths as they happen, as the only measure?",
+"why": "Registration is the more complete method. It cannot give a figure for the time before the project.",
+"opts": [
+{
+"t": "It takes a year or more to give a first rate, and the project may already have changed it",
+"ok": true
+},
+{
+"t": "It is less accurate than memory",
+"ok": false
+},
+{
+"t": "It cannot be done on a tablet",
+"ok": false
+},
+{
+"t": "It counts stillbirths as deaths",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.1"
+],
+"q": "Which of these belongs to the verbal autopsy and not to the retrospective mortality form?",
+"why": "The verbal autopsy, taught in Module 13, also follows the path to care. The retrospective form gives a first picture of ages and likely causes.",
+"opts": [
+{
+"t": "Questions on how the family sought care and what delayed it",
+"ok": true
+},
+{
+"t": "The child's date of death",
+"ok": false
+},
+{
+"t": "The child's age at death",
+"ok": false
+},
+{
+"t": "The family's view of the cause",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "When is the retrospective mortality form filled in?",
+"why": "Every household is asked about births and deaths. The second form is used only where a child's death is reported.",
+"opts": [
+{
+"t": "During the census, only when a household reports the death of a child under the age the project has set",
+"ok": true
+},
+{
+"t": "At every house",
+"ok": false
+},
+{
+"t": "Only at the end of the project",
+"ok": false
+},
+{
+"t": "Whenever a family is not at home",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "How many retrospective mortality forms are filled in for a household where two young children died in the period?",
+"why": "There is one form for each child who died.",
+"opts": [
+{
+"t": "Two, one for each child",
+"ok": true
+},
+{
+"t": "One for the household",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "One for each member of the family",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "How does section two of the form begin?",
+"why": "The family's own account comes first. Items are ticked afterward, and three direct questions follow.",
+"opts": [
+{
+"t": "By asking the family to tell what happened in their own words, with only the prompt \"Was there anything else?\"",
+"ok": true
+},
+{
+"t": "With a list of diseases to choose from",
+"ok": false
+},
+{
+"t": "With a medical examination",
+"ok": false
+},
+{
+"t": "With questions about money",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "The interviewer writes up to three suspected causes of death. What is this?",
+"why": "For one child it proves nothing. Added up over many deaths, it shows which causes are most common.",
+"opts": [
+{
+"t": "A trained interviewer's judgment, useful as a pattern over many deaths",
+"ok": true
+},
+{
+"t": "A medical diagnosis",
+"ok": false
+},
+{
+"t": "The family's opinion",
+"ok": false
+},
+{
+"t": "A legal finding",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.2"
+],
+"q": "A mother says her child died because of a curse. What does the interviewer write?",
+"why": "The form asks what the family believes. The interviewer's own view goes in a different place on the form.",
+"opts": [
+{
+"t": "What the mother said, in her words",
+"ok": true
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "\"Cause unknown\"",
+"ok": false
+},
+{
+"t": "The interviewer's own opinion in its place",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "Why does the census not give a baseline maternal mortality ratio?",
+"why": "With four or five deaths a year, one more or one fewer changes the ratio greatly. Each death is still recorded and, during the project, reviewed.",
+"opts": [
+{
+"t": "Deaths of mothers are too few in one project area to give a steady figure",
+"ok": true
+},
+{
+"t": "Deaths of mothers are not important",
+"ok": false
+},
+{
+"t": "Families refuse to answer",
+"ok": false
+},
+{
+"t": "The ratio cannot be calculated at all",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "What should a project use as a starting figure for deaths of mothers?",
+"why": "A regional or national ratio, clearly labeled, is more honest than a local ratio built on a handful of deaths.",
+"opts": [
+{
+"t": "The ratio for its region or country from a national survey, with its source named",
+"ok": true
+},
+{
+"t": "A guess",
+"ok": false
+},
+{
+"t": "The child death rate",
+"ok": false
+},
+{
+"t": "Zero",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.5"
+],
+"q": "The maternal mortality ratio is counted for every 100,000 live births, and child rates for every 1,000. Why?",
+"why": "The manual explains that because these deaths are less frequent, the ratio is reported for every 100,000 live births.",
+"opts": [
+{
+"t": "Deaths of mothers happen far less often than deaths of children",
+"ok": true
+},
+{
+"t": "Mothers are counted twice",
+"ok": false
+},
+{
+"t": "It is an old custom with no reason",
+"ok": false
+},
+{
+"t": "Because there are 100,000 mothers in every district",
+"ok": false
+}
+],
+"lesson": "m08-l1",
+"paths": [
+"M"
+]
+},
+{
 "type": "calc",
 "comp": [
 "8.3"
@@ -255,6 +615,366 @@
 }
 ],
 "lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "An area has 25,000 people and a birth rate of 40 for every 1,000 people. How many births are expected in one year?",
+"why": "25,000 x 40 / 1,000 = 1,000 births.",
+"fields": [
+{
+"label": "Expected births in one year",
+"ans": 1000.0,
+"tol": 1.0,
+"unit": "births"
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "An area expects 500 births a year. The infant mortality rate is 60 per 1,000 live births. How many deaths before the first birthday are expected in a year?",
+"why": "500 x 60 / 1,000 = 30 deaths.",
+"fields": [
+{
+"label": "Infant deaths expected in one year",
+"ans": 30.0,
+"tol": 0.5,
+"unit": "deaths"
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.4"
+],
+"q": "An area expects 1,000 births a year. The maternal mortality ratio is 300 per 100,000 live births. How many deaths of mothers are expected in a year?",
+"why": "1,000 x 300 / 100,000 = 3 deaths.",
+"fields": [
+{
+"label": "Deaths of mothers expected in one year",
+"ans": 3.0,
+"tol": 0.2,
+"unit": "deaths"
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.4"
+],
+"q": "Why does Ira Stollak advise turning a ratio into the number of deaths expected in the area?",
+"why": "A number of mothers or children expected to die in a year is easier to picture and plan for than a ratio.",
+"opts": [
+{
+"t": "To make the figure real and concrete for the team",
+"ok": true
+},
+{
+"t": "To make the figure look larger",
+"ok": false
+},
+{
+"t": "Because ratios are always wrong",
+"ok": false
+},
+{
+"t": "To avoid doing verbal autopsies",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.4"
+],
+"q": "After one year a program has recorded 15 child deaths. It expected 50 at the baseline rate. What should the manager do first?",
+"why": "Far fewer deaths than expected may mean lives saved or deaths missed. The Register warns when fewer than half the expected deaths are recorded.",
+"opts": [
+{
+"t": "Check whether deaths are being missed",
+"ok": true
+},
+{
+"t": "Announce that 35 lives were saved",
+"ok": false
+},
+{
+"t": "Lower the baseline",
+"ok": false
+},
+{
+"t": "Stop recording deaths",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "According to the 2005 manual, a study of recalled deaths will usually:",
+"why": "Memory fails, early deaths are confused with stillbirths, and families may not wish to tell a stranger.",
+"opts": [
+{
+"t": "Report fewer deaths than really happened",
+"ok": true
+},
+{
+"t": "Report more deaths than really happened",
+"ok": false
+},
+{
+"t": "Report the exact number",
+"ok": false
+},
+{
+"t": "Report only deaths of adults",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "Which deaths are most often left out when families are asked to recall?",
+"why": "A baby who lived briefly may be reported as born dead, or not mentioned.",
+"opts": [
+{
+"t": "Deaths in the first days of life",
+"ok": true
+},
+{
+"t": "Deaths of children aged four",
+"ok": false
+},
+{
+"t": "Deaths in hospital",
+"ok": false
+},
+{
+"t": "Deaths from injuries",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "A child died at 10 months and the family reports the age as one year. What is the effect?",
+"why": "The death moves from the infant group to the group aged one to four. The infant rate falls and the other rises.",
+"opts": [
+{
+"t": "The death is placed in the wrong age group",
+"ok": true
+},
+{
+"t": "The death is counted twice",
+"ok": false
+},
+{
+"t": "Nothing changes",
+"ok": false
+},
+{
+"t": "The birth is no longer counted",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "Even when recalled numbers are too weak for an exact rate, what do they still show?",
+"why": "The manual says the data are of great use for the pattern of deaths, even if the numbers are not reliable for an exact rate.",
+"opts": [
+{
+"t": "The pattern of deaths by age",
+"ok": true
+},
+{
+"t": "The exact cause of each death",
+"ok": false
+},
+{
+"t": "The national rate",
+"ok": false
+},
+{
+"t": "Nothing of use",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Which sentence reports a baseline honestly?",
+"why": "Give the count, the period, the rate as \"about\", and the caution.",
+"opts": [
+{
+"t": "\"Households reported 54 child deaths among 600 births in the past year, about 90 per 1,000. The true figure may be higher.\"",
+"ok": true
+},
+{
+"t": "\"The child death rate here is exactly 90.\"",
+"ok": false
+},
+{
+"t": "\"This area has the worst child death rate in the country.\"",
+"ok": false
+},
+{
+"t": "\"Our project will cut the rate of 90 by half within a year.\"",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "Two villages reported 3 and 5 child deaths. May the manager say the second village is worse?",
+"why": "With so few deaths, chance alone explains the difference.",
+"opts": [
+{
+"t": "No. The numbers are too small to compare",
+"ok": true
+},
+{
+"t": "Yes. Five is more than three",
+"ok": false
+},
+{
+"t": "Yes, if the leaders ask",
+"ok": false
+},
+{
+"t": "Only in a written report",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "A rate falls from a recalled baseline of 85 to a registered rate of 60 after one year. What is the most accurate statement?",
+"why": "The two figures were measured in different ways, the numbers are small, and other things may have changed.",
+"opts": [
+{
+"t": "It is a hopeful finding that needs more years and a check for missed deaths",
+"ok": true
+},
+{
+"t": "It proves the program saved a third of the children",
+"ok": false
+},
+{
+"t": "It proves the baseline was wrong",
+"ok": false
+},
+{
+"t": "It shows registration does not work",
+"ok": false
+}
+],
+"lesson": "m08-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.7"
+],
+"q": "The Ministry doubts the project's baseline. What did the project in Kenya do?",
+"why": "Data that others can verify for themselves win trust.",
+"opts": [
+{
+"t": "Invited Ministry staff to go door to door with its workers",
+"ok": true
+},
+{
+"t": "Published the figure in a newspaper",
+"ok": false
+},
+{
+"t": "Changed its figure to match official records",
+"ok": false
+},
+{
+"t": "Stopped sharing data",
+"ok": false
+}
+],
+"lesson": "m08-l3",
 "paths": [
 "M"
 ]

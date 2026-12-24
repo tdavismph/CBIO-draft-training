@@ -1,0 +1,274 @@
+comps: 8.1, 8.2, 8.5
+source: Handover note of 22 December 2026, content decisions, as recorded in the task brief: the retrospective mortality study uses the FHI Retrospective Mortality Study Form with neutral wording and the closing prayer line as optional; it is filled in during the census only when a household reports the death of a child under the age the project has set; verbal autopsy (Module 13) is a separate tool; no baseline maternal mortality ratio is taken from the census.
+source: FHI Retrospective Mortality Study Form (Food for the Hungry, Mozambique; project document): the statement of purpose to the family, section 1 (the child and household), section 2 (the illness in the family's own words, items to tick, three questions on the last days, the interviewer's suspected causes) and the closing line.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Measure mortality rates" (pp. 77 to 79): maternal deaths are less frequent than child deaths; views on how many deaths or people are needed for a stable rate; small populations still give useful detail; what measuring deaths means to a community. Chapter 8 also gives the timing of verbal autopsies after a death.
+source: CBIO Lecture Transcripts, Lecture 08, 31:18 (Henry Perry): the baseline as a diagnosis; Lecture 05, 32:35 (KIKOP, Kenya): the project's count of newborn deaths compared with official records; Lecture 07, 10:03: a second round of every household to collect mortality data.
+source: CBIO+ MCH Register user manual (version 0.57), section 7.2: the census form's questions on births and deaths in the last five years.
+source: Zoom meeting of 25 November 2026 (Ira Stollak): turn a ratio into the number of deaths to expect in the area.
+unverified: The period the questions look back over is not fixed by the course decisions. The Register's census form asks about the last five years. Lesson 2 of this module uses twelve months in its examples. The lesson says each project sets the period and the age limit. For review.
+unverified: The table comparing the retrospective form with the verbal autopsy was written for this lesson from the two forms and the 2005 manual. The FHI form itself calls its interview a verbal autopsy.
+unverified: The worked example on maternal deaths (900 births a year and a ratio of 500 per 100,000) uses invented figures to show why the numbers are too small.
+unverified: The advice on how to conduct the interview (offer condolences, allow a pause, do not correct or blame) expands the form's own instructions. The points on blame and on not correcting the family were written for this lesson.
+unverified: The form's suspected causes are the interviewer's judgment and are not a medical diagnosis. The lesson says so. How reliable such judgments are is not discussed in the sources read.
+
+== intro | Welcome and recap
+V: icon | guide
+* Module 7: the census
+* Module 8: the first measure of deaths
+* This lesson: why, when and with which form
+* Next lesson: working out the rates
+N: Welcome to Module 8. This module is for managers.
+In Module 7 you planned and carried out the census. You saw that the census form asks about babies who were born and about children and mothers who have died.
+Module 8 is about what is done with those answers. It has three lessons. This one explains why a program measures deaths at the very start, when a second short form is filled in, what that form asks, and how it differs from the longer interview used later in the project. It also explains why the census does not give a starting figure for deaths of mothers. The second lesson teaches you to work out child death rates by hand. The third shows how to use them and what they can and cannot show.
+A study that looks back at deaths that have already happened is called a retrospective mortality study. Retrospective means looking back. Mortality means deaths.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project begins work today. In three years its manager hopes to tell the community and the funder that fewer children are dying. What must the project have, from the very beginning, to be able to say that?
+MCQ[8.1]: A project hopes to show in three years that fewer children are dying. What must it have from the beginning?
++ A measure of child deaths at the start, to compare with later
+- A larger budget
+- A promise from the Ministry of Health
+- Nothing. The change will be obvious
+! Without a starting figure there is nothing to compare with. The first measure of deaths is called the baseline.
+
+== teach | Why measure deaths at the start
+V: steps | To have a starting point for later comparison ; To see at what ages children die ; To learn the likely causes ; To choose what the project will work on first ; To show the community and the health service what is happening
+* "If you don't know your baseline, you cannot know whether you have made any improvement"
+* A diagnosis comes before a treatment
+* Deaths are the measure that matters most where many die
+N: Why measure deaths before any service has been given?
+Dr. Perry answers with the picture of a doctor and a patient that you met in Module 1. A good doctor examines the patient and makes a diagnosis before choosing a treatment. That takes time, and it may need tests. In CBIO the patient is the community. He puts it plainly. If you do not know what your baseline is, you have no way of knowing whether you have made any improvement.
+The first measure of deaths does five things.
+It gives a starting point. Later rates are compared with it.
+It shows at what ages children die. If most deaths are in the first month of life, the project must begin with newborn babies and their mothers.
+It suggests the likely causes: diarrhea, pneumonia, malaria, problems at birth.
+It guides the choice of what to work on first. Module 9 covers that choice.
+And it shows the community and the health service what is happening. The manual says that when people see the numbers, they stop accepting deaths as fate. In Kenya, official records showed far fewer newborn deaths than the project's door-to-door count. The difference changed how the district saw the problem.
+Dr. Perry calls deaths the most important measure of health in places where more people die than should.
+
+== teach | Looking back, and looking forward
+V: compare | Looking back, at the census: Asks about births and deaths in a past period; Gives a figure at once; Depends on what families remember and are willing to say || Looking forward, during the project: Each birth and death is registered as it happens; Takes a year or more to give a rate; More complete, if every home is visited
+* The census gives the first figure
+* Registration gives the figures that follow
+* A project needs both
+N: There are two ways to learn how many children die.
+One is to look forward. From the first day, every birth and every death is registered as it happens. After a year, you can work out a rate. This is the heart of CBIO, and later modules teach it. Its weakness at the start is time. You must wait a year or more for the first rate, and by then your own work may already have changed it.
+The other is to look back. At the census, each household is asked about births and deaths in a past period. This gives a figure at once, before the project has changed anything. Its weakness is memory, and willingness. Some deaths are not mentioned. Dates are uncertain. The third lesson of this module looks at these limits.
+A project needs both. The look back gives the baseline. The registration that follows gives each later year.
+How far back should the questions go? Each project sets the period. The census form in the CBIO-MCH-Register asks about the last five years. A longer period gives more births and deaths to count, and so a steadier figure. A shorter period is remembered better. The examples in the next lesson use twelve months, to keep the arithmetic simple.
+
+== teach | What is asked at every house, and when the second form is used
+V: steps | At every house: children born alive, stillbirths, and deaths in the period ; If no child has died: go on with the census ; If a child under the set age has died: fill in the retrospective mortality form ; One form for each child who died
+* Every household is asked about births and deaths
+* The second form is used only when a child's death is reported
+* The project sets the age limit
+N: Here is the rule this course follows.
+At every house, the census form asks about the period the project has set. How many children were born alive? Were any babies stillborn? Has any child who was born alive died? Has any woman died in pregnancy, in childbirth or in the weeks after?
+In most households the answer to the question about a child's death is no. The pair goes on with the census.
+When a household reports the death of a child under the age the project has set, the pair fills in a second, short form. This is the retrospective mortality form. One form is filled in for each child who died.
+The project sets the age limit. Many projects use five years, because the main rates for children are for those under five.
+Why not use the longer form at every house? Because it would not be needed in most of them, and because a census that takes too long is done badly.
+Why fill it in during the census, and not later? Because the pair is already there, the family has just spoken of the death, and a second visit to ask again would open the wound twice.
+If the family is not able to talk about it that day, the pair notes the house and returns at a time the family chooses.
+
+== teach | The form: the child and the household
+V: icon | register ; family
+| Section 1 asks | Why |
+| Who answers, and how they are related to the child | The mother's account is usually the fullest |
+| The child's name and sex | To speak of the child by name |
+| Date of birth, date of death, age at death in months | To place the death in the right age group and period |
+| Where the child died | Home, a relative's house, hospital, health post |
+| What the family believes caused the death | Their own view, in their own words |
+| How many children were born before this child, and how many others have died | To recognize families who have lost more than one child |
+N: The form used in this course was written by Food for the Hungry for a project in Mozambique. It has two sections and fits on one sheet.
+It begins with what to say to the family. The interviewer explains the purpose of the conversation: to talk with them about the child who died, and to understand better why he or she died, so that other children's deaths might be prevented. The interviewer offers condolences, which means saying that you are sorry for their loss. And the interviewer tells the family that they may stop for a few minutes at any point.
+Section one is about the child and the household. Who is answering, and how is that person related to the child? What was the child's name? Was the child a boy or a girl? What were the date of birth and the date of death? How old was the child at death, in months? Where did the child die: at home, at a relative's house, in a hospital, at a health post?
+Then comes a question that is easy to pass over and should not be. What do you believe caused your child's death? The family's own view is written down as they give it.
+The section ends with two questions about the mother's other children: how many were born before this child, and how many others have died. A family that has lost more than one child needs particular attention when home visits begin.
+
+== teach | The form: the illness
+V: steps | Ask the family to tell what happened, in their own words ; Ask only: "Was there anything else?" ; Tick what they mentioned ; Ask three questions about the last days: breathing, diarrhea, fever ; Note up to three suspected causes
+* Listen first. Do not suggest answers
+* Three direct questions come afterward
+* The interviewer's view of the cause is a judgment, not a diagnosis
+N: Section two is about the illness that led to the death.
+It opens with one request. Could you tell me about the child's illness that led to death? The interviewer then listens. The form is strict on this point. Let the family tell it in their own words. Do not prompt, except to ask: was there anything else? Keep asking that until they say there was nothing more.
+Only then does the interviewer tick, on a list, the things the family mentioned without being asked. The list includes diarrhea, cough, fever, rash, fits, fast or difficult breathing, measles, a very small or early baby, a difficult birth, an injury, and signs of severe malnutrition.
+Next come three direct questions about the last days before the death. Did the child have fast or difficult breathing? Did the child have diarrhea? Did the child have fever? Each is answered yes, no or do not know.
+Last, the interviewer writes the main causes he or she suspects, choosing no more than three from a short list: diarrhea, pneumonia, malaria, injury, problems of an early birth, a difficult birth, tetanus, measles, malnutrition, a malformation, or another cause.
+Be clear about what this last answer is. It is the judgment of a trained interviewer from a family's account. It is not a medical diagnosis. Added up over many deaths, these judgments show a pattern. For one child they prove nothing.
+The form ends with an optional closing line, which is described at the end of this lesson.
+
+== teach | How to hold this conversation
+V: icon | heart ; talk
+* Say you are sorry, and use the child's name
+* Let the family speak. Allow silence and pauses
+* Never blame, and never correct
+* Speak in private, and keep what you hear in confidence
+N: This is the hardest conversation in the census. Train every pair for it, and choose with care who will hold it.
+Begin by saying that you are sorry. Use the child's name.
+Explain why you ask, and say that the family may stop at any time.
+Speak with the mother where possible. She usually knows most. Ask her whether she would like someone to sit with her.
+Find a private place. Neighbors and children should not be listening.
+Let the family tell the story at their own pace. Allow silence. If someone weeps, stop writing and wait.
+Never blame. Do not say, or show by your face, that the child should have been taken to the clinic sooner. The family has asked itself that question many times.
+Never correct. If the mother says the cause was something you do not believe in, write what she says. The form asks for her view.
+Do not give medical advice about the child who died. If another child in the house is sick now, help that child reach care, as you would at any visit.
+Thank the family. Say what will be done with what they told you: it will be joined with the accounts of other families, without names, to plan how to prevent other deaths.
+Afterward, the pair should have a moment to rest. Supervisors should ask the pairs how they are. Hearing these accounts day after day is heavy.
+
+== teach | This form and the verbal autopsy
+V: compare | Retrospective mortality form: At the census, once; Deaths before the project began; One sheet; Gives a first picture of ages and likely causes || Verbal autopsy (Module 13): After each death during the project; Held within weeks of the death; A longer interview; Also asks how the family sought care, and what delayed it
+* Two tools with two purposes
+* The first gives a starting picture
+* The second, in Module 13, is used to learn from each death and act
+N: Later in this course, in Module 13, you will learn the verbal autopsy. A verbal autopsy is a longer interview with the family after a death, to learn the likely cause and what happened on the way to care. The two tools are related, and they are not the same.
+The retrospective mortality form is used once, at the census. It concerns deaths that happened before the project began. It is one sheet. Its purpose is a first picture: how many children died, at what ages, and of what likely causes.
+The verbal autopsy is used throughout the project, after each death of a child or a mother. The manual says it should be held between one week and one month after the death. It is longer. Besides the illness, it asks how the family recognized the danger, whether and when they decided to seek care, how they reached it, and what care they received. Each verbal autopsy is then discussed, so that the program and the community can act.
+So the first tool measures where you start. The second is a way of learning from every death as you go.
+The Mozambique form uses the words "verbal autopsy" for its own interview. Do not let that confuse you. In this course the name verbal autopsy is kept for the longer tool.
+
+== teach | Why the census gives no starting figure for deaths of mothers
+V: bars | Births in a year = 900 ; Child deaths under five, at 80 per 1,000 = 72 ; Deaths of mothers, at 500 per 100,000 = 5 | in a population of 30,000 (invented example)
+* Deaths of mothers are far fewer than deaths of children
+* With so few, one death more or less changes the figure greatly
+* Record and review every death of a mother. Do not publish a baseline ratio from the census
+N: The census asks whether any woman died in pregnancy, in childbirth or in the weeks after. Yet this course does not use the answers to work out a starting figure for deaths of mothers. Why not?
+The measure for mothers is the maternal mortality ratio. It is the number of mothers' deaths for every one hundred thousand live births. The manual explains why it is counted for every hundred thousand, and not for every thousand. Deaths of mothers happen far less often than deaths of children.
+Look at an example, with invented figures. A population of thirty thousand has about nine hundred births a year. If eighty of every thousand children die before the age of five, that is about seventy-two child deaths. If the ratio for mothers is five hundred, that is four or five mothers' deaths.
+Four or five is too few to make a steady figure. One death more or one fewer changes the ratio by a fifth. The manual reports that some experts want populations of a hundred thousand or more before such a ratio is worked out.
+This does not make those deaths less important. Each one is recorded. During the project, each is reviewed with a verbal autopsy. Over several years the count becomes meaningful. For a starting figure, use the ratio for your region or country from a national survey, and say where it comes from.
+Ira Stollak suggests one more step. Turn the ratio into people. With this ratio and this many births, how many mothers would we expect to lose in a year? The third lesson shows how.
+
+== practice | Practice: which tool?
+V: icon | question
+N: Sort each statement. Does it describe the retrospective mortality form used at the census, or the verbal autopsy used during the project?
+SORT[8.1]: Retrospective mortality form, or verbal autopsy?
+@ Retrospective mortality form, at the census | Verbal autopsy, during the project
+A: Used once, at the start
+A: About deaths that happened before the project began
+A: Fits on one sheet
+A: Gives a first picture of ages at death and likely causes
+B: Held within weeks of each death
+B: Asks how the family sought care and what delayed it
+B: Followed by a discussion of what to change
+B: Used for deaths of mothers as well as children
+! The retrospective form measures where the project starts. The verbal autopsy, taught in Module 13, is used after each death during the project to learn and to act.
+MCQ[8.2]: A census pair has asked a household about births and deaths. No child has died in the period. What does the pair do?
++ Goes on with the census. The retrospective mortality form is not used
+- Fills in the retrospective mortality form anyway
+- Asks the neighbors whether a child died
+- Asks again until a death is reported
+! The second form is filled in only when a household reports the death of a child under the age the project has set.
+
+== practice | Practice: at a house where a child has died
+V: scene | visit
+N: A census pair is at a house. The mother has said that her son died last year, at eight months. Choose what the interviewer does.
+SCEN[8.2]: The conversation
+# start: The mother has answered the census questions. She has just said that her son died last year. She looks down. :: Mother :: "He was called Daniel. He was eight months old."
+> Say you are sorry, explain why you would like to ask about Daniel, and ask whether she is willing to talk now -> ask
+> Open the second form and begin with the date of death -> form
+> Thank her and move to the next house, to spare her -> skip
+# form (bad): She answers in single words :: You have treated her son as a line on a form. The answers are short and some are guesses. The pair has the dates and has lost her trust.
+# skip (bad): Daniel is not counted :: You meant to be kind. But this death will be missing from the picture of why children die here, and the mother was not given the choice to speak.
+# ask: She nods, and begins to tell you about a cough that would not stop :: Mother :: "My husband's mother said it was because I went to the river. Do you think that is why?"
+> Explain that a cough like that is pneumonia and that the river had nothing to do with it -> correct
+> Write down what the family believes, say that you are sorry she has carried that worry, and ask: "Was there anything else?" -> listen
+# correct (bad): She falls silent :: You may be right about the illness. The form asked for the family's own view, and you have told her that her family is wrong. She says little more.
+# listen (good): She tells the rest :: She describes fast breathing and fever in the last days. You tick what she mentioned, ask the three questions, and thank her. Her account will be joined with others, without names. She asks you to come back when the project begins.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations pairs meet.
+W: What if the mother is not at home and another relative offers to answer? || A grandmother, father or aunt may answer if the family agrees, and the form records who it was. If the relative knows little of the illness, note the house and return when the mother is there.
+W: What if the family does not know the date of death? || Use the calendar of local events, as for a date of birth. Record the age at death in months as well as you can. An uncertain date is better than a missing death.
+W: What if a child in the same house is sick today? || Stop the interview if you need to. Help the family get the child to care, as you would at any visit. Finish the form another day.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[8.1]: What does "retrospective" mean in "retrospective mortality study"?
++ Looking back at deaths that have already happened
+- Looking forward to future deaths
+- A study done by a hospital
+- A study of adults only
+! The study asks about deaths in a past period, at the time of the census.
+MCQ[8.1]: Why does a project measure deaths before it has given any service?
++ To have a starting point, and to learn at what ages and of what causes children die
+- To delay the start of services
+- To satisfy the tablet supplier
+- To count the staff
+! The baseline is the diagnosis. Later rates are compared with it, and it guides what the project works on first.
+MCQ[8.1]: What is the weakness of waiting to register deaths as they happen, as the only measure?
++ It takes a year or more to give a first rate, and the project may already have changed it
+- It is less accurate than memory
+- It cannot be done on a tablet
+- It counts stillbirths as deaths
+! Registration is the more complete method. It cannot give a figure for the time before the project.
+MCQ[8.1]: Which of these belongs to the verbal autopsy and not to the retrospective mortality form?
++ Questions on how the family sought care and what delayed it
+- The child's date of death
+- The child's age at death
+- The family's view of the cause
+! The verbal autopsy, taught in Module 13, also follows the path to care. The retrospective form gives a first picture of ages and likely causes.
+MCQ[8.2]: When is the retrospective mortality form filled in?
++ During the census, only when a household reports the death of a child under the age the project has set
+- At every house
+- Only at the end of the project
+- Whenever a family is not at home
+! Every household is asked about births and deaths. The second form is used only where a child's death is reported.
+MCQ[8.2]: How many retrospective mortality forms are filled in for a household where two young children died in the period?
++ Two, one for each child
+- One for the household
+- None
+- One for each member of the family
+! There is one form for each child who died.
+MCQ[8.2]: How does section two of the form begin?
++ By asking the family to tell what happened in their own words, with only the prompt "Was there anything else?"
+- With a list of diseases to choose from
+- With a medical examination
+- With questions about money
+! The family's own account comes first. Items are ticked afterward, and three direct questions follow.
+MCQ[8.2]: The interviewer writes up to three suspected causes of death. What is this?
++ A trained interviewer's judgment, useful as a pattern over many deaths
+- A medical diagnosis
+- The family's opinion
+- A legal finding
+! For one child it proves nothing. Added up over many deaths, it shows which causes are most common.
+MCQ[8.2]: A mother says her child died because of a curse. What does the interviewer write?
++ What the mother said, in her words
+- Nothing
+- "Cause unknown"
+- The interviewer's own opinion in its place
+! The form asks what the family believes. The interviewer's own view goes in a different place on the form.
+MCQ[8.5]: Why does the census not give a baseline maternal mortality ratio?
++ Deaths of mothers are too few in one project area to give a steady figure
+- Deaths of mothers are not important
+- Families refuse to answer
+- The ratio cannot be calculated at all
+! With four or five deaths a year, one more or one fewer changes the ratio greatly. Each death is still recorded and, during the project, reviewed.
+MCQ[8.5]: What should a project use as a starting figure for deaths of mothers?
++ The ratio for its region or country from a national survey, with its source named
+- A guess
+- The child death rate
+- Zero
+! A regional or national ratio, clearly labeled, is more honest than a local ratio built on a handful of deaths.
+MCQ[8.5]: The maternal mortality ratio is counted for every 100,000 live births, and child rates for every 1,000. Why?
++ Deaths of mothers happen far less often than deaths of children
+- Mothers are counted twice
+- It is an old custom with no reason
+- Because there are 100,000 mothers in every district
+! The manual explains that because these deaths are less frequent, the ratio is reported for every 100,000 live births.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 8 has the rule for when the second form is used, the contents of the form, the table comparing it with the verbal autopsy, and the points for holding the conversation.
+In the next lesson you will take the births and deaths from the census and work out four child death rates by hand.
+
+== faith | Faith content
+N: The form from Mozambique was written by a Christian organization. Its last line reads: "Please offer to pray for the family during your visit."
+In this course that line is optional. Each project decides whether to keep it.
+If your project keeps it, three points apply. The offer is made at the end, after the questions, and never as a condition of the visit. It is an offer. The family may accept or decline, and either answer is respected. And the prayer should fit the family's own faith. Where the interviewer and the family do not share a faith, a moment of silence, or simple words of sympathy, may be more fitting.
+Many families in mourning welcome prayer from a visitor. Some do not. Asking first is the mark of respect in both cases.

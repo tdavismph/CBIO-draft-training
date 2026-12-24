@@ -101,13 +101,13 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut2
 
 ### Module 8: Baseline mortality (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m08-l1 | Why count deaths, and the retrospective mortality study | M | not started | none |
+| m08-l1 | Why count deaths, and the retrospective mortality study | M | checked | none |
 | m08-l2 | Calculating baseline child mortality rates by hand | M | checked | none |
-| m08-l3 | Using the rates: expected deaths and what the baseline can show | M | not started | none |
+| m08-l3 | Using the rates: expected deaths and what the baseline can show | M | checked | none |
 
 ### Module 9: Interventions and plan (Level 2)
 

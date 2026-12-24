@@ -180,5 +180,17 @@
  },
  "ut2": {
   "status": "checked"
+ },
+ "m08-l1": {
+  "status": "checked"
+ },
+ "m08-l3": {
+  "status": "checked"
+ },
+ "mod08": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done",
+  "bank": "done"
  }
 }
