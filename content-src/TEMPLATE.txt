@@ -1,0 +1,72 @@
+// Lesson template. Copy to content-src/lessons/<lesson id>.txt and fill in. Lines starting with // are comments.
+// Build with: python3 tools/build_lessons.py <lesson id>
+comps: 1.1, 1.2
+source: Document title, section or page
+unverified: A statement that could not be confirmed, with where it appears
+
+== intro | Welcome and recap
+V: icon | guide
+* What this lesson covers (2 to 4 short points)
+N: The guide greets the learner, recalls the last lesson in two or three sentences, and says what this lesson covers.
+
+== try | Try it first
+N: Set a problem the learner can attempt with what they already know. Say that a wrong answer costs nothing.
+MCQ[1.1]: The question
++ The keyed answer
+- A plausible wrong answer
+- A plausible wrong answer
+! Why the keyed answer is right, in one or two sentences.
+
+== teach | Title of a teaching slide
+V: steps | First step ; Second step ; Third step
+* On-screen point
+* On-screen point
+N: About 150 to 250 words of narration. Define each term on first use.
+
+== practice | Practice
+N: Say what to do.
+// One of: MCQ, ORDER, MATCH, SORT, CALC, SCEN, ASSIGN, FLIP. See the examples below.
+ORDER[1.2]: Put the steps in order.
+1. First
+2. Second
+3. Third
+! Why this order.
+
+== whatif | What if?
+N: Introduce the field problems.
+W: What if nobody is at home? || Record a call-back and return at a different time of day.
+
+== check | Knowledge check
+draw: 5
+N: Tell the learner the pass mark (80%) and that a retry brings different questions.
+MCQ[1.1]: Bank item 1
++ Right
+- Wrong
+- Wrong
+! Explanation.
+
+== jobaid | Job aid
+N: Name the job aid and what it summarises.
+
+// Optional. Never scored.
+== faith | Faith content
+N: Text shown only after the learner presses "See Faith content".
+
+// ---- Activity syntax ----
+// MATCH[2.1]: Prompt             SORT[1.7]: Prompt                 CALC[8.3]: Prompt
+// left => right                  @ Category A | Category B         ? Label = 85.7 ~ 0.5 | unit
+// ! explanation                  A: item for the first category    ! worked solution
+//                                B: item for the second category
+// SCEN[6.3]: Title
+// # start: context :: speaker :: "what the speaker says"
+// > a choice -> nodeA
+// > another choice -> nodeB
+// # nodeA (bad): Title :: what happens
+// # nodeB (good): Title :: what happens
+// ASSIGN[3.8]: Prompt            FLIP[9.1]: Prompt                 Tables: lines starting with |
+// min: 30                        question => answer => note        | Column | Column |
+// = Model answer                                                   | value | value |
+// - Rubric line
+// CHW answer buttons may carry a picture: + {house} Every home
+// Visuals (V:): icon | name ; steps | a ; b ; c ; cycle | a ; b ; c ; cascade | a ; b ; c ; bars | label=number ; label=number | unit ;
+//               compare | Left title: a, b || Right title: c, d ; formula | text ; scene | name

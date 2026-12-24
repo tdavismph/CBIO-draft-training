@@ -1,0 +1,428 @@
+#!/usr/bin/env python3
+"""Compile lesson source files (content-src/) into the English language files the player reads (docs/content/en/).
+
+The site needs no build step: the JSON written here is committed. Run after editing a source file:
+    python3 tools/build_lessons.py            # everything
+    python3 tools/build_lessons.py m01-l1     # one lesson, plus the course file
+
+Source format: see content-src/TEMPLATE.txt and STYLE.md.
+"""
+import json, os, re, sys, hashlib, html
+sys.path.insert(0, os.path.dirname(__file__))
+from course_def import MODULES, LESSONS, LEVELS, UNIT_TESTS, EXTRAS
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "content-src")
+OUT = os.path.join(ROOT, "docs", "content", "en")
+SECTIONS = ["intro", "try", "teach", "practice", "whatif", "check", "jobaid", "faith"]
+ACT = re.compile(r"^(MCQ|ORDER|MATCH|SORT|CALC|SCEN|ASSIGN|FLIP|POLL)(?:\[([^\]]*)\])?:\s*(.*)$")
+
+
+class SrcError(Exception):
+    pass
+
+
+def parse_activity(kind, comp, head, lines, where):
+    a = {"type": kind.lower(), "comp": [c.strip() for c in comp.split(",") if c.strip()] if comp else [], "q": head.strip()}
+    body = [l.rstrip() for l in lines if l.strip()]
+    expl = [l[1:].strip() for l in body if l.startswith("!")]
+    a["why"] = " ".join(expl)
+    body = [l for l in body if not l.startswith("!")]
+    if kind == "MCQ":
+        a["opts"] = []
+        for l in body:
+            if l[0] in "+-":
+                t = l[1:].strip()
+                ic = re.match(r"\{(\w+)\}\s*(.*)", t)
+                o = {"t": ic.group(2) if ic else t, "ok": l[0] == "+"}
+                if ic:
+                    o["icon"] = ic.group(1)
+                a["opts"].append(o)
+            else:
+                raise SrcError("%s: MCQ line not understood: %s" % (where, l))
+        if sum(o["ok"] for o in a["opts"]) != 1 or len(a["opts"]) < 2:
+            raise SrcError("%s: MCQ needs exactly one + option and at least one - option: %s" % (where, head))
+    elif kind == "ORDER":
+        a["steps"] = [re.sub(r"^\d+[.)]\s*", "", l) for l in body]
+        if len(a["steps"]) < 3:
+            raise SrcError("%s: ORDER needs 3 or more steps" % where)
+    elif kind == "MATCH":
+        a["pairs"] = []
+        for l in body:
+            if "=>" not in l:
+                raise SrcError("%s: MATCH line needs '=>': %s" % (where, l))
+            x, y = l.split("=>", 1)
+            a["pairs"].append([x.strip(), y.strip()])
+    elif kind == "SORT":
+        cats = [l for l in body if l.startswith("@")]
+        if len(cats) != 1:
+            raise SrcError("%s: SORT needs one @ line of categories" % where)
+        a["cats"] = [c.strip() for c in cats[0][1:].split("|")]
+        a["items"] = []
+        for l in body:
+            if l.startswith("@"):
+                continue
+            m = re.match(r"^([A-Z]):\s*(.*)$", l)
+            if not m:
+                raise SrcError("%s: SORT item needs 'A: text': %s" % (where, l))
+            idx = ord(m.group(1)) - 65
+            if idx >= len(a["cats"]):
+                raise SrcError("%s: SORT item category out of range: %s" % (where, l))
+            a["items"].append([m.group(2).strip(), idx])
+    elif kind == "CALC":
+        a["fields"] = []
+        for l in body:
+            m = re.match(r"^\?\s*(.*?)\s*=\s*(-?[\d.,]+)\s*(?:~\s*([\d.]+))?\s*(?:\|\s*(.*))?$", l)
+            if not m:
+                raise SrcError("%s: CALC field needs '? label = number ~ tolerance | unit': %s" % (where, l))
+            a["fields"].append({"label": m.group(1), "ans": float(m.group(2).replace(",", "")), "tol": float(m.group(3) or 0), "unit": (m.group(4) or "").strip()})
+        if not a["fields"]:
+            raise SrcError("%s: CALC needs at least one field" % where)
+    elif kind == "SCEN":
+        nodes, cur = {}, None
+        for l in body:
+            m = re.match(r"^#\s*(\w+)\s*(?:\((good|bad)\))?\s*:\s*(.*)$", l)
+            if m:
+                parts = [p.strip() for p in m.group(3).split("::")]
+                cur = {"id": m.group(1)}
+                if m.group(2):
+                    cur["end"] = m.group(2)
+                    cur["title"] = parts[0]
+                    cur["text"] = parts[1] if len(parts) > 1 else ""
+                else:
+                    cur["ctx"] = parts[0]
+                    cur["who"] = parts[1] if len(parts) > 1 else ""
+                    cur["say"] = parts[2] if len(parts) > 2 else ""
+                    cur["ch"] = []
+                nodes[cur["id"]] = cur
+            elif l.startswith(">") and cur is not None and "ch" in cur:
+                m2 = re.match(r"^>\s*(.*?)\s*->\s*(\w+)\s*$", l)
+                if not m2:
+                    raise SrcError("%s: SCEN choice needs '> text -> node': %s" % (where, l))
+                cur["ch"].append([m2.group(1), m2.group(2)])
+            else:
+                raise SrcError("%s: SCEN line not understood: %s" % (where, l))
+        if "start" not in nodes:
+            raise SrcError("%s: SCEN needs a node called start" % where)
+        for n in nodes.values():
+            for c in n.get("ch", []):
+                if c[1] not in nodes:
+                    raise SrcError("%s: SCEN choice points to missing node %s" % (where, c[1]))
+        if not any(n.get("end") == "good" for n in nodes.values()):
+            raise SrcError("%s: SCEN needs a (good) ending" % where)
+        a["nodes"] = nodes
+    elif kind == "ASSIGN":
+        a["model"] = " ".join(l[1:].strip() for l in body if l.startswith("="))
+        a["rubric"] = [l[1:].strip() for l in body if l.startswith("-")]
+        mm = [l for l in body if l.startswith("min:")]
+        a["min"] = int(mm[0].split(":")[1]) if mm else 25
+        if not a["model"] or not a["rubric"]:
+            raise SrcError("%s: ASSIGN needs a model answer (=) and rubric lines (-)" % where)
+    elif kind == "FLIP":
+        a["cards"] = []
+        for l in body:
+            p = [x.strip() for x in l.split("=>")]
+            if len(p) < 2:
+                raise SrcError("%s: FLIP line needs 'question => answer => note': %s" % (where, l))
+            a["cards"].append(p + [""] * (3 - len(p)))
+    elif kind == "POLL":
+        a["levels"] = [l[1:].strip().split("=>")[0].strip() for l in body if l.startswith("-")]
+        a["tips"] = [(l.split("=>", 1)[1].strip() if "=>" in l else "") for l in body if l.startswith("-")]
+    return a
+
+
+def parse_lesson(path):
+    lid = os.path.basename(path)[:-4]
+    raw = open(path, encoding="utf8").read().split("\n")
+    L = {"id": lid, "comps": [], "sources": [], "unverified": [], "slides": []}
+    i = 0
+    while i < len(raw) and not raw[i].startswith("=="):
+        l = raw[i].strip()
+        i += 1
+        if not l or l.startswith("//"):
+            continue
+        m = re.match(r"^(\w+):\s*(.*)$", l)
+        if not m:
+            raise SrcError("%s: header line not understood: %s" % (lid, l))
+        k, v = m.group(1), m.group(2)
+        if k == "comps":
+            L["comps"] = [c.strip() for c in v.split(",") if c.strip()]
+        elif k == "source":
+            L["sources"].append(v)
+        elif k == "unverified":
+            L["unverified"].append(v)
+        elif k in ("title", "draw", "minutes"):
+            L[k] = v
+        elif k == "id":
+            if v != lid:
+                raise SrcError("%s: id in file is %s" % (lid, v))
+        else:
+            raise SrcError("%s: unknown header key %s" % (lid, k))
+    slide, mode, buf, act = None, None, [], None
+    n = 0
+
+    def flush():
+        nonlocal mode, buf, act
+        if slide is None:
+            return
+        if mode == "N":
+            slide["nar"] = (slide.get("nar", "") + "\n" + "\n".join(buf)).strip()
+        elif mode == "C":
+            slide["cap"] = " ".join(b.strip() for b in buf).strip()
+        elif mode == "act":
+            slide["acts"].append(parse_activity(act[0], act[1], act[2], buf, "%s %s" % (lid, slide["id"])))
+        mode, buf, act = None, [], None
+
+    while i < len(raw):
+        l = raw[i]
+        i += 1
+        if l.startswith("=="):
+            flush()
+            m = re.match(r"^==\s*(\w+)\s*\|\s*(.*)$", l)
+            if not m or m.group(1) not in SECTIONS:
+                raise SrcError("%s: slide header not understood: %s" % (lid, l))
+            n += 1
+            slide = {"id": "s%02d" % n, "sec": m.group(1), "title": m.group(2).strip(), "points": [], "acts": [], "whatif": []}
+            L["slides"].append(slide)
+            continue
+        if slide is None:
+            continue
+        s = l.strip()
+        if s.startswith("//"):
+            continue
+        am = ACT.match(s)
+        if am:
+            flush()
+            mode, act, buf = "act", (am.group(1), am.group(2) or "", am.group(3)), []
+            continue
+        if mode == "act":
+            if s == "":
+                flush()
+            else:
+                buf.append(s)
+            continue
+        if s.startswith("N:"):
+            flush()
+            mode, buf = "N", [s[2:].strip()]
+        elif s.startswith("C:"):
+            flush()
+            mode, buf = "C", [s[2:].strip()]
+        elif s.startswith("* "):
+            flush()
+            slide["points"].append(s[2:].strip())
+        elif s.startswith("V:"):
+            flush()
+            p = [x.strip() for x in s[2:].split("|")]
+            slide["visual"] = {"type": p[0], "args": p[1:]}
+        elif s.startswith("W:"):
+            flush()
+            p = s[2:].split("||")
+            if len(p) != 2:
+                raise SrcError("%s %s: W: needs 'question || answer'" % (lid, slide["id"]))
+            slide["whatif"].append({"q": p[0].strip(), "a": p[1].strip()})
+        elif s.startswith("|"):
+            flush()
+            slide.setdefault("table", []).append([c.strip() for c in s.strip("|").split("|")])
+        elif s.startswith("draw:"):
+            flush()
+            slide["draw"] = int(s.split(":")[1])
+        elif mode in ("N", "C"):
+            buf.append(s)
+        elif s:
+            raise SrcError("%s %s: line not understood: %s" % (lid, slide["id"], s[:80]))
+    flush()
+    for sl in L["slides"]:
+        if "nar" not in sl and sl["sec"] not in ("jobaid",):
+            raise SrcError("%s %s: slide has no narration (N:)" % (lid, sl["id"]))
+        sl["nar"] = re.sub(r"\n{2,}", "\n\n", sl.get("nar", "")).strip()
+        for k in ("points", "acts", "whatif"):
+            if not sl[k]:
+                del sl[k]
+    return L
+
+
+def strip_text(t):
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def md_to_html(md):
+    """Small markdown subset: #, ##, ###, lists, tables, paragraphs, **bold**, checkboxes."""
+    out, i, lines = [], 0, md.split("\n")
+
+    def inl(t):
+        t = html.escape(t, quote=False)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+        t = t.replace("[ ]", '<span class="box"></span>')
+        return t
+    while i < len(lines):
+        l = lines[i]
+        if not l.strip():
+            i += 1
+            continue
+        m = re.match(r"^(#{1,4})\s+(.*)$", l)
+        if m:
+            out.append("<h%d>%s</h%d>" % (len(m.group(1)), inl(m.group(2)), len(m.group(1))))
+            i += 1
+        elif l.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                if not re.match(r"^\|[\s:|-]+\|$", lines[i]):
+                    rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            h = "<table><thead><tr>" + "".join("<th>%s</th>" % inl(c) for c in rows[0]) + "</tr></thead><tbody>"
+            for r in rows[1:]:
+                h += "<tr>" + "".join("<td>%s</td>" % inl(c) for c in r) + "</tr>"
+            out.append(h + "</tbody></table>")
+        elif re.match(r"^(\d+\.|-)\s+", l):
+            tag = "ol" if re.match(r"^\d+\.", l) else "ul"
+            items = []
+            while i < len(lines) and re.match(r"^(\d+\.|-)\s+", lines[i]):
+                items.append("<li>%s</li>" % inl(re.sub(r"^(\d+\.|-)\s+", "", lines[i])))
+                i += 1
+            out.append("<%s>%s</%s>" % (tag, "".join(items), tag))
+        elif l.strip() == "---":
+            out.append('<div class="pagebreak"></div>')
+            i += 1
+        else:
+            p = []
+            while i < len(lines) and lines[i].strip() and not re.match(r"^(#|\||\d+\.\s|-\s|---$)", lines[i]):
+                p.append(lines[i].strip())
+                i += 1
+            out.append("<p>%s</p>" % inl(" ".join(p)))
+    return "\n".join(out)
+
+
+PRINT_TMPL = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><link rel="stylesheet" href="print.css"></head><body><header class="ph"><div class="logo">CBIO-IGH logo (placeholder)</div><div class="pt">CBIO+ course, draft. %s</div><div class="logo">IGHA logo (placeholder)</div></header><main>%s</main><footer class="pf">Draft for review. Not for distribution. <a href="../index.html">Back to the course</a> <button onclick="window.print()">Print</button></footer></body></html>"""
+
+
+def build_print():
+    src = os.path.join(SRC, "print")
+    out = os.path.join(ROOT, "docs", "print")
+    os.makedirs(out, exist_ok=True)
+    idx = []
+    if not os.path.isdir(src):
+        return idx
+    for f in sorted(os.listdir(src)):
+        if not f.endswith(".md"):
+            continue
+        md = open(os.path.join(src, f), encoding="utf8").read()
+        title = re.search(r"^#\s+(.*)$", md, re.M).group(1)
+        kind = f.split("-")[0]
+        open(os.path.join(out, f[:-3] + ".html"), "w", encoding="utf8").write(PRINT_TMPL % (html.escape(title), html.escape(title), md_to_html(md)))
+        idx.append({"file": f[:-3] + ".html", "title": title, "kind": kind})
+    return idx
+
+
+def main():
+    only = sys.argv[1:]
+    os.makedirs(os.path.join(OUT, "lessons"), exist_ok=True)
+    os.makedirs(os.path.join(OUT, "bank"), exist_ok=True)
+    os.makedirs(os.path.join(OUT, "tests"), exist_ok=True)
+    meta = {l[0]: l for l in LESSONS}
+    built, errors = {}, []
+    ldir = os.path.join(SRC, "lessons")
+    for f in sorted(os.listdir(ldir)) if os.path.isdir(ldir) else []:
+        if not f.endswith(".txt"):
+            continue
+        lid = f[:-4]
+        if lid not in meta and lid != "values":
+            errors.append("unknown lesson file " + f)
+            continue
+        try:
+            L = parse_lesson(os.path.join(ldir, f))
+        except SrcError as e:
+            errors.append(str(e))
+            continue
+        if lid in meta:
+            _, mod, title, paths, kind = meta[lid]
+        else:
+            mod, title, paths, kind = 1, "Optional lesson: the values behind CBIO+", "MN", "std"
+        L.update({"module": mod, "title": L.get("title", title), "paths": list(paths), "kind": kind})
+        words = sum(len(strip_text(s.get("nar", "")).split()) for s in L["slides"])
+        L["words"] = words
+        built[lid] = L
+        if not only or lid in only:
+            json.dump(L, open(os.path.join(OUT, "lessons", lid + ".json"), "w", encoding="utf8"), ensure_ascii=False, indent=0)
+    # unit tests
+    tests = {}
+    tdir = os.path.join(SRC, "tests")
+    for f in sorted(os.listdir(tdir)) if os.path.isdir(tdir) else []:
+        if not f.endswith(".txt"):
+            continue
+        try:
+            T = parse_lesson(os.path.join(tdir, f))
+        except SrcError as e:
+            errors.append(str(e))
+            continue
+        tid = f[:-4]
+        items = [a for s in T["slides"] for a in s.get("acts", [])]
+        tests[tid] = {"id": tid, "title": UNIT_TESTS.get(tid, (T.get("title", tid),))[0], "draw": int(T.get("draw", 8)), "items": items, "intro": T["slides"][0].get("nar", "") if T["slides"] else ""}
+        json.dump(tests[tid], open(os.path.join(OUT, "tests", tid + ".json"), "w", encoding="utf8"), ensure_ascii=False, indent=0)
+    # module banks (for reviewers) and bank index for the final assessment
+    bank = {}
+    for lid, L in built.items():
+        for s in L["slides"]:
+            if s["sec"] == "check":
+                for a in s.get("acts", []):
+                    bank.setdefault(L["module"], []).append(dict(a, lesson=lid, paths=L["paths"]))
+    for mod, items in bank.items():
+        json.dump(items, open(os.path.join(OUT, "bank", "m%02d.json" % mod), "w", encoding="utf8"), ensure_ascii=False, indent=0)
+    # glossary
+    gpath = os.path.join(SRC, "glossary.txt")
+    if os.path.exists(gpath):
+        G = []
+        for l in open(gpath, encoding="utf8"):
+            if "::" in l:
+                t, d = l.split("::", 1)
+                G.append({"term": t.strip(), "def": d.strip()})
+        G.sort(key=lambda g: g["term"].lower())
+        json.dump(G, open(os.path.join(OUT, "glossary.json"), "w", encoding="utf8"), ensure_ascii=False, indent=0)
+        os.makedirs(os.path.join(ROOT, "content"), exist_ok=True)
+        json.dump(G, open(os.path.join(ROOT, "content", "glossary.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
+    prints = build_print()
+    # course file
+    audio_dir = os.path.join(ROOT, "docs", "audio", "en")
+    course = {"levels": LEVELS, "modules": [], "tests": {k: {"title": v[0], "modules": v[1], "built": k in tests} for k, v in UNIT_TESTS.items()}, "print": prints,
+              "ui": json.load(open(os.path.join(SRC, "ui.json"), encoding="utf8")) if os.path.exists(os.path.join(SRC, "ui.json")) else {}}
+    for num, title, short, level, opt, paths, ut in MODULES:
+        m = {"n": num, "title": title, "short": short, "level": level, "opt": opt, "paths": list(paths), "test": ut, "lessons": []}
+        for lid, mod, lt, lp, kind in LESSONS:
+            if mod != num:
+                continue
+            b = built.get(lid)
+            e = {"id": lid, "title": lt, "paths": list(lp), "kind": kind, "built": bool(b)}
+            if b:
+                e["slides"] = len(b["slides"])
+                e["words"] = b["words"]
+                ad = os.path.join(audio_dir, lid)
+                e["audio"] = sorted(x[:-4] for x in os.listdir(ad) if x.endswith(".mp3")) if os.path.isdir(ad) else []
+                e["bankModule"] = mod
+            m["lessons"].append(e)
+        course["modules"].append(m)
+    if "values" in built:
+        ad = os.path.join(audio_dir, "values")
+        course["values"] = {"id": "values", "title": built["values"]["title"], "built": True, "slides": len(built["values"]["slides"]),
+                            "audio": sorted(x[:-4] for x in os.listdir(ad) if x.endswith(".mp3")) if os.path.isdir(ad) else []}
+    clips = os.path.join(SRC, "clips.json")
+    if os.path.exists(clips):
+        course["clips"] = json.load(open(clips, encoding="utf8"))
+    ver = hashlib.sha1(json.dumps(course, sort_keys=True).encode()).hexdigest()[:10]
+    course["version"] = ver
+    json.dump(course, open(os.path.join(OUT, "course.json"), "w", encoding="utf8"), ensure_ascii=False, indent=0)
+    # offline file list for the CHW path
+    files = ["./", "index.html", "app.css", "app.js", "content/en/course.json", "content/en/glossary.json"]
+    for lid, mod, lt, lp, kind in LESSONS:
+        if kind == "chw" and lid in built:
+            files.append("content/en/lessons/%s.json" % lid)
+            ad = os.path.join(audio_dir, lid)
+            if os.path.isdir(ad):
+                files += ["audio/en/%s/%s" % (lid, x) for x in sorted(os.listdir(ad)) if x.endswith(".mp3")]
+    json.dump({"version": ver, "files": files}, open(os.path.join(ROOT, "docs", "offline-chw.json"), "w"), indent=0)
+    print("built %d lessons, %d tests, %d print pages; course version %s" % (len(built), len(tests), len(prints), ver))
+    for e in errors:
+        print("ERROR:", e)
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
