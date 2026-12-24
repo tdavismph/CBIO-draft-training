@@ -470,158 +470,64 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.2"
 ],
 "q": "What is the largest number of households for one volunteer?",
 "why": "Many programs find that 10 to 12 works best. This course plans for about 8 to 15.",
-"opts": [
+"fields": [
 {
-"t": "15",
-"ok": true
-},
-{
-"t": "30",
-"ok": false
-},
-{
-"t": "50",
-"ok": false
-},
-{
-"t": "100",
-"ok": false
+"pre": "No more than",
+"post": "households.",
+"ans": [
+"15"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "15.2"
 ],
-"q": "How many volunteers should a Care Group have?",
-"why": "Enough for discussion, and few enough for each to practise.",
-"opts": [
-{
-"t": "6 to 16",
-"ok": true
-},
-{
-"t": "2 to 4",
-"ok": false
-},
-{
-"t": "20 to 30",
-"ok": false
-},
-{
-"t": "Any number",
-"ok": false
-}
+"q": "Match each Care Group criterion to its standard.",
+"why": "A program that keeps to these standards, and records attendance and vital events, can call itself a Care Group program.",
+"pairs": [
+[
+"Volunteers in one Care Group",
+"6 to 16"
+],
+[
+"Length of a Care Group meeting",
+"No more than two hours"
+],
+[
+"Contact with each household",
+"At least once a month, and better twice"
+],
+[
+"Who chooses the volunteers",
+"The women they will serve, or local leaders"
+]
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.2"
 ],
 "q": "What is the largest number of Care Groups for one CHW?",
 "why": "About 150 volunteers is as many as she can know and be trusted by.",
-"opts": [
+"fields": [
 {
-"t": "9",
-"ok": true
-},
-{
-"t": "3",
-"ok": false
-},
-{
-"t": "15",
-"ok": false
-},
-{
-"t": "25",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"15.2"
+"pre": "No more than",
+"post": "Care Groups.",
+"ans": [
+"9"
 ],
-"q": "How long may a Care Group meeting last?",
-"why": "Short meetings respect the volunteer's time and keep attendance up.",
-"opts": [
-{
-"t": "No more than two hours",
-"ok": true
-},
-{
-"t": "No more than half a day",
-"ok": false
-},
-{
-"t": "No more than a full day",
-"ok": false
-},
-{
-"t": "As long as it takes",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"15.2"
-],
-"q": "How often should each household be contacted?",
-"why": "The program aims at every household and measures that at least 80 of 100 are reached each month.",
-"opts": [
-{
-"t": "At least once a month, and better twice",
-"ok": true
-},
-{
-"t": "At least once a year",
-"ok": false
-},
-{
-"t": "At least once a quarter",
-"ok": false
-},
-{
-"t": "Whenever a child is ill",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"15.2"
-],
-"q": "Who should choose the volunteers?",
-"why": "Volunteers chosen by their neighbors are accepted, and stay.",
-"opts": [
-{
-"t": "The women they will serve, or local leaders",
-"ok": true
-},
-{
-"t": "The staff at the project office",
-"ok": false
-},
-{
-"t": "The funder, from a list of names",
-"ok": false
-},
-{
-"t": "The CHW, from her own knowledge",
-"ok": false
+"why": ""
 }
 ]
 },

@@ -413,28 +413,22 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "14.1"
 ],
 "q": "Over what period do the CHW's scheduled visits run?",
 "why": "The schedule follows mother and child through pregnancy, birth and the first two years.",
-"opts": [
+"fields": [
 {
-"t": "From pregnancy until the child's second birthday",
-"ok": true
-},
-{
-"t": "From birth to the first birthday",
-"ok": false
-},
-{
-"t": "From the census to the end of the project",
-"ok": false
-},
-{
-"t": "Only during pregnancy",
-"ok": false
+"pre": "From pregnancy until the child's",
+"post": "birthday.",
+"ans": [
+"second",
+"2nd",
+"2"
+],
+"why": ""
 }
 ]
 },
@@ -621,28 +615,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "14.6"
 ],
 "q": "How many new actions should a family be asked to try at one visit?",
 "why": "One small action that the family agrees to is more likely to be done, and can be checked at the next visit.",
-"opts": [
+"fields": [
 {
-"t": "One small action",
-"ok": true
-},
-{
-"t": "As many as possible",
-"ok": false
-},
-{
-"t": "None",
-"ok": false
-},
-{
-"t": "A different one for each family member",
-"ok": false
+"pre": "",
+"post": "small action.",
+"ans": [
+"one"
+],
+"why": ""
 }
 ]
 },

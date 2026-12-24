@@ -523,6 +523,54 @@
 "ok": false
 }
 ]
+},
+{
+"type": "flip",
+"comp": [
+"14.1"
+],
+"q": "Recall Module 14. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"Over what period do the CHW's scheduled visits run?",
+"From pregnancy until the child's second birthday",
+"The volunteer's visits are every month, and short."
+],
+[
+"Why do three scheduled visits fall in the first week of life?",
+"Most deaths of mothers and newborn babies happen in the first days",
+"A baby in the first week of life is always at high risk."
+],
+[
+"A worker finds a danger sign in the middle of a visit. What happens to the lesson she had planned?",
+"It waits",
+"The referral comes first."
+],
+[
+"What is the manual's first measure of coverage for a CBIO program?",
+"The percentage of high-risk families contacted as planned",
+"Ask also who was missed, and where they live."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to set up routine home visits in your area?",
+"why": "",
+"levels": [
+"Not yet",
+"I know the steps of a visit",
+"I could set priorities on a Due list",
+"I could set up the system"
+],
+"tips": [
+"Go through lesson 1 again, and put the steps of a visit in order.",
+"Practise one visit with a colleague, with the job aid beside you.",
+"Take one day's list and decide the order, as in lesson 2.",
+"Check each thing that must be in place before the first visit, beginning with the links for referral."
+]
 }
 ],
 "visual": {
@@ -643,28 +691,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "14.4"
 ],
 "q": "On the Register's Due list, what does a red card mean?",
 "why": "Red is urgent, amber needs attention, and green is due now.",
-"opts": [
+"fields": [
 {
-"t": "Urgent, such as an open referral or a baby in the first week of life",
-"ok": true
-},
-{
-"t": "A routine visit that can safely wait for a month or more",
-"ok": false
-},
-{
-"t": "A family that has moved out of the area or refused visits",
-"ok": false
-},
-{
-"t": "A visit that has been completed and entered in the register",
-"ok": false
+"pre": "",
+"post": ", such as an open referral or a baby in the first week of life.",
+"ans": [
+"urgent"
+],
+"why": ""
 }
 ]
 },
@@ -721,55 +761,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "14.5"
 ],
-"q": "Which of these is a danger sign in a newborn?",
-"why": "Not feeding, and feeling hot or cold, are danger signs in a newborn.",
-"opts": [
-{
-"t": "The baby feels cold and has stopped feeding",
-"ok": true
-},
-{
-"t": "The baby sleeps between feeds",
-"ok": false
-},
-{
-"t": "The baby cries when hungry",
-"ok": false
-},
-{
-"t": "The baby passes stool after feeding",
-"ok": false
-}
+"q": "Match each person to a danger sign taught in this lesson.",
+"why": "Each of these is a reason to refer now. The lesson that was planned for the visit waits.",
+"pairs": [
+[
+"A newborn baby",
+"Feels cold and has stopped feeding"
+],
+[
+"A pregnant woman",
+"Severe headache with blurred vision"
+],
+[
+"A child of eight months",
+"Takes 54 breaths in one minute while calm"
 ]
-},
-{
-"type": "mcq",
-"comp": [
-"14.5"
-],
-"q": "Which of these is a danger sign in pregnancy?",
-"why": "Severe headache or blurred vision, bleeding, fits, fever, swelling of the face or hands, the baby moving less, waters breaking, and severe pain in the belly.",
-"opts": [
-{
-"t": "Severe headache with blurred vision",
-"ok": true
-},
-{
-"t": "Feeling the baby move",
-"ok": false
-},
-{
-"t": "Being hungry",
-"ok": false
-},
-{
-"t": "Mild tiredness in the evening",
-"ok": false
-}
 ]
 },
 {
@@ -799,28 +809,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "14.5"
 ],
 "q": "What do volunteers and CHWs do about illness in this program?",
 "why": "Their task is to find danger early and get the family to care.",
-"opts": [
+"fields": [
 {
-"t": "They assess, refer and counsel. They do not treat",
-"ok": true
-},
-{
-"t": "They give medicines for every common illness",
-"ok": false
-},
-{
-"t": "They diagnose, and they prescribe medicines",
-"ok": false
-},
-{
-"t": "They do nothing until a nurse has seen the child",
-"ok": false
+"pre": "They assess,",
+"post": "and counsel. They do not treat.",
+"ans": [
+"refer"
+],
+"why": ""
 }
 ]
 },

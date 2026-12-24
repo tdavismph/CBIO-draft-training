@@ -488,54 +488,38 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.6"
 ],
 "q": "Who teaches each new lesson to the CHWs?",
 "why": "The lesson passes down the cascade: supervisor, CHW, volunteer, household.",
-"opts": [
+"fields": [
 {
-"t": "The supervisor",
-"ok": true
-},
-{
-"t": "The volunteers",
-"ok": false
-},
-{
-"t": "The neighbors",
-"ok": false
-},
-{
-"t": "No one",
-"ok": false
+"pre": "The",
+"post": ".",
+"ans": [
+"supervisor"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.6"
 ],
 "q": "Which three feelings keep volunteers at work, according to the manual?",
 "why": "A program can provide each of these, or neglect it.",
-"opts": [
+"fields": [
 {
-"t": "Connected, valued and effective",
-"ok": true
-},
-{
-"t": "Tired, busy and paid",
-"ok": false
-},
-{
-"t": "Feared, watched and ranked",
-"ok": false
-},
-{
-"t": "Rich, famous and promoted",
-"ok": false
+"pre": "Connected,",
+"post": "and effective.",
+"ans": [
+"valued"
+],
+"why": ""
 }
 ]
 },

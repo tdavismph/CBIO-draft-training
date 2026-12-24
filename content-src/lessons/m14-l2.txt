@@ -183,6 +183,16 @@ MCQ[14.9]: The whole program's coverage is 76 percent. What should the manager d
 - Ask every CHW in every area to work faster, so that the whole program reaches the target
 - Lower the target to 75 percent, so that the program can be shown to have met it this year
 ! A whole-program figure can hide a failing area. Coverage gives a percentage, and the records give the names.
+FLIP[14.1]: Recall Module 14. Say each answer aloud before you turn the card.
+Over what period do the CHW's scheduled visits run? => From pregnancy until the child's second birthday => The volunteer's visits are every month, and short.
+Why do three scheduled visits fall in the first week of life? => Most deaths of mothers and newborn babies happen in the first days => A baby in the first week of life is always at high risk.
+A worker finds a danger sign in the middle of a visit. What happens to the lesson she had planned? => It waits => The referral comes first.
+What is the manual's first measure of coverage for a CBIO program? => The percentage of high-risk families contacted as planned => Ask also who was missed, and where they live.
+POLL: How ready are you to set up routine home visits in your area?
+- Not yet => Go through lesson 1 again, and put the steps of a visit in order.
+- I know the steps of a visit => Practise one visit with a colleague, with the job aid beside you.
+- I could set priorities on a Due list => Take one day's list and decide the order, as in lesson 2.
+- I could set up the system => Check each thing that must be in place before the first visit, beginning with the links for referral.
 
 == whatif | What if?
 V: icon | warning
@@ -212,11 +222,8 @@ MCQ[14.3]: Which households is a tired worker most likely to leave for another d
 - Those with the youngest babies
 - Those of her own relatives
 ! Distance must not set the order of visits.
-MCQ[14.4]: On the Register's Due list, what does a red card mean?
-+ Urgent, such as an open referral or a baby in the first week of life
-- A routine visit that can safely wait for a month or more
-- A family that has moved out of the area or refused visits
-- A visit that has been completed and entered in the register
+BLANK[14.4]: On the Register's Due list, what does a red card mean?
+? ___, such as an open referral or a baby in the first week of life. = urgent
 ! Red is urgent, amber needs attention, and green is due now.
 MCQ[14.4]: A CHW has two visits left today: a referral from three days ago with no word since, and a nine-month visit due this week. Which comes first?
 + The referral
@@ -230,29 +237,19 @@ MCQ[14.5]: A child of eight months takes 54 breaths in one minute while calm. Wh
 - Breathing that is too slow
 - Unclear. Count again next week
 ! From 2 to 11 months, 50 or more breaths a minute is fast.
-MCQ[14.5]: Which of these is a danger sign in a newborn?
-+ The baby feels cold and has stopped feeding
-- The baby sleeps between feeds
-- The baby cries when hungry
-- The baby passes stool after feeding
-! Not feeding, and feeling hot or cold, are danger signs in a newborn.
-MCQ[14.5]: Which of these is a danger sign in pregnancy?
-+ Severe headache with blurred vision
-- Feeling the baby move
-- Being hungry
-- Mild tiredness in the evening
-! Severe headache or blurred vision, bleeding, fits, fever, swelling of the face or hands, the baby moving less, waters breaking, and severe pain in the belly.
+MATCH[14.5]: Match each person to a danger sign taught in this lesson.
+A newborn baby => Feels cold and has stopped feeding
+A pregnant woman => Severe headache with blurred vision
+A child of eight months => Takes 54 breaths in one minute while calm
+! Each of these is a reason to refer now. The lesson that was planned for the visit waits.
 MCQ[14.5]: A worker finds a danger sign in the middle of a visit. What happens to the lesson she had planned?
 + It waits. The referral comes first
 - She teaches it quickly before the family leaves
 - She teaches it on the way to the facility
 - She leaves the picture page behind
 ! When a danger sign is tapped, the Register offers no counselling pages. Teaching waits for the next visit.
-MCQ[14.5]: What do volunteers and CHWs do about illness in this program?
-+ They assess, refer and counsel. They do not treat
-- They give medicines for every common illness
-- They diagnose, and they prescribe medicines
-- They do nothing until a nurse has seen the child
+BLANK[14.5]: What do volunteers and CHWs do about illness in this program?
+? They assess, ___ and counsel. They do not treat. = refer
 ! Their task is to find danger early and get the family to care.
 MCQ[14.9]: What is the manual's first measure of coverage for a CBIO program?
 + The percentage of high-risk families contacted as planned

@@ -166,42 +166,18 @@ MCQ[15.1]: What do Care Groups share with CBIO?
 - The payment of volunteers, and a list of all households
 - Nothing. The two approaches have different aims
 ! Several features of CBIO were built into Care Groups.
-MCQ[15.2]: What is the largest number of households for one volunteer?
-+ 15
-- 30
-- 50
-- 100
+BLANK[15.2]: What is the largest number of households for one volunteer?
+? No more than ___ households. = 15
 ! Many programs find that 10 to 12 works best. This course plans for about 8 to 15.
-MCQ[15.2]: How many volunteers should a Care Group have?
-+ 6 to 16
-- 2 to 4
-- 20 to 30
-- Any number
-! Enough for discussion, and few enough for each to practise.
-MCQ[15.2]: What is the largest number of Care Groups for one CHW?
-+ 9
-- 3
-- 15
-- 25
+MATCH[15.2]: Match each Care Group criterion to its standard.
+Volunteers in one Care Group => 6 to 16
+Length of a Care Group meeting => No more than two hours
+Contact with each household => At least once a month, and better twice
+Who chooses the volunteers => The women they will serve, or local leaders
+! A program that keeps to these standards, and records attendance and vital events, can call itself a Care Group program.
+BLANK[15.2]: What is the largest number of Care Groups for one CHW?
+? No more than ___ Care Groups. = 9
 ! About 150 volunteers is as many as she can know and be trusted by.
-MCQ[15.2]: How long may a Care Group meeting last?
-+ No more than two hours
-- No more than half a day
-- No more than a full day
-- As long as it takes
-! Short meetings respect the volunteer's time and keep attendance up.
-MCQ[15.2]: How often should each household be contacted?
-+ At least once a month, and better twice
-- At least once a year
-- At least once a quarter
-- Whenever a child is ill
-! The program aims at every household and measures that at least 80 of 100 are reached each month.
-MCQ[15.2]: Who should choose the volunteers?
-+ The women they will serve, or local leaders
-- The staff at the project office
-- The funder, from a list of names
-- The CHW, from her own knowledge
-! Volunteers chosen by their neighbors are accepted, and stay.
 MCQ[15.2]: Why is the number of households for each volunteer limited?
 + A person can keep close ties with about 10 to 15 others, and beyond that the work becomes a job
 - A small number saves paper, and makes the registers quicker to fill in

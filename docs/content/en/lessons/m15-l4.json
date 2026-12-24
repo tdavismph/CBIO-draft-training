@@ -385,28 +385,20 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.7"
 ],
 "q": "How long should a Care Group meeting last?",
 "why": "The eight parts are timed to fit.",
-"opts": [
+"fields": [
 {
-"t": "Two hours or less",
-"ok": true
-},
-{
-"t": "Four hours",
-"ok": false
-},
-{
-"t": "A full day",
-"ok": false
-},
-{
-"t": "As long as the CHW needs",
-"ok": false
+"pre": "",
+"post": "hours or less.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ]
 },
@@ -593,28 +585,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.7"
 ],
 "q": "How often is a new lesson taught, in the cycle the manual recommends?",
 "why": "Monthly is possible. Every two weeks is recommended.",
-"opts": [
+"fields": [
 {
-"t": "Every two weeks",
-"ok": true
-},
-{
-"t": "Every day",
-"ok": false
-},
-{
-"t": "Once a year",
-"ok": false
-},
-{
-"t": "Every six months",
-"ok": false
+"pre": "Every",
+"post": "weeks.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ]
 },

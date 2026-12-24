@@ -597,28 +597,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.2"
 ],
 "q": "What is the largest number of households for one volunteer?",
 "why": "Many programs find that 10 to 12 works best. This course plans for about 8 to 15.",
-"opts": [
+"fields": [
 {
-"t": "15",
-"ok": true
-},
-{
-"t": "30",
-"ok": false
-},
-{
-"t": "50",
-"ok": false
-},
-{
-"t": "100",
-"ok": false
+"pre": "No more than",
+"post": "households.",
+"ans": [
+"15"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l1",
@@ -628,29 +620,29 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "15.2"
 ],
-"q": "How many volunteers should a Care Group have?",
-"why": "Enough for discussion, and few enough for each to practise.",
-"opts": [
-{
-"t": "6 to 16",
-"ok": true
-},
-{
-"t": "2 to 4",
-"ok": false
-},
-{
-"t": "20 to 30",
-"ok": false
-},
-{
-"t": "Any number",
-"ok": false
-}
+"q": "Match each Care Group criterion to its standard.",
+"why": "A program that keeps to these standards, and records attendance and vital events, can call itself a Care Group program.",
+"pairs": [
+[
+"Volunteers in one Care Group",
+"6 to 16"
+],
+[
+"Length of a Care Group meeting",
+"No more than two hours"
+],
+[
+"Contact with each household",
+"At least once a month, and better twice"
+],
+[
+"Who chooses the volunteers",
+"The women they will serve, or local leaders"
+]
 ],
 "lesson": "m15-l1",
 "paths": [
@@ -659,121 +651,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.2"
 ],
 "q": "What is the largest number of Care Groups for one CHW?",
 "why": "About 150 volunteers is as many as she can know and be trusted by.",
-"opts": [
+"fields": [
 {
-"t": "9",
-"ok": true
-},
-{
-"t": "3",
-"ok": false
-},
-{
-"t": "15",
-"ok": false
-},
-{
-"t": "25",
-"ok": false
-}
+"pre": "No more than",
+"post": "Care Groups.",
+"ans": [
+"9"
 ],
-"lesson": "m15-l1",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"15.2"
-],
-"q": "How long may a Care Group meeting last?",
-"why": "Short meetings respect the volunteer's time and keep attendance up.",
-"opts": [
-{
-"t": "No more than two hours",
-"ok": true
-},
-{
-"t": "No more than half a day",
-"ok": false
-},
-{
-"t": "No more than a full day",
-"ok": false
-},
-{
-"t": "As long as it takes",
-"ok": false
-}
-],
-"lesson": "m15-l1",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"15.2"
-],
-"q": "How often should each household be contacted?",
-"why": "The program aims at every household and measures that at least 80 of 100 are reached each month.",
-"opts": [
-{
-"t": "At least once a month, and better twice",
-"ok": true
-},
-{
-"t": "At least once a year",
-"ok": false
-},
-{
-"t": "At least once a quarter",
-"ok": false
-},
-{
-"t": "Whenever a child is ill",
-"ok": false
-}
-],
-"lesson": "m15-l1",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"15.2"
-],
-"q": "Who should choose the volunteers?",
-"why": "Volunteers chosen by their neighbors are accepted, and stay.",
-"opts": [
-{
-"t": "The women they will serve, or local leaders",
-"ok": true
-},
-{
-"t": "The staff at the project office",
-"ok": false
-},
-{
-"t": "The funder, from a list of names",
-"ok": false
-},
-{
-"t": "The CHW, from her own knowledge",
-"ok": false
+"why": ""
 }
 ],
 "lesson": "m15-l1",
@@ -1053,28 +944,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.4"
 ],
 "q": "How does the manual form a neighbor group of ten?",
 "why": "The volunteer is one of the neighbors, chosen by them.",
-"opts": [
+"fields": [
 {
-"t": "Eleven women who live close together meet, and choose one of themselves as volunteer",
-"ok": true
-},
-{
-"t": "The office appoints a volunteer and assigns her the ten nearest households",
-"ok": false
-},
-{
-"t": "Ten women are named by the leaders, and choose a friend as volunteer",
-"ok": false
-},
-{
-"t": "The CHW chooses a volunteer, who then chooses ten of her relatives",
-"ok": false
+"pre": "",
+"post": "women who live close together meet, and choose one of themselves as volunteer.",
+"ans": [
+"11"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l2",
@@ -1084,28 +967,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.5"
 ],
 "q": "In the number 6.2.H.4, what is \"H\"?",
 "why": "CHW 6, her second group, volunteer H, neighbor 4.",
-"opts": [
+"fields": [
 {
-"t": "The volunteer's letter within her Care Group",
-"ok": true
-},
-{
-"t": "The household's letter",
-"ok": false
-},
-{
-"t": "The health center's letter",
-"ok": false
-},
-{
-"t": "The letter of the district",
-"ok": false
+"pre": "The volunteer's",
+"post": "within her Care Group.",
+"ans": [
+"letter"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l2",
@@ -1332,28 +1207,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.6"
 ],
 "q": "Who teaches each new lesson to the CHWs?",
 "why": "The lesson passes down the cascade: supervisor, CHW, volunteer, household.",
-"opts": [
+"fields": [
 {
-"t": "The supervisor",
-"ok": true
-},
-{
-"t": "The volunteers",
-"ok": false
-},
-{
-"t": "The neighbors",
-"ok": false
-},
-{
-"t": "No one",
-"ok": false
+"pre": "The",
+"post": ".",
+"ans": [
+"supervisor"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l3",
@@ -1363,28 +1230,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.6"
 ],
 "q": "Which three feelings keep volunteers at work, according to the manual?",
 "why": "A program can provide each of these, or neglect it.",
-"opts": [
+"fields": [
 {
-"t": "Connected, valued and effective",
-"ok": true
-},
-{
-"t": "Tired, busy and paid",
-"ok": false
-},
-{
-"t": "Feared, watched and ranked",
-"ok": false
-},
-{
-"t": "Rich, famous and promoted",
-"ok": false
+"pre": "Connected,",
+"post": "and effective.",
+"ans": [
+"valued"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l3",
@@ -1611,28 +1470,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.7"
 ],
 "q": "How long should a Care Group meeting last?",
 "why": "The eight parts are timed to fit.",
-"opts": [
+"fields": [
 {
-"t": "Two hours or less",
-"ok": true
-},
-{
-"t": "Four hours",
-"ok": false
-},
-{
-"t": "A full day",
-"ok": false
-},
-{
-"t": "As long as the CHW needs",
-"ok": false
+"pre": "",
+"post": "hours or less.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l4",
@@ -1859,28 +1710,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "15.7"
 ],
 "q": "How often is a new lesson taught, in the cycle the manual recommends?",
 "why": "Monthly is possible. Every two weeks is recommended.",
-"opts": [
+"fields": [
 {
-"t": "Every two weeks",
-"ok": true
-},
-{
-"t": "Every day",
-"ok": false
-},
-{
-"t": "Once a year",
-"ok": false
-},
-{
-"t": "Every six months",
-"ok": false
+"pre": "Every",
+"post": "weeks.",
+"ans": [
+"2"
+],
+"why": ""
 }
 ],
 "lesson": "m15-l4",

@@ -143,11 +143,8 @@ W: What if the flip charts have not arrived? || Teach with real objects and a st
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[15.7]: How long should a Care Group meeting last?
-+ Two hours or less
-- Four hours
-- A full day
-- As long as the CHW needs
+BLANK[15.7]: How long should a Care Group meeting last?
+? ___ hours or less. = 2
 ! The eight parts are timed to fit.
 MCQ[15.7]: What is reported in part three of the meeting?
 + Attendance, new pregnancies, births and deaths, and how the last lesson went
@@ -191,11 +188,8 @@ MCQ[15.7]: How does the volunteer's meeting with her neighbors differ from the C
 - It has the same parts except the activity and the commitment, which are kept for the Care Group meeting
 - It has the same parts and lasts twice as long, about four hours, since neighbors have not heard the lesson
 ! The lesson is the same. The volunteer's meeting may be shorter.
-MCQ[15.7]: How often is a new lesson taught, in the cycle the manual recommends?
-+ Every two weeks
-- Every day
-- Once a year
-- Every six months
+BLANK[15.7]: How often is a new lesson taught, in the cycle the manual recommends?
+? Every ___ weeks. = 2
 ! Monthly is possible. Every two weeks is recommended.
 MCQ[15.7]: Where do the lessons of a Care Group program come from?
 + From the program's priorities, and from what is known to stop families doing each behavior

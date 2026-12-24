@@ -548,28 +548,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "14.1"
 ],
 "q": "Over what period do the CHW's scheduled visits run?",
 "why": "The schedule follows mother and child through pregnancy, birth and the first two years.",
-"opts": [
+"fields": [
 {
-"t": "From pregnancy until the child's second birthday",
-"ok": true
-},
-{
-"t": "From birth to the first birthday",
-"ok": false
-},
-{
-"t": "From the census to the end of the project",
-"ok": false
-},
-{
-"t": "Only during pregnancy",
-"ok": false
+"pre": "From pregnancy until the child's",
+"post": "birthday.",
+"ans": [
+"second",
+"2nd",
+"2"
+],
+"why": ""
 }
 ],
 "lesson": "m14-l1",
@@ -796,28 +790,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "14.6"
 ],
 "q": "How many new actions should a family be asked to try at one visit?",
 "why": "One small action that the family agrees to is more likely to be done, and can be checked at the next visit.",
-"opts": [
+"fields": [
 {
-"t": "One small action",
-"ok": true
-},
-{
-"t": "As many as possible",
-"ok": false
-},
-{
-"t": "None",
-"ok": false
-},
-{
-"t": "A different one for each family member",
-"ok": false
+"pre": "",
+"post": "small action.",
+"ans": [
+"one"
+],
+"why": ""
 }
 ],
 "lesson": "m14-l1",
@@ -1013,28 +999,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "14.4"
 ],
 "q": "On the Register's Due list, what does a red card mean?",
 "why": "Red is urgent, amber needs attention, and green is due now.",
-"opts": [
+"fields": [
 {
-"t": "Urgent, such as an open referral or a baby in the first week of life",
-"ok": true
-},
-{
-"t": "A routine visit that can safely wait for a month or more",
-"ok": false
-},
-{
-"t": "A family that has moved out of the area or refused visits",
-"ok": false
-},
-{
-"t": "A visit that has been completed and entered in the register",
-"ok": false
+"pre": "",
+"post": ", such as an open referral or a baby in the first week of life.",
+"ans": [
+"urgent"
+],
+"why": ""
 }
 ],
 "lesson": "m14-l2",
@@ -1106,60 +1084,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "14.5"
 ],
-"q": "Which of these is a danger sign in a newborn?",
-"why": "Not feeding, and feeling hot or cold, are danger signs in a newborn.",
-"opts": [
-{
-"t": "The baby feels cold and has stopped feeding",
-"ok": true
-},
-{
-"t": "The baby sleeps between feeds",
-"ok": false
-},
-{
-"t": "The baby cries when hungry",
-"ok": false
-},
-{
-"t": "The baby passes stool after feeding",
-"ok": false
-}
+"q": "Match each person to a danger sign taught in this lesson.",
+"why": "Each of these is a reason to refer now. The lesson that was planned for the visit waits.",
+"pairs": [
+[
+"A newborn baby",
+"Feels cold and has stopped feeding"
 ],
-"lesson": "m14-l2",
-"paths": [
-"M",
-"N"
+[
+"A pregnant woman",
+"Severe headache with blurred vision"
+],
+[
+"A child of eight months",
+"Takes 54 breaths in one minute while calm"
 ]
-},
-{
-"type": "mcq",
-"comp": [
-"14.5"
-],
-"q": "Which of these is a danger sign in pregnancy?",
-"why": "Severe headache or blurred vision, bleeding, fits, fever, swelling of the face or hands, the baby moving less, waters breaking, and severe pain in the belly.",
-"opts": [
-{
-"t": "Severe headache with blurred vision",
-"ok": true
-},
-{
-"t": "Feeling the baby move",
-"ok": false
-},
-{
-"t": "Being hungry",
-"ok": false
-},
-{
-"t": "Mild tiredness in the evening",
-"ok": false
-}
 ],
 "lesson": "m14-l2",
 "paths": [
@@ -1199,28 +1142,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "14.5"
 ],
 "q": "What do volunteers and CHWs do about illness in this program?",
 "why": "Their task is to find danger early and get the family to care.",
-"opts": [
+"fields": [
 {
-"t": "They assess, refer and counsel. They do not treat",
-"ok": true
-},
-{
-"t": "They give medicines for every common illness",
-"ok": false
-},
-{
-"t": "They diagnose, and they prescribe medicines",
-"ok": false
-},
-{
-"t": "They do nothing until a nurse has seen the child",
-"ok": false
+"pre": "They assess,",
+"post": "and counsel. They do not treat.",
+"ans": [
+"refer"
+],
+"why": ""
 }
 ],
 "lesson": "m14-l2",

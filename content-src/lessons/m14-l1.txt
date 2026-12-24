@@ -159,11 +159,8 @@ W: What if a family refuses advice again and again? || Ask who decides, and incl
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass.
-MCQ[14.1]: Over what period do the CHW's scheduled visits run?
-+ From pregnancy until the child's second birthday
-- From birth to the first birthday
-- From the census to the end of the project
-- Only during pregnancy
+BLANK[14.1]: Over what period do the CHW's scheduled visits run?
+? From pregnancy until the child's ___ birthday. = second / 2nd / 2
 ! The schedule follows mother and child through pregnancy, birth and the first two years.
 MCQ[14.1]: Why do three scheduled visits fall in the first week of life?
 + Most deaths of mothers and newborn babies happen in the first days
@@ -207,11 +204,8 @@ MCQ[14.6]: A grandmother says that her way raised strong children. What is the b
 - Thank her for her care, then turn to the mother and give the advice to her alone, since it is the mother who feeds the child
 - Agree with her that her way is best, to avoid a quarrel in the home, and leave the advice for a later visit
 ! Respect keeps her open to the message. Dismissing her experience closes the conversation.
-MCQ[14.6]: How many new actions should a family be asked to try at one visit?
-+ One small action
-- As many as possible
-- None
-- A different one for each family member
+BLANK[14.6]: How many new actions should a family be asked to try at one visit?
+? ___ small action. = one
 ! One small action that the family agrees to is more likely to be done, and can be checked at the next visit.
 MCQ[14.8]: Which of these must be in place before the first visit?
 + Links with the health facility for referrals

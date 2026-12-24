@@ -160,17 +160,11 @@ MCQ[15.6]: Who leads the Care Group meeting?
 - The program's coordinator
 - A member of the committee
 ! She teaches the lesson, has volunteers practise, and records what they report.
-MCQ[15.6]: Who teaches each new lesson to the CHWs?
-+ The supervisor
-- The volunteers
-- The neighbors
-- No one
+BLANK[15.6]: Who teaches each new lesson to the CHWs?
+? The ___. = supervisor
 ! The lesson passes down the cascade: supervisor, CHW, volunteer, household.
-MCQ[15.6]: Which three feelings keep volunteers at work, according to the manual?
-+ Connected, valued and effective
-- Tired, busy and paid
-- Feared, watched and ranked
-- Rich, famous and promoted
+BLANK[15.6]: Which three feelings keep volunteers at work, according to the manual?
+? Connected, ___ and effective. = valued
 ! A program can provide each of these, or neglect it.
 MCQ[15.6]: Why does a Care Group program not pay its volunteers?
 + The work is small, payment cannot be kept up, and paying some divides neighbors

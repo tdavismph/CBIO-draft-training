@@ -1,0 +1,44 @@
+@ m14-l1
+B 1: From pregnancy until the child's ___ birthday. = second / 2nd / 2
+B 9: ___ small action. = one
+
+@ m14-l2
+B 4: ___, such as an open referral or a baby in the first week of life. = urgent
+M 7,8: Match each person to a danger sign taught in this lesson.
+A newborn baby => Feels cold and has stopped feeding
+A pregnant woman => Severe headache with blurred vision
+A child of eight months => Takes 54 breaths in one minute while calm
+! Each of these is a reason to refer now. The lesson that was planned for the visit waits.
+B 10: They assess, ___ and counsel. They do not treat. = refer
++ s11 FLIP[14.1]: Recall Module 14. Say each answer aloud before you turn the card.
+Over what period do the CHW's scheduled visits run? => From pregnancy until the child's second birthday => The volunteer's visits are every month, and short.
+Why do three scheduled visits fall in the first week of life? => Most deaths of mothers and newborn babies happen in the first days => A baby in the first week of life is always at high risk.
+A worker finds a danger sign in the middle of a visit. What happens to the lesson she had planned? => It waits => The referral comes first.
+What is the manual's first measure of coverage for a CBIO program? => The percentage of high-risk families contacted as planned => Ask also who was missed, and where they live.
++ s11 POLL: How ready are you to set up routine home visits in your area?
+- Not yet => Go through lesson 1 again, and put the steps of a visit in order.
+- I know the steps of a visit => Practise one visit with a colleague, with the job aid beside you.
+- I could set priorities on a Due list => Take one day's list and decide the order, as in lesson 2.
+- I could set up the system => Check each thing that must be in place before the first visit, beginning with the links for referral.
+
+@ m15-l1
+B 4: No more than ___ households. = 15
+M 5,7,8,9: Match each Care Group criterion to its standard.
+Volunteers in one Care Group => 6 to 16
+Length of a Care Group meeting => No more than two hours
+Contact with each household => At least once a month, and better twice
+Who chooses the volunteers => The women they will serve, or local leaders
+! A program that keeps to these standards, and records attendance and vital events, can call itself a Care Group program.
+B 6: No more than ___ Care Groups. = 9
+
+@ m15-l2
+B 3: ___ women who live close together meet, and choose one of themselves as volunteer. = 11
+B 4: The volunteer's ___ within her Care Group. = letter
+
+@ m15-l3
+B 4: The ___. = supervisor
+B 5: Connected, ___ and effective. = valued
+
+@ m15-l4
+B 1: ___ hours or less. = 2
+B 9: Every ___ weeks. = 2

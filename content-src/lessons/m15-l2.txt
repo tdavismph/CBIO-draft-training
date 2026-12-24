@@ -190,17 +190,11 @@ MCQ[15.4]: In an area of scattered homes, a volunteer can reach only seven house
 - Give her seven, and leave the far homes out
 - Give her fifteen, and ask her to use a bicycle
 ! Fifteen is a ceiling, not a target. Distance decides.
-MCQ[15.4]: How does the manual form a neighbor group of ten?
-+ Eleven women who live close together meet, and choose one of themselves as volunteer
-- The office appoints a volunteer and assigns her the ten nearest households
-- Ten women are named by the leaders, and choose a friend as volunteer
-- The CHW chooses a volunteer, who then chooses ten of her relatives
+BLANK[15.4]: How does the manual form a neighbor group of ten?
+? ___ women who live close together meet, and choose one of themselves as volunteer. = 11
 ! The volunteer is one of the neighbors, chosen by them.
-MCQ[15.5]: In the number 6.2.H.4, what is "H"?
-+ The volunteer's letter within her Care Group
-- The household's letter
-- The health center's letter
-- The letter of the district
+BLANK[15.5]: In the number 6.2.H.4, what is "H"?
+? The volunteer's ___ within her Care Group. = letter
 ! CHW 6, her second group, volunteer H, neighbor 4.
 MCQ[15.5]: Which is the number of a Care Group?
 + 3.5
