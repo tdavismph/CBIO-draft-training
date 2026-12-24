@@ -1,0 +1,165 @@
+comps: 16.6, 16.9
+source: CBIO MCH Behaviours by Visit (project material), behaviour 11: make a birth plan (choose the facility, arrange transport, save money, name a companion), begun early and complete by about 34 weeks of pregnancy. CBIO+ MCH Register user manual (version 0.57): the second pregnancy visit is the birth plan visit, and the register prompts the CHW when a birth is expected within four weeks.
+source: Stollak I. The Community Birthing Center: definition and description (2018; project document): the parts of a birth plan (which facility; transport; the money needed; who goes with her; who cares for the other children); the community's emergency transport plan; the role of the traditional birth attendant. Stollak and others, Casas Maternas in the rural highlands of Guatemala (2016): the husband and the birth attendant count most in deciding where a woman gives birth; birth attendants bring women to the center and stay with them.
+source: CBIO-MCH-Register counselling pages (danger signs in pregnancy), as recorded for Module 14. Lessons m14-c1, m14-c2 and m16-l1 of this course.
+unverified: The danger signs in pregnancy are those listed in the CBIO-MCH-Register, in simple words. They must be checked against each country's Ministry of Health guidelines.
+unverified: The five parts of the birth plan are said here as five short questions (where, how, money, who goes, who stays). The wording was made for this lesson.
+unverified: The advice to make the birth plan with the husband and the mother-in-law present, and to go together with the birth attendant, applies the findings of the Guatemala study. It is not written in the Register manual.
+unverified: The lesson says "a safe place to give birth" for a health facility with trained staff. Where a project has a community birthing center, the CHW names that center.
+
+== intro | Welcome
+V: icon | guide
+C: A safe place to give birth.
+N: Hello again. I am your guide.
+Most births go well. But any birth can go wrong, and it can happen fast. A mother can bleed. A baby may not breathe. At home, far from help, there may be no time.
+So every woman should give birth in a safe place: a health center or a birthing center, with trained staff, day and night.
+In this lesson you will learn how to help a family make a birth plan, so that when labor starts, everyone knows what to do.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: Who decides where she gives birth?
+N: First, try a question. It is fine to get it wrong.
+You want to help a pregnant woman plan to give birth at the health center. Who should be there when you talk? Tap one answer.
+The first answer is: the woman alone. The second answer is: the woman, her husband and her mother-in-law.
+MCQ[16.9]: You help a pregnant woman plan where to give birth. Who should be there when you talk?
++ {family} The woman, her husband and her mother-in-law
+- {mother} The woman alone
+! The woman, her husband and her mother-in-law. Often they are the ones who decide.
+
+== teach | Why not at home?
+V: icon | warning ; clinic
+C: Danger can come fast. Help must be near.
+N: Families may ask you: our mothers gave birth at home. Why should we go?
+Answer with respect. Say: many births at home go well. But no one can tell which birth will go wrong. If a mother bleeds, she needs help within the hour. If a baby does not breathe, it needs help within a minute.
+At the health center there are trained staff. They have medicine to stop bleeding. They can help a baby breathe. And they can send a mother on to the hospital quickly.
+At home, that help is too far away.
+
+== teach | The birth plan: five questions
+V: steps | Where will she give birth? ; How will she get there, by day or by night? ; Is money put aside? ; Who will go with her? ; Who will stay with the children?
+C: Where? How? Money? Who goes? Who stays?
+N: A birth plan answers five questions. Help the family answer each one.
+One. Where? Which health center or birthing center will she go to?
+Two. How? How will she get there, by day or by night? Whose motorbike or car? Does the owner agree? Is there a village plan for transport?
+Three. Money. Is some money put aside for the journey, and for what she will need?
+Four. Who goes? Who will go with her? Her husband, her mother, her birth attendant?
+Five. Who stays? Who will look after the other children and the home?
+Write the answers in your register. Ask the family to say the plan out loud.
+
+== teach | When to make the plan
+V: icon | calendar ; pregnant
+C: Start early. Finish before the last month.
+N: Start the birth plan early in the pregnancy. Talk about it at your first visit.
+At your second visit in pregnancy, about six weeks before the baby is due, make the plan complete. All five questions should have an answer.
+In the last four weeks, ask again. Is the plan still good? Is the money still there? Is the motorbike owner still ready?
+Tell the family: go when labor starts. Do not wait to see how it goes. A first baby may take long, but the road takes time too.
+
+== practice | Check what you heard
+V: icon | question
+C: The five questions.
+N: Here is a question.
+Which of these is one of the five questions of a birth plan? Tap one answer.
+The first answer is: what will the baby be named? The second answer is: how will she get there, by day or by night? The third answer is: what will she cook?
+MCQ[16.9]: Which of these is one of the five questions of a birth plan?
++ {road} How will she get there, by day or by night?
+- {baby} What will the baby be named?
+- {sun} What will she cook?
+! How will she get there. Where, how, money, who goes, who stays.
+
+== teach | Danger signs in pregnancy
+V: icon | warning ; pregnant
+C: Any danger sign: go at once, day or night.
+N: Teach every pregnant woman and her family the danger signs. If she has any one of these, she goes to the health center at once, by day or by night.
+Bleeding.
+A very bad headache, or she cannot see clearly.
+Fits.
+Fever.
+Swelling of the face or hands.
+The baby moves less, or does not move.
+Her waters break.
+Very bad pain in the belly.
+Do not wait for a second sign. One is enough. Help the family to leave, and tell your supervisor the same day.
+
+== teach | The birth attendant is your partner
+V: icon | handshake ; mother
+C: Work with the birth attendant.
+N: In your village there may be a woman who has helped at births for many years. Families trust her. They ask her where to give birth.
+Do not push her away. Work with her.
+Visit her. Tell her about the health center and what the staff can do. Ask her to help you.
+She can watch each pregnancy. She can tell you when a woman is pregnant. When labor starts, she can bring the woman to the health center and stay with her. In a birthing center, she helps the staff and comforts the mother.
+When the birth attendant says "go", families go.
+
+== teach | When the family says no
+V: icon | listen ; talk
+C: Ask why. Listen. Find a way.
+N: Some families will say: we will give birth at home.
+Do not argue. Ask why, and listen.
+Is it the cost of the road? Tell them about the village transport plan.
+Is it fear of how they will be treated? Tell them what the center allows. Can her mother stay with her? Can she choose how she gives birth? If you do not know, find out, and come back.
+Is it the husband or his mother who says no? Talk with them, with respect. Bring the birth attendant with you.
+If they still say no, do not stop visiting. Teach the danger signs. Make a plan for what they will do if something goes wrong.
+
+== practice | Check what you heard
+V: icon | question
+C: She has a very bad headache.
+N: Here are two questions.
+A woman who is eight months pregnant has a very bad headache and swollen hands. What do you tell the family? Tap one answer.
+The first answer is: rest, and I will come back next week. The second answer is: go to the health center now. The third answer is: drink more water.
+MCQ[16.9]: A woman who is eight months pregnant has a very bad headache and swollen hands. What do you tell the family?
++ {clinic} Go to the health center now
+- {calendar} Rest, and I will come back next week
+- {water} Drink more water
+! Go now. These are danger signs. Help them to leave, and tell your supervisor the same day.
+MCQ[16.6]: What do you do about the birth attendant in your village?
++ {handshake} Work with her, and ask her to bring women to the health center
+- {cross} Tell her to stop
+! Work with her. Families trust her, and when she says "go", they go.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if labor starts at night and there is no vehicle? || This is why the plan is made early. Call the person named in the village transport plan. If no one can be found, send for the birth attendant and call your supervisor at once.
+W: What if the family has no money put aside? || Ask about the village fund, if there is one. Tell your supervisor. Help the family think of who could lend, before the last month.
+W: What if the baby comes at home before they can leave? || Keep the baby warm against the mother's skin. Help the family take mother and baby to the health center as soon as they can. Tell your supervisor at once, and visit in the first two days.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[16.9]: Why should a woman give birth at a health center?
++ {clinic} Trained staff can help fast if something goes wrong
+- {cross} Because home is bad
+! Any birth can go wrong, and help must be near.
+MCQ[16.9]: What is the first question of a birth plan?
++ {clinic} Where will she give birth?
+- {baby} Will it be a boy or a girl?
+! Where, how, money, who goes, who stays.
+MCQ[16.9]: When should the birth plan be complete?
++ {calendar} About six weeks before the baby is due
+- {warning} On the day labor starts
+! Start early, and finish before the last month.
+MCQ[16.9]: When labor starts, what should the family do?
++ {road} Go to the health center
+- {calendar} Wait until the next day
+! Go when labor starts. The road takes time.
+MCQ[16.9]: A pregnant woman is bleeding. What does the family do?
++ {clinic} Goes to the health center at once, day or night
+- {calendar} Waits to see if it stops
+! Bleeding is a danger sign. One sign is enough.
+MCQ[16.9]: A family says they will give birth at home. What do you do first?
++ {listen} Ask why, and listen
+- {warning} Argue with them
+! Ask why. Then you can look for a way together.
+MCQ[16.6]: What can the birth attendant do when labor starts?
++ {mother} Bring the woman to the health center and stay with her
+- {cross} Tell her to stay at home
+! She brings the woman and stays with her. She is your partner.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember the five questions: where, how, money, who goes, who stays. Remember: one danger sign is enough to go. And remember that the birth attendant is your partner.
+At your next visit to a pregnant woman, ask to see her birth plan.

@@ -2,6 +2,174 @@
 {
 "type": "mcq",
 "comp": [
+"16.9"
+],
+"q": "Why should a woman give birth at a health center?",
+"why": "Any birth can go wrong, and help must be near.",
+"opts": [
+{
+"t": "Trained staff can help fast if something goes wrong",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Because home is bad",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "What is the first question of a birth plan?",
+"why": "Where, how, money, who goes, who stays.",
+"opts": [
+{
+"t": "Where will she give birth?",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Will it be a boy or a girl?",
+"ok": false,
+"icon": "baby"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "When should the birth plan be complete?",
+"why": "Start early, and finish before the last month.",
+"opts": [
+{
+"t": "About six weeks before the baby is due",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "On the day labor starts",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "When labor starts, what should the family do?",
+"why": "Go when labor starts. The road takes time.",
+"opts": [
+{
+"t": "Go to the health center",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "Wait until the next day",
+"ok": false,
+"icon": "calendar"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A pregnant woman is bleeding. What does the family do?",
+"why": "Bleeding is a danger sign. One sign is enough.",
+"opts": [
+{
+"t": "Goes to the health center at once, day or night",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Waits to see if it stops",
+"ok": false,
+"icon": "calendar"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A family says they will give birth at home. What do you do first?",
+"why": "Ask why. Then you can look for a way together.",
+"opts": [
+{
+"t": "Ask why, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Argue with them",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "What can the birth attendant do when labor starts?",
+"why": "She brings the woman and stays with her. She is your partner.",
+"opts": [
+{
+"t": "Bring the woman to the health center and stay with her",
+"ok": true,
+"icon": "mother"
+},
+{
+"t": "Tell her to stay at home",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m16-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
 "16.1"
 ],
 "q": "What is a maternal death?",

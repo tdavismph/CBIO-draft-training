@@ -1484,7 +1484,11 @@
 "C"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 13,
+"words": 949,
+"audio": [],
+"bankModule": 16
 }
 ]
 },
@@ -2200,5 +2204,5 @@
 ]
 }
 ],
-"version": "5a52dd9a9f"
+"version": "8ae81f79ab"
 }

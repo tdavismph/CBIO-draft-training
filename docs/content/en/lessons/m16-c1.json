@@ -1,0 +1,463 @@
+{
+"id": "m16-c1",
+"comps": [
+"16.6",
+"16.9"
+],
+"sources": [
+"CBIO MCH Behaviours by Visit (project material), behaviour 11: make a birth plan (choose the facility, arrange transport, save money, name a companion), begun early and complete by about 34 weeks of pregnancy. CBIO+ MCH Register user manual (version 0.57): the second pregnancy visit is the birth plan visit, and the register prompts the CHW when a birth is expected within four weeks.",
+"Stollak I. The Community Birthing Center: definition and description (2018; project document): the parts of a birth plan (which facility; transport; the money needed; who goes with her; who cares for the other children); the community's emergency transport plan; the role of the traditional birth attendant. Stollak and others, Casas Maternas in the rural highlands of Guatemala (2016): the husband and the birth attendant count most in deciding where a woman gives birth; birth attendants bring women to the center and stay with them.",
+"CBIO-MCH-Register counselling pages (danger signs in pregnancy), as recorded for Module 14. Lessons m14-c1, m14-c2 and m16-l1 of this course."
+],
+"unverified": [
+"The danger signs in pregnancy are those listed in the CBIO-MCH-Register, in simple words. They must be checked against each country's Ministry of Health guidelines.",
+"The five parts of the birth plan are said here as five short questions (where, how, money, who goes, who stays). The wording was made for this lesson.",
+"The advice to make the birth plan with the husband and the mother-in-law present, and to go together with the birth attendant, applies the findings of the Guatemala study. It is not written in the Register manual.",
+"The lesson says \"a safe place to give birth\" for a health facility with trained staff. Where a project has a community birthing center, the CHW names that center."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "A safe place to give birth.",
+"nar": "Hello again. I am your guide.\nMost births go well. But any birth can go wrong, and it can happen fast. A mother can bleed. A baby may not breathe. At home, far from help, there may be no time.\nSo every woman should give birth in a safe place: a health center or a birthing center, with trained staff, day and night.\nIn this lesson you will learn how to help a family make a birth plan, so that when labor starts, everyone knows what to do.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "You help a pregnant woman plan where to give birth. Who should be there when you talk?",
+"why": "The woman, her husband and her mother-in-law. Often they are the ones who decide.",
+"opts": [
+{
+"t": "The woman, her husband and her mother-in-law",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "The woman alone",
+"ok": false,
+"icon": "mother"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Who decides where she gives birth?",
+"nar": "First, try a question. It is fine to get it wrong.\nYou want to help a pregnant woman plan to give birth at the health center. Who should be there when you talk? Tap one answer.\nThe first answer is: the woman alone. The second answer is: the woman, her husband and her mother-in-law."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why not at home?",
+"visual": {
+"type": "icon",
+"args": [
+"warning ; clinic"
+]
+},
+"cap": "Danger can come fast. Help must be near.",
+"nar": "Families may ask you: our mothers gave birth at home. Why should we go?\nAnswer with respect. Say: many births at home go well. But no one can tell which birth will go wrong. If a mother bleeds, she needs help within the hour. If a baby does not breathe, it needs help within a minute.\nAt the health center there are trained staff. They have medicine to stop bleeding. They can help a baby breathe. And they can send a mother on to the hospital quickly.\nAt home, that help is too far away."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The birth plan: five questions",
+"visual": {
+"type": "steps",
+"args": [
+"Where will she give birth? ; How will she get there, by day or by night? ; Is money put aside? ; Who will go with her? ; Who will stay with the children?"
+]
+},
+"cap": "Where? How? Money? Who goes? Who stays?",
+"nar": "A birth plan answers five questions. Help the family answer each one.\nOne. Where? Which health center or birthing center will she go to?\nTwo. How? How will she get there, by day or by night? Whose motorbike or car? Does the owner agree? Is there a village plan for transport?\nThree. Money. Is some money put aside for the journey, and for what she will need?\nFour. Who goes? Who will go with her? Her husband, her mother, her birth attendant?\nFive. Who stays? Who will look after the other children and the home?\nWrite the answers in your register. Ask the family to say the plan out loud."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "When to make the plan",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; pregnant"
+]
+},
+"cap": "Start early. Finish before the last month.",
+"nar": "Start the birth plan early in the pregnancy. Talk about it at your first visit.\nAt your second visit in pregnancy, about six weeks before the baby is due, make the plan complete. All five questions should have an answer.\nIn the last four weeks, ask again. Is the plan still good? Is the money still there? Is the motorbike owner still ready?\nTell the family: go when labor starts. Do not wait to see how it goes. A first baby may take long, but the road takes time too."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "Which of these is one of the five questions of a birth plan?",
+"why": "How will she get there. Where, how, money, who goes, who stays.",
+"opts": [
+{
+"t": "How will she get there, by day or by night?",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "What will the baby be named?",
+"ok": false,
+"icon": "baby"
+},
+{
+"t": "What will she cook?",
+"ok": false,
+"icon": "sun"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The five questions.",
+"nar": "Here is a question.\nWhich of these is one of the five questions of a birth plan? Tap one answer.\nThe first answer is: what will the baby be named? The second answer is: how will she get there, by day or by night? The third answer is: what will she cook?"
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Danger signs in pregnancy",
+"visual": {
+"type": "icon",
+"args": [
+"warning ; pregnant"
+]
+},
+"cap": "Any danger sign: go at once, day or night.",
+"nar": "Teach every pregnant woman and her family the danger signs. If she has any one of these, she goes to the health center at once, by day or by night.\nBleeding.\nA very bad headache, or she cannot see clearly.\nFits.\nFever.\nSwelling of the face or hands.\nThe baby moves less, or does not move.\nHer waters break.\nVery bad pain in the belly.\nDo not wait for a second sign. One is enough. Help the family to leave, and tell your supervisor the same day."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "The birth attendant is your partner",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; mother"
+]
+},
+"cap": "Work with the birth attendant.",
+"nar": "In your village there may be a woman who has helped at births for many years. Families trust her. They ask her where to give birth.\nDo not push her away. Work with her.\nVisit her. Tell her about the health center and what the staff can do. Ask her to help you.\nShe can watch each pregnancy. She can tell you when a woman is pregnant. When labor starts, she can bring the woman to the health center and stay with her. In a birthing center, she helps the staff and comforts the mother.\nWhen the birth attendant says \"go\", families go."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "When the family says no",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; talk"
+]
+},
+"cap": "Ask why. Listen. Find a way.",
+"nar": "Some families will say: we will give birth at home.\nDo not argue. Ask why, and listen.\nIs it the cost of the road? Tell them about the village transport plan.\nIs it fear of how they will be treated? Tell them what the center allows. Can her mother stay with her? Can she choose how she gives birth? If you do not know, find out, and come back.\nIs it the husband or his mother who says no? Talk with them, with respect. Bring the birth attendant with you.\nIf they still say no, do not stop visiting. Teach the danger signs. Make a plan for what they will do if something goes wrong."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A woman who is eight months pregnant has a very bad headache and swollen hands. What do you tell the family?",
+"why": "Go now. These are danger signs. Help them to leave, and tell your supervisor the same day.",
+"opts": [
+{
+"t": "Go to the health center now",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Rest, and I will come back next week",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Drink more water",
+"ok": false,
+"icon": "water"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "What do you do about the birth attendant in your village?",
+"why": "Work with her. Families trust her, and when she says \"go\", they go.",
+"opts": [
+{
+"t": "Work with her, and ask her to bring women to the health center",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell her to stop",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "She has a very bad headache.",
+"nar": "Here are two questions.\nA woman who is eight months pregnant has a very bad headache and swollen hands. What do you tell the family? Tap one answer.\nThe first answer is: rest, and I will come back next week. The second answer is: go to the health center now. The third answer is: drink more water."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if labor starts at night and there is no vehicle?",
+"a": "This is why the plan is made early. Call the person named in the village transport plan. If no one can be found, send for the birth attendant and call your supervisor at once."
+},
+{
+"q": "What if the family has no money put aside?",
+"a": "Ask about the village fund, if there is one. Tell your supervisor. Help the family think of who could lend, before the last month."
+},
+{
+"q": "What if the baby comes at home before they can leave?",
+"a": "Keep the baby warm against the mother's skin. Help the family take mother and baby to the health center as soon as they can. Tell your supervisor at once, and visit in the first two days."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "Why should a woman give birth at a health center?",
+"why": "Any birth can go wrong, and help must be near.",
+"opts": [
+{
+"t": "Trained staff can help fast if something goes wrong",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Because home is bad",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "What is the first question of a birth plan?",
+"why": "Where, how, money, who goes, who stays.",
+"opts": [
+{
+"t": "Where will she give birth?",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Will it be a boy or a girl?",
+"ok": false,
+"icon": "baby"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "When should the birth plan be complete?",
+"why": "Start early, and finish before the last month.",
+"opts": [
+{
+"t": "About six weeks before the baby is due",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "On the day labor starts",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "When labor starts, what should the family do?",
+"why": "Go when labor starts. The road takes time.",
+"opts": [
+{
+"t": "Go to the health center",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "Wait until the next day",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A pregnant woman is bleeding. What does the family do?",
+"why": "Bleeding is a danger sign. One sign is enough.",
+"opts": [
+{
+"t": "Goes to the health center at once, day or night",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Waits to see if it stops",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.9"
+],
+"q": "A family says they will give birth at home. What do you do first?",
+"why": "Ask why. Then you can look for a way together.",
+"opts": [
+{
+"t": "Ask why, and listen",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Argue with them",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"16.6"
+],
+"q": "What can the birth attendant do when labor starts?",
+"why": "She brings the woman and stays with her. She is your partner.",
+"opts": [
+{
+"t": "Bring the woman to the health center and stay with her",
+"ok": true,
+"icon": "mother"
+},
+{
+"t": "Tell her to stay at home",
+"ok": false,
+"icon": "cross"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember the five questions: where, how, money, who goes, who stays. Remember: one danger sign is enough to go. And remember that the birth attendant is your partner.\nAt your next visit to a pregnant woman, ask to see her birth plan."
+}
+],
+"module": 16,
+"title": "Helping every woman reach a safe place to give birth",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 949
+}
