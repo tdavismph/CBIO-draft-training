@@ -1,6 +1,6 @@
 # Progress
 
-Updated 2026-12-24. Statuses: not started, drafted, built, checked. Narration is tracked in the last column.
+Updated 2026-12-25. Statuses: not started, drafted, built, checked. Narration is tracked in the last column.
 
 Resume rule: read this file and DECISIONS.md, then continue from the first item that is not checked or done.
 

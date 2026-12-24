@@ -1,7 +1,7 @@
 body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#141b33;margin:0;background:#fff}
 main{max-width:800px;margin:0 auto;padding:12px 20px 30px}
 .ph{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:3px solid #1f3a93;padding:10px 20px;max-width:800px;margin:0 auto}
-.logo{border:2px dashed #4d577a;border-radius:8px;padding:6px 10px;font-size:11px;color:#4d577a;max-width:9em;text-align:center}
+.logo{height:44px;width:auto;flex:none}
 .pt{font-weight:700;color:#1f3a93;text-align:center;flex:1}
 h1{font-size:25px;color:#1f3a93;margin:.6em 0 .3em}h2{font-size:19px;color:#1f3a93;margin:1em 0 .3em;border-bottom:1px solid #d5ddef}h3{font-size:16px;margin:.9em 0 .2em}h4{font-size:15px;margin:.8em 0 .2em}
 p{margin:.4em 0}ul,ol{margin:.3em 0;padding-left:22px}li{margin:.15em 0}

@@ -1,10 +1,14 @@
 {
-"version": "1768f11519",
+"version": "0dd972ce1d",
 "files": [
 "./",
 "index.html",
 "app.css",
 "app.js",
+"img/logo-cbioigh.png",
+"img/logo-igha.png",
+"img/logo-cbioigh.jpg",
+"img/logo-igha.jpg",
 "content/en/course.json",
 "content/en/glossary.json",
 "content/en/lessons/m01-c1.json",

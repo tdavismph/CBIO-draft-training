@@ -261,9 +261,12 @@ function runQuiz(host, items, o, onEnd) {
 
 /* ---------- shell ---------- */
 const app = () => $('#app');
+/* the two logos: shown in the top bar of every page, in the lesson bar, on printed pages and on the certificate */
+const LOGOS = [{ f: 'img/logo-cbioigh', w: 184, h: 96, k: 'logo1' }, { f: 'img/logo-igha', w: 307, h: 96, k: 'logo2' }];
+const logoImg = (n, cls) => `<span class="logo ${cls || ''}"><img src="${LOGOS[n].f}.png" width="${LOGOS[n].w}" height="${LOGOS[n].h}" alt="${T(LOGOS[n].k)}"></span>`;
 function shell(inner, o = {}) {
   hush(); document.body.classList.toggle('chw', ST.role === 'C');
-  app().innerHTML = `<div class="draft"><div class="wrap">${T('draftBanner')}</div></div><header class="top"><div class="wrap"><div class="logo">${T('logo1')}</div><h1>${T('appTitle')}</h1><div class="logo">${T('logo2')}</div></div>${ST.role && !o.bare ? `<div class="wrap small" style="margin-top:8px"><a href="#/">${T('home')}</a><a href="#/materials">${T('materials')}</a><a href="#/glossary">${T('glossary')}</a><a href="#/clips">${T('clipsNav')}</a><a href="#/practice">${T('practiceNav')}</a><a href="#/cert">${T('certificate')}</a><a href="#/setup">${T('changeRole')}</a></div>` : ''}</header><main><div class="wrap" id="view">${inner}</div></main>`;
+  app().innerHTML = `<div class="draft"><div class="wrap">${T('draftBanner')}</div></div><header class="top"><div class="wrap">${logoImg(0)}<h1>${T('appTitle')}</h1>${logoImg(1)}</div>${ST.role && !o.bare ? `<div class="wrap small" style="margin-top:8px"><a href="#/">${T('home')}</a><a href="#/materials">${T('materials')}</a><a href="#/glossary">${T('glossary')}</a><a href="#/clips">${T('clipsNav')}</a><a href="#/practice">${T('practiceNav')}</a><a href="#/cert">${T('certificate')}</a><a href="#/setup">${T('changeRole')}</a></div>` : ''}</header><main><div class="wrap" id="view">${inner}</div></main>`;
   window.scrollTo(0, 0);
 }
 
@@ -321,7 +324,7 @@ async function viewLesson(id, at) {
   function draw() {
     stopAudio(); const s = main[i]; st.slide = i; save(); history.replaceState(null, '', '#/lesson/' + id + '/' + i);
     const hasVis = !!(s.visual) && !chw;
-    app().innerHTML = `<div class="ltop"><div class="wrap"><a href="#/" aria-label="${T('close')}" class="ghost" style="padding:6px 12px;text-decoration:none;border-radius:10px">&#10005;</a><div class="lt">${esc(L.title)}</div><span class="small muted">${T('slideOf', i + 1, main.length)}</span></div><div class="wrap"><div class="segs">${main.map((x, j) => `<i class="${j < i ? 'past' : j === i ? 'on' : ''}"></i>`).join('')}</div></div></div><main><div class="wrap"><span class="sec">${T('sec_' + s.sec)}</span><h2>${esc(s.title)}</h2><div class="slide ${hasVis ? 'hasvis' : ''}"><div class="colA"></div>${hasVis ? `<div class="colB">${visual(s.visual)}</div>` : ''}</div><div id="acts"></div><div class="nav"><button class="ghost" id="bk" ${i === 0 ? 'disabled' : ''}>${T('back')}</button><button class="btn" id="nx">${i === main.length - 1 ? T('finish') : T('next')}</button></div><details class="small" style="margin-top:26px"><summary>${T('sourcesTitle')}</summary><p><b>${T('sources')}</b></p><ul>${(L.sources || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>${(L.unverified || []).length ? `<p><b>${T('unverified')}</b></p><ul>${L.unverified.map(x => `<li>[UNVERIFIED] ${esc(x)}</li>`).join('')}</ul>` : ''}</details></div></main>`;
+    app().innerHTML = `<div class="ltop"><div class="wrap"><a href="#/" aria-label="${T('close')}" class="ghost" style="padding:6px 12px;text-decoration:none;border-radius:10px">&#10005;</a><div class="lt">${esc(L.title)}</div><span class="small muted">${T('slideOf', i + 1, main.length)}</span>${logoImg(0, 'sm')}${logoImg(1, 'sm')}</div><div class="wrap"><div class="segs">${main.map((x, j) => `<i class="${j < i ? 'past' : j === i ? 'on' : ''}"></i>`).join('')}</div></div></div><main><div class="wrap"><span class="sec">${T('sec_' + s.sec)}</span><h2>${esc(s.title)}</h2><div class="slide ${hasVis ? 'hasvis' : ''}"><div class="colA"></div>${hasVis ? `<div class="colB">${visual(s.visual)}</div>` : ''}</div><div id="acts"></div><div class="nav"><button class="ghost" id="bk" ${i === 0 ? 'disabled' : ''}>${T('back')}</button><button class="btn" id="nx">${i === main.length - 1 ? T('finish') : T('next')}</button></div><details class="small" style="margin-top:26px"><summary>${T('sourcesTitle')}</summary><p><b>${T('sources')}</b></p><ul>${(L.sources || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>${(L.unverified || []).length ? `<p><b>${T('unverified')}</b></p><ul>${L.unverified.map(x => `<li>[UNVERIFIED] ${esc(x)}</li>`).join('')}</ul>` : ''}</details></div></main>`;
     const A = $('.colA'); let h = '';
     if (chw) h += (s.visual ? visual(s.visual) : '') + `<div class="cap">${esc(s.cap || s.title)}</div>`;
     if (s.points) h += `<ul class="points">${s.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`;
@@ -402,25 +405,38 @@ function certStatus() {
   const add = mods.filter(m => m.opt && lessonsOf(m).every(l => passed(l.id)) && (!m.test || ST.role === 'C' || (ST.tests[m.test] && ST.tests[m.test].passed))).map(m => m.short);
   return { l1, p1, p2, add };
 }
-function pdf(lines, mark) {
+function pdf(lines, mark, imgs) {
   // lines: [x, y, size, text, bold]; page 842 x 595 (A4 landscape); standard Helvetica, no embedding
+  // imgs: [{bin, w, h, x, y, bw, bh}] JPEG logos, each drawn to fit inside the box bw x bh at x, y
   const A = s => String(s).replace(/[^\x20-\x7e]/g, '?').replace(/([\\()])/g, '\\$1');
-  let c = 'q 0.92 0.92 0.92 rg BT /F2 150 Tf 0.8660 0.5 -0.5 0.8660 190 110 Tm (' + A(mark) + ') Tj ET Q\n0.12 0.23 0.58 RG 3 w 30 30 782 535 re S\n1 w 0.5 0.5 0.5 RG 60 480 150 60 re S 632 480 150 60 re S\n';
+  imgs = imgs || [];
+  let c = 'q 0.92 0.92 0.92 rg BT /F2 150 Tf 0.8660 0.5 -0.5 0.8660 190 110 Tm (' + A(mark) + ') Tj ET Q\n0.12 0.23 0.58 RG 3 w 30 30 782 535 re S\n';
+  imgs.forEach((m, i) => { const k = Math.min(m.bw / m.w, m.bh / m.h), W = m.w * k, H = m.h * k; c += `q ${W.toFixed(2)} 0 0 ${H.toFixed(2)} ${(m.x + (m.bw - W) / 2).toFixed(2)} ${(m.y + (m.bh - H) / 2).toFixed(2)} cm /Im${i} Do Q\n`; });
   lines.forEach(l => { c += `BT /${l[4] ? 'F2' : 'F1'} ${l[2]} Tf ${l[0]} ${l[1]} Td (${A(l[3])}) Tj ET\n`; });
-  const objs = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [3 0 R] /Count 1 >>', '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Contents 6 0 R /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> >>', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>', `<< /Length ${c.length} >>\nstream\n${c}endstream`];
+  const xo = imgs.map((m, i) => `/Im${i} ${7 + i} 0 R`).join(' ');
+  const objs = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [3 0 R] /Count 1 >>', `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Contents 6 0 R /Resources << /Font << /F1 4 0 R /F2 5 0 R >>${xo ? ` /XObject << ${xo} >>` : ''} >> >>`, '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>', `<< /Length ${c.length} >>\nstream\n${c}endstream`]
+    .concat(imgs.map(m => `<< /Type /XObject /Subtype /Image /Width ${m.w} /Height ${m.h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${m.bin.length} >>\nstream\n${m.bin}\nendstream`));
   let out = '%PDF-1.4\n'; const off = []; objs.forEach((o, i) => { off.push(out.length); out += `${i + 1} 0 obj\n${o}\nendobj\n`; });
   const x = out.length; out += `xref\n0 ${objs.length + 1}\n0000000000 65535 f \n` + off.map(o => String(o).padStart(10, '0') + ' 00000 n \n').join('') + `trailer\n<< /Size ${objs.length + 1} /Root 1 0 R >>\nstartxref\n${x}\n%%EOF`;
-  return new Blob([out], { type: 'application/pdf' });
+  // every character is one byte (text is ASCII, image data is kept as one character for each byte)
+  const bytes = new Uint8Array(out.length); for (let i = 0; i < out.length; i++) bytes[i] = out.charCodeAt(i) & 255;
+  return new Blob([bytes], { type: 'application/pdf' });
+}
+let LOGOBIN = null;
+async function loadLogos() {
+  if (LOGOBIN) return LOGOBIN;
+  const got = await Promise.all(LOGOS.map(async l => { try { const r = await fetch(l.f + '.jpg'); if (!r.ok) return null; const u = new Uint8Array(await r.arrayBuffer()); let s = ''; for (let i = 0; i < u.length; i += 8192) s += String.fromCharCode.apply(null, u.subarray(i, i + 8192)); return s; } catch (e) { return null; } }));
+  LOGOBIN = got; return got;
 }
 function viewCert() {
   const s = certStatus(), row = (ok, t, need) => `<div class="card"><div class="row"><b style="flex:1">${T(t)}</b>${ok ? `<button class="btn dl" data-t="${t}">${T('certGet')}</button>` : ''}</div>${ok ? '' : `<div class="small muted">${T(need)}</div>`}</div>`;
   shell(`<h2>${T('certTitle')}</h2><p>${T('certIntro')}</p><p><label for="cn">${T('certName')}</label><br><input id="cn" style="font:17px system-ui;padding:8px;border:1.5px solid var(--line);border-radius:8px;width:min(100%,24em)" value="${esc(ST.name)}"></p>${row(s.l1, 'cert1', 'certNeed1')}${row(s.p1, 'cert2', 'certNeed2')}${row(s.p2, 'cert3', 'certNeed3')}<p class="small muted">${T('certAdd', s.add.join(', ') || T('certNoAdd'))}</p><p class="small muted">${T('privacy')}</p>`);
   $('#cn').oninput = () => { ST.name = $('#cn').value.trim(); save(); };
-  $$('.dl').forEach(b => b.onclick = () => { const d = new Date().toISOString().slice(0, 10), blob = makeCert(b.dataset.t, d), a = el('a'); a.href = URL.createObjectURL(blob); a.download = 'CBIO-plus-certificate-DRAFT-' + d + '.pdf'; document.body.appendChild(a); a.click(); a.remove(); });
+  $$('.dl').forEach(b => b.onclick = async () => { const d = new Date().toISOString().slice(0, 10), blob = makeCert(b.dataset.t, d, await loadLogos()), a = el('a'); a.href = URL.createObjectURL(blob); a.download = 'CBIO-plus-certificate-DRAFT-' + d + '.pdf'; document.body.appendChild(a); a.click(); a.remove(); });
 }
-function makeCert(t, d) {
-  const s = certStatus();
-  return pdf([[68, 512, 10, T('logo1')], [640, 512, 10, T('logo2')], [250, 500, 14, T('certOrg')], [300, 430, 30, T('appTitle'), 1], [120, 370, 16, T('certName') + ':'], [120, 335, 28, ST.name || '________________', 1], [120, 295, 16, T('certLine')], [120, 262, 22, T(t), 1], [120, 222, 14, T('certPath', T('role' + ST.role))], [120, 200, 14, T('certAdd', s.add.join(', ') || T('certNoAdd'))], [120, 178, 14, T('certDate', d)], [120, 70, 10, T('certFoot')], [640, 70, 14, T('certDraft'), 1]], T('certDraft'));
+function makeCert(t, d, bins) {
+  const s = certStatus(), imgs = LOGOS.map((l, i) => bins && bins[i] ? { bin: bins[i], w: l.w, h: l.h, x: i ? 632 : 60, y: 480, bw: 150, bh: 60 } : null).filter(Boolean);
+  return pdf([[236, 462, 12, T('certOrg')], [300, 418, 30, T('appTitle'), 1], [120, 370, 16, T('certName') + ':'], [120, 335, 28, ST.name || '________________', 1], [120, 295, 16, T('certLine')], [120, 262, 22, T(t), 1], [120, 222, 14, T('certPath', T('role' + ST.role))], [120, 200, 14, T('certAdd', s.add.join(', ') || T('certNoAdd'))], [120, 178, 14, T('certDate', d)], [120, 70, 10, T('certFoot')], [640, 70, 14, T('certDraft'), 1]], T('certDraft'), imgs);
 }
 window.__cbio = { makeCert, certStatus, state: () => ST, setState: s => { ST = Object.assign(load(), s); save(); } };
 

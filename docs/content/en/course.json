@@ -2796,8 +2796,8 @@
 "ui": {
 "appTitle": "CBIO+ course",
 "draftBanner": "Draft for review. Content has not yet been checked by CBIO-IGH or IGHA reviewers.",
-"logo1": "CBIO-IGH logo (placeholder)",
-"logo2": "IGHA logo (placeholder)",
+"logo1": "CBIO Initiatives for Global Health",
+"logo2": "Impact Global Health Alliance",
 "home": "Home",
 "changeRole": "Change role or modules",
 "glossary": "Glossary",
@@ -5620,5 +5620,5 @@
 }
 }
 ],
-"version": "1768f11519"
+"version": "0dd972ce1d"
 }

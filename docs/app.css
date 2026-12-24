@@ -16,7 +16,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus
 .top .wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .top h1{font-size:22px;margin:0;flex:1}
 .top a,.top button.link{color:#fff;background:none;border:0;text-decoration:underline;font-weight:400;min-height:0;padding:4px}
-.logo{border:2px dashed currentColor;border-radius:8px;padding:6px 10px;font-size:12px;line-height:1.2;text-align:center;opacity:.9;max-width:9.5em}
+.logo{display:inline-flex;align-items:center;background:#fff;border-radius:8px;padding:4px 8px;flex:none}.logo img{display:block;height:44px;width:auto}.logo.sm{padding:2px 5px;border:1px solid var(--line);border-radius:6px}.logo.sm img{height:24px}
+@media(max-width:600px){.logo img{height:32px}.logo.sm img{height:18px}.top h1{font-size:18px}}
 .draft{background:var(--amberSoft);border-bottom:1px solid var(--amber);color:#5b3205;font-size:14px;padding:6px 0;text-align:center}
 main{padding:22px 0 70px}
 .card{border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 16px;background:var(--bg)}

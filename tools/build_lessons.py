@@ -312,7 +312,7 @@ def md_to_html(md):
     return "\n".join(out)
 
 
-PRINT_TMPL = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><link rel="stylesheet" href="print.css"></head><body><header class="ph"><div class="logo">CBIO-IGH logo (placeholder)</div><div class="pt">CBIO+ course, draft. %s</div><div class="logo">IGHA logo (placeholder)</div></header><main>%s</main><footer class="pf">Draft for review. Not for distribution. <a href="../index.html">Back to the course</a> <button onclick="window.print()">Print</button></footer></body></html>"""
+PRINT_TMPL = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><link rel="stylesheet" href="print.css"></head><body><header class="ph"><img class="logo" src="../img/logo-cbioigh.png" alt="CBIO Initiatives for Global Health"><div class="pt">CBIO+ course, draft. %s</div><img class="logo" src="../img/logo-igha.png" alt="Impact Global Health Alliance"></header><main>%s</main><footer class="pf">Draft for review. Not for distribution. <a href="../index.html">Back to the course</a> <button onclick="window.print()">Print</button></footer></body></html>"""
 
 
 def build_print():
@@ -433,7 +433,7 @@ def main():
     course["version"] = ver
     json.dump(course, open(os.path.join(OUT, "course.json"), "w", encoding="utf8"), ensure_ascii=False, indent=0)
     # offline file list for the CHW path
-    files = ["./", "index.html", "app.css", "app.js", "content/en/course.json", "content/en/glossary.json"]
+    files = ["./", "index.html", "app.css", "app.js", "img/logo-cbioigh.png", "img/logo-igha.png", "img/logo-cbioigh.jpg", "img/logo-igha.jpg", "content/en/course.json", "content/en/glossary.json"]
     for lid, mod, lt, lp, kind in LESSONS:
         if kind == "chw" and lid in built:
             files.append("content/en/lessons/%s.json" % lid)
