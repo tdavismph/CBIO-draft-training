@@ -18,8 +18,8 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 7. All modules | done | all 21 modules built and checked: 61 manager and nurse lessons, 17 CHW lessons, 7 unit tests, the final assessment, plans, job aids, study guides, six role-play kits and the supervised practice checklists. The optional values lesson is tracked below |
 | Step 7a. Narration | in progress | narrated: Level 1 (12 lessons) and CHW lessons m06-c1, m07-c1 to c3, m13-c1, m13-c2, m14-c1 to c3, m18-c1, m20-c1. Not yet narrated: CHW lessons m15-c1 to c3 and m16-c1; all Level 2 and Level 3 manager lessons. Procedure in tools/NARRATION.md |
 | Step 7b. Eight virtual site visit clips | not started |  |
-| Step 8. Checks on the whole course | not started |  |
-| Step 9. Hand over | not started |  |
+| Step 8. Checks on the whole course | in progress | whole-course checks run and passed (qa/whole-course-check.md); independent review of five random lessons under way |
+| Step 9. Hand over | in progress | README.md and REVIEW-NEEDED.md written; they are updated as narration and clips proceed |
 
 ## Lessons
 
@@ -29,10 +29,10 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m01-l1 | What CBIO is | M N | checked | done 2026-12-24 |
-| m01-l2 | What CBIO+ adds: Care Groups and community birthing centers | M N | checked | done 2026-12-24 |
-| m01-l3 | How CBIO+ differs from other approaches | M N | checked | done 2026-12-24 |
-| m01-c1 | What CBIO+ is | C | checked | done 2026-12-24 |
+| m01-l1 | What CBIO is | M N | checked | all 15 slides |
+| m01-l2 | What CBIO+ adds: Care Groups and community birthing centers | M N | checked | all 13 slides |
+| m01-l3 | How CBIO+ differs from other approaches | M N | checked | all 13 slides |
+| m01-c1 | What CBIO+ is | C | checked | all 13 slides |
 
 ### Module 2: The evidence (Level 1)
 
@@ -40,8 +40,8 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m02-l1 | What CBIO and CBIO+ projects have achieved | M N | checked | done 2026-12-24 |
-| m02-l2 | Programs at scale, and how to judge the evidence | M N | checked | done 2026-12-24 |
+| m02-l1 | What CBIO and CBIO+ projects have achieved | M N | checked | all 14 slides |
+| m02-l2 | Programs at scale, and how to judge the evidence | M N | checked | all 14 slides |
 
 ### Module 3: Fit, needs and phasing (Level 1)
 
@@ -49,9 +49,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m03-l1 | Does CBIO+ fit your setting? | M | checked | done 2026-12-24 |
-| m03-l2 | What you need to start | M | checked | done 2026-12-24 |
-| m03-l3 | How to phase a CBIO+ project | M | checked | done 2026-12-24 |
+| m03-l1 | Does CBIO+ fit your setting? | M | checked | all 13 slides |
+| m03-l2 | What you need to start | M | checked | all 13 slides |
+| m03-l3 | How to phase a CBIO+ project | M | checked | all 12 slides |
 
 ### Module 4: Staffing (Level 1)
 
@@ -59,9 +59,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut1
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m04-l1 | Who does what: the roles in a CBIO+ project | M N | checked | done 2026-12-24 |
-| m04-l2 | Building a staffing structure for a population | M N | checked | done 2026-12-24 |
-| m04-c1 | Your team: who supports you and whom you support | C | checked | done 2026-12-24 |
+| m04-l1 | Who does what: the roles in a CBIO+ project | M N | checked | all 17 slides |
+| m04-l2 | Building a staffing structure for a population | M N | checked | all 17 slides |
+| m04-c1 | Your team: who supports you and whom you support | C | checked | all 15 slides |
 
 ### Module 5: Budgeting (Level 2)
 
@@ -83,7 +83,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 | m06-l2 | First meetings with community leaders and members | M N | checked | none |
 | m06-l3 | Working with the Ministry of Health, partnerships and cost-sharing | M N | checked | none |
 | m06-l4 | Written agreements and health committees | M N | checked | none |
-| m06-c1 | Entering a community with respect | C | checked | none |
+| m06-c1 | Entering a community with respect | C | checked | all 14 slides |
 
 ### Module 7: Mapping and census (Level 2)
 
@@ -95,9 +95,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut2
 | m07-l2 | Numbering households | M N | checked | none |
 | m07-l3 | The census: scope, forms and the interview | M N | checked | none |
 | m07-l4 | The census in the CBIO-MCH-Register, checks and updates | M N | checked | none |
-| m07-c1 | Drawing the map and numbering houses | C | checked | none |
-| m07-c2 | The census interview | C | checked | none |
-| m07-c3 | Recording the census in the register on your phone | C | checked | none |
+| m07-c1 | Drawing the map and numbering houses | C | checked | all 13 slides |
+| m07-c2 | The census interview | C | checked | all 13 slides |
+| m07-c3 | Recording the census in the register on your phone | C | checked | all 13 slides |
 
 ### Module 8: Baseline mortality (Level 2)
 
@@ -139,8 +139,8 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 | m13-l1 | The vital events registry: births, deaths and pregnancies | M N | checked | none |
 | m13-l2 | Finding and reporting every vital event | M N | checked | none |
 | m13-l3 | Verbal autopsy: learning from each death | M N | checked | none |
-| m13-c1 | Reporting pregnancies, births and deaths | C | checked | none |
-| m13-c2 | When a family has lost a child or a mother | C | checked | none |
+| m13-c1 | Reporting pregnancies, births and deaths | C | checked | all 13 slides |
+| m13-c2 | When a family has lost a child or a mother | C | checked | all 14 slides |
 
 ### Module 14: Home visits (Level 2)
 
@@ -150,9 +150,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut4
 |---|---|---|---|---|
 | m14-l1 | The routine home visit system | M N | checked | none |
 | m14-l2 | Priority contact with high-risk households | M N | checked | none |
-| m14-c1 | The steps of a home visit | C | checked | none |
-| m14-c2 | Danger signs and referral | C | checked | none |
-| m14-c3 | Your due list in the register | C | checked | none |
+| m14-c1 | The steps of a home visit | C | checked | all 13 slides |
+| m14-c2 | Danger signs and referral | C | checked | all 13 slides |
+| m14-c3 | Your due list in the register | C | checked | all 13 slides |
 
 ### Module 17: Supervision (Level 2)
 
@@ -171,7 +171,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 |---|---|---|---|---|
 | m18-l1 | Reviewing births and deaths: the mortality review meeting | M N | checked | none |
 | m18-l2 | Reading coverage data and deciding what to change | M N | checked | none |
-| m18-c1 | Using your own numbers | C | checked | none |
+| m18-c1 | Using your own numbers | C | checked | all 13 slides |
 
 ### Module 19: Sustainability (Level 2)
 
@@ -189,7 +189,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: draws from all bank
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
 | m20-l1 | Final assessment for managers, nurses and supervisors | M N | checked | none |
-| m20-c1 | Final check for CHWs | C | checked | none |
+| m20-c1 | Final check for CHWs | C | checked | all 5 slides |
 
 ### Module 11: Barrier Analysis (Level 3, optional)
 
@@ -224,9 +224,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut6
 | m15-l6 | Supervision and quality checklists | M N | checked | none |
 | m15-l7 | Registers and reports | M N | checked | none |
 | m15-l8 | Sustaining Care Groups | M N | checked | none |
-| m15-c1 | What a Care Group is and your part in it | C | checked | none |
-| m15-c2 | Leading a Care Group lesson | C | checked | none |
-| m15-c3 | Supporting your Care Group Volunteers | C | checked | none |
+| m15-c1 | What a Care Group is and your part in it | C | checked | all 13 slides |
+| m15-c2 | Leading a Care Group lesson | C | checked | all 13 slides |
+| m15-c3 | Supporting your Care Group Volunteers | C | checked | all 13 slides |
 
 ### Module 16: Birthing centers (Level 3, optional)
 
@@ -239,7 +239,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut7
 | m16-l3 | Assessing the local situation | M N | checked | none |
 | m16-l4 | Models: the Casa Materna and upgrading a Ministry of Health clinic | M N | checked | none |
 | m16-l5 | Partnerships and a local plan | M N | checked | none |
-| m16-c1 | Helping every woman reach a safe place to give birth | C | checked | none |
+| m16-c1 | Helping every woman reach a safe place to give birth | C | checked | all 13 slides |
 
 ## Other pieces
 

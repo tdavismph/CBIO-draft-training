@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""Builds REVIEW-NEEDED.md from the 'unverified:' lines of every lesson and unit test, the default decisions in DECISIONS.md,
+and the lists of cross-cutting points and source gaps kept in this file. Run: python3 tools/build_review.py"""
+import os, re, glob, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from course_def import LESSONS, MODULES, UNIT_TESTS
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+FIVE = [
+ "**Clinical content.** Danger-sign lists, fast-breathing cut-offs and the reasoning for referral (Modules 13, 14 and 16) come from the CBIO-MCH-Register's source code and from the Guatemala training manual. A clinician should check them against each country's Ministry of Health guidelines before any learner relies on them.",
+ "**Figures that differ between sources.** Eleven scheduled CHW visits in the course against ten in the Register's Kenya settings; the window for a maternal death (42 days in Module 16, other windows elsewhere); the recall period of the retrospective mortality study (12 months in the course, 5 years in the Register); Guatemala maternal mortality figures that differ between Lectures 12 and 15; who conducts a verbal autopsy; supervisor ratios (4 to 6 in the Care Groups manual, 8 to 10 in the 2005 manual).",
+ "**Lessons written with thin or no project sources.** Module 19 (handover, data protection, final evaluation), the phasing lesson in Module 3, the community plan in m09-l3, and the lists marked \"written for this lesson\" throughout. Modules 11, 12 and 15 rest on published guides read through a reading tool in paraphrase (Kittle 2017; CORE Group 2003; Care Groups manual 2014). Tom Davis should review Module 11, and Ira Stollak Modules 15 and 16.",
+ "**How the pieces of CBIO+ fit together in practice.** The division of work between the CHW's eleven scheduled visits and the volunteer's monthly visits (m15-l5), a CHW leading no more than about two Care Groups, and the two birthing center models (m16-l4) are this draft's reading of the sources. Ira Stollak and the Kenya and Guatemala teams should confirm that they match field practice.",
+ "**Narration and faith content.** The recorded voice has not been listened to (the build environment cannot play audio), so pronunciation of names and of \"C-B-I-O plus\" needs a listening check. The essay behind the values lesson quotes Isaiah 65:20 as the King James Version, but the wording is that of a modern translation; the lesson paraphrases the verse, and a reviewer should choose the translation.",
+]
+
+CROSS = [
+ "The pass standard of 80 percent, the two-level certificate and the supervised practice checklists are defaults awaiting IGHA's agreement.",
+ "Every case, family, village, district and table of figures in exercises and unit tests is invented, unless a lesson says otherwise.",
+ "No Ghana CMD material was supplied. The course states once that CBIO+ applies to other areas and gives the Ghana role names; nothing else about the Ghana project is taught.",
+ "Lecture 02 (Module 1, Lecture 2) is missing from the transcripts.",
+ "The CBIO-MCH-Register manual read was version 0.57 (16 December 2026). Button and page names may change. The manual itself says the Register is for test data only until hosting, data protection requirements and a security review are settled.",
+ "The Budget Calculator copy in the course is the version of 14 December 2026. Answers in m05-l2 depend on it.",
+ "Lessons state no amounts of money. Budget exercises use quantities and percentages.",
+ "CHW knowledge-check questions and \"what if\" answers are read by the device's own voice, not the recorded voice.",
+ "The six role-play kits and the supervised practice checklists have not been tried with learners.",
+ "Reading level is measured by formula (Flesch-Kincaid) on the narration. It does not replace testing with learners whose first language is not English.",
+ "Mario Valdez has not reviewed Module 6 (community entry).",
+ "The site-visit clips use generated drawings. No photograph of a person appears anywhere in the course.",
+]
+
+GAPS = {
+ 1: "Lecture 02 missing. Perry and Davis 2015 and the working paper (Paper 6) read in part.",
+ 2: "Mortality results are as reported in lectures and reports; most were not checked against the published papers. FOCAS Haiti evaluation not read in full.",
+ 3: "No source for the phasing lesson (m03-l1): the three sequences and their trade-offs were written for the course.",
+ 4: "Planning ratios are derived from several sources that do not fully agree.",
+ 5: "Budget Calculator read from its repository; the CMD side is not taught.",
+ 6: "Sources are the 2005 manual (ch. 4), the 2004 guide and lectures. The cost-sharing tests were written for the course.",
+ 7: "House-number marking, the sweep interval and the comparison of census scopes rest partly on rules written for the course.",
+ 8: "FHI retrospective mortality form read; the recall period, the denominator for the 1 to 4 year rate and the approximation for expected deaths need a demographer's check.",
+ 9: "No English source describes a community-level plan. The Spanish \"Documento popular\" (MBCOI) in the project shows a community action plan and should be used to revise m09-l3.",
+ 10: "KPC2000+ Field Guide not read in full. KIKOP 2018 KPC report figures were extracted by a reading tool. Sample size of 96 for sub-groups and the rule about overlapping ranges need a statistician's check.",
+ 11: "No Barrier Analysis source in the project or library. Kittle 2017 read online in paraphrase. The online course on activities and messages mentioned by Tom Davis was not read.",
+ 12: "No Positive Deviance source in the project or library. CORE Group 2003 read online to about page 130.",
+ 13: "Project copies of the child verbal autopsy form (2003) and the maternal form were not re-read against the library copies. Library registry forms not read.",
+ 14: "Danger-sign lists and Due list colours come from the Register's source code. The 2005 manual's cut-offs differ.",
+ 15: "Care Groups manual (2014) read online in paraphrase. Not read: the 2016 reference guide; Perry and others 2015; Cornish and others 2019; the Guatemala manual of Care Group lessons.",
+ 16: "Assessment tool (RCBCA) and CBC Training Manual read in part. Not read: Lievense 2024; Olivas 2023; Tucker 2013; the criteria matrices; the Casa Materna manuals in Spanish; Kenya project documents.",
+ 17: "Care Groups manual, Lessons 11 to 13, read in paraphrase. Library QIVC checklists not read.",
+ 18: "FOCAS Haiti evaluation not read. Every table of deaths and coverage is invented.",
+ 19: "Marked thin in the source mapping. No source sets out a handover step by step or data protection rules beyond the Register's functions.",
+ 20: "No sources needed. Rests on the assessment plan.",
+}
+
+
+def unv(path):
+    out = []
+    for line in open(path, encoding="utf8"):
+        if line.startswith("unverified:"):
+            out.append(line[len("unverified:"):].strip())
+        elif line.startswith("=="):
+            break
+    return out
+
+
+def main():
+    o = ["# Review needed", "",
+         "For Ira Stollak and other reviewers. This file lists every statement the build could not confirm, every default decision, and every source gap. It is generated by `tools/build_review.py` from the `unverified:` lines in each lesson and unit test, from DECISIONS.md, and from lists kept in that script. Each lesson shows the same notes to a reviewer under \"Sources\" on its last slide.", "",
+         "## The five things most in need of review", ""]
+    o += ["%d. %s" % (i + 1, t) for i, t in enumerate(FIVE)]
+    o += ["", "## Points that apply across the course", ""] + ["- " + c for c in CROSS]
+    o += ["", "## Default decisions", "", "Taken without asking, as the brief directs, and recorded with reasons in DECISIONS.md.", "", "| No. | Decision |", "|---|---|"]
+    for line in open(os.path.join(ROOT, "DECISIONS.md"), encoding="utf8"):
+        m = re.match(r"\|\s*(\d+)\s*\|[^|]*\|(.*?)\|", line)
+        if m:
+            o.append("| %s | %s |" % (m.group(1), m.group(2).strip()))
+    o += ["", "## By module", ""]
+    order = [m for m in MODULES if m[0] > 0]
+    total = 0
+    for m in order:
+        n, title = m[0], m[1]
+        o += ["### Module %d: %s" % (n, title), ""]
+        if n in GAPS:
+            o += ["**Source gaps.** " + GAPS[n], ""]
+        for lid, mod, lt, paths, kind in LESSONS:
+            if mod != n:
+                continue
+            p = os.path.join(ROOT, "content-src/lessons", lid + ".txt")
+            u = unv(p) if os.path.exists(p) else ["Lesson not built."]
+            total += len(u)
+            o += ["**%s %s**" % (lid, lt), ""] + (["- " + x for x in u] or ["- No unverified statements recorded."]) + [""]
+        for tid, (tt, mods) in UNIT_TESTS.items():
+            if mods and mods[-1] == n:
+                p = os.path.join(ROOT, "content-src/tests", tid + ".txt")
+                u = unv(p) if os.path.exists(p) else []
+                total += len(u)
+                o += ["**%s %s**" % (tid, tt), ""] + ["- " + x for x in u] + [""]
+    p = os.path.join(ROOT, "content-src/lessons/values.txt")
+    if os.path.exists(p):
+        u = unv(p); total += len(u)
+        o += ["### Optional lesson: the values behind CBIO+", ""] + ["- " + x for x in u] + [""]
+    o += ["## Count", "", "%d unverified statements are listed above, from %d lessons and %d unit tests." % (total, len(LESSONS) + 1, len(UNIT_TESTS)), ""]
+    open(os.path.join(ROOT, "REVIEW-NEEDED.md"), "w", encoding="utf8").write("\n".join(o))
+    print("REVIEW-NEEDED.md written: %d unverified statements" % total)
+
+
+main()

@@ -27,22 +27,23 @@
  },
  "m01-l1": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 15 slides"
  },
  "m08-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m01-c1": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 13 slides"
  },
  "m01-l2": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 13 slides"
  },
  "m01-l3": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 13 slides"
  },
  "mod01": {
   "plan": "done",
@@ -56,11 +57,11 @@
  },
  "m02-l1": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 14 slides"
  },
  "m02-l2": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 14 slides"
  },
  "mod02": {
   "plan": "done",
@@ -70,15 +71,15 @@
  },
  "m03-l1": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 13 slides"
  },
  "m03-l2": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 13 slides"
  },
  "m03-l3": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 12 slides"
  },
  "mod03": {
   "plan": "done",
@@ -88,15 +89,15 @@
  },
  "m04-l1": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 17 slides"
  },
  "m04-l2": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 17 slides"
  },
  "m04-c1": {
   "status": "checked",
-  "narration": "done 2026-12-24"
+  "narration": "all 15 slides"
  },
  "mod04": {
   "plan": "done",
@@ -112,13 +113,16 @@
   "note": "narrated: Level 1 (12 lessons) and CHW lessons m06-c1, m07-c1 to c3, m13-c1, m13-c2, m14-c1 to c3, m18-c1, m20-c1. Not yet narrated: CHW lessons m15-c1 to c3 and m16-c1; all Level 2 and Level 3 manager lessons. Procedure in tools/NARRATION.md"
  },
  "m05-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m05-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m05-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "mod05": {
   "plan": "done",
@@ -127,19 +131,24 @@
   "bank": "done"
  },
  "m06-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m06-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m06-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m06-l4": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m06-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 14 slides"
  },
  "mod06": {
   "plan": "done",
@@ -152,25 +161,32 @@
   "note": "six kits written: first community meeting, census interview, home visit, verbal autopsy, leading a Care Group lesson, supervision feedback. Untested with learners."
  },
  "m07-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m07-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m07-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m07-l4": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m07-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "m07-c2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "m07-c3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "mod07": {
   "plan": "done",
@@ -182,10 +198,12 @@
   "status": "checked"
  },
  "m08-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m08-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "mod08": {
   "plan": "done",
@@ -194,13 +212,16 @@
   "bank": "done"
  },
  "m09-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m09-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m09-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "mod09": {
   "plan": "done",
@@ -209,16 +230,20 @@
   "bank": "done"
  },
  "m10-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m10-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m10-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m10-l4": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "mod10": {
   "plan": "done",
@@ -230,19 +255,24 @@
   "status": "checked"
  },
  "m13-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m13-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m13-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m13-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "m13-c2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 14 slides"
  },
  "mod13": {
   "plan": "done",
@@ -251,19 +281,24 @@
   "bank": "done"
  },
  "m14-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m14-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m14-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "m14-c2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "m14-c3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "mod14": {
   "plan": "done",
@@ -275,10 +310,12 @@
   "status": "checked"
  },
  "m17-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m17-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "mod17": {
   "plan": "done",
@@ -287,13 +324,16 @@
   "bank": "done"
  },
  "m18-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m18-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m18-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "mod18": {
   "plan": "done",
@@ -302,10 +342,12 @@
   "bank": "done"
  },
  "m19-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m19-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "mod19": {
   "plan": "done",
@@ -317,10 +359,12 @@
   "status": "checked"
  },
  "m20-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m20-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 5 slides"
  },
  "mod20": {
   "jobaid": "done",
@@ -329,16 +373,20 @@
   "bank": "draws from all banks"
  },
  "m11-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m11-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m11-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m11-l4": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "mod11": {
   "plan": "done",
@@ -347,7 +395,8 @@
   "bank": "done"
  },
  "m12-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "mod12": {
   "plan": "done",
@@ -356,37 +405,48 @@
   "bank": "done"
  },
  "m15-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m15-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m15-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m15-l4": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m15-l5": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m15-l6": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m15-l7": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m15-l8": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m15-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "m15-c2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "m15-c3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "mod15": {
   "plan": "done",
@@ -398,22 +458,28 @@
   "status": "checked"
  },
  "m16-l1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m16-l2": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m16-l3": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m16-l4": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m16-l5": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "none"
  },
  "m16-c1": {
-  "status": "checked"
+  "status": "checked",
+  "narration": "all 13 slides"
  },
  "mod16": {
   "plan": "done",
@@ -426,6 +492,15 @@
  },
  "values": {
   "status": "checked",
-  "note": "built from the essay; includes a faith section; not scored"
+  "note": "built from the essay; includes a faith section; not scored",
+  "narration": "none"
+ },
+ "step8": {
+  "status": "in progress",
+  "note": "whole-course checks run and passed (qa/whole-course-check.md); independent review of five random lessons under way"
+ },
+ "step9": {
+  "status": "in progress",
+  "note": "README.md and REVIEW-NEEDED.md written; they are updated as narration and clips proceed"
  }
 }

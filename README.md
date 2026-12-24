@@ -1,3 +1,71 @@
 # CBIO+ draft training
 
-Draft build of the CBIO+ asynchronous online course. The site is served from the /docs folder.
+A complete first draft of the CBIO+ asynchronous online course, built from the outline of 28 November 2026 and the handover note of 22 December 2026. Everything here is a draft for review. It is not for distribution.
+
+## Test link
+
+**https://tdavismph.github.io/CBIO-draft-training/**
+
+The course is served from the `/docs` folder by GitHub Pages, with no build step. If the link shows a 404 page, turn Pages on for this repository: Settings, Pages, "Deploy from a branch", branch `main`, folder `/docs`. The build environment could not open the link to confirm that Pages is on.
+
+To test: choose a role on the first screen (manager, nurse or supervisor, or CHW), tick any optional modules, and open a lesson. Progress and scores are kept in the browser only. "Change role" in the top bar lets you see another path. To start again from nothing, clear the site's data in the browser.
+
+## What was built
+
+| Piece | Count | Where |
+|---|---|---|
+| Modules | 21 (0 to 20) | Module 0 is the start screen, where the learner chooses a role and optional modules. Level 1: Modules 1 to 4. Level 2: 5 to 10, 13, 14, 17 to 20. Level 3 (optional): 11, 12, 15, 16 |
+| Lessons for managers, nurses and supervisors | 61 | `content-src/lessons/` (source), `docs/content/en/lessons/` (built) |
+| Lessons for CHWs (listen and tap, no typing) | 17 | the same folders, names with `-c` |
+| Optional lesson on the values behind CBIO+ | 1 | `values`, with a faith section behind a button |
+| Unit tests | 7 | `content-src/tests/` |
+| Final assessment and DRAFT certificates (PDF made in the browser) | 1 | Module 20 |
+| Quiz, exercise and test items, each with a keyed answer and a competency | 1,333 | question banks in `docs/content/en/bank/` |
+| Competency framework | 142 competencies in three levels | `framework/` |
+| One-page lesson plans | 20 (Modules 1 to 20) | `plans/` |
+| Two-page job aids and team study guides | 20 of each | Materials page, `docs/print/` |
+| Role-play kits | 6 | Materials page |
+| Supervised practice checklists | 7 (A to G) | Materials page |
+| Glossary | 1 | Glossary page |
+
+Every lesson has source notes on its last slide ("Sources"), with the statements that could not be confirmed.
+
+**Checks run (Step 8).** Every lesson was completed from start to finish in headless Chrome, in each role path that includes it. Every unit test and the final assessment were taken with right answers and with wrong answers. Text checks cover reading level, money, dashes, the old register's name and source notes. Item checks confirm a keyed answer and a competency on every item, and at least one item for every competency. Results are in `qa/whole-course-check.md`. A separate reviewing agent then took five lessons drawn at random and compared them with their sources. Its report and what was changed are in `qa/independent-review.md`.
+
+## Narration
+
+Voice: ElevenLabs `eleven_multilingual_v2`, "Richard - Calm Ghanaian Professional". One file for each slide, one take for each slide. The script and date of every file are in `docs/audio/en/manifest.json`. The procedure is in `tools/NARRATION.md`.
+
+<!-- narration:start -->
+Recorded narration: **27 of 79 lessons**.
+
+- With recorded audio: m01-l1, m01-l2, m01-l3, m01-c1, m02-l1, m02-l2, m03-l1, m03-l2, m03-l3, m04-l1, m04-l2, m04-c1, m06-c1, m07-c1, m07-c2, m07-c3, m13-c1, m13-c2, m14-c1, m14-c2, m14-c3, m15-c1, m15-c2, m15-c3, m16-c1, m18-c1, m20-c1.
+- Partly recorded: none.
+- Without recorded audio (the text is shown, and a button reads it with the device's own voice): m05-l1, m05-l2, m05-l3, m06-l1, m06-l2, m06-l3, m06-l4, m07-l1, m07-l2, m07-l3, m07-l4, m08-l1, m08-l2, m08-l3, m09-l1, m09-l2, m09-l3, m10-l1, m10-l2, m10-l3, m10-l4, m11-l1, m11-l2, m11-l3, m11-l4, m12-l1, m13-l1, m13-l2, m13-l3, m14-l1, m14-l2, m15-l1, m15-l2, m15-l3, m15-l4, m15-l5, m15-l6, m15-l7, m15-l8, m16-l1, m16-l2, m16-l3, m16-l4, m16-l5, m17-l1, m17-l2, m18-l1, m18-l2, m19-l1, m19-l2, m20-l1, values.
+<!-- narration:end -->
+
+Narration follows the order in the brief: Level 1, every CHW lesson, Level 2 in module order, then Level 3. It stops when 50,000 ElevenLabs credits remain. The recorded voice has not been listened to, since the build environment cannot play audio.
+
+## What was not built
+
+- **Site-visit clips (Step 7b).** See `PROGRESS.md` for their state. Where stills could not be made, storyboards and scripts are on the Materials page and the clips are listed as not built.
+- **Narration for the lessons listed above as without recorded audio.**
+- Left out of this run, as the brief directs: the French version, generated video, the dashboard and organization report, sending completion records to any service, and changes to any other repository.
+- Marking of assignments by a person. Assignments are self-checked against a model answer.
+- Adaptation for cardiometabolic disease projects. No Ghana material was supplied.
+
+## For reviewers
+
+- **`REVIEW-NEEDED.md`**: every unverified statement, default decision and source gap, grouped by module. Start with its first section, the five things most in need of review.
+- **`DECISIONS.md`**: each decision taken without asking, with the date and reason.
+- **`PROGRESS.md`**: the status of every lesson and step.
+- **`STYLE.md`**: the writing rules used.
+- **`sources/`**: the task brief, and what was read, read in part, or not read.
+
+## How the course is put together
+
+- Lessons are written as plain text in `content-src/lessons/` (format in `content-src/TEMPLATE.txt`) and compiled by `python3 tools/build_lessons.py` into JSON under `docs/content/en/`.
+- The player is `docs/index.html`, `docs/app.js` and `docs/app.css`. It needs no server-side code and sends no learner data anywhere.
+- `tools/done.sh "<message>" <id>=<status> ...` builds, updates `PROGRESS.md`, commits and pushes.
+- `bash qa/check_all.sh` repeats the whole-course checks. It needs Node, Playwright and Chrome.
+- `python3 tools/build_review.py` rebuilds `REVIEW-NEEDED.md`. `python3 tools/readme_status.py` updates the narration list above.
