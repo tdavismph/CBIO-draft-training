@@ -1,0 +1,312 @@
+[
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Which is one of the jobs of the map?",
+"why": "The map fixes the boundary, shows every house, lets the work be divided, gives each house a place for its number, and later shows where families at risk live.",
+"opts": [
+{
+"t": "It fixes the boundary of the area the program is responsible for",
+"ok": true
+},
+{
+"t": "It records each family's income",
+"ok": false
+},
+{
+"t": "It replaces the census",
+"ok": false
+},
+{
+"t": "It shows which families are ill",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Why are empty houses and buildings that are not homes drawn on the map?",
+"why": "If only homes are drawn, a missing building cannot be told apart from a building left off on purpose.",
+"opts": [
+{
+"t": "So that nobody later wonders whether a building was missed",
+"ok": true
+},
+{
+"t": "Because they will be numbered and visited every month",
+"ok": false
+},
+{
+"t": "To make the map look full",
+"ok": false
+},
+{
+"t": "They should not be drawn",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Who should draw the map?",
+"why": "The Kenya team advises mapping locally, because there are many corners in a community that outsiders do not know.",
+"opts": [
+{
+"t": "The team, together with leaders and community members who act as guides",
+"ok": true
+},
+{
+"t": "The manager alone, from satellite pictures",
+"ok": false
+},
+{
+"t": "A map company in the capital",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What are the three things a draft sketch is based on?",
+"why": "The manual says to base the sketch on observation, community knowledge and existing maps.",
+"opts": [
+{
+"t": "What can be seen, what the community knows, and maps that already exist",
+"ok": true
+},
+{
+"t": "Guesswork, memory and hope",
+"ok": false
+},
+{
+"t": "The budget, the timeline and the staff list",
+"ok": false
+},
+{
+"t": "Satellite pictures only",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "How many supervisors does the manual advise for mapping teams?",
+"why": "One supervisor for every two teams lets each team's work be checked as it is done.",
+"opts": [
+{
+"t": "One for every two teams",
+"ok": true
+},
+{
+"t": "One for every twenty teams",
+"ok": false
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "Two for each team",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "A house is missing from the map. What follows?",
+"why": "The map is the list of houses that everything else is built on. The families most likely to be missed are those at the edge and those who are new.",
+"opts": [
+{
+"t": "It is likely to be missing from the census, the visit lists and the count of deaths",
+"ok": true
+},
+{
+"t": "Nothing. The census will find it",
+"ok": false
+},
+{
+"t": "It will be visited twice",
+"ok": false
+},
+{
+"t": "The family will be asked to move",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "How should a doubtful house at the edge of the area be settled?",
+"why": "One written rule, agreed with the leaders, keeps the boundary clear for every team and for later years.",
+"opts": [
+{
+"t": "With the leaders, by one rule that is written down and applied everywhere",
+"ok": true
+},
+{
+"t": "By whichever team gets there first",
+"ok": false
+},
+{
+"t": "By asking the family what it prefers, case by case",
+"ok": false
+},
+{
+"t": "By leaving it off the map without telling anyone",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "In the CBIO-MCH-Register, what does the tablet do when a house is recorded outside the boundary?",
+"why": "The Register warns the team, and the supervisor decides. It also lists buildings inside the boundary that have no census record.",
+"opts": [
+{
+"t": "It tells the census team to check with the supervisor",
+"ok": true
+},
+{
+"t": "It deletes the house",
+"ok": false
+},
+{
+"t": "It moves the boundary",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What is done with the map after the census?",
+"why": "The census tests the map. Every building should be a recorded household or have a reason why not.",
+"opts": [
+{
+"t": "It is checked against the census records, corrected, and a dated final copy is made",
+"ok": true
+},
+{
+"t": "It is thrown away",
+"ok": false
+},
+{
+"t": "It is locked in the office",
+"ok": false
+},
+{
+"t": "It is sold",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What is marked on the map once the census has been counted?",
+"why": "The team and the community decide which families are at highest risk, and those houses are marked so that visits can be aimed at them.",
+"opts": [
+{
+"t": "The houses of families at high risk",
+"ok": true
+},
+{
+"t": "The houses of families who are rich",
+"ok": false
+},
+{
+"t": "The houses of the team members",
+"ok": false
+},
+{
+"t": "Nothing more",
+"ok": false
+}
+],
+"lesson": "m07-l1",
+"paths": [
+"M",
+"N"
+]
+}
+]

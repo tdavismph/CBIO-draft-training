@@ -1,0 +1,231 @@
+comps: 7.1
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5, "Conducting a census" and "Map the community" (pp. 29 to 33, 36): why maps are needed, what a community map shows, the draft sketch, mapping teams, and checking the map against the census.
+source: Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: the sketch made at a planning meeting with the community, what it shows, census areas for each team, and marking families at risk on the map.
+source: CBIO Lecture Transcripts, Lecture 05, 35:25, and Lecture 08, 08:51 (KIKOP, Kenya): map locally and not only from digital maps; local leaders help with the map and act as guides.
+source: CBIO Lecture Transcripts, Lecture 01 (Henry Perry): the four tasks of defining a population (boundaries, map, census, high risk).
+source: CBIO+ MCH Register user manual (version 0.57, 16 December 2026), sections 7.4 and 7.5: the household map, landmarks, the boundary of the project area, and the list of buildings inside the boundary with no census record.
+unverified: The list of what a map must show combines the 2005 manual (major structures, houses, landmarks such as rivers and markets) and the 2004 guide (homes, open spaces, inhabited and uninhabited buildings, vacant lots). Health facilities, paths, water points and meeting places are added from the Register's list of landmark kinds.
+unverified: The advice on houses at the edge of the area (ask the leaders, decide one rule, write it down) was written for this lesson. The sources say that boundaries are set and do not say how doubtful cases are settled.
+unverified: The comparison of a paper map with a map on a tablet was written for this lesson from the Register manual and the Kenya team's remark.
+
+== intro | Welcome and recap
+V: icon | guide
+* Module 6: the community and the government have agreed
+* Module 7: the map, house numbers and the census
+* This lesson: the map
+* What it is for, what it shows, and who draws it
+N: Welcome to Module 7. In Module 6 the community and the government agreed to the work, and each community has a committee to work with.
+Now the census-based work begins. Module 7 has four lessons. This one is about the map. The second is about numbering houses. The third is about the census itself: what it covers, its form and the interview. The fourth is about recording the census in the CBIO-MCH-Register, planning the work, checking it, and keeping it up to date.
+In Module 1 you heard the four tasks Dr. Perry gives for defining a population. Define the boundaries. Make a map that shows who lives where. Find out who the residents are. And find out who is at high risk. This lesson covers the first two.
+A map may seem a small thing. It is the first place where "every household" stops being a phrase and becomes a list of real houses.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project team has satellite pictures of its area on a tablet. Every roof can be seen. The manager says: "We do not need the community to help us draw a map. We can see every house from the sky." What is the weakness in this plan?
+MCQ[7.1]: A manager plans to map the area from satellite pictures only. What is the weakness?
++ A picture shows roofs. It does not show which are homes, who lives there, where the boundary runs, or the houses hidden from above
+- Satellite pictures are always out of date by ten years
+- Tablets cannot show maps
+- There is no weakness
+! The Kenya team warns that there are many corners in a community that outsiders do not know. A roof may be a store, a kitchen or an empty house. New houses, houses under trees and the edge of the area are known only to people who live there. Use the picture, and draw the map with the community.
+
+== teach | What the map is for
+V: steps | It fixes the boundary: who is in and who is out ; It shows every house, so none is missed ; It lets you divide the area among teams and workers ; It gives every house a place for its number ; Later, it shows where families at risk live
+* No map, no "every household"
+* The map is used at every later step
+* It belongs to the community as well as the program
+N: What is the map for? It does five jobs.
+One. It fixes the boundary. A census-based program is responsible for everyone inside a line. The map is where that line is drawn.
+Two. It shows every house. The manual says maps are needed to know where all the houses are. A list made from memory misses the house behind the hill.
+Three. It lets you divide the work. The census area is split among teams. Later, the area is split among CHWs and among volunteers. Each split is drawn on the map, so that no house falls between two workers and none belongs to two.
+Four. It gives each house a place for its number. The next lesson covers numbering. The number on the wall and the number on the map are the same.
+Five. It is used again and again. After the census, the houses of families at high risk are marked on it. Supervisors use it to find a household for a spot check. A new CHW uses it to learn her area.
+The map also belongs to the community. When leaders and neighbors help to draw it, they see their own village laid out. When results are brought back, the map is the picture on which they are shown.
+
+== teach | What the map must show
+V: scene | map
+* The boundary of the area
+* Every building: homes, empty houses and other buildings
+* Roads, paths, rivers and bridges
+* Landmarks: clinic, school, church or mosque, market, water point, meeting place
+N: What must the map show?
+The boundary of the area. Draw it first.
+Every building. Show the homes. Show also the buildings that are not homes and the houses that stand empty. If only homes are drawn, nobody can tell later whether a building was left off by mistake or on purpose. The trainer's guide lists homes, buildings that are lived in and those that are not, open spaces and empty plots.
+The ways through the area. Draw the roads and the footpaths, the rivers and the places where they can be crossed.
+Landmarks. A landmark is a place that everyone knows and that helps a stranger find the way. Draw the health facility, the school, the church or mosque, the market, the water points and the place where the community meets.
+The map does not have to be exact in its distances. It has to be complete, and it has to be readable by a person who was not there when it was drawn. A supervisor who has never seen the village should be able to walk from the school to house number forty using the map alone.
+Write on the map the date it was drawn and who drew it. Villages change, and a map without a date cannot be trusted.
+
+== teach | Who draws it
+V: icon | group ; leader
+* The team draws with the community, not for it
+* Leaders and neighbors know every corner
+* Each team has a guide from the community
+N: Who draws the map? The team draws it with the community.
+The Kenya team is firm about this. If you do the census work by yourselves, you are likely not to be census-based at all. Map locally. Do not rely only on digital maps, because there are many corners in a community that you do not know. In Kenya, local leaders help to draw the map, and community members walk with the teams as guides.
+The trainer's guide describes a planning meeting, led by the health team, with as many community members as can come. At this meeting, roles are agreed and dates are set with the local authorities. A first sketch of the whole community is made together, and it is divided into areas for the teams.
+There are three good reasons for working this way.
+The first is accuracy. Neighbors know which house is empty, which family built a new room last month, and where the path floods.
+The second is trust. Module 6 showed that people believe information they helped to collect.
+The third is permission. A stranger drawing houses on paper causes worry. A team that walks with a known guide, after the leaders have told the community what is happening, causes none.
+
+== teach | How to draw it: five steps
+V: steps | Draft sketch of the whole area ; Agree the boundary with the leaders ; Divide the area and give each team its part ; Each team walks its part and draws every building ; Join the parts and check them
+* Start from what exists: old maps, pictures from the sky, local knowledge
+* Walk every path
+* One supervisor for every two teams
+N: Here is how the map is drawn, in five steps.
+One. Make a draft sketch of the whole area. The manual says to base it on three things: what you can see, what the community knows, and maps that already exist. A satellite picture is a useful start.
+Two. Agree the boundary with the leaders, and draw it on the sketch.
+Three. Divide the area into parts, one for each team. Draw the parts on the sketch and give each team a copy. A mapping team has at least two people. The manual advises one supervisor for every two teams.
+Four. Each team walks its part with a guide from the community. It walks every road and every path. It draws every building and every landmark. Where houses stand in blocks, the team goes around each block. Where houses are scattered, it follows each path to its end.
+Five. Join the parts into one map, and check it. Where two teams' parts meet, is any house drawn twice, or left out? Walk the edges again if you are not sure.
+Do not rush this step. A house that is missing from the map will be missing from the census, from the visit lists and from the count of deaths. The families most likely to be left off are those at the edge and those who are new.
+
+== teach | Where does the boundary run?
+V: icon | map ; question
+* Use limits that people already know
+* Settle doubtful houses with the leaders, by one rule
+* Write the rule down
+N: The boundary deserves care. Everyone inside it is the program's responsibility. Everyone outside it is not.
+Use limits that people already know: the edge of a village, a river, a road, or the area served by a health facility. Agree the line with the community's leaders and with the district health office, because the district may also use the figures.
+There will be doubtful cases. A house stands on the far bank of the river, and its family comes to this village's market and church. A hamlet lies between two villages. A new settlement has grown along the road.
+The sources do not say how to settle these. Here is a sensible way. Ask the leaders on both sides. Decide by one rule, for example that a household belongs to the village whose leader it recognizes. Apply the rule the same way everywhere. Write it down, with the date.
+Then keep to the line. A team that adds a few houses beyond the boundary because the families asked makes the figures impossible to understand later. If the community wants the area made larger, that is a decision for the leaders and the manager together, and the map is then drawn again.
+Tell families just outside the line the truth: where the program works, and where they can get care.
+
+== teach | Paper and tablet
+V: compare | Paper map: Drawn with the community; Easy for everyone to see; Works with no power or signal; Hard to correct and to copy || Map in the Register: Each house recorded at its door; Shows the boundary and each worker's houses; Lists buildings with no census record; Needs a charged tablet and a trained user
+* Many projects use both
+* On a tablet, the location of each house is recorded at its door
+* The community still guides the team
+N: A map can be on paper, on a tablet, or both.
+A paper map is drawn with the community and can be seen by everyone at a meeting. It needs no power and no signal. It is hard to correct, and each copy must be drawn by hand.
+The CBIO-MCH-Register keeps its map on a tablet. The lesson after next shows how. In short, the supervisor first marks the boundary, by walking along it with the tablet or by touching the screen. Then, at each house, the census team stands at the door and records the location. The house appears on a map that already shows buildings, roads and landmarks. Workers can add landmarks of their own, such as a clinic, a school, a water point or a meeting place.
+The Register then does two checks that are hard on paper. It warns when a house is recorded outside the boundary. And it lists buildings inside the boundary that have no census record, so that the team can go back and see whether a home was missed.
+The tablet does not replace the community. It cannot tell a home from a store, or know that two families share one roof. The guide who walks with the team knows.
+Many projects use both. A large paper map hangs where the committee meets. The tablet holds the working copy.
+
+== teach | After the census: check and finish the map
+V: steps | Compare the census records with the map ; Go back to any building with no record ; Correct the map ; Mark the houses of families at high risk ; Make the final copy, with its date
+* The census tests the map
+* Every building is either a recorded household or explained
+* The final map goes back to the community
+N: The map is not finished when it is first drawn. The census tests it.
+The manual says that after the census, the team checks that the household records agree with the map. Every house on the map should have a record, or a reason why not: it is empty, it is a store, or the family declined. Every record should have a house on the map. Where they do not agree, someone walks back and looks.
+Then the map is corrected and a final copy is made, with its date.
+The trainer's guide adds a use that comes next. Once the census has been counted, the team and the community decide which families are at highest risk. Examples are families with a child under one year, families with a pregnant woman, and families where a mother or a baby has died. The houses of those families are marked on the map. Module 14 teaches how visits are aimed at them.
+Give a copy of the final map to the health committee. Returning what you have collected is one of the most important steps for keeping trust.
+A map also grows old. New houses are built, and families move. The last lesson of this module covers how the map and the census are kept up to date.
+
+== practice | Practice: what belongs on the map?
+V: icon | question
+N: Sort each item. Must it be shown on the map, or is it not needed there?
+SORT[7.1]: Must each item be shown on the community map?
+@ Must be on the map | Not needed on the map
+A: The boundary of the project area
+A: Every home
+A: Empty houses and buildings that are not homes
+A: Footpaths and river crossings
+A: The health facility, school and water points
+A: The date the map was drawn
+B: The names of each family's children
+B: The amount each family earns
+B: Which families declined the census
+! The map shows places: the boundary, every building, the ways through the area and the landmarks. Information about people belongs in the census record, where it is kept in confidence.
+ORDER[7.1]: Put the steps of drawing the map in order.
+1. Make a draft sketch of the whole area
+2. Agree the boundary with the leaders
+3. Divide the area and give each team its part
+4. Each team walks its part and draws every building
+5. Join the parts and check where they meet
+! Start with the whole, agree the limits, divide the work, walk it, then join and check.
+
+== practice | Practice: at the edge of the area
+V: scene | village
+N: A mapping team reaches the edge of its area. Choose what the supervisor does.
+SCEN[7.1]: Six houses beyond the stream
+# start: Your team is mapping the last part of a village. Beyond a small stream stand six houses. The boundary on your sketch follows the stream. A woman from one of the houses calls out. :: Woman :: "Why do you stop there? We belong to this village too. Our children go to its school."
+> Add the six houses to the map, since she asked -> add
+> Tell her the houses are outside the area and walk on -> refuse
+> Thank her, note the six houses, and take the question to the village leaders and the manager before deciding -> ask
+# add (bad): The line now means nothing :: Tomorrow another team meets another family beyond the line. Soon nobody can say who is in the area. Figures from the census cannot be compared with anything.
+# refuse (bad): A family learns that the program does not listen :: You may be right about the line. You have not found out. If these families do belong to the village, the first count will be wrong, and they will remember the answer they got.
+# ask (good): The boundary is settled once, by the right people :: The leaders confirm that the six families recognize this village's chief. The manager and the leaders move the line to include them, and the map is corrected for every team. The rule is written down: a household belongs to the village whose leader it recognizes.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three problems that arise in mapping.
+W: What if two teams have drawn the same houses? || Compare their sketches where the parts meet and walk the edge together. Decide which team keeps each house, and correct both sketches before any number is painted.
+W: What if a family objects to its house being drawn? || Stop and explain what the map is for and that it shows houses, not private information. If they still object, mark the building without a name, tell the supervisor, and ask a leader or committee member to speak with the family.
+W: What if new houses appear after the map is finished? || Add them, with the date. The last lesson of this module covers how often to look for new households.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[7.1]: Which is one of the jobs of the map?
++ It fixes the boundary of the area the program is responsible for
+- It records each family's income
+- It replaces the census
+- It shows which families are ill
+! The map fixes the boundary, shows every house, lets the work be divided, gives each house a place for its number, and later shows where families at risk live.
+MCQ[7.1]: Why are empty houses and buildings that are not homes drawn on the map?
++ So that nobody later wonders whether a building was missed
+- Because they will be numbered and visited every month
+- To make the map look full
+- They should not be drawn
+! If only homes are drawn, a missing building cannot be told apart from a building left off on purpose.
+MCQ[7.1]: Who should draw the map?
++ The team, together with leaders and community members who act as guides
+- The manager alone, from satellite pictures
+- A map company in the capital
+- The funder
+! The Kenya team advises mapping locally, because there are many corners in a community that outsiders do not know.
+MCQ[7.1]: What are the three things a draft sketch is based on?
++ What can be seen, what the community knows, and maps that already exist
+- Guesswork, memory and hope
+- The budget, the timeline and the staff list
+- Satellite pictures only
+! The manual says to base the sketch on observation, community knowledge and existing maps.
+MCQ[7.1]: How many supervisors does the manual advise for mapping teams?
++ One for every two teams
+- One for every twenty teams
+- None
+- Two for each team
+! One supervisor for every two teams lets each team's work be checked as it is done.
+MCQ[7.1]: A house is missing from the map. What follows?
++ It is likely to be missing from the census, the visit lists and the count of deaths
+- Nothing. The census will find it
+- It will be visited twice
+- The family will be asked to move
+! The map is the list of houses that everything else is built on. The families most likely to be missed are those at the edge and those who are new.
+MCQ[7.1]: How should a doubtful house at the edge of the area be settled?
++ With the leaders, by one rule that is written down and applied everywhere
+- By whichever team gets there first
+- By asking the family what it prefers, case by case
+- By leaving it off the map without telling anyone
+! One written rule, agreed with the leaders, keeps the boundary clear for every team and for later years.
+MCQ[7.1]: In the CBIO-MCH-Register, what does the tablet do when a house is recorded outside the boundary?
++ It tells the census team to check with the supervisor
+- It deletes the house
+- It moves the boundary
+- Nothing
+! The Register warns the team, and the supervisor decides. It also lists buildings inside the boundary that have no census record.
+MCQ[7.1]: What is done with the map after the census?
++ It is checked against the census records, corrected, and a dated final copy is made
+- It is thrown away
+- It is locked in the office
+- It is sold
+! The census tests the map. Every building should be a recorded household or have a reason why not.
+MCQ[7.1]: What is marked on the map once the census has been counted?
++ The houses of families at high risk
+- The houses of families who are rich
+- The houses of the team members
+- Nothing more
+! The team and the community decide which families are at highest risk, and those houses are marked so that visits can be aimed at them.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 7 has the list of what a map must show and the five steps for drawing it.
+In the next lesson you will learn how houses are numbered, and how to decide what counts as one household.

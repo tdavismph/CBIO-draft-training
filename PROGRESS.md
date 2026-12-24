@@ -91,7 +91,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m07-l1 | Mapping the project area | M N | not started | none |
+| m07-l1 | Mapping the project area | M N | checked | none |
 | m07-l2 | Numbering households | M N | not started | none |
 | m07-l3 | The census: scope, forms and the interview | M N | not started | none |
 | m07-l4 | The census in the CBIO-MCH-Register, checks and updates | M N | not started | none |
