@@ -1,0 +1,229 @@
+comps: 3.1, 3.2, 3.3
+source: Sillan D. The CBIO Methodology: A Trainer's Guide. 2004. Module 1, Session C, "Is CBIO right for you?" (settings where a census-based system is feasible; settings listed as appropriate and not appropriate; factors in successful implementation) and Session D, "CBIO resources required" (long-term commitment of at least 5 to 10 years).
+source: CBIO Lecture Transcripts, Lecture 04 (Henry Perry), 19:01 (conclusions and objections of the 1993 expert panel) and Lecture 05 (Ramiro Llanque), 10:36 to 12:40 (answers to common objections).
+source: CBIO Lecture Transcripts, Lecture 01, 22:09 (home visitation once thought laughable) and Lecture 09, 05:37 (CBIO is complex and takes several years).
+source: Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach. Working paper, November 2024. "Discussion" (never applied in a population over 140,000; a minimum of 5 to 10 years for full effect; poor fit with short-term donor funding) and the Kenya section (work through Ministry of Health facilities).
+source: Lessons m02-l1 and m02-l2 (results; programs at scale).
+unverified: The 2004 trainer's guide lists a setting as "not appropriate" where the Ministry of Health's local program is a viable presence and where there is high cooperation with the government. Later projects, such as the one in Kisii County, Kenya, work through Ministry of Health facilities. The lesson reports both and asks the learner to weigh need, not the mere presence of government services. Reviewers should confirm this reading.
+unverified: The four case studies in the practice were written for this course. The trainer's guide has its own case studies (Handout 6), which were not used.
+unverified: "At least five years" is used as the minimum commitment. The trainer's guide says "more than 5 years" in one place and "at least 5 to 10 years" in another; the working paper says 5 to 10 years for the full effect.
+
+== intro | Welcome to Module 3
+V: icon | guide
+* The conditions CBIO+ needs
+* Settings where it fits, and where it does not
+* Common objections and honest answers
+N: Welcome to Module 3. This module is for managers. It will help you decide whether CBIO+ is right for your organization and your area, what you need before you start, and in what order to begin.
+In Module 2 you saw the evidence. Programs that reached every household cut deaths of young children by a third to a half. You also learned to judge such claims with care.
+Good evidence does not mean the approach fits every place. CBIO+ asks a great deal of an organization. A manager should know what she is taking on before she commits staff and communities to it.
+In this lesson you will learn the four conditions CBIO+ needs. You will look at settings where it fits well and where it fits badly. And you will practise answering the objections that officials, donors and colleagues most often raise.
+
+== try | Try it first
+V: icon | question
+N: Try this first. An organization has a grant for 18 months. It wants to use it to start a full CBIO+ project in a new district: census, home visits, Care Groups and registration of deaths. What is your first reaction?
+MCQ[3.2]: An organization has funding for 18 months and wants to start a full CBIO+ project in a new district. What is the soundest first reaction?
++ Eighteen months is too short for CBIO+ unless there is a realistic plan for the years after
+- Eighteen months is plenty, since the census takes only a few weeks
+- The length of funding does not matter if the staff are committed
+- The project should skip the census to save time
+! CBIO+ takes about a year to set up and several years to show its effect. A project that ends after 18 months would do the hardest work, raise the community's hopes, and stop before the results arrive.
+
+== teach | Four conditions
+V: steps | A clearly defined and fairly stable population ; A commitment of at least five years ; Funding that is secure for that time ; The government health service involved from the start
+* Defined, stable population
+* Long commitment
+* Secure funding
+* Government involved
+N: Four conditions make CBIO+ possible. If one is missing, think hard before starting.
+One. A clearly defined and fairly stable population. The method measures health in a known group of people. If families come and go every few months, the census is soon out of date and the registers cannot be trusted.
+Two. A long commitment. The trainer's guide by Donna Sillan says the organization should expect to stay in the community for at least five to ten years. The working paper on CBIO says the same: the approach needs five to ten years before its full effect is seen. Trust, the first step of the cycle, cannot be hurried.
+Three. Secure funding. Most of the expense is people: salaries, training and supervision. The guide warns that when funding is cut, or stops and starts, the system breaks down and workers lose heart.
+Four. The government health service involved from the start. Referrals go to its facilities. Its staff may supervise the workers. And it is the body most likely to carry the work on when a project ends. You will study this in the next lesson and in Module 6.
+
+== teach | Where it fits well
+V: scene | village
+* Communities far from health facilities
+* Very poor families who do not reach services
+* A partner ready to stay for years
+N: Where does CBIO+ fit best? The trainer's guide gives a short list. It fits isolated communities. It fits very poor families who live far from health facilities. And it fits places where readily available, complete government services are unlikely to arrive for many years.
+This matches where the approach has been used. The first sites were on the high plateau of Bolivia. Later sites were in the mountains of Guatemala, in rural Liberia and in rural Kenya. In each place many mothers and children were dying, facilities were far away or little used, and an organization was ready to stay.
+The guide also lists kinds of project where a census of the whole population is feasible. One is a long-term project by an organization committed to stay more than five years. Another is a stable community: one that will not be scattered by war or by clearing of housing. It adds refugee camps, because people there are already registered to receive services, and research sites.
+Notice what these have in common. In each, someone is able to know the whole population and keep knowing it.
+
+== teach | Where it fits badly
+V: icon | warning
+* Short projects
+* Populations that move constantly
+* Very large areas from the first day
+* Places where need is already low
+N: The guide is just as clear about poor fits.
+A short-term program is a poor fit. You saw why in the opening problem.
+A highly mobile population is a poor fit. The guide asks whether it is a good use of resources to follow every arrival and departure in a city neighborhood where people move all the time. It compares such a population to a river, which is never the same water twice.
+A very large regional program is a poor fit as a starting point. The full method has never been used in a population above 140,000. Projects begin small and grow.
+The guide's list from 2004 also names places where the Ministry of Health's local services are already strong and families are not desperately poor. The reasoning is about need: where services already reach nearly everyone and few die, the extra effort buys less. Be careful how you read this. It does not mean CBIO+ should stay away from government services. The project in Kisii County, Kenya, works through Ministry of Health facilities, and in Bolivia the principles became national policy. The question to ask is whether families are being missed, and whether deaths that could be prevented are still happening.
+
+== teach | What helps a project succeed
+V: icon | handshake ; leader
+* Committed leadership that stays
+* Strong community leadership and participation
+* Tight management and supervision
+* Enough staff or volunteers, fully funded
+N: The trainer's guide asked experienced people what made some CBIO projects thrive. Their answers are useful as a mirror for your own organization.
+Leadership. Successful projects had a committed leader who believed in the approach and stayed.
+A long view. The organization and the community were both in it for the long haul. The organization was respected locally, and it followed its own purpose instead of chasing each new grant.
+Strong community leadership, and a high degree of community participation.
+Management and supervision that left no gaps. The guide's phrase is water-tight.
+Enough people. Large numbers of staff or volunteers were available, and the budget was enough to hire and keep them.
+Skills. Staff could read and write well enough to keep records, and the organization had the know-how to run the system.
+Dr. Perry adds a plain summary in the lectures. CBIO is complex. It takes several years to carry out well. It needs dedicated staff and strong leadership. He also says it is highly motivating for those who take part, staff and community members alike.
+
+== teach | Objection: it is too expensive and too complex
+V: icon | scale
+* In 1993 an expert panel found the approach promising, with doubts
+* The doubts: expense, scale, paid home visitors, complexity
+* Answers come from what has happened since
+N: You will meet objections. Many were raised as early as 1993, when an expert panel reviewed the work in Bolivia. The panel found the approach promising and worth testing elsewhere. Dr. Perry reports that it also had doubts. Here are the doubts and how you might answer them.
+"It is too expensive." The panel compared the full program with single low-priced actions such as a vitamin A capsule. Your answer: a single action removes one cause of death. Children also die of the others. A CBIO program addresses several causes chosen from local data, and it aims its effort at the families most at risk. Ramiro Llanque of the Bolivian program makes this point: because resources are limited, knowing who is most at risk lets you focus them. Care Groups, which came later, also lowered the expense of reaching every home, because volunteers do much of the visiting. Module 5 lets you work out the budget for your own project before you commit.
+"It is too complex and takes too long." This is partly true, and you should say so. The answer is to start small, build the system step by step, and keep the amount of data to what is used. The next lesson shows how.
+
+== teach | Objection: it cannot be scaled, and visits intrude
+V: icon | houses ; talk
+* Scale: every home is visited across whole countries
+* Paid visitors: volunteers now share the work
+* Intrusion: families use visits to raise their concerns
+N: "It cannot be done at scale." The panel thought it was not practical to expand. Since then, as you saw in Module 2, visiting every home has been done across Bangladesh and Ethiopia and for decades in Brazil and Costa Rica. Be honest about the limit: the full method, with its repeated community diagnosis, has not yet been used at that scale.
+"Paying workers to visit homes creates expense and dependency." Dr. Perry recalls that in the early 1980s people found routine home visits laughable because of the staff they needed. Two things have changed. Care Group Volunteers now share the work for a few hours a week. And forty years of results have shown what reaching every home achieves.
+"Home visits are intrusive." Ramiro Llanque answers from experience. For health staff, a visit is a chance to learn how a family lives. For the family, it is a chance to raise concerns and to say what is happening at that moment. Visits build a bond of trust. They are made with permission, and Module 6 covers how to ask for it.
+"Only professionals can collect data on births and deaths." Llanque replies that trained field staff record these events routinely. Counting is not a highly technical task. Judging the cause of a death needs more skill, and Module 13 covers who does it.
+
+== practice | Practice: does it fit?
+N: Now practise. Here are four settings. For each one, decide whether CBIO+ is a good fit, and read the reason.
+MCQ[3.2]: Setting 1. Forty villages in a mountain district, a day's travel from the hospital. Families have lived there for generations. Many newborns die. A local organization has worked there for eight years and plans to stay. Is CBIO+ a good fit?
++ Yes. The population is stable and in need, and the organization is committed for the long term.
+- No. The villages are too far from the hospital for any program to work.
+- No. A population this stable does not need a census.
+- Yes, but only if the hospital is moved closer first.
+! Isolated, poor communities with a committed partner are where the approach has been used most. Distance from the hospital is a reason to act, not a reason to stay away.
+
+MCQ[3.2]: Setting 2. A city neighborhood of temporary shelters. Most families stay less than six months, and the land may be cleared next year. Is CBIO+ a good fit?
++ No. The population changes too fast to keep a census and registers that can be trusted.
+- Yes. Dense housing makes home visits quick.
+- Yes. A census will persuade families to stay.
+- No. City families never accept home visits.
+! The trainer's guide warns against trying to follow a population that moves like a river. Dense housing does help visiting, but the method needs a population that can be known over years.
+
+MCQ[3.2]: Setting 3. A rural district where the Ministry of Health has clinics within an hour of most homes. A survey shows that one family in four never uses them, and most women give birth at home. The district health officer wants to work with a partner for six years. Is CBIO+ a good fit?
++ Yes. Families are being missed, the need is real, and the government wants a long partnership.
+- No. CBIO+ is only for places with no government services.
+- No. Six years is too short.
+- Yes, but only if the clinics are closed first.
+! The presence of government clinics is not a reason to stay away. The question is whether families are missed and deaths are still happening. The Kenya project works this way.
+
+MCQ[3.2]: Setting 4. A town where nearly all births are in hospital, child deaths are rare, and a donor offers funds for two years of "community mobilization". Is CBIO+ a good fit?
++ No. Need is low and the time is too short for the method to show a result.
+- Yes. Any funding should be used for CBIO+.
+- Yes. Low mortality is easier to measure.
+- No. Towns cannot be mapped.
+! Where services already reach nearly everyone and few die, the effort buys little, and two years is too short. A lighter activity suits this grant better.
+
+== practice | Practice: the devil's advocate
+N: Here is a second practice. A senior colleague plays the devil's advocate. That means she argues against your proposal on purpose, to test it. Choose your answers. If one does not work out, go back and try another.
+SCEN[3.3]: The devil's advocate
+# start: You have proposed CBIO+ for your organization's next five-year program. A senior colleague tests you. :: Senior colleague :: "We could vaccinate ten times as many children for the same effort. Why spend it on visiting every house?"
+> Say that vaccination campaigns do not work. -> a
+> Say that vaccination matters and CBIO+ delivers it too, but children also die of pneumonia, diarrhoea and problems at birth, and visiting every home lets us reach the families most at risk for all of these. -> b
+> Say that the donor prefers CBIO+, so the question is settled. -> c
+# a (bad): This is false, and she knows it. :: Campaigns against single diseases save many lives. Dr. Wyon's three legs of the stool are all needed. Attacking one of them loses the argument.
+# c (bad): This avoids the question. :: A proposal that rests only on a donor's wishes will not convince your own colleagues.
+# b: She nods, and tries another line. :: Senior colleague :: "Experts said in 1993 that this could not be scaled up and takes too long. Has anything changed?"
+> Say that the experts were simply wrong about everything. -> b1
+> Say that visiting every home now runs across whole countries, and volunteers share the work; that it does take years; and that we will start small and stay. -> b2
+> Say that scale does not matter to our organization. -> b3
+# b1 (bad): This is not accurate. :: The panel found the approach promising, and some of its doubts were fair. The method is complex and slow to start.
+# b3 (bad): This will not satisfy her. :: Leaders and donors care whether an approach can grow. There is a good answer, so give it.
+# b2 (good): She is satisfied. :: You granted what is true: the method is complex and takes years. You answered what has changed: home visiting at national scale in several countries, and Care Group Volunteers who share the work. And you said how you would begin.
+
+== whatif | What if?
+V: icon | question
+N: Here are three situations managers face when they weigh this decision. Open each box.
+W: What if our funding is for three years but we hope for more? || Be honest with the community about what is certain. Plan the three years so that what is built can continue without you: work through the government health service, train local supervisors, and keep the system simple. Lesson 3 of this module covers the order in which to start.
+W: What if part of our population is stable and part moves with the seasons? || Agree a clear rule for who counts as a resident, and apply it the same way everywhere. Module 7 covers this. If most families are away for most of the year, the method will not work well there.
+W: What if a leader in our organization wants CBIO+ mainly because a donor likes it? || Use the four conditions as a checklist together. The trainer's guide names "following the money" as the opposite of what successful projects did. A project begun for that reason is the kind that ends when the grant ends.
+
+== check | Knowledge check
+draw: 5
+N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
+MCQ[3.1]: Which of these is one of the four conditions CBIO+ needs?
++ A clearly defined and fairly stable population
+- A hospital inside the project area
+- A population of at least one million
+- A donor from outside the country
+! The four conditions are a defined and fairly stable population, a commitment of at least five years, secure funding, and government involvement.
+
+MCQ[3.1]: How long a commitment does CBIO+ need from the organization?
++ At least five years, and five to ten to see the full effect
+- Six months
+- One year
+- Two years at most, to avoid dependency
+! The trainer's guide and the working paper both give five to ten years. Trust and measured results take time.
+
+MCQ[3.1]: Why does unsteady funding do so much harm to a CBIO+ project?
++ Most of the expense is staff, training and supervision, so cuts break the system and discourage workers
+- Because the census must be repeated every month
+- Because volunteers are paid high wages
+- Because registers must be printed abroad
+! The trainer's guide says full funding is a prerequisite because the investment is mainly in people.
+
+MCQ[3.1]: Why is government involvement one of the four conditions?
++ Referrals go to government facilities, and the government is the body most likely to continue the work
+- The government must carry out the census itself
+- Only the government may train volunteers
+- Projects are not allowed to keep registers without it
+! The health service receives the patients CBIO+ refers and is the most likely long-term home for the work.
+
+MCQ[3.2]: According to the trainer's guide, which setting is a poor fit for a census-based approach?
++ A highly mobile population where people move in and out all the time
+- Isolated rural communities
+- Very poor families far from health facilities
+- A stable community with a partner committed for many years
+! The guide compares a constantly changing population to a river. The census and registers cannot be kept true.
+
+MCQ[3.2]: A district has government clinics, but a quarter of families never use them and most births are at home. What does this tell you about fit?
++ CBIO+ may fit well, because families are being missed and the need is real
+- CBIO+ cannot be used where government clinics exist
+- The clinics should be replaced by home visits
+- The district has no need of any program
+! The test is whether families are missed and preventable deaths continue, not whether government services are present.
+
+MCQ[3.3]: The 1993 expert panel found the CBIO approach promising. Which of these was one of its doubts?
++ That it was too expensive compared with single low-priced interventions
+- That it reached too many households
+- That it measured deaths too accurately
+- That communities liked it too much
+! Dr. Perry reports four doubts: expense, difficulty of scaling up, the use of paid home visitors, and complexity.
+
+MCQ[3.3]: A colleague says, "Home visits are intrusive." Which answer comes from the experience of the Bolivian program?
++ Visits are made with permission, and families use them to raise their own concerns, which builds trust
+- Families have no right to refuse a visit
+- Visits are so short that families do not notice them
+- Only wealthy families object to visits
+! Ramiro Llanque describes visits as a chance for staff to learn how families live and for families to express their concerns.
+
+MCQ[3.3]: A donor says, "This cannot work at scale." What is an accurate answer?
++ Visiting every home runs across whole countries, such as Bangladesh and Ethiopia, though the full method has not yet been used above 140,000 people
+- The full method already covers several whole countries
+- Scale has never been tried anywhere
+- Scale is not important
+! Give both parts: what has been shown at national scale, and the honest limit.
+
+MCQ[3.3]: What is the best answer to "It is too complex"?
++ Agree that it is complex, and explain that the project will start small, build step by step, and collect only data it will use
+- Deny that it is complex
+- Promise to finish setting up in one month
+- Say that complexity is the donor's problem
+! Dr. Perry says plainly that CBIO is complex and takes several years. An honest answer with a plan is more convincing than a denial.
+
+== jobaid | Job aid
+V: icon | book
+N: You can now list the four conditions, judge whether a setting fits, and answer the common objections. The job aid for Module 3 has the four conditions as a checklist and a table of objections with answers.
+In the next lesson you will look at what you need in order to start: people, training, supervision, management and materials. You will also complete a readiness check for your own organization.

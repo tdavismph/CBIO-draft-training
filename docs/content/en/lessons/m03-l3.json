@@ -1,0 +1,596 @@
+{
+"id": "m03-l3",
+"comps": [
+"3.7"
+],
+"sources": [
+"Handover note of 22 December 2026: Module 3 sets out three sequences (CBIO foundation first, Care Groups first, or all together) with trade-offs, without prescribing one.",
+"Ira Stollak's comments on the course outline (20 November 2026): comments 38 and 39 (set up the Care Group staff cascade; \"start this after one year, after all formative research is done and the basic CBIO system is in place?\"), comment 41 (the same question for birthing centers), comments 17, 18 and 26 (formative research up front; the KPC after the census; risk of formative research overload).",
+"Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach. Working paper, November 2024. Box, \"The emergence of Care Groups as CBIO lite\" (Care Groups are quicker to implement: no complete census, no mapping, no community diagnosis; volunteers report vital events) and the Guatemala and Kenya sections.",
+"CBIO Lecture Transcripts, Lecture 01, 27:42 (Care Groups as \"CBIO-lite\") and Lecture 07, 05:23 to 08:33 (exploring and piloting on a small scale before expanding).",
+"Stollak I. The Community Birthing Center: definition and description. 2017. Section 7, \"Foundation of community engagement\" (a community service platform should ideally be in place before a community is approached to partner with a birthing center).",
+"Example 24-month work plan, CBIO-MCH-Register repository (docs/example-workplan.html): months 1 to 5 set-up, census in months 3 and 4, home visits and group lessons from month 6."
+],
+"unverified": [
+"No source document sets out these three sequences or compares them. The trade-offs in this lesson are reasoned from the sources listed and from Ira Stollak's comments, which were phrased as questions. The whole lesson needs review by Ira Stollak and Tom Davis.",
+"The three case studies in the practice, and the \"best\" answer for each, were written for this course. Reviewers may judge a different sequence better for a case.",
+"The statement that the second Guatemala project (2011 to 2015) and the Kenya project used all three parts from early on is the course's reading of the working paper. The paper does not give a month-by-month order."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Three ways to order the work",
+"What each one gains and risks",
+"Where the birthing center comes in",
+"Choosing for your own setting"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you listed what a CBIO+ project needs: people, training, supervision, management, materials and about a year to set up. You learned why the Ministry of Health is a partner from the first day, and you made a readiness check for your own organization.\nCBIO+ has three parts: the CBIO foundation, Care Groups and community birthing centers. A project does not have to start all three on the same day. This lesson sets out three ways to order the work. For each one you will see what is gained and what is risked.\nNo single order is right for every place. The course does not prescribe one. Your task is to understand the trade-offs well enough to choose for your own setting, and to explain your choice.\nThe sources say less on this subject than on most others in the course. Where the lesson reasons beyond them, the source notes say so."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A manager wants to start with Care Groups alone because it is faster. What is the main thing she gives up at the start?",
+"why": "Care Groups list the households they serve, teach, and report vital events. Without the census and the baseline, the program does not yet know the whole population, its starting death rate, or its local priorities.",
+"opts": [
+{
+"t": "A full picture of every household and a baseline, so she cannot yet tell who is missed or what has changed",
+"ok": true
+},
+{
+"t": "The ability to teach mothers",
+"ok": false
+},
+{
+"t": "Any contact with community leaders",
+"ok": false
+},
+{
+"t": "The chance to report births and deaths at all",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first. Think back to Module 1. Care Group Volunteers can start teaching and reporting births and deaths quite quickly. The full census, the map and the community diagnosis take months. A manager says, \"Then we should always start with Care Groups. It is faster.\" What might she be giving up?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Three sequences",
+"points": [
+"Foundation first",
+"Care Groups first",
+"All together"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Foundation first: Trust, map, census, baseline, plan; Then home visits; Care Groups and birthing center after about a year",
+"",
+"Care Groups first: Trust, list households, form groups; Teaching and reporting begin early; Census and diagnosis added later",
+"",
+"All together: Trust, census and baseline; Volunteers chosen during set-up; Visits, groups and birth care begin together"
+]
+},
+"nar": "Here are the three sequences in outline.\nThe first is the CBIO foundation first. The project builds trust, maps the area, carries out the census and the baseline studies, makes the community diagnosis and writes its plan. Routine home visits and the registers begin. Care Groups and work on a birthing center are added later, after about a year, when the basic system is running.\nThe second is Care Groups first. The project builds trust, lists the households with pregnant women and young children, and forms Care Groups. Teaching and reporting of births and deaths begin within a few months. The full census, the map and the community diagnosis are added afterwards.\nThe third is all together. The project carries out the census and baseline, and during the same months it chooses and trains volunteers. Home visits by paid workers and Care Group lessons then begin at about the same time. Work with the community on birth care starts early too.\nIn every sequence, trust comes first. That does not change. And in every sequence the Ministry of Health and community leaders are met before any household is visited."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Sequence one: the foundation first",
+"points": [
+"The plan rests on local data from the start",
+"The team learns one system at a time",
+"Households wait longer for teaching"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Trust and agreements ; Map and census ; Baseline: deaths and KPC survey ; Community diagnosis and plan ; Home visits and registers ; After about a year: Care Groups, birthing center"
+]
+},
+"nar": "Take the foundation first.\nWhat is gained? The program knows its whole population before it acts. The census gives a list of every household. The baseline gives a starting death rate and the pattern of deaths. A survey of practices can then use the census list to choose its sample, which Ira Stollak points out makes the survey smaller and less costly. The community diagnosis tells the program which problems to work on. So when Care Groups begin, their lessons can be aimed at the behaviors that matter most locally. Staff also learn one system well before a second is added.\nIra Stollak's comments on this course raise this option as a question. Should Care Groups, and then birthing centers, start after one year, once the research is done and the basic system is in place?\nWhat is risked? Time. For most of a year, households receive visits from paid workers but no regular teaching from a neighbor. The paid team carries the whole load. Donors and communities see activity but few results. And there is a danger the lectures name: so much studying at the start that the team is worn out before services begin. Ira Stollak calls this research overload, and advises choosing studies carefully and spreading some of them over time.\nThis order suits an organization with secure funding for many years, and one that is new to both CBIO and Care Groups."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Sequence two: Care Groups first",
+"points": [
+"Households are reached within months",
+"Volunteers start reporting births and deaths early",
+"Priorities are set with less local data"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Trust and agreements ; List households with pregnant women and young children ; Choose volunteers and form Care Groups ; Lessons and reporting of births and deaths ; Later: full census, map, community diagnosis, paid home visits"
+]
+},
+"nar": "Now Care Groups first. Dr. Perry calls Care Groups on their own \"CBIO-lite\".\nWhat is gained? Speed, and reach. The working paper on CBIO says the Care Group approach is much easier and quicker to put in place than the full CBIO approach. No complete census is needed, no map, and no community diagnosis. Within a few months every household with a pregnant woman or young child has a volunteer nearby. Volunteers begin reporting pregnancies, births and deaths, so some information on vital events flows early. Results in practices, such as breastfeeding and hand washing, can appear sooner. For an organization whose funding is short or uncertain, this may be the only sound way to begin.\nWhat is risked? The program acts before it has the full picture. It has a list of the households it serves, and no list of everyone else. It has no baseline death rate unless it does a study of past deaths when the groups are formed, which some Care Group projects have done. Lessons are chosen from national priorities or general knowledge, and may miss a local cause of death. There are fewer paid workers visiting homes, so less can be done at the home beyond teaching. And adding the census later means going back over ground the volunteers have already covered, which communities may question.\nThis order suits an organization that already knows Care Groups, or one that must show results early in order to earn longer funding."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Sequence three: all together",
+"points": [
+"The parts support each other from the start",
+"The heaviest load on staff and managers",
+"Needs strong leadership and full funding"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Months 1 to 5: approvals, census, baseline survey, volunteers chosen ; From month 6: home visits, Care Group lessons and supervision together ; Deaths reviewed and results shared throughout"
+]
+},
+"nar": "The third sequence starts everything together.\nAn example work plan published with the CBIO-MCH-Register shows what this looks like for a small project. Months 1 to 5 are set-up: approvals, the census, a baseline survey, and the choosing of volunteers. The census takes place in months 3 and 4. From month 6, home visits, group lessons and supervision all run together.\nWhat is gained? The parts help each other from the first day. Volunteers report pregnancies to the paid workers. Paid workers support the volunteers. The census list is used at once to form the groups, so no household is left out. Nothing has to be added later to a system that staff have grown used to.\nWhat is risked? Load. In the same months, managers must train census workers, paid home visitors and volunteers, set up registers, and run a survey. This is where the warning signs from the last lesson are most likely to appear: staff buried in forms, data unused, leaders left behind. The trainer's guide says the method needs management with no gaps. That is most true here.\nThis order suits an organization with experienced leadership, full funding, and a partner who has done it before. The later projects in Guatemala and Kenya, run by teams with years of experience, used the parts together.\nWhichever order you choose, Dr. Perry's advice from the last lesson applies. Try it first in a small area, learn, and then expand."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Where the birthing center comes in",
+"points": [
+"A birthing center needs a community that is already a partner",
+"Families must know danger signs and have birth plans",
+"So it usually comes after the other parts are working"
+],
+"visual": {
+"type": "icon",
+"args": [
+"bed ; handshake"
+]
+},
+"nar": "The community birthing center is the part most often added later. There are good reasons.\nFirst, it rests on partnership. In Guatemala the communities helped design, build and manage each center. Ira Stollak writes that, ideally, community-based health work is already in place before a community is asked to become a partner in a birthing center. If it is not, groundwork is needed first. He describes a center in Mexico that was built without this, and was little used.\nSecond, it depends on what families know and do. Women come to a center when families recognize danger signs, have a birth plan, and trust the staff. Home visits and Care Groups build these.\nThird, the need for it comes from data. In Guatemala the first project found, at its end, that 89 percent of births were still at home. That finding led to the centers. A project that has registered its births and deaths will know whether birth care is its priority.\nThere is an exception. Where a Ministry of Health facility already exists nearby, work to make its care respectful, close and available day and night can begin early, alongside everything else. The Kenya project did this.\nSo for most projects, the choice among the three sequences is about the foundation and Care Groups. The birthing center follows when the data and the community point to it."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Choosing for your setting",
+"points": [
+"Five questions to guide the choice",
+"Write down your reasons"
+],
+"visual": {
+"type": "steps",
+"args": [
+"How long is funding secure? ; How experienced is the team? ; How soon must results be shown? ; How much is already known about the area? ; What does the community expect?"
+]
+},
+"nar": "How do you choose? Five questions help.\nHow long is your funding secure? With many secure years, you can afford the slower start of the foundation first. With two or three years, Care Groups first may be the only way to reach households in time.\nHow experienced is your team? A team new to all of this should not start everything together. A team that has run Care Groups before can add the foundation with less strain.\nHow soon must you show results? If longer funding depends on early results, a sequence that reaches households in the first months has an advantage. Be honest about what those early results are: changes in practices, not yet in deaths.\nHow much is already known about the area? If recent, local data exist on causes of death and on practices, less is lost by starting Care Groups before your own diagnosis.\nWhat does the community expect? Leaders who have waited years for help may not welcome twelve months of counting. Leaders who have seen projects arrive and leave may value a careful start. Ask them.\nThen write down your choice and your reasons. Conditions change, and a written reason lets you, and those who follow you, judge later whether to change course."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: choose a sequence",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Case 1. An organization new to CBIO and to Care Groups has secure funding for seven years in a stable rural district. Little is known about local causes of death. The district health officer supports a careful start. Which sequence fits best?",
+"why": "Long, secure funding allows a careful start. The team is new and needs to learn one system at a time. Local data are lacking, so the diagnosis should shape the lessons.",
+"opts": [
+{
+"t": "The CBIO foundation first, adding Care Groups after about a year",
+"ok": true
+},
+{
+"t": "Care Groups first, with the census in year four",
+"ok": false
+},
+{
+"t": "All three parts in the first three months",
+"ok": false
+},
+{
+"t": "A birthing center first, then the census",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Case 2. An organization has run Care Groups elsewhere for years. Here it has two years of funding, and a donor who may extend it if households are reached in the first year. Recent district data on child illness and feeding practices exist. Which sequence fits best?",
+"why": "The team knows Care Groups, time is short, and local data already exist. Starting with Care Groups reaches households quickly. A study of past deaths at the start gives a baseline. Two years alone would be too short for full CBIO+, so the plan for extension matters.",
+"opts": [
+{
+"t": "Care Groups first, with a study of past deaths when groups are formed, and the census added if funding is extended",
+"ok": true
+},
+{
+"t": "The CBIO foundation first, with no household teaching until year two",
+"ok": false
+},
+{
+"t": "A birthing center first",
+"ok": false
+},
+{
+"t": "No project, because two years is too short for anything",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Case 3. A partner organization has run CBIO+ for ten years in the next county. It will lend experienced supervisors. Funding is secure for five years, and the Ministry of Health has a clinic nearby that it wants to improve for births. Which sequence fits best?",
+"why": "Experienced supervisors and secure funding make it possible to carry the load of starting the parts together. A pilot area limits the risk. An existing clinic allows early work on birth care.",
+"opts": [
+{
+"t": "All together, starting in a small pilot area, with work on the clinic's birth care from early on",
+"ok": true
+},
+{
+"t": "Care Groups only, with no census at any stage",
+"ok": false
+},
+{
+"t": "The census only, for the first three years",
+"ok": false
+},
+{
+"t": "Wait five years before starting anything",
+"ok": false
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"3.7"
+],
+"q": "Is each statement a gain or a risk of starting with Care Groups first?",
+"why": "Care Groups first gains speed and reach. It risks acting without the full picture of the population and its priorities.",
+"cats": [
+"Gain of Care Groups first",
+"Risk of Care Groups first"
+],
+"items": [
+[
+"Households are reached within a few months.",
+0
+],
+[
+"Volunteers begin reporting births and deaths early.",
+0
+],
+[
+"It can be started without a full census or map.",
+0
+],
+[
+"Lessons are chosen before a local community diagnosis.",
+1
+],
+[
+"There is no list of households outside the groups.",
+1
+],
+[
+"The census must be added later over ground already covered.",
+1
+]
+]
+}
+],
+"nar": "Now practise. Read each case and choose the sequence that fits it best. There is room for judgment, and the feedback explains the reasoning."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if we chose the foundation first and the community grows impatient?",
+"a": "Share what you are learning as you go. Give the census results back to leaders as soon as they are ready, and begin the home visits that do not depend on the full diagnosis, such as visits to pregnant women and newborns. Consider starting Care Groups earlier in the communities that ask for them."
+},
+{
+"q": "What if we started with Care Groups and now want to add the census?",
+"a": "Explain to leaders and volunteers why: to find the households no one is reaching and to measure change. Use the volunteers' household lists as a starting point, and have the census workers visit every door, including homes with no young children."
+},
+{
+"q": "What if we started everything together and staff are overwhelmed?",
+"a": "Slow down before quality is lost. Reduce the data collected to what is used. Hold new activities, such as extra studies, until the core system runs well. Ask your partner or mentor for help. It is better to pause one part than to do three parts badly."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Here are three situations that arise once a sequence is chosen. Open each box."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What are the three sequences this lesson sets out?",
+"why": "The course sets out these three orders with their trade-offs and does not prescribe one.",
+"opts": [
+{
+"t": "The CBIO foundation first, Care Groups first, or all together",
+"ok": true
+},
+{
+"t": "Census first, survey first, or hospital first",
+"ok": false
+},
+{
+"t": "Year one, year two, or year three",
+"ok": false
+},
+{
+"t": "Managers first, nurses first, or volunteers first",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "In all three sequences, what comes first?",
+"why": "Trust is the first step of the CBIO cycle in every sequence.",
+"opts": [
+{
+"t": "Building trust, and meeting community leaders and the Ministry of Health",
+"ok": true
+},
+{
+"t": "The baseline survey",
+"ok": false
+},
+{
+"t": "Choosing Care Group Volunteers",
+"ok": false
+},
+{
+"t": "Building a birthing center",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What is a main gain of starting with the CBIO foundation?",
+"why": "The census, baseline and community diagnosis give a full picture first. The price is a slower start for household teaching.",
+"opts": [
+{
+"t": "The program knows its whole population and its local priorities before it chooses what to teach",
+"ok": true
+},
+{
+"t": "Households receive Care Group lessons in the first month",
+"ok": false
+},
+{
+"t": "No census is needed",
+"ok": false
+},
+{
+"t": "The paid team has less work in the first year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What is a main risk of starting with the CBIO foundation?",
+"why": "Ira Stollak warns of research overload at the start. Results that communities and donors can see come later.",
+"opts": [
+{
+"t": "Households wait many months for regular teaching, and the team may be worn out by studies before services begin",
+"ok": true
+},
+{
+"t": "The program will have no list of households",
+"ok": false
+},
+{
+"t": "Volunteers will be overworked in the first month",
+"ok": false
+},
+{
+"t": "The Ministry of Health will be left out",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Why can Care Groups be started more quickly than the full CBIO approach?",
+"why": "The working paper says Care Groups are much easier and quicker to implement. They still need a list of the households they serve, and trained promoters.",
+"opts": [
+{
+"t": "They do not need a complete census, a map or a community diagnosis before starting",
+"ok": true
+},
+{
+"t": "They do not need any list of households",
+"ok": false
+},
+{
+"t": "They do not need trained workers",
+"ok": false
+},
+{
+"t": "They do not involve the community",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A project starts with Care Groups alone. What does it lack until the census is done?",
+"why": "Volunteers teach and report from the start. Without the census, the program cannot see the households no one is reaching.",
+"opts": [
+{
+"t": "A list of every household in the area, including those outside the groups",
+"ok": true
+},
+{
+"t": "Any way to teach mothers",
+"ok": false
+},
+{
+"t": "Any report of births and deaths",
+"ok": false
+},
+{
+"t": "Any contact with families",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Which organization is best placed to start all parts together?",
+"why": "Starting everything together puts the heaviest load on managers. It needs experience and secure funding, and is best tried first in a small pilot area.",
+"opts": [
+{
+"t": "One with experienced leadership, full funding and a partner who has done it before",
+"ok": true
+},
+{
+"t": "One that is new to CBIO and to Care Groups",
+"ok": false
+},
+{
+"t": "One with funding for 12 months",
+"ok": false
+},
+{
+"t": "One with no supervisors yet",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Why is a community birthing center usually added after the other parts are working?",
+"why": "A center built without partnership may stand unused. Home visits and Care Groups prepare families, and the registers show whether birth care is the priority.",
+"opts": [
+{
+"t": "It depends on a community that is already a partner, on families who know danger signs and have birth plans, and on data showing that birth care is a priority",
+"ok": true
+},
+{
+"t": "It is the least important part",
+"ok": false
+},
+{
+"t": "The Ministry of Health forbids early birthing centers",
+"ok": false
+},
+{
+"t": "Birthing centers do not need community support",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A manager has chosen a sequence. What should she do with her reasons?",
+"why": "Conditions change. A written reason lets the team and its successors judge later whether to change course.",
+"opts": [
+{
+"t": "Write them down, so that the choice can be reviewed when conditions change",
+"ok": true
+},
+{
+"t": "Keep them private",
+"ok": false
+},
+{
+"t": "Change them to match whatever the donor prefers",
+"ok": false
+},
+{
+"t": "Nothing, since the sequence can never be changed",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "You have finished Module 3. You can list the conditions CBIO+ needs, judge fit, answer objections, name the resources required, recognize warning signs, and choose an order of work. The job aid for Module 3 has a one-page table of the three sequences, with the gains and risks of each and the five questions for choosing.\nModule 4 is about people: who does what in a CBIO+ project, and how many of each you need."
+}
+],
+"module": 3,
+"title": "How to phase a CBIO+ project",
+"paths": [
+"M"
+],
+"kind": "std",
+"words": 1702
+}

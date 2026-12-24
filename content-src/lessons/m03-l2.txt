@@ -1,0 +1,205 @@
+comps: 3.4, 3.5, 3.6, 3.8
+source: Sillan D. The CBIO Methodology: A Trainer's Guide. 2004. Module 1, Session D, "CBIO resources required" (long-term commitment and funding; human resources; levels of CBIO players; training and supervision; management; materials and equipment; time requirements) and Module 5, Session C, "Common pitfalls" (pitfalls 1 to 10).
+source: CBIO Lecture Transcripts, Lecture 07 (Henry Perry), 00:32 to 08:33 (exploratory and pilot program planning; library and field reconnaissance; starting in a block or two).
+source: Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach. Working paper, November 2024 (Montero funded by the municipal government and Ministry of Health; CBIO principles in Bolivia's national policy; one third of the Kenya project's support from the Ministry of Health).
+source: Stollak I. Notes towards a low/no-cost light-touch package for supporting new implementers of CBIO+ (project document): the need for a thorough self-assessment, including financial resources, before an organization starts.
+source: Shanklin D, Sillan D. The Census-Based, Impact-Oriented Methodology: A Resource Guide. 2005. Chapter 4 (relationship with the Ministry of Health and community) and Chapter 9 (management; personnel capacity).
+unverified: The readiness self-screen (ten questions) was written for this course from the trainer's guide and Ira Stollak's notes. It is not an approved IGHA or CBIO-IGH tool. The Alliance's fidelity criteria have not arrived and are not reflected in it.
+unverified: "About a year to set up" follows the trainer's guide, Task 4 ("the system can be in place within a year"). The example 24-month work plan in the CBIO-MCH-Register repository allows five months before home visits begin, for a small pilot with Care Groups.
+unverified: The supervision ratios quoted from the 2004 guide (one supervisor for 10 to 20 front-line workers; one manager for 10 supervisors) are older than the Care Group ratios taught in Modules 4 and 15 and may not match current practice.
+
+== intro | Welcome back
+V: icon | guide
+* People, training, supervision and management
+* Materials and equipment
+* Why the Ministry of Health is a partner from the start
+* Warning signs
+* A readiness check for your organization
+N: Welcome back. In the last lesson you learned the four conditions CBIO+ needs: a defined and fairly stable population, a commitment of at least five years, secure funding, and the government involved. You judged four settings, and you answered a devil's advocate.
+Suppose your setting fits. What do you need in order to begin? This lesson lists the resources, using Donna Sillan's trainer's guide. It explains why the Ministry of Health is involved from the first day. It describes warning signs that a project is going wrong. And it ends with a readiness check that you complete for your own organization.
+Ira Stollak, who has helped many organizations start this work, puts the purpose of the lesson in one line. An organization thinking about CBIO+ needs to know what it is getting into.
+
+== try | Try it first
+V: icon | clipboard
+N: Try this first. A project manager describes her team's day. "My field staff visit homes from eight until noon. From one until five they fill in forms." What is your judgment?
+MCQ[3.5]: Field staff spend every afternoon filling in forms. What does this most likely show?
++ Too much data is being collected, leaving too little time to use it
+- The staff are well organized
+- The project needs more forms to capture missing information
+- Afternoon home visits are not possible
+! The trainer's guide describes exactly this case as a pitfall. Half the staff's time goes to forms. It advises collecting less, and spending most of the time on using the data.
+
+== teach | People: the largest need
+V: cascade | Managers ; Supervisors ; Front-line workers and volunteers ; Community leaders and health committees
+* CBIO+ is labor-intensive
+* Front-line workers come from the community
+* The number each worker can visit depends on distance and terrain
+N: The first resource is people. The trainer's guide says plainly that CBIO is labor-intensive. It needs many volunteers or paid workers to visit homes, and it needs careful recording of names, dates and services.
+The guide lists the levels of people involved. Front-line workers make the home visits. They may be paid or voluntary. Supervisors support them. Managers lead the supervisors. Community leaders and community health committees take part in each village or group of villages. In CBIO+ today, the front line has two layers: paid community health workers, and Care Group Volunteers who each visit a few neighbors. Module 4 sets out these roles and numbers.
+The guide describes the ideal front-line worker. She comes from the community, and can read and write. Community members are part of the team at every level.
+How many families can one worker cover? There is no single answer. It depends on the distance between houses, the terrain, and how the worker travels. In scattered mountain hamlets one worker reaches few homes. In a crowded town she reaches many. The guide gives examples from Bolivia and Haiti that range from about 22 to 250 households for each worker. A realistic number, worked out for your own area, matters more than a standard. Module 4 shows how to calculate it.
+
+== teach | Training, supervision and management
+V: icon | talk ; leader
+* Train every level, up to the Ministry of Health
+* Supervise regularly after training
+* A manager who holds the vision and knows the details
+N: The second resource is training. The guide says training starts with the front-line workers and goes all the way up to the Ministry of Health. Everyone who touches the system needs it: census workers, volunteers, health workers, community leaders, supervisors, managers and those who handle the data. Training is not one event. After the first course come regular sessions to improve skills.
+The third is supervision. Once training is done, regular supervision keeps the quality of the work. Without it, visits are skipped and records drift. Module 17 teaches a method of supportive supervision with checklists.
+The fourth is management. The guide's words are: it is about good management. The system needs a strong leader who understands why it matters. This person provides oversight and vision, and can also grasp the small details. The guide gives an example from Haiti. A manager there made sure every kind of worker could do the tasks of the others. The data clerk made home visits. The health worker learned to enter data. Each person then understood the whole system.
+The community has a part in management too. Village committees are, in the long run, the keepers and users of the information. Bringing leaders, women and young people into that role is the foundation of the system.
+
+== teach | Materials, equipment and time
+V: icon | clipboard ; register ; calendar
+* Registers, visit lists, forms and teaching pictures
+* Phones, transport, and a system that also works on paper
+* About a year to set up
+N: The fifth resource is materials. The guide lists a folder or record for each family, lists of homes to visit for each worker, registers of vital events, forms for adding up results, forms for verbal autopsy, and pictures for teaching.
+The sixth is equipment: calculators, phones, and transport such as bicycles or motorbikes.
+On computers the guide gives advice that still holds. A computer system needs training, staff time and support, and it can take the data further away from the community. The system must be able to stand on its own with paper and pencil. This course teaches the CBIO-MCH-Register, a register that runs on a phone or tablet, alongside paper forms, for that reason. Whatever tool you choose, staff and community members should be able to see and understand their own numbers.
+The last resource is time. The guide estimates that the system can be in place within about a year, ending with a first workshop to review deaths. That year holds the work of Modules 6 to 10: building trust, mapping, the census, the baseline, and the first plan. Home visits and Care Groups may begin within that year. An organization should budget for a year in which much is spent and few results can yet be shown.
+
+== teach | Start small, then grow
+V: steps | Read what is already known about the area ; Go and look, and talk with people ; Try the approach in a block or two ; Run a larger pilot ; Expand
+* Explore before committing
+* Try, learn and adjust on a small scale
+* Grant timetables often skip this step
+N: Dr. Perry describes a step that projects often skip. He calls it exploratory and pilot planning.
+It begins with what he calls reconnaissance, which means finding out before acting. First, collect whatever is already written about the area: surveys, reports, health service data. Second, go there. Talk with people, and learn the layout of the area.
+Then try the approach on a very small scale. He tells how the team in Montero began. They did not start with the whole town. They started in a block or two, tried their methods, and changed them from what they learned. Next comes a pilot on a somewhat larger scale. Only then does the program expand.
+During this time the team develops its forms and its training materials. Dr. Perry says none of this is easy, and all of it takes time.
+He also explains why the step is so often skipped. A grant usually demands a quick start. The slow work of exploring does not fit the timetable. He says that in this way grants can work against a strong program. A manager who knows this can protect time for a small beginning, even inside a grant.
+
+== teach | The Ministry of Health from the first day
+V: icon | clinic ; handshake
+* Referrals go to its facilities
+* Its support lets the work continue
+* Train its staff alongside yours
+N: The Ministry of Health is involved from the start. There are three reasons.
+First, the health service receives the people the program refers. A sick child found at a home visit, or a woman with a complication at a birthing center, is sent to a government facility. If that facility has not been part of the planning, referrals fail.
+Second, the government is the most likely long-term home for the work. Look at where the approach has lasted. In Montero the program came to be funded by the town government and the Ministry of Health, and it has run for three decades. In Bolivia the principles entered national policy. In Kisii County, Kenya, the Ministry of Health provides about a third of the project's support, and its own facilities are the birthing centers. None of this happens if the government first hears of the project when it is ending.
+Third, the trainer's guide says training reaches up to the Ministry of Health level. District staff who understand the census and the registers can use the information. They can also correct the project when it drifts.
+Involving the government does not mean handing over decisions. It means meeting before work begins, agreeing what each side will do, sharing data regularly, and inviting district staff into training and reviews. Module 6 covers the first meetings and written agreements.
+
+== teach | Warning signs
+V: steps | Collecting: least time ; Analyzing: more time ; Using the data: most time
+* Staff buried in forms
+* Data collected and not used
+* Leaders absent from the table
+* Managers who do not know their own figures
+N: How do you know early that a project is going wrong? The trainer's guide lists common pitfalls. Five are worth learning as warning signs.
+One. Staff spend as much time on forms as on families. The guide's cure is to turn the usual pattern upside down. Spend the least time collecting data, more time analyzing it, and the most time using it.
+Two. Data pile up unused. The guide quotes a program director: "We only use 30 percent of the data." Each new activity had added its own forms. The cure is to review every item collected. If it is not used for a decision, stop collecting it.
+Three. Community leaders are missing. At one project's meetings only health volunteers came. There were no village committees, and the community had no part in setting priorities. The first step of the cycle had failed.
+Four. Managers do not know their own figures. The guide describes a coordinator who could explain every form but did not know the current immunization rate. The cure is to analyze data with the staff, and to post a few key rates on the wall each month.
+Five. Births are under-reported. Workers rely on word of mouth and do not ask at every household. The cure is a pregnancy register, so that every pregnancy is followed to its end, and an outside check of the registers from time to time.
+
+== practice | Practice: spot the warning sign
+N: Now practise. Match each situation to the action the trainer's guide recommends. Tap a situation, then tap its match.
+MATCH[3.5]: Match each warning sign to the recommended action.
+Staff fill in forms all afternoon, every day. => Collect less, and move staff time toward using the data
+A director says, "We use less than a third of what we collect." => Review every item and stop collecting what is not used
+Only health volunteers attend the quarterly feedback meetings. => Bring community leaders in, and form committees where there are none
+The coordinator cannot state this year's immunization rate. => Analyze data with staff and post key rates on the wall each month
+Fewer births are registered than expected for the population. => Use a pregnancy register and ask at every household
+! Each pitfall has a practical cure. Most come back to two ideas: data are collected in order to be used, and the community is part of the system.
+
+== practice | Practice: your readiness check
+V: icon | check
+N: This practice is about your own organization. Read the ten questions on the screen. Write a short, honest answer to each, with the evidence you have. Then compare your notes with the model answer, and tick the points your own answer covers. Your notes stay on this device.
+The ten questions are these. Is our population clearly defined and fairly stable? Will we stay at least five years? Is funding for staff secure for that time, and what happens if it is cut? Do we have a leader who will hold the vision and know the details? Can we recruit front-line workers from the communities? Can we train and supervise every level? Is the district health office ready to work with us? Do community leaders already know and trust us? Can we manage registers and use the data each month? Have we set aside about a year to set up before expecting results?
+ASSIGN[3.8]: Write a short, honest answer to each of the ten readiness questions for your own organization. Give the evidence for each answer. End by naming the two weakest points and what you would do about each before starting.
+min: 60
+= A strong self-check answers each of the ten questions with yes, partly or no, and gives evidence, not hope. For example: "Funding: partly. Staff salaries are covered for three years by one grant. We have no commitment beyond that. Before starting we will ask the district and the town council what they could take on from year four." It is honest about weak points. It includes funding capacity. It names the two weakest points and a first action for each. It does not conclude "we are ready" if a condition from the last lesson is missing.
+- I answered all ten questions.
+- I gave evidence for my answers, not only yes or no.
+- I stated how many years of staff funding are secure and what happens after.
+- I named who in the district health office we would work with, or said that we do not yet know.
+- I said whether community leaders already know and trust us, and how I know.
+- I named my organization's two weakest points.
+- I wrote a first action for each weak point.
+
+== whatif | What if?
+V: icon | question
+N: Here are three situations organizations meet when they prepare to start. Open each box.
+W: What if our readiness check shows two conditions missing? || Then you have learned something valuable before spending anything. Work on the gaps first, or choose a smaller area where the conditions hold. Ira Stollak's notes say that support for new implementers should begin with an honest self-assessment, and that an organization not yet ready should become ready before it starts.
+W: What if our grant requires home visits to begin in month two? || Use the months you have for the smallest sound beginning: meet leaders and the district, and try your methods in one or two communities. Explain to the donor what the first year is for. Do not skip the meetings with leaders. Lesson 3 covers the order of work.
+W: What if the district health office shows no interest? || Find out why. Staff there may be overloaded, or may have seen projects come and go. Ask what information would be useful to them, and offer it. Keep inviting them, and keep sharing data. A project that the district ignores is at risk when its funding ends.
+
+== check | Knowledge check
+draw: 5
+N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
+MCQ[3.4]: According to the trainer's guide, what is the largest resource CBIO needs?
++ People: front-line workers or volunteers, supervisors and managers
+- Vehicles
+- Computers
+- Buildings
+! The guide calls CBIO labor-intensive. Most of the expense is salaries, training and supervision.
+
+MCQ[3.4]: What decides how many families one front-line worker can cover?
++ The distance between houses, the terrain, and how the worker travels
+- A fixed international standard
+- The worker's age
+- The number of forms in use
+! Ratios vary widely between scattered mountain hamlets and crowded towns. Work out a realistic number for your own area.
+
+MCQ[3.4]: Who needs training in a CBIO+ project?
++ Every level, from front-line workers up to Ministry of Health staff
+- Only the front-line workers
+- Only the managers
+- Only the people who enter data
+! The guide says training begins at the grass roots and goes all the way up to the Ministry of Health level, and continues with regular sessions.
+
+MCQ[3.4]: About how long does the trainer's guide estimate it takes to put the system in place?
++ About a year
+- About two weeks
+- About one month
+- About ten years
+! The guide says the system can be in place within about a year, with a first workshop to review deaths at the end of that year.
+
+MCQ[3.4]: What does the trainer's guide advise about computers?
++ The system must also be able to work with paper and pencil, and the community must be able to see its own data
+- Never use any electronic tool
+- Buy the most advanced system available
+- Have a specialist write new software for each project
+! Computers add training and support needs and can distance data from the community. A warning sign in the guide is a specialist "reinventing the wheel".
+
+MCQ[3.5]: What does it mean to "flip the pyramid" of information?
++ Spend the least time collecting data, more analyzing it, and the most using it
+- Collect data only at the top level of the organization
+- Send all forms to the capital city
+- Double the number of registers
+! Many projects spend most of their time collecting. The guide advises the reverse.
+
+MCQ[3.5]: Fewer births are being registered than expected. What does the trainer's guide recommend?
++ A pregnancy register to follow every pregnancy, asking at every household, and an outside check of the registers
+- Waiting for families to report births at the clinic
+- Estimating births from last year's figure
+- Stopping birth registration
+! Under-reporting happens when workers rely on word of mouth. A pregnancy register lets every pregnancy be followed to its end.
+
+MCQ[3.5]: Which of these is an early warning sign that a project is going wrong?
++ Community leaders do not come to feedback meetings and have no part in setting priorities
+- Staff ask many questions during training
+- The first census finds more households than expected
+- The district health officer asks to see the data
+! Without leaders at the table, the first step of the cycle, trust and partnership, has failed. The other three are healthy signs.
+
+MCQ[3.6]: Why should the Ministry of Health be involved from the start?
++ Its facilities receive referrals, and it is the most likely body to continue the work
+- So that the project can avoid meeting community leaders
+- Because it must pay all project salaries
+- Because only its staff may visit homes
+! Referrals depend on government facilities. Where the approach has lasted, as in Montero and Kisii County, the government took on part of the support.
+
+MCQ[3.6]: Which is the best example of involving the Ministry of Health from the start?
++ Meeting the district team before work begins, agreeing roles, and sharing data regularly
+- Sending the district a final report when the project ends
+- Asking the district for vehicles and nothing else
+- Running the project quietly so as not to disturb government staff
+! Involvement means planning together and sharing information throughout, not informing the government at the end.
+
+== jobaid | Job aid
+V: icon | book
+N: You can now list what a CBIO+ project needs, recognize warning signs, and explain why the Ministry of Health is a partner from the start. You have also made a readiness check for your own organization. The job aid for Module 3 has the ten readiness questions on one page, for you to use with your team.
+In the next lesson you will look at three ways to order the work: the CBIO foundation first, Care Groups first, or all together.

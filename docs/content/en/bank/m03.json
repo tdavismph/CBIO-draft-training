@@ -1,0 +1,872 @@
+[
+{
+"type": "mcq",
+"comp": [
+"3.1"
+],
+"q": "Which of these is one of the four conditions CBIO+ needs?",
+"why": "The four conditions are a defined and fairly stable population, a commitment of at least five years, secure funding, and government involvement.",
+"opts": [
+{
+"t": "A clearly defined and fairly stable population",
+"ok": true
+},
+{
+"t": "A hospital inside the project area",
+"ok": false
+},
+{
+"t": "A population of at least one million",
+"ok": false
+},
+{
+"t": "A donor from outside the country",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.1"
+],
+"q": "How long a commitment does CBIO+ need from the organization?",
+"why": "The trainer's guide and the working paper both give five to ten years. Trust and measured results take time.",
+"opts": [
+{
+"t": "At least five years, and five to ten to see the full effect",
+"ok": true
+},
+{
+"t": "Six months",
+"ok": false
+},
+{
+"t": "One year",
+"ok": false
+},
+{
+"t": "Two years at most, to avoid dependency",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.1"
+],
+"q": "Why does unsteady funding do so much harm to a CBIO+ project?",
+"why": "The trainer's guide says full funding is a prerequisite because the investment is mainly in people.",
+"opts": [
+{
+"t": "Most of the expense is staff, training and supervision, so cuts break the system and discourage workers",
+"ok": true
+},
+{
+"t": "Because the census must be repeated every month",
+"ok": false
+},
+{
+"t": "Because volunteers are paid high wages",
+"ok": false
+},
+{
+"t": "Because registers must be printed abroad",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.1"
+],
+"q": "Why is government involvement one of the four conditions?",
+"why": "The health service receives the patients CBIO+ refers and is the most likely long-term home for the work.",
+"opts": [
+{
+"t": "Referrals go to government facilities, and the government is the body most likely to continue the work",
+"ok": true
+},
+{
+"t": "The government must carry out the census itself",
+"ok": false
+},
+{
+"t": "Only the government may train volunteers",
+"ok": false
+},
+{
+"t": "Projects are not allowed to keep registers without it",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.2"
+],
+"q": "According to the trainer's guide, which setting is a poor fit for a census-based approach?",
+"why": "The guide compares a constantly changing population to a river. The census and registers cannot be kept true.",
+"opts": [
+{
+"t": "A highly mobile population where people move in and out all the time",
+"ok": true
+},
+{
+"t": "Isolated rural communities",
+"ok": false
+},
+{
+"t": "Very poor families far from health facilities",
+"ok": false
+},
+{
+"t": "A stable community with a partner committed for many years",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.2"
+],
+"q": "A district has government clinics, but a quarter of families never use them and most births are at home. What does this tell you about fit?",
+"why": "The test is whether families are missed and preventable deaths continue, not whether government services are present.",
+"opts": [
+{
+"t": "CBIO+ may fit well, because families are being missed and the need is real",
+"ok": true
+},
+{
+"t": "CBIO+ cannot be used where government clinics exist",
+"ok": false
+},
+{
+"t": "The clinics should be replaced by home visits",
+"ok": false
+},
+{
+"t": "The district has no need of any program",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "The 1993 expert panel found the CBIO approach promising. Which of these was one of its doubts?",
+"why": "Dr. Perry reports four doubts: expense, difficulty of scaling up, the use of paid home visitors, and complexity.",
+"opts": [
+{
+"t": "That it was too expensive compared with single low-priced interventions",
+"ok": true
+},
+{
+"t": "That it reached too many households",
+"ok": false
+},
+{
+"t": "That it measured deaths too accurately",
+"ok": false
+},
+{
+"t": "That communities liked it too much",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "A colleague says, \"Home visits are intrusive.\" Which answer comes from the experience of the Bolivian program?",
+"why": "Ramiro Llanque describes visits as a chance for staff to learn how families live and for families to express their concerns.",
+"opts": [
+{
+"t": "Visits are made with permission, and families use them to raise their own concerns, which builds trust",
+"ok": true
+},
+{
+"t": "Families have no right to refuse a visit",
+"ok": false
+},
+{
+"t": "Visits are so short that families do not notice them",
+"ok": false
+},
+{
+"t": "Only wealthy families object to visits",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "A donor says, \"This cannot work at scale.\" What is an accurate answer?",
+"why": "Give both parts: what has been shown at national scale, and the honest limit.",
+"opts": [
+{
+"t": "Visiting every home runs across whole countries, such as Bangladesh and Ethiopia, though the full method has not yet been used above 140,000 people",
+"ok": true
+},
+{
+"t": "The full method already covers several whole countries",
+"ok": false
+},
+{
+"t": "Scale has never been tried anywhere",
+"ok": false
+},
+{
+"t": "Scale is not important",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.3"
+],
+"q": "What is the best answer to \"It is too complex\"?",
+"why": "Dr. Perry says plainly that CBIO is complex and takes several years. An honest answer with a plan is more convincing than a denial.",
+"opts": [
+{
+"t": "Agree that it is complex, and explain that the project will start small, build step by step, and collect only data it will use",
+"ok": true
+},
+{
+"t": "Deny that it is complex",
+"ok": false
+},
+{
+"t": "Promise to finish setting up in one month",
+"ok": false
+},
+{
+"t": "Say that complexity is the donor's problem",
+"ok": false
+}
+],
+"lesson": "m03-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.4"
+],
+"q": "According to the trainer's guide, what is the largest resource CBIO needs?",
+"why": "The guide calls CBIO labor-intensive. Most of the expense is salaries, training and supervision.",
+"opts": [
+{
+"t": "People: front-line workers or volunteers, supervisors and managers",
+"ok": true
+},
+{
+"t": "Vehicles",
+"ok": false
+},
+{
+"t": "Computers",
+"ok": false
+},
+{
+"t": "Buildings",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.4"
+],
+"q": "What decides how many families one front-line worker can cover?",
+"why": "Ratios vary widely between scattered mountain hamlets and crowded towns. Work out a realistic number for your own area.",
+"opts": [
+{
+"t": "The distance between houses, the terrain, and how the worker travels",
+"ok": true
+},
+{
+"t": "A fixed international standard",
+"ok": false
+},
+{
+"t": "The worker's age",
+"ok": false
+},
+{
+"t": "The number of forms in use",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.4"
+],
+"q": "Who needs training in a CBIO+ project?",
+"why": "The guide says training begins at the grass roots and goes all the way up to the Ministry of Health level, and continues with regular sessions.",
+"opts": [
+{
+"t": "Every level, from front-line workers up to Ministry of Health staff",
+"ok": true
+},
+{
+"t": "Only the front-line workers",
+"ok": false
+},
+{
+"t": "Only the managers",
+"ok": false
+},
+{
+"t": "Only the people who enter data",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.4"
+],
+"q": "About how long does the trainer's guide estimate it takes to put the system in place?",
+"why": "The guide says the system can be in place within about a year, with a first workshop to review deaths at the end of that year.",
+"opts": [
+{
+"t": "About a year",
+"ok": true
+},
+{
+"t": "About two weeks",
+"ok": false
+},
+{
+"t": "About one month",
+"ok": false
+},
+{
+"t": "About ten years",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.4"
+],
+"q": "What does the trainer's guide advise about computers?",
+"why": "Computers add training and support needs and can distance data from the community. A warning sign in the guide is a specialist \"reinventing the wheel\".",
+"opts": [
+{
+"t": "The system must also be able to work with paper and pencil, and the community must be able to see its own data",
+"ok": true
+},
+{
+"t": "Never use any electronic tool",
+"ok": false
+},
+{
+"t": "Buy the most advanced system available",
+"ok": false
+},
+{
+"t": "Have a specialist write new software for each project",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.5"
+],
+"q": "What does it mean to \"flip the pyramid\" of information?",
+"why": "Many projects spend most of their time collecting. The guide advises the reverse.",
+"opts": [
+{
+"t": "Spend the least time collecting data, more analyzing it, and the most using it",
+"ok": true
+},
+{
+"t": "Collect data only at the top level of the organization",
+"ok": false
+},
+{
+"t": "Send all forms to the capital city",
+"ok": false
+},
+{
+"t": "Double the number of registers",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.5"
+],
+"q": "Fewer births are being registered than expected. What does the trainer's guide recommend?",
+"why": "Under-reporting happens when workers rely on word of mouth. A pregnancy register lets every pregnancy be followed to its end.",
+"opts": [
+{
+"t": "A pregnancy register to follow every pregnancy, asking at every household, and an outside check of the registers",
+"ok": true
+},
+{
+"t": "Waiting for families to report births at the clinic",
+"ok": false
+},
+{
+"t": "Estimating births from last year's figure",
+"ok": false
+},
+{
+"t": "Stopping birth registration",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.5"
+],
+"q": "Which of these is an early warning sign that a project is going wrong?",
+"why": "Without leaders at the table, the first step of the cycle, trust and partnership, has failed. The other three are healthy signs.",
+"opts": [
+{
+"t": "Community leaders do not come to feedback meetings and have no part in setting priorities",
+"ok": true
+},
+{
+"t": "Staff ask many questions during training",
+"ok": false
+},
+{
+"t": "The first census finds more households than expected",
+"ok": false
+},
+{
+"t": "The district health officer asks to see the data",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.6"
+],
+"q": "Why should the Ministry of Health be involved from the start?",
+"why": "Referrals depend on government facilities. Where the approach has lasted, as in Montero and Kisii County, the government took on part of the support.",
+"opts": [
+{
+"t": "Its facilities receive referrals, and it is the most likely body to continue the work",
+"ok": true
+},
+{
+"t": "So that the project can avoid meeting community leaders",
+"ok": false
+},
+{
+"t": "Because it must pay all project salaries",
+"ok": false
+},
+{
+"t": "Because only its staff may visit homes",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.6"
+],
+"q": "Which is the best example of involving the Ministry of Health from the start?",
+"why": "Involvement means planning together and sharing information throughout, not informing the government at the end.",
+"opts": [
+{
+"t": "Meeting the district team before work begins, agreeing roles, and sharing data regularly",
+"ok": true
+},
+{
+"t": "Sending the district a final report when the project ends",
+"ok": false
+},
+{
+"t": "Asking the district for vehicles and nothing else",
+"ok": false
+},
+{
+"t": "Running the project quietly so as not to disturb government staff",
+"ok": false
+}
+],
+"lesson": "m03-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What are the three sequences this lesson sets out?",
+"why": "The course sets out these three orders with their trade-offs and does not prescribe one.",
+"opts": [
+{
+"t": "The CBIO foundation first, Care Groups first, or all together",
+"ok": true
+},
+{
+"t": "Census first, survey first, or hospital first",
+"ok": false
+},
+{
+"t": "Year one, year two, or year three",
+"ok": false
+},
+{
+"t": "Managers first, nurses first, or volunteers first",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "In all three sequences, what comes first?",
+"why": "Trust is the first step of the CBIO cycle in every sequence.",
+"opts": [
+{
+"t": "Building trust, and meeting community leaders and the Ministry of Health",
+"ok": true
+},
+{
+"t": "The baseline survey",
+"ok": false
+},
+{
+"t": "Choosing Care Group Volunteers",
+"ok": false
+},
+{
+"t": "Building a birthing center",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What is a main gain of starting with the CBIO foundation?",
+"why": "The census, baseline and community diagnosis give a full picture first. The price is a slower start for household teaching.",
+"opts": [
+{
+"t": "The program knows its whole population and its local priorities before it chooses what to teach",
+"ok": true
+},
+{
+"t": "Households receive Care Group lessons in the first month",
+"ok": false
+},
+{
+"t": "No census is needed",
+"ok": false
+},
+{
+"t": "The paid team has less work in the first year",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "What is a main risk of starting with the CBIO foundation?",
+"why": "Ira Stollak warns of research overload at the start. Results that communities and donors can see come later.",
+"opts": [
+{
+"t": "Households wait many months for regular teaching, and the team may be worn out by studies before services begin",
+"ok": true
+},
+{
+"t": "The program will have no list of households",
+"ok": false
+},
+{
+"t": "Volunteers will be overworked in the first month",
+"ok": false
+},
+{
+"t": "The Ministry of Health will be left out",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Why can Care Groups be started more quickly than the full CBIO approach?",
+"why": "The working paper says Care Groups are much easier and quicker to implement. They still need a list of the households they serve, and trained promoters.",
+"opts": [
+{
+"t": "They do not need a complete census, a map or a community diagnosis before starting",
+"ok": true
+},
+{
+"t": "They do not need any list of households",
+"ok": false
+},
+{
+"t": "They do not need trained workers",
+"ok": false
+},
+{
+"t": "They do not involve the community",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A project starts with Care Groups alone. What does it lack until the census is done?",
+"why": "Volunteers teach and report from the start. Without the census, the program cannot see the households no one is reaching.",
+"opts": [
+{
+"t": "A list of every household in the area, including those outside the groups",
+"ok": true
+},
+{
+"t": "Any way to teach mothers",
+"ok": false
+},
+{
+"t": "Any report of births and deaths",
+"ok": false
+},
+{
+"t": "Any contact with families",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Which organization is best placed to start all parts together?",
+"why": "Starting everything together puts the heaviest load on managers. It needs experience and secure funding, and is best tried first in a small pilot area.",
+"opts": [
+{
+"t": "One with experienced leadership, full funding and a partner who has done it before",
+"ok": true
+},
+{
+"t": "One that is new to CBIO and to Care Groups",
+"ok": false
+},
+{
+"t": "One with funding for 12 months",
+"ok": false
+},
+{
+"t": "One with no supervisors yet",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "Why is a community birthing center usually added after the other parts are working?",
+"why": "A center built without partnership may stand unused. Home visits and Care Groups prepare families, and the registers show whether birth care is the priority.",
+"opts": [
+{
+"t": "It depends on a community that is already a partner, on families who know danger signs and have birth plans, and on data showing that birth care is a priority",
+"ok": true
+},
+{
+"t": "It is the least important part",
+"ok": false
+},
+{
+"t": "The Ministry of Health forbids early birthing centers",
+"ok": false
+},
+{
+"t": "Birthing centers do not need community support",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"3.7"
+],
+"q": "A manager has chosen a sequence. What should she do with her reasons?",
+"why": "Conditions change. A written reason lets the team and its successors judge later whether to change course.",
+"opts": [
+{
+"t": "Write them down, so that the choice can be reviewed when conditions change",
+"ok": true
+},
+{
+"t": "Keep them private",
+"ok": false
+},
+{
+"t": "Change them to match whatever the donor prefers",
+"ok": false
+},
+{
+"t": "Nothing, since the sequence can never be changed",
+"ok": false
+}
+],
+"lesson": "m03-l3",
+"paths": [
+"M"
+]
+}
+]

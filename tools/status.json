@@ -60,5 +60,20 @@
   "jobaid": "done",
   "guide": "done",
   "bank": "done"
+ },
+ "m03-l1": {
+  "status": "checked"
+ },
+ "m03-l2": {
+  "status": "checked"
+ },
+ "m03-l3": {
+  "status": "checked"
+ },
+ "mod03": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done",
+  "bank": "done"
  }
 }
