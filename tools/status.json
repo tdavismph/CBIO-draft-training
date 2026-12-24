@@ -329,20 +329,21 @@
   "bank": "draws from all banks"
  },
  "m11-l1": {
-  "status": "built"
+  "status": "checked"
  },
  "m11-l2": {
-  "status": "built"
+  "status": "checked"
  },
  "m11-l3": {
-  "status": "built"
+  "status": "checked"
  },
  "m11-l4": {
-  "status": "built"
+  "status": "checked"
  },
  "mod11": {
   "plan": "done",
   "jobaid": "done",
-  "guide": "done"
+  "guide": "done",
+  "bank": "done"
  }
 }

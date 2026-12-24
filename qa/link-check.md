@@ -1,4 +1,4 @@
 # Link and file checks
 
-Run by `qa/check_links.py`. 460 references checked, 0 missing.
+Run by `qa/check_links.py`. 488 references checked, 0 missing.
 
