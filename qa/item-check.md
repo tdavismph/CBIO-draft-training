@@ -2,7 +2,7 @@
 
 Run by `qa/check_items.py`.
 
-- Items checked: 1333
+- Items checked: 1336
 - Competencies in the framework: 142
 - Competencies with at least one item: 142
 - Items with a problem: 0
@@ -41,14 +41,14 @@ In modules not yet built: none
 | 3.8 | A | 1 |
 | 4.1 | K | 8 |
 | 4.2 | K | 6 |
-| 4.3 | D | 12 |
+| 4.3 | D | 13 |
 | 4.4 | D | 9 |
 | 4.5 | D | 5 |
 | 4.6 | K | 13 |
-| 5.1 | K | 8 |
+| 5.1 | K | 9 |
 | 5.2 | D | 7 |
 | 5.3 | D | 12 |
-| 5.4 | D | 10 |
+| 5.4 | D | 11 |
 | 5.5 | K | 6 |
 | 5.6 | A | 13 |
 | 6.1 | K | 16 |

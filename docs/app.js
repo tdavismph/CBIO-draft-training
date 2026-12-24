@@ -98,7 +98,7 @@ const table = rows => rows ? '<div class="tw"><table class="t"><thead><tr>' + ro
 
 /* ---------- speech fallback (device voice) ---------- */
 const synth = window.speechSynthesis;
-function say(text) { try { if (!synth || !window.SpeechSynthesisUtterance) return; synth.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = LANG; u.rate = .92; synth.speak(u); } catch (e) { } }
+function say(text) { try { if (!synth || !window.SpeechSynthesisUtterance) return; synth.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = LANG; u.rate = .92 * (+SET('rate') || 1); synth.speak(u); } catch (e) { } }
 function hush() { try { synth && synth.cancel(); } catch (e) { } }
 
 /* ---------- drag helper: pointer drag with tap alternative ---------- */
@@ -241,6 +241,61 @@ ACT.poll = (a, cb) => {
   $$('.scale button', box).forEach(b => b.onclick = () => { $$('.scale button', box).forEach(x => x.classList.remove('sel')); b.classList.add('sel'); $('.f', box).innerHTML = fb('ok', T('yourNext'), a.tips[+b.dataset.i] || ''); cb({ pts: 2, max: 2, done: true }); });
   return box;
 };
+/* fill in the blank: the learner types a word or a number from memory */
+const NUMW = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
+const normAns = s => String(s).toLowerCase().replace(/(\d),(?=\d{3})/g, '$1').replace(/%/g, ' percent').replace(/[^a-z0-9.+ ]+/g, ' ').replace(/\.(?!\d)/g, ' ').split(/\s+/).filter(Boolean).map(w => w in NUMW ? String(NUMW[w]) : w).join(' ').replace(/^(the|a|an) /, '').replace(/ (one )?hundred$/, '00').trim();
+function editDist(a, b) { const d = []; for (let i = 0; i <= a.length; i++) { d[i] = [i]; for (let j = 1; j <= b.length; j++) d[i][j] = i === 0 ? j : Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); } return d[a.length][b.length]; }
+/* a typed answer matches if it is the same after tidying, or (for words of five letters or more, never for numbers) within one or two letters */
+const blankOK = (typed, answers) => { const t = normAns(typed); if (!t) return false; return answers.some(x => { const k = normAns(x); if (t === k) return true; if (/^\d+(\.\d+)?$/.test(k)) { const nums = t.match(/\d+(\.\d+)?/g); return !!nums && nums.length === 1 && +nums[0] === +k; } if (/\d/.test(k) || k.length < 5) return false; return editDist(t, k) <= (k.length >= 10 ? 2 : 1); }); };
+ACT.blank = (a, cb, o = {}) => {
+  const box = el('div', 'act blank'), n = a.fields.length, tries = a.fields.map(() => 0), fin = a.fields.map(() => 0), maxTry = o.single ? 1 : 3; let score = 0;
+  box.innerHTML = `<h3>${esc(a.q)}</h3><p class="dir">${T(o.single ? 'dirBlank1' : 'dirBlank')}</p><ol class="blanks">${a.fields.map((f, i) => `<li><label for="b${i}">${esc(f.pre)}</label> <input id="b${i}" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" size="${Math.max(8, Math.min(24, f.ans[0].length + 4))}" aria-label="${T('blankLabel')}"> <span>${esc(f.post)}</span><div class="small t${i}" role="status"></div></li>`).join('')}</ol><div class="row" style="margin-top:12px"><button class="btn chk">${T('check')}</button><span class="score"></span></div><div class="f"></div>`;
+  cb({ pts: 0, max: n * 3, done: false });
+  const check = () => {
+    a.fields.forEach((f, i) => {
+      if (fin[i]) return; const inp = $(`input[data-i="${i}"]`, box), t = $('.t' + i, box); if (!inp.value.trim()) return;
+      if (blankOK(inp.value, f.ans)) { const p = 3 - tries[i]; score += p; fin[i] = 1; inp.value = f.ans[0]; inp.className = 'ok'; inp.readOnly = true; t.textContent = T('correct', p) + ' ' + f.why; }
+      else { tries[i]++; if (tries[i] >= maxTry) { fin[i] = 2; inp.value = f.ans[0]; inp.className = 'fail'; inp.readOnly = true; t.textContent = T('noPoints') + ' ' + f.why; } else { inp.className = 'no'; t.textContent = T('notRight', maxTry - tries[i]) + (tries[i] === 2 ? ' ' + T('blankHint', f.ans[0].charAt(0).toUpperCase()) : ''); } }
+    });
+    const d = fin.every(Boolean); $('.score', box).textContent = T('scoreOf', score, n * 3); if (d) $('.f', box).innerHTML = fb(score === n * 3 ? 'ok' : 'no', T('scoreOf', score, n * 3), a.why); cb({ pts: score, max: n * 3, done: d });
+  };
+  $('.chk', box).onclick = check; $$('input', box).forEach(inp => inp.onkeydown = e => { if (e.key === 'Enter') check(); });
+  return box;
+};
+/* budget sliders: change the structure of a project until its cost meets a target, inside the quality limits.
+   No money is shown. The cost of the plan is a number where the example project is 100 (see budget.js). */
+ACT.budget = (a, cb, o = {}) => {
+  const box = el('div', 'act budget'), M = window.CBIOBudget, PTS = o.single ? [4] : [4, 3, 2, 1], set = Object.assign({}, a.start); let pass = 0, done = false;
+  const nf = (x, d) => (+x).toLocaleString('en-US', { maximumFractionDigits: d || 0 }), base = M.model({}).total;
+  a.controls.forEach(c => { if (set[c.k] == null) set[c.k] = M.DEFAULTS['m_' + c.k]; });
+  const CATS = ['staff', 'run', 'equip', 'setup', 'me', 'ta', 'cbc'];
+  box.innerHTML = `<h3>${esc(a.q)}</h3><p class="dir">${T('dirBudget')}</p><div class="budsum"><span class="idx"></span> <span class="small">${T('budIndexNote')}</span><div class="small tgt"></div></div><div class="bud"><div class="budc">${a.controls.map((c, i) => c.toggle ? `<label class="tog"><input type="checkbox" data-k="${c.k}" ${set[c.k] ? 'checked' : ''}> <span>${T('bud_' + c.k)}</span></label>` : `<div class="sl"><label for="s${i}${c.k}">${T('bud_' + c.k)}</label><output data-o="${c.k}"></output><input type="range" id="s${i}${c.k}" data-k="${c.k}" min="${c.min}" max="${c.max}" step="${c.step}" value="${set[c.k]}"></div>`).join('')}</div><div class="budr"><div class="bbar" aria-hidden="true"><div class="bsegs"></div><i class="mark"></i></div><div class="leg small"></div><table class="staff"></table><ul class="lims"></ul></div></div><div class="row" style="margin-top:12px"><button class="btn chk">${T('budCheck')}</button><span class="score"></span></div><div class="f"></div><p class="small muted">${T('budNote')}</p>`;
+  const state = () => { const m = M.model(set), idx = m.total / base * 100, broken = (a.limits || []).map(l => !({ '<=': m[l.k] <= l.v + 1e-9, '>=': m[l.k] >= l.v - 1e-9, '=': Math.abs(m[l.k] - l.v) < 1e-9 })[l.op]); return { m, idx, broken, hit: Math.abs(idx - a.target) <= a.tol + 1e-9 }; };
+  const draw = () => {
+    const s = state(), m = s.m, scale = Math.max(130, s.idx * 1.08, a.target * 1.15), gap = s.idx - a.target;
+    a.controls.forEach(c => { if (!c.toggle) { const out = $(`output[data-o="${c.k}"]`, box); out.textContent = nf(set[c.k]); $(`input[data-k="${c.k}"]`, box).setAttribute('aria-valuetext', nf(set[c.k])); } });
+    $('.idx', box).textContent = nf(s.idx, 0); $('.idx', box).className = 'idx ' + (s.hit ? 'hit' : '');
+    $('.tgt', box).textContent = T('budTarget', nf(a.target), nf(a.tol)) + ' ' + (s.hit ? T('budOn') : gap > 0 ? T('budOver', nf(gap, 0) === '0' ? '1' : nf(gap, 0)) : T('budUnder', nf(-gap, 0) === '0' ? '1' : nf(-gap, 0)));
+    $('.bsegs', box).innerHTML = CATS.filter(k => m.cats[k] > 0).map(k => `<i class="c-${k}" style="width:${(m.cats[k] / m.sub * s.idx / scale * 100).toFixed(2)}%"></i>`).join('');
+    const mk = $('.mark', box); mk.style.left = (a.target / scale * 100).toFixed(2) + '%';
+    $('.leg', box).innerHTML = CATS.filter(k => m.cats[k] > 0).map(k => `<span><i class="c-${k}"></i>${T('budCat_' + k)} ${Math.round(m.cats[k] / m.sub * 100)}%</span>`).join('');
+    const rows = [['budPeople', nf(m.pop)], ['budHH', nf(m.HH)], ['budComm', nf(m.communities)], ['budCHW', nf(m.CHV)], ['budSup', nf(m.coordinators)], ['budWomen', nf(m.womenEnrolled)]].concat(m.careGroupsOn ? [['budCGV', nf(m.CGV)], ['budGroups', nf(m.careGroups)], ['budProm', nf(m.promoters)]] : []).concat([['budYears', nf(m.years)], ['budVisits', nf(m.visits, 0)], ['budPerSup', nf(m.chwPerSup, 1)]]);
+    $('.staff', box).innerHTML = rows.map(r => `<tr><th>${T(r[0])}</th><td>${r[1]}</td></tr>`).join('');
+    $('.lims', box).innerHTML = (a.limits || []).map((l, i) => `<li class="${s.broken[i] ? 'bad' : 'good'}">${s.broken[i] ? '&#9888;' : '&#10003;'} ${esc(l.t)}</li>`).join('');
+    return s;
+  };
+  $$('input', box).forEach(inp => inp.oninput = () => { if (done) return; set[inp.dataset.k] = inp.type === 'checkbox' ? (inp.checked ? 1 : 0) : +inp.value; draw(); $('.f', box).innerHTML = ''; });
+  draw(); cb({ pts: 0, max: 4, done: false }); $('.score', box).textContent = T('pointsWorth', PTS[0]);
+  const lock = () => $$('input', box).forEach(inp => inp.disabled = true);
+  $('.chk', box).onclick = () => {
+    if (done) return; const s = state(), nb = s.broken.filter(Boolean).length;
+    if (s.hit && !nb) { done = true; lock(); $('.f', box).innerHTML = fb('ok', T('budRight', PTS[pass]), a.why); $('.score', box).textContent = T('scoreOf', PTS[pass], 4); cb({ pts: PTS[pass], max: 4, done: true }); return; }
+    pass++;
+    if (pass >= PTS.length) { done = true; Object.assign(set, a.model); $$('input', box).forEach(inp => { if (inp.type === 'checkbox') inp.checked = !!set[inp.dataset.k]; else inp.value = set[inp.dataset.k]; }); draw(); lock(); $('.f', box).innerHTML = fb('fail', T('budShown'), a.why); $('.score', box).textContent = T('scoreOf', 0, 4); cb({ pts: 0, max: 4, done: true }); }
+    else { $('.f', box).innerHTML = fb('no', nb ? T('budBroken', nb) : s.idx > a.target ? T('budTooHigh') : T('budTooLow'), T('notRight', PTS.length - pass)); $('.score', box).textContent = T('pointsWorth', PTS[pass]); }
+  };
+  return box;
+};
 const renderAct = (a, cb, o) => (ACT[a.type] || ACT.mcq)(a, cb, o);
 
 /* ---------- drawing items from a bank ---------- */
@@ -259,14 +314,61 @@ function runQuiz(host, items, o, onEnd) {
   function finish() { if (ended) return; ended = true; const pts = res.reduce((s, r) => s + r.pts, 0), max = res.reduce((s, r) => s + r.max, 0), pct = max ? Math.round(pts / max * 100) : 0; onEnd(pts, max, pct, out); }
 }
 
+/* ---------- settings: voice speed, voice start, words, light or dark, text size, language. Kept in this browser only. ---------- */
+const SETDEF = { rate: 1, auto: true, theme: 'light', size: 1, subs: true, lang: 'en' };
+// the voice starts by itself only in CHW lessons, which are led by the voice, unless the learner chooses otherwise
+const SET = k => (ST.set == null || ST.set[k] == null) ? (k === 'auto' ? ST.role === 'C' : SETDEF[k]) : ST.set[k];
+const darkMQ = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+let CUR = null, SETHOOK = null;   // the narration that is loaded now, and what the open page must redraw when a setting changes
+function applyRate() { const r = Math.min(1.5, Math.max(0.5, +SET('rate') || 1)); try { if (CUR) { CUR.defaultPlaybackRate = r; CUR.playbackRate = r; } } catch (e) { } $$('video').forEach(v => { try { v.defaultPlaybackRate = r; v.playbackRate = r; } catch (e) { } }); }
+function applySettings() {
+  const th = SET('theme'), dark = th === 'dark' || (th === 'auto' && !!darkMQ && darkMQ.matches), root = document.documentElement;
+  root.dataset.theme = dark ? 'dark' : 'light'; root.style.setProperty('--fs', String(+SET('size') || 1)); root.lang = SET('lang');
+  applyRate(); if (SETHOOK) { try { SETHOOK(); } catch (e) { } }
+}
+if (darkMQ && darkMQ.addEventListener) darkMQ.addEventListener('change', () => applySettings());
+const rateText = r => (+r).toFixed(2).replace(/0$/, '') + 'x';
+function settingsPanel() {
+  const d = el('div', 'settings'), pick = (name, opts, cur) => `<div class="seg" role="radiogroup" aria-label="${T(name)}">${opts.map(o => `<label><input type="radio" name="${name}" value="${o[0]}" ${String(cur) === String(o[0]) ? 'checked' : ''}><span>${T(o[1])}</span></label>`).join('')}</div>`;
+  d.innerHTML = `<h2>${T('settings')}</h2>
+<div class="card"><h3>${T('setVoice')}</h3>
+<div class="sl"><label for="srate"><b>${T('setRate')}</b></label><output id="srateo"></output><input type="range" id="srate" min="0.5" max="1.5" step="0.05" value="${+SET('rate')}"></div>
+<div class="row small muted" style="justify-content:space-between"><span>${T('setSlower')}</span><span>${T('setNormal')}</span><span>${T('setFaster')}</span></div>
+<div class="row" style="margin:10px 0 14px"><button class="ghost" id="ssample">${T('setSample')}</button><button class="ghost" id="srate1">${T('setRateReset')}</button></div>
+<label class="tog"><input type="checkbox" id="sauto" ${SET('auto') ? 'checked' : ''}> <span>${T('setAuto')}</span></label><p class="small muted" style="margin:-6px 0 12px 32px">${T('setAutoNote')}</p>
+<label class="tog"><input type="checkbox" id="ssubs" ${SET('subs') ? 'checked' : ''}> <span>${T('setSubs')}</span></label></div>
+<div class="card"><h3>${T('setLook')}</h3><p style="margin:0 0 4px"><b>${T('setTheme')}</b></p>${pick('setTheme', [['light', 'setLight'], ['dark', 'setDark'], ['auto', 'setAutoTheme']], SET('theme'))}
+<p style="margin:14px 0 4px"><b>${T('setSize')}</b></p>${pick('setSize', [[1, 'setSize1'], [1.15, 'setSize2'], [1.3, 'setSize3']], SET('size'))}</div>
+<div class="card"><h3><label for="slang">${T('setLang')}</label></h3><select id="slang"><option value="en" selected>English</option></select><p class="small muted">${T('setLangNote')}</p></div>
+<p class="small muted">${T('setSaved')}</p>`;
+  const put = (k, v) => { ST.set[k] = v; save(); applySettings(); }, ro = $('#srateo', d), rs = $('#srate', d); let smp = null;
+  const showRate = () => { ro.textContent = rateText(rs.value); rs.setAttribute('aria-valuetext', rateText(rs.value)); };
+  const stopSmp = () => { if (smp) { smp.pause(); smp = null; $('#ssample', d).textContent = T('setSample'); } };
+  rs.oninput = () => { showRate(); put('rate', +rs.value); if (smp) smp.playbackRate = +rs.value; }; showRate();
+  $('#srate1', d).onclick = () => { rs.value = 1; rs.oninput(); };
+  $('#ssample', d).onclick = () => { if (smp) { stopSmp(); return; } if (CUR) { try { CUR.pause(); } catch (e) { } } smp = new Audio('audio/' + LANG + '/m01-l1/s01.mp3'); smp.playbackRate = +SET('rate'); smp.onended = stopSmp; smp.play().then(() => { $('#ssample', d).textContent = T('setSampleStop'); }).catch(() => { smp = null; }); };
+  $('#sauto', d).onchange = e => put('auto', e.target.checked);
+  $('#ssubs', d).onchange = e => put('subs', e.target.checked);
+  $$('input[name="setTheme"]', d).forEach(x => x.onchange = () => put('theme', x.value));
+  $$('input[name="setSize"]', d).forEach(x => x.onchange = () => put('size', +x.value));
+  $('#slang', d).onchange = e => put('lang', e.target.value);
+  d.stop = stopSmp; return d;
+}
+function viewSettings() { shell(''); const p = settingsPanel(); $('#view').appendChild(p); const stop = () => { p.stop(); window.removeEventListener('hashchange', stop); }; window.addEventListener('hashchange', stop); }
+function openSettings() {
+  if ($('dialog.setdlg')) return; const dlg = el('dialog', 'setdlg'), p = settingsPanel(), row = el('div', 'row', `<button class="btn">${T('setDone')}</button>`);
+  dlg.appendChild(p); dlg.appendChild(row); document.body.appendChild(dlg); $('button', row).onclick = () => dlg.close();
+  dlg.addEventListener('close', () => { p.stop(); dlg.remove(); }); dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+}
 /* ---------- shell ---------- */
 const app = () => $('#app');
 /* the two logos: shown in the top bar of every page, in the lesson bar, on printed pages and on the certificate */
 const LOGOS = [{ f: 'img/logo-cbioigh', w: 184, h: 96, k: 'logo1' }, { f: 'img/logo-igha', w: 307, h: 96, k: 'logo2' }];
 const logoImg = (n, cls) => `<span class="logo ${cls || ''}"><img src="${LOGOS[n].f}.png" width="${LOGOS[n].w}" height="${LOGOS[n].h}" alt="${T(LOGOS[n].k)}"></span>`;
 function shell(inner, o = {}) {
-  hush(); document.body.classList.toggle('chw', ST.role === 'C');
-  app().innerHTML = `<div class="draft"><div class="wrap">${T('draftBanner')}</div></div><header class="top"><div class="wrap">${logoImg(0)}<h1>${T('appTitle')}</h1>${logoImg(1)}</div>${ST.role && !o.bare ? `<div class="wrap small" style="margin-top:8px"><a href="#/">${T('home')}</a><a href="#/materials">${T('materials')}</a><a href="#/glossary">${T('glossary')}</a><a href="#/clips">${T('clipsNav')}</a><a href="#/practice">${T('practiceNav')}</a><a href="#/cert">${T('certificate')}</a><a href="#/setup">${T('changeRole')}</a></div>` : ''}</header><main><div class="wrap" id="view">${inner}</div></main>`;
+  hush(); CUR = null; SETHOOK = null; document.body.classList.toggle('chw', ST.role === 'C');
+  app().innerHTML = `<div class="draft"><div class="wrap">${T('draftBanner')}</div></div><header class="top"><div class="wrap">${logoImg(0)}<h1>${T('appTitle')}</h1>${logoImg(1)}</div>${ST.role && !o.bare ? `<div class="wrap small" style="margin-top:8px"><a href="#/">${T('home')}</a><a href="#/materials">${T('materials')}</a><a href="#/glossary">${T('glossary')}</a><a href="#/clips">${T('clipsNav')}</a><a href="#/practice">${T('practiceNav')}</a><a href="#/cert">${T('certificate')}</a><a href="#/setup">${T('changeRole')}</a><a href="#/settings">${T('settings')}</a></div>` : `<div class="wrap small" style="margin-top:8px"><a href="#/settings">${T('settings')}</a></div>`}</header><main><div class="wrap" id="view">${inner}</div></main>`;
   window.scrollTo(0, 0);
 }
 
@@ -324,22 +426,26 @@ async function viewLesson(id, at) {
   function draw() {
     stopAudio(); const s = main[i]; st.slide = i; save(); history.replaceState(null, '', '#/lesson/' + id + '/' + i);
     const hasVis = !!(s.visual) && !chw;
-    app().innerHTML = `<div class="ltop"><div class="wrap"><a href="#/" aria-label="${T('close')}" class="ghost" style="padding:6px 12px;text-decoration:none;border-radius:10px">&#10005;</a><div class="lt">${esc(L.title)}</div><span class="small muted">${T('slideOf', i + 1, main.length)}</span>${logoImg(0, 'sm')}${logoImg(1, 'sm')}</div><div class="wrap"><div class="segs">${main.map((x, j) => `<i class="${j < i ? 'past' : j === i ? 'on' : ''}"></i>`).join('')}</div></div></div><main><div class="wrap"><span class="sec">${T('sec_' + s.sec)}</span><h2>${esc(s.title)}</h2><div class="slide ${hasVis ? 'hasvis' : ''}"><div class="colA"></div>${hasVis ? `<div class="colB">${visual(s.visual)}</div>` : ''}</div><div id="acts"></div><div class="nav"><button class="ghost" id="bk" ${i === 0 ? 'disabled' : ''}>${T('back')}</button><button class="btn" id="nx">${i === main.length - 1 ? T('finish') : T('next')}</button></div><details class="small" style="margin-top:26px"><summary>${T('sourcesTitle')}</summary><p><b>${T('sources')}</b></p><ul>${(L.sources || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>${(L.unverified || []).length ? `<p><b>${T('unverified')}</b></p><ul>${L.unverified.map(x => `<li>[UNVERIFIED] ${esc(x)}</li>`).join('')}</ul>` : ''}</details></div></main>`;
+    app().innerHTML = `<div class="ltop"><div class="wrap"><a href="#/" aria-label="${T('close')}" class="ghost" style="padding:6px 12px;text-decoration:none;border-radius:10px">&#10005;</a><div class="lt">${esc(L.title)}</div><span class="small muted">${T('slideOf', i + 1, main.length)}</span><button class="ghost gear" id="gear" aria-label="${T('settings')}" title="${T('settings')}">&#9881;</button>${logoImg(0, 'sm')}${logoImg(1, 'sm')}</div><div class="wrap"><div class="segs">${main.map((x, j) => `<i class="${j < i ? 'past' : j === i ? 'on' : ''}"></i>`).join('')}</div></div></div><main><div class="wrap"><span class="sec">${T('sec_' + s.sec)}</span><h2>${esc(s.title)}</h2><div class="slide ${hasVis ? 'hasvis' : ''}"><div class="colA"></div>${hasVis ? `<div class="colB">${visual(s.visual)}</div>` : ''}</div><div id="acts"></div><div class="nav"><button class="ghost" id="bk" ${i === 0 ? 'disabled' : ''}>${T('back')}</button><button class="btn" id="nx">${i === main.length - 1 ? T('finish') : T('next')}</button></div><details class="small" style="margin-top:26px"><summary>${T('sourcesTitle')}</summary><p><b>${T('sources')}</b></p><ul>${(L.sources || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>${(L.unverified || []).length ? `<p><b>${T('unverified')}</b></p><ul>${L.unverified.map(x => `<li>[UNVERIFIED] ${esc(x)}</li>`).join('')}</ul>` : ''}</details></div></main>`;
     const A = $('.colA'); let h = '';
     if (chw) h += (s.visual ? visual(s.visual) : '') + `<div class="cap">${esc(s.cap || s.title)}</div>`;
     if (s.points) h += `<ul class="points">${s.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`;
     h += table(s.table);
     const ha = hasAud(s.id);
-    h += `<div class="audio">${ha ? `<button class="btn ${chw ? 'bigplay' : ''}" id="pl" aria-label="${T('play')}">${chw ? '&#9654;' : T('play')}</button><button class="ghost" id="rp">${T('replay')}</button>` : (s.nar ? `<span class="noaud">${T('noAudio')}</span>${synth ? `<button class="ghost" id="tts">${T('listenDevice')}</button>` : ''}` : '')}${s.nar && ha ? `<button class="ghost" id="sb">${T(ST.set.subs ? 'subsOff' : 'subsOn')}</button>` : ''}</div>`;
-    if (s.nar) h += `<div class="subs" id="subs" ${ha && !ST.set.subs ? 'hidden' : ''}>${esc(s.nar)}</div>`;
+    h += `<div class="audio">${ha ? `<button class="btn ${chw ? 'bigplay' : ''}" id="pl" aria-label="${T('play')}">${chw ? '&#9654;' : T('play')}</button><button class="ghost" id="rp">${T('replay')}</button>` : (s.nar ? `<span class="noaud">${T('noAudio')}</span>${synth ? `<button class="ghost" id="tts">${T('listenDevice')}</button>` : ''}` : '')}${s.nar && ha ? `<button class="ghost" id="sb">${T(SET('subs') ? 'subsOff' : 'subsOn')}</button>` : ''}${ha ? `<button class="ghost" id="spd" aria-label="${T('setRate')}">${T('speedBtn', rateText(SET('rate')))}</button>` : ''}</div>`;
+    if (s.nar) h += `<div class="subs" id="subs" ${ha && !SET('subs') ? 'hidden' : ''}>${esc(s.nar)}</div>`;
     A.innerHTML = h;
+    CUR = null; SETHOOK = () => { if ($('#subs') && ha) $('#subs').hidden = !SET('subs'); if ($('#sb')) $('#sb').textContent = T(SET('subs') ? 'subsOff' : 'subsOn'); if ($('#spd')) $('#spd').textContent = T('speedBtn', rateText(SET('rate'))); };
+    if ($('#gear')) $('#gear').onclick = openSettings;
     if (ha) {
       audio = new Audio('audio/' + LANG + '/' + id + '/' + s.id + '.mp3'); const pl = $('#pl'), lab = p => { pl.innerHTML = chw ? (p ? '&#10074;&#10074;' : '&#9654;') : T(p ? 'pause' : 'play'); };
       pl.onclick = () => { if (audio.paused) audio.play().catch(() => { }); else audio.pause(); }; audio.onplay = () => lab(true); audio.onpause = () => lab(false); audio.onended = () => lab(false);
       $('#rp').onclick = () => { audio.currentTime = 0; audio.play().catch(() => { }); };
-      if (ST.set.played) audio.play().catch(() => { });
+      CUR = audio; applyRate();
+      if (ST.set.played && SET('auto')) audio.play().catch(() => { });
       pl.addEventListener('click', () => { ST.set.played = true; }, { once: true });
-      if ($('#sb')) $('#sb').onclick = () => { ST.set.subs = !ST.set.subs; save(); $('#subs').hidden = !ST.set.subs; $('#sb').textContent = T(ST.set.subs ? 'subsOff' : 'subsOn'); };
+      if ($('#sb')) $('#sb').onclick = () => { ST.set.subs = !SET('subs'); save(); SETHOOK(); };
+      if ($('#spd')) $('#spd').onclick = openSettings;
     } else if ($('#tts')) $('#tts').onclick = () => say(s.nar);
     const host = $('#acts');
     if (s.whatif) { host.appendChild(el('div', 'whatif', s.whatif.map(w => `<details><summary>${esc(w.q)}</summary><p>${esc(w.a)}</p></details>`).join(''))); if (chw) $$('.whatif details', host).forEach((d, k) => d.addEventListener('toggle', () => { if (d.open) say(s.whatif[k].q + ' ' + s.whatif[k].a); })); }
@@ -462,6 +568,7 @@ function viewClips(id) {
   const c = clips.find(x => x.id === id); if (!c) { location.hash = '#/clips'; return; }
   if (!c.built) { shell(`<h2>${esc(c.title)}</h2><p>${T('clipNotBuilt')}</p><a href="#/clips">${T('back')}</a>`); return; }
   shell(`<h2>${esc(c.title)}</h2><div class="clipscreen"><video id="cv" src="clips/${c.id}.mp4" playsinline controls style="width:100%;height:100%"></video><span class="tag">${T('illustration')}</span></div><div class="subs" id="csub" style="margin-top:10px;min-height:3.2em"></div><div id="cq"></div><p><a href="#/clips">${T('back')}</a></p>`);
+  applyRate(); $('#cv').onloadedmetadata = applyRate;
   const v = $('#cv'), stops = (c.stops || []).map(s => Object.assign({ done: false }, s));
   v.ontimeupdate = () => { const t = v.currentTime, cue = (c.subs || []).find(s => t >= s[0] && t < s[1]); $('#csub').textContent = cue ? cue[2] : ''; const st = stops.find(s => !s.done && t >= s.t); if (st) { st.done = true; v.pause(); v.controls = false; const q = $('#cq'); q.innerHTML = `<p class="pill warn">${T('answerToGoOn')}</p>`; q.appendChild(renderAct(st.q, r => { if (r.done) { v.controls = true; setTimeout(() => v.play().catch(() => { }), 900); } }, {})); } };
   v.onended = () => { $('#csub').textContent = T('clipEnd'); };
@@ -471,6 +578,8 @@ function viewClips(id) {
 async function route() {
   const h = location.hash.replace(/^#\/?/, '').split('/');
   if (!C) { try { C = await getJSON('course.json'); UI = C.ui || {}; C.ui = C.ui || {}; document.title = T('appTitle'); } catch (e) { app().textContent = 'The course could not be loaded.'; return; } }
+  applySettings();
+  if (h[0] === 'settings') return viewSettings();
   if (!ST.role || h[0] === 'setup') return viewSetup();
   if (h[0] === 'lesson' && h[1]) return viewLesson(h[1], h[2] != null ? +h[2] : null);
   if (h[0] === 'test' && h[1]) return viewTest(h[1]);

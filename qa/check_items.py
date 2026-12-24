@@ -29,6 +29,10 @@ def keyed(a):
         return bool(a["model"]) and bool(a["rubric"])
     if t == "flip":
         return all(c[1] for c in a["cards"])
+    if t == "blank":
+        return all(f["ans"] and f["ans"][0] for f in a["fields"]) and (bool(a.get("why")) or all(f.get("why") for f in a["fields"]))
+    if t == "budget":
+        return bool(a.get("model")) and "target" in a and bool(a.get("controls")) and bool(a.get("why"))
     return t == "poll"
 
 

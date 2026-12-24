@@ -7,6 +7,7 @@ source: Module 4 of this course: planning ratios and the five steps.
 unverified: The shares of the budget by category (staff about six tenths, and so on) are the calculator's results for its default settings on 14 December 2026. They are planning figures, not results from a real project, and they change when the calculator's default prices change.
 unverified: The list of items that first budgets leave out combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes and the calculator's own lines. Supervision travel and repeat training are on the list because the calculator budgets for them; no source states that projects commonly forget them.
 unverified: The lesson gives no amounts of money, following the rule for this course. Learners see amounts only inside the calculator itself.
+unverified: The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost as a number where the example project is 100, and no money. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source.
 
 == intro | Welcome and recap
 V: icon | guide
@@ -144,6 +145,18 @@ B: Meetings of health committees
 B: Supervisors' travel to the field
 B: Refresher training
 ! Set-up costs come once and fall mostly in the first year. Pay, supervision, meetings and refresher training return every year.
+BUDGET[5.1]: See which ratios move the cost. Your funder agrees to five years for the example project of 30,000 people. Three years cost 100. Five years, with nothing else changed, cost about 158. The funder can pay 148. The CHWs work part-time, and each can make no more than 20 scheduled home visits a month. Change the ratios to bring the cost to about 148.
+target: 148 ~ 3
+start: years=5
+slider: hhPerCHV 60 200 10
+slider: commPerCoord 5 12 1
+slider: womenPerCGV 6 20 1
+slider: groupsPerProm 1 6 1
+limit: womenPerCGV <= 15 :: No volunteer serves more than 15 enrolled women
+limit: chwPerSup <= 10 :: Each supervisor supports no more than 10 CHWs and promoters
+limit: visits <= 20 :: Each CHW makes no more than 20 scheduled visits a month
+model: hhPerCHV=120 womenPerCGV=12
+! The ratios for paid people move the cost most. One more community for each coordinator is enough here, and so are 30 more households for each CHW. Raising the enrolled women for each volunteer from 9 to 15 is not enough by itself, because volunteers are not paid. Notice also that five years cost less than five thirds of three years. The set-up costs come only once.
 
 == practice | Practice: what did the budget forget?
 V: icon | question

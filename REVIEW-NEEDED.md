@@ -78,6 +78,8 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 | 39 | The wrong answers in all seven unit tests were rewritten so that each is about as long and as specific as the correct answer. `qa/check_keys.py` measures this. Before the change the correct answer was the longest option in 109 of 118 test items. After it, the correct answer is longer than every other option by a quarter or more in 6 of 118. The quizzes of the ten manager lessons of Level 1 (Modules 1 to 4) were then rewritten in the same way. The other manager lessons followed (entry 40). The CHW lessons still have the fault: the table in `qa/whole-course-check.md` gives the current figures. |
 | 40 | The rewrite of wrong answers (entry 39) was then carried through every manager and nurse lesson, module by module (Modules 5 to 19, including the optional ones). About 1,900 wrong answers were rewritten in all. The correct answer is now longer than every other option by a quarter or more in 5 percent of unit test items and 18 percent of manager lesson items (before: 92 and 74 percent). It is still the longest option, often by a few characters, in about 60 percent of test items and 74 percent of lesson items, so a careful editor should vary this further. CHW lessons were not changed. Progress is recorded in `qa/keys-progress.md`. |
 | 41 | The CBIO-IGH and IGHA logos now appear in the top bar of every page, in the bar above every lesson slide, in the header of every printed page and on the certificate. This replaces entry 11 (labelled placeholder boxes). The two image files were copied from `tdavismph/CBIOtools` (`course-activities/img`) to `docs/img`. |
+| 42 | Two kinds of exercise were added to the player: fill in the blank (the learner types a word or number from memory) and budget sliders (the learner changes the structure of a project until its cost meets a target, inside the quality limits). The budget exercise works out cost with the steps and example prices of the Budget Calculator of 14 December 2026, copied into `docs/budget.js`. It shows no money: the cost of a plan is a number where the example project (30,000 people, three years) is 100. Three budget exercises were written (Module 4 lesson 2, Module 5 lessons 1 and 2). Each sets a limit of 20 scheduled visits a month for a part-time CHW. That limit is a condition of the exercise, not a standard from a source. Budget sliders, flip cards and self-check polls are not allowed in knowledge checks or tests, because a learner marks flip cards and polls herself and a budget exercise has more than one right answer. |
+| 43 | A Settings page was added. It opens from the top bar of every page and from a button in the bar above each lesson slide. It holds: speed of the voice (half speed to one and a half times), a switch for whether the voice starts by itself on each new slide, show or hide the words, light or dark colours (or the same as the device), three sizes of text, and language (English only for now). Choices are saved in the browser only. The voice no longer starts by itself in manager and nurse lessons unless the learner turns that on. It still starts by itself in CHW lessons, after the learner has pressed Play once, unless the learner turns that off. The course opens in light colours unless the learner chooses otherwise. |
 
 ## By module
 
@@ -162,6 +164,7 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 - The estimate of visits per month (enrolled women, times eleven visits, divided by about 30 months from the second trimester to the child's second birthday) was worked out for this lesson from the visit schedule. No source gives a CHW workload figure. For review.
 - The two arrangements, "the CHW leads the Care Group" and "a separate promoter leads the Care Group", are taken from the example work plan and the Budget Calculator. No source compares them.
 - The mountain scenario and its model answer apply the 2005 manual's factors and the 2014 Care Group criteria to an invented case.
+- The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost as a number where the example project is 100, and no money. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source.
 
 **m04-c1 Your team: who supports you and whom you support**
 
@@ -182,6 +185,7 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 - The shares of the budget by category (staff about six tenths, and so on) are the calculator's results for its default settings on 14 December 2026. They are planning figures, not results from a real project, and they change when the calculator's default prices change.
 - The list of items that first budgets leave out combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes and the calculator's own lines. Supervision travel and repeat training are on the list because the calculator budgets for them; no source states that projects commonly forget them.
 - The lesson gives no amounts of money, following the rule for this course. Learners see amounts only inside the calculator itself.
+- The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost as a number where the example project is 100, and no money. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source.
 
 **m05-l2 Three scenarios in the Budget Calculator**
 
@@ -189,6 +193,7 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 - The "fit to funding" scenario and its preferred answer (a smaller area, with ratios kept inside their limits) apply Module 4's guidance. No source prescribes how to cut a CBIO+ budget.
 - In the small pilot scenario the calculator's promoter line is read as the one supervisor who supports all eight Care Groups. This follows the settings of the sample budget for 2,400 households. The sample does not explain the choice.
 - The lesson gives no amounts of money. Learners read amounts in the calculator and report only counts and percentages.
+- The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost as a number where the example project is 100, and no money. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source.
 
 **m05-l3 From the calculator to a line-item budget**
 
@@ -734,4 +739,4 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 
 ## Count
 
-313 unverified statements are listed above, from 79 lessons and 7 unit tests.
+316 unverified statements are listed above, from 79 lessons and 7 unit tests.

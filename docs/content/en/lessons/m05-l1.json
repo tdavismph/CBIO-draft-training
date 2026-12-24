@@ -15,7 +15,8 @@
 "unverified": [
 "The shares of the budget by category (staff about six tenths, and so on) are the calculator's results for its default settings on 14 December 2026. They are planning figures, not results from a real project, and they change when the calculator's default prices change.",
 "The list of items that first budgets leave out combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes and the calculator's own lines. Supervision travel and repeat training are on the list because the calculator budgets for them; no source states that projects commonly forget them.",
-"The lesson gives no amounts of money, following the rule for this course. Learners see amounts only inside the calculator itself."
+"The lesson gives no amounts of money, following the rule for this course. Learners see amounts only inside the calculator itself.",
+"The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost as a number where the example project is 100, and no money. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source."
 ],
 "slides": [
 {
@@ -305,6 +306,69 @@
 1
 ]
 ]
+},
+{
+"type": "budget",
+"comp": [
+"5.1"
+],
+"q": "See which ratios move the cost. Your funder agrees to five years for the example project of 30,000 people. Three years cost 100. Five years, with nothing else changed, cost about 158. The funder can pay 148. The CHWs work part-time, and each can make no more than 20 scheduled home visits a month. Change the ratios to bring the cost to about 148.",
+"why": "The ratios for paid people move the cost most. One more community for each coordinator is enough here, and so are 30 more households for each CHW. Raising the enrolled women for each volunteer from 9 to 15 is not enough by itself, because volunteers are not paid. Notice also that five years cost less than five thirds of three years. The set-up costs come only once.",
+"start": {
+"years": 5.0
+},
+"controls": [
+{
+"k": "hhPerCHV",
+"min": 60.0,
+"max": 200.0,
+"step": 10.0
+},
+{
+"k": "commPerCoord",
+"min": 5.0,
+"max": 12.0,
+"step": 1.0
+},
+{
+"k": "womenPerCGV",
+"min": 6.0,
+"max": 20.0,
+"step": 1.0
+},
+{
+"k": "groupsPerProm",
+"min": 1.0,
+"max": 6.0,
+"step": 1.0
+}
+],
+"limits": [
+{
+"k": "womenPerCGV",
+"op": "<=",
+"v": 15.0,
+"t": "No volunteer serves more than 15 enrolled women"
+},
+{
+"k": "chwPerSup",
+"op": "<=",
+"v": 10.0,
+"t": "Each supervisor supports no more than 10 CHWs and promoters"
+},
+{
+"k": "visits",
+"op": "<=",
+"v": 20.0,
+"t": "Each CHW makes no more than 20 scheduled visits a month"
+}
+],
+"model": {
+"hhPerCHV": 120.0,
+"womenPerCGV": 12.0
+},
+"target": 148.0,
+"tol": 3.0
 }
 ],
 "visual": {

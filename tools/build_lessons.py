@@ -15,7 +15,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "content-src")
 OUT = os.path.join(ROOT, "docs", "content", "en")
 SECTIONS = ["intro", "try", "teach", "practice", "whatif", "check", "jobaid", "faith"]
-ACT = re.compile(r"^(MCQ|ORDER|MATCH|SORT|CALC|SCEN|ASSIGN|FLIP|POLL)(?:\[([^\]]*)\])?:\s*(.*)$")
+ACT = re.compile(r"^(MCQ|ORDER|MATCH|SORT|CALC|SCEN|ASSIGN|FLIP|POLL|BLANK|BUDGET)(?:\[([^\]]*)\])?:\s*(.*)$")
+
+
+# budget slider exercises: the inputs a learner may move, and the figures a quality limit may test (see docs/budget.js)
+BUDGET_KEYS = {"pop", "years", "hhPerCHV", "commPerCoord", "womenPerCGV", "cgvPerGroup", "groupsPerProm", "careGroups", "kpc", "vitalEvents", "ba", "vhc"}
+BUDGET_FIGURES = {"pop", "years", "hhPerCHV", "commPerCoord", "womenPerCGV", "cgvPerGroup", "groupsPerProm", "visits", "chwPerSup", "careGroupsOn", "kpc", "vitalEvents", "ba", "vhc"}
+# kinds that the learner marks for herself, or that have more than one right answer: not used in knowledge checks or tests
+NOT_IN_CHECK = {"flip", "poll", "budget"}
 
 
 class SrcError(Exception):
@@ -131,6 +138,56 @@ def parse_activity(kind, comp, head, lines, where):
     elif kind == "POLL":
         a["levels"] = [l[1:].strip().split("=>")[0].strip() for l in body if l.startswith("-")]
         a["tips"] = [(l.split("=>", 1)[1].strip() if "=>" in l else "") for l in body if l.startswith("-")]
+        if len(a["levels"]) < 3:
+            raise SrcError("%s: POLL needs 3 or more levels" % where)
+    elif kind == "BLANK":
+        # ? A sentence with ___ where the learner types. = answer / another accepted answer :: why
+        a["fields"] = []
+        for l in body:
+            m = re.match(r"^\?\s*(.*?)_{3,}(.*?)\s*=\s*(.*?)(?:\s*::\s*(.*))?$", l)
+            if not m:
+                raise SrcError("%s: BLANK line needs '? text ___ text = answer / other answer :: why': %s" % (where, l))
+            ans = [x.strip() for x in m.group(3).split(" / ") if x.strip()]
+            if not ans:
+                raise SrcError("%s: BLANK line has no answer: %s" % (where, l))
+            a["fields"].append({"pre": m.group(1).rstrip() , "post": m.group(2).strip(), "ans": ans, "why": (m.group(4) or "").strip()})
+        if not a["fields"]:
+            raise SrcError("%s: BLANK needs at least one sentence" % where)
+    elif kind == "BUDGET":
+        # target: 80 ~ 3 | start: pop=36000 | slider: key min max step | toggle: key | limit: key <= 15 :: text | model: key=value ...
+        kv = lambda t: {x.split("=")[0]: float(x.split("=")[1]) for x in t.split()}
+        a.update({"start": {}, "controls": [], "limits": [], "model": {}})
+        for l in body:
+            k, _, v = l.partition(":")
+            k, v = k.strip(), v.strip()
+            try:
+                if k == "target":
+                    t, _, tol = v.partition("~")
+                    a["target"], a["tol"] = float(t), float(tol or 3)
+                elif k == "start":
+                    a["start"] = kv(v)
+                elif k == "model":
+                    a["model"] = kv(v)
+                elif k == "slider":
+                    key, lo, hi, st = v.split()
+                    a["controls"].append({"k": key, "min": float(lo), "max": float(hi), "step": float(st)})
+                elif k == "toggle":
+                    a["controls"].append({"k": v, "toggle": True})
+                elif k == "limit":
+                    m = re.match(r"^(\w+)\s*(<=|>=|=)\s*([\d.]+)\s*::\s*(.+)$", v)
+                    a["limits"].append({"k": m.group(1), "op": m.group(2), "v": float(m.group(3)), "t": m.group(4).strip()})
+                else:
+                    raise ValueError
+            except (ValueError, AttributeError, IndexError):
+                raise SrcError("%s: BUDGET line not understood: %s" % (where, l))
+        for c in a["controls"]:
+            if c["k"] not in BUDGET_KEYS:
+                raise SrcError("%s: BUDGET control %s is not known" % (where, c["k"]))
+        for lm in a["limits"]:
+            if lm["k"] not in BUDGET_FIGURES:
+                raise SrcError("%s: BUDGET limit on %s is not known" % (where, lm["k"]))
+        if "target" not in a or not a["controls"] or not a["model"] or not a["why"]:
+            raise SrcError("%s: BUDGET needs target, at least one slider or toggle, a model plan and an explanation" % where)
     return a
 
 
@@ -242,6 +299,9 @@ def parse_lesson(path):
         if "nar" not in sl and sl["sec"] not in ("jobaid",):
             raise SrcError("%s %s: slide has no narration (N:)" % (lid, sl["id"]))
         sl["nar"] = re.sub(r"\n{2,}", "\n\n", sl.get("nar", "")).strip()
+        for a_ in sl["acts"]:
+            if a_["type"] in NOT_IN_CHECK and (sl["sec"] == "check" or lid.startswith("ut")):
+                raise SrcError("%s %s: %s is not allowed in a knowledge check or a test" % (lid, sl["id"], a_["type"].upper()))
         for k in ("points", "acts", "whatif"):
             if not sl[k]:
                 del sl[k]
@@ -433,7 +493,7 @@ def main():
     course["version"] = ver
     json.dump(course, open(os.path.join(OUT, "course.json"), "w", encoding="utf8"), ensure_ascii=False, indent=0)
     # offline file list for the CHW path
-    files = ["./", "index.html", "app.css", "app.js", "img/logo-cbioigh.png", "img/logo-igha.png", "img/logo-cbioigh.jpg", "img/logo-igha.jpg", "content/en/course.json", "content/en/glossary.json"]
+    files = ["./", "index.html", "app.css", "app.js", "budget.js", "img/logo-cbioigh.png", "img/logo-igha.png", "img/logo-cbioigh.jpg", "img/logo-igha.jpg", "content/en/course.json", "content/en/glossary.json"]
     for lid, mod, lt, lp, kind in LESSONS:
         if kind == "chw" and lid in built:
             files.append("content/en/lessons/%s.json" % lid)

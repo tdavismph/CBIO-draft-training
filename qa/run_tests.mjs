@@ -38,6 +38,8 @@ async function answer(page, box, a, bad) {
   } else if (t === 'flip') {
     for (const c of await box.$$('.flipc')) { await c.click(); await (await c.$('.y[data-v="1"]')).click(); }
   } else if (t === 'poll') { await (await box.$('.scale button')).click(); }
+  else if (t === 'blank') { const inputs = await box.$$('.blanks input'); for (let i = 0; i < inputs.length; i++) await inputs[i].fill(String(a.fields[i].ans[a.fields[i].ans.length - 1])); await (await box.$('.chk')).click(); }
+  else if (t === 'budget') { for (const [k, v] of Object.entries(a.model)) await box.$eval(`input[data-k="${k}"]`, (e, v) => { if (e.type === 'checkbox') e.checked = !!v; else e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }, v); await (await box.$('.chk')).click(); }
 }
 for (const id of ids) for (const role of (id === 'final' ? ['M', 'N', 'C'] : ['M', 'N'])) {
   let bank = [];
