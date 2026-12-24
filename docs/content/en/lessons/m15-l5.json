@@ -1,0 +1,732 @@
+{
+"id": "m15-l5",
+"comps": [
+"15.8"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 9 with Handouts 1 and 3 (the aims of a home visit; who is visited and when; the steps of a visit; negotiating a behavior) and Lesson 8 (how a home visit differs from a group meeting; programs that use meetings, visits or both). Lesson 3 (contact at least monthly, better twice; at least 80 of 100 households reached each month).",
+"Lessons m14-l1 and m14-l2 of this course (the CHW's scheduled home visits) and m04-l1 (roles)."
+],
+"unverified": [
+"The manual was read through a reading tool, in parts and in paraphrase. Its Handout 3 lists twelve steps for a home visit. The reading tool reported nine of them. This lesson gives eight steps, joining some. The full list should be checked against the manual.",
+"The division of work between the CHW's eleven scheduled visits and the volunteer's monthly visits (the table \"two kinds of home visit\") was written for this lesson from Module 14 and the manual. No source read sets out how the two fit together in a CBIO+ program. For review by Ira Stollak and the Kenya and Guatemala teams.",
+"The rules for which homes to visit first (those who missed the meeting; pregnant women and newborns; those who have not tried the behavior) were written for this lesson, building on the manual's statement that some programs visit only women who missed the meeting.",
+"What a volunteer does when she sees a danger sign (tell the family to go to the health facility at once and inform the CHW) follows Module 14 of this course. The manual says only that sick children are referred.",
+"The cases in the practice and the knowledge check are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Why a meeting is not enough",
+"Two kinds of home visit",
+"Whom to visit, when, and what to do there",
+"Agreeing on one small step"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson the volunteer taught her neighbors in a group. In this lesson she goes to their homes.\nThe Care Groups manual says plainly that group meetings alone are unlikely to bring many families to adopt a new practice. The home visit is where a general lesson meets one family's kitchen, one husband, one grandmother.\nYou will see how a volunteer's visit differs from the CHW's scheduled visits of Module 14, how to plan whom she visits and when, the steps of the visit, and the skill at its center: agreeing with the mother on one small thing to try."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Nine of twelve neighbors came to the meeting. The volunteer has time for four home visits. Whom should she visit first?",
+"why": "First make sure that no one misses the lesson. Then go where the risk is greatest.",
+"opts": [
+{
+"t": "The three who missed the meeting, and then a pregnant woman or a mother with a newborn",
+"ok": true
+},
+{
+"t": "The four who live nearest",
+"ok": false
+},
+{
+"t": "Her four closest friends",
+"ok": false
+},
+{
+"t": "The four who spoke most at the meeting",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA volunteer has twelve neighbors. Nine came to her group meeting this week. She has time for four home visits before the next Care Group meeting. Whom should she visit first?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why visit homes",
+"points": [
+"The grandmother and the husband are at home, not at the meeting",
+"At home you see, not only hear",
+"A private word can be said that a group cannot hear"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Get to know the woman and her family ; Bring in the people who decide ; Show that she matters as a person ; See how the home really is ; See whether the behavior is being done ; Agree on a way to try it"
+]
+},
+"nar": "Why should a volunteer go to each home, when she has already taught the lesson in a group?\nThe manual gives six aims.\nTo get to know the woman and her family.\nTo bring in the people who decide. The mother-in-law who rules the kitchen and the husband who holds the money were not at the meeting. They are at home.\nTo show the woman that she matters as a person, not as one of a group.\nTo see how the home really is. Is there a place to wash hands? Where is the water kept?\nTo see whether the behavior is being done.\nAnd to agree with her on a way to try it that fits her house.\nThere is a seventh reason, which the manual does not need to state. Some things are not said in a group. A woman who thinks she may be pregnant, or whose husband forbids her to go to the health center, may say so only at home.\nPrograms arrange this in different ways. Some hold neighbor group meetings and also visit every home. Some rely on home visits alone. Some visit only the women who missed the meeting. The criteria ask for one thing in every case: each household is contacted at least once a month, and better twice."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Two kinds of home visit",
+"points": [
+"The two visits support each other",
+"The volunteer does not examine or treat",
+"A danger sign: send to the health facility, and tell the CHW"
+],
+"visual": {
+"type": "compare",
+"args": [
+"The CHW's scheduled visit: A paid, trained worker, A set number of visits in pregnancy and the first two years, About an hour, Checks danger signs and refers, Records in the register",
+"",
+"The volunteer's visit: An unpaid neighbor, Every month, Short, Follows up the lesson and agrees a small step, Reports what she saw"
+]
+},
+"nar": "In a CBIO plus program a family may receive two kinds of home visit. They should not be confused.\nThe first is the CHW's scheduled visit, which you studied in Module 14. A paid and trained worker comes at set times in pregnancy and in the child's first two years. In this course there are eleven such visits, of about an hour each. She checks for danger signs, counsels, refers, and records the visit in the register.\nThe second is the volunteer's visit. An unpaid neighbor comes every month. The visit is short. She follows up the latest lesson, sees how the family is doing, and agrees on a small next step.\nThe two support each other. The CHW's visits are few and thorough. The volunteer's are frequent and light. Between two of the CHW's visits, the volunteer may have been in the home three or four times, and she is the one who notices that a baby has been born or that a child is ill.\nThe volunteer does not examine a child and does not treat. If she sees a danger sign, such as a baby who will not feed or a child breathing fast, she tells the family to go to the health facility at once, and she tells the CHW the same day.\nWhere a project has no scheduled visits by CHWs, the volunteer's monthly visit is the program's only regular contact with the home. That is the arrangement Dr. Perry calls CBIO Lite."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Planning a volunteer's visits",
+"visual": {
+"type": "steps",
+"args": [
+"Every neighbor is seen at home at least once a month ; First: those who missed the meeting ; Then: pregnant women and mothers of newborns ; Then: those who have not yet tried the behavior ; At a time that suits the family"
+]
+},
+"table": [
+[
+"A volunteer with 12 neighbors",
+""
+],
+[
+"Meeting with neighbors",
+"About 1 to 2 hours, every two weeks"
+],
+[
+"Home visits",
+"About 3 a week, of 20 to 30 minutes"
+],
+[
+"Care Group meeting",
+"2 hours, every two weeks"
+],
+[
+"In all",
+"About 3 to 4 hours a week"
+]
+],
+"nar": "How does a volunteer fit her visits into three or four hours a week?\nBegin with the rule. Every neighbor is seen at home at least once a month. With twelve neighbors, that is about three visits a week.\nThen the order. This course suggests three groups to visit first.\nThose who missed the group meeting. They have not had the lesson, and the visit is how they receive it.\nThen pregnant women and mothers of newborns. For them the timing matters most. A lesson on danger signs in the newborn is of little use a month after the birth.\nThen those who said at the meeting that they had not tried the last behavior, or could not.\nNext, the time. A visit is made when it suits the family. Not at the hour of cooking, unless the lesson is about cooking. Not when the woman is leaving for the field. If the grandmother or the husband needs to hear, go when they are at home.\nAnd the content. A home visit is not a second full meeting. The volunteer brings one lesson, the latest, and often only one part of it: the part this family has not yet managed.\nThe CHW helps her volunteers plan. At each Care Group meeting she can ask each one: whom will you visit first this time, and why?"
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "The steps of a volunteer's visit",
+"points": [
+"Ask about new pregnancies and births",
+"Include whoever in the family decides",
+"No attendance is taken. The visit is marked in the register"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Greet the household. Ask if this is a good time ; 2. Ask how the mother and children are. If a child is ill, refer ; 3. Recall the last lesson, with the pictures ; 4. Ask whether she has tried it, and what happened ; 5. Find out what stands in the way ; 6. Offer two or three ways around it ; 7. She chooses one, and says it aloud ; 8. Agree when you will come back. Thank and praise her"
+]
+},
+"nar": "The manual gives the visit its own steps. Here they are in eight.\nOne. Greet the household by name. Ask whether this is a good time.\nTwo. Ask how the mother and the children are. If a child is ill, send the family to the health facility. Ask, too, whether anyone is newly pregnant or has given birth.\nThree. Recall the last lesson, using the pictures. If she missed the meeting, teach it now, briefly.\nFour. Ask whether she has tried the behavior, and what happened. Ask to see: \"Show me where you wash your hands.\"\nFive. If she has not, or it did not last, find out what stands in the way. Listen. Do not scold.\nSix. Offer two or three ways around the obstacle. Not ten.\nSeven. She chooses one, and says it aloud. \"I will keep a small piece of soap in a tin by the cooking stones.\"\nEight. Agree when you will come back to see how it went. Thank her, and praise what she already does well.\nSteps five to eight are sometimes called negotiating a behavior. The word fits. The volunteer does not hand down a rule. She and the mother work out together what is possible in this house.\nThe visit is shorter than a meeting. There may be no song. If the grandmother or husband is there, draw them in. The obstacle is often theirs to remove."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Agreeing on one small step",
+"points": [
+"One step, chosen by her",
+"Small enough to do this week",
+"Come back and ask"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Telling: \"You must wash your hands with soap every time.\", The mother nods, Nothing changes",
+"",
+"Negotiating: \"What makes it hard here?\", \"Could you keep soap in a tin by the stones, or hang it in a net?\", \"Which will you try this week?\""
+]
+},
+"nar": "The center of the visit is the small step. It is worth a closer look.\nSuppose a mother says she does not wash with soap before cooking, because the soap is kept inside the house for washing clothes.\nA volunteer who tells will say: you must wash your hands with soap every time. The mother nods. Nothing changes, because the soap is still inside the house.\nA volunteer who negotiates will ask what makes it hard here. Then she offers choices. Could you cut a small piece and keep it in a tin by the cooking stones? Could you hang it in a net from the post? Could you use ash when there is no soap? The mother picks the one that suits her. She says it aloud.\nThree things make the step work.\nIt is one step, not five.\nShe chose it. People keep the promises they make themselves.\nIt is small enough to do this week. Not \"I will always wash my hands\", but \"I will put soap by the stones today\".\nThen the volunteer comes back and asks. If it worked, she praises, and they choose the next step. If it did not, they ask why, without blame, and choose another way.\nThe CHW should go with each volunteer on a home visit from time to time, watch with a checklist, and coach her afterward. The next lesson covers how."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: plan the visits",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"15.8"
+],
+"q": "Sort each neighbor: visit in the first week, or later in the month?",
+"why": "First those who missed the lesson, and those for whom it matters now: late pregnancy and the first weeks of life. Every neighbor is still seen within the month.",
+"cats": [
+"Visit in the first week",
+"Visit later in the month"
+],
+"items": [
+[
+"Missed the meeting, eight months pregnant",
+0
+],
+[
+"Missed the meeting, baby of three weeks",
+0
+],
+[
+"Came to the meeting, gave birth four days ago",
+0
+],
+[
+"Missed the meeting, child of 18 months",
+0
+],
+[
+"Came to the meeting, child of 20 months, doing well",
+1
+],
+[
+"Came to the meeting, child of 14 months, tried the last behavior",
+1
+],
+[
+"Came to the meeting, child of 22 months",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "The lesson needs the grandmother's agreement, and she is at the market every morning. When should the volunteer visit?",
+"why": "The person who decides needs to hear. Visit when she is there.",
+"opts": [
+{
+"t": "In the afternoon, when the grandmother is at home",
+"ok": true
+},
+{
+"t": "In the morning, when the mother is alone",
+"ok": false
+},
+{
+"t": "Never. The grandmother is not her neighbor",
+"ok": false
+},
+{
+"t": "During the Care Group meeting",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "On a visit, the volunteer sees that a baby of two weeks is not feeding and feels hot. What does she do?",
+"why": "A volunteer does not treat. She sends the family for care and reports.",
+"opts": [
+{
+"t": "Tells the family to go to the health facility at once, and tells the CHW the same day",
+"ok": true
+},
+{
+"t": "Finishes the lesson first",
+"ok": false
+},
+{
+"t": "Gives the baby medicine",
+"ok": false
+},
+{
+"t": "Returns next month to check",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"calendar"
+]
+},
+"nar": "A volunteer has ten neighbors. This cycle the lesson was on danger signs in the newborn. Seven came to her meeting. Plan her visits."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: a home visit",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"15.8"
+],
+"q": "Only breast milk",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You greet her and ask after the family. She tells you the baby is well. On the shelf you see a cup and a packet of maize flour.",
+"who": "The mother",
+"say": "\"I came to your meeting. But my mother-in-law says the baby is hungry and needs porridge, so we give a little each evening.\"",
+"ch": [
+[
+"\"Thank you for telling me. Is your mother-in-law at home? I would like to hear what she has noticed about the baby.\"",
+"ask"
+],
+[
+"\"You must stop the porridge at once. I taught you this.\"",
+"scold"
+]
+]
+},
+"scold": {
+"id": "scold",
+"end": "bad",
+"title": "She stops telling you",
+"text": "The mother agrees quickly and looks away. The porridge continues, and at your next visit the cup is out of sight. You have lost the chance to speak with the person who decides."
+},
+"ask": {
+"id": "ask",
+"ctx": "The mother-in-law joins you. She says the baby cries in the evening and that all her own children had porridge early.",
+"who": "The mother-in-law",
+"say": "\"A crying child is a hungry child. Milk is not food enough.\"",
+"ch": [
+[
+"\"You raised strong children, and you see when a baby is unsettled. Many babies cry in the evening. When he cries, could his mother put him to the breast again, and more often through the day, for this one week? Then we look at him together.\"",
+"good"
+],
+[
+"\"The health center says porridge is forbidden before six months. Those are the rules.\"",
+"rules"
+]
+]
+},
+"rules": {
+"id": "rules",
+"end": "bad",
+"title": "A rule from outside",
+"text": "The mother-in-law says nothing more. In her house, her word counts for more than the health center's. Nothing changes."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "One step, chosen in the home",
+"text": "The mother-in-law agrees to try for a week: the breast each time he cries in the evening, and no porridge. The mother says it aloud. You agree to come back in seven days, and you tell the CHW, who will see the baby at her next visit."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"nar": "You are a volunteer visiting a neighbor whose baby is three months old. The last lesson was on giving only breast milk for six months. Choose what you say."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a neighbor is never at home?",
+"a": "Ask her when a visit would suit her, and go then, even if it is early or late. If she works away, see her at the meeting and speak with whoever cares for the child. Tell the CHW if you cannot reach her for two months."
+},
+{
+"q": "What if the family says they have no time for visits?",
+"a": "Keep it very short. Ask one question about the child and one about the last lesson. Come back at a better time. Respect a clear refusal, and report it to the CHW."
+},
+{
+"q": "What if the mother asks something the volunteer does not know?",
+"a": "She says so, and promises to ask the CHW. At the next Care Group meeting she brings the question. A volunteer who admits what she does not know is trusted more."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "How often should each neighbor be seen at home by her volunteer?",
+"why": "Programs differ in how they combine meetings and visits. Contact at least monthly is the rule.",
+"opts": [
+{
+"t": "At least once a month",
+"ok": true
+},
+{
+"t": "Once a year",
+"ok": false
+},
+{
+"t": "Only when she misses a meeting, in every program",
+"ok": false
+},
+{
+"t": "Every day",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Why does the manual say that group meetings alone are not enough?",
+"why": "At home the lesson meets the family's real conditions and the people who decide.",
+"opts": [
+{
+"t": "Few families take up a new practice without follow-up in their own home",
+"ok": true
+},
+{
+"t": "Meetings are too expensive",
+"ok": false
+},
+{
+"t": "Volunteers dislike meetings",
+"ok": false
+},
+{
+"t": "Neighbors refuse to attend",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "How does the volunteer's visit differ from the CHW's scheduled visit?",
+"why": "The two support each other.",
+"opts": [
+{
+"t": "It is monthly, short, and follows up the lesson. The CHW's is at set times, longer, and includes checking danger signs and recording in the register",
+"ok": true
+},
+{
+"t": "It is the same visit",
+"ok": false
+},
+{
+"t": "It is longer and includes treatment",
+"ok": false
+},
+{
+"t": "It replaces the health center",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Which neighbors should a volunteer visit first in a cycle?",
+"why": "No one should miss the lesson, and timing matters most around birth.",
+"opts": [
+{
+"t": "Those who missed the meeting, then pregnant women and mothers of newborns",
+"ok": true
+},
+{
+"t": "Those who live nearest",
+"ok": false
+},
+{
+"t": "Her relatives",
+"ok": false
+},
+{
+"t": "Those who attended every meeting",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "What should a volunteer bring to a home visit?",
+"why": "A visit is not a second full meeting.",
+"opts": [
+{
+"t": "The latest lesson, and often only the part this family has not yet managed",
+"ok": true
+},
+{
+"t": "All the lessons of the year",
+"ok": false
+},
+{
+"t": "A questionnaire of fifty questions",
+"ok": false
+},
+{
+"t": "Medicines",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "What is \"negotiating a behavior\"?",
+"why": "She chooses, says it aloud, and the volunteer comes back to ask how it went.",
+"opts": [
+{
+"t": "Finding the obstacle with the mother, offering a few ways around it, and letting her choose one to try",
+"ok": true
+},
+{
+"t": "Telling her the rule firmly",
+"ok": false
+},
+{
+"t": "Offering a gift if she agrees",
+"ok": false
+},
+{
+"t": "Asking the husband to order it",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Which commitment is most likely to be kept?",
+"why": "One step, chosen by her, small enough to do this week.",
+"opts": [
+{
+"t": "\"I will put a piece of soap in a tin by the cooking stones today.\"",
+"ok": true
+},
+{
+"t": "\"I will always be clean.\"",
+"ok": false
+},
+{
+"t": "\"I will follow all the lessons.\"",
+"ok": false
+},
+{
+"t": "\"I will try to do better.\"",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "A mother has not tried the last behavior. What does the volunteer do first?",
+"why": "Find the obstacle before offering a way around it.",
+"opts": [
+{
+"t": "Asks what stood in the way, and listens",
+"ok": true
+},
+{
+"t": "Scolds her",
+"ok": false
+},
+{
+"t": "Reports her to the leaders",
+"ok": false
+},
+{
+"t": "Repeats the whole lesson more slowly",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Why visit when the mother-in-law or the husband is at home?",
+"why": "Drawing in the people who decide is one of the aims of the visit.",
+"opts": [
+{
+"t": "They often decide, and the obstacle may be theirs to remove",
+"ok": true
+},
+{
+"t": "To have more people to count",
+"ok": false
+},
+{
+"t": "Because the mother cannot speak for herself",
+"ok": false
+},
+{
+"t": "It is not useful",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "A volunteer sees a child breathing fast. What is her role?",
+"why": "She notices and sends for care. She does not treat.",
+"opts": [
+{
+"t": "To tell the family to go to the health facility at once and to inform the CHW",
+"ok": true
+},
+{
+"t": "To examine the child and treat",
+"ok": false
+},
+{
+"t": "To wait for the next meeting",
+"ok": false
+},
+{
+"t": "To advise rest",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "What does the volunteer ask about at every visit, besides the lesson?",
+"why": "She is the one who notices first. She reports at the next Care Group meeting, or the same day if it is urgent.",
+"opts": [
+{
+"t": "The health of mother and children, and any new pregnancy or birth",
+"ok": true
+},
+{
+"t": "The family's income",
+"ok": false
+},
+{
+"t": "The neighbors' behavior",
+"ok": false
+},
+{
+"t": "Nothing else",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "How does the CHW help her volunteers with their visits?",
+"why": "Planning at the meeting, and coaching in the field.",
+"opts": [
+{
+"t": "She helps each plan whom to visit first, and goes with them from time to time to watch and coach",
+"ok": true
+},
+{
+"t": "She makes the visits for them",
+"ok": false
+},
+{
+"t": "She forbids visits",
+"ok": false
+},
+{
+"t": "She asks for written reports of each conversation",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 15 has the steps of a volunteer's visit and the rules for whom to visit first.\nIn the next lesson you will see how Care Groups are supervised, and you will score a checklist."
+}
+],
+"module": 15,
+"title": "Home visits by Care Group Volunteers",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1401
+}

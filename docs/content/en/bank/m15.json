@@ -1477,5 +1477,719 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "How often should each neighbor be seen at home by her volunteer?",
+"why": "Programs differ in how they combine meetings and visits. Contact at least monthly is the rule.",
+"opts": [
+{
+"t": "At least once a month",
+"ok": true
+},
+{
+"t": "Once a year",
+"ok": false
+},
+{
+"t": "Only when she misses a meeting, in every program",
+"ok": false
+},
+{
+"t": "Every day",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Why does the manual say that group meetings alone are not enough?",
+"why": "At home the lesson meets the family's real conditions and the people who decide.",
+"opts": [
+{
+"t": "Few families take up a new practice without follow-up in their own home",
+"ok": true
+},
+{
+"t": "Meetings are too expensive",
+"ok": false
+},
+{
+"t": "Volunteers dislike meetings",
+"ok": false
+},
+{
+"t": "Neighbors refuse to attend",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "How does the volunteer's visit differ from the CHW's scheduled visit?",
+"why": "The two support each other.",
+"opts": [
+{
+"t": "It is monthly, short, and follows up the lesson. The CHW's is at set times, longer, and includes checking danger signs and recording in the register",
+"ok": true
+},
+{
+"t": "It is the same visit",
+"ok": false
+},
+{
+"t": "It is longer and includes treatment",
+"ok": false
+},
+{
+"t": "It replaces the health center",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Which neighbors should a volunteer visit first in a cycle?",
+"why": "No one should miss the lesson, and timing matters most around birth.",
+"opts": [
+{
+"t": "Those who missed the meeting, then pregnant women and mothers of newborns",
+"ok": true
+},
+{
+"t": "Those who live nearest",
+"ok": false
+},
+{
+"t": "Her relatives",
+"ok": false
+},
+{
+"t": "Those who attended every meeting",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "What should a volunteer bring to a home visit?",
+"why": "A visit is not a second full meeting.",
+"opts": [
+{
+"t": "The latest lesson, and often only the part this family has not yet managed",
+"ok": true
+},
+{
+"t": "All the lessons of the year",
+"ok": false
+},
+{
+"t": "A questionnaire of fifty questions",
+"ok": false
+},
+{
+"t": "Medicines",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "What is \"negotiating a behavior\"?",
+"why": "She chooses, says it aloud, and the volunteer comes back to ask how it went.",
+"opts": [
+{
+"t": "Finding the obstacle with the mother, offering a few ways around it, and letting her choose one to try",
+"ok": true
+},
+{
+"t": "Telling her the rule firmly",
+"ok": false
+},
+{
+"t": "Offering a gift if she agrees",
+"ok": false
+},
+{
+"t": "Asking the husband to order it",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Which commitment is most likely to be kept?",
+"why": "One step, chosen by her, small enough to do this week.",
+"opts": [
+{
+"t": "\"I will put a piece of soap in a tin by the cooking stones today.\"",
+"ok": true
+},
+{
+"t": "\"I will always be clean.\"",
+"ok": false
+},
+{
+"t": "\"I will follow all the lessons.\"",
+"ok": false
+},
+{
+"t": "\"I will try to do better.\"",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "A mother has not tried the last behavior. What does the volunteer do first?",
+"why": "Find the obstacle before offering a way around it.",
+"opts": [
+{
+"t": "Asks what stood in the way, and listens",
+"ok": true
+},
+{
+"t": "Scolds her",
+"ok": false
+},
+{
+"t": "Reports her to the leaders",
+"ok": false
+},
+{
+"t": "Repeats the whole lesson more slowly",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "Why visit when the mother-in-law or the husband is at home?",
+"why": "Drawing in the people who decide is one of the aims of the visit.",
+"opts": [
+{
+"t": "They often decide, and the obstacle may be theirs to remove",
+"ok": true
+},
+{
+"t": "To have more people to count",
+"ok": false
+},
+{
+"t": "Because the mother cannot speak for herself",
+"ok": false
+},
+{
+"t": "It is not useful",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "A volunteer sees a child breathing fast. What is her role?",
+"why": "She notices and sends for care. She does not treat.",
+"opts": [
+{
+"t": "To tell the family to go to the health facility at once and to inform the CHW",
+"ok": true
+},
+{
+"t": "To examine the child and treat",
+"ok": false
+},
+{
+"t": "To wait for the next meeting",
+"ok": false
+},
+{
+"t": "To advise rest",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "What does the volunteer ask about at every visit, besides the lesson?",
+"why": "She is the one who notices first. She reports at the next Care Group meeting, or the same day if it is urgent.",
+"opts": [
+{
+"t": "The health of mother and children, and any new pregnancy or birth",
+"ok": true
+},
+{
+"t": "The family's income",
+"ok": false
+},
+{
+"t": "The neighbors' behavior",
+"ok": false
+},
+{
+"t": "Nothing else",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.8"
+],
+"q": "How does the CHW help her volunteers with their visits?",
+"why": "Planning at the meeting, and coaching in the field.",
+"opts": [
+{
+"t": "She helps each plan whom to visit first, and goes with them from time to time to watch and coach",
+"ok": true
+},
+{
+"t": "She makes the visits for them",
+"ok": false
+},
+{
+"t": "She forbids visits",
+"ok": false
+},
+{
+"t": "She asks for written reports of each conversation",
+"ok": false
+}
+],
+"lesson": "m15-l5",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A checklist has 9 yes and 3 no. What is the score?",
+"why": "9 / 12 = 75 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A checklist has 8 yes, 1 no and 1 that did not apply. What is the score, to the nearest whole number?",
+"why": "8 / 9 = 89 percent. The line that did not apply is left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 89.0,
+"tol": 0.6,
+"unit": "percent"
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A Care Group has 12 volunteers. 9 scored 80 percent or more at their last observation. What percentage is that?",
+"why": "9 / 12 = 75 percent.",
+"fields": [
+{
+"label": "Volunteers at 80 percent or more",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What score should each worker reach?",
+"why": "The program's goal is that 80 of every 100 checklists reach 80 or more.",
+"opts": [
+{
+"t": "80 percent or more",
+"ok": true
+},
+{
+"t": "50 percent",
+"ok": false
+},
+{
+"t": "100 percent every time",
+"ok": false
+},
+{
+"t": "Any score",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Who observes the volunteers?",
+"why": "One volunteer from each group in each cycle, and every volunteer at least once in six months.",
+"opts": [
+{
+"t": "The CHW who leads their Care Group",
+"ok": true
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "No one",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What does the observer do during the meeting?",
+"why": "Feedback comes afterward, in private.",
+"opts": [
+{
+"t": "Sits to one side, marks the checklist, and does not interrupt",
+"ok": true
+},
+{
+"t": "Corrects each mistake as it happens",
+"ok": false
+},
+{
+"t": "Takes over the lesson",
+"ok": false
+},
+{
+"t": "Talks with the neighbors",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "How does feedback begin?",
+"why": "Then the volunteer's own view, then each line marked no, then one agreed next step.",
+"opts": [
+{
+"t": "With what went well, point by point",
+"ok": true
+},
+{
+"t": "With the score",
+"ok": false
+},
+{
+"t": "With the worst mistake",
+"ok": false
+},
+{
+"t": "With a warning",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Five of six volunteers in a Care Group did not ask about barriers. What should the supervisor look at?",
+"why": "When nearly everyone misses the same line, the cause lies in how it was taught.",
+"opts": [
+{
+"t": "How the CHW leads that part in her own meetings, and how the lesson plan presents it",
+"ok": true
+},
+{
+"t": "Each volunteer's attitude",
+"ok": false
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "One volunteer scores 45 percent. The other eleven in her group score above 80. What fits?",
+"why": "One low score among good ones is a matter for one volunteer.",
+"opts": [
+{
+"t": "Coaching for her, and a quiet question about what is making the work hard",
+"ok": true
+},
+{
+"t": "Training the whole group again",
+"ok": false
+},
+{
+"t": "Changing the checklist",
+"ok": false
+},
+{
+"t": "Asking her neighbors to choose someone else at once",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Why is the checklist the main tool for supervising volunteers?",
+"why": "Its purpose is improvement, not passing or failing anyone.",
+"opts": [
+{
+"t": "They are not employees, and the checklist encourages, monitors and improves without orders",
+"ok": true
+},
+{
+"t": "It is the cheapest form to print",
+"ok": false
+},
+{
+"t": "Volunteers cannot be spoken to",
+"ok": false
+},
+{
+"t": "It replaces the register",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A volunteer has one low score, on a day when her child was ill. What should the CHW conclude?",
+"why": "Look at two or three observations before drawing a conclusion.",
+"opts": [
+{
+"t": "Nothing yet. One score is one day. Observe again",
+"ok": true
+},
+{
+"t": "That she should be replaced",
+"ok": false
+},
+{
+"t": "That she cannot teach",
+"ok": false
+},
+{
+"t": "That the checklist is wrong",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What does the CHW decide before giving feedback?",
+"why": "Plan the feedback from the checklist.",
+"opts": [
+{
+"t": "Which positives to name, which lines marked no matter most, and what next step she hopes the volunteer will choose",
+"ok": true
+},
+{
+"t": "How to make the volunteer feel her mistakes",
+"ok": false
+},
+{
+"t": "Whether to tell the neighbors",
+"ok": false
+},
+{
+"t": "Nothing. She reads the form aloud",
+"ok": false
+}
+],
+"lesson": "m15-l6",
+"paths": [
+"M",
+"N"
+]
 }
 ]

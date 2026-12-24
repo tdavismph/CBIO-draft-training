@@ -1,0 +1,811 @@
+{
+"id": "m15-l6",
+"comps": [
+"15.9"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 11 (supportive supervision; who supervises whom and how often), Lesson 12 with Handout 5 (the quality improvement and verification checklist; the checklist for leading a meeting; observing without interrupting; the steps of feedback) and Lesson 13 (scoring; the goal of 80 percent; how often to observe; using scores across workers).",
+"Lessons m17-l1 and m17-l2 of this course, which teach supportive supervision and checklist scoring in full. CBIO+ MCH Register user manual (version 0.57): the checklist page for CHWs and supervisors."
+],
+"unverified": [
+"The manual was read through a reading tool, in parts and in paraphrase. To check: the checklist for leading a meeting has 31 lines in three groups; the score is yes divided by yes plus no; each worker should reach 80 percent; workers under 80 percent are observed monthly; a volunteer is observed at least once every six months.",
+"The manual gives a checklist for leading a meeting. The short checklists shown in this lesson for a volunteer's group meeting and home visit (ten lines each) were written for this lesson from the parts of a meeting and the steps of a visit. They are not the manual's.",
+"The manual gives different figures for how often a promoter observes volunteers (one from each group every two weeks, or every month; each volunteer at least quarterly, or every six months). This lesson uses: one volunteer from each Care Group in each cycle, and every volunteer at least once in six months.",
+"All scores and tables in the practice and the knowledge check are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Who observes whom in a Care Group program",
+"The checklist for a volunteer",
+"Scoring, and planning the feedback",
+"Reading scores across a group"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. This lesson is about quality.\nA Care Group program multiplies. One lesson passes through a supervisor, a CHW and a volunteer before it reaches a mother. At each step something can be lost. Supervision is how you find out what arrives at the end.\nIf you have completed Module 17, much of this will be familiar. That module taught supportive supervision and the quality checklist in full. This lesson applies them to Care Groups: who observes whom, what the checklist for a volunteer looks like, how to score it and plan the feedback, and how to read the scores of a whole group.\nKeep paper and a pencil beside you."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A volunteer forgets a step while teaching. When should the CHW say so?",
+"why": "The observer does not interrupt. Correcting a volunteer in front of her neighbors costs her their respect.",
+"opts": [
+{
+"t": "Afterward, in private, after first saying what went well",
+"ok": true
+},
+{
+"t": "At once, in front of the neighbors",
+"ok": false
+},
+{
+"t": "At the next Care Group meeting, in front of the group",
+"ok": false
+},
+{
+"t": "Never",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA CHW watches one of her volunteers teach a lesson to her neighbors. The volunteer forgets to ask the women what makes the behavior hard. When should the CHW say so?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Who observes whom",
+"points": [
+"The checklist is the only formal tool for volunteers",
+"Its purpose: to encourage, to monitor, to improve"
+],
+"visual": {
+"type": "cascade",
+"args": [
+"Coordinator observes supervisors ; Supervisor observes CHWs leading Care Groups ; CHW observes volunteers teaching and visiting ; Each observation ends with feedback"
+]
+},
+"table": [
+[
+"Who",
+"Observes",
+"How often"
+],
+[
+"Supervisor",
+"Each CHW leading a Care Group meeting",
+"Twice a month, with a checklist at least once a quarter"
+],
+[
+"CHW",
+"One volunteer from each Care Group, teaching or visiting",
+"Each cycle"
+],
+[
+"CHW",
+"Every volunteer",
+"At least once in six months"
+],
+[
+"Anyone under 80 percent",
+"",
+"More often, until two good scores in a row"
+]
+],
+"nar": "In a Care Group program, each level is observed at work by the level above.\nThe supervisor observes each CHW leading a Care Group meeting. The manual asks for two visits a month to each CHW, with a scored checklist at least once a quarter.\nThe CHW observes her volunteers. In each cycle of two weeks she goes with one volunteer from each of her Care Groups, to a neighbor group meeting or a home visit. Over six months, every volunteer should have been observed at least once.\nAnyone who scores under eighty percent is observed again soon, and more often, until she has reached eighty or more twice in a row.\nThe tool is the quality improvement and verification checklist, which you met in Module 17. It is a list of the things a good meeting or visit contains, each marked yes or no.\nFor volunteers it is the only formal tool of supervision. They are not employees. No one can order them or dismiss them. The checklist's three purposes fit that well: to encourage, to monitor, and to improve.\nOne more thing is observed besides the teaching. The supervisor looks at the CHW's registers and reports, and now and then visits a few households to hear from the mothers themselves."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The checklist for a volunteer",
+"points": [
+"Each line can be seen or heard",
+"The observer marks during the visit, and scores afterward"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"table": [
+[
+"A volunteer's meeting with her neighbors",
+"Yes",
+"No"
+],
+[
+"1. Greeted the women and began with a song or game",
+"",
+""
+],
+[
+"2. Asked about new pregnancies, births and deaths",
+"",
+""
+],
+[
+"3. Asked how the last behavior went",
+"",
+""
+],
+[
+"4. Told the story with the pictures, so that all could see",
+"",
+""
+],
+[
+"5. Asked what the women see and what they do now",
+"",
+""
+],
+[
+"6. Had the women do the behavior",
+"",
+""
+],
+[
+"7. Asked what would make it hard at home",
+"",
+""
+],
+[
+"8. Led the group to find solutions",
+"",
+""
+],
+[
+"9. Asked each woman for a commitment",
+"",
+""
+],
+[
+"10. The content was correct",
+"",
+""
+]
+],
+"nar": "The manual's checklist for leading a meeting has thirty-one lines, in three groups: the methods used, the discussion, and the content. It is meant for staff.\nFor a volunteer, a shorter list is easier to use and to explain. The table shows one of ten lines, written for this course from the eight parts of a meeting. Your program should write its own, with its volunteers.\nRead down the lines. Did she begin with a song or game? Did she ask about pregnancies, births and deaths? Did she ask how the last behavior went? Did she tell the story so that all could see the pictures? Did she ask what the women see and what they do now? Did the women do the behavior? Did she ask what would make it hard at home? Did the group look for solutions? Did each woman say what she would try? Was the content correct?\nEach line is something the observer can see or hear. None asks for an opinion, such as \"was she a good teacher\".\nA similar list serves for a home visit, built on the eight steps of the last lesson.\nThe observer sits to one side. She does not interrupt, correct or add to the lesson. She marks each line as it happens, and works out the score afterward."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Scoring",
+"points": [
+"Lines that do not apply are left out",
+"The goal for each worker: 80 percent or more",
+"The goal for the program: 80 of 100 checklists at 80 percent or more"
+],
+"visual": {
+"type": "formula",
+"args": [
+"Number of \"yes\", divided by \"yes\" plus \"no\", times 100"
+]
+},
+"table": [
+[
+"Checklist of 10 lines",
+""
+],
+[
+"Yes",
+"7"
+],
+[
+"No",
+"2"
+],
+[
+"Does not apply",
+"1"
+],
+[
+"Score",
+"7 / (7 + 2) = 78 percent"
+]
+],
+"nar": "The score is worked out as in Module 17.\nCount the lines marked yes. Divide by the lines marked yes plus the lines marked no. Multiply by a hundred.\nLines that did not apply are left out. If there was nothing to demonstrate in this lesson, the line on doing the behavior does not count for or against her.\nIn the example, seven yes, two no, one that did not apply. Seven divided by nine is seventy-eight percent.\nThe manual sets two goals. Each worker should reach eighty percent or more. And across the program, eighty of every hundred checklists in a quarter should reach eighty or more.\nTwo cautions about the number.\nThe score is for the volunteer's benefit first. Share it with her, with the reason for each line.\nAnd one score is one day. A volunteer who was unwell, or whose neighbors arrived late, may score low once. Look at two or three observations before you draw a conclusion.\nIn a program that uses the CBIO-MCH-Register, the CHW and the supervisor each have a page for entering checklists, and the register suggests which volunteer to observe next."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Planning the feedback",
+"points": [
+"More praise than correction",
+"Each \"no\" is discussed",
+"One agreed next step"
+],
+"visual": {
+"type": "steps",
+"args": [
+"In private, soon after ; Begin with what went well, point by point ; Ask her how she thought it went ; Take each \"no\" in turn: show the correct way, and find a solution together ; She says what she will work on ; End with the positives, and the score"
+]
+},
+"nar": "A score without feedback teaches nothing. The manual sets out how to give it, and Module 17 practised it. Here is the plan in six steps.\nMeet in private, soon after the observation. On the path home is fine. In front of neighbors is not.\nBegin with what went well, point by point. Be specific. \"You held the pictures so that everyone could see, and you waited for the quiet ones to answer.\"\nAsk her how she thought it went. Often she names the weak point herself, and it is easier to hear from her own mouth.\nThen take each line marked no, one at a time. Say what you saw. Show or describe the correct way. Ask what would help. The manual advises several positives for each point to improve.\nAsk her to say what she will work on before the next observation. One or two things.\nEnd by going back over the positives, and share the score.\nBefore you begin, plan it. Look at the checklist and decide three things. Which positives will I name first? Which lines marked no matter most? What one next step do I hope she will choose?\nA volunteer who leaves the conversation feeling smaller will not teach better. One who leaves knowing what she does well, and one thing to try, usually will."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Reading scores across a group",
+"points": [
+"One low score: coach that volunteer",
+"The same line missed by most: look at how it was taught",
+"Low scores under one CHW: support the CHW"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"table": [
+[
+"Volunteer",
+"Score",
+"Asked about vital events",
+"Had the women do the behavior",
+"Asked about barriers"
+],
+[
+"A",
+"90",
+"Yes",
+"Yes",
+"Yes"
+],
+[
+"B",
+"89",
+"Yes",
+"Yes",
+"No"
+],
+[
+"C",
+"80",
+"Yes",
+"Yes",
+"No"
+],
+[
+"D",
+"78",
+"Yes",
+"No",
+"No"
+],
+[
+"E",
+"70",
+"Yes",
+"No",
+"No"
+],
+[
+"F",
+"50",
+"No",
+"No",
+"No"
+]
+],
+"nar": "One checklist helps one volunteer. Many checklists, side by side, show where the program is weak.\nLook at the table. Six volunteers of one Care Group, observed over three months.\nRead the scores first. Three are at eighty or above. Three are below.\nThen read down each column. Almost everyone asked about vital events. Good. Half had the women do the behavior. Only one asked about barriers.\nWhat does that tell you? When one volunteer scores low on most lines, like volunteer F, she needs coaching, and perhaps there is something in her life that makes the work hard just now.\nWhen nearly every volunteer misses the same line, the fault is not theirs. Either the CHW does not do that part in her own meetings, or the lesson plan does not make it clear. Here the supervisor should watch the CHW lead a meeting, and look at part six.\nAnd when the volunteers of one CHW score lower than those of the others, the support should go to that CHW.\nSo the scores travel upward. The CHW sums up her volunteers' checklists in her report, the supervisor reads them across CHWs, and training goes where the scores point. The next lesson shows the report."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: score the checklists",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "First: 8 yes, 2 no. Second: 6 yes, 3 no, 1 that did not apply. Third: 9 yes, 1 no.",
+"why": "8 / 10 = 80. 6 / 9 = 67. 9 / 10 = 90. Lines that did not apply are left out.",
+"fields": [
+{
+"label": "First score",
+"ans": 80.0,
+"tol": 0.5,
+"unit": "percent"
+},
+{
+"label": "Second score",
+"ans": 67.0,
+"tol": 0.6,
+"unit": "percent"
+},
+{
+"label": "Third score",
+"ans": 90.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Which of the three volunteers should be observed again soonest?",
+"why": "A worker under 80 percent is observed more often, until she reaches 80 or more twice in a row.",
+"opts": [
+{
+"t": "The second, at 67 percent",
+"ok": true
+},
+{
+"t": "The third, at 90 percent",
+"ok": false
+},
+{
+"t": "All three, every week",
+"ok": false
+},
+{
+"t": "None of them",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "In one quarter a CHW completed 20 checklists. 14 reached 80 percent or more. What percentage is that?",
+"why": "14 / 20 = 70 percent. The program's goal is 80 of every 100.",
+"fields": [
+{
+"label": "Checklists at 80 percent or more",
+"ans": 70.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"nar": "A CHW observed three volunteers. Work out each score, to the nearest whole number."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: plan the feedback",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"15.9"
+],
+"q": "Feedback on the path home",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "The neighbors have gone. You walk back with her.",
+"who": "The volunteer",
+"say": "\"How was it? I was nervous with you there.\"",
+"ch": [
+[
+"\"The women were with you the whole time. You told the story so that everyone could see, and you let the quiet ones answer. How did it feel to you?\"",
+"well"
+],
+[
+"\"Seventy percent. You missed three things.\"",
+"score"
+]
+]
+},
+"score": {
+"id": "score",
+"end": "bad",
+"title": "She hears only the number",
+"text": "She walks the rest of the way in silence. At the next Care Group meeting she is absent."
+},
+"well": {
+"id": "well",
+"ctx": "She says she thought it went well, but that she ran out of time at the end.",
+"who": "The volunteer",
+"say": "\"I think I forgot something near the end.\"",
+"ch": [
+[
+"\"You did. No one was asked what she will try this week. And earlier, there are two things to add: asking about any new pregnancy or birth, and asking what makes it hard at home. Which of the three do you want to work on first?\"",
+"good"
+],
+[
+"\"Yes, three things. Next time do all ten lines, please. Goodbye.\"",
+"list"
+]
+]
+},
+"list": {
+"id": "list",
+"end": "bad",
+"title": "A list, and no help",
+"text": "She knows what was missing and not how to fit it in. At the next observation the same three lines are marked no."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "One step, chosen by her",
+"text": "She chooses to ask for commitments, since the women were ready for it. You practise the question together as you walk. You tell her the score, name again what she did well, and agree to come to her meeting next month."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"nar": "You are a CHW. You observed a volunteer's meeting. She scored 70 percent: 7 yes, 3 no. She did not ask about vital events, did not ask what makes the behavior hard, and did not ask for commitments. The women enjoyed the meeting and she told the story well. Choose how you begin."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a volunteer is upset at being observed?",
+"a": "Explain the purpose before the first observation, to the whole Care Group: every volunteer and every CHW is observed, to help her. Let the group see the checklist and even help to write it."
+},
+{
+"q": "What if a CHW gives every volunteer 100 percent?",
+"a": "The scores are of no use to anyone. The supervisor observes a meeting alongside the CHW, each marks the checklist, and they compare line by line."
+},
+{
+"q": "What if the CHW has no time to observe a volunteer from each group in every cycle?",
+"a": "Then she has too many groups or too many other tasks. Raise it with the manager. Observation is part of the work, not an extra."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A checklist has 9 yes and 3 no. What is the score?",
+"why": "9 / 12 = 75 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A checklist has 8 yes, 1 no and 1 that did not apply. What is the score, to the nearest whole number?",
+"why": "8 / 9 = 89 percent. The line that did not apply is left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 89.0,
+"tol": 0.6,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.9"
+],
+"q": "A Care Group has 12 volunteers. 9 scored 80 percent or more at their last observation. What percentage is that?",
+"why": "9 / 12 = 75 percent.",
+"fields": [
+{
+"label": "Volunteers at 80 percent or more",
+"ans": 75.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What score should each worker reach?",
+"why": "The program's goal is that 80 of every 100 checklists reach 80 or more.",
+"opts": [
+{
+"t": "80 percent or more",
+"ok": true
+},
+{
+"t": "50 percent",
+"ok": false
+},
+{
+"t": "100 percent every time",
+"ok": false
+},
+{
+"t": "Any score",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Who observes the volunteers?",
+"why": "One volunteer from each group in each cycle, and every volunteer at least once in six months.",
+"opts": [
+{
+"t": "The CHW who leads their Care Group",
+"ok": true
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "No one",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What does the observer do during the meeting?",
+"why": "Feedback comes afterward, in private.",
+"opts": [
+{
+"t": "Sits to one side, marks the checklist, and does not interrupt",
+"ok": true
+},
+{
+"t": "Corrects each mistake as it happens",
+"ok": false
+},
+{
+"t": "Takes over the lesson",
+"ok": false
+},
+{
+"t": "Talks with the neighbors",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "How does feedback begin?",
+"why": "Then the volunteer's own view, then each line marked no, then one agreed next step.",
+"opts": [
+{
+"t": "With what went well, point by point",
+"ok": true
+},
+{
+"t": "With the score",
+"ok": false
+},
+{
+"t": "With the worst mistake",
+"ok": false
+},
+{
+"t": "With a warning",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Five of six volunteers in a Care Group did not ask about barriers. What should the supervisor look at?",
+"why": "When nearly everyone misses the same line, the cause lies in how it was taught.",
+"opts": [
+{
+"t": "How the CHW leads that part in her own meetings, and how the lesson plan presents it",
+"ok": true
+},
+{
+"t": "Each volunteer's attitude",
+"ok": false
+},
+{
+"t": "The neighbors",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "One volunteer scores 45 percent. The other eleven in her group score above 80. What fits?",
+"why": "One low score among good ones is a matter for one volunteer.",
+"opts": [
+{
+"t": "Coaching for her, and a quiet question about what is making the work hard",
+"ok": true
+},
+{
+"t": "Training the whole group again",
+"ok": false
+},
+{
+"t": "Changing the checklist",
+"ok": false
+},
+{
+"t": "Asking her neighbors to choose someone else at once",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "Why is the checklist the main tool for supervising volunteers?",
+"why": "Its purpose is improvement, not passing or failing anyone.",
+"opts": [
+{
+"t": "They are not employees, and the checklist encourages, monitors and improves without orders",
+"ok": true
+},
+{
+"t": "It is the cheapest form to print",
+"ok": false
+},
+{
+"t": "Volunteers cannot be spoken to",
+"ok": false
+},
+{
+"t": "It replaces the register",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "A volunteer has one low score, on a day when her child was ill. What should the CHW conclude?",
+"why": "Look at two or three observations before drawing a conclusion.",
+"opts": [
+{
+"t": "Nothing yet. One score is one day. Observe again",
+"ok": true
+},
+{
+"t": "That she should be replaced",
+"ok": false
+},
+{
+"t": "That she cannot teach",
+"ok": false
+},
+{
+"t": "That the checklist is wrong",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.9"
+],
+"q": "What does the CHW decide before giving feedback?",
+"why": "Plan the feedback from the checklist.",
+"opts": [
+{
+"t": "Which positives to name, which lines marked no matter most, and what next step she hopes the volunteer will choose",
+"ok": true
+},
+{
+"t": "How to make the volunteer feel her mistakes",
+"ok": false
+},
+{
+"t": "Whether to tell the neighbors",
+"ok": false
+},
+{
+"t": "Nothing. She reads the form aloud",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 15 has a short checklist for a volunteer's meeting and one for her home visit, with the way to score them.\nIn the next lesson you will read a Care Group register and a CHW's report."
+}
+],
+"module": 15,
+"title": "Supervision and quality checklists",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1315
+}

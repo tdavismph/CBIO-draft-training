@@ -1,0 +1,235 @@
+comps: 15.9
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 11 (supportive supervision; who supervises whom and how often), Lesson 12 with Handout 5 (the quality improvement and verification checklist; the checklist for leading a meeting; observing without interrupting; the steps of feedback) and Lesson 13 (scoring; the goal of 80 percent; how often to observe; using scores across workers).
+source: Lessons m17-l1 and m17-l2 of this course, which teach supportive supervision and checklist scoring in full. CBIO+ MCH Register user manual (version 0.57): the checklist page for CHWs and supervisors.
+unverified: The manual was read through a reading tool, in parts and in paraphrase. To check: the checklist for leading a meeting has 31 lines in three groups; the score is yes divided by yes plus no; each worker should reach 80 percent; workers under 80 percent are observed monthly; a volunteer is observed at least once every six months.
+unverified: The manual gives a checklist for leading a meeting. The short checklists shown in this lesson for a volunteer's group meeting and home visit (ten lines each) were written for this lesson from the parts of a meeting and the steps of a visit. They are not the manual's.
+unverified: The manual gives different figures for how often a promoter observes volunteers (one from each group every two weeks, or every month; each volunteer at least quarterly, or every six months). This lesson uses: one volunteer from each Care Group in each cycle, and every volunteer at least once in six months.
+unverified: All scores and tables in the practice and the knowledge check are invented.
+
+== intro | Welcome back
+V: icon | guide
+* Who observes whom in a Care Group program
+* The checklist for a volunteer
+* Scoring, and planning the feedback
+* Reading scores across a group
+N: Welcome back. This lesson is about quality.
+A Care Group program multiplies. One lesson passes through a supervisor, a CHW and a volunteer before it reaches a mother. At each step something can be lost. Supervision is how you find out what arrives at the end.
+If you have completed Module 17, much of this will be familiar. That module taught supportive supervision and the quality checklist in full. This lesson applies them to Care Groups: who observes whom, what the checklist for a volunteer looks like, how to score it and plan the feedback, and how to read the scores of a whole group.
+Keep paper and a pencil beside you.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A CHW watches one of her volunteers teach a lesson to her neighbors. The volunteer forgets to ask the women what makes the behavior hard. When should the CHW say so?
+MCQ[15.9]: A volunteer forgets a step while teaching. When should the CHW say so?
++ Afterward, in private, after first saying what went well
+- At once, in front of the neighbors
+- At the next Care Group meeting, in front of the group
+- Never
+! The observer does not interrupt. Correcting a volunteer in front of her neighbors costs her their respect.
+
+== teach | Who observes whom
+V: cascade | Coordinator observes supervisors ; Supervisor observes CHWs leading Care Groups ; CHW observes volunteers teaching and visiting ; Each observation ends with feedback
+| Who | Observes | How often |
+| Supervisor | Each CHW leading a Care Group meeting | Twice a month, with a checklist at least once a quarter |
+| CHW | One volunteer from each Care Group, teaching or visiting | Each cycle |
+| CHW | Every volunteer | At least once in six months |
+| Anyone under 80 percent | | More often, until two good scores in a row |
+* The checklist is the only formal tool for volunteers
+* Its purpose: to encourage, to monitor, to improve
+N: In a Care Group program, each level is observed at work by the level above.
+The supervisor observes each CHW leading a Care Group meeting. The manual asks for two visits a month to each CHW, with a scored checklist at least once a quarter.
+The CHW observes her volunteers. In each cycle of two weeks she goes with one volunteer from each of her Care Groups, to a neighbor group meeting or a home visit. Over six months, every volunteer should have been observed at least once.
+Anyone who scores under eighty percent is observed again soon, and more often, until she has reached eighty or more twice in a row.
+The tool is the quality improvement and verification checklist, which you met in Module 17. It is a list of the things a good meeting or visit contains, each marked yes or no.
+For volunteers it is the only formal tool of supervision. They are not employees. No one can order them or dismiss them. The checklist's three purposes fit that well: to encourage, to monitor, and to improve.
+One more thing is observed besides the teaching. The supervisor looks at the CHW's registers and reports, and now and then visits a few households to hear from the mothers themselves.
+
+== teach | The checklist for a volunteer
+V: icon | clipboard
+| A volunteer's meeting with her neighbors | Yes | No |
+| 1. Greeted the women and began with a song or game | | |
+| 2. Asked about new pregnancies, births and deaths | | |
+| 3. Asked how the last behavior went | | |
+| 4. Told the story with the pictures, so that all could see | | |
+| 5. Asked what the women see and what they do now | | |
+| 6. Had the women do the behavior | | |
+| 7. Asked what would make it hard at home | | |
+| 8. Led the group to find solutions | | |
+| 9. Asked each woman for a commitment | | |
+| 10. The content was correct | | |
+* Each line can be seen or heard
+* The observer marks during the visit, and scores afterward
+N: The manual's checklist for leading a meeting has thirty-one lines, in three groups: the methods used, the discussion, and the content. It is meant for staff.
+For a volunteer, a shorter list is easier to use and to explain. The table shows one of ten lines, written for this course from the eight parts of a meeting. Your program should write its own, with its volunteers.
+Read down the lines. Did she begin with a song or game? Did she ask about pregnancies, births and deaths? Did she ask how the last behavior went? Did she tell the story so that all could see the pictures? Did she ask what the women see and what they do now? Did the women do the behavior? Did she ask what would make it hard at home? Did the group look for solutions? Did each woman say what she would try? Was the content correct?
+Each line is something the observer can see or hear. None asks for an opinion, such as "was she a good teacher".
+A similar list serves for a home visit, built on the eight steps of the last lesson.
+The observer sits to one side. She does not interrupt, correct or add to the lesson. She marks each line as it happens, and works out the score afterward.
+
+== teach | Scoring
+V: formula | Number of "yes", divided by "yes" plus "no", times 100
+| Checklist of 10 lines | |
+| Yes | 7 |
+| No | 2 |
+| Does not apply | 1 |
+| Score | 7 / (7 + 2) = 78 percent |
+* Lines that do not apply are left out
+* The goal for each worker: 80 percent or more
+* The goal for the program: 80 of 100 checklists at 80 percent or more
+N: The score is worked out as in Module 17.
+Count the lines marked yes. Divide by the lines marked yes plus the lines marked no. Multiply by a hundred.
+Lines that did not apply are left out. If there was nothing to demonstrate in this lesson, the line on doing the behavior does not count for or against her.
+In the example, seven yes, two no, one that did not apply. Seven divided by nine is seventy-eight percent.
+The manual sets two goals. Each worker should reach eighty percent or more. And across the program, eighty of every hundred checklists in a quarter should reach eighty or more.
+Two cautions about the number.
+The score is for the volunteer's benefit first. Share it with her, with the reason for each line.
+And one score is one day. A volunteer who was unwell, or whose neighbors arrived late, may score low once. Look at two or three observations before you draw a conclusion.
+In a program that uses the CBIO-MCH-Register, the CHW and the supervisor each have a page for entering checklists, and the register suggests which volunteer to observe next.
+
+== teach | Planning the feedback
+V: steps | In private, soon after ; Begin with what went well, point by point ; Ask her how she thought it went ; Take each "no" in turn: show the correct way, and find a solution together ; She says what she will work on ; End with the positives, and the score
+* More praise than correction
+* Each "no" is discussed
+* One agreed next step
+N: A score without feedback teaches nothing. The manual sets out how to give it, and Module 17 practised it. Here is the plan in six steps.
+Meet in private, soon after the observation. On the path home is fine. In front of neighbors is not.
+Begin with what went well, point by point. Be specific. "You held the pictures so that everyone could see, and you waited for the quiet ones to answer."
+Ask her how she thought it went. Often she names the weak point herself, and it is easier to hear from her own mouth.
+Then take each line marked no, one at a time. Say what you saw. Show or describe the correct way. Ask what would help. The manual advises several positives for each point to improve.
+Ask her to say what she will work on before the next observation. One or two things.
+End by going back over the positives, and share the score.
+Before you begin, plan it. Look at the checklist and decide three things. Which positives will I name first? Which lines marked no matter most? What one next step do I hope she will choose?
+A volunteer who leaves the conversation feeling smaller will not teach better. One who leaves knowing what she does well, and one thing to try, usually will.
+
+== teach | Reading scores across a group
+V: icon | chart
+| Volunteer | Score | Asked about vital events | Had the women do the behavior | Asked about barriers |
+| A | 90 | Yes | Yes | Yes |
+| B | 89 | Yes | Yes | No |
+| C | 80 | Yes | Yes | No |
+| D | 78 | Yes | No | No |
+| E | 70 | Yes | No | No |
+| F | 50 | No | No | No |
+* One low score: coach that volunteer
+* The same line missed by most: look at how it was taught
+* Low scores under one CHW: support the CHW
+N: One checklist helps one volunteer. Many checklists, side by side, show where the program is weak.
+Look at the table. Six volunteers of one Care Group, observed over three months.
+Read the scores first. Three are at eighty or above. Three are below.
+Then read down each column. Almost everyone asked about vital events. Good. Half had the women do the behavior. Only one asked about barriers.
+What does that tell you? When one volunteer scores low on most lines, like volunteer F, she needs coaching, and perhaps there is something in her life that makes the work hard just now.
+When nearly every volunteer misses the same line, the fault is not theirs. Either the CHW does not do that part in her own meetings, or the lesson plan does not make it clear. Here the supervisor should watch the CHW lead a meeting, and look at part six.
+And when the volunteers of one CHW score lower than those of the others, the support should go to that CHW.
+So the scores travel upward. The CHW sums up her volunteers' checklists in her report, the supervisor reads them across CHWs, and training goes where the scores point. The next lesson shows the report.
+
+== practice | Practice: score the checklists
+V: icon | chart
+N: A CHW observed three volunteers. Work out each score, to the nearest whole number.
+CALC[15.9]: First: 8 yes, 2 no. Second: 6 yes, 3 no, 1 that did not apply. Third: 9 yes, 1 no.
+? First score = 80 ~ 0.5 | percent
+? Second score = 67 ~ 0.6 | percent
+? Third score = 90 ~ 0.5 | percent
+! 8 / 10 = 80. 6 / 9 = 67. 9 / 10 = 90. Lines that did not apply are left out.
+MCQ[15.9]: Which of the three volunteers should be observed again soonest?
++ The second, at 67 percent
+- The third, at 90 percent
+- All three, every week
+- None of them
+! A worker under 80 percent is observed more often, until she reaches 80 or more twice in a row.
+CALC[15.9]: In one quarter a CHW completed 20 checklists. 14 reached 80 percent or more. What percentage is that?
+? Checklists at 80 percent or more = 70 ~ 0.5 | percent
+! 14 / 20 = 70 percent. The program's goal is 80 of every 100.
+
+== practice | Practice: plan the feedback
+V: scene | visit
+N: You are a CHW. You observed a volunteer's meeting. She scored 70 percent: 7 yes, 3 no. She did not ask about vital events, did not ask what makes the behavior hard, and did not ask for commitments. The women enjoyed the meeting and she told the story well. Choose how you begin.
+SCEN[15.9]: Feedback on the path home
+# start: The neighbors have gone. You walk back with her. :: The volunteer :: "How was it? I was nervous with you there."
+> "The women were with you the whole time. You told the story so that everyone could see, and you let the quiet ones answer. How did it feel to you?" -> well
+> "Seventy percent. You missed three things." -> score
+# score (bad): She hears only the number :: She walks the rest of the way in silence. At the next Care Group meeting she is absent.
+# well: She says she thought it went well, but that she ran out of time at the end. :: The volunteer :: "I think I forgot something near the end."
+> "You did. No one was asked what she will try this week. And earlier, there are two things to add: asking about any new pregnancy or birth, and asking what makes it hard at home. Which of the three do you want to work on first?" -> good
+> "Yes, three things. Next time do all ten lines, please. Goodbye." -> list
+# list (bad): A list, and no help :: She knows what was missing and not how to fit it in. At the next observation the same three lines are marked no.
+# good (good): One step, chosen by her :: She chooses to ask for commitments, since the women were ready for it. You practise the question together as you walk. You tell her the score, name again what she did well, and agree to come to her meeting next month.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a volunteer is upset at being observed? || Explain the purpose before the first observation, to the whole Care Group: every volunteer and every CHW is observed, to help her. Let the group see the checklist and even help to write it.
+W: What if a CHW gives every volunteer 100 percent? || The scores are of no use to anyone. The supervisor observes a meeting alongside the CHW, each marks the checklist, and they compare line by line.
+W: What if the CHW has no time to observe a volunteer from each group in every cycle? || Then she has too many groups or too many other tasks. Raise it with the manager. Observation is part of the work, not an extra.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+CALC[15.9]: A checklist has 9 yes and 3 no. What is the score?
+? Score = 75 ~ 0.5 | percent
+! 9 / 12 = 75 percent.
+CALC[15.9]: A checklist has 8 yes, 1 no and 1 that did not apply. What is the score, to the nearest whole number?
+? Score = 89 ~ 0.6 | percent
+! 8 / 9 = 89 percent. The line that did not apply is left out.
+CALC[15.9]: A Care Group has 12 volunteers. 9 scored 80 percent or more at their last observation. What percentage is that?
+? Volunteers at 80 percent or more = 75 ~ 0.5 | percent
+! 9 / 12 = 75 percent.
+MCQ[15.9]: What score should each worker reach?
++ 80 percent or more
+- 50 percent
+- 100 percent every time
+- Any score
+! The program's goal is that 80 of every 100 checklists reach 80 or more.
+MCQ[15.9]: Who observes the volunteers?
++ The CHW who leads their Care Group
+- The neighbors
+- The funder
+- No one
+! One volunteer from each group in each cycle, and every volunteer at least once in six months.
+MCQ[15.9]: What does the observer do during the meeting?
++ Sits to one side, marks the checklist, and does not interrupt
+- Corrects each mistake as it happens
+- Takes over the lesson
+- Talks with the neighbors
+! Feedback comes afterward, in private.
+MCQ[15.9]: How does feedback begin?
++ With what went well, point by point
+- With the score
+- With the worst mistake
+- With a warning
+! Then the volunteer's own view, then each line marked no, then one agreed next step.
+MCQ[15.9]: Five of six volunteers in a Care Group did not ask about barriers. What should the supervisor look at?
++ How the CHW leads that part in her own meetings, and how the lesson plan presents it
+- Each volunteer's attitude
+- The neighbors
+- Nothing
+! When nearly everyone misses the same line, the cause lies in how it was taught.
+MCQ[15.9]: One volunteer scores 45 percent. The other eleven in her group score above 80. What fits?
++ Coaching for her, and a quiet question about what is making the work hard
+- Training the whole group again
+- Changing the checklist
+- Asking her neighbors to choose someone else at once
+! One low score among good ones is a matter for one volunteer.
+MCQ[15.9]: Why is the checklist the main tool for supervising volunteers?
++ They are not employees, and the checklist encourages, monitors and improves without orders
+- It is the cheapest form to print
+- Volunteers cannot be spoken to
+- It replaces the register
+! Its purpose is improvement, not passing or failing anyone.
+MCQ[15.9]: A volunteer has one low score, on a day when her child was ill. What should the CHW conclude?
++ Nothing yet. One score is one day. Observe again
+- That she should be replaced
+- That she cannot teach
+- That the checklist is wrong
+! Look at two or three observations before drawing a conclusion.
+MCQ[15.9]: What does the CHW decide before giving feedback?
++ Which positives to name, which lines marked no matter most, and what next step she hopes the volunteer will choose
+- How to make the volunteer feel her mistakes
+- Whether to tell the neighbors
+- Nothing. She reads the form aloud
+! Plan the feedback from the checklist.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has a short checklist for a volunteer's meeting and one for her home visit, with the way to score them.
+In the next lesson you will read a Care Group register and a CHW's report.
