@@ -1,0 +1,266 @@
+comps: 15.10
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 14 (the Care Group register and the neighbor group register; the marks used; totals; keeping registers simple) and Lesson 15 (the monthly reports of the promoter, supervisor and coordinator; the calculations for attendance and for the share of the goal reached). Lesson 3 (at least 80 of 100 households reached each month; attendance below 70 percent as a sign of a problem).
+source: CBIO+ MCH Register user manual (version 0.57): volunteers' reports of pregnancies, births and deaths are entered by the CHW. Lessons m13-l1 (vital events), m17-l2 and m18-l2 of this course.
+unverified: The manual was read through a reading tool, in parts and in paraphrase. To check: the columns of the two registers; the marks (a tick for attended, a cross for absent, a dot for a home visit, and letters for a birth, a death of a child under two and a death of a mother); that the promoter's report is monthly and gives, for each group, volunteers registered and attending at the first and second meeting, births, deaths, checklists completed and their average score.
+unverified: The registers and the report shown in this lesson are simplified and their figures are invented. They are not copies of the manual's forms.
+unverified: The statement that a volunteer who does not read can report by word of mouth follows Lecture 04 and the manual's note that volunteers may report orally at the Care Group meeting. How the neighbor group register is kept by such a volunteer (pictures, tally marks, a child who writes) is left to each program.
+unverified: The four questions for reading a report (who came, who was reached, what happened, how well) were written for this lesson.
+
+== intro | Welcome back
+V: icon | guide
+* Two registers: the Care Group's and the volunteer's
+* What the marks mean
+* The CHW's monthly report
+* Finding the problem in the figures
+N: Welcome back. A Care Group program promises to reach every household, every month. The registers and reports are how it knows whether it does.
+There are two registers. The CHW keeps one for each Care Group. Each volunteer keeps one for her neighbors, or reports it aloud. Once a month the CHW sums them up in a report, and the reports pass upward.
+In this lesson you will read both registers and a report, work out attendance and coverage, and find where a program is slipping.
+The manual gives one warning before all else. Keep registers simple. Every added column takes time from the meeting, and tempts tired people to fill it with guesses.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A Care Group has 12 volunteers on its list. Nine came to the meeting. What is the attendance?
+CALC[15.10]: 12 volunteers registered. 9 attended. What is the attendance?
+? Attendance = 75 ~ 0.5 | percent
+! 9 divided by 12, times 100, is 75 percent.
+
+== teach | The Care Group register
+V: icon | register
+| Care Group 3.2 | Lesson 1 | Lesson 2 | Lesson 3 | Lesson 4 |
+| A. Amina | ✓ | ✓ | ✓ | ✓ |
+| B. Beatrice | ✓ | ✓ B | ✓ | ✓ |
+| C. Chipo | ✓ | X | • | ✓ |
+| D. Dalitso | ✓ | ✓ | X | X |
+| E. Esther | ✓ | ✓ | ✓ D | ✓ |
+| Attended or visited | 5 | 4 | 4 | 4 |
+| Registered | 5 | 5 | 5 | 5 |
+* ✓ attended. X absent. • seen at home instead
+* B: a birth reported. D: a death reported
+* Kept by the CHW, filled at each meeting
+N: The CHW keeps one register for each of her Care Groups.
+Down the side are the volunteers: each with her letter, her name, and the date she joined. Across the top are the lessons, each with its date.
+At each meeting the CHW makes a mark for each volunteer. A tick if she attended. A cross if she was absent. A dot if she missed the meeting and the CHW saw her at home afterward to give her the lesson.
+In the same square the CHW notes the vital events that the volunteer reports among her neighbors. The manual uses letters: one for a birth, one for the death of a child under two, one for the death of a mother. The table here uses B for a birth and D for a death.
+At the foot of each column are the totals. How many volunteers attended or were visited: ticks plus dots. How many are registered. And how many births and deaths were reported.
+Read the small register in the table. At lesson two, Chipo was absent. At lesson three she was absent again and the CHW went to her home. Dalitso has now missed two meetings in a row, and no one has been to see her.
+Each birth and death that a volunteer reports is passed on by the CHW the same day, into the registers you studied in Module 13.
+
+== teach | The volunteer's register
+V: icon | clipboard
+| Volunteer 3.2.A, Amina | Lesson 1 | Lesson 2 | Lesson 3 |
+| 1. Fatima | ✓ | ✓ | ✓ |
+| 2. Grace | ✓ | • | ✓ |
+| 3. Hawa | X | X | X |
+| 4. Ivy | ✓ | ✓ P | ✓ |
+| 5. Joyce | ✓ | ✓ | • |
+| Reached | 4 | 4 | 4 |
+| Registered | 5 | 5 | 5 |
+* The same form, with a line for each neighbor
+* A neighbor is "reached" if she came or was visited
+* A volunteer who does not read can report aloud
+N: Each volunteer has a register of the same kind for her own neighbors. One line for each woman, with her number. One column for each lesson.
+A tick means the neighbor came to the volunteer's meeting. A dot means she was seen at home. A cross means she was not reached at all in that cycle. In this table P marks a new pregnancy.
+A neighbor counts as reached if she has a tick or a dot.
+Look at Amina's register. Four of her five neighbors were reached at every lesson. But the same one, Hawa, has been missed three times. A total of four out of five looks acceptable. The line for Hawa shows a woman the program has never reached.
+That is the first skill of reading a register. Read across the lines as well as down the columns.
+Many volunteers do not read or write. They can still report. At the Care Group meeting each one tells the CHW who was reached and what has happened, and the CHW writes it down. Some programs give volunteers a register with pictures, or marks to tally.
+What matters is that the report is made at every meeting, and that it is true. A volunteer must feel able to say, "I did not reach three of them", without shame. If only good news is welcome, only good news will be reported.
+
+== teach | The CHW's monthly report
+V: icon | chart
+| CHW 3, March | Group 3.1 | Group 3.2 |
+| Volunteers registered | 12 | 11 |
+| Attended, first meeting | 11 | 8 |
+| Attended, second meeting | 12 | 7 |
+| Neighbors registered | 132 | 118 |
+| Neighbors reached, first cycle | 119 | 83 |
+| Neighbors reached, second cycle | 122 | 79 |
+| Births reported | 4 | 1 |
+| Deaths of children under two | 0 | 0 |
+| Volunteers observed with a checklist | 2 | 0 |
+| Average checklist score | 85 | |
+* One page for each month
+* The supervisor adds up her CHWs' reports
+* Figures go up. Questions and help come down
+N: Once a month, the CHW sums up her registers in a report. The supervisor adds up the reports of her CHWs, and the coordinator adds up the supervisors'.
+The CHW's report has a column for each of her Care Groups. The manual's form records, for each group: the volunteers registered; how many attended the first meeting of the month and the second; the births and deaths reported; how many volunteers the CHW observed with a checklist; and the average score. A second part gives the neighbors registered and reached, volunteer by volunteer.
+This course suggests four questions for reading any such report.
+Who came? That is the attendance of volunteers.
+Who was reached? That is the coverage of neighbors.
+What happened? Births and deaths.
+How well? Checklists and scores.
+Take the table. In Group 3.1, attendance is eleven and twelve out of twelve. In Group 3.2 it is eight and seven out of eleven.
+Coverage follows. Group 3.1 reached about nine of every ten neighbors. Group 3.2 reached about seven of every ten.
+Group 3.1 reported four births. Group 3.2, with nearly as many neighbors, reported one.
+And the CHW observed two volunteers in the first group, and none in the second.
+Every line says the same thing about Group 3.2.
+
+== teach | Working out attendance and coverage
+V: formula | Attended or reached, divided by registered, times 100
+| | Group 3.2 |
+| Attendance, first meeting | 8 / 11 = 73 percent |
+| Attendance, second meeting | 7 / 11 = 64 percent |
+| Average attendance | (73 + 64) / 2 = 68 percent |
+| Coverage, first cycle | 83 / 118 = 70 percent |
+| Coverage, second cycle | 79 / 118 = 67 percent |
+* Attendance below 70 percent: look for the cause
+* Coverage: at least 80 of every 100 neighbors each month
+N: The arithmetic is the same each time. Divide those who attended, or were reached, by those registered, and multiply by a hundred.
+For Group 3.2, attendance at the first meeting was eight of eleven: seventy-three percent. At the second, seven of eleven: sixty-four percent. The average for the month is sixty-eight percent.
+Coverage of neighbors was eighty-three of one hundred and eighteen in the first cycle: seventy percent. In the second, seventy-nine of one hundred and eighteen: sixty-seven percent.
+Now compare with the two marks you learned in the first lesson of this module.
+Attendance below seventy percent is a sign of a problem. Group 3.2 is at sixty-eight.
+Coverage should be at least eighty of every hundred neighbors each month. Group 3.2 is at about seventy.
+Always divide by those registered, not by those who came last time. And check that the register itself is up to date. If women who have moved away are still listed, coverage will look worse than it is. If new pregnant women have not been added, it will look better than it is.
+The manual's form also compares the volunteers attending with the number the program planned to have. That shows whether groups are losing volunteers over time.
+
+== teach | From the figures to the cause
+V: steps | Low attendance in one group: the day, the place, the CHW, something in the village? ; One volunteer absent twice: visit her ; Low coverage for one volunteer: too many neighbors, too far, or discouraged? ; Few births reported: are pregnancies being missed? ; No checklists: is the CHW overloaded?
+* A figure shows where to look. It does not say why
+* Ask, in the place, before deciding
+* Then act, and look again next month
+N: A figure shows where to look. It does not tell you why. As in Module 18, you must go and ask.
+Low attendance in one Care Group. Has the meeting day begun to clash with the market? Is the meeting place too far for some? Has something happened in the village: a funeral season, a quarrel? Has the CHW been late or absent herself?
+One volunteer absent twice. Visit her at home. She may be ill, or pregnant, or her husband may have objected. She may wish to stop and not know how to say so.
+Low coverage for one volunteer. Does she have too many neighbors? Are some too far away? Has she lost heart?
+Few births reported. With nearly as many neighbors, Group 3.2 should report about as many births as Group 3.1. Pregnant women and newborns are being missed. These are the women the program most needs to reach.
+No checklists completed. The CHW is not getting to that group between meetings. Why not?
+In the case of Group 3.2, the supervisor went to see. The meeting had been moved to market day at the request of two volunteers, and the other volunteers could not come. The day was changed back. Two months later attendance was above ninety percent.
+Then give the figures back. Show each Care Group its own attendance and coverage, as you learned to do with CHWs in Module 18.
+
+== practice | Practice: read the register
+V: icon | register
+| Care Group 5.1 | Lesson 7 | Lesson 8 | Lesson 9 | Lesson 10 |
+| A | ✓ | ✓ | ✓ | ✓ |
+| B | ✓ | X | X | X |
+| C | ✓ | ✓ | • | ✓ |
+| D | ✓ | ✓ | ✓ | ✓ B |
+| E | X | ✓ | ✓ | ✓ |
+| F | ✓ | ✓ | ✓ | ✓ |
+| G | ✓ | ✓ D | ✓ | ✓ |
+| H | ✓ | ✓ | ✓ | X |
+N: Here is the register of Care Group 5.1 for four lessons. A tick is attended, a cross is absent, a dot is seen at home. Answer the questions.
+CALC[15.10]: At lesson 10, how many of the 8 volunteers attended, and what is the attendance?
+? Attended = 6 ~ 0 | volunteers
+? Attendance = 75 ~ 0.5 | percent
+! B and H were absent. 6 of 8 is 75 percent.
+MCQ[15.10]: Which volunteer most needs a visit from the CHW?
++ B, who has missed three meetings in a row and has not been seen at home
+- C, who missed one meeting and was seen at home
+- E, who missed lesson 7
+- H, who missed lesson 10
+! Read across the lines. Three crosses in a row, with no dot, means her neighbors have had no lesson for six weeks.
+MCQ[15.10]: What must the CHW do about the "D" beside volunteer G at lesson 8?
++ Report the death the same day, so that it is entered in the death register and followed up
+- Nothing. It is recorded
+- Wait for the monthly report
+- Ask G to forget it
+! Vital events from the Care Group feed the registers of Module 13.
+
+== practice | Practice: read the report
+V: icon | chart
+| CHW 4, June | Group 4.1 | Group 4.2 |
+| Volunteers registered | 10 | 12 |
+| Attended, first meeting | 9 | 11 |
+| Attended, second meeting | 10 | 12 |
+| Neighbors registered | 110 | 140 |
+| Neighbors reached, second cycle | 99 | 91 |
+| Births reported | 3 | 4 |
+| Volunteers observed with a checklist | 2 | 2 |
+N: Here is part of a CHW's report. Work out the figures and find the problem.
+CALC[15.10]: Work out coverage of neighbors in the second cycle for each group.
+? Group 4.1 = 90 ~ 0.5 | percent
+? Group 4.2 = 65 ~ 0.5 | percent
+! 99 / 110 = 90 percent. 91 / 140 = 65 percent.
+MCQ[15.10]: In Group 4.2, nearly every volunteer attends, yet only 65 percent of neighbors are reached. What should the supervisor look at first?
++ The volunteers' own registers: whether a few volunteers reach hardly anyone, or all reach about two thirds, and how many neighbors each has
+- The attendance of volunteers
+- The CHW's handwriting
+- The number of births
+! Volunteers come to the meeting and the lesson is not arriving in the homes. With 140 neighbors for 12 volunteers, some may have too many, or be too far.
+MCQ[15.10]: A volunteer's register shows all 14 of her neighbors reached at every lesson for a year, with no birth, no pregnancy and no absence. What should the CHW do?
++ Go with her on her visits, and ask a few neighbors, kindly, when they were last seen
+- Praise her as the best volunteer
+- Nothing
+- Report her to the leaders
+! A register with no gaps at all is unusual. Check with care, and without accusing. She may need help to report honestly.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a volunteer says she is afraid to report a neighbor she could not reach? || Thank her for reporting it. Say in the group that an honest cross is worth more than a false tick. Then help: go with her to that neighbor.
+W: What if the register lists women who have moved away? || Bring it up to date at once, with the volunteer, and note the date. Each month, ask each volunteer whether anyone has joined or left.
+W: What if supervisors ask for ten more columns? || Ask what decision each column would serve. If no one can say, do not add it. Extra columns shorten the lesson and invite guesses.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+CALC[15.10]: A Care Group has 14 volunteers registered. 12 attended. What is the attendance, to the nearest whole number?
+? Attendance = 86 ~ 0.6 | percent
+! 12 / 14 = 86 percent.
+CALC[15.10]: A volunteer has 12 neighbors. This cycle 8 came to her meeting and 2 more were seen at home. What is her coverage, to the nearest whole number?
+? Coverage = 83 ~ 0.6 | percent
+! Reached means came or was visited: 10 of 12, which is 83 percent.
+CALC[15.10]: Attendance was 80 percent at the first meeting of the month and 60 percent at the second. What is the average?
+? Average attendance = 70 ~ 0.5 | percent
+! (80 + 60) / 2 = 70 percent.
+MCQ[15.10]: Who keeps the Care Group register?
++ The CHW, who fills it at each meeting
+- The health center
+- The funder
+- Each neighbor
+! Each volunteer keeps, or reports aloud, a similar register for her own neighbors.
+MCQ[15.10]: In the register, what does a dot mean?
++ The person missed the meeting and was seen at home instead
+- She was absent and not seen
+- She gave birth
+- She left the program
+! A tick or a dot counts as reached. A cross does not.
+MCQ[15.10]: Which level of attendance at Care Group meetings is a sign of a problem?
++ Below 70 percent
+- Below 99 percent
+- Above 80 percent
+- Any level
+! Look for the cause: the day, the place, the CHW, or something in the village.
+MCQ[15.10]: What share of neighbors should be reached each month, at the least?
++ 80 of every 100
+- 20 of every 100
+- 50 of every 100
+- It does not matter
+! The aim is every household. Eighty is the floor.
+MCQ[15.10]: A volunteer reaches 9 of her 10 neighbors at every lesson, and it is always the same one who is missed. What does this show?
++ One woman has never been reached. Read across the lines, not only the totals
+- Her coverage is 90 percent and nothing more need be done
+- The register is wrong
+- The neighbor should be removed from the list
+! A good total can hide a family the program has never met.
+MCQ[15.10]: Two groups have about the same number of neighbors. One reports four births in a month and the other reports none for three months. What is the most likely explanation?
++ Pregnancies and births are being missed in the second group
+- No babies are born there
+- The first group is inventing births
+- Births are not the program's concern
+! Pregnant women and newborns are those the program most needs to reach.
+MCQ[15.10]: Why does the manual advise keeping registers simple?
++ Extra columns take time from the meeting and invite guesses
+- Paper is scarce
+- Volunteers dislike numbers
+- Supervisors cannot read
+! Collect only what you will use.
+MCQ[15.10]: A figure in a report is low. What does it tell the supervisor?
++ Where to look. She must go and ask to learn why
+- Who is to blame
+- That the volunteers should be replaced
+- Nothing
+! Ask in the place before deciding. Then act, and look again next month.
+MCQ[15.10]: Coverage is worked out by dividing the neighbors reached by which number?
++ The neighbors registered, on an up-to-date list
+- The neighbors reached last month
+- The number of volunteers
+- The population of the district
+! If the list is out of date, the figure misleads in one direction or the other.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has the marks used in the registers, the calculations and the four questions for reading a report.
+In the last lesson of this module you will look at what helps Care Groups go on after a project ends.

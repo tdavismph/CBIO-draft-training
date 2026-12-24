@@ -1,0 +1,736 @@
+{
+"id": "m15-l8",
+"comps": [
+"15.11"
+],
+"sources": [
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 16 with its handout (what sustainability means; three kinds of thing that can last; the parts of Care Groups that might continue; examples from Burundi, Rwanda and Mozambique; savings groups; preparing communities for the end of a project).",
+"CBIO Lecture Transcripts, Lecture 10, 29:45 to 45:12 (Tom Davis, Henry Perry and colleagues): two follow-up studies in Mozambique; not overworking volunteers; why volunteers are not paid; items supplied by government and handed out by volunteers; telling volunteers from the start that the project will leave; a Ministry needs someone with time to support Care Groups; mothers enter and leave the groups continually.",
+"Lessons m15-l3 and m19-l1 of this course."
+],
+"unverified": [
+"The manual was read through a reading tool, in parts and in paraphrase. To check: in Burundi, Ministry of Health staff and community health workers led Care Groups in place of project staff with similar results; in Rwanda, Care Groups became 202 associations of which 23 (11 percent) were active six years after the project; in Mozambique, volunteers' reporting continued where a trained data manager stayed.",
+"The Mozambique follow-up findings (93 percent of volunteers still visiting after about two and a half and four and a half years) are as told in Lecture 10. The published studies, and the paper by Cornish and others (2019) named in the course framework, were not read.",
+"The list of six conditions that help Care Groups continue was assembled for this lesson from the manual's Lesson 16 and Lecture 10. Neither source gives such a list.",
+"The cases in the practice and the knowledge check are invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"What can last: practices, people, activities",
+"What the evidence shows",
+"Six conditions that help",
+"Preparing from the first day"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. This is the last lesson of the Care Groups module.\nA project lasts a few years. Children will be born in these villages for generations. So the question is fair: when the project has gone, what remains?\nManagers who completed Module 19 have looked at handover for a whole program. This lesson asks the question for Care Groups. You will see what can last, what the evidence shows, the conditions that help, and how to prepare for the end from the first day."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "A project will close in a year. Which step is most likely to help its Care Groups continue?",
+"why": "What the health service has already done alongside the project, it can go on doing. A bonus ends with the project.",
+"opts": [
+{
+"t": "Having government health workers lead some Care Groups now, alongside the project's CHWs",
+"ok": true
+},
+{
+"t": "Paying volunteers a bonus in the final month",
+"ok": false
+},
+{
+"t": "Telling the volunteers on the last day",
+"ok": false
+},
+{
+"t": "Doubling the number of lessons",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA project with Care Groups will close in one year. Which step is most likely to help the groups continue?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "What can last",
+"visual": {
+"type": "steps",
+"args": [
+"Practices in the home: breastfeeding, handwashing, seeking care ; Changes in the community: what is normal, who is respected, who helps whom ; Activities: visits, meetings, new lessons, reports"
+]
+},
+"table": [
+[
+"What might continue",
+"Depends mainly on"
+],
+[
+"Families go on with the practices",
+"The families"
+],
+[
+"Volunteers go on visiting their neighbors",
+"The volunteers"
+],
+[
+"Care Groups go on meeting",
+"The volunteers, and someone to lead"
+],
+[
+"New lessons arrive",
+"The health service or another program"
+],
+[
+"Volunteers are observed and supported",
+"The health service"
+],
+[
+"Births and deaths are reported",
+"Volunteers, and someone who receives the reports"
+],
+[
+"New mothers join",
+"The volunteers"
+]
+],
+"nar": "The manual begins by asking what we mean. It names three kinds of thing that can last.\nThe first is practices in the home. Mothers who breastfeed only, wash hands with soap, and seek care at a danger sign. If these continue, the main purpose has been met, whatever happens to the groups.\nThe second is change in the community. What is thought normal for a mother to do. The standing of the women who served. The habit of neighbors helping one another.\nThe third is the activities themselves: visits, meetings, new lessons, supervision, reports.\nThe table lists what might continue and on whom each part mainly depends. Look down the right-hand side. Some parts depend only on families and volunteers. These are the most likely to last. Others need someone from outside the village: a person to lead meetings, to bring new lessons, to receive reports. These last only if someone takes them up.\nSo \"will Care Groups be sustained?\" is not one question. Ask it for each line.\nOne feature works in your favor. Care Groups renew themselves. Women join when they become pregnant and leave as their children grow. The group does not depend on any one set of mothers."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What the evidence shows",
+"points": [
+"Mozambique: most volunteers still at work years later",
+"Burundi: Ministry staff led groups with similar results",
+"Rwanda: few groups survived a change of policy"
+],
+"visual": {
+"type": "bars",
+"args": [
+"Mozambique: volunteers still visiting monthly, years later = 93 ; Rwanda: associations still active after six years = 11",
+"percent"
+]
+},
+"nar": "What has actually happened after projects ended? The sources give several cases, and they do not all point the same way.\nMozambique. Tom Davis describes two studies. One team went back about two and a half years, and again about four and a half years, after a project had closed. Ninety-three of every hundred volunteers were still visiting mothers at least once a month, and the practices were holding. A second study in another province found much the same.\nBurundi. In one project, staff of the Ministry of Health and its community health workers led the Care Groups in some areas, in place of project staff. The results were similar to those in areas led by the project. The organization had first spent time building up the district health office.\nRwanda. A project turned its Care Groups into two hundred and two formal associations, which saved money together and sold bed nets. After the project, a change in national policy made the volunteers' work harder. Six years later, twenty-three of the associations were still active: about one in nine.\nMozambique again. Volunteers' reports of births and deaths went to village health committees and to health facilities. Reporting continued where the trained person who received the data stayed in post. It faded where Ministry staff changed.\nThe lesson of these cases is that volunteers will often go on, and that what surrounds them decides how long."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Six conditions that help",
+"points": [
+"The first three are in the program's hands from the first day",
+"The last three need partners"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. The work stays light ; 2. Volunteers were never paid ; 3. They were told from the start that the project would leave ; 4. Someone in the health service has time to support them ; 5. They stay linked to the health facility ; 6. The community values and recognizes them"
+]
+},
+"nar": "From the manual and from the experience shared in the lectures, this course draws six conditions.\nOne. The work stays light. A small number of neighbors, a few hours a week. Where families are under great pressure to earn, make the groups smaller still. Tired volunteers stop.\nTwo. Volunteers were never paid. What was never paid can go on unpaid.\nThree. They were told the truth from the start. Tom Davis's words to volunteers: we will train you to do this, and then we will leave.\nFour. Someone in the health service has time to support them. Dr. Perry is clear that Care Groups need a person whose job this is: a new post, or part of a community health worker's time. Governments have found that hard, and it is the condition most often missing.\nFive. They stay linked to the health facility. The nurse knows them. Their referrals are received. In Kenya the government supplies items such as water treatment tablets and bed nets, and volunteers hand them out. A Ministry can return to trained volunteers with a new subject whenever it has one.\nSix. The community values them. Leaders know who they are. Their work is spoken of in public.\nThe first three are in the program's hands from the first day. The last three need partners, and take years to build."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Other supports",
+"points": [
+"A savings group can keep women meeting",
+"Keep the health lesson and the savings separate"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Helps: A savings group that meets beside the Care Group, Rewards from the health system for results that Care Groups produce, Volunteers trained to train new volunteers",
+"",
+"Does not help: Turning the Care Group into a business, Tasks added until the work is a job, A second system of records that no one will keep"
+]
+},
+"nar": "The manual mentions some further supports.\nSavings groups. In Burundi, well-established Care Groups invited their members to form savings groups, which met just before or after the Care Group meeting. Women have a reason to keep meeting, and gain something for their households. The two are kept separate: the savings group has its own rules and its own time. In Kenya, a colleague reports, some Care Group women began savings circles of their own, without being asked.\nRewards within the health system. Some countries pay health facilities or communities for results, such as more births at the health center. Where those results are the ones Care Groups promote, the system has its own reason to support the groups.\nVolunteers who train volunteers. In the second half of a project, the manual suggests training experienced volunteers to prepare new ones. Then a group can replace a member without outside help.\nSome things do not help. Turning the Care Group itself into a business, so that the health lesson is crowded out. Adding tasks until the work is a job. Building a separate system of records that no one will keep after the project.\nThe Rwanda case is a reminder that a group can be well organized and still falter when the rules around it change. Keep the health office close, so that changes of policy are known early."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Preparing from the first day",
+"points": [
+"The ending is planned, not discovered",
+"Celebrate what was achieved, in public"
+],
+"visual": {
+"type": "steps",
+"args": [
+"At the start: say when the project will end ; Throughout: work with the health service, not beside it ; From the middle: government workers co-lead some groups ; In the second half: volunteers learn to train new volunteers ; At the end: a public ceremony, and a clear word on who to turn to"
+]
+},
+"nar": "Put this in order of time.\nAt the start, say when the project will end. Say it to leaders, to the health office and to every Care Group. Repeat it each year.\nThroughout, work with the health service. Hold Care Group meetings at or near the health facility when you can. Invite the nurse. Share the reports. Use the Ministry's own messages and materials where they exist.\nFrom the middle of the project, ask government health workers to lead some groups together with your CHWs. See what they can manage beside their other duties, and adjust. A group that meets monthly with a government worker may last. A group that needs a meeting every two weeks from a worker who has no time will not.\nIn the second half, train experienced volunteers to train new ones.\nAt the end, hold a ceremony in each community. Give the certificates. Let mothers and leaders say in public what has changed. The manual suggests collecting these testimonies. And tell everyone plainly who the volunteers now report to, and who will bring the next lesson.\nTalk with your own staff as well. The manual notes that communities, and staff, feel uncertain as an end approaches. It is better spoken of than left unsaid.\nThen, if you can, go back after a year or two, and count."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Practice: what depends on whom?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"15.11"
+],
+"q": "After the project: on whom does each part mainly depend?",
+"why": "Parts that depend only on families and volunteers are the most likely to last. The others last only if someone takes them up.",
+"cats": [
+"Families and volunteers",
+"Someone in the health service"
+],
+"items": [
+[
+"Mothers go on washing hands with soap",
+0
+],
+[
+"Volunteers go on visiting their neighbors",
+0
+],
+[
+"Newly pregnant women join a volunteer's group",
+0
+],
+[
+"New lessons and pictures arrive",
+1
+],
+[
+"Volunteers are observed and coached",
+1
+],
+[
+"Reports of births and deaths are received and used",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which condition is most often missing when Care Groups fade after a project?",
+"why": "Governments have found it hard to give a worker's time to this.",
+"opts": [
+{
+"t": "A person in the health service with time to support the groups",
+"ok": true
+},
+{
+"t": "Volunteers willing to continue",
+"ok": false
+},
+{
+"t": "Mothers willing to listen",
+"ok": false
+},
+{
+"t": "Flip charts",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Why do Care Groups renew themselves?",
+"why": "The group does not depend on one set of mothers.",
+"opts": [
+{
+"t": "Women join when they become pregnant and leave as their children grow",
+"ok": true
+},
+{
+"t": "Volunteers are replaced each year by the project",
+"ok": false
+},
+{
+"t": "The government appoints new members",
+"ok": false
+},
+{
+"t": "They do not",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "A project has ended. Sort each part of the Care Group work by whom it mainly depends on."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: the last two years",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"15.11"
+],
+"q": "Two years to go",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You meet the district health officer.",
+"who": "District health officer",
+"say": "\"Our community health workers are busy. But the volunteers are useful to us. What do you propose?\"",
+"ch": [
+[
+"\"Let us try it in a few places first. Could five of your workers each lead one Care Group this year, with our CHW beside them, meeting once a month? We will see what they can manage.\"",
+"trial"
+],
+[
+"\"At the end of the project we will hand all 40 groups to your 15 workers.\"",
+"all"
+]
+]
+},
+"all": {
+"id": "all",
+"end": "bad",
+"title": "Too much, too late",
+"text": "On the last day each government worker is given nearly three groups she has never met, on top of her other duties. Within a few months most groups have no one to lead them."
+},
+"trial": {
+"id": "trial",
+"ctx": "After six months, four of the five groups are meeting regularly. The government workers say that twice a month would be too much, and that monthly works.",
+"who": "District health officer",
+"say": "\"Monthly, then. But who writes the lessons when you have gone?\"",
+"ch": [
+[
+"\"Let us use your Ministry's own messages for the lessons from now on, so that your workers already have them. And our experienced volunteers will learn to train new volunteers.\"",
+"good"
+],
+[
+"\"We will leave behind our full set of 60 lessons and the project's report forms.\"",
+"forms"
+]
+]
+},
+"forms": {
+"id": "forms",
+"end": "bad",
+"title": "Materials no one owns",
+"text": "The lessons do not match the Ministry's messages, and the forms do not match its reports. They stay in a cupboard."
+},
+"good": {
+"id": "good",
+"end": "good",
+"title": "A lighter program that the district runs",
+"text": "In the second year, each government worker leads two groups monthly, using the Ministry's messages. Groups far from any government worker are led by experienced volunteers, who meet the nurse every quarter. Each community holds a ceremony, and everyone knows who to turn to."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"meeting"
+]
+},
+"nar": "You manage a project with 40 Care Groups. Two years remain. The district has 15 government community health workers. Choose what you do."
+},
+{
+"id": "s10",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the government has no community health workers at all?",
+"a": "Then the link is with the nurse at the health facility. Ask whether Care Group leaders can meet her every month or quarter, to report and to receive one message. Train strong volunteers to lead their own groups."
+},
+{
+"q": "What if volunteers ask to be paid by the government after the project?",
+"a": "Be honest that this is unlikely, and that you cannot promise it. Remind them of what was said at the start. Work on the things that can last: recognition, the link with the health facility, and a savings group if they want one."
+},
+{
+"q": "What if another project arrives and wants to use the volunteers for a different purpose?",
+"a": "Welcome it if the work stays light and the women agree. Help the new project understand the criteria: no more than fifteen households, short meetings, no payment that will end."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s11",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which three kinds of thing can last after a project, according to the manual?",
+"why": "If the practices continue, the main purpose has been met.",
+"opts": [
+{
+"t": "Practices in the home, changes in the community, and activities",
+"ok": true
+},
+{
+"t": "Vehicles, offices and salaries",
+"ok": false
+},
+{
+"t": "Reports, budgets and audits",
+"ok": false
+},
+{
+"t": "Nothing can last",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What did the follow-up studies in Mozambique find?",
+"why": "Tom Davis reports 93 percent still visiting.",
+"opts": [
+{
+"t": "Most volunteers were still visiting mothers at least monthly, years after the projects ended",
+"ok": true
+},
+{
+"t": "All groups had stopped within a month",
+"ok": false
+},
+{
+"t": "Volunteers were being paid by the government",
+"ok": false
+},
+{
+"t": "The practices had been forgotten",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What happened in Burundi when Ministry staff and community health workers led Care Groups?",
+"why": "The organization had first built up the district health office.",
+"opts": [
+{
+"t": "Results were similar to those in areas led by project staff",
+"ok": true
+},
+{
+"t": "The groups failed at once",
+"ok": false
+},
+{
+"t": "Volunteers refused to attend",
+"ok": false
+},
+{
+"t": "It was never tried",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What does the Rwanda case show?",
+"why": "About one in nine associations was still active six years later.",
+"opts": [
+{
+"t": "Well-organized groups can still fade when policy changes around them",
+"ok": true
+},
+{
+"t": "Associations always last",
+"ok": false
+},
+{
+"t": "Selling bed nets is the answer",
+"ok": false
+},
+{
+"t": "Care Groups cannot work in Rwanda",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which of these helps Care Groups continue?",
+"why": "Tired volunteers stop.",
+"opts": [
+{
+"t": "Light work for volunteers",
+"ok": true
+},
+{
+"t": "Twenty-five households for each volunteer",
+"ok": false
+},
+{
+"t": "Payment during the project",
+"ok": false
+},
+{
+"t": "No contact with the health facility",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What should volunteers be told at the start?",
+"why": "Honesty at the start prevents disappointment at the end.",
+"opts": [
+{
+"t": "That the project will train them and will then leave",
+"ok": true
+},
+{
+"t": "That the project is permanent",
+"ok": false
+},
+{
+"t": "That they will be hired later",
+"ok": false
+},
+{
+"t": "Nothing about the future",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What does a Ministry of Health need in order to support Care Groups?",
+"why": "This is the condition most often missing.",
+"opts": [
+{
+"t": "A person with time for it: a new post, or part of a community health worker's time",
+"ok": true
+},
+{
+"t": "A new hospital",
+"ok": false
+},
+{
+"t": "A vehicle for each volunteer",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "How can a savings group help?",
+"why": "Keep the two separate, each with its own time and rules.",
+"opts": [
+{
+"t": "It gives women a further reason to keep meeting, beside the Care Group",
+"ok": true
+},
+{
+"t": "It replaces the health lesson",
+"ok": false
+},
+{
+"t": "It pays the volunteers a salary",
+"ok": false
+},
+{
+"t": "It cannot help",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Why train experienced volunteers to train new ones?",
+"why": "The manual suggests this for the second half of a project.",
+"opts": [
+{
+"t": "So that a group can replace a member without outside help",
+"ok": true
+},
+{
+"t": "To reduce the number of volunteers",
+"ok": false
+},
+{
+"t": "To end the meetings",
+"ok": false
+},
+{
+"t": "To replace the CHW at once",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "When should government health workers begin to lead Care Groups, if they are to take them over?",
+"why": "What they have done alongside the project, they can go on doing.",
+"opts": [
+{
+"t": "From the middle of the project, alongside the project's CHWs",
+"ok": true
+},
+{
+"t": "On the last day",
+"ok": false
+},
+{
+"t": "A year after the project ends",
+"ok": false
+},
+{
+"t": "Never",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What should happen in each community at the end of a project?",
+"why": "Celebrate what was achieved, and say what happens next.",
+"opts": [
+{
+"t": "A public ceremony, and a clear word on who the volunteers now turn to",
+"ok": true
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "The registers are burned",
+"ok": false
+},
+{
+"t": "The volunteers are dismissed",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "A government worker can lead a group once a month and not twice. What should the project do?",
+"why": "Adjust the program to what the health service can carry.",
+"opts": [
+{
+"t": "Accept a monthly meeting. A lighter program that lasts is better than a full one that stops",
+"ok": true
+},
+{
+"t": "Insist on twice a month",
+"ok": false
+},
+{
+"t": "Give up on the handover",
+"ok": false
+},
+{
+"t": "Pay the worker a top-up",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s12",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 15 has the six conditions and the steps for preparing the end of a project.\nThis is the end of Module 15 for managers, nurses and supervisors. Unit test 6 follows. The team study guide helps you plan your own Care Groups."
+}
+],
+"module": 15,
+"title": "Sustaining Care Groups",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1320
+}

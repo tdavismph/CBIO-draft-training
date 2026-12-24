@@ -2191,5 +2191,719 @@
 "M",
 "N"
 ]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A Care Group has 14 volunteers registered. 12 attended. What is the attendance, to the nearest whole number?",
+"why": "12 / 14 = 86 percent.",
+"fields": [
+{
+"label": "Attendance",
+"ans": 86.0,
+"tol": 0.6,
+"unit": "percent"
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "A volunteer has 12 neighbors. This cycle 8 came to her meeting and 2 more were seen at home. What is her coverage, to the nearest whole number?",
+"why": "Reached means came or was visited: 10 of 12, which is 83 percent.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 83.0,
+"tol": 0.6,
+"unit": "percent"
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"15.10"
+],
+"q": "Attendance was 80 percent at the first meeting of the month and 60 percent at the second. What is the average?",
+"why": "(80 + 60) / 2 = 70 percent.",
+"fields": [
+{
+"label": "Average attendance",
+"ans": 70.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Who keeps the Care Group register?",
+"why": "Each volunteer keeps, or reports aloud, a similar register for her own neighbors.",
+"opts": [
+{
+"t": "The CHW, who fills it at each meeting",
+"ok": true
+},
+{
+"t": "The health center",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "Each neighbor",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "In the register, what does a dot mean?",
+"why": "A tick or a dot counts as reached. A cross does not.",
+"opts": [
+{
+"t": "The person missed the meeting and was seen at home instead",
+"ok": true
+},
+{
+"t": "She was absent and not seen",
+"ok": false
+},
+{
+"t": "She gave birth",
+"ok": false
+},
+{
+"t": "She left the program",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Which level of attendance at Care Group meetings is a sign of a problem?",
+"why": "Look for the cause: the day, the place, the CHW, or something in the village.",
+"opts": [
+{
+"t": "Below 70 percent",
+"ok": true
+},
+{
+"t": "Below 99 percent",
+"ok": false
+},
+{
+"t": "Above 80 percent",
+"ok": false
+},
+{
+"t": "Any level",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "What share of neighbors should be reached each month, at the least?",
+"why": "The aim is every household. Eighty is the floor.",
+"opts": [
+{
+"t": "80 of every 100",
+"ok": true
+},
+{
+"t": "20 of every 100",
+"ok": false
+},
+{
+"t": "50 of every 100",
+"ok": false
+},
+{
+"t": "It does not matter",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A volunteer reaches 9 of her 10 neighbors at every lesson, and it is always the same one who is missed. What does this show?",
+"why": "A good total can hide a family the program has never met.",
+"opts": [
+{
+"t": "One woman has never been reached. Read across the lines, not only the totals",
+"ok": true
+},
+{
+"t": "Her coverage is 90 percent and nothing more need be done",
+"ok": false
+},
+{
+"t": "The register is wrong",
+"ok": false
+},
+{
+"t": "The neighbor should be removed from the list",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Two groups have about the same number of neighbors. One reports four births in a month and the other reports none for three months. What is the most likely explanation?",
+"why": "Pregnant women and newborns are those the program most needs to reach.",
+"opts": [
+{
+"t": "Pregnancies and births are being missed in the second group",
+"ok": true
+},
+{
+"t": "No babies are born there",
+"ok": false
+},
+{
+"t": "The first group is inventing births",
+"ok": false
+},
+{
+"t": "Births are not the program's concern",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Why does the manual advise keeping registers simple?",
+"why": "Collect only what you will use.",
+"opts": [
+{
+"t": "Extra columns take time from the meeting and invite guesses",
+"ok": true
+},
+{
+"t": "Paper is scarce",
+"ok": false
+},
+{
+"t": "Volunteers dislike numbers",
+"ok": false
+},
+{
+"t": "Supervisors cannot read",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "A figure in a report is low. What does it tell the supervisor?",
+"why": "Ask in the place before deciding. Then act, and look again next month.",
+"opts": [
+{
+"t": "Where to look. She must go and ask to learn why",
+"ok": true
+},
+{
+"t": "Who is to blame",
+"ok": false
+},
+{
+"t": "That the volunteers should be replaced",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.10"
+],
+"q": "Coverage is worked out by dividing the neighbors reached by which number?",
+"why": "If the list is out of date, the figure misleads in one direction or the other.",
+"opts": [
+{
+"t": "The neighbors registered, on an up-to-date list",
+"ok": true
+},
+{
+"t": "The neighbors reached last month",
+"ok": false
+},
+{
+"t": "The number of volunteers",
+"ok": false
+},
+{
+"t": "The population of the district",
+"ok": false
+}
+],
+"lesson": "m15-l7",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which three kinds of thing can last after a project, according to the manual?",
+"why": "If the practices continue, the main purpose has been met.",
+"opts": [
+{
+"t": "Practices in the home, changes in the community, and activities",
+"ok": true
+},
+{
+"t": "Vehicles, offices and salaries",
+"ok": false
+},
+{
+"t": "Reports, budgets and audits",
+"ok": false
+},
+{
+"t": "Nothing can last",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What did the follow-up studies in Mozambique find?",
+"why": "Tom Davis reports 93 percent still visiting.",
+"opts": [
+{
+"t": "Most volunteers were still visiting mothers at least monthly, years after the projects ended",
+"ok": true
+},
+{
+"t": "All groups had stopped within a month",
+"ok": false
+},
+{
+"t": "Volunteers were being paid by the government",
+"ok": false
+},
+{
+"t": "The practices had been forgotten",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What happened in Burundi when Ministry staff and community health workers led Care Groups?",
+"why": "The organization had first built up the district health office.",
+"opts": [
+{
+"t": "Results were similar to those in areas led by project staff",
+"ok": true
+},
+{
+"t": "The groups failed at once",
+"ok": false
+},
+{
+"t": "Volunteers refused to attend",
+"ok": false
+},
+{
+"t": "It was never tried",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What does the Rwanda case show?",
+"why": "About one in nine associations was still active six years later.",
+"opts": [
+{
+"t": "Well-organized groups can still fade when policy changes around them",
+"ok": true
+},
+{
+"t": "Associations always last",
+"ok": false
+},
+{
+"t": "Selling bed nets is the answer",
+"ok": false
+},
+{
+"t": "Care Groups cannot work in Rwanda",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Which of these helps Care Groups continue?",
+"why": "Tired volunteers stop.",
+"opts": [
+{
+"t": "Light work for volunteers",
+"ok": true
+},
+{
+"t": "Twenty-five households for each volunteer",
+"ok": false
+},
+{
+"t": "Payment during the project",
+"ok": false
+},
+{
+"t": "No contact with the health facility",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What should volunteers be told at the start?",
+"why": "Honesty at the start prevents disappointment at the end.",
+"opts": [
+{
+"t": "That the project will train them and will then leave",
+"ok": true
+},
+{
+"t": "That the project is permanent",
+"ok": false
+},
+{
+"t": "That they will be hired later",
+"ok": false
+},
+{
+"t": "Nothing about the future",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What does a Ministry of Health need in order to support Care Groups?",
+"why": "This is the condition most often missing.",
+"opts": [
+{
+"t": "A person with time for it: a new post, or part of a community health worker's time",
+"ok": true
+},
+{
+"t": "A new hospital",
+"ok": false
+},
+{
+"t": "A vehicle for each volunteer",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "How can a savings group help?",
+"why": "Keep the two separate, each with its own time and rules.",
+"opts": [
+{
+"t": "It gives women a further reason to keep meeting, beside the Care Group",
+"ok": true
+},
+{
+"t": "It replaces the health lesson",
+"ok": false
+},
+{
+"t": "It pays the volunteers a salary",
+"ok": false
+},
+{
+"t": "It cannot help",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "Why train experienced volunteers to train new ones?",
+"why": "The manual suggests this for the second half of a project.",
+"opts": [
+{
+"t": "So that a group can replace a member without outside help",
+"ok": true
+},
+{
+"t": "To reduce the number of volunteers",
+"ok": false
+},
+{
+"t": "To end the meetings",
+"ok": false
+},
+{
+"t": "To replace the CHW at once",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "When should government health workers begin to lead Care Groups, if they are to take them over?",
+"why": "What they have done alongside the project, they can go on doing.",
+"opts": [
+{
+"t": "From the middle of the project, alongside the project's CHWs",
+"ok": true
+},
+{
+"t": "On the last day",
+"ok": false
+},
+{
+"t": "A year after the project ends",
+"ok": false
+},
+{
+"t": "Never",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "What should happen in each community at the end of a project?",
+"why": "Celebrate what was achieved, and say what happens next.",
+"opts": [
+{
+"t": "A public ceremony, and a clear word on who the volunteers now turn to",
+"ok": true
+},
+{
+"t": "Nothing",
+"ok": false
+},
+{
+"t": "The registers are burned",
+"ok": false
+},
+{
+"t": "The volunteers are dismissed",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.11"
+],
+"q": "A government worker can lead a group once a month and not twice. What should the project do?",
+"why": "Adjust the program to what the health service can carry.",
+"opts": [
+{
+"t": "Accept a monthly meeting. A lighter program that lasts is better than a full one that stops",
+"ok": true
+},
+{
+"t": "Insist on twice a month",
+"ok": false
+},
+{
+"t": "Give up on the handover",
+"ok": false
+},
+{
+"t": "Pay the worker a top-up",
+"ok": false
+}
+],
+"lesson": "m15-l8",
+"paths": [
+"M",
+"N"
+]
 }
 ]

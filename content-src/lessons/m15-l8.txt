@@ -1,0 +1,223 @@
+comps: 15.11
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 16 with its handout (what sustainability means; three kinds of thing that can last; the parts of Care Groups that might continue; examples from Burundi, Rwanda and Mozambique; savings groups; preparing communities for the end of a project).
+source: CBIO Lecture Transcripts, Lecture 10, 29:45 to 45:12 (Tom Davis, Henry Perry and colleagues): two follow-up studies in Mozambique; not overworking volunteers; why volunteers are not paid; items supplied by government and handed out by volunteers; telling volunteers from the start that the project will leave; a Ministry needs someone with time to support Care Groups; mothers enter and leave the groups continually.
+source: Lessons m15-l3 and m19-l1 of this course.
+unverified: The manual was read through a reading tool, in parts and in paraphrase. To check: in Burundi, Ministry of Health staff and community health workers led Care Groups in place of project staff with similar results; in Rwanda, Care Groups became 202 associations of which 23 (11 percent) were active six years after the project; in Mozambique, volunteers' reporting continued where a trained data manager stayed.
+unverified: The Mozambique follow-up findings (93 percent of volunteers still visiting after about two and a half and four and a half years) are as told in Lecture 10. The published studies, and the paper by Cornish and others (2019) named in the course framework, were not read.
+unverified: The list of six conditions that help Care Groups continue was assembled for this lesson from the manual's Lesson 16 and Lecture 10. Neither source gives such a list.
+unverified: The cases in the practice and the knowledge check are invented.
+
+== intro | Welcome back
+V: icon | guide
+* What can last: practices, people, activities
+* What the evidence shows
+* Six conditions that help
+* Preparing from the first day
+N: Welcome back. This is the last lesson of the Care Groups module.
+A project lasts a few years. Children will be born in these villages for generations. So the question is fair: when the project has gone, what remains?
+Managers who completed Module 19 have looked at handover for a whole program. This lesson asks the question for Care Groups. You will see what can last, what the evidence shows, the conditions that help, and how to prepare for the end from the first day.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project with Care Groups will close in one year. Which step is most likely to help the groups continue?
+MCQ[15.11]: A project will close in a year. Which step is most likely to help its Care Groups continue?
++ Having government health workers lead some Care Groups now, alongside the project's CHWs
+- Paying volunteers a bonus in the final month
+- Telling the volunteers on the last day
+- Doubling the number of lessons
+! What the health service has already done alongside the project, it can go on doing. A bonus ends with the project.
+
+== teach | What can last
+V: steps | Practices in the home: breastfeeding, handwashing, seeking care ; Changes in the community: what is normal, who is respected, who helps whom ; Activities: visits, meetings, new lessons, reports
+| What might continue | Depends mainly on |
+| Families go on with the practices | The families |
+| Volunteers go on visiting their neighbors | The volunteers |
+| Care Groups go on meeting | The volunteers, and someone to lead |
+| New lessons arrive | The health service or another program |
+| Volunteers are observed and supported | The health service |
+| Births and deaths are reported | Volunteers, and someone who receives the reports |
+| New mothers join | The volunteers |
+N: The manual begins by asking what we mean. It names three kinds of thing that can last.
+The first is practices in the home. Mothers who breastfeed only, wash hands with soap, and seek care at a danger sign. If these continue, the main purpose has been met, whatever happens to the groups.
+The second is change in the community. What is thought normal for a mother to do. The standing of the women who served. The habit of neighbors helping one another.
+The third is the activities themselves: visits, meetings, new lessons, supervision, reports.
+The table lists what might continue and on whom each part mainly depends. Look down the right-hand side. Some parts depend only on families and volunteers. These are the most likely to last. Others need someone from outside the village: a person to lead meetings, to bring new lessons, to receive reports. These last only if someone takes them up.
+So "will Care Groups be sustained?" is not one question. Ask it for each line.
+One feature works in your favor. Care Groups renew themselves. Women join when they become pregnant and leave as their children grow. The group does not depend on any one set of mothers.
+
+== teach | What the evidence shows
+V: bars | Mozambique: volunteers still visiting monthly, years later = 93 ; Rwanda: associations still active after six years = 11 | percent
+* Mozambique: most volunteers still at work years later
+* Burundi: Ministry staff led groups with similar results
+* Rwanda: few groups survived a change of policy
+N: What has actually happened after projects ended? The sources give several cases, and they do not all point the same way.
+Mozambique. Tom Davis describes two studies. One team went back about two and a half years, and again about four and a half years, after a project had closed. Ninety-three of every hundred volunteers were still visiting mothers at least once a month, and the practices were holding. A second study in another province found much the same.
+Burundi. In one project, staff of the Ministry of Health and its community health workers led the Care Groups in some areas, in place of project staff. The results were similar to those in areas led by the project. The organization had first spent time building up the district health office.
+Rwanda. A project turned its Care Groups into two hundred and two formal associations, which saved money together and sold bed nets. After the project, a change in national policy made the volunteers' work harder. Six years later, twenty-three of the associations were still active: about one in nine.
+Mozambique again. Volunteers' reports of births and deaths went to village health committees and to health facilities. Reporting continued where the trained person who received the data stayed in post. It faded where Ministry staff changed.
+The lesson of these cases is that volunteers will often go on, and that what surrounds them decides how long.
+
+== teach | Six conditions that help
+V: steps | 1. The work stays light ; 2. Volunteers were never paid ; 3. They were told from the start that the project would leave ; 4. Someone in the health service has time to support them ; 5. They stay linked to the health facility ; 6. The community values and recognizes them
+* The first three are in the program's hands from the first day
+* The last three need partners
+N: From the manual and from the experience shared in the lectures, this course draws six conditions.
+One. The work stays light. A small number of neighbors, a few hours a week. Where families are under great pressure to earn, make the groups smaller still. Tired volunteers stop.
+Two. Volunteers were never paid. What was never paid can go on unpaid.
+Three. They were told the truth from the start. Tom Davis's words to volunteers: we will train you to do this, and then we will leave.
+Four. Someone in the health service has time to support them. Dr. Perry is clear that Care Groups need a person whose job this is: a new post, or part of a community health worker's time. Governments have found that hard, and it is the condition most often missing.
+Five. They stay linked to the health facility. The nurse knows them. Their referrals are received. In Kenya the government supplies items such as water treatment tablets and bed nets, and volunteers hand them out. A Ministry can return to trained volunteers with a new subject whenever it has one.
+Six. The community values them. Leaders know who they are. Their work is spoken of in public.
+The first three are in the program's hands from the first day. The last three need partners, and take years to build.
+
+== teach | Other supports
+V: compare | Helps: A savings group that meets beside the Care Group, Rewards from the health system for results that Care Groups produce, Volunteers trained to train new volunteers || Does not help: Turning the Care Group into a business, Tasks added until the work is a job, A second system of records that no one will keep
+* A savings group can keep women meeting
+* Keep the health lesson and the savings separate
+N: The manual mentions some further supports.
+Savings groups. In Burundi, well-established Care Groups invited their members to form savings groups, which met just before or after the Care Group meeting. Women have a reason to keep meeting, and gain something for their households. The two are kept separate: the savings group has its own rules and its own time. In Kenya, a colleague reports, some Care Group women began savings circles of their own, without being asked.
+Rewards within the health system. Some countries pay health facilities or communities for results, such as more births at the health center. Where those results are the ones Care Groups promote, the system has its own reason to support the groups.
+Volunteers who train volunteers. In the second half of a project, the manual suggests training experienced volunteers to prepare new ones. Then a group can replace a member without outside help.
+Some things do not help. Turning the Care Group itself into a business, so that the health lesson is crowded out. Adding tasks until the work is a job. Building a separate system of records that no one will keep after the project.
+The Rwanda case is a reminder that a group can be well organized and still falter when the rules around it change. Keep the health office close, so that changes of policy are known early.
+
+== teach | Preparing from the first day
+V: steps | At the start: say when the project will end ; Throughout: work with the health service, not beside it ; From the middle: government workers co-lead some groups ; In the second half: volunteers learn to train new volunteers ; At the end: a public ceremony, and a clear word on who to turn to
+* The ending is planned, not discovered
+* Celebrate what was achieved, in public
+N: Put this in order of time.
+At the start, say when the project will end. Say it to leaders, to the health office and to every Care Group. Repeat it each year.
+Throughout, work with the health service. Hold Care Group meetings at or near the health facility when you can. Invite the nurse. Share the reports. Use the Ministry's own messages and materials where they exist.
+From the middle of the project, ask government health workers to lead some groups together with your CHWs. See what they can manage beside their other duties, and adjust. A group that meets monthly with a government worker may last. A group that needs a meeting every two weeks from a worker who has no time will not.
+In the second half, train experienced volunteers to train new ones.
+At the end, hold a ceremony in each community. Give the certificates. Let mothers and leaders say in public what has changed. The manual suggests collecting these testimonies. And tell everyone plainly who the volunteers now report to, and who will bring the next lesson.
+Talk with your own staff as well. The manual notes that communities, and staff, feel uncertain as an end approaches. It is better spoken of than left unsaid.
+Then, if you can, go back after a year or two, and count.
+
+== practice | Practice: what depends on whom?
+V: icon | question
+N: A project has ended. Sort each part of the Care Group work by whom it mainly depends on.
+SORT[15.11]: After the project: on whom does each part mainly depend?
+@ Families and volunteers | Someone in the health service
+A: Mothers go on washing hands with soap
+A: Volunteers go on visiting their neighbors
+A: Newly pregnant women join a volunteer's group
+B: New lessons and pictures arrive
+B: Volunteers are observed and coached
+B: Reports of births and deaths are received and used
+! Parts that depend only on families and volunteers are the most likely to last. The others last only if someone takes them up.
+MCQ[15.11]: Which condition is most often missing when Care Groups fade after a project?
++ A person in the health service with time to support the groups
+- Volunteers willing to continue
+- Mothers willing to listen
+- Flip charts
+! Governments have found it hard to give a worker's time to this.
+MCQ[15.11]: Why do Care Groups renew themselves?
++ Women join when they become pregnant and leave as their children grow
+- Volunteers are replaced each year by the project
+- The government appoints new members
+- They do not
+! The group does not depend on one set of mothers.
+
+== practice | Practice: the last two years
+V: scene | meeting
+N: You manage a project with 40 Care Groups. Two years remain. The district has 15 government community health workers. Choose what you do.
+SCEN[15.11]: Two years to go
+# start: You meet the district health officer. :: District health officer :: "Our community health workers are busy. But the volunteers are useful to us. What do you propose?"
+> "Let us try it in a few places first. Could five of your workers each lead one Care Group this year, with our CHW beside them, meeting once a month? We will see what they can manage." -> trial
+> "At the end of the project we will hand all 40 groups to your 15 workers." -> all
+# all (bad): Too much, too late :: On the last day each government worker is given nearly three groups she has never met, on top of her other duties. Within a few months most groups have no one to lead them.
+# trial: After six months, four of the five groups are meeting regularly. The government workers say that twice a month would be too much, and that monthly works. :: District health officer :: "Monthly, then. But who writes the lessons when you have gone?"
+> "Let us use your Ministry's own messages for the lessons from now on, so that your workers already have them. And our experienced volunteers will learn to train new volunteers." -> good
+> "We will leave behind our full set of 60 lessons and the project's report forms." -> forms
+# forms (bad): Materials no one owns :: The lessons do not match the Ministry's messages, and the forms do not match its reports. They stay in a cupboard.
+# good (good): A lighter program that the district runs :: In the second year, each government worker leads two groups monthly, using the Ministry's messages. Groups far from any government worker are led by experienced volunteers, who meet the nurse every quarter. Each community holds a ceremony, and everyone knows who to turn to.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if the government has no community health workers at all? || Then the link is with the nurse at the health facility. Ask whether Care Group leaders can meet her every month or quarter, to report and to receive one message. Train strong volunteers to lead their own groups.
+W: What if volunteers ask to be paid by the government after the project? || Be honest that this is unlikely, and that you cannot promise it. Remind them of what was said at the start. Work on the things that can last: recognition, the link with the health facility, and a savings group if they want one.
+W: What if another project arrives and wants to use the volunteers for a different purpose? || Welcome it if the work stays light and the women agree. Help the new project understand the criteria: no more than fifteen households, short meetings, no payment that will end.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[15.11]: Which three kinds of thing can last after a project, according to the manual?
++ Practices in the home, changes in the community, and activities
+- Vehicles, offices and salaries
+- Reports, budgets and audits
+- Nothing can last
+! If the practices continue, the main purpose has been met.
+MCQ[15.11]: What did the follow-up studies in Mozambique find?
++ Most volunteers were still visiting mothers at least monthly, years after the projects ended
+- All groups had stopped within a month
+- Volunteers were being paid by the government
+- The practices had been forgotten
+! Tom Davis reports 93 percent still visiting.
+MCQ[15.11]: What happened in Burundi when Ministry staff and community health workers led Care Groups?
++ Results were similar to those in areas led by project staff
+- The groups failed at once
+- Volunteers refused to attend
+- It was never tried
+! The organization had first built up the district health office.
+MCQ[15.11]: What does the Rwanda case show?
++ Well-organized groups can still fade when policy changes around them
+- Associations always last
+- Selling bed nets is the answer
+- Care Groups cannot work in Rwanda
+! About one in nine associations was still active six years later.
+MCQ[15.11]: Which of these helps Care Groups continue?
++ Light work for volunteers
+- Twenty-five households for each volunteer
+- Payment during the project
+- No contact with the health facility
+! Tired volunteers stop.
+MCQ[15.11]: What should volunteers be told at the start?
++ That the project will train them and will then leave
+- That the project is permanent
+- That they will be hired later
+- Nothing about the future
+! Honesty at the start prevents disappointment at the end.
+MCQ[15.11]: What does a Ministry of Health need in order to support Care Groups?
++ A person with time for it: a new post, or part of a community health worker's time
+- A new hospital
+- A vehicle for each volunteer
+- Nothing
+! This is the condition most often missing.
+MCQ[15.11]: How can a savings group help?
++ It gives women a further reason to keep meeting, beside the Care Group
+- It replaces the health lesson
+- It pays the volunteers a salary
+- It cannot help
+! Keep the two separate, each with its own time and rules.
+MCQ[15.11]: Why train experienced volunteers to train new ones?
++ So that a group can replace a member without outside help
+- To reduce the number of volunteers
+- To end the meetings
+- To replace the CHW at once
+! The manual suggests this for the second half of a project.
+MCQ[15.11]: When should government health workers begin to lead Care Groups, if they are to take them over?
++ From the middle of the project, alongside the project's CHWs
+- On the last day
+- A year after the project ends
+- Never
+! What they have done alongside the project, they can go on doing.
+MCQ[15.11]: What should happen in each community at the end of a project?
++ A public ceremony, and a clear word on who the volunteers now turn to
+- Nothing
+- The registers are burned
+- The volunteers are dismissed
+! Celebrate what was achieved, and say what happens next.
+MCQ[15.11]: A government worker can lead a group once a month and not twice. What should the project do?
++ Accept a monthly meeting. A lighter program that lasts is better than a full one that stops
+- Insist on twice a month
+- Give up on the handover
+- Pay the worker a top-up
+! Adjust the program to what the health service can carry.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 15 has the six conditions and the steps for preparing the end of a project.
+This is the end of Module 15 for managers, nurses and supervisors. Unit test 6 follows. The team study guide helps you plan your own Care Groups.
