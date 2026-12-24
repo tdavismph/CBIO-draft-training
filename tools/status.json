@@ -294,5 +294,11 @@
  },
  "m18-c1": {
   "status": "checked"
+ },
+ "mod18": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done",
+  "bank": "done"
  }
 }

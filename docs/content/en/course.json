@@ -1696,6 +1696,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m18.html",
+"title": "Job aid, Module 18: Reviewing deaths and coverage",
+"kind": "jobaid"
+},
+{
 "file": "roleplay-1-first-community-meeting.html",
 "title": "Role-play kit 1: The first community meeting",
 "kind": "roleplay"
@@ -1783,6 +1788,11 @@
 {
 "file": "study-m17.html",
 "title": "Team study guide, Module 17: Supervision and quality",
+"kind": "study"
+},
+{
+"file": "study-m18.html",
+"title": "Team study guide, Module 18: Reviewing deaths and coverage",
 "kind": "study"
 }
 ],
@@ -2002,5 +2012,5 @@
 ]
 }
 ],
-"version": "81c87c8297"
+"version": "0f7d56c045"
 }

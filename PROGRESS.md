@@ -165,7 +165,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 18: Data review (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
