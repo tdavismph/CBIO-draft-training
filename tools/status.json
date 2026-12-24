@@ -347,11 +347,12 @@
   "bank": "done"
  },
  "m12-l1": {
-  "status": "built"
+  "status": "checked"
  },
  "mod12": {
   "plan": "done",
   "jobaid": "done",
-  "guide": "done"
+  "guide": "done",
+  "bank": "done"
  }
 }
