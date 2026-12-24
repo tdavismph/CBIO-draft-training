@@ -11,7 +11,7 @@ const args = process.argv.slice(2), wrong = args.includes('--wrong'), all = args
 const course = JSON.parse(fs.readFileSync('docs/content/en/course.json', 'utf8'));
 let ids = args.filter(a => !a.startsWith('--'));
 if (all) ids = course.modules.flatMap(m => m.lessons).filter(l => l.built).map(l => l.id).concat(course.values ? ['values'] : []);
-const browser = await chromium.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', args: ['--no-sandbox'] });
+const browser = await chromium.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', args: ['--no-sandbox', '--disable-background-networking', '--disable-sync', '--disable-component-update', '--no-first-run'] });
 const log = [];
 async function answer(page, box, a, bad) {
   const t = a.type;
@@ -44,7 +44,7 @@ async function answer(page, box, a, bad) {
 }
 for (const id of ids) {
   const L = JSON.parse(fs.readFileSync(`docs/content/en/lessons/${id}.json`, 'utf8')), acts = L.slides.flatMap(s => s.acts || []);
-  const role = L.kind === 'chw' ? 'C' : (L.paths.includes('N') ? 'N' : 'M');
+  const role = L.kind === 'chw' ? 'C' : (process.env.ROLE || 'M');
   const ctx = await browser.newContext({ viewport: L.kind === 'chw' ? { width: 390, height: 800 } : { width: 1200, height: 900 }, hasTouch: L.kind === 'chw' });
   const page = await ctx.newPage(), errs = [];
   page.on('console', m => { if (m.type() === 'error' && !/favicon|\.mp3|404/.test(m.text())) errs.push(m.text()); });

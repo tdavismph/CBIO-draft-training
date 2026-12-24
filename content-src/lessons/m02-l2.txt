@@ -1,0 +1,231 @@
+comps: 2.4, 2.5, 2.6
+source: CBIO Lecture Transcripts, Lecture 06 (Henry Perry), 00:36 to 18:37 (Matlab; BRAC's two kinds of community health worker; BRAC's tuberculosis work).
+source: CBIO Lecture Transcripts, Lecture 04, 22:30 (Ethiopia's health extension program) and Lecture 09, 00:04 to 06:09 (a fall in mortality does not prove the program caused it; comparison areas; documenting services and coverage; live births and stillbirths).
+source: Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach. Working paper, November 2024. "Discussion" (elements of CBIO at scale in Bangladesh, Ethiopia, Brazil and Costa Rica; Muso in Mali; the MAHAN Trust in India; CBIO never applied in more than 140,000 people).
+source: Shanklin D, Sillan D. The Census-Based, Impact-Oriented Methodology: A Resource Guide. 2005. Chapter 8, "Attributing mortality impact to your health program", pages 81 to 83 (comparison group; other projects; local and national data; trends within the program).
+source: The Values Behind CBIO+ (project essay), section 2, citing Lecture 08 (few programs measure deaths seriously).
+source: Lesson m02-l1 and its sources (Guatemala registration problem; Gaza registers and survey).
+unverified: Matlab visit intervals ("every two weeks in the 1960s, every three months now") and population sizes (about 100,000 in each area) are as stated from memory by the speaker in Lecture 06.
+unverified: BRAC figures (work reaching "well over 100 million people"; six weeks of training for the first kind of worker; a tenth-grade education for the salaried worker) are as stated by the speaker in Lecture 06 and were not checked against BRAC publications.
+unverified: The worked scenario figures (a program area falling from 90 to 60 while the national rate falls from 85 to 70) are invented for teaching.
+
+== intro | Welcome back
+V: icon | guide
+* The same principles across whole countries
+* Why a fall in deaths is not yet proof
+* Four ways to make a claim believable
+* Arguing for or against measuring deaths
+N: Welcome back. In the last lesson you saw results from projects in Bolivia, Guatemala, Liberia, Kenya, Mozambique and Haiti. You learned the usual size of effect: a third to a half fewer deaths of children under five. And you learned to ask which level of result a report gives: services counted, coverage, or impact.
+Those projects were small. The largest served about 140,000 people. So this lesson asks two further questions.
+First, can the principles work across a whole country? You will look at Bangladesh and Ethiopia, and more briefly at other places.
+Second, how do you judge a claim? Deaths of children are falling in most countries. When they fall in a program area, how much of the fall is due to the program? You will learn four ways to make a claim believable, and you will practise judging some claims.
+
+== try | Try it first
+V: bars | Program area, start = 90 ; Program area, five years later = 60 ; Whole country, start = 85 ; Whole country, five years later = 70 | deaths under five per 1,000 live births
+N: Try this first. A program registered every birth and death for five years. Under-five mortality in its area fell from 90 to 60 per 1,000 live births. Over the same years, the national rate fell from 85 to 70. The program's report says: "Our program reduced under-five mortality by a third." Is this a fair statement?
+MCQ[2.5]: The program area fell from 90 to 60 per 1,000. The country fell from 85 to 70. The report says, "Our program reduced under-five mortality by a third." Is this fair?
++ Not as written. Mortality fell faster than in the country, which fits the program having an effect, but part of the fall would probably have happened anyway.
+- Yes. The rate fell by a third, so the program reduced it by a third.
+- No. Because the national rate also fell, the program had no effect at all.
+- It cannot be judged, because program data and national data can never be compared.
+! The area fell by 30 points and the country by 15. Some of the area's fall is likely due to changes happening everywhere. A fair report says that mortality fell by a third, faster than nationally, and describes the services and coverage that could explain the difference.
+
+== teach | Matlab: sixty years of visiting every home
+V: icon | chw ; calendar
+* A research area in rural Bangladesh since the 1960s
+* Women health workers visit every home and register births and deaths
+* An area with visits is compared with an area with usual services
+N: Matlab is a rural area of Bangladesh. It has been a health research site since the 1960s. Dr. Perry describes what was built there.
+Local women were trained as community health workers. Each one visited every home in her area on a regular round. She offered family planning. She also gave basic care for mothers and children at home, including care in pregnancy. At every visit, births and deaths were registered.
+The site was divided in two. In one area, of about 100,000 people, the workers made these visits. A second area of about the same size had only the usual government services. So the two could be compared, year after year.
+The results shaped world policy. The family planning work was so successful that it was taken across the whole country. And the infant mortality rate stayed clearly lower in the visited area than in the comparison area for many years.
+Dr. Perry adds two points. The visits have become less frequent over time, from every two weeks to every three months, but every home is still visited and vital events are still recorded. And the gap between the two areas has narrowed. Government services improved, and the comparison area caught up. He calls this an example of priorities changing over time. The site is now used to test work on long-term diseases of adults.
+
+== teach | BRAC: every home, across a country
+V: cascade | Salaried worker with ten years of schooling ; Supports several local workers with six weeks of training ; Each local worker visits every home in her area
+* Bangladesh's largest organization built home visiting at national scale
+* Two kinds of worker, one supporting the other
+* Home visits also find tuberculosis
+N: BRAC began in Bangladesh in 1972 and became the largest non-governmental organization in the world. Early on, Dr. Perry says, it set up a system of community health workers visiting every home on a regular basis.
+BRAC uses two kinds of worker. The first is a local woman with about six weeks of training. She is not salaried and earns a small income from her work. She visits the homes around her. The second is a salaried woman with ten years of schooling. Her job is to support a number of the local workers. When a local worker finds a pregnant woman, the salaried worker follows up.
+This is close to the structure you met in Module 1: many local women who each know a few households, supported by fewer paid workers.
+BRAC's tuberculosis work shows what such a system can do. At a home visit the worker asks whether anyone has coughed for two weeks or more. If so, a sample is collected and sent for testing, and treatment follows. Dr. Perry says this now covers well over 100 million people. He describes it as a disease control program joined to a community-based primary health care system. In the terms of Module 1, a disease-oriented program is carried by a community-oriented one.
+
+== teach | Ethiopia and other countries
+V: icon | houses ; clipboard
+* Ethiopia: paid government workers visit every home
+* Homes are numbered and each has a family folder
+* Brazil and Costa Rica have visited every home for decades
+N: Ethiopia built a government program on the same idea. Dr. Perry says its health extension program rests on the principle of visiting every home, with a health extension worker paid and supported by the government.
+The working paper on CBIO adds detail. In Ethiopia, homes are numbered. A family health folder is made for each home and kept at the local health post. The health extension workers take the folders when they visit, and they aim their visits at the homes that most need a service, such as an immunization or a family planning follow-up. Registration of births and deaths by these workers on mobile devices is now being expanded.
+The paper lists other examples. All homes have been mapped and listed in the poor city neighborhoods of Bangladesh where BRAC works. Visiting every home on a regular round has gone on for decades, at national scale, in Brazil and in Costa Rica as well as Bangladesh.
+The paper is also honest about the limit. No country has yet applied all the CBIO principles together at scale. In particular, the repeated community diagnosis, with priorities reset every few years, has not been done at scale. The full method has never been used in a population larger than 140,000, and it needs five to ten years to show its full effect.
+
+== teach | A fall in deaths is not yet proof
+V: icon | down ; question
+* Deaths of children are falling in most countries
+* Other changes can lower deaths: roads, schooling, a new vaccine, better harvests
+* Counting can also change
+N: Now the second question. Dr. Perry puts it plainly in the lectures. Mortality falling in your program area does not necessarily mean that your program caused the fall.
+There are three reasons to be careful.
+First, deaths are falling almost everywhere. In Bolivia, for example, mortality was falling across the country while the Montero program ran. Part of any local fall may be part of the national trend.
+Second, other things change in a program area. A road is built. More girls stay in school. The government adds a vaccine. Harvests are good for three years. Each of these can lower deaths.
+Third, the counting itself can change. You met this in the last lesson. In Guatemala, registration of deaths was incomplete at the start, so the first rates were too low and no fall could be shown. The opposite can also happen. If a program counts carefully at the start and less carefully later, deaths will seem to fall when they have not.
+A trial in which communities are chosen by chance to receive a program or not would settle the matter. Such trials are rarely possible for a working program, and it would be wrong to hold back services only to have a comparison. So programs use other ways to make their case.
+
+== teach | Four ways to make a claim believable
+V: steps | Compare with a similar area ; Compare with local and national trends ; Show the services and coverage that could explain the fall ; Follow your own rates and causes year by year
+* No single method is proof
+* Together they make a claim plausible
+N: The CBIO manual and Dr. Perry describe several ways to strengthen a claim. Here are four.
+One. Compare with a similar area that did not have the program. The services in that area continue as usual and are recorded. The two areas should be alike in other ways. This is what the Bolivia study of 1992 and 1993 did, and what Matlab has done for decades.
+Two. Compare with local and national figures. Did deaths fall faster in your area than in the district or the country? The manual calls this quick and useful, but weaker, because national data are collected in a different way.
+Three. Show the services and coverage. Dr. Perry says that if you cannot measure deaths in a comparison area, the least you can do is document the services you gave and the rise in coverage, and show that they fit the fall in deaths. If pneumonia deaths fell, did care-seeking for pneumonia rise?
+Four. Follow your own rates and causes over time. Look year by year. Do changes in a service match changes in deaths from the cause that service addresses?
+None of these is proof. Dr. Perry uses the word plausibility, which means that a claim is reasonable and fits everything else we know. He compares it to smoking and lung cancer. No trial ever assigned people to smoke, yet the evidence became so strong that the cause is accepted.
+
+== teach | Check the count before you compare
+V: icon | clipboard ; check
+* Is every death found, including newborns?
+* Are live births and stillbirths told apart?
+* Has a second method been used to check?
+N: Before comparing rates, check that the count can be trusted. Three questions help.
+Is every death found? The deaths most often missed are those of newborns in the first days of life. A program that hears of few newborn deaths should doubt its count before it celebrates.
+Are live births and stillbirths told apart? Dr. Perry stresses this. Mortality rates are based on live births. A baby who moved or breathed after birth was born alive, even if the baby died seconds later. Families may not see the difference as important. For the figures it matters a great deal, and staff need to understand it.
+Has anyone checked with a second method? The Gaza project in Mozambique did this. Its volunteers' registers showed a 62 percent fall in under-five mortality. An outside survey of women's birth histories showed 42 percent. The program could then report with more confidence that a large fall had happened, and give both figures.
+A program that shows its doubts is more believable than one that reports only its best number.
+
+== teach | Should every project measure deaths?
+V: compare | Reasons to measure: It shows whether fewer people are dying; It shows who is being missed; Each death reviewed teaches the program; Staff and communities see the result of their work || Reasons for caution: It needs complete registration, which takes work; Small populations give unsteady rates; Where deaths are already rare there is little to measure; A fall is not proof that the program caused it
+* The answer depends on the setting
+* A manager should be able to argue both sides
+N: Should your project measure deaths? Managers are asked to defend this choice, so you should know both sides.
+The case for measuring is strong where many mothers and children die. Counting deaths shows whether fewer people are dying, which is the purpose of the work. It shows who is being missed. Each death that is reviewed teaches the program something about its own gaps. And staff and communities can see the result of their effort. Dr. Perry says he has seen few programs go beyond coverage to measure deaths seriously, and that this is a weakness of the field.
+There are honest reasons for caution. Complete registration takes work, and an incomplete count misleads. In a small population the rates move up and down by chance, as you will see in Module 8. Where deaths are already rare, there is little to measure, and other measures such as nutrition or control of blood pressure may serve better. And a fall, once measured, still has to be explained with care.
+The Liberia project chose not to register deaths and reported coverage with a model's estimate. The Kenya project registered deaths from the start. Both choices were stated openly. That openness is what a reader needs most.
+
+== practice | Practice: judge the claim
+N: Now practise. Read each claim and choose the best judgment.
+MCQ[2.5]: A program reports: "Under-five mortality in our area fell from 80 to 50 per 1,000 in four years. In the next district, with similar villages and no program, it fell from 82 to 74." What makes this claim stronger than a report of the program area alone?
++ A similar comparison area shows how much mortality fell without the program
+- The program area's first figure was lower than the comparison area's
+- Both areas used different counting methods
+- The comparison area proves the program caused the whole fall
+! The comparison area fell by 8 points and the program area by 30. A similar area without the program is the first of the four ways to make a claim believable. It still is not proof, because the two areas may differ in other ways.
+
+MCQ[2.5]: A program reports that newborn deaths fell by half in two years. In the same two years, the staff who used to visit every new mother in the first week were reduced, and most births are now reported weeks late. What is the most likely explanation?
++ Fewer newborn deaths are being found, so the count has fallen while the deaths may not have
+- Reducing visits to new mothers saved newborn lives
+- Late reporting of births always lowers real mortality
+- The program has solved the problem of newborn deaths
+! When the method of counting weakens, deaths seem to fall. Newborn deaths in the first days are the easiest to miss. Check the count before comparing rates.
+
+SORT[2.5]: A program wants to credit a fall in child deaths to its work. Does each fact make the claim stronger or weaker?
+@ Makes the claim stronger | Makes the claim weaker
+A: Deaths fell faster than in a similar district without the program.
+A: Care-seeking for pneumonia rose, and pneumonia deaths fell.
+A: An outside survey found a fall of similar size.
+B: A new road to the hospital opened in the second year.
+B: Registration of newborn deaths was incomplete in the first year.
+B: The national rate fell by the same amount over the same years.
+! Comparison areas, matching coverage changes and a second method all support a claim. Other changes in the area, a changing count and an equal national fall all offer other explanations.
+
+== practice | Practice: the debate
+N: This practice is for managers. A donor's adviser doubts that your project should spend effort on registering deaths. Choose your answers. If one does not work out, go back and try another.
+SCEN[2.6|M]: The adviser's doubt
+# start: You are presenting your project plan to a donor's adviser. The plan includes registering every birth and death. The adviser raises a doubt. :: Donor's adviser :: "Your area has 20,000 people. You will see perhaps 40 child deaths a year. Why not just report coverage, as other projects do?"
+> Say that mortality measurement is required by the CBIO method, so the project must do it. -> a
+> Agree that rates from 40 deaths a year will move by chance, and explain what counting and reviewing each death gives the project that coverage cannot. -> b
+> Say that with 40 deaths the project will be able to prove its impact within one year. -> c
+# a (bad): This is not an argument. :: The adviser asked for a reason. "The method requires it" does not say what the project gains.
+# c (bad): This promises too much. :: Forty deaths a year gives an unsteady rate. One year cannot prove anything, and a fall would still need to be explained.
+# b: The adviser listens, then presses further. :: Donor's adviser :: "Fine. But if your rate falls, critics will say the whole country is improving. What will you say?"
+> Say that critics can never be satisfied, so there is no point in answering them. -> b1
+> Say that you will compare with district and national trends, show the coverage changes that fit the fall, check the count with a second method if you can, and report the limits openly. -> b2
+# b1 (bad): This gives up the argument. :: A claim that is not defended will not be believed.
+# b2 (good): The adviser supports the plan. :: You accepted the limits of small numbers. You explained that each death counted and reviewed shows who is missed and why. And you named how you would make a claim believable: comparison with wider trends, matching coverage, a second method, and open reporting.
+
+== whatif | What if?
+V: icon | question
+N: Here are three situations you may meet when results are discussed. Open each box.
+W: What if there is no similar area to compare with? || Use the other three ways. Compare with district and national trends, show the services and coverage that fit the change, and follow your own rates and causes year by year. Say in your report that there was no comparison area.
+W: What if our rate rises after the first year? || First ask whether registration improved. A rate that rises as the count becomes complete is a sign of better data. Compare later years with the first year in which you trust the count.
+W: What if a senior person wants the report to say the program "caused" the fall? || Offer wording that is true and still strong: mortality fell by this much, faster than in the district, alongside these rises in coverage. Explain that a claim which survives questioning helps the program more than one that does not.
+
+== check | Knowledge check
+draw: 5
+N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
+MCQ[2.4|M]: What do Matlab, BRAC and Ethiopia's health extension program have in common with CBIO?
++ Health workers visit every home on a regular round
+- They rely only on hospitals
+- They serve only people who register at a clinic
+- They measure results with one national survey every ten years
+! Each applies the principle of reaching every household. Matlab and BRAC are in Bangladesh, and Ethiopia's program is run by its government.
+
+MCQ[2.4|M]: In Matlab, why could researchers show the effect of home visiting on infant mortality?
++ An area with home visits was compared, year after year, with a similar area that had usual services, and deaths were registered in both
+- Every child in Bangladesh was enrolled in the study
+- Hospitals in the area reported all deaths
+- The visits were stopped every second year to see what happened
+! Matlab had an intervention area and a comparison area of about the same size, with registration of vital events.
+
+MCQ[2.4|M]: How does BRAC organize its community health workers?
++ Local women with short training visit homes, and salaried workers with more schooling support them
+- Doctors visit every home once a year
+- Volunteers work alone with no support
+- Only men are employed, and they work from clinics
+! BRAC uses two kinds of worker, one supporting the other. The structure is close to volunteers supported by paid CHWs in CBIO+.
+
+MCQ[2.4|M]: According to the working paper on CBIO, what has NOT yet been done at national scale?
++ Applying all the CBIO principles together, including the repeated community diagnosis
+- Visiting every home on a regular round
+- Numbering homes and keeping a folder for each family
+- Mapping and listing all homes in poor city neighborhoods
+! Parts of CBIO run at scale in several countries. The full method has never been used in a population larger than 140,000.
+
+MCQ[2.5]: Mortality fell in a program area. Why is that alone not proof that the program caused the fall?
++ Deaths may be falling everywhere, other things in the area may have changed, or the counting may have changed
+- Mortality can never be measured accurately
+- Programs never affect mortality
+- Only hospitals can lower mortality
+! National trends, other local changes and changes in the count are the three reasons for care that this lesson gives.
+
+MCQ[2.5]: Which of these is one of the four ways to make a claim about mortality more believable?
++ Showing the rise in services and coverage that could explain the fall
+- Reporting only the year with the lowest rate
+- Leaving out areas where deaths rose
+- Using a different way of counting each year
+! The four ways are: a similar comparison area, local and national trends, matching services and coverage, and your own rates and causes over time.
+
+MCQ[2.5]: A baby breathed for a minute after birth and then died. For mortality rates, how must this be recorded?
++ As a live birth and a death
+- As a stillbirth
+- As neither a birth nor a death
+- As a miscarriage
+! A baby who moved or breathed after birth was born alive. Rates are based on live births, so telling live births from stillbirths matters.
+
+MCQ[2.5]: What does "plausibility" mean when judging a program's effect on deaths?
++ The claim is reasonable and fits the other evidence, though it is not proved
+- The claim has been proved by a trial
+- The claim was made by a senior person
+- The claim is supported by one very good year
+! Dr. Perry says programs can rarely prove their effect. They can make it plausible with comparisons, coverage data and careful counting.
+
+MCQ[2.6|M]: Which is a sound reason for a project to measure deaths?
++ Counting and reviewing each death shows who is being missed and why
+- It guarantees that mortality will fall
+- It removes the need to measure coverage
+- It proves the program caused any fall
+! Measuring deaths shows whether the purpose of the work is being met and where the gaps are. It does not replace coverage data or prove causation.
+
+MCQ[2.6|M]: Which is an honest reason for caution about measuring deaths in a project?
++ In a small population, rates rise and fall by chance from year to year
+- Communities never agree to report deaths
+- Deaths are not related to health programs
+- Coverage data make mortality data unnecessary
+! Small numbers give unsteady rates. This is a reason to read rates carefully and to review each death, not necessarily a reason to stop counting.
+
+== jobaid | Job aid
+V: icon | book
+N: You have finished Module 2. You can state the usual size of effect, match projects to their results, and judge whether a claim about deaths is believable. The job aid for Module 2 lists the four ways to strengthen a claim and the three checks on a count.
+Module 3 is for managers. It asks whether CBIO+ fits your setting, what you need to start, and in what order to begin. Nurses and supervisors go on to Module 4, on staffing.

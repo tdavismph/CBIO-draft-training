@@ -1,0 +1,622 @@
+[
+{
+"type": "mcq",
+"comp": [
+"2.2"
+],
+"q": "What did the 1980 review of ten programs conclude about taking basic services to every household?",
+"why": "This is the usual size of effect Dr. Perry cites from the review by Gwatkin, Wilcox and Wray.",
+"opts": [
+{
+"t": "It can reduce under-five mortality by a third to a half in three to five years",
+"ok": true
+},
+{
+"t": "It has no measurable effect on deaths",
+"ok": false
+},
+{
+"t": "It ends nearly all child deaths within one year",
+"ok": false
+},
+{
+"t": "It reduces deaths only where hospitals are close by",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.2"
+],
+"q": "In the Bolivia comparison of 1992 to 1993, how did under-five mortality in CBIO areas compare with neighboring communities?",
+"why": "98.5 is a little less than half of 205.5. This fits the range of a third to a half found in the earlier review.",
+"opts": [
+{
+"t": "It was about half: 98.5 against 205.5 per 1,000 live births",
+"ok": true
+},
+{
+"t": "It was the same in both",
+"ok": false
+},
+{
+"t": "It was higher in the CBIO areas",
+"ok": false
+},
+{
+"t": "It was one hundredth of the rate in the neighboring communities",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.1"
+],
+"q": "Which project reported, as of 2018, no maternal death in more than ten years and an infant mortality rate of 3 per 1,000 live births?",
+"why": "Montero's program has run for more than three decades and came to be funded locally. Its priorities then moved to high blood pressure.",
+"opts": [
+{
+"t": "Montero, Bolivia",
+"ok": true
+},
+{
+"t": "Nimba County, Liberia",
+"ok": false
+},
+{
+"t": "Gaza, Mozambique",
+"ok": false
+},
+{
+"t": "Kisii County, Kenya",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.1"
+],
+"q": "What did the first Guatemala project (2002 to 2007) find that led to the building of birthing centers?",
+"why": "Deaths of mothers had fallen, but most women still gave birth at home, far from skilled help. The casas maternas were the response.",
+"opts": [
+{
+"t": "89 percent of births were still taking place at home",
+"ok": true
+},
+{
+"t": "Child malnutrition had risen",
+"ok": false
+},
+{
+"t": "Care Group Volunteers had stopped visiting",
+"ok": false
+},
+{
+"t": "The census had missed half the households",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.1"
+],
+"q": "In Kisii County, Kenya, what happened to the maternal mortality ratio over the project's first three years?",
+"why": "KIKOP registered births and deaths door to door, so it could measure the change. Infant mortality fell from 77 to 18 per 1,000 live births.",
+"opts": [
+{
+"t": "It fell from 1,243 to 163 per 100,000 live births",
+"ok": true
+},
+{
+"t": "It stayed the same",
+"ok": false
+},
+{
+"t": "It rose from 163 to 1,243 per 100,000 live births",
+"ok": false
+},
+{
+"t": "It could not be measured because deaths were not registered",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.1"
+],
+"q": "How was the fall in under-five mortality in the Liberia project arrived at?",
+"why": "The project chose not to record vital events. The Lives Saved Tool estimated a 63 percent fall from the coverage gains.",
+"opts": [
+{
+"t": "It was estimated by a computer model from the rise in coverage, because deaths were not registered",
+"ok": true
+},
+{
+"t": "It was measured by registering every birth and death",
+"ok": false
+},
+{
+"t": "It was taken from hospital records",
+"ok": false
+},
+{
+"t": "It was reported by community leaders",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.3"
+],
+"q": "\"Measles immunization rose from 45 percent to 97 percent.\" Which level of result is this?",
+"why": "Coverage is the share of all those in need who received the service.",
+"opts": [
+{
+"t": "Coverage",
+"ok": true
+},
+{
+"t": "Services counted",
+"ok": false
+},
+{
+"t": "Impact, measured",
+"ok": false
+},
+{
+"t": "Impact, estimated by a model",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.3"
+],
+"q": "Why does CBIO+ measure deaths and not only coverage?",
+"why": "Coverage is necessary information, but only counting deaths shows whether fewer people are dying.",
+"opts": [
+{
+"t": "Coverage can rise while deaths do not fall, if services miss those most at risk or address the wrong causes",
+"ok": true
+},
+{
+"t": "Coverage figures are always wrong",
+"ok": false
+},
+{
+"t": "Donors do not accept coverage figures",
+"ok": false
+},
+{
+"t": "Counting deaths is easier than measuring coverage",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.3"
+],
+"q": "In Gaza, Mozambique, volunteers' registers showed a 62 percent fall in under-five mortality and an outside survey showed 42 percent. What is the soundest conclusion?",
+"why": "Two different methods both found a large fall. Checking your own figures with a second method makes the result more believable, even when the sizes differ.",
+"opts": [
+{
+"t": "Mortality fell by a large amount, and the exact size is uncertain",
+"ok": true
+},
+{
+"t": "The registers were falsified",
+"ok": false
+},
+{
+"t": "The survey proves there was no fall",
+"ok": false
+},
+{
+"t": "The true fall was exactly 62 percent",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.3"
+],
+"q": "A result is described as \"a 63 percent fall in under-five mortality, estimated with the Lives Saved Tool\". What should a careful reader note?",
+"why": "A model converts coverage gains into deaths prevented. It is useful, and it is weaker than complete registration of deaths.",
+"opts": [
+{
+"t": "It is an estimate from coverage data, not a count of deaths",
+"ok": true
+},
+{
+"t": "It is the strongest possible kind of evidence",
+"ok": false
+},
+{
+"t": "It means 63 percent of children were reached",
+"ok": false
+},
+{
+"t": "It means 63 children were saved",
+"ok": false
+}
+],
+"lesson": "m02-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "What do Matlab, BRAC and Ethiopia's health extension program have in common with CBIO?",
+"paths": [
+"M",
+"N"
+],
+"why": "Each applies the principle of reaching every household. Matlab and BRAC are in Bangladesh, and Ethiopia's program is run by its government.",
+"opts": [
+{
+"t": "Health workers visit every home on a regular round",
+"ok": true
+},
+{
+"t": "They rely only on hospitals",
+"ok": false
+},
+{
+"t": "They serve only people who register at a clinic",
+"ok": false
+},
+{
+"t": "They measure results with one national survey every ten years",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "In Matlab, why could researchers show the effect of home visiting on infant mortality?",
+"paths": [
+"M",
+"N"
+],
+"why": "Matlab had an intervention area and a comparison area of about the same size, with registration of vital events.",
+"opts": [
+{
+"t": "An area with home visits was compared, year after year, with a similar area that had usual services, and deaths were registered in both",
+"ok": true
+},
+{
+"t": "Every child in Bangladesh was enrolled in the study",
+"ok": false
+},
+{
+"t": "Hospitals in the area reported all deaths",
+"ok": false
+},
+{
+"t": "The visits were stopped every second year to see what happened",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "How does BRAC organize its community health workers?",
+"paths": [
+"M",
+"N"
+],
+"why": "BRAC uses two kinds of worker, one supporting the other. The structure is close to volunteers supported by paid CHWs in CBIO+.",
+"opts": [
+{
+"t": "Local women with short training visit homes, and salaried workers with more schooling support them",
+"ok": true
+},
+{
+"t": "Doctors visit every home once a year",
+"ok": false
+},
+{
+"t": "Volunteers work alone with no support",
+"ok": false
+},
+{
+"t": "Only men are employed, and they work from clinics",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+},
+{
+"type": "mcq",
+"comp": [
+"2.4"
+],
+"q": "According to the working paper on CBIO, what has NOT yet been done at national scale?",
+"paths": [
+"M",
+"N"
+],
+"why": "Parts of CBIO run at scale in several countries. The full method has never been used in a population larger than 140,000.",
+"opts": [
+{
+"t": "Applying all the CBIO principles together, including the repeated community diagnosis",
+"ok": true
+},
+{
+"t": "Visiting every home on a regular round",
+"ok": false
+},
+{
+"t": "Numbering homes and keeping a folder for each family",
+"ok": false
+},
+{
+"t": "Mapping and listing all homes in poor city neighborhoods",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "Mortality fell in a program area. Why is that alone not proof that the program caused the fall?",
+"why": "National trends, other local changes and changes in the count are the three reasons for care that this lesson gives.",
+"opts": [
+{
+"t": "Deaths may be falling everywhere, other things in the area may have changed, or the counting may have changed",
+"ok": true
+},
+{
+"t": "Mortality can never be measured accurately",
+"ok": false
+},
+{
+"t": "Programs never affect mortality",
+"ok": false
+},
+{
+"t": "Only hospitals can lower mortality",
+"ok": false
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "Which of these is one of the four ways to make a claim about mortality more believable?",
+"why": "The four ways are: a similar comparison area, local and national trends, matching services and coverage, and your own rates and causes over time.",
+"opts": [
+{
+"t": "Showing the rise in services and coverage that could explain the fall",
+"ok": true
+},
+{
+"t": "Reporting only the year with the lowest rate",
+"ok": false
+},
+{
+"t": "Leaving out areas where deaths rose",
+"ok": false
+},
+{
+"t": "Using a different way of counting each year",
+"ok": false
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "A baby breathed for a minute after birth and then died. For mortality rates, how must this be recorded?",
+"why": "A baby who moved or breathed after birth was born alive. Rates are based on live births, so telling live births from stillbirths matters.",
+"opts": [
+{
+"t": "As a live birth and a death",
+"ok": true
+},
+{
+"t": "As a stillbirth",
+"ok": false
+},
+{
+"t": "As neither a birth nor a death",
+"ok": false
+},
+{
+"t": "As a miscarriage",
+"ok": false
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.5"
+],
+"q": "What does \"plausibility\" mean when judging a program's effect on deaths?",
+"why": "Dr. Perry says programs can rarely prove their effect. They can make it plausible with comparisons, coverage data and careful counting.",
+"opts": [
+{
+"t": "The claim is reasonable and fits the other evidence, though it is not proved",
+"ok": true
+},
+{
+"t": "The claim has been proved by a trial",
+"ok": false
+},
+{
+"t": "The claim was made by a senior person",
+"ok": false
+},
+{
+"t": "The claim is supported by one very good year",
+"ok": false
+}
+],
+"lesson": "m02-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "Which is a sound reason for a project to measure deaths?",
+"paths": [
+"M",
+"N"
+],
+"why": "Measuring deaths shows whether the purpose of the work is being met and where the gaps are. It does not replace coverage data or prove causation.",
+"opts": [
+{
+"t": "Counting and reviewing each death shows who is being missed and why",
+"ok": true
+},
+{
+"t": "It guarantees that mortality will fall",
+"ok": false
+},
+{
+"t": "It removes the need to measure coverage",
+"ok": false
+},
+{
+"t": "It proves the program caused any fall",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+},
+{
+"type": "mcq",
+"comp": [
+"2.6"
+],
+"q": "Which is an honest reason for caution about measuring deaths in a project?",
+"paths": [
+"M",
+"N"
+],
+"why": "Small numbers give unsteady rates. This is a reason to read rates carefully and to review each death, not necessarily a reason to stop counting.",
+"opts": [
+{
+"t": "In a small population, rates rise and fall by chance from year to year",
+"ok": true
+},
+{
+"t": "Communities never agree to report deaths",
+"ok": false
+},
+{
+"t": "Deaths are not related to health programs",
+"ok": false
+},
+{
+"t": "Coverage data make mortality data unnecessary",
+"ok": false
+}
+],
+"lesson": "m02-l2"
+}
+]

@@ -36,12 +36,12 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 2: The evidence (Level 1)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m02-l1 | What CBIO and CBIO+ projects have achieved | M N | not started | none |
-| m02-l2 | Programs at scale, and how to judge the evidence | M N | not started | none |
+| m02-l1 | What CBIO and CBIO+ projects have achieved | M N | checked | none |
+| m02-l2 | Programs at scale, and how to judge the evidence | M N | checked | none |
 
 ### Module 3: Fit, needs and phasing (Level 1)
 

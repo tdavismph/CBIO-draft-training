@@ -48,5 +48,17 @@
  },
  "step7": {
   "status": "in progress"
+ },
+ "m02-l1": {
+  "status": "checked"
+ },
+ "m02-l2": {
+  "status": "checked"
+ },
+ "mod02": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done",
+  "bank": "done"
  }
 }

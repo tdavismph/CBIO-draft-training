@@ -1,0 +1,212 @@
+comps: 2.1, 2.2, 2.3
+source: Perry H and co-authors. Paper 6. The Census-based, Impact-Oriented (CBIO) Approach: A Promising Methodology Ready for Mainstream Implementation. Working paper, November 2024 (CBIO Library, "2025 Working Paper on CBIO"). Sections "Antecedents" and "Experiences with the implementation of CBIO". All project figures in this lesson are from this paper unless another source is named.
+source: CBIO Lecture Transcripts, Lecture 04 (Henry Perry), 02:04 to 03:14 (Hôpital Albert Schweitzer; the 1980 review of ten programs).
+source: Shanklin D, Sillan D. The Census-Based, Impact-Oriented Methodology: A Resource Guide. 2005. Chapter 2 (Haiti figures from Berggren and co-authors 2003; Bolivia figures).
+source: Edward A and co-authors. Examining the evidence of under-five mortality reduction in a community-based programme in Gaza, Mozambique. Transactions of the Royal Society of Tropical Medicine and Hygiene 2007; 101: 814 to 822. Summary.
+source: Davis T and co-authors. Reducing child global undernutrition at scale in Sofala Province, Mozambique, using Care Group Volunteers. Global Health: Science and Practice 2013; 1(1): 35 to 51. Abstract.
+source: Sillan D. The CBIO Methodology: A Trainer's Guide. 2004. Module 1, Session B (three tiers of monitoring).
+unverified: Guatemala maternal mortality. This lesson uses the working paper's figures (270 to 90 per 100,000 live births in 2002 to 2007; 632 to 257 in Area A in 2011 to 2015). Lecture 15 gives a different pair, 524 to 221, a fall of 58 percent. The two were not reconciled.
+unverified: The working paper used is the November 2024 version. A later draft of 27 September 2026 is in the project and was not compared line by line.
+unverified: Montero: the working paper says Bolivia's national infant mortality rate "at that time" was 42 per 1,000. The lesson does not repeat the national figure because the year and source were not checked.
+unverified: The Haiti figures (68 to 47 and 186 to 66 per 1,000) are taken from the 2005 manual's summary of Berggren and co-authors 2003, not from the evaluation itself. The outline names these as the FOCAS Haiti figures.
+
+== intro | Welcome back
+V: icon | guide
+* How large an effect to expect
+* Results from Bolivia, Guatemala, Liberia and Kenya
+* Results from Care Group projects
+* Three levels of result
+N: Welcome back. In Module 1 you learned what CBIO+ is: every household known and visited, results measured, and two additions, Care Groups and community birthing centers. You compared it with programs that wait for patients and report only services.
+A manager who proposes this approach will be asked a fair question. Does it work? This module gives the evidence. In this lesson you will see what projects found when they measured. In the next lesson you will learn how to judge such evidence, because not every fall in deaths is caused by a program.
+I will give you figures from named projects. Each one comes from a published paper or report, listed in the source notes for this lesson. Where two sources disagree, the source notes say so.
+
+== try | Try it first
+V: icon | down
+N: Try this first. Make your best guess.
+In 1980, researchers reviewed all the programs in the world that had measured whether they reduced deaths of children under five. These programs took basic health services to every household. Within three to five years, by about how much had they reduced under-five deaths?
+MCQ[2.2]: Programs that took basic services to every household reduced under-five deaths within three to five years by about how much?
++ By about a third to a half
+- By about one in a hundred
+- By about one in twenty
+- By more than nine in ten
+! The 1980 review found ten such programs. Its main conclusion, as Dr. Perry reports it, was that taking basic and essential services to every household can reduce under-five mortality by a third to a half in three to five years.
+
+== teach | The starting point: ten programs
+V: icon | book
+* In 1980 only ten programs had measured their effect on child deaths
+* They reduced under-five deaths by a third to a half in three to five years
+* One was in rural Haiti
+N: In 1980 three researchers, Gwatkin, Wilcox and Wray, asked a simple question. Can health and nutrition programs reduce the deaths of young children? They looked for programs anywhere in the world that had measured this. They found only ten.
+Dr. Perry gives their main conclusion. By getting basic and essential services out to every household, these programs reduced under-five mortality by a third to a half, within three to five years.
+One program of this kind was at the Hôpital Albert Schweitzer in rural Haiti. From 1967, Warren and Gretchen Berggren ran its community health work. They used a census and house numbers that a malaria program had made, and they arranged for a community health worker to visit every household regularly. Dr. Perry visited in 1979. He reports that under-five mortality in the program's area was one quarter of the rate for Haiti as a whole.
+That visit, and the 1980 review, shaped his aim in Bolivia: to improve health in a defined area, and to show with numbers whether child deaths had fallen.
+
+== teach | Bolivia: the first CBIO sites
+V: bars | CBIO areas = 98.5 ; Neighboring comparison communities = 205.5 | deaths under five per 1,000 live births
+* Nearly every young child was registered
+* Under-five mortality was about half that of neighboring communities
+N: CBIO was developed in Bolivia from 1981, first in communities around Carabuco on the high plateau, then in the Cochabamba valley, and later in the town of Montero. Every home was mapped, numbered and visited. Births, deaths and new pregnancies were registered at the visits.
+The programs reported coverage first. Of children aged 12 to 23 months, 95 percent were registered in the program's records, 78 percent were fully immunized, and 80 percent had been weighed at least three times in the past year.
+Then came deaths. In 1992 and 1993 researchers compared two CBIO areas with neighboring communities that had only the usual government services. Under-five mortality was 98.5 deaths per 1,000 live births in the CBIO areas. It was 205.5 in the comparison communities. The CBIO areas had about half the rate, and the difference was too large to be due to chance.
+A separate study followed three Bolivian sites from 1990 to 1997. The CBIO manual reports that under-five mortality there fell from 164 to 63 per 1,000 live births over five years.
+In 1993 an expert panel reviewed this work for the United States aid agency. It judged the approach promising and recommended testing it in other places.
+
+== teach | Montero: three decades in one town
+V: icon | calendar ; down
+* The program has run for more than thirty years
+* By 2018, no maternal death in over a decade
+* Infant mortality reached 3 per 1,000 live births
+* The priorities then changed
+N: Montero is a town in the lowlands of Bolivia. The CBIO program there serves an area of about 40,000 people on the edge of the town. Most families have low incomes.
+The program began in the early 1990s and is still running. The working paper on CBIO reports two results as of 2018. There had been no death of a mother in the program area in more than ten years. And the infant mortality rate was 3 deaths per 1,000 live births. That is a rate found in rich countries.
+Two more facts matter to a manager. First, the program came to be paid for by the town government, the Ministry of Health and income earned locally. This allowed it to keep going long after the first grants ended. Second, the priorities changed. As deaths of mothers and children became rare, the program made a new community diagnosis. It found that the harm done by high blood pressure, such as heart disease and stroke, had become the leading problem. Checking blood pressure at home visits became a main activity.
+Montero shows the whole cycle at work over a long time: measure, act, measure again, and move on when the problem changes.
+
+== teach | Guatemala: from CBIO to CBIO+
+V: bars | 2002 to 2007, before = 270 ; 2002 to 2007, after = 90 ; 2011 to 2015 Area A, years 1 and 2 = 632 ; 2011 to 2015 Area A, years 3 and 4 = 257 | maternal deaths per 100,000 live births
+* First project: maternal and child deaths fell, but most births were still at home
+* Second project added birthing centers
+* Deaths of mothers fell again
+N: In 2002 the approach was taken to the highlands of Guatemala, among Maya communities far from hospitals.
+The first project ran from 2002 to 2007 and served about 62,500 people. It combined the CBIO foundation with Care Groups. The share of young children who were malnourished fell from 43 percent to 33 percent. The maternal mortality ratio fell from 270 to 90 deaths per 100,000 live births. In one district, under-five mortality fell from 57 to 26 per 1,000 live births.
+The final evaluation also found a problem. Eighty-nine percent of births were still taking place at home. This finding led the program and the communities to build birthing centers, the casas maternas.
+The second project ran from 2011 to 2015 and served about 98,000 people. It used all three parts, and it was here that the name CBIO+ was first used. In the first project area, births in a health facility rose from 16 percent to 29 percent. Stunting, which means children too short for their age, fell from 75 percent to 40 percent of children under two. The maternal mortality ratio fell from 632 in the first two years to 257 in the last two.
+One result was different. Registered under-five deaths did not fall in that area. The authors think deaths were not fully registered at the start, so the early count was too low. We return to this problem in the next lesson.
+
+== teach | Liberia and Kenya
+V: compare | Liberia, 2009 to 2013: About 140,000 people; CBIO and Care Groups; Large gains in coverage; Deaths were not registered; Fall in child deaths estimated at 63 percent by a model || Kenya, from 2018: About 36,000 people; CBIO+ with upgraded government facilities; Deaths registered door to door; Maternal mortality ratio 1,243 to 163; Infant mortality 77 to 18
+* Liberia: coverage rose sharply; the fall in deaths was estimated
+* Kenya: deaths were registered and fell
+N: Two more countries followed.
+In Nimba County, Liberia, a project ran from 2009 to 2013 with a local hospital. It served about 140,000 people, the largest population in which CBIO has been used. It combined the CBIO foundation with Care Groups. Coverage rose sharply. Use of a modern family planning method rose from 2 percent to 60 percent. Children with signs of pneumonia who were taken for care rose from 43 percent to 97 percent. Children sleeping under a treated bed net rose from 46 percent to 99 percent. Measles immunization rose from 45 percent to 97 percent.
+This project chose not to register births and deaths. So it could not measure its effect on deaths directly. Instead, analysts used a computer model called the Lives Saved Tool. The model estimates how many deaths are prevented when coverage of proven services rises. It estimated that under-five mortality fell by 63 percent.
+In Kisii County, Kenya, a project called KIKOP began in 2018 with the county Ministry of Health. It serves about 36,000 people and uses CBIO+. Government facilities were already fairly close, so they were upgraded to give care day and night, with outreach into the communities. Births and deaths were registered door to door. Over the first three years, the maternal mortality ratio fell from 1,243 to 163 per 100,000 live births, and the infant mortality rate fell from 77 to 18 per 1,000 live births.
+
+== teach | Care Group projects in Mozambique and Haiti
+V: bars | Volunteers' registers = 62 ; Independent survey = 42 | percent fall in under-five mortality, Gaza
+* Gaza: two methods, both showing a large fall
+* Sofala: fewer underweight children, at very large scale
+* Haiti: deaths fell while the national rate stayed level
+N: Care Groups have also been tested where the full CBIO foundation was not used.
+In Gaza Province, Mozambique, the organization World Relief ran a child survival project with about 2,300 volunteers. The volunteers registered births and deaths. Their registers showed a fall of 62 percent in under-five mortality. The project then asked outside researchers to check, using a survey of nearly a thousand women. The survey found a fall of 42 percent. The two methods gave different sizes, and both showed a large fall.
+In Sofala Province, Mozambique, the organization Food for the Hungry organized about 50,000 households into blocks of 12, each with a Care Group Volunteer. More than 90 percent of mothers said a volunteer had contacted them in the past two weeks. The share of young children who were underweight fell from 25.9 percent to 17.8 percent in the first area, and from 27.1 percent to 15.6 percent in the second.
+In Haiti, the CBIO manual reports results from census-based programs between 1999 and 2002. In one area under-five mortality fell from 68 to 47 per 1,000 live births. In a second, more settled area it fell from 186 to 66. Over the same years the national survey showed no change for Haiti as a whole, at about 160.
+
+== teach | Three levels of result
+V: steps | Services counted: visits made, children treated ; Coverage: the share of those in need who were reached ; Impact: deaths measured, or estimated by a model
+* Not all results in this lesson are of the same kind
+* Measured deaths are the strongest
+* A model's estimate depends on coverage data
+N: Look back at what you have just heard. The results were of different kinds. A manager should always ask which kind is being reported.
+The first level is services counted. For example, 1,378 women gave birth in the new birthing centers in Guatemala between 2009 and 2013. This tells you the service was used.
+The second level is coverage. For example, measles immunization in Liberia rose from 45 percent to 97 percent. This tells you what share of all children were reached. It needs a survey or a census.
+The third level is impact. This is the change in health itself. It comes in two forms. Deaths can be measured, by registering every birth and death, as in Bolivia and Kenya. Or the fall in deaths can be estimated by a model from the rise in coverage, as in Liberia. A measured result is stronger than an estimate, as long as the registration is complete.
+Most projects stop at the second level. CBIO+ is built to reach the third, because where many mothers and children die, the purpose of the program is that fewer of them die. Coverage can rise while deaths do not fall, if services miss the children most at risk or address the wrong causes. Only counting deaths shows whether that has happened.
+
+== practice | Practice: match the project to its result
+N: Now practise. Match each project to a result it reported. Tap a project on the left, then tap its result on the right.
+MATCH[2.1]: Match each project to a result it reported.
+Bolivia, CBIO areas and neighbors, 1992 to 1993 => Under-five mortality 98.5 against 205.5 per 1,000 live births
+Montero, Bolivia, as of 2018 => No maternal death in more than ten years
+Guatemala, 2011 to 2015, first project area => Maternal mortality ratio 632 down to 257 per 100,000 live births
+Liberia, 2009 to 2013 => Fall in under-five mortality estimated at 63 percent by a model
+Kisii County, Kenya, first three years => Infant mortality 77 down to 18 per 1,000 live births
+Gaza, Mozambique => A 62 percent fall by volunteers' registers and 42 percent by an outside survey
+! Bolivia compared CBIO areas with neighbors. Montero ran for three decades. Guatemala added birthing centers. Liberia did not register deaths, so its figure is a model's estimate. Kenya registered deaths door to door. Gaza checked its own registers with a survey.
+
+== practice | Practice: which level of result?
+N: Here is a second practice. Sort each statement by the level of result it reports.
+SORT[2.3]: Which level of result does each statement report?
+@ Services counted | Coverage | Impact
+A: 1,378 women gave birth in the birthing centers.
+A: Health workers made 14,000 home visits in the year.
+B: Children sleeping under a bed net rose from 46 percent to 99 percent.
+B: Births in a health facility rose from 16 percent to 29 percent.
+C: Infant mortality fell from 77 to 18 per 1,000 live births.
+C: The maternal mortality ratio fell from 270 to 90 per 100,000 live births.
+! Services counted are numbers of things done. Coverage is a share of all those in need. Impact is a change in health itself, such as a mortality rate.
+
+== whatif | What if?
+V: icon | question
+N: Here are three questions people raise when they hear these results. Open each box.
+W: What if someone says these are small projects? || That is true. The working paper says CBIO has never been used in a population larger than 140,000. Parts of it, such as visiting every home, run at national scale in several countries. The next lesson covers them.
+W: What if our project cannot register deaths? || Then report honestly at the level you can reach. Liberia reported coverage and a model's estimate, and said so. But consider what is lost: a project that does not count deaths cannot see whether its services are reaching the children most at risk.
+W: What if deaths seem to rise in the first years of a project? || This happened in Guatemala. When registration improves, more deaths are found, and the rate appears to rise. It is a sign that the count is becoming complete. Compare later years with a year in which registration was already good.
+
+== check | Knowledge check
+draw: 5
+N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
+MCQ[2.2]: What did the 1980 review of ten programs conclude about taking basic services to every household?
++ It can reduce under-five mortality by a third to a half in three to five years
+- It has no measurable effect on deaths
+- It ends nearly all child deaths within one year
+- It reduces deaths only where hospitals are close by
+! This is the usual size of effect Dr. Perry cites from the review by Gwatkin, Wilcox and Wray.
+
+MCQ[2.2]: In the Bolivia comparison of 1992 to 1993, how did under-five mortality in CBIO areas compare with neighboring communities?
++ It was about half: 98.5 against 205.5 per 1,000 live births
+- It was the same in both
+- It was higher in the CBIO areas
+- It was one hundredth of the rate in the neighboring communities
+! 98.5 is a little less than half of 205.5. This fits the range of a third to a half found in the earlier review.
+
+MCQ[2.1]: Which project reported, as of 2018, no maternal death in more than ten years and an infant mortality rate of 3 per 1,000 live births?
++ Montero, Bolivia
+- Nimba County, Liberia
+- Gaza, Mozambique
+- Kisii County, Kenya
+! Montero's program has run for more than three decades and came to be funded locally. Its priorities then moved to high blood pressure.
+
+MCQ[2.1]: What did the first Guatemala project (2002 to 2007) find that led to the building of birthing centers?
++ 89 percent of births were still taking place at home
+- Child malnutrition had risen
+- Care Group Volunteers had stopped visiting
+- The census had missed half the households
+! Deaths of mothers had fallen, but most women still gave birth at home, far from skilled help. The casas maternas were the response.
+
+MCQ[2.1]: In Kisii County, Kenya, what happened to the maternal mortality ratio over the project's first three years?
++ It fell from 1,243 to 163 per 100,000 live births
+- It stayed the same
+- It rose from 163 to 1,243 per 100,000 live births
+- It could not be measured because deaths were not registered
+! KIKOP registered births and deaths door to door, so it could measure the change. Infant mortality fell from 77 to 18 per 1,000 live births.
+
+MCQ[2.1]: How was the fall in under-five mortality in the Liberia project arrived at?
++ It was estimated by a computer model from the rise in coverage, because deaths were not registered
+- It was measured by registering every birth and death
+- It was taken from hospital records
+- It was reported by community leaders
+! The project chose not to record vital events. The Lives Saved Tool estimated a 63 percent fall from the coverage gains.
+
+MCQ[2.3]: "Measles immunization rose from 45 percent to 97 percent." Which level of result is this?
++ Coverage
+- Services counted
+- Impact, measured
+- Impact, estimated by a model
+! Coverage is the share of all those in need who received the service.
+
+MCQ[2.3]: Why does CBIO+ measure deaths and not only coverage?
++ Coverage can rise while deaths do not fall, if services miss those most at risk or address the wrong causes
+- Coverage figures are always wrong
+- Donors do not accept coverage figures
+- Counting deaths is easier than measuring coverage
+! Coverage is necessary information, but only counting deaths shows whether fewer people are dying.
+
+MCQ[2.3]: In Gaza, Mozambique, volunteers' registers showed a 62 percent fall in under-five mortality and an outside survey showed 42 percent. What is the soundest conclusion?
++ Mortality fell by a large amount, and the exact size is uncertain
+- The registers were falsified
+- The survey proves there was no fall
+- The true fall was exactly 62 percent
+! Two different methods both found a large fall. Checking your own figures with a second method makes the result more believable, even when the sizes differ.
+
+MCQ[2.3]: A result is described as "a 63 percent fall in under-five mortality, estimated with the Lives Saved Tool". What should a careful reader note?
++ It is an estimate from coverage data, not a count of deaths
+- It is the strongest possible kind of evidence
+- It means 63 percent of children were reached
+- It means 63 children were saved
+! A model converts coverage gains into deaths prevented. It is useful, and it is weaker than complete registration of deaths.
+
+== jobaid | Job aid
+V: icon | book
+N: You have seen what projects found when they measured. The job aid for Module 2 has a one-page table of the projects, their populations and their results, with the source of each figure.
+In the next lesson you will look at programs that apply these principles across whole countries. You will also learn how to judge whether a fall in deaths can fairly be credited to a program.

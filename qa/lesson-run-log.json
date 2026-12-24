@@ -36,6 +36,24 @@
   "date": "2026-12-24"
  },
  {
+  "id": "m02-l1",
+  "ok": true,
+  "slides": 14,
+  "activities": 13,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "m02-l2",
+  "ok": true,
+  "slides": 14,
+  "activities": 15,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
   "id": "m08-l2",
   "ok": true,
   "slides": 12,

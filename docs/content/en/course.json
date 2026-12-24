@@ -109,7 +109,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1811,
+"audio": [],
+"bankModule": 2
 },
 {
 "id": "m02-l2",
@@ -119,7 +123,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1857,
+"audio": [],
+"bankModule": 2
 }
 ]
 },
@@ -1139,8 +1147,18 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m02.html",
+"title": "Job aid, Module 2: The evidence for CBIO+",
+"kind": "jobaid"
+},
+{
 "file": "study-m01.html",
 "title": "Team study guide, Module 1: What CBIO+ is",
+"kind": "study"
+},
+{
+"file": "study-m02.html",
+"title": "Team study guide, Module 2: The evidence for CBIO+",
 "kind": "study"
 }
 ],
@@ -1359,5 +1377,5 @@
 ]
 }
 ],
-"version": "4bfc595e80"
+"version": "5d0938705d"
 }
