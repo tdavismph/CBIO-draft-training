@@ -1,0 +1,182 @@
+comps: 6.1, 6.8
+source: CBIO Lecture Transcripts, Lecture 05, 31:08 and 35:25, and Lecture 08, 06:13 to 13:38 (KIKOP, Kenya; Bolivia; Guatemala): trust comes first; ask permission before each activity; do not promise what you cannot give; help in an emergency; community guides.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4: trust is built with patience and respect; volunteers and workers treat others with respect and keep what they learn in confidence.
+source: Lesson m06-l2 of this course: the steps at the door of a household.
+unverified: The steps for greeting a family and asking permission were written for this course. Lecture 05 says that permission is asked before activities. No source gives the wording.
+unverified: The three "what if" answers (a family says no, a family asks for medicine, someone is very sick) were written for this lesson from the principles in the lectures.
+
+== intro | Welcome
+V: icon | guide
+C: Entering a home with respect.
+N: Hello again. I am your guide.
+Last time, you learned about your team.
+Today is about trust. A family lets you in because they trust you. They tell you the truth because they trust you.
+You will learn what builds trust. You will learn what breaks it. And you will learn what to say when you come to a door.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: A new home. What first?
+N: First, try a question. It is fine to get it wrong.
+You come to a home for the first time. The mother is outside with her children.
+What do you do first? Tap one answer.
+The first answer is: open your register and start asking questions. The second answer is: greet her, say who you are, and ask if you may visit.
+MCQ[6.8]: You come to a home for the first time. What do you do first?
++ {handshake} Greet her, say who you are, and ask if you may visit
+- {register} Open your register and start asking questions
+! First greet her and say who you are. Then ask if you may visit. Questions come after she says yes.
+
+== teach | Why trust comes first
+V: icon | heart ; family
+C: No trust, no true answers.
+N: In this work we ask about private things. Who lives in this home? Is anyone pregnant? Has a child died?
+A family will tell the truth only to a person they trust.
+If they do not trust you, they may say no. Or they may give an answer that is not true. Then our count is wrong, and we cannot help them well.
+So trust comes before everything else. It comes before the count. It comes before the visits.
+The leaders of your community have already said yes to this work. That helps you. But each family must also come to trust you.
+
+== teach | What builds trust
+V: icon | handshake ; check
+C: Ask. Keep your word. Keep secrets.
+N: Four things build trust.
+One. Ask before you act. Ask if you may come in. Ask if this is a good time.
+Two. Keep your word. If you say you will come back on Tuesday, come back on Tuesday.
+Three. Keep what you hear to yourself. What a family tells you is not for the neighbors. You share it only with your supervisor, for the work.
+Four. Tell the truth. If you do not know an answer, say: I do not know. I will ask and tell you next time.
+
+== teach | What breaks trust
+V: icon | warning
+C: Do not promise what you cannot give.
+N: Some things break trust very fast.
+A promise you cannot keep. Never say that medicine is coming, or that a clinic will be built, unless you know it is true. People remember a broken promise for a long time.
+Talking about one family to another family.
+Coming into a home without asking.
+Pushing a family that has said no.
+If you break trust in one home, other homes will hear about it.
+
+== practice | Check what you heard
+V: icon | question
+C: She asks for medicine.
+N: Here is a question.
+A mother asks: will you bring medicine for my child next week? You have no medicine to give. What do you say? Tap one answer.
+The first answer is: yes, I will bring it. The second answer is: I do not have medicine, but I can tell you where to get care. The third answer is: say nothing and leave.
+MCQ[6.1]: A mother asks if you will bring medicine. You have none. What do you say?
++ {talk} I do not have medicine, but I can tell you where to get care
+- {check} Yes, I will bring it
+- {cross} Say nothing and leave
+! Tell the truth. Do not promise what you cannot give. Tell her where she can get care, and help her to go.
+
+== teach | At the door: five steps
+V: scene | visit
+C: Greet. Name. Why. How long. May I?
+N: Here is what to do at the door. There are five steps.
+One. Greet the family in the way that is right in your community.
+Two. Say your name. Say that you are the community health worker for this area. Say that the leaders have agreed to this work.
+Three. Say why you have come. For example: I am visiting every home to talk about the health of mothers and children.
+Four. Say how long it will take.
+Five. Ask. May I come in? Is this a good time?
+Then wait for the answer.
+If a guide from the community is with you, let the guide greet the family first.
+
+== practice | Check what you heard
+V: icon | question
+C: What is the last step?
+N: Here is a question.
+You have greeted the family. You have said your name and why you came. What is the last step before you go in? Tap one answer.
+The first answer is: ask if you may come in. The second answer is: count the children. The third answer is: sit down.
+MCQ[6.8]: You have greeted the family and said why you came. What is the last step before you go in?
++ {handshake} Ask if you may come in
+- {baby} Count the children
+- {house} Sit down
+! Always ask. Then wait for the answer.
+
+== teach | If the family says no
+V: icon | house ; calendar
+C: Say thank you. Come back another day.
+N: Sometimes a family says no. Or they say: not today.
+That is their right. Do not argue. Do not push.
+Say thank you. Ask if there is a better day. Then leave with a kind word.
+Tell your supervisor. Together you can decide what to do. A neighbor or a member of the health committee may speak with the family.
+Many families who say no the first time say yes later. They hear from their neighbors that your visits are good.
+
+== teach | When someone is very sick
+V: icon | road ; clinic
+C: Help them reach care.
+N: One day you will come to a home where someone is very sick. A woman is bleeding. A child cannot breathe well.
+Stop your other work. Help the family get to the health facility. Tell your supervisor as soon as you can.
+The family will remember that you helped them on their worst day. The whole community will hear of it.
+Helping in an emergency builds more trust than many visits.
+
+== practice | Check what you heard
+V: icon | question
+C: A family says no.
+N: Here are two more questions.
+A family says: we do not want a visit today. What do you do? Tap one answer.
+The first answer is: tell them they must let you in. The second answer is: wait at the door until they agree. The third answer is: say thank you, and ask if you may come another day.
+MCQ[6.8]: A family says they do not want a visit today. What do you do?
++ {calendar} Say thank you, and ask if you may come another day
+- {warning} Tell them they must let you in
+- {house} Wait at the door until they agree
+! It is their right to say no. Thank them and ask about another day. Tell your supervisor.
+MCQ[6.1]: A family tells you something private. Who may you tell?
++ {nurse} Only your supervisor, for the work
+- {houses} The neighbors
+- {group} Everyone at the market
+! Keep what you hear to yourself. Share it only with your supervisor, when the work needs it.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if the husband says his wife may not talk to you? || Greet him with respect. Explain to him why you visit every home. Ask if he would like to sit with you both. Do not go around him. Tell your supervisor.
+W: What if a family asks what they will get from the project? || Tell the truth. Say what you do: you visit, you teach, and you help sick people reach care. Do not promise gifts.
+W: What if you made a promise and cannot keep it? || Go back and say so. Say you are sorry. It is better to hear it from you than to wait for you in vain.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[6.1]: Why does trust come first?
++ {heart} A family tells the truth only to a person they trust
+- {register} Because the register needs it
+- {cross} It does not come first
+! Without trust, families say no or give answers that are not true.
+MCQ[6.1]: Which one builds trust?
++ {check} Keeping your word
+- {talk} Telling neighbors what a family said
+- {warning} Promising a clinic
+! Keep your word. Keep secrets. Do not promise what you cannot give.
+MCQ[6.1]: You do not know the answer to a question. What do you say?
++ {talk} I do not know. I will ask and tell you next time
+- {check} Any answer that sounds good
+- {cross} Nothing
+! Tell the truth. Find the answer and bring it on your next visit.
+MCQ[6.8]: What do you say at the door, after you greet the family?
++ {chw} Your name, and why you have come
+- {money} How much you are paid
+- {register} The names of other families
+! Say your name, that you are the health worker for the area, and why you have come. Then ask if you may come in.
+MCQ[6.8]: Before you go into a home, you must always do one thing. What is it?
++ {handshake} Ask if you may come in
+- {register} Write the date
+- {phone} Call your supervisor
+! Always ask, and wait for the answer.
+MCQ[6.8]: A family says no to your visit. Who do you tell?
++ {nurse} Your supervisor
+- {houses} All the neighbors
+- {cross} Nobody
+! Tell your supervisor. Together you decide what to do next.
+MCQ[6.1]: A woman in your area is bleeding after a birth. What do you do?
++ {road} Help the family get to the health facility
+- {calendar} Come back next month
+- {register} Only write it down
+! Stop your other work and help her reach care. Then tell your supervisor.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember the five steps at the door. Greet. Say your name. Say why you came. Say how long. Ask: may I come in?
+And remember: keep your word, keep secrets, and never promise what you cannot give.
+Your supervisor has a page for this module. Ask to see it. Your team can also practise a first visit together.

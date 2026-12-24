@@ -1,0 +1,546 @@
+{
+"id": "m06-c1",
+"comps": [
+"6.1",
+"6.8"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 05, 31:08 and 35:25, and Lecture 08, 06:13 to 13:38 (KIKOP, Kenya; Bolivia; Guatemala): trust comes first; ask permission before each activity; do not promise what you cannot give; help in an emergency; community guides.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4: trust is built with patience and respect; volunteers and workers treat others with respect and keep what they learn in confidence.",
+"Lesson m06-l2 of this course: the steps at the door of a household."
+],
+"unverified": [
+"The steps for greeting a family and asking permission were written for this course. Lecture 05 says that permission is asked before activities. No source gives the wording.",
+"The three \"what if\" answers (a family says no, a family asks for medicine, someone is very sick) were written for this lesson from the principles in the lectures."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Entering a home with respect.",
+"nar": "Hello again. I am your guide.\nLast time, you learned about your team.\nToday is about trust. A family lets you in because they trust you. They tell you the truth because they trust you.\nYou will learn what builds trust. You will learn what breaks it. And you will learn what to say when you come to a door.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "You come to a home for the first time. What do you do first?",
+"why": "First greet her and say who you are. Then ask if you may visit. Questions come after she says yes.",
+"opts": [
+{
+"t": "Greet her, say who you are, and ask if you may visit",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Open your register and start asking questions",
+"ok": false,
+"icon": "register"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A new home. What first?",
+"nar": "First, try a question. It is fine to get it wrong.\nYou come to a home for the first time. The mother is outside with her children.\nWhat do you do first? Tap one answer.\nThe first answer is: open your register and start asking questions. The second answer is: greet her, say who you are, and ask if you may visit."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why trust comes first",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; family"
+]
+},
+"cap": "No trust, no true answers.",
+"nar": "In this work we ask about private things. Who lives in this home? Is anyone pregnant? Has a child died?\nA family will tell the truth only to a person they trust.\nIf they do not trust you, they may say no. Or they may give an answer that is not true. Then our count is wrong, and we cannot help them well.\nSo trust comes before everything else. It comes before the count. It comes before the visits.\nThe leaders of your community have already said yes to this work. That helps you. But each family must also come to trust you."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What builds trust",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; check"
+]
+},
+"cap": "Ask. Keep your word. Keep secrets.",
+"nar": "Four things build trust.\nOne. Ask before you act. Ask if you may come in. Ask if this is a good time.\nTwo. Keep your word. If you say you will come back on Tuesday, come back on Tuesday.\nThree. Keep what you hear to yourself. What a family tells you is not for the neighbors. You share it only with your supervisor, for the work.\nFour. Tell the truth. If you do not know an answer, say: I do not know. I will ask and tell you next time."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What breaks trust",
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Do not promise what you cannot give.",
+"nar": "Some things break trust very fast.\nA promise you cannot keep. Never say that medicine is coming, or that a clinic will be built, unless you know it is true. People remember a broken promise for a long time.\nTalking about one family to another family.\nComing into a home without asking.\nPushing a family that has said no.\nIf you break trust in one home, other homes will hear about it."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A mother asks if you will bring medicine. You have none. What do you say?",
+"why": "Tell the truth. Do not promise what you cannot give. Tell her where she can get care, and help her to go.",
+"opts": [
+{
+"t": "I do not have medicine, but I can tell you where to get care",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Yes, I will bring it",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "Say nothing and leave",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "She asks for medicine.",
+"nar": "Here is a question.\nA mother asks: will you bring medicine for my child next week? You have no medicine to give. What do you say? Tap one answer.\nThe first answer is: yes, I will bring it. The second answer is: I do not have medicine, but I can tell you where to get care. The third answer is: say nothing and leave."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "At the door: five steps",
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"cap": "Greet. Name. Why. How long. May I?",
+"nar": "Here is what to do at the door. There are five steps.\nOne. Greet the family in the way that is right in your community.\nTwo. Say your name. Say that you are the community health worker for this area. Say that the leaders have agreed to this work.\nThree. Say why you have come. For example: I am visiting every home to talk about the health of mothers and children.\nFour. Say how long it will take.\nFive. Ask. May I come in? Is this a good time?\nThen wait for the answer.\nIf a guide from the community is with you, let the guide greet the family first."
+},
+{
+"id": "s08",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "You have greeted the family and said why you came. What is the last step before you go in?",
+"why": "Always ask. Then wait for the answer.",
+"opts": [
+{
+"t": "Ask if you may come in",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Count the children",
+"ok": false,
+"icon": "baby"
+},
+{
+"t": "Sit down",
+"ok": false,
+"icon": "house"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "What is the last step?",
+"nar": "Here is a question.\nYou have greeted the family. You have said your name and why you came. What is the last step before you go in? Tap one answer.\nThe first answer is: ask if you may come in. The second answer is: count the children. The third answer is: sit down."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "If the family says no",
+"visual": {
+"type": "icon",
+"args": [
+"house ; calendar"
+]
+},
+"cap": "Say thank you. Come back another day.",
+"nar": "Sometimes a family says no. Or they say: not today.\nThat is their right. Do not argue. Do not push.\nSay thank you. Ask if there is a better day. Then leave with a kind word.\nTell your supervisor. Together you can decide what to do. A neighbor or a member of the health committee may speak with the family.\nMany families who say no the first time say yes later. They hear from their neighbors that your visits are good."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "When someone is very sick",
+"visual": {
+"type": "icon",
+"args": [
+"road ; clinic"
+]
+},
+"cap": "Help them reach care.",
+"nar": "One day you will come to a home where someone is very sick. A woman is bleeding. A child cannot breathe well.\nStop your other work. Help the family get to the health facility. Tell your supervisor as soon as you can.\nThe family will remember that you helped them on their worst day. The whole community will hear of it.\nHelping in an emergency builds more trust than many visits."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "A family says they do not want a visit today. What do you do?",
+"why": "It is their right to say no. Thank them and ask about another day. Tell your supervisor.",
+"opts": [
+{
+"t": "Say thank you, and ask if you may come another day",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Tell them they must let you in",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Wait at the door until they agree",
+"ok": false,
+"icon": "house"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A family tells you something private. Who may you tell?",
+"why": "Keep what you hear to yourself. Share it only with your supervisor, when the work needs it.",
+"opts": [
+{
+"t": "Only your supervisor, for the work",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "The neighbors",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Everyone at the market",
+"ok": false,
+"icon": "group"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A family says no.",
+"nar": "Here are two more questions.\nA family says: we do not want a visit today. What do you do? Tap one answer.\nThe first answer is: tell them they must let you in. The second answer is: wait at the door until they agree. The third answer is: say thank you, and ask if you may come another day."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the husband says his wife may not talk to you?",
+"a": "Greet him with respect. Explain to him why you visit every home. Ask if he would like to sit with you both. Do not go around him. Tell your supervisor."
+},
+{
+"q": "What if a family asks what they will get from the project?",
+"a": "Tell the truth. Say what you do: you visit, you teach, and you help sick people reach care. Do not promise gifts."
+},
+{
+"q": "What if you made a promise and cannot keep it?",
+"a": "Go back and say so. Say you are sorry. It is better to hear it from you than to wait for you in vain."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Why does trust come first?",
+"why": "Without trust, families say no or give answers that are not true.",
+"opts": [
+{
+"t": "A family tells the truth only to a person they trust",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Because the register needs it",
+"ok": false,
+"icon": "register"
+},
+{
+"t": "It does not come first",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Which one builds trust?",
+"why": "Keep your word. Keep secrets. Do not promise what you cannot give.",
+"opts": [
+{
+"t": "Keeping your word",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Telling neighbors what a family said",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Promising a clinic",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "You do not know the answer to a question. What do you say?",
+"why": "Tell the truth. Find the answer and bring it on your next visit.",
+"opts": [
+{
+"t": "I do not know. I will ask and tell you next time",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Any answer that sounds good",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "What do you say at the door, after you greet the family?",
+"why": "Say your name, that you are the health worker for the area, and why you have come. Then ask if you may come in.",
+"opts": [
+{
+"t": "Your name, and why you have come",
+"ok": true,
+"icon": "chw"
+},
+{
+"t": "How much you are paid",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "The names of other families",
+"ok": false,
+"icon": "register"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "Before you go into a home, you must always do one thing. What is it?",
+"why": "Always ask, and wait for the answer.",
+"opts": [
+{
+"t": "Ask if you may come in",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Write the date",
+"ok": false,
+"icon": "register"
+},
+{
+"t": "Call your supervisor",
+"ok": false,
+"icon": "phone"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "A family says no to your visit. Who do you tell?",
+"why": "Tell your supervisor. Together you decide what to do next.",
+"opts": [
+{
+"t": "Your supervisor",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "All the neighbors",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A woman in your area is bleeding after a birth. What do you do?",
+"why": "Stop your other work and help her reach care. Then tell your supervisor.",
+"opts": [
+{
+"t": "Help the family get to the health facility",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "Come back next month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Only write it down",
+"ok": false,
+"icon": "register"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember the five steps at the door. Greet. Say your name. Say why you came. Say how long. Ask: may I come in?\nAnd remember: keep your word, keep secrets, and never promise what you cannot give.\nYour supervisor has a page for this module. Ask to see it. Your team can also practise a first visit together."
+}
+],
+"module": 6,
+"title": "Entering a community with respect",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 939
+}

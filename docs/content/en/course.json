@@ -535,7 +535,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 15,
+"words": 2079,
+"audio": [],
+"bankModule": 6
 },
 {
 "id": "m06-c1",
@@ -544,7 +548,11 @@
 "C"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 14,
+"words": 939,
+"audio": [],
+"bankModule": 6
 }
 ]
 },
@@ -1396,6 +1404,16 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m06.html",
+"title": "Job aid, Module 6: Community entry",
+"kind": "jobaid"
+},
+{
+"file": "roleplay-1-first-community-meeting.html",
+"title": "Role-play kit 1: The first community meeting",
+"kind": "roleplay"
+},
+{
 "file": "study-m01.html",
 "title": "Team study guide, Module 1: What CBIO+ is",
 "kind": "study"
@@ -1418,6 +1436,11 @@
 {
 "file": "study-m05.html",
 "title": "Team study guide, Module 5: Budgeting with the CBIO+ Budget Calculator",
+"kind": "study"
+},
+{
+"file": "study-m06.html",
+"title": "Team study guide, Module 6: Community entry",
 "kind": "study"
 }
 ],
@@ -1637,5 +1660,5 @@
 ]
 }
 ],
-"version": "98f0c692c9"
+"version": "dbdb59eb12"
 }

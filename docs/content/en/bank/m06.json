@@ -4,6 +4,209 @@
 "comp": [
 "6.1"
 ],
+"q": "Why does trust come first?",
+"why": "Without trust, families say no or give answers that are not true.",
+"opts": [
+{
+"t": "A family tells the truth only to a person they trust",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Because the register needs it",
+"ok": false,
+"icon": "register"
+},
+{
+"t": "It does not come first",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "Which one builds trust?",
+"why": "Keep your word. Keep secrets. Do not promise what you cannot give.",
+"opts": [
+{
+"t": "Keeping your word",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Telling neighbors what a family said",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Promising a clinic",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "You do not know the answer to a question. What do you say?",
+"why": "Tell the truth. Find the answer and bring it on your next visit.",
+"opts": [
+{
+"t": "I do not know. I will ask and tell you next time",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "Any answer that sounds good",
+"ok": false,
+"icon": "check"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "What do you say at the door, after you greet the family?",
+"why": "Say your name, that you are the health worker for the area, and why you have come. Then ask if you may come in.",
+"opts": [
+{
+"t": "Your name, and why you have come",
+"ok": true,
+"icon": "chw"
+},
+{
+"t": "How much you are paid",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "The names of other families",
+"ok": false,
+"icon": "register"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "Before you go into a home, you must always do one thing. What is it?",
+"why": "Always ask, and wait for the answer.",
+"opts": [
+{
+"t": "Ask if you may come in",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Write the date",
+"ok": false,
+"icon": "register"
+},
+{
+"t": "Call your supervisor",
+"ok": false,
+"icon": "phone"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "A family says no to your visit. Who do you tell?",
+"why": "Tell your supervisor. Together you decide what to do next.",
+"opts": [
+{
+"t": "Your supervisor",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "All the neighbors",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
+"q": "A woman in your area is bleeding after a birth. What do you do?",
+"why": "Stop your other work and help her reach care. Then tell your supervisor.",
+"opts": [
+{
+"t": "Help the family get to the health facility",
+"ok": true,
+"icon": "road"
+},
+{
+"t": "Come back next month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Only write it down",
+"ok": false,
+"icon": "register"
+}
+],
+"lesson": "m06-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.1"
+],
 "q": "What is the first step of the CBIO cycle?",
 "why": "Trust comes first. The census is the second step, and it gives true numbers only where trust exists.",
 "opts": [
@@ -1021,5 +1224,346 @@
 }
 ],
 "lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "How does the stage of community entry end?",
+"why": "The manual describes the formal signing of a time-limited, renewable agreement with the communities, and a separate one with the Ministry of Health.",
+"opts": [
+{
+"t": "With a written agreement, for a set time and able to be renewed, signed by both sides",
+"ok": true
+},
+{
+"t": "With the first home visit",
+"ok": false
+},
+{
+"t": "With a party",
+"ok": false
+},
+{
+"t": "With the arrival of the tablets",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "Whom does a written agreement protect?",
+"why": "An organization from outside has more power than a village. A signed agreement in the leaders' hands evens this a little.",
+"opts": [
+{
+"t": "Both sides, and above all the community, which can hold the program to its word",
+"ok": true
+},
+{
+"t": "Only the program",
+"ok": false
+},
+{
+"t": "Only the funder",
+"ok": false
+},
+{
+"t": "Nobody. It is a formality",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "Which of these is a part of the agreement?",
+"why": "In the Bolivian model, either side may ask in writing for a meeting to look at the problem.",
+"opts": [
+{
+"t": "What happens if one side does not do its part",
+"ok": true
+},
+{
+"t": "The results of the census",
+"ok": false
+},
+{
+"t": "The names of pregnant women",
+"ok": false
+},
+{
+"t": "The project's budget in full",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "How long should an agreement last?",
+"why": "A renewal date gives both sides a reason to sit down and review how the work is going.",
+"opts": [
+{
+"t": "A set time, with the possibility of renewal",
+"ok": true
+},
+{
+"t": "For ever",
+"ok": false
+},
+{
+"t": "One week",
+"ok": false
+},
+{
+"t": "Until the manager leaves",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "In the Bolivian model, what does the health center commit to report to the community, besides health results?",
+"why": "The health center commits to present information on its programs and on the management of its funds. Openness runs in both directions.",
+"opts": [
+{
+"t": "How its own funds are used",
+"ok": true
+},
+{
+"t": "The private details of families",
+"ok": false
+},
+{
+"t": "The salaries of volunteers",
+"ok": false
+},
+{
+"t": "Nothing else",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "Why draft the agreement within a short, set time?",
+"why": "The manual says the drafting itself should be time-limited, to build on the enthusiasm of the meetings.",
+"opts": [
+{
+"t": "To build on the goodwill from the meetings while it is fresh",
+"ok": true
+},
+{
+"t": "Because agreements expire if they are not signed in a week",
+"ok": false
+},
+{
+"t": "To prevent the community from reading it",
+"ok": false
+},
+{
+"t": "To save paper",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "Who chooses the members of a community health committee?",
+"why": "The committee is made up of community members selected by the community.",
+"opts": [
+{
+"t": "The community",
+"ok": true
+},
+{
+"t": "The project manager",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "The district health officer alone",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "The committee is called the \"guarantor\" of the community's access to services. What does that mean?",
+"why": "The committee represents the community to the health service and the program.",
+"opts": [
+{
+"t": "It speaks up when services fail",
+"ok": true
+},
+{
+"t": "It pays for the services",
+"ok": false
+},
+{
+"t": "It delivers the services itself",
+"ok": false
+},
+{
+"t": "It decides who may be treated",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "Which of these is a task of the committee?",
+"why": "The committee follows the work, supports the workers, shares results, speaks to officials and takes part in the yearly review and plan.",
+"opts": [
+{
+"t": "Sharing results with the community and making sure current figures are posted",
+"ok": true
+},
+{
+"t": "Treating sick children",
+"ok": false
+},
+{
+"t": "Paying the CHWs",
+"ok": false
+},
+{
+"t": "Entering the census in the register",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "A village already has a health committee set up by the government. What should the project do?",
+"why": "Where a committee exists, work with it. Two committees divide the community's attention.",
+"opts": [
+{
+"t": "Work with the existing committee",
+"ok": true
+},
+{
+"t": "Form a second committee for the project",
+"ok": false
+},
+{
+"t": "Ignore committees",
+"ok": false
+},
+{
+"t": "Ask the committee to disband",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "Who selects the health volunteers?",
+"why": "Volunteers selected by their own community have its backing.",
+"opts": [
+{
+"t": "Community members, with support from program staff",
+"ok": true
+},
+{
+"t": "The supervisor alone",
+"ok": false
+},
+{
+"t": "The first people to offer",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+}
+],
+"lesson": "m06-l4",
+"paths": [
+"M",
+"N"
+]
 }
 ]

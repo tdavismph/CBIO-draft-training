@@ -19,9 +19,11 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | m05-l1 | data | 1827 | 5.7 | 9.0 | ok |
 | m05-l2 | data | 1506 | 4.6 | 9.0 | ok |
 | m05-l3 | data | 1870 | 4.8 | 9.0 | ok |
+| m06-c1 | chw | 939 | 1.9 | 5.5 | ok |
 | m06-l1 | std | 1906 | 5.6 | 9.0 | ok |
 | m06-l2 | std | 1814 | 4.8 | 9.0 | ok |
 | m06-l3 | std | 1816 | 5.2 | 9.0 | ok |
+| m06-l4 | std | 2072 | 5.8 | 9.0 | ok |
 | m08-l2 | data | 1545 | 3.9 | 9.0 | ok |
 
 ## Tests, printable pages and interface text
@@ -36,10 +38,13 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | docs/print/jobaid-m03.html | ok |
 | docs/print/jobaid-m04.html | ok |
 | docs/print/jobaid-m05.html | ok |
+| docs/print/jobaid-m06.html | ok |
+| docs/print/roleplay-1-first-community-meeting.html | ok |
 | docs/print/study-m01.html | ok |
 | docs/print/study-m02.html | ok |
 | docs/print/study-m03.html | ok |
 | docs/print/study-m04.html | ok |
 | docs/print/study-m05.html | ok |
+| docs/print/study-m06.html | ok |
 
-19 lessons checked; 0 files with a problem.
+21 lessons checked; 0 files with a problem.

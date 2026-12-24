@@ -1,0 +1,710 @@
+{
+"id": "m06-l4",
+"comps": [
+"6.6",
+"6.7"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4 (pp. 21, 25 to 27): time-limited, renewable agreements signed by legal representatives of the health agency and the communities, and separately with the Ministry of Health; the public signing; developing health volunteers with the community; the work agreement among volunteers, leaders and the health team; the plan of action.",
+"Shanklin and Sillan (2005), chapter 9 (pp. 89, 93): the community health committee, how it is formed and its tasks.",
+"\"Anexo 2: Modelo Estandar Acuerdo de Trabajo Conjunto\" (Consejo de Salud Rural Andino, Bolivia; CBIO Library, in Spanish): the parts of a model joint work agreement between a community and a health center.",
+"Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 5, Session C: the project where no village committees existed and only health volunteers attended feedback meetings.",
+"\"Community Birthing Center: definition and description\" (Stollak, 2018), sections 7 and 8: start with the Community Health Committee and leaders; a memorandum of understanding; women on committees.",
+"CBIO Lecture Transcripts, Lecture 01 (Henry Perry): elite capture and the voices of women."
+],
+"unverified": [
+"The copy of the Bolivian model agreement that was read lists the obligations of the health center only. The community's obligations in the lesson's outline are taken from the 2005 manual's list of what local players contribute, not from the model.",
+"The eight parts of an agreement in this lesson combine the Bolivian model, the 2005 manual and the points from lesson 3 of this module. No single source gives this list.",
+"The advice on choosing committee members (several parts of the community represented, women included, more than one person able to read) was written for this lesson. The manual says only that members are selected by the community, and that one member usually follows the health work.",
+"The lesson says a committee should meet with health workers \"each month or each quarter\". The manual says committee members attend monthly and quarterly meetings with health staff."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Lessons 1 to 3: trust, first meetings, partners",
+"This lesson: putting it in writing",
+"What an agreement contains and how it is signed",
+"The community health committee"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "This is the last lesson of Module 6. You have learned why trust comes first, how to lead the first meetings, and how to work with the Ministry of Health and other partners.\nWords spoken at a meeting are forgotten, or remembered differently by each side. This lesson is about putting what was agreed in writing. You will learn what a written agreement between the program and a community contains, who signs it, and how the signing is done.\nYou will also learn about the community health committee. This is the group of community members that works with the program from this point on. You will learn how its members are chosen and what it does.\nWhen this stage is complete, the community has agreed, the government has agreed, and there is a group in each community to work with. Only then does the census begin."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "A chief says the community needs no written agreement. What should the manager do?",
+"why": "The chief's trust is real, and it belongs to him and to this manager. Chiefs, managers and district officers change. A short agreement, written together and signed in public, lets those who come later know what was promised by each side.",
+"opts": [
+{
+"t": "Thank him, and explain that a short written agreement protects both sides when people change or memories differ",
+"ok": true
+},
+{
+"t": "Begin work at once, without anything in writing",
+"ok": false
+},
+{
+"t": "Refuse to work in that community",
+"ok": false
+},
+{
+"t": "Write the agreement alone and ask him to sign it the same day",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nAfter three good meetings, a chief says to the project manager: \"We trust you. We do not need paper. Begin your work.\" The manager is pleased. What should she do?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why write it down",
+"points": [
+"An agreement is a record of promises on both sides",
+"It protects the community as much as the program",
+"It is short, and in plain language"
+],
+"visual": {
+"type": "steps",
+"args": [
+"People change: leaders, managers, officers ; Memories differ ; Each side can see what it promised ; Problems have an agreed way to be raised ; The community can hold the program to its word"
+]
+},
+"nar": "The CBIO manual describes how the entry stage ends. It ends with the formal signing of an agreement between the legal representatives of the health organization and the communities. A second agreement is made with the Ministry of Health.\nWhy is this needed, when trust has been built?\nFirst, people change. A new chief is chosen. The manager moves to another post. The district health officer is replaced. Those who come later were not at the meetings.\nSecond, memories differ. One side remembers a promise of training. The other remembers a promise of a health post.\nThird, a written agreement lets each side see what it has promised. It also gives a way to raise a problem without a quarrel.\nFourth, and most important, the agreement protects the community. It lets the community hold the program to its word. An organization from outside has more power than a village. A signed paper in the hands of the leaders evens this a little.\nAn agreement of this kind is not a contract drawn up by lawyers. It is one or two pages in plain language, in the language of the place, that everyone who signs can read or have read to them."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What an agreement contains",
+"points": [
+"Eight parts",
+"Each promise is specific",
+"Nothing is promised that cannot be given"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Who is agreeing, and that the community decided freely ; The purpose ; What the program will do ; What the community will do ; How information is handled and shared ; How long it lasts, and how it is renewed ; What happens if one side does not do its part ; Signatures, date and copies"
+]
+},
+"nar": "What does an agreement contain? A model used in Bolivia and the CBIO manual together give eight parts.\nOne. Who is agreeing. Name the community and the organization. The Bolivian model also states that the community's representatives decided to take part freely.\nTwo. The purpose. The Bolivian model says it in one sentence: to work together to avoid the needless suffering caused by the most frequent, serious, preventable and treatable illnesses.\nThree. What the program will do. For example: train the volunteers and give them their tools, visit homes, and come to the community's meetings on agreed dates to present results. The Bolivian model adds something notable. The health center commits to report to the community on how its own funds are used.\nFour. What the community will do. For example: choose volunteers and committee members, provide guides for the map and the census, and take part in meetings where results are reviewed.\nFive. How information is handled. It is kept in confidence, and results are brought back to the community.\nSix. How long the agreement lasts. The manual says it should be for a set time and able to be renewed.\nSeven. What happens if one side does not do its part. In the Bolivian model, either side may ask in writing for a meeting to look at the problem. If no understanding is reached, the agreement can be ended with written reasons.\nEight. Signatures, the date, and a copy for each side."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Who signs, and how",
+"points": [
+"Legal representatives of the organization and of the community",
+"Written together, in a short time",
+"Signed in public: \"important and joyous\""
+],
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; group"
+]
+},
+"nar": "Who signs? The manual says the legal representatives of both sides. For the organization, this is a director or a person the director has named. For the community, it is the person or persons with the right to commit it: a chief, the president of a council, or the leaders of a neighborhood association. In the Bolivian model the president and vice-president of the neighborhood council sign with the director of the health center.\nHow is it written? Together. The manual says a core group of leaders and institutions should draft it. It should also be done within a short, set time, while the goodwill from the meetings is fresh. A draft that lies in an office for six months loses its meaning.\nHow is it signed? In public. The manual asks for a public event, with the community invited to attend and to take part. It uses two words for the occasion: important and joyous.\nA public signing does three things. Everyone hears what was agreed, including those who cannot read. The leaders are seen to commit their community, and the organization is seen to commit itself. And the day becomes a memory that people share.\nRead the agreement aloud at the signing, in the language of the place. Leave a copy with the leaders. Where it is the custom, post a copy in a public place."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "The agreement with the Ministry of Health",
+"points": [
+"A separate agreement, with the district or the ministry",
+"The seven points from the last lesson",
+"Signed by a person with the authority to commit the health service"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clinic ; clipboard"
+]
+},
+"nar": "The manual says a separate agreement is made with the Ministry of Health where that is appropriate, and that it usually is.\nYou already know its contents. In the last lesson you listed seven points to settle before field work: permission and the area to be served, how referrals will work, the part of government staff, what CHWs may do, how data will be shared, who supervises and trains, and the dates on which progress is reviewed together. If costs are shared, the agreement states who gives what, how often and for how long.\nThis agreement is often called a memorandum of understanding. It is signed by a person with the authority to commit the health service. That may be the district health officer or someone at a higher level. Ask the district office what its own rules require.\nLike the community agreement, it should be for a set time and able to be renewed. A date for renewal gives both sides a reason to sit down and look honestly at how the work is going.\nGive copies to the people who do the daily work: the nurse in charge of the health facility and your own supervisors. An agreement known only to the two people who signed it changes little."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The community health committee",
+"points": [
+"Community members chosen by the community",
+"It supports the workers and speaks for the community",
+"One member usually follows the health work closely"
+],
+"visual": {
+"type": "icon",
+"args": [
+"group ; leader"
+]
+},
+"nar": "An agreement needs people in the community to carry it out. That is the work of the community health committee.\nThe committee is made up of community members who are chosen by the community. The manual says there is usually one committee for each village or neighborhood, though this differs from place to place. Usually one member is given the task of following the health work closely.\nThe manual gives the committee three purposes. It offers support, supervision and advice to the health workers. It takes part in planning and in reviewing results. And it acts as the guarantor of the community's access to health services, which means it speaks up when services fail.\nWhere a committee already exists, work with it. Do not form a second one. Many countries have village health committees set up by the government. Ask the district office and the leaders what exists.\nWhere there is none, help the community form one, at its own pace.\nDonna Sillan's guide describes what happens without one. In one project, only health volunteers came to the meetings where results were presented. There were no village committees. The community had no part in deciding priorities. The first step of the cycle had failed, and nobody outside the health team owned the work."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Choosing the members",
+"points": [
+"The community chooses. The program does not appoint",
+"Women, and every part of the community, are included",
+"Not only the people who came forward first"
+],
+"visual": {
+"type": "icon",
+"args": [
+"group ; mother"
+]
+},
+"nar": "How are members chosen? The community chooses them, in the way it chooses people for other tasks. The program does not appoint them. A committee picked by an outside organization speaks for that organization.\nThe program can ask for three things when the leaders plan the choice. These points were written for this course, from the principles you have met.\nFirst, that women are among the members. The work concerns mothers and young children. In Guatemala, women serve on the health committees and on the committees that manage the birthing centers.\nSecond, that each part of the community has someone to speak for it. This includes hamlets far from the center and families who belong to smaller groups. Module 1 warned about elite capture, where a few people with influence steer the benefits toward themselves. A committee drawn from one family or one side of the village invites it.\nThird, that more than one member can read and work with numbers, because the committee will look at figures. A member who cannot read can still serve well.\nRemember the manual's caution from the first lesson. Those who come forward first are not always the right people. Give the community time.\nMembers are not paid. Agree how long a member serves and how a member is replaced, so that the committee renews itself."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "What the committee does",
+"points": [
+"A working group, not an honor",
+"It sees the data and helps decide what to do",
+"Some members keep registers or arrange emergency transport"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Meets the health workers each month or each quarter ; Helps choose volunteers and supports them ; Helps with hard cases ; Shares results with the community and posts current figures ; Speaks to local officials for resources ; Takes part in the yearly review and plan"
+]
+},
+"nar": "What does a committee do? The manual gives a list.\nIt follows the progress of the work in its community, by taking part and by meeting the health workers and volunteers regularly. Members attend monthly and quarterly meetings.\nIt helps choose the health volunteers and supports them. It takes part in reviewing how the CHW and the volunteers are doing.\nIt helps the workers with hard cases. A family that refuses every visit may listen to a neighbor on the committee.\nIt gives the results back to the community, and makes sure that current health figures are posted where people can see them.\nIt meets local elected officials, shares results with them, and asks for resources for the health work.\nIt takes part in the yearly workshops where results are reviewed and the next year is planned.\nSome members take on tasks of their own. In some places a member keeps the record of births and deaths. In others a member arranges transport when someone must reach a hospital at night.\nMembers also repeat the main health messages and encourage sick people to seek care.\nA committee can do these things only if it is given real information and a real say. Bring it the figures. Ask what it makes of them. Act on what it decides, where you can. A committee that is only asked to approve will stop meeting."
+},
+{
+"id": "s10",
+"sec": "teach",
+"title": "From agreement to action",
+"points": [
+"Set dates as soon as the agreement is signed",
+"The community selects its volunteers",
+"Then comes Module 7: the map, house numbers and the census"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Planning meeting in each community ; Agree the profile and tasks of volunteers ; The community selects its volunteers ; A work agreement among volunteers, leaders and the health team ; A plan of action: training, map, house numbers, census, first visits"
+]
+},
+"nar": "Once the agreements are signed, the manual says to move at once. Set dates and places for planning meetings in the communities where work will begin.\nAt these meetings, staff and community members agree what kind of person a volunteer should be, and what a volunteer will do. The manual gives a short profile. A volunteer lives in the community. She has the community's backing. She is interested in the work. She treats others with respect and keeps what she learns in confidence. She needs to read and write only if her tasks require it.\nBefore these meetings, the program must already have decided how many volunteers it needs, how they will be trained and supported, and what, if anything, they will receive. You settled these questions in Modules 4 and 5.\nThe community then selects its volunteers. The manual is clear that the selection is organized and carried out by community members, with support from program staff. Volunteers chosen in this way have their neighbors behind them.\nThe manual then describes a second, smaller agreement. Volunteers, local leaders and the health team sign a work agreement that sets out what each will do.\nLast comes a plan of action with dates: training, the map, the numbering of houses, the census and the first home visits.\nThe manual ends its chapter with a sentence worth remembering. Now, believe it or not, you are just getting started."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: what belongs in the agreement?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"6.6"
+],
+"q": "Does each statement belong in the agreement with a community?",
+"why": "An agreement states who is agreeing, the purpose, what each side will do, how long it lasts, and what happens when there is a problem. It holds no promise that depends on hope, and no private information.",
+"cats": [
+"Belongs in the agreement",
+"Does not belong"
+],
+"items": [
+[
+"The community has decided freely to take part",
+0
+],
+[
+"The program will present results at community meetings on agreed dates",
+0
+],
+[
+"The community will choose its volunteers and committee members",
+0
+],
+[
+"The agreement lasts three years and can be renewed",
+0
+],
+[
+"Either side may ask in writing for a meeting if the other does not do its part",
+0
+],
+[
+"The program will build a hospital, if funds are found one day",
+1
+],
+[
+"The names of families who refused the census",
+1
+],
+[
+"The salary of the project manager",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "How should the agreement with a community be signed?",
+"why": "The manual asks for a public event that is both important and joyous. Everyone hears what was agreed, including those who cannot read.",
+"opts": [
+{
+"t": "In public, read aloud in the local language, with the community invited",
+"ok": true
+},
+{
+"t": "In the manager's office, with one witness",
+"ok": false
+},
+{
+"t": "By post",
+"ok": false
+},
+{
+"t": "By the project staff on behalf of the leaders",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each statement. Does it belong in a written agreement between the program and a community, or not?"
+},
+{
+"id": "s12",
+"sec": "practice",
+"title": "Practice: a committee for the village",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "A village has no health committee. A helpful teacher offers to pick five members for you by tomorrow. What do you do?",
+"why": "Members are chosen by the community, not appointed by the program or by the first person who offers. Time spent on a fair choice is repaid for years.",
+"opts": [
+{
+"t": "Thank him, and ask the leaders to arrange for the community to choose its own members, with women and every part of the village included",
+"ok": true
+},
+{
+"t": "Accept, to save time",
+"ok": false
+},
+{
+"t": "Appoint the members yourself",
+"ok": false
+},
+{
+"t": "Work without a committee",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "A committee has met four times. Each time, staff presented a report and asked the members to approve it. Attendance is falling. What is the most likely reason?",
+"why": "A committee keeps meeting when it is given real information and its views change what happens. Ask what the members make of the figures, and act on what they decide where you can.",
+"opts": [
+{
+"t": "The committee has no real say, so members see no reason to come",
+"ok": true
+},
+{
+"t": "The meetings are too short",
+"ok": false
+},
+{
+"t": "The members want to be paid",
+"ok": false
+},
+{
+"t": "The reports contain too few figures",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"group"
+]
+},
+"nar": "Two questions about committees."
+},
+{
+"id": "s13",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the leaders cannot read the agreement?",
+"a": "Write it in the language of the place and read it aloud before the signing and at the signing. Leaders may sign with a mark or a thumbprint where that is the custom. A trusted person the leaders choose can read it to them in private first."
+},
+{
+"q": "What if a village already has a committee that rarely meets?",
+"a": "Work with it. Ask the leaders and members why it stopped. Often it was given nothing to do. Bring it real tasks and real figures before you think of anything new."
+},
+{
+"q": "What if the program cannot keep one of its promises?",
+"a": "Say so as soon as you know. Go to the leaders and the committee, explain what has changed, and agree what to do. The Bolivian model gives each side the right to ask for such a meeting. Silence does more harm than the broken promise."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations that arise at this stage."
+},
+{
+"id": "s14",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "How does the stage of community entry end?",
+"why": "The manual describes the formal signing of a time-limited, renewable agreement with the communities, and a separate one with the Ministry of Health.",
+"opts": [
+{
+"t": "With a written agreement, for a set time and able to be renewed, signed by both sides",
+"ok": true
+},
+{
+"t": "With the first home visit",
+"ok": false
+},
+{
+"t": "With a party",
+"ok": false
+},
+{
+"t": "With the arrival of the tablets",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "Whom does a written agreement protect?",
+"why": "An organization from outside has more power than a village. A signed agreement in the leaders' hands evens this a little.",
+"opts": [
+{
+"t": "Both sides, and above all the community, which can hold the program to its word",
+"ok": true
+},
+{
+"t": "Only the program",
+"ok": false
+},
+{
+"t": "Only the funder",
+"ok": false
+},
+{
+"t": "Nobody. It is a formality",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "Which of these is a part of the agreement?",
+"why": "In the Bolivian model, either side may ask in writing for a meeting to look at the problem.",
+"opts": [
+{
+"t": "What happens if one side does not do its part",
+"ok": true
+},
+{
+"t": "The results of the census",
+"ok": false
+},
+{
+"t": "The names of pregnant women",
+"ok": false
+},
+{
+"t": "The project's budget in full",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "How long should an agreement last?",
+"why": "A renewal date gives both sides a reason to sit down and review how the work is going.",
+"opts": [
+{
+"t": "A set time, with the possibility of renewal",
+"ok": true
+},
+{
+"t": "For ever",
+"ok": false
+},
+{
+"t": "One week",
+"ok": false
+},
+{
+"t": "Until the manager leaves",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "In the Bolivian model, what does the health center commit to report to the community, besides health results?",
+"why": "The health center commits to present information on its programs and on the management of its funds. Openness runs in both directions.",
+"opts": [
+{
+"t": "How its own funds are used",
+"ok": true
+},
+{
+"t": "The private details of families",
+"ok": false
+},
+{
+"t": "The salaries of volunteers",
+"ok": false
+},
+{
+"t": "Nothing else",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.6"
+],
+"q": "Why draft the agreement within a short, set time?",
+"why": "The manual says the drafting itself should be time-limited, to build on the enthusiasm of the meetings.",
+"opts": [
+{
+"t": "To build on the goodwill from the meetings while it is fresh",
+"ok": true
+},
+{
+"t": "Because agreements expire if they are not signed in a week",
+"ok": false
+},
+{
+"t": "To prevent the community from reading it",
+"ok": false
+},
+{
+"t": "To save paper",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "Who chooses the members of a community health committee?",
+"why": "The committee is made up of community members selected by the community.",
+"opts": [
+{
+"t": "The community",
+"ok": true
+},
+{
+"t": "The project manager",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "The district health officer alone",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "The committee is called the \"guarantor\" of the community's access to services. What does that mean?",
+"why": "The committee represents the community to the health service and the program.",
+"opts": [
+{
+"t": "It speaks up when services fail",
+"ok": true
+},
+{
+"t": "It pays for the services",
+"ok": false
+},
+{
+"t": "It delivers the services itself",
+"ok": false
+},
+{
+"t": "It decides who may be treated",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "Which of these is a task of the committee?",
+"why": "The committee follows the work, supports the workers, shares results, speaks to officials and takes part in the yearly review and plan.",
+"opts": [
+{
+"t": "Sharing results with the community and making sure current figures are posted",
+"ok": true
+},
+{
+"t": "Treating sick children",
+"ok": false
+},
+{
+"t": "Paying the CHWs",
+"ok": false
+},
+{
+"t": "Entering the census in the register",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "A village already has a health committee set up by the government. What should the project do?",
+"why": "Where a committee exists, work with it. Two committees divide the community's attention.",
+"opts": [
+{
+"t": "Work with the existing committee",
+"ok": true
+},
+{
+"t": "Form a second committee for the project",
+"ok": false
+},
+{
+"t": "Ignore committees",
+"ok": false
+},
+{
+"t": "Ask the committee to disband",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.7"
+],
+"q": "Who selects the health volunteers?",
+"why": "Volunteers selected by their own community have its backing.",
+"opts": [
+{
+"t": "Community members, with support from program staff",
+"ok": true
+},
+{
+"t": "The supervisor alone",
+"ok": false
+},
+{
+"t": "The first people to offer",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s15",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 6 has the eight parts of an agreement, the steps of a public signing, and the tasks of a community health committee.\nYou have finished the lessons of Module 6. The community and the government have agreed, and there is a committee to work with. Module 7 begins the census-based work: mapping the area, numbering the houses, and the census."
+}
+],
+"module": 6,
+"title": "Written agreements and health committees",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 2079
+}

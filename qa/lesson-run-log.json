@@ -135,6 +135,15 @@
   "date": "2026-12-24"
  },
  {
+  "id": "m06-c1",
+  "ok": true,
+  "slides": 14,
+  "activities": 12,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
   "id": "m06-l1",
   "ok": true,
   "slides": 14,
@@ -157,6 +166,15 @@
   "ok": true,
   "slides": 14,
   "activities": 15,
+  "best": 100,
+  "note": "",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "m06-l4",
+  "ok": true,
+  "slides": 15,
+  "activities": 16,
   "best": 100,
   "note": "",
   "date": "2026-12-24"
