@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "Yes. 79 is more than 75",
+"t": "Yes. 79 is more than 75, and both were measured in the same way",
 "ok": false
 },
 {
-"t": "No. It has fallen",
+"t": "No. With so few answers, the true figure has probably fallen",
 "ok": false
 },
 {
-"t": "Yes, by exactly four points",
+"t": "Yes. It has improved by exactly four points in one year",
 "ok": false
 }
 ]
@@ -298,7 +298,7 @@
 "why": "Fewer answers give a wider range. This one is 19 points wide.",
 "opts": [
 {
-"t": "Only breast milk in the past 24 hours, because it rests on 88 answers and has the widest range",
+"t": "Only breast milk in the past 24 hours",
 "ok": true
 },
 {
@@ -328,15 +328,15 @@
 "ok": true
 },
 {
-"t": "Birth plans rose by exactly 9.2 points",
+"t": "Birth plans rose by 9.2 points, and the change can be reported as real",
 "ok": false
 },
 {
-"t": "Birth plans fell",
+"t": "The ranges overlap, which shows that birth plans may well have fallen",
 "ok": false
 },
 {
-"t": "The baseline was wrong",
+"t": "The ranges overlap, which shows that the baseline figure was wrong",
 "ok": false
 }
 ]
@@ -554,15 +554,15 @@
 "ok": true
 },
 {
-"t": "95 percent of mothers answered",
+"t": "95 percent of the mothers on the list answered, and their results fall between 55 and 66",
 "ok": false
 },
 {
-"t": "The result is wrong by 55 to 66 percent",
+"t": "The result may be wrong by anything from 55 to 66 percent, so it should not be used",
 "ok": false
 },
 {
-"t": "Between 55 and 66 mothers were asked",
+"t": "Between 55 and 66 mothers were asked this question, and 95 percent of them answered",
 "ok": false
 }
 ]
@@ -606,15 +606,15 @@
 "ok": true
 },
 {
-"t": "Nothing can be said",
+"t": "Nothing can be said from two surveys alone",
 "ok": false
 },
 {
-"t": "The change is exactly 18 points",
+"t": "The change is exactly 18 points, with no doubt",
 "ok": false
 },
 {
-"t": "The program is proven to have caused it",
+"t": "The program is proven to have caused the change",
 "ok": false
 }
 ]
@@ -632,15 +632,15 @@
 "ok": true
 },
 {
-"t": "The survey must be wrong",
+"t": "The survey must be wrong, and should be repeated",
 "ok": false
 },
 {
-"t": "The census is out of date",
+"t": "The census is out of date, and should be repeated",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Registers and surveys never agree",
 "ok": false
 }
 ]
@@ -658,15 +658,15 @@
 "ok": true
 },
 {
-"t": "National figures are always wrong",
+"t": "National figures are always less exact than a project's own survey of its area",
 "ok": false
 },
 {
-"t": "Local figures are always higher",
+"t": "Local figures are always higher, because a project works where needs are greatest",
 "ok": false
 },
 {
-"t": "It is not allowed",
+"t": "A project is not allowed to publish its results beside the national figures",
 "ok": false
 }
 ]
@@ -684,15 +684,15 @@
 "ok": true
 },
 {
-"t": "A service already used by 94 in 100",
+"t": "A service that is already used by 94 in 100 of the families who need it",
 "ok": false
 },
 {
-"t": "A result with no denominator",
+"t": "A result that has no denominator, so that its meaning cannot be known",
 "ok": false
 },
 {
-"t": "The highest result in the table",
+"t": "The highest result in the table, which the program should build upon",
 "ok": false
 }
 ]
@@ -710,15 +710,15 @@
 "ok": true
 },
 {
-"t": "Hand-washing does not matter",
+"t": "Hand-washing has little effect on a child's health",
 "ok": false
 },
 {
-"t": "The question is too short",
+"t": "The question is too short to give a true answer",
 "ok": false
 },
 {
-"t": "Soap cannot be seen",
+"t": "Interviewers cannot check whether soap is in the house",
 "ok": false
 }
 ]
@@ -736,11 +736,11 @@
 "ok": true
 },
 {
-"t": "Teach more loudly",
+"t": "Teach it again, more often",
 "ok": false
 },
 {
-"t": "Remove the indicator",
+"t": "Remove it from the indicators",
 "ok": false
 },
 {
@@ -762,15 +762,15 @@
 "ok": true
 },
 {
-"t": "Do one for every indicator before services begin",
+"t": "Do one for every indicator, before services begin",
 "ok": false
 },
 {
-"t": "Never do them",
+"t": "Never do them. The KPC gives the reasons",
 "ok": false
 },
 {
-"t": "Leave them to the funder",
+"t": "Leave them to the funder's own researchers",
 "ok": false
 }
 ]
@@ -788,15 +788,15 @@
 "ok": true
 },
 {
-"t": "A larger sample",
+"t": "A larger sample next time",
 "ok": false
 },
 {
-"t": "A new questionnaire",
+"t": "A new set of questions",
 "ok": false
 },
 {
-"t": "A second census",
+"t": "A second, fuller census",
 "ok": false
 }
 ]

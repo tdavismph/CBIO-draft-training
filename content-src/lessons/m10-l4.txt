@@ -27,9 +27,9 @@ A survey reports that seventy-five percent of infants under six months are given
 Has the practice improved?
 MCQ[10.6]: Exclusive breastfeeding was 75 percent, and a year later 79 percent, each from about 90 answers. Has it improved?
 + It cannot be said. With so few answers, a difference of four points may be chance
-- Yes. 79 is more than 75
-- No. It has fallen
-- Yes, by exactly four points
+- Yes. 79 is more than 75, and both were measured in the same way
+- No. With so few answers, the true figure has probably fallen
+- Yes. It has improved by exactly four points in one year
 ! A result from a sample is an estimate with a range around it. With 90 answers the range is about ten points either way.
 
 == teach | Four numbers in every row
@@ -139,16 +139,16 @@ MCQ[10.6]: On how many answers does the immunization result rest?
 - 94
 ! 176 mothers had a child old enough for the indicator. Of these, 166 children were fully immunized.
 MCQ[10.6]: Which result in the table is the least precise?
-+ Only breast milk in the past 24 hours, because it rests on 88 answers and has the widest range
++ Only breast milk in the past 24 hours
 - Birth in a health facility
 - Fully immunized by 12 months
 - Had a birth plan
 ! Fewer answers give a wider range. This one is 19 points wide.
 MCQ[10.6]: A later survey finds that 70 percent of mothers had a birth plan, with a range from 65 to 75. The baseline was 60.8, with a range from 55.2 to 66.1. What can be said?
 + The ranges overlap a little, so by the cautious rule the change cannot yet be claimed
-- Birth plans rose by exactly 9.2 points
-- Birth plans fell
-- The baseline was wrong
+- Birth plans rose by 9.2 points, and the change can be reported as real
+- The ranges overlap, which shows that birth plans may well have fallen
+- The ranges overlap, which shows that the baseline figure was wrong
 ! 65 is below 66.1, so the ranges overlap. A statistician could test this more finely.
 
 == practice | Practice: what to do with the results
@@ -186,9 +186,9 @@ CALC[10.6]: 183 of 301 mothers had a birth plan. What is the percentage, to one 
 ! 183 / 301 = 0.608. Times 100 = 60.8 percent.
 MCQ[10.6]: What does a 95 percent confidence interval of 55 to 66 mean?
 + If every mother had been asked, the result would very likely fall between 55 and 66 percent
-- 95 percent of mothers answered
-- The result is wrong by 55 to 66 percent
-- Between 55 and 66 mothers were asked
+- 95 percent of the mothers on the list answered, and their results fall between 55 and 66
+- The result may be wrong by anything from 55 to 66 percent, so it should not be used
+- Between 55 and 66 mothers were asked this question, and 95 percent of them answered
 ! A sample gives an estimate. The range shows how far it may be from the truth.
 MCQ[10.6]: Two results have the same percentage. One rests on 300 answers and the other on 80. Which has the wider range?
 + The one with 80 answers
@@ -198,51 +198,51 @@ MCQ[10.6]: Two results have the same percentage. One rests on 300 answers and th
 ! Fewer answers give a wider range.
 MCQ[10.6]: A baseline is 40 percent (range 34 to 46). A later survey gives 58 percent (range 52 to 64). What can be said?
 + The ranges do not overlap, so the change is very likely real
-- Nothing can be said
-- The change is exactly 18 points
-- The program is proven to have caused it
+- Nothing can be said from two surveys alone
+- The change is exactly 18 points, with no doubt
+- The program is proven to have caused the change
 ! A real change is not yet proof of its cause, but it is more than chance.
 MCQ[10.6]: The Register flags a home-visit figure that falls outside the survey's range. What might this show?
 + Visits may be being recorded too generously or too sparingly
-- The survey must be wrong
-- The census is out of date
-- Nothing
+- The survey must be wrong, and should be repeated
+- The census is out of date, and should be repeated
+- Nothing. Registers and surveys never agree
 ! The survey is an independent check on what the records say.
 MCQ[10.6]: Why compare your results with national figures with care?
 + The national survey may have measured a different age group or asked in a different way
-- National figures are always wrong
-- Local figures are always higher
-- It is not allowed
+- National figures are always less exact than a project's own survey of its area
+- Local figures are always higher, because a project works where needs are greatest
+- A project is not allowed to publish its results beside the national figures
 ! The Kenya report notes that its children were under two while national surveys covered children up to five.
 MCQ[10.7]: Which result most clearly calls for action?
 + A treatment tied to a main cause of death that only 4 in 100 children in need received
-- A service already used by 94 in 100
-- A result with no denominator
-- The highest result in the table
+- A service that is already used by 94 in 100 of the families who need it
+- A result that has no denominator, so that its meaning cannot be known
+- The highest result in the table, which the program should build upon
 ! Act where the gap is wide and the result is tied to deaths.
 MCQ[10.7]: Why be careful with a high result for reported hand-washing?
 + Mothers know the answer that is hoped for and may report it
-- Hand-washing does not matter
-- The question is too short
-- Soap cannot be seen
+- Hand-washing has little effect on a child's health
+- The question is too short to give a true answer
+- Interviewers cannot check whether soap is in the house
 ! The Kenya report notes that mothers may report knowledge and not practice. Check by looking where you can.
 MCQ[10.7]: A behavior is low and you do not know why. What is the next step?
 + Choose it for a closer study of the reasons
-- Teach more loudly
-- Remove the indicator
+- Teach it again, more often
+- Remove it from the indicators
 - Repeat the KPC next month
 ! The survey says how many, not why. Module 11 covers the studies that find the reasons.
 MCQ[10.7]: What is Ira Stollak's advice on studies of barriers?
 + Choose carefully, and do them from time to time, not all at the start
-- Do one for every indicator before services begin
-- Never do them
-- Leave them to the funder
+- Do one for every indicator, before services begin
+- Never do them. The KPC gives the reasons
+- Leave them to the funder's own researchers
 ! Each study takes people, days and analysis.
 MCQ[10.7]: The survey shows a behavior is low, and you already know that the supply is out of stock. What do you need?
 + The supply, not another study
-- A larger sample
-- A new questionnaire
-- A second census
+- A larger sample next time
+- A new set of questions
+- A second, fuller census
 ! Study the reasons you do not know. Act on the ones you do.
 
 == jobaid | Job aid

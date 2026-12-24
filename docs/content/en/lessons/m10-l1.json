@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "How many households are in the area",
+"t": "How many households there are in the program area today",
 "ok": false
 },
 {
-"t": "How many home visits CHWs made last month",
+"t": "How many home visits the CHWs made to families last month",
 "ok": false
 },
 {
-"t": "How many children under two are on the register",
+"t": "How many children under two years are on the register today",
 "ok": false
 }
 ]
@@ -276,15 +276,15 @@
 "ok": true
 },
 {
-"t": "Its staff are better trained",
+"t": "Its staff were trained for the census, so they can now be trusted to choose mothers",
 "ok": false
 },
 {
-"t": "Its area is larger",
+"t": "Its area has now been measured, and a larger area allows a simpler kind of sample",
 "ok": false
 },
 {
-"t": "The Ministry requires it",
+"t": "The Ministry of Health requires a simple random sample once a census is complete",
 "ok": false
 }
 ]
@@ -302,15 +302,15 @@
 "ok": true
 },
 {
-"t": "Cluster interviews are shorter",
+"t": "Interviews in a cluster are shorter, so more of them are needed for the same result",
 "ok": false
 },
 {
-"t": "Clusters are chosen by the community",
+"t": "Clusters are chosen by the community, so extra interviews are added to correct for it",
 "ok": false
 },
 {
-"t": "Because 30 is a large number",
+"t": "Thirty clusters is a large number, and each one must have the same number of mothers",
 "ok": false
 }
 ]
@@ -394,15 +394,15 @@
 "ok": true
 },
 {
-"t": "Percentage of mothers who know two danger signs",
+"t": "Percentage of mothers who can name two danger signs in a newborn baby",
 "ok": false
 },
 {
-"t": "Number of households in the census",
+"t": "Number of households with a child under two years in the census",
 "ok": false
 },
 {
-"t": "Under-five mortality rate",
+"t": "Deaths of children under five for every 1,000 live births",
 "ok": false
 }
 ]
@@ -420,15 +420,15 @@
 "ok": true
 },
 {
-"t": "Mothers refuse to answer",
+"t": "Mothers refuse to answer questions about a child's death",
 "ok": false
 },
 {
-"t": "It is against the rules",
+"t": "The rules for KPC surveys do not allow questions on deaths",
 "ok": false
 },
 {
-"t": "Surveys cannot count",
+"t": "A survey gives percentages, and deaths are counted as rates",
 "ok": false
 }
 ]
@@ -472,15 +472,15 @@
 "ok": true
 },
 {
-"t": "To save paper",
+"t": "To save the cost of printing and translating a new questionnaire",
 "ok": false
 },
 {
-"t": "Because questions cannot be translated",
+"t": "Because a question cannot be translated a second time without errors",
 "ok": false
 },
 {
-"t": "So that interviewers can memorize them",
+"t": "So that the interviewers can learn the questions by heart over time",
 "ok": false
 }
 ]
@@ -498,15 +498,15 @@
 "ok": true
 },
 {
-"t": "A KPC with only ten interviews in total",
+"t": "A full KPC questionnaire asked of only ten mothers in the whole program area, once a year",
 "ok": false
 },
 {
-"t": "A census of one village",
+"t": "A census of one village each quarter, with all the KPC questions asked at every household",
 "ok": false
 },
 {
-"t": "A KPC done by telephone",
+"t": "A full KPC survey done by telephone each quarter with the mothers who own a mobile phone",
 "ok": false
 }
 ]
@@ -524,15 +524,15 @@
 "ok": true
 },
 {
-"t": "It should include every possible topic",
+"t": "It should include every topic that any partner may ask about later",
 "ok": false
 },
 {
-"t": "It must be at least two hours long",
+"t": "It must take at least two hours, or the answers cannot be trusted",
 "ok": false
 },
 {
-"t": "It should not be translated",
+"t": "It should not be translated, because meaning is lost in translation",
 "ok": false
 }
 ]
@@ -602,15 +602,15 @@
 "ok": true
 },
 {
-"t": "A larger budget",
+"t": "A larger budget for the survey",
 "ok": false
 },
 {
-"t": "More vehicles",
+"t": "Vehicles for the interviewers",
 "ok": false
 },
 {
-"t": "A national permit",
+"t": "A permit from the Ministry",
 "ok": false
 }
 ]
@@ -628,15 +628,15 @@
 "ok": true
 },
 {
-"t": "CHWs cannot read",
+"t": "Most CHWs cannot read the questionnaire well enough to ask it",
 "ok": false
 },
 {
-"t": "Census pairs are paid less",
+"t": "Census pairs are paid less, so the survey costs the project less",
 "ok": false
 },
 {
-"t": "CHWs do not know the households",
+"t": "CHWs do not know the households well enough to find the mothers",
 "ok": false
 }
 ]
@@ -654,15 +654,15 @@
 "ok": true
 },
 {
-"t": "Makes the census unnecessary",
+"t": "Makes a second census unnecessary in later years",
 "ok": false
 },
 {
-"t": "Doubles the number of interviews",
+"t": "Doubles the number of interviews that are needed",
 "ok": false
 },
 {
-"t": "Removes the need for a questionnaire",
+"t": "Removes the need for a written questionnaire",
 "ok": false
 }
 ]

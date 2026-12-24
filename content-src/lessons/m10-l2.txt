@@ -130,9 +130,9 @@ MCQ[10.3]: A survey of 300 mothers of children under two finds 80 infants under 
 ! Only mothers of infants under six months answer that question. The result is less precise than one that rests on all 300.
 MCQ[10.3]: An interviewer finds that a chosen mother is away at the market. What should she do?
 + Return later, and not replace her with a neighbor
-- Interview the neighbor
-- Interview the child's older sister
-- Fill in the answers she expects
+- Interview a neighbor who has a child of the same age
+- Interview the child's older sister, who is at home
+- Fill in the answers that she expects the mother to give
 ! Mothers who are easy to find differ from those who are not. Replacing them gives a false picture.
 
 == practice | Practice: drawing the sample
@@ -144,9 +144,9 @@ CALC[10.2]: 960 households on the list. You want to draw 120. What is the interv
 ! 960 divided by 120 is 8. Take every eighth household.
 MCQ[10.2]: The interval is 8. How should the first household be chosen?
 + At random, from the first 8 on the list
-- Always the first on the list
-- The nearest to the office
-- The one the supervisor prefers
+- Always the first household on the list
+- The household nearest to the office
+- The one that the supervisor prefers
 ! A random start gives every household the same chance.
 ORDER[10.2]: Put the steps for a simple random sample in order.
 1. List every household with a child of the right age
@@ -168,9 +168,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[10.3]: In a survey, what is the denominator of an indicator?
 + The group of people who are asked that question
-- The number of interviewers
-- The number of villages
-- The whole population
+- The number of interviewers in the team
+- The number of villages in the sample
+- The whole population of the area
 ! Each indicator decides who is asked.
 MCQ[10.3]: Among which children is full immunization usually measured?
 + Children 12 to 23 months
@@ -180,15 +180,15 @@ MCQ[10.3]: Among which children is full immunization usually measured?
 ! The first vaccines should be complete by the first birthday, so this is the youngest group in which all should have them.
 MCQ[10.3]: A question on how diarrhea was treated is asked about:
 + Children who had diarrhea in the past two weeks
-- Every child in the sample
+- Every child in the sample, ill or not
 - Children who have never had diarrhea
-- Children over five
+- Children over five years of age
 ! Only they needed the care.
 MCQ[10.3]: In the Kenya survey, 301 mothers were interviewed but the exclusive breastfeeding result rested on 88. Why?
 + Only 88 had an infant under six months
-- The others refused
+- The others refused the question
 - The others were not at home
-- A mistake was made
+- The forms of the others were lost
 ! Some questions apply only to part of the sample.
 MCQ[10.3]: Exclusive breastfeeding is a key indicator for your project. What should the sample contain?
 + Enough infants under six months, about 96
@@ -204,36 +204,36 @@ MCQ[10.8]: Where should immunization information come from, where possible?
 ! Check a card where you can. It is more reliable than memory.
 MCQ[10.2]: Why must interviewers not choose whom to interview?
 + Every mother on the list must have the same chance, or the sample gives a false picture
-- It would take them too long
-- They do not know the mothers
-- The mothers would be offended
+- Choosing would take them too long, and the survey would not finish on time
+- They do not know the mothers, and so they would not know which ones to choose
+- The mothers who were not chosen would be offended and might complain
 ! Choice by the interviewer favors homes that are near and mothers who are easy to find.
 CALC[10.2]: A list has 1,500 households with a child under two. You want to draw 100 at intervals. What is the interval?
 ? Interval = 15 ~ 0 | households
 ! 1,500 divided by 100 is 15.
 MCQ[10.2]: Why add about a tenth to the number drawn?
 + Some mothers will be away, will have moved, or will decline
-- To please the funder
-- Because ten is a round number
-- To make the survey longer
+- The funder asks for a round number of interviews
+- A tenth is the usual allowance for forms that are lost
+- Extra interviews make the results look more reliable
 ! The allowance keeps the final number of interviews close to what you need.
 MCQ[10.2]: In Kenya, how were the ten mothers in each cluster chosen?
 + At random, from a list of households with a child under two in that village
-- The ten nearest the road
-- By the village elder
-- The first ten to arrive
+- The ten households nearest the road, chosen by the interviewer on the day
+- By the village elder, from the mothers he judged most able to answer
+- The first ten mothers of a child under two to arrive at a meeting place
 ! Volunteers and elders made the list. The tablets drew the names at random.
 MCQ[10.8]: Why translate the questionnaire back into the first language?
 + To see whether the meaning survived the translation
-- To make it longer
-- Because mothers read both languages
-- To train the translator
+- To make the questionnaire more complete
+- Because the mothers read both languages
+- To give the translator more practice
 ! If the back translation differs from the original, the question will be understood differently.
 MCQ[10.8]: Why test the questionnaire in the field before the survey?
 + To find questions that mothers do not understand, while there is time to change them
-- To collect extra data
-- To pay the interviewers
-- To meet the leaders
+- To collect extra data that can be added to the survey results afterward
+- To give the interviewers some paid work in the week before the survey
+- To give the team a reason to meet the community's leaders once more
 ! The Kenya team tested twice.
 
 MCQ[10.8]: A question in the draft questionnaire feeds none of your indicators. What should you do?
@@ -244,9 +244,9 @@ MCQ[10.8]: A question in the draft questionnaire feeds none of your indicators. 
 ! Every question must feed an indicator you will use. Extra questions lower the quality of the answers.
 MCQ[10.8]: Why use a standard KPC question where one exists?
 + It has been tested, and it lets you compare your result with other surveys
-- It is always shorter
-- It needs no translation
-- Funders forbid new questions
+- It is always shorter than a question written by a project team
+- It has been translated already and needs no further testing
+- Funders and ministries do not accept questions that are new
 ! The published modules give each indicator with its question, numerator and denominator.
 
 == jobaid | Job aid

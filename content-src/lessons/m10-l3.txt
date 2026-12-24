@@ -134,9 +134,9 @@ CALC[10.4]: 120 interviews. Interview 45 minutes, travel 15 minutes. Five hours 
 ! Five hours is 300 minutes. 45 + 15 = 60 minutes for each interview. 300 / 60 = 5 a day. 120 / 5 = 24 interviewer-days. 24 / 5 interviewers = 4.8, so 5 days. Add one spare day.
 MCQ[10.4]: The same survey must be finished in three days. What is the simplest change?
 + Add interviewers: 24 interviewer-days in 3 days needs 8
-- Shorten each interview to five minutes
-- Interview only the nearest houses
-- Drop the training
+- Shorten each interview to five minutes with the same team
+- Interview only the houses nearest to the office and road
+- Drop the training, and use those days for interviews
 ! Divide the interviewer-days by the days allowed: 24 / 3 = 8 interviewers. More people must then be trained and supervised.
 
 == practice | Practice: the list in person-days
@@ -179,27 +179,27 @@ CALC[10.4]: A survey needs 30 interviewer-days. There are 6 interviewers. How ma
 ! 30 / 6 = 5.
 MCQ[10.4]: Travel time between houses doubles. What happens to the plan?
 + Fewer interviews fit in a day, so more interviewer-days are needed
-- Nothing changes
-- Fewer interviewers are needed
-- The sample becomes smaller
+- Nothing changes, since the sample is the same size
+- Fewer interviewers are needed, since each walks further
+- The sample becomes smaller, since fewer houses are reached
 ! Travel is part of the time each interview uses.
 MCQ[10.4]: Why does a simple random sample usually mean more travel for each interview than a cluster sample?
 + The chosen houses are scattered across the whole area
-- The interviews are longer
-- The interviewers walk more slowly
-- It uses more villages than exist
+- The interviews are longer in a random sample
+- The interviewers walk more slowly on their own
+- It needs more villages than the area has
 ! A cluster sample groups interviews in a few places. A random sample spreads them out. It still needs far fewer interviews.
 MCQ[10.4]: Where should the figures for interview time and travel time come from?
 + A field test of your own questionnaire in your own area
-- A guess by the manager
-- Another country's survey
-- The funder's template
+- The manager's estimate, from experience
+- The report of another country's survey
+- The figures in the funder's template
 ! Measure them. They differ with the questionnaire and the ground.
 MCQ[10.4]: Why not count the whole working day as time in the field?
 + Travel to and from the area, the morning meeting and the check of forms take part of it
-- Interviewers rest for half of each day
-- Mothers are at home only one hour a day
-- Supervisors forbid it
+- Interviewers are allowed to rest for half of each working day in the field
+- Mothers are at home for only one hour of the working day, so the rest is lost
+- Supervisors do not allow more than four hours of interviews in any one day
 ! Plan with the hours that can be spent on interviews and the travel between them.
 CALC[10.5]: Eight interviewers attend 4 days of training and then work 6 days in the field. How many person-days of interviewers is that?
 ? Person-days = 80 ~ 0 | person-days
@@ -212,21 +212,21 @@ MCQ[10.5]: Which of these does Ira Stollak ask teams to count for each activity 
 ! Teams reach the field on foot, by motorbike or by vehicle. Count vehicles by days, and count fuel.
 MCQ[10.5]: According to the published field guide's estimate, which part of a KPC survey takes the most days?
 + The preparation before the interviews
-- The interviews
-- The work after the interviews
-- They are equal
+- The days of interviews in the field
+- The work after the interviews end
+- The three parts take equal time
 ! It estimates 18 days before, 4 of interviewing and 6 after.
 MCQ[10.5]: Why should the training of interviewers not be cut short?
 + An interviewer who rewords questions or suggests answers spoils every interview she does
-- Training is the cheapest part
-- Interviewers enjoy it
-- The funder counts training days
+- Training is the cheapest part of a survey, so cutting it saves almost nothing
+- Interviewers enjoy the training, and it builds the spirit of the survey team
+- The funder counts the training days, and pays the project for each one of them
 ! The Kenya survey trained for five days, with two tests in the field.
 MCQ[10.5]: Where does the total for the survey go when it is complete?
 + Into the line for surveys in the project budget
-- Nowhere. It is kept apart
-- Into the census form
-- Into the CHWs' monthly plans
+- Nowhere. It is kept apart from the budget
+- Into the census form, under households
+- Into the monthly work plans of the CHWs
 ! Each activity's own budget feeds the project budget from Module 5.
 
 == jobaid | Job aid

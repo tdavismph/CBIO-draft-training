@@ -327,15 +327,15 @@
 "ok": true
 },
 {
-"t": "Shorten each interview to five minutes",
+"t": "Shorten each interview to five minutes with the same team",
 "ok": false
 },
 {
-"t": "Interview only the nearest houses",
+"t": "Interview only the houses nearest to the office and road",
 "ok": false
 },
 {
-"t": "Drop the training",
+"t": "Drop the training, and use those days for interviews",
 "ok": false
 }
 ]
@@ -521,15 +521,15 @@
 "ok": true
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes, since the sample is the same size",
 "ok": false
 },
 {
-"t": "Fewer interviewers are needed",
+"t": "Fewer interviewers are needed, since each walks further",
 "ok": false
 },
 {
-"t": "The sample becomes smaller",
+"t": "The sample becomes smaller, since fewer houses are reached",
 "ok": false
 }
 ]
@@ -547,15 +547,15 @@
 "ok": true
 },
 {
-"t": "The interviews are longer",
+"t": "The interviews are longer in a random sample",
 "ok": false
 },
 {
-"t": "The interviewers walk more slowly",
+"t": "The interviewers walk more slowly on their own",
 "ok": false
 },
 {
-"t": "It uses more villages than exist",
+"t": "It needs more villages than the area has",
 "ok": false
 }
 ]
@@ -573,15 +573,15 @@
 "ok": true
 },
 {
-"t": "A guess by the manager",
+"t": "The manager's estimate, from experience",
 "ok": false
 },
 {
-"t": "Another country's survey",
+"t": "The report of another country's survey",
 "ok": false
 },
 {
-"t": "The funder's template",
+"t": "The figures in the funder's template",
 "ok": false
 }
 ]
@@ -599,15 +599,15 @@
 "ok": true
 },
 {
-"t": "Interviewers rest for half of each day",
+"t": "Interviewers are allowed to rest for half of each working day in the field",
 "ok": false
 },
 {
-"t": "Mothers are at home only one hour a day",
+"t": "Mothers are at home for only one hour of the working day, so the rest is lost",
 "ok": false
 },
 {
-"t": "Supervisors forbid it",
+"t": "Supervisors do not allow more than four hours of interviews in any one day",
 "ok": false
 }
 ]
@@ -667,15 +667,15 @@
 "ok": true
 },
 {
-"t": "The interviews",
+"t": "The days of interviews in the field",
 "ok": false
 },
 {
-"t": "The work after the interviews",
+"t": "The work after the interviews end",
 "ok": false
 },
 {
-"t": "They are equal",
+"t": "The three parts take equal time",
 "ok": false
 }
 ]
@@ -693,15 +693,15 @@
 "ok": true
 },
 {
-"t": "Training is the cheapest part",
+"t": "Training is the cheapest part of a survey, so cutting it saves almost nothing",
 "ok": false
 },
 {
-"t": "Interviewers enjoy it",
+"t": "Interviewers enjoy the training, and it builds the spirit of the survey team",
 "ok": false
 },
 {
-"t": "The funder counts training days",
+"t": "The funder counts the training days, and pays the project for each one of them",
 "ok": false
 }
 ]
@@ -719,15 +719,15 @@
 "ok": true
 },
 {
-"t": "Nowhere. It is kept apart",
+"t": "Nowhere. It is kept apart from the budget",
 "ok": false
 },
 {
-"t": "Into the census form",
+"t": "Into the census form, under households",
 "ok": false
 },
 {
-"t": "Into the CHWs' monthly plans",
+"t": "Into the monthly work plans of the CHWs",
 "ok": false
 }
 ]

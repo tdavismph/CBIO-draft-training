@@ -42,15 +42,15 @@
 "ok": true
 },
 {
-"t": "Percentage of mothers who know two danger signs",
+"t": "Percentage of mothers who can name two danger signs in a newborn baby",
 "ok": false
 },
 {
-"t": "Number of households in the census",
+"t": "Number of households with a child under two years in the census",
 "ok": false
 },
 {
-"t": "Under-five mortality rate",
+"t": "Deaths of children under five for every 1,000 live births",
 "ok": false
 }
 ],
@@ -72,15 +72,15 @@
 "ok": true
 },
 {
-"t": "Mothers refuse to answer",
+"t": "Mothers refuse to answer questions about a child's death",
 "ok": false
 },
 {
-"t": "It is against the rules",
+"t": "The rules for KPC surveys do not allow questions on deaths",
 "ok": false
 },
 {
-"t": "Surveys cannot count",
+"t": "A survey gives percentages, and deaths are counted as rates",
 "ok": false
 }
 ],
@@ -132,15 +132,15 @@
 "ok": true
 },
 {
-"t": "To save paper",
+"t": "To save the cost of printing and translating a new questionnaire",
 "ok": false
 },
 {
-"t": "Because questions cannot be translated",
+"t": "Because a question cannot be translated a second time without errors",
 "ok": false
 },
 {
-"t": "So that interviewers can memorize them",
+"t": "So that the interviewers can learn the questions by heart over time",
 "ok": false
 }
 ],
@@ -162,15 +162,15 @@
 "ok": true
 },
 {
-"t": "A KPC with only ten interviews in total",
+"t": "A full KPC questionnaire asked of only ten mothers in the whole program area, once a year",
 "ok": false
 },
 {
-"t": "A census of one village",
+"t": "A census of one village each quarter, with all the KPC questions asked at every household",
 "ok": false
 },
 {
-"t": "A KPC done by telephone",
+"t": "A full KPC survey done by telephone each quarter with the mothers who own a mobile phone",
 "ok": false
 }
 ],
@@ -192,15 +192,15 @@
 "ok": true
 },
 {
-"t": "It should include every possible topic",
+"t": "It should include every topic that any partner may ask about later",
 "ok": false
 },
 {
-"t": "It must be at least two hours long",
+"t": "It must take at least two hours, or the answers cannot be trusted",
 "ok": false
 },
 {
-"t": "It should not be translated",
+"t": "It should not be translated, because meaning is lost in translation",
 "ok": false
 }
 ],
@@ -282,15 +282,15 @@
 "ok": true
 },
 {
-"t": "A larger budget",
+"t": "A larger budget for the survey",
 "ok": false
 },
 {
-"t": "More vehicles",
+"t": "Vehicles for the interviewers",
 "ok": false
 },
 {
-"t": "A national permit",
+"t": "A permit from the Ministry",
 "ok": false
 }
 ],
@@ -312,15 +312,15 @@
 "ok": true
 },
 {
-"t": "CHWs cannot read",
+"t": "Most CHWs cannot read the questionnaire well enough to ask it",
 "ok": false
 },
 {
-"t": "Census pairs are paid less",
+"t": "Census pairs are paid less, so the survey costs the project less",
 "ok": false
 },
 {
-"t": "CHWs do not know the households",
+"t": "CHWs do not know the households well enough to find the mothers",
 "ok": false
 }
 ],
@@ -342,15 +342,15 @@
 "ok": true
 },
 {
-"t": "Makes the census unnecessary",
+"t": "Makes a second census unnecessary in later years",
 "ok": false
 },
 {
-"t": "Doubles the number of interviews",
+"t": "Doubles the number of interviews that are needed",
 "ok": false
 },
 {
-"t": "Removes the need for a questionnaire",
+"t": "Removes the need for a written questionnaire",
 "ok": false
 }
 ],
@@ -372,15 +372,15 @@
 "ok": true
 },
 {
-"t": "The number of interviewers",
+"t": "The number of interviewers in the team",
 "ok": false
 },
 {
-"t": "The number of villages",
+"t": "The number of villages in the sample",
 "ok": false
 },
 {
-"t": "The whole population",
+"t": "The whole population of the area",
 "ok": false
 }
 ],
@@ -432,7 +432,7 @@
 "ok": true
 },
 {
-"t": "Every child in the sample",
+"t": "Every child in the sample, ill or not",
 "ok": false
 },
 {
@@ -440,7 +440,7 @@
 "ok": false
 },
 {
-"t": "Children over five",
+"t": "Children over five years of age",
 "ok": false
 }
 ],
@@ -462,7 +462,7 @@
 "ok": true
 },
 {
-"t": "The others refused",
+"t": "The others refused the question",
 "ok": false
 },
 {
@@ -470,7 +470,7 @@
 "ok": false
 },
 {
-"t": "A mistake was made",
+"t": "The forms of the others were lost",
 "ok": false
 }
 ],
@@ -552,15 +552,15 @@
 "ok": true
 },
 {
-"t": "It would take them too long",
+"t": "Choosing would take them too long, and the survey would not finish on time",
 "ok": false
 },
 {
-"t": "They do not know the mothers",
+"t": "They do not know the mothers, and so they would not know which ones to choose",
 "ok": false
 },
 {
-"t": "The mothers would be offended",
+"t": "The mothers who were not chosen would be offended and might complain",
 "ok": false
 }
 ],
@@ -602,15 +602,15 @@
 "ok": true
 },
 {
-"t": "To please the funder",
+"t": "The funder asks for a round number of interviews",
 "ok": false
 },
 {
-"t": "Because ten is a round number",
+"t": "A tenth is the usual allowance for forms that are lost",
 "ok": false
 },
 {
-"t": "To make the survey longer",
+"t": "Extra interviews make the results look more reliable",
 "ok": false
 }
 ],
@@ -632,15 +632,15 @@
 "ok": true
 },
 {
-"t": "The ten nearest the road",
+"t": "The ten households nearest the road, chosen by the interviewer on the day",
 "ok": false
 },
 {
-"t": "By the village elder",
+"t": "By the village elder, from the mothers he judged most able to answer",
 "ok": false
 },
 {
-"t": "The first ten to arrive",
+"t": "The first ten mothers of a child under two to arrive at a meeting place",
 "ok": false
 }
 ],
@@ -662,15 +662,15 @@
 "ok": true
 },
 {
-"t": "To make it longer",
+"t": "To make the questionnaire more complete",
 "ok": false
 },
 {
-"t": "Because mothers read both languages",
+"t": "Because the mothers read both languages",
 "ok": false
 },
 {
-"t": "To train the translator",
+"t": "To give the translator more practice",
 "ok": false
 }
 ],
@@ -692,15 +692,15 @@
 "ok": true
 },
 {
-"t": "To collect extra data",
+"t": "To collect extra data that can be added to the survey results afterward",
 "ok": false
 },
 {
-"t": "To pay the interviewers",
+"t": "To give the interviewers some paid work in the week before the survey",
 "ok": false
 },
 {
-"t": "To meet the leaders",
+"t": "To give the team a reason to meet the community's leaders once more",
 "ok": false
 }
 ],
@@ -752,15 +752,15 @@
 "ok": true
 },
 {
-"t": "It is always shorter",
+"t": "It is always shorter than a question written by a project team",
 "ok": false
 },
 {
-"t": "It needs no translation",
+"t": "It has been translated already and needs no further testing",
 "ok": false
 },
 {
-"t": "Funders forbid new questions",
+"t": "Funders and ministries do not accept questions that are new",
 "ok": false
 }
 ],
@@ -842,15 +842,15 @@
 "ok": true
 },
 {
-"t": "Nothing changes",
+"t": "Nothing changes, since the sample is the same size",
 "ok": false
 },
 {
-"t": "Fewer interviewers are needed",
+"t": "Fewer interviewers are needed, since each walks further",
 "ok": false
 },
 {
-"t": "The sample becomes smaller",
+"t": "The sample becomes smaller, since fewer houses are reached",
 "ok": false
 }
 ],
@@ -872,15 +872,15 @@
 "ok": true
 },
 {
-"t": "The interviews are longer",
+"t": "The interviews are longer in a random sample",
 "ok": false
 },
 {
-"t": "The interviewers walk more slowly",
+"t": "The interviewers walk more slowly on their own",
 "ok": false
 },
 {
-"t": "It uses more villages than exist",
+"t": "It needs more villages than the area has",
 "ok": false
 }
 ],
@@ -902,15 +902,15 @@
 "ok": true
 },
 {
-"t": "A guess by the manager",
+"t": "The manager's estimate, from experience",
 "ok": false
 },
 {
-"t": "Another country's survey",
+"t": "The report of another country's survey",
 "ok": false
 },
 {
-"t": "The funder's template",
+"t": "The figures in the funder's template",
 "ok": false
 }
 ],
@@ -932,15 +932,15 @@
 "ok": true
 },
 {
-"t": "Interviewers rest for half of each day",
+"t": "Interviewers are allowed to rest for half of each working day in the field",
 "ok": false
 },
 {
-"t": "Mothers are at home only one hour a day",
+"t": "Mothers are at home for only one hour of the working day, so the rest is lost",
 "ok": false
 },
 {
-"t": "Supervisors forbid it",
+"t": "Supervisors do not allow more than four hours of interviews in any one day",
 "ok": false
 }
 ],
@@ -1012,15 +1012,15 @@
 "ok": true
 },
 {
-"t": "The interviews",
+"t": "The days of interviews in the field",
 "ok": false
 },
 {
-"t": "The work after the interviews",
+"t": "The work after the interviews end",
 "ok": false
 },
 {
-"t": "They are equal",
+"t": "The three parts take equal time",
 "ok": false
 }
 ],
@@ -1042,15 +1042,15 @@
 "ok": true
 },
 {
-"t": "Training is the cheapest part",
+"t": "Training is the cheapest part of a survey, so cutting it saves almost nothing",
 "ok": false
 },
 {
-"t": "Interviewers enjoy it",
+"t": "Interviewers enjoy the training, and it builds the spirit of the survey team",
 "ok": false
 },
 {
-"t": "The funder counts training days",
+"t": "The funder counts the training days, and pays the project for each one of them",
 "ok": false
 }
 ],
@@ -1072,15 +1072,15 @@
 "ok": true
 },
 {
-"t": "Nowhere. It is kept apart",
+"t": "Nowhere. It is kept apart from the budget",
 "ok": false
 },
 {
-"t": "Into the census form",
+"t": "Into the census form, under households",
 "ok": false
 },
 {
-"t": "Into the CHWs' monthly plans",
+"t": "Into the monthly work plans of the CHWs",
 "ok": false
 }
 ],
@@ -1152,15 +1152,15 @@
 "ok": true
 },
 {
-"t": "95 percent of mothers answered",
+"t": "95 percent of the mothers on the list answered, and their results fall between 55 and 66",
 "ok": false
 },
 {
-"t": "The result is wrong by 55 to 66 percent",
+"t": "The result may be wrong by anything from 55 to 66 percent, so it should not be used",
 "ok": false
 },
 {
-"t": "Between 55 and 66 mothers were asked",
+"t": "Between 55 and 66 mothers were asked this question, and 95 percent of them answered",
 "ok": false
 }
 ],
@@ -1212,15 +1212,15 @@
 "ok": true
 },
 {
-"t": "Nothing can be said",
+"t": "Nothing can be said from two surveys alone",
 "ok": false
 },
 {
-"t": "The change is exactly 18 points",
+"t": "The change is exactly 18 points, with no doubt",
 "ok": false
 },
 {
-"t": "The program is proven to have caused it",
+"t": "The program is proven to have caused the change",
 "ok": false
 }
 ],
@@ -1242,15 +1242,15 @@
 "ok": true
 },
 {
-"t": "The survey must be wrong",
+"t": "The survey must be wrong, and should be repeated",
 "ok": false
 },
 {
-"t": "The census is out of date",
+"t": "The census is out of date, and should be repeated",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Registers and surveys never agree",
 "ok": false
 }
 ],
@@ -1272,15 +1272,15 @@
 "ok": true
 },
 {
-"t": "National figures are always wrong",
+"t": "National figures are always less exact than a project's own survey of its area",
 "ok": false
 },
 {
-"t": "Local figures are always higher",
+"t": "Local figures are always higher, because a project works where needs are greatest",
 "ok": false
 },
 {
-"t": "It is not allowed",
+"t": "A project is not allowed to publish its results beside the national figures",
 "ok": false
 }
 ],
@@ -1302,15 +1302,15 @@
 "ok": true
 },
 {
-"t": "A service already used by 94 in 100",
+"t": "A service that is already used by 94 in 100 of the families who need it",
 "ok": false
 },
 {
-"t": "A result with no denominator",
+"t": "A result that has no denominator, so that its meaning cannot be known",
 "ok": false
 },
 {
-"t": "The highest result in the table",
+"t": "The highest result in the table, which the program should build upon",
 "ok": false
 }
 ],
@@ -1332,15 +1332,15 @@
 "ok": true
 },
 {
-"t": "Hand-washing does not matter",
+"t": "Hand-washing has little effect on a child's health",
 "ok": false
 },
 {
-"t": "The question is too short",
+"t": "The question is too short to give a true answer",
 "ok": false
 },
 {
-"t": "Soap cannot be seen",
+"t": "Interviewers cannot check whether soap is in the house",
 "ok": false
 }
 ],
@@ -1362,11 +1362,11 @@
 "ok": true
 },
 {
-"t": "Teach more loudly",
+"t": "Teach it again, more often",
 "ok": false
 },
 {
-"t": "Remove the indicator",
+"t": "Remove it from the indicators",
 "ok": false
 },
 {
@@ -1392,15 +1392,15 @@
 "ok": true
 },
 {
-"t": "Do one for every indicator before services begin",
+"t": "Do one for every indicator, before services begin",
 "ok": false
 },
 {
-"t": "Never do them",
+"t": "Never do them. The KPC gives the reasons",
 "ok": false
 },
 {
-"t": "Leave them to the funder",
+"t": "Leave them to the funder's own researchers",
 "ok": false
 }
 ],
@@ -1422,15 +1422,15 @@
 "ok": true
 },
 {
-"t": "A larger sample",
+"t": "A larger sample next time",
 "ok": false
 },
 {
-"t": "A new questionnaire",
+"t": "A new set of questions",
 "ok": false
 },
 {
-"t": "A second census",
+"t": "A second, fuller census",
 "ok": false
 }
 ],

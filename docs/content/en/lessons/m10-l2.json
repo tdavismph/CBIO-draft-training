@@ -278,15 +278,15 @@
 "ok": true
 },
 {
-"t": "Interview the neighbor",
+"t": "Interview a neighbor who has a child of the same age",
 "ok": false
 },
 {
-"t": "Interview the child's older sister",
+"t": "Interview the child's older sister, who is at home",
 "ok": false
 },
 {
-"t": "Fill in the answers she expects",
+"t": "Fill in the answers that she expects the mother to give",
 "ok": false
 }
 ]
@@ -334,15 +334,15 @@
 "ok": true
 },
 {
-"t": "Always the first on the list",
+"t": "Always the first household on the list",
 "ok": false
 },
 {
-"t": "The nearest to the office",
+"t": "The household nearest to the office",
 "ok": false
 },
 {
-"t": "The one the supervisor prefers",
+"t": "The one that the supervisor prefers",
 "ok": false
 }
 ]
@@ -415,15 +415,15 @@
 "ok": true
 },
 {
-"t": "The number of interviewers",
+"t": "The number of interviewers in the team",
 "ok": false
 },
 {
-"t": "The number of villages",
+"t": "The number of villages in the sample",
 "ok": false
 },
 {
-"t": "The whole population",
+"t": "The whole population of the area",
 "ok": false
 }
 ]
@@ -467,7 +467,7 @@
 "ok": true
 },
 {
-"t": "Every child in the sample",
+"t": "Every child in the sample, ill or not",
 "ok": false
 },
 {
@@ -475,7 +475,7 @@
 "ok": false
 },
 {
-"t": "Children over five",
+"t": "Children over five years of age",
 "ok": false
 }
 ]
@@ -493,7 +493,7 @@
 "ok": true
 },
 {
-"t": "The others refused",
+"t": "The others refused the question",
 "ok": false
 },
 {
@@ -501,7 +501,7 @@
 "ok": false
 },
 {
-"t": "A mistake was made",
+"t": "The forms of the others were lost",
 "ok": false
 }
 ]
@@ -571,15 +571,15 @@
 "ok": true
 },
 {
-"t": "It would take them too long",
+"t": "Choosing would take them too long, and the survey would not finish on time",
 "ok": false
 },
 {
-"t": "They do not know the mothers",
+"t": "They do not know the mothers, and so they would not know which ones to choose",
 "ok": false
 },
 {
-"t": "The mothers would be offended",
+"t": "The mothers who were not chosen would be offended and might complain",
 "ok": false
 }
 ]
@@ -613,15 +613,15 @@
 "ok": true
 },
 {
-"t": "To please the funder",
+"t": "The funder asks for a round number of interviews",
 "ok": false
 },
 {
-"t": "Because ten is a round number",
+"t": "A tenth is the usual allowance for forms that are lost",
 "ok": false
 },
 {
-"t": "To make the survey longer",
+"t": "Extra interviews make the results look more reliable",
 "ok": false
 }
 ]
@@ -639,15 +639,15 @@
 "ok": true
 },
 {
-"t": "The ten nearest the road",
+"t": "The ten households nearest the road, chosen by the interviewer on the day",
 "ok": false
 },
 {
-"t": "By the village elder",
+"t": "By the village elder, from the mothers he judged most able to answer",
 "ok": false
 },
 {
-"t": "The first ten to arrive",
+"t": "The first ten mothers of a child under two to arrive at a meeting place",
 "ok": false
 }
 ]
@@ -665,15 +665,15 @@
 "ok": true
 },
 {
-"t": "To make it longer",
+"t": "To make the questionnaire more complete",
 "ok": false
 },
 {
-"t": "Because mothers read both languages",
+"t": "Because the mothers read both languages",
 "ok": false
 },
 {
-"t": "To train the translator",
+"t": "To give the translator more practice",
 "ok": false
 }
 ]
@@ -691,15 +691,15 @@
 "ok": true
 },
 {
-"t": "To collect extra data",
+"t": "To collect extra data that can be added to the survey results afterward",
 "ok": false
 },
 {
-"t": "To pay the interviewers",
+"t": "To give the interviewers some paid work in the week before the survey",
 "ok": false
 },
 {
-"t": "To meet the leaders",
+"t": "To give the team a reason to meet the community's leaders once more",
 "ok": false
 }
 ]
@@ -743,15 +743,15 @@
 "ok": true
 },
 {
-"t": "It is always shorter",
+"t": "It is always shorter than a question written by a project team",
 "ok": false
 },
 {
-"t": "It needs no translation",
+"t": "It has been translated already and needs no further testing",
 "ok": false
 },
 {
-"t": "Funders forbid new questions",
+"t": "Funders and ministries do not accept questions that are new",
 "ok": false
 }
 ]
