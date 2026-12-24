@@ -1,0 +1,238 @@
+comps: 5.5, 5.6
+source: CBIO+ Project Budget Calculator (version of 14 December 2026): the "Download Excel budget" and "Save this page" buttons, and the README of the CBIOtools repository, which describes the workbook.
+source: The sample workbook for 2,400 households published with the calculator: the layout of the Budget sheet (drivers, line items, subtotals, reserve, total, total in local currency, in-kind note) and of the Settings sheet.
+source: Tom Davis's notes of the meeting of 20 November 2026, in the outline document: download the spreadsheet and change what needs to change, for example add per diems, add other materials and add a line for exchange-rate losses.
+source: Ira Stollak's comments on the outline: comment 4 (a staff skill inventory shows which tasks need outside help); comment 6 (budget for the baseline and continuing formative research); comment 13 (a budget for each task, such as the census, linked to the overall budget).
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9: the manager reviews financial reports so that resources are used in line with the goals.
+unverified: The six steps for adapting the workbook (prices, lines to remove, lines to add, account codes, checks, saving a dated copy) were written for this lesson from the workbook's layout and ordinary spreadsheet practice. No source sets out a procedure.
+unverified: The advice to insert a new row between two existing lines of a category, and to check the range of the subtotal afterwards, follows from the formulas seen in the sample workbook. It has not been tested in every spreadsheet program.
+unverified: The advice to update the budget after the census and at the end of each year is reasoning for this lesson. The 2005 manual says only that the manager reviews financial reports.
+unverified: The assignment is checked by the learner against a model answer. No reviewer sees it.
+
+== intro | Welcome and recap
+V: icon | guide
+* Last lesson: three scenarios in the calculator
+* This lesson: the budget as a spreadsheet
+* How to read it, change it and add to it
+* An assignment for your own project
+N: In the last lesson you ran three scenarios in the Budget Calculator. You read staff numbers, shares and changes, and you fitted a plan to its funding without breaking a quality limit.
+The calculator gives a first draft. Your organization and your funder will want a line-item budget. A line-item budget is a list in which every cost has its own row, with a price, a quantity and a total.
+In this lesson you will download that list as a spreadsheet. You will learn how it is laid out and how to change it safely. You will add costs that the calculator does not have, and remove those you do not need. At the end you will do this for your own project.
+You need a spreadsheet program such as Excel, or a free one that opens the same kind of file.
+
+== try | Try it first
+V: icon | question
+N: Try this first. A wrong answer costs nothing.
+You have downloaded the budget. At the top is a list of inputs: the population, the ratios and the length of the project. Lower down, each cost has a row with its price and its number of units. You learn that your project will have forty CHWs, not sixty. How should you change the spreadsheet?
+MCQ[5.6]: The project will have 40 CHWs, not 60. How should you change the spreadsheet?
++ Change the input at the top, such as households for each CHW, so that every row that depends on CHWs is updated
+- Type 40 over the number of units in the row for CHW stipends
+- Delete the row for CHW stipends
+- Lower the stipend until the total looks right
+! The number of CHWs feeds many rows: stipends, training, tablets, field kits and more. If you change the input at the top, all of them follow. If you type over one row, the others are left wrong.
+
+== teach | Download and save
+V: steps | Give the scenario a name ; Press "Download Excel budget" ; Press "Save this page" to keep a copy of the calculator with your figures ; Open the downloaded file in a spreadsheet program
+LINK: Open the Budget Calculator | tools/budget-calculator/index.html
+* Name the scenario before you download
+* The download is a workbook with two sheets
+* "Save this page" keeps the calculator itself, with your figures
+N: Start in the calculator, with your scenario on the screen.
+First give the scenario a name. Use a name that says what it is, such as the area and the number of years. The name is written into the file.
+Then press Download Excel budget. Your browser saves a workbook. A workbook is a spreadsheet file with more than one sheet. This one has two: Budget and Settings.
+Also press Save this page. This saves a copy of the calculator itself, with your figures already in it. When you open that copy later, you can go on testing changes from where you stopped. Keep it beside the workbook.
+There are two more buttons. Copy summary puts a short text version of the result on your clipboard, to paste into a message. Print makes a paper or PDF copy.
+Nothing you enter is sent anywhere. The calculation runs in your browser.
+
+== teach | The Budget sheet: inputs at the top
+V: icon | clipboard
+| Part of the sheet | What it holds |
+| Heading | Organization, area, country, scenario and date |
+| Calculation drivers | Population, ratios, birth rate, length, reserve rate, exchange rate |
+| Blue figures | Inputs you may change |
+| "Calculated" rows | Households, communities, staff at each level. Do not type over these |
+N: Open the Budget sheet. The top of the sheet has a heading with the organization, the area, the country, the name of the scenario and the date.
+Below it is a block called Calculation drivers. A driver is an input that other figures depend on. Here you find the population, the people in a household, the households for each CHW, the communities for each coordinator, the birth rate, the women for each volunteer, the volunteers in a group, the length of the project, the rate of the reserve and the exchange rate.
+Figures in blue are inputs. You may change them.
+Other rows in this block are marked as calculated. They hold the households, the communities, the CHWs, the coordinators, the volunteers, the Care Groups and the promoters. Each is a formula built from the blue inputs. A formula is an instruction that tells the spreadsheet to work a figure out. Do not type over a calculated row. If you do, the formula is gone and the figure will no longer follow your inputs.
+This is the answer to the opening problem. To have forty CHWs, change a blue input. Do not type forty anywhere.
+
+== teach | The Budget sheet: the lines
+V: formula | Unit cost, times number of units, times years, gives the cost of a line
+* Each line has a unit cost, a unit, a number of units and a number of years
+* Costs are split between your organization and the Alliance
+* Each category ends with a subtotal
+N: Below the drivers comes the budget itself.
+Each line has the name of the item, its unit cost, the unit, the number of units and the number of years. The unit says what is being counted: one CHW for one year, one tablet, one community for one year, one round of a survey.
+The cost of a line is the unit cost, times the number of units, times the number of years. For a line that comes once, the number of years is one.
+The number of units is usually a formula that points to a driver. The line for CHW stipends takes its number from the CHWs. The line for field kits takes CHWs plus promoters. This is why one change at the top moves many lines.
+The unit cost is a plain figure. Here you type your own local price.
+Two columns hold the cost: one for your organization and one for the Alliance. A third adds them.
+Lines are grouped into the categories you saw in the calculator. Each category ends with a subtotal. Below the last category come the subtotal of everything, the reserve, the total, and the total in your own currency. At the very bottom is a note for support in kind, which is not part of the total.
+
+== teach | The Settings sheet
+V: icon | register
+* A record of every setting on the day of the download
+* Fixed values. They do not change when you edit the Budget sheet
+* Keep it as the record of your assumptions
+N: The second sheet is called Settings. It lists every setting that was chosen in the calculator on the day of the download: the size of the project, every ratio, every switch and every price.
+These are fixed values. They are copies. They do not change when you edit the Budget sheet.
+Why keep them? A budget rests on assumptions. An assumption is something you take as true in order to plan, such as five people in a household. Six months later, someone will ask why the budget has sixty CHWs, or which stipend was used. The Settings sheet answers. It also lets a colleague set up the calculator again in exactly the same way.
+Do not edit this sheet. If you change your assumptions, go back to the calculator, make the change there, and download a new workbook with a new date. Or change the blue inputs on the Budget sheet and write a note of what you changed and why.
+
+== teach | Adapt the budget in six steps
+V: steps | Replace example prices with local prices ; Remove what you do not need ; Add what is missing ; Add your organization's account codes ; Check the totals ; Save a dated copy
+* Work in this order
+* Change one thing at a time
+* Look at the total after each change
+N: Now make the budget your own. Work in six steps.
+One. Prices. Go down the unit cost column and replace each example price with a local one. Begin with pay, training and transport.
+Two. Remove what you do not need. If a line does not apply, set its number of units to zero. The line stays visible, so a reader can see that you considered it. It is better still to switch the item off in the calculator before you download.
+Three. Add what is missing. The next slide shows how.
+Four. Account codes. Your organization or your funder may group costs in their own way. Add a column beside the line items and write the code for each line. Then your finance officer can sort the lines into the format the funder requires.
+Five. Check. Does the total still equal the subtotals plus the reserve? Do the staff numbers at the top match your hand count? Has any cell that should hold a formula been typed over?
+Six. Save a copy with the date in its name. Keep earlier copies. When figures are questioned, you can show what changed and when.
+Change one thing at a time, and look at the total after each change. If the total moves in a way you did not expect, undo the change and find out why.
+
+== teach | Add a line
+V: steps | Find the category the new cost belongs to ; Insert a new row between two lines of that category ; Enter the name, unit cost, unit, number of units and years ; Copy the cost formulas from the row above ; Check that the category's subtotal includes the new row
+* Common additions: per diems, materials your organization requires, a task budget for the census
+* Insert the row inside the category, not below its last line
+* Then check the subtotal
+N: The calculator cannot know every cost of your organization. Here are additions that managers often need.
+Per diems. A per diem is a daily allowance paid to staff who travel, for example supervisors on field visits or staff at a training course.
+Materials that your organization requires, such as printed registers, uniforms or teaching pictures in a local language.
+A fuller budget for a task. Ira Stollak suggests a small budget for each large task. For the census this means the enumerators, their training and their transport. You can build it on a new sheet and bring its total into the main budget as one line.
+Outside help. List the tasks in the plan and ask which your own staff can do. A survey may need hired enumerators. A study may need a person with special skills.
+To add a line, find the category it belongs to. Insert a new row between two existing lines of that category. Do not add it below the last line, because the subtotal may not include it there. Enter the name, the unit cost, the unit, the number of units and the years. Copy the cost formulas from the row above.
+Then click on the subtotal of the category and check that its range covers your new row. Last, check that the total has risen by the cost of the new line.
+
+== teach | Keep the budget alive
+V: steps | After the census: enter the real number of households ; After hiring: enter real pay ; Each quarter: compare what was spent with the plan ; Each year: update prices and the exchange rate
+* A budget is a plan, and plans change
+* Update it when you learn something real
+* Compare spending with the plan and with the goals
+N: A budget is not finished on the day the funder accepts it. It is a plan, and it should change as you learn.
+After the census, you know the real number of households, communities, pregnant women and young children. Enter them. The staff numbers and many lines will change. This is the same moment at which Module 4 told you to redraw the staffing structure.
+After hiring, you know real pay. After the first purchases, you know real prices.
+During the project, the manager reviews the financial reports. The purpose is to see that money is being spent in line with the goals. Compare what was spent with the plan every quarter. A quarter is three months. If supervision travel is far below the plan, ask whether supervision visits are being made. If training is far below the plan, ask whether refresher training has stopped. Underspending on these lines is a warning sign, not a saving.
+Each year, update the prices and the exchange rate, and check whether the reserve is still enough.
+Share the main figures with the people who need them: your finance officer, your supervisors, the district health office and the funder. A budget that only one person understands is a risk to the project.
+
+== practice | Practice: put the steps in order
+V: icon | question
+N: Put the six steps for adapting the budget in order. Then answer one question.
+ORDER[5.6]: Put the steps for adapting the downloaded budget in order.
+1. Replace example prices with local prices
+2. Set to zero the lines you do not need
+3. Add the lines that are missing
+4. Add your organization's account codes
+5. Check the totals and the staff numbers
+6. Save a copy with the date in its name
+! Prices come first, because every later judgment depends on them. Checking comes after all changes, and a dated copy records the result.
+MCQ[5.6]: You add a line for supervisors' per diems below the last line of its category. The total does not change. What is the most likely reason?
++ The category's subtotal does not include the new row
+- Per diems are free
+- The reserve has absorbed the cost
+- The spreadsheet rounds small costs to zero
+! A subtotal adds a fixed range of rows. A row placed below the range is left out. Insert new rows between existing lines of the category, then check the subtotal.
+
+== practice | Assignment: adapt the budget for your own project
+V: icon | clipboard
+N: This assignment uses your own project, or one you are planning. It will take longer than the other activities. You can do it now, or return to it.
+In the calculator, enter the size and ratios for your area and download the workbook. Then adapt it: replace at least three prices with local ones, add at least one line the calculator does not have, and set to zero or switch off at least one line you do not need.
+When you have finished, write a short note in the box. Say which three prices you changed and where the new figures came from. Say which line you added, in which category, and how you checked that the total includes it. Say which line you removed and why. Say what the staff numbers at the top of the sheet are, and whether they match your hand count.
+Then compare your note with the model answer and tick the points you covered. Your note stays on this device.
+ASSIGN[5.6]: Write a short note on how you adapted the downloaded budget for your own project.
+min: 60
+= A good note names three prices that were replaced and gives the source of each new figure, for example the organization's pay scale, a quotation from a supplier, or the district health office. It names at least one added line, such as per diems for supervision visits, says which category it was placed in, and says that the subtotal and the total were checked after adding it. It names at least one line that was set to zero or switched off, with the reason, for example that the organization already owns a laptop. It gives the number of CHWs, supervisors or coordinators, and Care Group Volunteers shown at the top of the sheet and says whether they match a hand count. It says that no calculated cell was typed over, and that the file was saved with a date. It gives no reason to believe that a quality limit was broken, such as more than 15 households for a volunteer.
+- I named three prices I replaced and where each new figure came from
+- I added at least one line, in the right category
+- I checked that the subtotal and the total include the new line
+- I removed or set to zero at least one line and gave the reason
+- I compared the staff numbers on the sheet with my hand count
+- I did not type over any calculated cell
+- I saved the file with a date in its name
+
+== whatif | What if?
+V: icon | warning
+N: Here are three problems people meet with the downloaded budget.
+W: What if the total stops changing when you edit an input? || A formula has probably been typed over. Compare the sheet with a fresh download and find the cell that now holds a plain figure. Restore the formula, or start again from the fresh download.
+W: What if your funder wants a different set of categories? || Keep the calculator's layout as your working copy. Add a column for the funder's categories and sort or sum by that column on a new sheet. Do not rebuild the working copy for each funder.
+W: What if prices rise sharply during the project? || Update the unit costs and see what the reserve can cover. If it cannot cover the rise, tell the funder early and show the options, using the calculator as you did in the last lesson.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[5.6]: What do the blue figures on the Budget sheet mean?
++ They are inputs that you may change
+- They are errors
+- They are totals
+- They are costs paid by the Alliance
+! Blue figures are inputs. Rows marked as calculated hold formulas and should not be typed over.
+MCQ[5.6]: How is the cost of one line worked out?
++ Unit cost, times number of units, times years
+- Unit cost plus years
+- Number of units divided by years
+- It is typed in by hand
+! Each line multiplies its price by its quantity and by the number of years. A line that comes once has one year.
+MCQ[5.6]: What is the Settings sheet for?
++ It records every setting chosen in the calculator on the day of the download
+- It holds the funder's signature
+- It recalculates the budget every month
+- It lists the names of the CHWs
+! The Settings sheet is the record of your assumptions. Its values are fixed copies.
+MCQ[5.6]: You want fewer coordinators in the budget. What do you change?
++ The blue input for communities for each coordinator
+- The calculated row for coordinators
+- The subtotal for staff
+- The name of the scenario
+! Change the input. The number of coordinators, and every line that depends on it, will follow.
+MCQ[5.6]: Where should a new row be inserted?
++ Between two existing lines of the category it belongs to
+- Below the total
+- On the Settings sheet
+- Above the heading
+! Inside the category, the subtotal can include the new row. Check the subtotal's range afterwards.
+MCQ[5.6]: A line does not apply to your project. What is a sound way to remove it?
++ Set its number of units to zero, or switch the item off in the calculator before downloading
+- Type zero over the total at the bottom
+- Delete the Settings sheet
+- Change its name to "not needed" and leave the cost
+! A line set to zero stays visible and costs nothing. A reader can see that it was considered.
+MCQ[5.6]: Why save a copy with the date in its name?
++ So that you can show what changed and when
+- Because spreadsheets expire
+- So that the funder cannot open it
+- To make the file smaller
+! Budgets change many times. Dated copies let you answer questions about earlier versions.
+MCQ[5.5]: Which of these would you add to the downloaded budget, if your staff travel for supervision and training?
++ Per diems
+- A second reserve
+- Pay for Care Group Volunteers
+- A new census every month
+! A per diem is a daily allowance for staff who travel. The calculator has no line for it, so you add one.
+MCQ[5.5]: What does a task budget for the census contain?
++ The enumerators, their training and their transport
+- Only the paint for house numbers
+- The salaries of all project staff
+- The cost of the final survey
+! Each large task can have its own small budget. Its total comes into the main budget as one line.
+MCQ[5.6]: After the census, the real number of households is higher than the estimate. What do you do with the budget?
++ Enter the real number, see what changes, and discuss the result with the funder if needed
+- Leave the budget as it is until the project ends
+- Reduce the stipends until the total is unchanged
+- Remove the reserve
+! The budget is a plan. Update it when you learn something real, and deal openly with what the change means.
+MCQ[5.6]: Spending on supervision travel is far below the plan after six months. What should a manager ask first?
++ Are supervision visits being made?
+- How can the saving be moved to another line?
+- Should supervisors be thanked for saving money?
+- Should the line be removed?
+! Underspending on supervision or training often means the work is not being done. Check the activity before you count the saving.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 5 has the layout of the workbook, the six steps for adapting it, and the steps for adding a line.
+You have finished the lessons of Module 5. You can name what drives a budget, run a scenario, fit a plan to its funding inside the quality limits, and turn the result into a budget for your own organization.
+Module 6 begins the work in the community: building trust, the first meetings, and written agreements.

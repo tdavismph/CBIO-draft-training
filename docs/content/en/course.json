@@ -438,7 +438,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1835,
+"audio": [],
+"bankModule": 5
 },
 {
 "id": "m05-l2",
@@ -447,7 +451,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 13,
+"words": 1510,
+"audio": [],
+"bankModule": 5
 },
 {
 "id": "m05-l3",
@@ -456,7 +464,11 @@
 "M"
 ],
 "kind": "data",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1874,
+"audio": [],
+"bankModule": 5
 }
 ]
 },
@@ -1367,6 +1379,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m05.html",
+"title": "Job aid, Module 5: Budgeting with the CBIO+ Budget Calculator",
+"kind": "jobaid"
+},
+{
 "file": "study-m01.html",
 "title": "Team study guide, Module 1: What CBIO+ is",
 "kind": "study"
@@ -1384,6 +1401,11 @@
 {
 "file": "study-m04.html",
 "title": "Team study guide, Module 4: Roles and staffing",
+"kind": "study"
+},
+{
+"file": "study-m05.html",
+"title": "Team study guide, Module 5: Budgeting with the CBIO+ Budget Calculator",
 "kind": "study"
 }
 ],
@@ -1603,5 +1625,5 @@
 ]
 }
 ],
-"version": "bf91179ed9"
+"version": "1e8026e88f"
 }

@@ -12,7 +12,7 @@ import json, os, re, sys, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGET = {"std": 9.0, "data": 9.0, "chw": 5.5}
 MONEY = re.compile(r"[$€£]|\bUSD\b|\bdollars?\b|\bshillings?\b|\bcedis?\b|\bKES\b|\bGHS\b", re.I)
-ALLOW_MONEY = {"m05-l1", "m05-l2", "m05-l3"}  # Budget Calculator exercises use example amounts as calculator entries
+ALLOW_MONEY = set()  # no lesson may state amounts of money, Module 5 included
 
 
 def syllables(w):
@@ -85,7 +85,7 @@ def main():
             probs.append("em dash or en dash")
         if re.search(r"home visit register", txt, re.I):
             probs.append("mentions the Home Visit Register")
-        if MONEY.search(txt) and not re.search(r"m05", os.path.basename(f)):
+        if MONEY.search(txt):
             probs.append("mentions money: " + MONEY.search(txt).group(0))
         bad += bool(probs)
         orow.append((os.path.relpath(f, ROOT), "; ".join(probs) or "ok"))

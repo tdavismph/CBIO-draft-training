@@ -65,13 +65,13 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut1
 
 ### Module 5: Budgeting (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m05-l1 | What drives the cost of a CBIO+ project | M | not started | none |
-| m05-l2 | Three scenarios in the Budget Calculator | M | not started | none |
-| m05-l3 | From the calculator to a line-item budget | M | not started | none |
+| m05-l1 | What drives the cost of a CBIO+ project | M | checked | none |
+| m05-l2 | Three scenarios in the Budget Calculator | M | checked | none |
+| m05-l3 | From the calculator to a line-item budget | M | checked | none |
 
 ### Module 6: Community entry (Level 2)
 

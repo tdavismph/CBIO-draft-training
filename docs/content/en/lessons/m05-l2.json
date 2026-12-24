@@ -1,0 +1,801 @@
+{
+"id": "m05-l2",
+"comps": [
+"5.3",
+"5.4"
+],
+"sources": [
+"CBIO+ Project Budget Calculator (tdavismph/CBIOtools, version of 14 December 2026). A copy of that version is kept with this course at tools/budget-calculator/ so that the exercises and their answers match. The staff numbers, shares and percentage changes in this lesson were read from that copy by running each scenario.",
+"Sample budgets published with the calculator (2,400 and 1,200 households) and the example work plan in the CBIO-MCH-Register repository: the settings of the small pilot scenario.",
+"Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 3: no more than 15 households for each volunteer; 6 to 16 volunteers in a group.",
+"Handover note of 22 December 2026: eleven scheduled home visits; 15 households per volunteer as the ceiling.",
+"Module 3 and Module 4 of this course: at least five years; serve a smaller area well."
+],
+"unverified": [
+"Every figure in this lesson depends on the calculator's example prices of 14 December 2026. If the calculator changes, the keyed answers on shares and percentage changes will no longer match the live tool. The course links to its own stored copy for this reason. The answers on staff numbers depend only on the formulas.",
+"The \"fit to funding\" scenario and its preferred answer (a smaller area, with ratios kept inside their limits) apply Module 4's guidance. No source prescribes how to cut a CBIO+ budget.",
+"In the small pilot scenario the calculator's promoter line is read as the one supervisor who supports all eight Care Groups. This follows the settings of the sample budget for 2,400 households. The sample does not explain the choice.",
+"The lesson gives no amounts of money. Learners read amounts in the calculator and report only counts and percentages."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Last lesson: what drives the budget",
+"This lesson: three scenarios in the calculator",
+"You will read staff numbers, shares and changes",
+"You need the calculator open beside this lesson"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "In the last lesson you learned what drives a CBIO plus budget: the size of the area, the ratios, the parts of the project, prices, the length of the project and the reserve.\nNow you will use the calculator. You will run three scenarios. A scenario is one set of choices that you test to see its result. The first checks the hand count you made in the last lesson. The second is a small pilot project. The third asks you to fit a project to a fixed amount of funding without breaking a quality limit.\nOpen the calculator in a second tab or on a second device, so that you can move between it and this lesson. The button on the next slide opens it.\nI will ask you for numbers of staff, for shares of the budget, and for changes in percent. I will not ask you for amounts of money. Those depend on prices, and you will replace the example prices with your own."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "The population falls by four tenths. Ratios and prices stay the same. What happens to the total budget?",
+"why": "In the calculator, the total falls by about three tenths. The project lead, the surveys, technical support, transport and the office are needed whatever the size of the area. So the cost for each person is higher in a smaller project.",
+"opts": [
+{
+"t": "It falls by less than four tenths, because some costs do not shrink with the population",
+"ok": true
+},
+{
+"t": "It falls by exactly four tenths",
+"ok": false
+},
+{
+"t": "It falls by more than four tenths",
+"ok": false
+},
+{
+"t": "It does not change",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this before you open the calculator.\nA project is planned for thirty thousand people. The funder then asks for a plan for eighteen thousand people instead. That is four tenths fewer people. All the ratios and prices stay the same. What happens to the total budget?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Open the calculator",
+"points": [
+"Choose the project type: Maternal and Child Health / Nutrition",
+"Inputs are on the left or at the top. Results are beside or below them",
+"\"Reset to defaults\" returns every figure to the example"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"links": [
+{
+"t": "Open the Budget Calculator",
+"u": "tools/budget-calculator/index.html"
+}
+],
+"nar": "Open the calculator with the button on this slide. It opens in a new tab.\nAt the top you can enter the name of your organization, the area, the country, your currency and its exchange rate. You can leave these empty for now.\nNext, choose the project type. This course teaches the first one, Maternal and Child Health and Nutrition. The second type, for projects on high blood pressure, works in the same way with its own inputs.\nThen come the inputs, grouped in cards. You change a figure by typing or by moving its slider. Some cards hold switches that turn a part of the project on or off. A small letter i beside an input opens a short explanation.\nThe results change at once when you change an input.\nAt any time you can press Reset to defaults. This returns every figure to the example. Do this before each scenario in this lesson, so that your answers match."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Read the results",
+"points": [
+"Five panels show the result",
+"Read \"Program shape\" first",
+"Then the categories, the years and the cost for each person"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Program shape: households, communities and staff at each level ; Budget by category: staff, set-up, equipment, community work, surveys, technical support, the reserve and the total ; By funder: your organization, the Alliance, and support in kind as a note ; By year: year 1 and each later year ; Unit costs: for each person each year"
+]
+},
+"nar": "The calculator shows its results in five panels.\nProgram shape lists the people. It gives the households and communities, the CHWs, the coordinators, the Care Group Volunteers, the Care Groups and the promoters. It also gives the births expected each year. Read this panel first. If the people are wrong, everything after it is wrong.\nBudget by category gives the total for each group of costs: staff, the census and set-up, equipment, community work and running costs, surveys and checks, and technical support. Below these come the reserve and the total.\nBy funder splits the total between your organization and the Alliance. Support in kind is shown as a note.\nBy year shows the first year and each later year.\nUnit costs gives the cost for each person in the area for each year, and for each woman and young child served.\nA sixth panel estimates lives saved. It works only when you enter the present death rates for your area. Treat its result as a rough planning figure. Module 8 teaches how real rates are measured.\nAt the top of the page, three bars show the same split by funder at a glance."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Scenario 1: check your hand count",
+"points": [
+"Change one input: the population",
+"Read households, CHWs, coordinators, volunteers and groups",
+"They should match your hand count"
+],
+"acts": [
+{
+"type": "calc",
+"comp": [
+"5.3"
+],
+"q": "Scenario 1. Reset to defaults and set the population to 18,000. Read the \"Program shape\" panel.",
+"why": "With 18,000 people and the example ratios, the calculator shows 36 CHWs, 6 coordinators, 154 Care Group Volunteers in 16 groups, and 8 promoters. If your screen shows other numbers, press \"Reset to defaults\" and change only the population.",
+"fields": [
+{
+"label": "Paid or stipended CHWs",
+"ans": 36.0,
+"tol": 0.5,
+"unit": "CHWs"
+},
+{
+"label": "Coordinators or field officers",
+"ans": 6.0,
+"tol": 0.5,
+"unit": "coordinators"
+},
+{
+"label": "Care Group Volunteers",
+"ans": 154.0,
+"tol": 0.5,
+"unit": "volunteers"
+},
+{
+"label": "Care Group promoters",
+"ans": 8.0,
+"tol": 0.5,
+"unit": "promoters"
+}
+]
+}
+],
+"visual": {
+"type": "steps",
+"args": [
+"Press \"Reset to defaults\" ; Set \"Catchment population\" to 18,000 ; Read the \"Program shape\" panel ; Compare it with your hand count from the last lesson"
+]
+},
+"nar": "Scenario one checks the count you made by hand in the last lesson.\nPress Reset to defaults. Then change one input. Set the catchment population to eighteen thousand. The catchment is the area a project serves.\nNow read the Program shape panel. In the last lesson you worked out three thousand six hundred households, thirty-six CHWs, six coordinators, one hundred and fifty-four volunteers and sixteen Care Groups. The panel should show the same numbers.\nThe panel shows one more figure that you did not work out: the promoters. The example setting is two Care Groups for each paid promoter, so sixteen groups need eight promoters. That setting suits promoters who also have other work. Where promoters work only with Care Groups, each can lead five to nine. Where each CHW leads the group in his or her own community, the promoter is the CHW, and you would set the promoter's pay to zero so that it is not counted twice.\nEnter what you read in the boxes below."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Scenario 2: a small pilot",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"5.3"
+],
+"q": "Scenario 2. Enter the eight settings. Read \"Program shape\" and \"By year\".",
+"why": "The panel shows 8 CHWs, 1 coordinator, 93 volunteers and 8 Care Groups. Nearly six tenths of the two-year budget falls in the first year, because the census, training, equipment and baseline survey all come at the start.",
+"fields": [
+{
+"label": "Paid or stipended CHWs",
+"ans": 8.0,
+"tol": 0.5,
+"unit": "CHWs"
+},
+{
+"label": "Care Group Volunteers",
+"ans": 93.0,
+"tol": 0.5,
+"unit": "volunteers"
+},
+{
+"label": "Care Groups",
+"ans": 8.0,
+"tol": 0.5,
+"unit": "groups"
+},
+{
+"label": "Share of the whole budget that falls in year 1",
+"ans": 59.0,
+"tol": 2.0,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "In the small pilot, staff takes about three tenths of the budget. In the example project it took nearly six tenths. Why is the share so different?",
+"why": "Some costs are much the same for eight communities as for sixty. In a small project they weigh more, and the cost for each person served is harder to bring down.",
+"opts": [
+{
+"t": "Surveys, technical support, transport and the office do not shrink with the project, so they take a larger share when the project is small",
+"ok": true
+},
+{
+"t": "Staff are paid less in small projects",
+"ok": false
+},
+{
+"t": "The calculator leaves out staff in small projects",
+"ok": false
+},
+{
+"t": "Small projects need no supervision",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"houses ; clipboard"
+]
+},
+"table": [
+[
+"Input",
+"Set it to"
+],
+[
+"Project duration (years)",
+"2"
+],
+[
+"Catchment population",
+"12,000"
+],
+[
+"Households per community",
+"300"
+],
+[
+"Households per paid or stipended CHW",
+"300"
+],
+[
+"Communities per paid coordinator",
+"8"
+],
+[
+"Enrolled women per Care Group Volunteer",
+"10"
+],
+[
+"CGVs per Care Group",
+"12"
+],
+[
+"Care Groups per paid promoter",
+"8"
+]
+],
+"nar": "Scenario two is a small pilot. It has twelve thousand people in eight large communities, and it runs for two years. Each community has one CHW, who leads a Care Group of twelve volunteers. One supervisor supports all eight CHWs.\nPress Reset to defaults. Then enter the eight settings in the table. In this scenario the line for the promoter stands for the one supervisor, who supports all eight groups.\nRead the Program shape panel and enter the numbers below.\nThen look at the By year panel. Work out what share of the whole budget falls in the first year. Divide the first year by the total and multiply by one hundred.\nLast, look at Budget by category. Compare the share for staff with the share you saw for the example project."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Quality limits come before savings",
+"points": [
+"A budget can be made smaller in many ways",
+"Some ways break the method",
+"Know the limits before you start cutting"
+],
+"visual": {
+"type": "steps",
+"args": [
+"No more than 15 households for each volunteer ; 6 to 16 volunteers in each Care Group ; Every enrolled woman receives all eleven visits ; Every supervisor can reach every CHW ; Enough years to see results"
+]
+},
+"nar": "Before the third scenario, recall the limits that protect quality. A budget can be made smaller in many ways. Some of them break the method.\nOne. A Care Group Volunteer serves no more than fifteen households. The calculator's slider for this input stops at fifteen.\nTwo. A Care Group has between six and sixteen volunteers.\nThree. Every enrolled woman receives all of her scheduled home visits. If you give each CHW more households, check the workload as you did in Module 4.\nFour. Every supervisor can reach every CHW.\nFive. The project runs long enough. CBIO plus needs at least five years to show its full effect. A plan of two years is a pilot, and it should say so.\nThere is one more limit, which is about knowledge. A project that removes its surveys and its registration of births and deaths can no longer show whether it worked.\nInside these limits, you are free to adjust. Outside them, the saving is false. You pay less, and you no longer have the thing you were paying for."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Scenario 3: fit the project to the funding",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"5.4"
+],
+"q": "Scenario 3. Measure the fall in the total for each change. Reset to defaults between tests.",
+"why": "Raising the women for each volunteer to the ceiling of 15 saves only about 4 percent, because volunteers are not paid. A smaller area saves about 17 percent. Switching off the surveys and formative research saves about 1 percent and removes the project's means of showing its results.",
+"fields": [
+{
+"label": "Enrolled women per volunteer from 9 to 15: fall in the total",
+"ans": 4.0,
+"tol": 1.0,
+"unit": "percent"
+},
+{
+"label": "Population from 30,000 to 24,000: fall in the total",
+"ans": 17.0,
+"tol": 2.0,
+"unit": "percent"
+},
+{
+"label": "Surveys and formative research switched off: fall in the total",
+"ans": 1.0,
+"tol": 1.0,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "You must bring the total down by about one fifth. Which plan keeps the quality limits?",
+"why": "A smaller area with 12 women for each volunteer brings the total down by about 19 percent and stays inside every limit. Two years is too short for the method. Without surveys and registration the project cannot show results. Twenty-five households breaks the ceiling of fifteen.",
+"opts": [
+{
+"t": "Serve 24,000 people, and raise the enrolled women for each volunteer from 9 to 12",
+"ok": true
+},
+{
+"t": "Keep 30,000 people and shorten the project to two years",
+"ok": false
+},
+{
+"t": "Keep 30,000 people, switch off the surveys and stop registering births and deaths",
+"ok": false
+},
+{
+"t": "Keep 30,000 people and give each volunteer 25 households",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"scale ; chart"
+]
+},
+"table": [
+[
+"Change, from the example project",
+"Fall in the total"
+],
+[
+"Enrolled women per volunteer from 9 to 12",
+"You will measure it"
+],
+[
+"Enrolled women per volunteer from 9 to 15",
+"You will measure it"
+],
+[
+"Population from 30,000 to 24,000",
+"You will measure it"
+],
+[
+"Surveys and formative research switched off",
+"You will measure it"
+],
+[
+"Duration from 3 years to 2",
+"You will measure it"
+]
+],
+"nar": "Scenario three is the one managers meet most often. Your plan is the example project: thirty thousand people for three years. The funding will cover only about four fifths of it. You must bring the total down by about one fifth.\nPress Reset to defaults and write down the total. Then test each change in the table, one at a time. After each test, press Reset to defaults before the next.\nFor each change, work out the fall in percent. Subtract the new total from the first total. Divide by the first total. Multiply by one hundred.\nThe changes are these. Raise the enrolled women for each volunteer from nine to twelve. Raise them from nine to fifteen. Reduce the population from thirty thousand to twenty-four thousand. Switch off the KPC surveys and the formative research. Shorten the project from three years to two.\nEnter three of your results below. Then decide which plan you would take to the funder."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Savings that are real, and savings that are false",
+"points": [
+"Volunteers are not paid, so changing their ratio saves little",
+"The largest real saving is a smaller area",
+"Do not cut what shows whether the project works"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Real: A smaller area served well; Ratios moved inside their limits; Local prices lower than the examples; Support in kind from the government; A longer project, for each year of service",
+"",
+"False: Volunteers given too many households; Supervision travel removed; Surveys and registration removed; Refresher training removed; A project too short to show results"
+]
+},
+"nar": "Look at what the third scenario showed.\nChanging the ratio for volunteers saved little. Volunteers are not paid. Fewer volunteers means fewer promoters, less training and fewer materials, and that is all. Pushing the ratio to its ceiling makes each volunteer's work harder for a small saving. Twelve is a fair middle.\nThe largest real saving came from a smaller area. Module 4 said it in another way: if the structure is more than you can fund, serve a smaller area well. You can expand later, when results bring more funding.\nShortening the project cut the total by nearly three tenths. But each year of service then costs more, and two years is too short to see the full effect.\nSwitching off the surveys and research saved about one percent. For that you would give up the means of knowing whether families changed their practices.\nOther real savings are outside the calculator's sliders. Local prices may be lower than the examples. The government may provide supervisors or facility staff in kind. A partner may lend transport.\nWhen you take a plan to a funder, show the full plan and the plan that fits the funding side by side. Say plainly what the smaller plan leaves out. The next lesson shows how to save and share each version."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: read a result",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "The \"By funder\" panel shows support in kind as a note and does not add it to the total. Why?",
+"why": "Government salaries, clinical care and medicines that the project uses without paying are real contributions. They are shown so that they are recognized, and kept out of the total because your organization does not pay them.",
+"opts": [
+{
+"t": "No money changes hands for it, but everyone should be able to see it",
+"ok": true
+},
+{
+"t": "It is a mistake in the calculator",
+"ok": false
+},
+{
+"t": "Support in kind has no value",
+"ok": false
+},
+{
+"t": "The government asked for it to be hidden",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "A colleague proposes to save money by raising the households for each CHW from 100 to 300, with no other change. What must you check before you agree?",
+"why": "The calculator will accept the figure. It does not know your terrain. Work out the visits each month, as in Module 4, and make sure each woman still receives all of her visits.",
+"opts": [
+{
+"t": "The CHW's workload: visits each month, travel time, and whether the pay fits the hours",
+"ok": true
+},
+{
+"t": "Nothing. The calculator allows it",
+"ok": false
+},
+{
+"t": "Only the color of the bars",
+"ok": false
+},
+{
+"t": "Whether the reserve is still four percent",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Two questions about reading the calculator's results."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if your numbers do not match the answers in this lesson?",
+"a": "Press \"Reset to defaults\" and change only the inputs named. If they still differ, the calculator may have been updated since this lesson was written. Use the copy that opens from this lesson's button."
+},
+{
+"q": "What if your organization has a cost that the calculator does not list?",
+"a": "Note it now. In the next lesson you will add it to the spreadsheet that the calculator produces."
+},
+{
+"q": "What if the funder asks for the cost for each person?",
+"a": "Read it in the \"Unit costs\" panel. Give it with the size and length of the project, because the figure is higher for small and short projects."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three things that happen when people use the calculator."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "Which panel of the calculator should you read first?",
+"why": "If the people are wrong, every figure after them is wrong. Read \"Program shape\" first and compare it with your hand count.",
+"opts": [
+{
+"t": "Program shape, which lists the households and the staff at each level",
+"ok": true
+},
+{
+"t": "Estimated impact",
+"ok": false
+},
+{
+"t": "The exchange rate",
+"ok": false
+},
+{
+"t": "The print button",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "What does \"Reset to defaults\" do?",
+"why": "Reset before each new scenario, so that a change left over from the last test does not affect the next.",
+"opts": [
+{
+"t": "It returns every figure to the example",
+"ok": true
+},
+{
+"t": "It deletes the calculator",
+"ok": false
+},
+{
+"t": "It sends the budget to the funder",
+"ok": false
+},
+{
+"t": "It sets every price to zero",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "A project for 30,000 people is cut to 18,000 with the same ratios and prices. What happens to the cost for each person served?",
+"why": "Surveys, technical support, the project lead, transport and the office are needed whatever the size. Spread over fewer people, they cost more for each person.",
+"opts": [
+{
+"t": "It rises, because some costs do not shrink with the population",
+"ok": true
+},
+{
+"t": "It falls",
+"ok": false
+},
+{
+"t": "It stays the same",
+"ok": false
+},
+{
+"t": "It becomes zero",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "In a two-year pilot, about what share of the budget falls in the first year?",
+"why": "The census, training, equipment and baseline survey all come in the first year.",
+"opts": [
+{
+"t": "Nearly six tenths",
+"ok": true
+},
+{
+"t": "One tenth",
+"ok": false
+},
+{
+"t": "Exactly half",
+"ok": false
+},
+{
+"t": "None of it",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.3"
+],
+"q": "A total of 400 units falls to 332 units after a change. What is the fall in percent?",
+"why": "400 - 332 = 68. 68 / 400 = 0.17. Times 100 = 17 percent.",
+"fields": [
+{
+"label": "Fall in the total",
+"ans": 17.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.3"
+],
+"q": "In a budget of 250 units, 145 units are for staff. What share is staff, in percent?",
+"why": "145 / 250 = 0.58. Times 100 = 58 percent.",
+"fields": [
+{
+"label": "Share for staff",
+"ans": 58.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Why does raising the women for each volunteer from 9 to 15 save so little?",
+"why": "The saving is about 4 percent of the total. The cost is a harder job for every volunteer.",
+"opts": [
+{
+"t": "Volunteers are not paid, so fewer volunteers saves only some training, materials and promoters",
+"ok": true
+},
+{
+"t": "Because volunteers' salaries are fixed by law",
+"ok": false
+},
+{
+"t": "Because the calculator ignores volunteers",
+"ok": false
+},
+{
+"t": "Because fifteen is below the limit",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Which change breaks a quality limit?",
+"why": "Fifteen households is the ceiling for a volunteer. The other three stay inside the limits.",
+"opts": [
+{
+"t": "Twenty households for each Care Group Volunteer",
+"ok": true
+},
+{
+"t": "Twelve enrolled women for each Care Group Volunteer",
+"ok": false
+},
+{
+"t": "A population of 24,000 instead of 30,000",
+"ok": false
+},
+{
+"t": "Ten volunteers in each Care Group",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Funding covers four fifths of your plan. Which is the soundest first step?",
+"why": "Serve a smaller area well. The other choices save little or remove what makes the method work.",
+"opts": [
+{
+"t": "Plan for a smaller area and keep the ratios inside their limits",
+"ok": true
+},
+{
+"t": "Remove the surveys and the registration of deaths",
+"ok": false
+},
+{
+"t": "Cut the project from five years to one",
+"ok": false
+},
+{
+"t": "Stop supervision visits",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Switching off surveys and formative research saves about 1 percent. What does the project lose?",
+"why": "The baseline and final surveys show change. Formative research shows what stands in the way of a behavior. Both are small in the budget and large in value.",
+"opts": [
+{
+"t": "The means of knowing whether families changed their practices, and why",
+"ok": true
+},
+{
+"t": "Nothing of value",
+"ok": false
+},
+{
+"t": "Its CHWs",
+"ok": false
+},
+{
+"t": "Its census",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "When you present a reduced plan to a funder, what should you show?",
+"why": "A funder who sees both can choose. A funder who sees only the smaller plan may expect the results of the larger one.",
+"opts": [
+{
+"t": "The full plan and the reduced plan side by side, with what the reduced plan leaves out",
+"ok": true
+},
+{
+"t": "Only the reduced plan",
+"ok": false
+},
+{
+"t": "Only the cost for each person",
+"ok": false
+},
+{
+"t": "The plan with the example prices unchanged",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. You do not need the calculator for these. If you try again, you will see different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 5 has the steps for running a scenario, the five quality limits, and the table of real and false savings.\nIn the next lesson you will download the budget as a spreadsheet and adapt it to your own organization."
+}
+],
+"module": 5,
+"title": "Three scenarios in the Budget Calculator",
+"paths": [
+"M"
+],
+"kind": "data",
+"words": 1510
+}

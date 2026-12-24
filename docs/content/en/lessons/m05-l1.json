@@ -1,0 +1,755 @@
+{
+"id": "m05-l1",
+"comps": [
+"5.1",
+"5.2",
+"5.5"
+],
+"sources": [
+"CBIO+ Project Budget Calculator (tdavismph/CBIOtools, version of 14 December 2026): input panels, formulas, cost categories, the note \"Where the default figures come from\", and the results it shows for its default settings.",
+"Ira Stollak's comments on the outline (20 November 2026): comment 2 (staff is always the dominant cost category and the main limiting factor; separate staff paid by the implementer from in-kind staff); comment 6 (budget for the baseline and for continuing formative research; KPC surveys are costly); comment 13 (a budget for each task, such as the census: enumerators, transport and training); comment 18 (a KPC survey after the census can use a simple random sample, which is smaller); comment 26 (choose Barrier Analysis studies carefully and spread them over time).",
+"Tom Davis's notes of the meeting of 20 November 2026, in the outline document: after download, add what is missing, for example per diems, other materials and a line for exchange-rate losses.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9: set-up timeline of about a year.",
+"Module 4 of this course: planning ratios and the five steps."
+],
+"unverified": [
+"The shares of the budget by category (staff about six tenths, and so on) are the calculator's results for its default settings on 14 December 2026. They are planning figures, not results from a real project, and they change when the calculator's default prices change.",
+"The list of items that first budgets leave out combines Ira Stollak's comments 6 and 13, Tom Davis's meeting notes and the calculator's own lines. Supervision travel and repeat training are on the list because the calculator budgets for them; no source states that projects commonly forget them.",
+"The lesson gives no amounts of money, following the rule for this course. Learners see amounts only inside the calculator itself."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Module 4 gave you a staffing structure",
+"This module turns it into a budget",
+"This lesson: what makes a CBIO+ budget large or small",
+"No prices here. Prices are local. You will enter your own"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome to Module 5. This module is for managers.\nIn Module 4 you built a staffing structure for a population. You counted households, CHWs, volunteers and supervisors. This module turns that structure into a budget. You will use a tool made for the purpose, the CBIO plus Budget Calculator.\nThere are three lessons. In this one you learn what makes a CBIO plus budget large or small. In the next you run three scenarios in the calculator. In the third you download the budget as a spreadsheet and adapt it for your own organization.\nYou will not hear prices in these lessons. Prices differ from country to country and from year to year. The calculator holds example prices, and you replace them with your own. What does not change from place to place is the logic. That is what this lesson teaches."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "Which part of a three-year CBIO+ budget is usually the largest?",
+"why": "Staff is the largest category in a CBIO+ budget. With the calculator's example prices, people take nearly six tenths of the budget. This is why the staffing structure comes before the budget.",
+"opts": [
+{
+"t": "People: salaries and stipends",
+"ok": true
+},
+{
+"t": "The census",
+"ok": false
+},
+{
+"t": "Equipment such as tablets and scales",
+"ok": false
+},
+{
+"t": "Surveys",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first. A wrong answer costs nothing.\nThink about everything a CBIO plus project pays for over three years. There are the people. There is the census. There is equipment such as tablets and scales. There are meetings, training and supplies. There are surveys. Which of these do you think takes the largest share of the budget?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Staffing drives the budget",
+"points": [
+"Staff is the largest category",
+"It is also the hardest limit on what a project can do",
+"So the staffing structure comes first"
+],
+"visual": {
+"type": "bars",
+"args": [
+"People: salaries and stipends = 58 ; Community work and yearly running costs = 20 ; Equipment = 7 ; Census and set-up = 6 ; Technical support = 5 ; Surveys and checks = 3",
+"percent of the budget, calculator defaults"
+]
+},
+"nar": "Ira Stollak has prepared budgets for many CBIO plus projects. He says two things about staff. Staff is always the largest category in the budget. And staff is the hardest limit on what a project can do. That is why CBIO plus relies so much on volunteers.\nThe chart shows the calculator's result for its example project of thirty thousand people over three years. People take nearly six tenths of the budget. Work in the community and yearly running costs take two tenths. This group includes meetings of health committees, refresher training, recognition for volunteers, transport and the office. Equipment takes less than one tenth. So does the census with the rest of the set-up. Technical support and surveys take the rest.\nThese shares come from example prices. Yours will differ. A small project shows a different pattern, because some costs do not shrink with the population. One survey costs much the same for eight communities as for sixty.\nThe lesson for a manager is simple. To understand your budget, look first at your people: how many, at which level, and for how long."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The inputs, in four groups",
+"points": [
+"The calculator asks for about sixty figures",
+"Most can stay at the example value at first",
+"A few decide most of the result"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Size: population, people in a household, households in a community, birth rate ; Ratios: households for each CHW, communities for each coordinator, women for each volunteer, volunteers in each group ; Parts of the project switched on or off ; Prices, length of the project and a reserve"
+]
+},
+"nar": "The calculator has many inputs. They fall into four groups.\nThe first group is size. How many people live in the area? How many people are in a household, and how many households are in a community? How many births are there each year for every thousand people? These give the number of households, communities and enrolled women.\nThe second group is the ratios you met in Module 4. How many households does one CHW serve? How many communities does one coordinator support? How many enrolled women does one Care Group Volunteer serve, and how many volunteers are in a group? These give the number of people at each level.\nThe third group is the parts of the project. Each can be switched on or off. They include home visits, the census with registration of births and deaths, Care Groups, community birthing centers, health committees, formative research, tablets, and surveys at the start and the end.\nThe fourth group is prices, the length of the project in years, and a reserve for surprises. You will look at these in a moment.\nYou do not need to fill in every figure on the first day. Start with size and ratios. Leave the example prices in place. Then replace the prices that matter most, beginning with pay."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "From people to numbers of staff",
+"points": [
+"The calculator uses the same steps as Module 4",
+"It rounds up at each step",
+"Check its staff numbers against your own"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Households = population divided by people in a household ; CHWs = households divided by households for each CHW ; Coordinators = communities divided by communities for each coordinator ; Enrolled women: estimated from births ; Volunteers = enrolled women divided by women for each volunteer ; Care Groups = volunteers divided by volunteers in a group"
+]
+},
+"nar": "The calculator works out the number of staff with the steps you learned in Module 4.\nIt divides the population by the people in a household to get households. It divides households by the households for each CHW to get CHWs. It divides communities by the communities for each coordinator to get coordinators. A coordinator in the calculator does the work this course calls supervision.\nIt estimates enrolled women from the number of births. Then it divides enrolled women by the women for each volunteer to get Care Group Volunteers, and divides the volunteers by the size of a group to get Care Groups. At each step it rounds up.\nFor thirty thousand people with the example ratios, the calculator shows six thousand households, sixty CHWs, nine coordinators, two hundred and fifty-seven volunteers and twenty-six Care Groups.\nIn Module 4 you used rounder figures and found two hundred and thirty volunteers in twenty-three groups. The difference comes from the ratio. The calculator's example is nine women for each volunteer. You used ten.\nAlways work out the staff numbers by hand before you trust a tool. If your numbers and the tool's numbers differ, find out why. Usually a ratio was entered differently. Sometimes the plan itself has changed and nobody told the budget."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Costs that come once, and costs that come every year",
+"points": [
+"Year 1 carries the set-up",
+"In the example, year 1 is about half as large again as a later year",
+"A longer project spreads the set-up over more years"
+],
+"visual": {
+"type": "compare",
+"args": [
+"Once, mostly in year 1: Census and mapping; First training; Tablets, scales and kits; Baseline survey and formative research; Work on a birthing center",
+"",
+"Every year: Salaries and stipends; Refresher training and supervision; Health committee meetings; Transport, airtime and office; Checks on the quality of data"
+]
+},
+"nar": "Some costs come once. Others come every year. A manager needs to see the difference, because it decides how the budget is spread over time.\nThe costs that come once are the census and the map, the first training of every level, equipment such as tablets, scales and field kits, the baseline survey, the first formative research, and any building or repair for a birthing center. The calculator places these in the first year.\nThe costs that come every year are salaries and stipends, refresher training and supervision, meetings of health committees, transport, phone airtime, the office, and yearly checks on the quality of data.\nIn the calculator's example, the first year is about half as large again as each later year. If the project includes two birthing centers, the first year is nearly twice a later year.\nTwo things follow. First, a funder who offers the same amount each year has not matched the shape of the work. Ask for more in the first year, or begin smaller. Second, the set-up is an investment. A project that stops after two years has paid for the census, the training and the equipment, and has used them for only a short time. In the example, each year of a five-year project costs less for each person served than each year of a two-year project."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Who pays: three columns",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; clinic"
+]
+},
+"table": [
+[
+"Column",
+"What it holds",
+"In the total?"
+],
+[
+"Your organization",
+"What you pay for from your own funds and grants",
+"Yes"
+],
+[
+"The Alliance",
+"Technical support and checks that the Alliance provides",
+"Yes"
+],
+[
+"In kind",
+"Salaries, clinical care and medicines given by the government or a partner",
+"Shown as a note, not added"
+]
+],
+"nar": "The calculator splits the budget by who pays. It has three columns.\nThe first is your own organization. This holds what you pay for from your own funds and grants.\nThe second is the Impact Global Health Alliance. Where the Alliance supports a project, this column holds the technical support, monitoring visits and checks on the evaluation that it provides.\nThe third is support in kind. This means things the project uses without paying for them. Examples are the salary of a government nurse who supervises CHWs, clinical care at a government facility, and medicines supplied by the government. The calculator shows the value of this support as a note. It does not add it to the total, because no money changes hands.\nDo not leave the third column empty because it is not in the total. A funder wants to see what the government contributes. The government wants to see its contribution recognized. And you need to know what you would have to pay for if that support stopped.\nThis matches the three groups of people in Module 4: those you pay, those someone else pays, and those who are not paid."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Prices, length and the reserve",
+"points": [
+"Replace example prices with your own, starting with pay",
+"Set the real length of the project",
+"Keep a reserve for price rises and exchange-rate losses"
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard ; calendar"
+]
+},
+"nar": "Now the fourth group of inputs.\nPrices. Every price in the calculator can be changed. The example prices come from the budgets of Alliance partners and from past proposals. They are planning figures, not quotations. Replace them with local figures. Begin with the prices that are multiplied by many people or many months: stipends, salaries, and the cost of training one person. A small error in a monthly stipend is repeated for every CHW in every month of the project.\nLength. Set the number of years. You have seen that a longer project costs more in total and less for each year of service.\nThe reserve. The calculator adds a small percentage on top of the total. It is called a contingency, which means money kept for costs you cannot foresee. It also covers losses when one currency is exchanged for another. If your grant arrives in one currency and you pay in another, the rate can move against you during the project. The example reserve is four percent. Where prices rise fast or the currency is unstable, set it higher.\nThe calculator also shows the result in your own currency, once you enter the exchange rate.\nOne more figure is useful: the cost for each person in the area for each year. It lets you compare plans of different sizes, and it is the figure funders often ask for."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "What first budgets leave out",
+"points": [
+"Research and surveys are costly and easy to forget",
+"Budget each large task on its own",
+"Supervision and refresher training continue every year"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Baseline survey and later surveys ; Formative research, such as Barrier Analysis, repeated over time ; The census as a task: enumerators, their training and transport ; Supervision: travel to the field ; Refresher training, not only the first course ; Per diems and materials ; Exchange-rate losses"
+]
+},
+"nar": "First budgets often leave things out. Here are the items to check.\nSurveys. Ira Stollak warns that the baseline and the research that continues afterwards must be in the budget, and that a KPC survey is costly. KPC stands for knowledge, practice and coverage. It is a household survey of what families know and do. Plan one at the start and one at the end. There is a way to make it smaller. If the survey follows the census, households can be chosen at random from the census list. The sample is then smaller than with other methods.\nFormative research. A Barrier Analysis is a short study of why people do or do not practise a behavior. Choose these studies carefully and spread them over the project. Budget for more than one.\nThe census. Treat it as a task with its own small budget: the enumerators, their training and their transport. An enumerator is a person who goes from house to house to collect the census. Do the same for each large task.\nSupervision and refresher training. Supervisors must travel to the field every month, and training is repeated every year. These are easy to cut on paper, and the quality of the work depends on them.\nPer diems, which are daily allowances for staff who travel, and materials that your own organization requires.\nAnd the reserve for exchange-rate losses, if it is not already there.\nThe calculator has lines for most of these. Lesson 3 shows you how to add the ones it does not have."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: work out the staff by hand",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "Work out the staffing for this area. Round up at each step.",
+"why": "Households: 18,000 / 5 = 3,600. CHWs: 3,600 / 100 = 36. Communities: 3,600 / 100 = 36, and 36 / 7 = 5.1, rounded up to 6 coordinators. Volunteers: 1,386 / 9 = 154. Care Groups: 154 / 10 = 15.4, rounded up to 16.",
+"fields": [
+{
+"label": "Households",
+"ans": 3600.0,
+"tol": 0.5,
+"unit": "households"
+},
+{
+"label": "Community Health Workers",
+"ans": 36.0,
+"tol": 0.5,
+"unit": "CHWs"
+},
+{
+"label": "Coordinators",
+"ans": 6.0,
+"tol": 0.5,
+"unit": "coordinators"
+},
+{
+"label": "Care Group Volunteers",
+"ans": 154.0,
+"tol": 0.5,
+"unit": "volunteers"
+},
+{
+"label": "Care Groups",
+"ans": 16.0,
+"tol": 0.5,
+"unit": "groups"
+}
+]
+},
+{
+"type": "sort",
+"comp": [
+"5.1"
+],
+"q": "Does each cost come once, or every year?",
+"why": "Set-up costs come once and fall mostly in the first year. Pay, supervision, meetings and refresher training return every year.",
+"cats": [
+"Once, mostly in year 1",
+"Every year"
+],
+"items": [
+[
+"The census and the map",
+0
+],
+[
+"Tablets and weighing scales",
+0
+],
+[
+"The baseline survey",
+0
+],
+[
+"First training for new CHWs",
+0
+],
+[
+"Stipends for CHWs",
+1
+],
+[
+"Meetings of health committees",
+1
+],
+[
+"Supervisors' travel to the field",
+1
+],
+[
+"Refresher training",
+1
+]
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"table": [
+[
+"Your area",
+"Figure"
+],
+[
+"Population",
+"18,000"
+],
+[
+"People in a household",
+"5"
+],
+[
+"Households in a community",
+"100"
+],
+[
+"Households for one CHW",
+"100"
+],
+[
+"Communities for one coordinator",
+"7"
+],
+[
+"Enrolled women (estimate)",
+"1,386"
+],
+[
+"Enrolled women for one volunteer",
+"9"
+],
+[
+"Volunteers in one Care Group",
+"10"
+]
+],
+"nar": "Work out the staff for this area by hand, as the calculator would. Round up at each step. In the next lesson you will check your answer in the calculator itself."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: what did the budget forget?",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "A first budget lists salaries, stipends, tablets, the census and first training. The project will measure change in behaviors and will run for four years. Which important items are missing?",
+"why": "A project that will measure change needs surveys at the start and the end. It needs formative research, travel for supervision, training that is repeated, and a reserve for price rises and exchange-rate losses. Care Group Volunteers are not paid.",
+"opts": [
+{
+"t": "Baseline and final surveys, formative research, supervision travel, refresher training and a reserve",
+"ok": true
+},
+{
+"t": "A second census every month",
+"ok": false
+},
+{
+"t": "Salaries for Care Group Volunteers",
+"ok": false
+},
+{
+"t": "Nothing. The budget is complete",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "Your funder offers the same amount in each of three years. Why is that a problem for a new CBIO+ project?",
+"why": "The census, first training, equipment and baseline fall in the first year. Ask for more in year 1, or begin with a smaller area.",
+"opts": [
+{
+"t": "The first year carries the set-up, so it needs more than a later year",
+"ok": true
+},
+{
+"t": "The last year always costs the most",
+"ok": false
+},
+{
+"t": "CBIO+ projects cost the same every year, so there is no problem",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "A colleague shows you her first budget. Read the list and decide what is missing."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if you do not know local prices yet?",
+"a": "Leave the example prices in place and mark the budget as a first estimate. Then ask your finance officer, the district health office and other organizations nearby for real figures. Replace pay first, because it is multiplied by the most people and months."
+},
+{
+"q": "What if the government will provide nurses as supervisors?",
+"a": "Enter their value as support in kind. It is shown as a note and is not added to your total. Agree the arrangement with the district health office before you rely on it, and work out what you would do if it ended."
+},
+{
+"q": "What if the budget is larger than the funding?",
+"a": "Do not thin out the workers until they cannot reach every home. The next lesson shows how to test changes in the calculator, and why serving a smaller area well is often the sound choice."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations managers meet when they prepare a budget."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "Which category is the largest in a CBIO+ budget?",
+"why": "Staff is always the largest category. In the calculator's example it is nearly six tenths of the budget.",
+"opts": [
+{
+"t": "Staff: salaries and stipends",
+"ok": true
+},
+{
+"t": "Equipment",
+"ok": false
+},
+{
+"t": "The census",
+"ok": false
+},
+{
+"t": "Surveys",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "Which of these is a ratio that the calculator asks for?",
+"why": "The calculator uses ratios such as households for each CHW and enrolled women for each volunteer to work out the number of staff.",
+"opts": [
+{
+"t": "Households for each CHW",
+"ok": true
+},
+{
+"t": "The name of the district health officer",
+"ok": false
+},
+{
+"t": "The number of rooms in each house",
+"ok": false
+},
+{
+"t": "The distance to the capital city",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "Why is the first year of a project larger than a later year?",
+"why": "Costs that come once are placed in the first year. Costs that return every year are spread evenly.",
+"opts": [
+{
+"t": "The census, first training, equipment and baseline survey fall in the first year",
+"ok": true
+},
+{
+"t": "Salaries are highest in the first year",
+"ok": false
+},
+{
+"t": "The reserve is spent in the first year",
+"ok": false
+},
+{
+"t": "Health committees meet only in the first year",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "The government pays the salary of a nurse who supervises your CHWs. How does the calculator show this?",
+"why": "Support in kind is shown so that everyone can see it. It is not added to the total, because no money changes hands.",
+"opts": [
+{
+"t": "As support in kind: a note that is not added to the total",
+"ok": true
+},
+{
+"t": "As part of your organization's column",
+"ok": false
+},
+{
+"t": "It cannot be shown",
+"ok": false
+},
+{
+"t": "As a loan to be repaid",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "What is the reserve at the end of the budget for?",
+"why": "The reserve, or contingency, covers surprises and exchange-rate losses. Set it higher where prices or the currency are unstable.",
+"opts": [
+{
+"t": "Costs you cannot foresee, and losses when currencies are exchanged",
+"ok": true
+},
+{
+"t": "A bonus for the manager",
+"ok": false
+},
+{
+"t": "Paying Care Group Volunteers",
+"ok": false
+},
+{
+"t": "The cost of the census",
+"ok": false
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "An area has 24,000 people, 5 people in a household, and one CHW for every 100 households. How many CHWs?",
+"why": "24,000 / 5 = 4,800 households. 4,800 / 100 = 48 CHWs.",
+"fields": [
+{
+"label": "Community Health Workers",
+"ans": 48.0,
+"tol": 0.5,
+"unit": "CHWs"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "A project has 48 communities and one coordinator for every 7 communities. How many coordinators? Round up.",
+"why": "48 / 7 = 6.9, rounded up to 7.",
+"fields": [
+{
+"label": "Coordinators",
+"ans": 7.0,
+"tol": 0.5,
+"unit": "coordinators"
+}
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "A project expects 1,848 enrolled women, with 9 women for each volunteer and 10 volunteers in a group. How many Care Groups? Round up at each step.",
+"why": "1,848 / 9 = 205.3, rounded up to 206 volunteers. 206 / 10 = 20.6, rounded up to 21 groups.",
+"fields": [
+{
+"label": "Care Groups",
+"ans": 21.0,
+"tol": 0.5,
+"unit": "groups"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.2"
+],
+"q": "Your hand count gives 36 CHWs and the calculator shows 24. What do you do first?",
+"why": "When the two counts differ, a ratio was usually entered differently. Find it before you use either number.",
+"opts": [
+{
+"t": "Check which ratio was entered differently, such as households for each CHW",
+"ok": true
+},
+{
+"t": "Trust the calculator, because tools do not make mistakes",
+"ok": false
+},
+{
+"t": "Use the smaller number, because it costs less",
+"ok": false
+},
+{
+"t": "Average the two numbers",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "Which of these is often left out of a first budget?",
+"why": "Surveys and research at the start are remembered. The ones that come later are often forgotten, and they are costly.",
+"opts": [
+{
+"t": "The final survey and continuing formative research",
+"ok": true
+},
+{
+"t": "Salaries",
+"ok": false
+},
+{
+"t": "Tablets",
+"ok": false
+},
+{
+"t": "The manager's office",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "How can a KPC survey be made smaller?",
+"why": "A simple random sample drawn from a complete list needs fewer households than other methods. The census provides the list.",
+"opts": [
+{
+"t": "Do it after the census, and choose households at random from the census list",
+"ok": true
+},
+{
+"t": "Interview only the families who come to the clinic",
+"ok": false
+},
+{
+"t": "Ask only community leaders",
+"ok": false
+},
+{
+"t": "Skip the baseline and survey only at the end",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "Your grant arrives in one currency and you pay staff in another. What should the budget include?",
+"why": "Exchange rates move during a project. A reserve protects the plan.",
+"opts": [
+{
+"t": "A reserve for exchange-rate losses",
+"ok": true
+},
+{
+"t": "A second bank account for each CHW",
+"ok": false
+},
+{
+"t": "Nothing extra",
+"ok": false
+},
+{
+"t": "A lower stipend in the last year",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 5 lists the four groups of inputs, the costs that come once and those that come every year, and the items that first budgets leave out.\nIn the next lesson you will open the Budget Calculator and run three scenarios."
+}
+],
+"module": 5,
+"title": "What drives the cost of a CBIO+ project",
+"paths": [
+"M"
+],
+"kind": "data",
+"words": 1835
+}

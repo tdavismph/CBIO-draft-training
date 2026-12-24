@@ -1,0 +1,972 @@
+[
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "Which category is the largest in a CBIO+ budget?",
+"why": "Staff is always the largest category. In the calculator's example it is nearly six tenths of the budget.",
+"opts": [
+{
+"t": "Staff: salaries and stipends",
+"ok": true
+},
+{
+"t": "Equipment",
+"ok": false
+},
+{
+"t": "The census",
+"ok": false
+},
+{
+"t": "Surveys",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "Which of these is a ratio that the calculator asks for?",
+"why": "The calculator uses ratios such as households for each CHW and enrolled women for each volunteer to work out the number of staff.",
+"opts": [
+{
+"t": "Households for each CHW",
+"ok": true
+},
+{
+"t": "The name of the district health officer",
+"ok": false
+},
+{
+"t": "The number of rooms in each house",
+"ok": false
+},
+{
+"t": "The distance to the capital city",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "Why is the first year of a project larger than a later year?",
+"why": "Costs that come once are placed in the first year. Costs that return every year are spread evenly.",
+"opts": [
+{
+"t": "The census, first training, equipment and baseline survey fall in the first year",
+"ok": true
+},
+{
+"t": "Salaries are highest in the first year",
+"ok": false
+},
+{
+"t": "The reserve is spent in the first year",
+"ok": false
+},
+{
+"t": "Health committees meet only in the first year",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "The government pays the salary of a nurse who supervises your CHWs. How does the calculator show this?",
+"why": "Support in kind is shown so that everyone can see it. It is not added to the total, because no money changes hands.",
+"opts": [
+{
+"t": "As support in kind: a note that is not added to the total",
+"ok": true
+},
+{
+"t": "As part of your organization's column",
+"ok": false
+},
+{
+"t": "It cannot be shown",
+"ok": false
+},
+{
+"t": "As a loan to be repaid",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.1"
+],
+"q": "What is the reserve at the end of the budget for?",
+"why": "The reserve, or contingency, covers surprises and exchange-rate losses. Set it higher where prices or the currency are unstable.",
+"opts": [
+{
+"t": "Costs you cannot foresee, and losses when currencies are exchanged",
+"ok": true
+},
+{
+"t": "A bonus for the manager",
+"ok": false
+},
+{
+"t": "Paying Care Group Volunteers",
+"ok": false
+},
+{
+"t": "The cost of the census",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "An area has 24,000 people, 5 people in a household, and one CHW for every 100 households. How many CHWs?",
+"why": "24,000 / 5 = 4,800 households. 4,800 / 100 = 48 CHWs.",
+"fields": [
+{
+"label": "Community Health Workers",
+"ans": 48.0,
+"tol": 0.5,
+"unit": "CHWs"
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "A project has 48 communities and one coordinator for every 7 communities. How many coordinators? Round up.",
+"why": "48 / 7 = 6.9, rounded up to 7.",
+"fields": [
+{
+"label": "Coordinators",
+"ans": 7.0,
+"tol": 0.5,
+"unit": "coordinators"
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.2"
+],
+"q": "A project expects 1,848 enrolled women, with 9 women for each volunteer and 10 volunteers in a group. How many Care Groups? Round up at each step.",
+"why": "1,848 / 9 = 205.3, rounded up to 206 volunteers. 206 / 10 = 20.6, rounded up to 21 groups.",
+"fields": [
+{
+"label": "Care Groups",
+"ans": 21.0,
+"tol": 0.5,
+"unit": "groups"
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.2"
+],
+"q": "Your hand count gives 36 CHWs and the calculator shows 24. What do you do first?",
+"why": "When the two counts differ, a ratio was usually entered differently. Find it before you use either number.",
+"opts": [
+{
+"t": "Check which ratio was entered differently, such as households for each CHW",
+"ok": true
+},
+{
+"t": "Trust the calculator, because tools do not make mistakes",
+"ok": false
+},
+{
+"t": "Use the smaller number, because it costs less",
+"ok": false
+},
+{
+"t": "Average the two numbers",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "Which of these is often left out of a first budget?",
+"why": "Surveys and research at the start are remembered. The ones that come later are often forgotten, and they are costly.",
+"opts": [
+{
+"t": "The final survey and continuing formative research",
+"ok": true
+},
+{
+"t": "Salaries",
+"ok": false
+},
+{
+"t": "Tablets",
+"ok": false
+},
+{
+"t": "The manager's office",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "How can a KPC survey be made smaller?",
+"why": "A simple random sample drawn from a complete list needs fewer households than other methods. The census provides the list.",
+"opts": [
+{
+"t": "Do it after the census, and choose households at random from the census list",
+"ok": true
+},
+{
+"t": "Interview only the families who come to the clinic",
+"ok": false
+},
+{
+"t": "Ask only community leaders",
+"ok": false
+},
+{
+"t": "Skip the baseline and survey only at the end",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "Your grant arrives in one currency and you pay staff in another. What should the budget include?",
+"why": "Exchange rates move during a project. A reserve protects the plan.",
+"opts": [
+{
+"t": "A reserve for exchange-rate losses",
+"ok": true
+},
+{
+"t": "A second bank account for each CHW",
+"ok": false
+},
+{
+"t": "Nothing extra",
+"ok": false
+},
+{
+"t": "A lower stipend in the last year",
+"ok": false
+}
+],
+"lesson": "m05-l1",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "Which panel of the calculator should you read first?",
+"why": "If the people are wrong, every figure after them is wrong. Read \"Program shape\" first and compare it with your hand count.",
+"opts": [
+{
+"t": "Program shape, which lists the households and the staff at each level",
+"ok": true
+},
+{
+"t": "Estimated impact",
+"ok": false
+},
+{
+"t": "The exchange rate",
+"ok": false
+},
+{
+"t": "The print button",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "What does \"Reset to defaults\" do?",
+"why": "Reset before each new scenario, so that a change left over from the last test does not affect the next.",
+"opts": [
+{
+"t": "It returns every figure to the example",
+"ok": true
+},
+{
+"t": "It deletes the calculator",
+"ok": false
+},
+{
+"t": "It sends the budget to the funder",
+"ok": false
+},
+{
+"t": "It sets every price to zero",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "A project for 30,000 people is cut to 18,000 with the same ratios and prices. What happens to the cost for each person served?",
+"why": "Surveys, technical support, the project lead, transport and the office are needed whatever the size. Spread over fewer people, they cost more for each person.",
+"opts": [
+{
+"t": "It rises, because some costs do not shrink with the population",
+"ok": true
+},
+{
+"t": "It falls",
+"ok": false
+},
+{
+"t": "It stays the same",
+"ok": false
+},
+{
+"t": "It becomes zero",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.3"
+],
+"q": "In a two-year pilot, about what share of the budget falls in the first year?",
+"why": "The census, training, equipment and baseline survey all come in the first year.",
+"opts": [
+{
+"t": "Nearly six tenths",
+"ok": true
+},
+{
+"t": "One tenth",
+"ok": false
+},
+{
+"t": "Exactly half",
+"ok": false
+},
+{
+"t": "None of it",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.3"
+],
+"q": "A total of 400 units falls to 332 units after a change. What is the fall in percent?",
+"why": "400 - 332 = 68. 68 / 400 = 0.17. Times 100 = 17 percent.",
+"fields": [
+{
+"label": "Fall in the total",
+"ans": 17.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"5.3"
+],
+"q": "In a budget of 250 units, 145 units are for staff. What share is staff, in percent?",
+"why": "145 / 250 = 0.58. Times 100 = 58 percent.",
+"fields": [
+{
+"label": "Share for staff",
+"ans": 58.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Why does raising the women for each volunteer from 9 to 15 save so little?",
+"why": "The saving is about 4 percent of the total. The cost is a harder job for every volunteer.",
+"opts": [
+{
+"t": "Volunteers are not paid, so fewer volunteers saves only some training, materials and promoters",
+"ok": true
+},
+{
+"t": "Because volunteers' salaries are fixed by law",
+"ok": false
+},
+{
+"t": "Because the calculator ignores volunteers",
+"ok": false
+},
+{
+"t": "Because fifteen is below the limit",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Which change breaks a quality limit?",
+"why": "Fifteen households is the ceiling for a volunteer. The other three stay inside the limits.",
+"opts": [
+{
+"t": "Twenty households for each Care Group Volunteer",
+"ok": true
+},
+{
+"t": "Twelve enrolled women for each Care Group Volunteer",
+"ok": false
+},
+{
+"t": "A population of 24,000 instead of 30,000",
+"ok": false
+},
+{
+"t": "Ten volunteers in each Care Group",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Funding covers four fifths of your plan. Which is the soundest first step?",
+"why": "Serve a smaller area well. The other choices save little or remove what makes the method work.",
+"opts": [
+{
+"t": "Plan for a smaller area and keep the ratios inside their limits",
+"ok": true
+},
+{
+"t": "Remove the surveys and the registration of deaths",
+"ok": false
+},
+{
+"t": "Cut the project from five years to one",
+"ok": false
+},
+{
+"t": "Stop supervision visits",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "Switching off surveys and formative research saves about 1 percent. What does the project lose?",
+"why": "The baseline and final surveys show change. Formative research shows what stands in the way of a behavior. Both are small in the budget and large in value.",
+"opts": [
+{
+"t": "The means of knowing whether families changed their practices, and why",
+"ok": true
+},
+{
+"t": "Nothing of value",
+"ok": false
+},
+{
+"t": "Its CHWs",
+"ok": false
+},
+{
+"t": "Its census",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.4"
+],
+"q": "When you present a reduced plan to a funder, what should you show?",
+"why": "A funder who sees both can choose. A funder who sees only the smaller plan may expect the results of the larger one.",
+"opts": [
+{
+"t": "The full plan and the reduced plan side by side, with what the reduced plan leaves out",
+"ok": true
+},
+{
+"t": "Only the reduced plan",
+"ok": false
+},
+{
+"t": "Only the cost for each person",
+"ok": false
+},
+{
+"t": "The plan with the example prices unchanged",
+"ok": false
+}
+],
+"lesson": "m05-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "What do the blue figures on the Budget sheet mean?",
+"why": "Blue figures are inputs. Rows marked as calculated hold formulas and should not be typed over.",
+"opts": [
+{
+"t": "They are inputs that you may change",
+"ok": true
+},
+{
+"t": "They are errors",
+"ok": false
+},
+{
+"t": "They are totals",
+"ok": false
+},
+{
+"t": "They are costs paid by the Alliance",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "How is the cost of one line worked out?",
+"why": "Each line multiplies its price by its quantity and by the number of years. A line that comes once has one year.",
+"opts": [
+{
+"t": "Unit cost, times number of units, times years",
+"ok": true
+},
+{
+"t": "Unit cost plus years",
+"ok": false
+},
+{
+"t": "Number of units divided by years",
+"ok": false
+},
+{
+"t": "It is typed in by hand",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "What is the Settings sheet for?",
+"why": "The Settings sheet is the record of your assumptions. Its values are fixed copies.",
+"opts": [
+{
+"t": "It records every setting chosen in the calculator on the day of the download",
+"ok": true
+},
+{
+"t": "It holds the funder's signature",
+"ok": false
+},
+{
+"t": "It recalculates the budget every month",
+"ok": false
+},
+{
+"t": "It lists the names of the CHWs",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "You want fewer coordinators in the budget. What do you change?",
+"why": "Change the input. The number of coordinators, and every line that depends on it, will follow.",
+"opts": [
+{
+"t": "The blue input for communities for each coordinator",
+"ok": true
+},
+{
+"t": "The calculated row for coordinators",
+"ok": false
+},
+{
+"t": "The subtotal for staff",
+"ok": false
+},
+{
+"t": "The name of the scenario",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "Where should a new row be inserted?",
+"why": "Inside the category, the subtotal can include the new row. Check the subtotal's range afterwards.",
+"opts": [
+{
+"t": "Between two existing lines of the category it belongs to",
+"ok": true
+},
+{
+"t": "Below the total",
+"ok": false
+},
+{
+"t": "On the Settings sheet",
+"ok": false
+},
+{
+"t": "Above the heading",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "A line does not apply to your project. What is a sound way to remove it?",
+"why": "A line set to zero stays visible and costs nothing. A reader can see that it was considered.",
+"opts": [
+{
+"t": "Set its number of units to zero, or switch the item off in the calculator before downloading",
+"ok": true
+},
+{
+"t": "Type zero over the total at the bottom",
+"ok": false
+},
+{
+"t": "Delete the Settings sheet",
+"ok": false
+},
+{
+"t": "Change its name to \"not needed\" and leave the cost",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "Why save a copy with the date in its name?",
+"why": "Budgets change many times. Dated copies let you answer questions about earlier versions.",
+"opts": [
+{
+"t": "So that you can show what changed and when",
+"ok": true
+},
+{
+"t": "Because spreadsheets expire",
+"ok": false
+},
+{
+"t": "So that the funder cannot open it",
+"ok": false
+},
+{
+"t": "To make the file smaller",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "Which of these would you add to the downloaded budget, if your staff travel for supervision and training?",
+"why": "A per diem is a daily allowance for staff who travel. The calculator has no line for it, so you add one.",
+"opts": [
+{
+"t": "Per diems",
+"ok": true
+},
+{
+"t": "A second reserve",
+"ok": false
+},
+{
+"t": "Pay for Care Group Volunteers",
+"ok": false
+},
+{
+"t": "A new census every month",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.5"
+],
+"q": "What does a task budget for the census contain?",
+"why": "Each large task can have its own small budget. Its total comes into the main budget as one line.",
+"opts": [
+{
+"t": "The enumerators, their training and their transport",
+"ok": true
+},
+{
+"t": "Only the paint for house numbers",
+"ok": false
+},
+{
+"t": "The salaries of all project staff",
+"ok": false
+},
+{
+"t": "The cost of the final survey",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "After the census, the real number of households is higher than the estimate. What do you do with the budget?",
+"why": "The budget is a plan. Update it when you learn something real, and deal openly with what the change means.",
+"opts": [
+{
+"t": "Enter the real number, see what changes, and discuss the result with the funder if needed",
+"ok": true
+},
+{
+"t": "Leave the budget as it is until the project ends",
+"ok": false
+},
+{
+"t": "Reduce the stipends until the total is unchanged",
+"ok": false
+},
+{
+"t": "Remove the reserve",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"5.6"
+],
+"q": "Spending on supervision travel is far below the plan after six months. What should a manager ask first?",
+"why": "Underspending on supervision or training often means the work is not being done. Check the activity before you count the saving.",
+"opts": [
+{
+"t": "Are supervision visits being made?",
+"ok": true
+},
+{
+"t": "How can the saving be moved to another line?",
+"ok": false
+},
+{
+"t": "Should supervisors be thanked for saving money?",
+"ok": false
+},
+{
+"t": "Should the line be removed?",
+"ok": false
+}
+],
+"lesson": "m05-l3",
+"paths": [
+"M"
+]
+}
+]

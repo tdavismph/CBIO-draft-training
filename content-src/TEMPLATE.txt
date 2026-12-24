@@ -52,6 +52,7 @@ N: Name the job aid and what it summarises.
 == faith | Faith content
 N: Text shown only after the learner presses "See Faith content".
 
+// A button that opens a tool or page in a new tab:   LINK: Open the Budget Calculator | tools/budget-calculator/index.html
 // ---- Activity syntax ----
 // MATCH[2.1]: Prompt             SORT[1.7]: Prompt                 CALC[8.3]: Prompt
 // left => right                  @ Category A | Category B         ? Label = 85.7 ~ 0.5 | unit

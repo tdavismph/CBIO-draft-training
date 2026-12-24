@@ -1,0 +1,249 @@
+comps: 5.3, 5.4
+source: CBIO+ Project Budget Calculator (tdavismph/CBIOtools, version of 14 December 2026). A copy of that version is kept with this course at tools/budget-calculator/ so that the exercises and their answers match. The staff numbers, shares and percentage changes in this lesson were read from that copy by running each scenario.
+source: Sample budgets published with the calculator (2,400 and 1,200 households) and the example work plan in the CBIO-MCH-Register repository: the settings of the small pilot scenario.
+source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 3: no more than 15 households for each volunteer; 6 to 16 volunteers in a group.
+source: Handover note of 22 December 2026: eleven scheduled home visits; 15 households per volunteer as the ceiling.
+source: Module 3 and Module 4 of this course: at least five years; serve a smaller area well.
+unverified: Every figure in this lesson depends on the calculator's example prices of 14 December 2026. If the calculator changes, the keyed answers on shares and percentage changes will no longer match the live tool. The course links to its own stored copy for this reason. The answers on staff numbers depend only on the formulas.
+unverified: The "fit to funding" scenario and its preferred answer (a smaller area, with ratios kept inside their limits) apply Module 4's guidance. No source prescribes how to cut a CBIO+ budget.
+unverified: In the small pilot scenario the calculator's promoter line is read as the one supervisor who supports all eight Care Groups. This follows the settings of the sample budget for 2,400 households. The sample does not explain the choice.
+unverified: The lesson gives no amounts of money. Learners read amounts in the calculator and report only counts and percentages.
+
+== intro | Welcome and recap
+V: icon | guide
+* Last lesson: what drives the budget
+* This lesson: three scenarios in the calculator
+* You will read staff numbers, shares and changes
+* You need the calculator open beside this lesson
+N: In the last lesson you learned what drives a CBIO plus budget: the size of the area, the ratios, the parts of the project, prices, the length of the project and the reserve.
+Now you will use the calculator. You will run three scenarios. A scenario is one set of choices that you test to see its result. The first checks the hand count you made in the last lesson. The second is a small pilot project. The third asks you to fit a project to a fixed amount of funding without breaking a quality limit.
+Open the calculator in a second tab or on a second device, so that you can move between it and this lesson. The button on the next slide opens it.
+I will ask you for numbers of staff, for shares of the budget, and for changes in percent. I will not ask you for amounts of money. Those depend on prices, and you will replace the example prices with your own.
+
+== try | Try it first
+V: icon | question
+N: Try this before you open the calculator.
+A project is planned for thirty thousand people. The funder then asks for a plan for eighteen thousand people instead. That is four tenths fewer people. All the ratios and prices stay the same. What happens to the total budget?
+MCQ[5.3]: The population falls by four tenths. Ratios and prices stay the same. What happens to the total budget?
++ It falls by less than four tenths, because some costs do not shrink with the population
+- It falls by exactly four tenths
+- It falls by more than four tenths
+- It does not change
+! In the calculator, the total falls by about three tenths. The project lead, the surveys, technical support, transport and the office are needed whatever the size of the area. So the cost for each person is higher in a smaller project.
+
+== teach | Open the calculator
+V: icon | clipboard
+LINK: Open the Budget Calculator | tools/budget-calculator/index.html
+* Choose the project type: Maternal and Child Health / Nutrition
+* Inputs are on the left or at the top. Results are beside or below them
+* "Reset to defaults" returns every figure to the example
+N: Open the calculator with the button on this slide. It opens in a new tab.
+At the top you can enter the name of your organization, the area, the country, your currency and its exchange rate. You can leave these empty for now.
+Next, choose the project type. This course teaches the first one, Maternal and Child Health and Nutrition. The second type, for projects on high blood pressure, works in the same way with its own inputs.
+Then come the inputs, grouped in cards. You change a figure by typing or by moving its slider. Some cards hold switches that turn a part of the project on or off. A small letter i beside an input opens a short explanation.
+The results change at once when you change an input.
+At any time you can press Reset to defaults. This returns every figure to the example. Do this before each scenario in this lesson, so that your answers match.
+
+== teach | Read the results
+V: steps | Program shape: households, communities and staff at each level ; Budget by category: staff, set-up, equipment, community work, surveys, technical support, the reserve and the total ; By funder: your organization, the Alliance, and support in kind as a note ; By year: year 1 and each later year ; Unit costs: for each person each year
+* Five panels show the result
+* Read "Program shape" first
+* Then the categories, the years and the cost for each person
+N: The calculator shows its results in five panels.
+Program shape lists the people. It gives the households and communities, the CHWs, the coordinators, the Care Group Volunteers, the Care Groups and the promoters. It also gives the births expected each year. Read this panel first. If the people are wrong, everything after it is wrong.
+Budget by category gives the total for each group of costs: staff, the census and set-up, equipment, community work and running costs, surveys and checks, and technical support. Below these come the reserve and the total.
+By funder splits the total between your organization and the Alliance. Support in kind is shown as a note.
+By year shows the first year and each later year.
+Unit costs gives the cost for each person in the area for each year, and for each woman and young child served.
+A sixth panel estimates lives saved. It works only when you enter the present death rates for your area. Treat its result as a rough planning figure. Module 8 teaches how real rates are measured.
+At the top of the page, three bars show the same split by funder at a glance.
+
+== teach | Scenario 1: check your hand count
+V: steps | Press "Reset to defaults" ; Set "Catchment population" to 18,000 ; Read the "Program shape" panel ; Compare it with your hand count from the last lesson
+* Change one input: the population
+* Read households, CHWs, coordinators, volunteers and groups
+* They should match your hand count
+N: Scenario one checks the count you made by hand in the last lesson.
+Press Reset to defaults. Then change one input. Set the catchment population to eighteen thousand. The catchment is the area a project serves.
+Now read the Program shape panel. In the last lesson you worked out three thousand six hundred households, thirty-six CHWs, six coordinators, one hundred and fifty-four volunteers and sixteen Care Groups. The panel should show the same numbers.
+The panel shows one more figure that you did not work out: the promoters. The example setting is two Care Groups for each paid promoter, so sixteen groups need eight promoters. That setting suits promoters who also have other work. Where promoters work only with Care Groups, each can lead five to nine. Where each CHW leads the group in his or her own community, the promoter is the CHW, and you would set the promoter's pay to zero so that it is not counted twice.
+Enter what you read in the boxes below.
+CALC[5.3]: Scenario 1. Reset to defaults and set the population to 18,000. Read the "Program shape" panel.
+? Paid or stipended CHWs = 36 ~ 0.5 | CHWs
+? Coordinators or field officers = 6 ~ 0.5 | coordinators
+? Care Group Volunteers = 154 ~ 0.5 | volunteers
+? Care Group promoters = 8 ~ 0.5 | promoters
+! With 18,000 people and the example ratios, the calculator shows 36 CHWs, 6 coordinators, 154 Care Group Volunteers in 16 groups, and 8 promoters. If your screen shows other numbers, press "Reset to defaults" and change only the population.
+
+== teach | Scenario 2: a small pilot
+V: icon | houses ; clipboard
+| Input | Set it to |
+| Project duration (years) | 2 |
+| Catchment population | 12,000 |
+| Households per community | 300 |
+| Households per paid or stipended CHW | 300 |
+| Communities per paid coordinator | 8 |
+| Enrolled women per Care Group Volunteer | 10 |
+| CGVs per Care Group | 12 |
+| Care Groups per paid promoter | 8 |
+N: Scenario two is a small pilot. It has twelve thousand people in eight large communities, and it runs for two years. Each community has one CHW, who leads a Care Group of twelve volunteers. One supervisor supports all eight CHWs.
+Press Reset to defaults. Then enter the eight settings in the table. In this scenario the line for the promoter stands for the one supervisor, who supports all eight groups.
+Read the Program shape panel and enter the numbers below.
+Then look at the By year panel. Work out what share of the whole budget falls in the first year. Divide the first year by the total and multiply by one hundred.
+Last, look at Budget by category. Compare the share for staff with the share you saw for the example project.
+CALC[5.3]: Scenario 2. Enter the eight settings. Read "Program shape" and "By year".
+? Paid or stipended CHWs = 8 ~ 0.5 | CHWs
+? Care Group Volunteers = 93 ~ 0.5 | volunteers
+? Care Groups = 8 ~ 0.5 | groups
+? Share of the whole budget that falls in year 1 = 59 ~ 2 | percent
+! The panel shows 8 CHWs, 1 coordinator, 93 volunteers and 8 Care Groups. Nearly six tenths of the two-year budget falls in the first year, because the census, training, equipment and baseline survey all come at the start.
+MCQ[5.3]: In the small pilot, staff takes about three tenths of the budget. In the example project it took nearly six tenths. Why is the share so different?
++ Surveys, technical support, transport and the office do not shrink with the project, so they take a larger share when the project is small
+- Staff are paid less in small projects
+- The calculator leaves out staff in small projects
+- Small projects need no supervision
+! Some costs are much the same for eight communities as for sixty. In a small project they weigh more, and the cost for each person served is harder to bring down.
+
+== teach | Quality limits come before savings
+V: steps | No more than 15 households for each volunteer ; 6 to 16 volunteers in each Care Group ; Every enrolled woman receives all eleven visits ; Every supervisor can reach every CHW ; Enough years to see results
+* A budget can be made smaller in many ways
+* Some ways break the method
+* Know the limits before you start cutting
+N: Before the third scenario, recall the limits that protect quality. A budget can be made smaller in many ways. Some of them break the method.
+One. A Care Group Volunteer serves no more than fifteen households. The calculator's slider for this input stops at fifteen.
+Two. A Care Group has between six and sixteen volunteers.
+Three. Every enrolled woman receives all of her scheduled home visits. If you give each CHW more households, check the workload as you did in Module 4.
+Four. Every supervisor can reach every CHW.
+Five. The project runs long enough. CBIO plus needs at least five years to show its full effect. A plan of two years is a pilot, and it should say so.
+There is one more limit, which is about knowledge. A project that removes its surveys and its registration of births and deaths can no longer show whether it worked.
+Inside these limits, you are free to adjust. Outside them, the saving is false. You pay less, and you no longer have the thing you were paying for.
+
+== teach | Scenario 3: fit the project to the funding
+V: icon | scale ; chart
+| Change, from the example project | Fall in the total |
+| Enrolled women per volunteer from 9 to 12 | You will measure it |
+| Enrolled women per volunteer from 9 to 15 | You will measure it |
+| Population from 30,000 to 24,000 | You will measure it |
+| Surveys and formative research switched off | You will measure it |
+| Duration from 3 years to 2 | You will measure it |
+N: Scenario three is the one managers meet most often. Your plan is the example project: thirty thousand people for three years. The funding will cover only about four fifths of it. You must bring the total down by about one fifth.
+Press Reset to defaults and write down the total. Then test each change in the table, one at a time. After each test, press Reset to defaults before the next.
+For each change, work out the fall in percent. Subtract the new total from the first total. Divide by the first total. Multiply by one hundred.
+The changes are these. Raise the enrolled women for each volunteer from nine to twelve. Raise them from nine to fifteen. Reduce the population from thirty thousand to twenty-four thousand. Switch off the KPC surveys and the formative research. Shorten the project from three years to two.
+Enter three of your results below. Then decide which plan you would take to the funder.
+CALC[5.4]: Scenario 3. Measure the fall in the total for each change. Reset to defaults between tests.
+? Enrolled women per volunteer from 9 to 15: fall in the total = 4 ~ 1 | percent
+? Population from 30,000 to 24,000: fall in the total = 17 ~ 2 | percent
+? Surveys and formative research switched off: fall in the total = 1 ~ 1 | percent
+! Raising the women for each volunteer to the ceiling of 15 saves only about 4 percent, because volunteers are not paid. A smaller area saves about 17 percent. Switching off the surveys and formative research saves about 1 percent and removes the project's means of showing its results.
+MCQ[5.4]: You must bring the total down by about one fifth. Which plan keeps the quality limits?
++ Serve 24,000 people, and raise the enrolled women for each volunteer from 9 to 12
+- Keep 30,000 people and shorten the project to two years
+- Keep 30,000 people, switch off the surveys and stop registering births and deaths
+- Keep 30,000 people and give each volunteer 25 households
+! A smaller area with 12 women for each volunteer brings the total down by about 19 percent and stays inside every limit. Two years is too short for the method. Without surveys and registration the project cannot show results. Twenty-five households breaks the ceiling of fifteen.
+
+== teach | Savings that are real, and savings that are false
+V: compare | Real: A smaller area served well; Ratios moved inside their limits; Local prices lower than the examples; Support in kind from the government; A longer project, for each year of service || False: Volunteers given too many households; Supervision travel removed; Surveys and registration removed; Refresher training removed; A project too short to show results
+* Volunteers are not paid, so changing their ratio saves little
+* The largest real saving is a smaller area
+* Do not cut what shows whether the project works
+N: Look at what the third scenario showed.
+Changing the ratio for volunteers saved little. Volunteers are not paid. Fewer volunteers means fewer promoters, less training and fewer materials, and that is all. Pushing the ratio to its ceiling makes each volunteer's work harder for a small saving. Twelve is a fair middle.
+The largest real saving came from a smaller area. Module 4 said it in another way: if the structure is more than you can fund, serve a smaller area well. You can expand later, when results bring more funding.
+Shortening the project cut the total by nearly three tenths. But each year of service then costs more, and two years is too short to see the full effect.
+Switching off the surveys and research saved about one percent. For that you would give up the means of knowing whether families changed their practices.
+Other real savings are outside the calculator's sliders. Local prices may be lower than the examples. The government may provide supervisors or facility staff in kind. A partner may lend transport.
+When you take a plan to a funder, show the full plan and the plan that fits the funding side by side. Say plainly what the smaller plan leaves out. The next lesson shows how to save and share each version.
+
+== practice | Practice: read a result
+V: icon | question
+N: Two questions about reading the calculator's results.
+MCQ[5.3]: The "By funder" panel shows support in kind as a note and does not add it to the total. Why?
++ No money changes hands for it, but everyone should be able to see it
+- It is a mistake in the calculator
+- Support in kind has no value
+- The government asked for it to be hidden
+! Government salaries, clinical care and medicines that the project uses without paying are real contributions. They are shown so that they are recognized, and kept out of the total because your organization does not pay them.
+MCQ[5.4]: A colleague proposes to save money by raising the households for each CHW from 100 to 300, with no other change. What must you check before you agree?
++ The CHW's workload: visits each month, travel time, and whether the pay fits the hours
+- Nothing. The calculator allows it
+- Only the color of the bars
+- Whether the reserve is still four percent
+! The calculator will accept the figure. It does not know your terrain. Work out the visits each month, as in Module 4, and make sure each woman still receives all of her visits.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three things that happen when people use the calculator.
+W: What if your numbers do not match the answers in this lesson? || Press "Reset to defaults" and change only the inputs named. If they still differ, the calculator may have been updated since this lesson was written. Use the copy that opens from this lesson's button.
+W: What if your organization has a cost that the calculator does not list? || Note it now. In the next lesson you will add it to the spreadsheet that the calculator produces.
+W: What if the funder asks for the cost for each person? || Read it in the "Unit costs" panel. Give it with the size and length of the project, because the figure is higher for small and short projects.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. You do not need the calculator for these. If you try again, you will see different questions.
+MCQ[5.3]: Which panel of the calculator should you read first?
++ Program shape, which lists the households and the staff at each level
+- Estimated impact
+- The exchange rate
+- The print button
+! If the people are wrong, every figure after them is wrong. Read "Program shape" first and compare it with your hand count.
+MCQ[5.3]: What does "Reset to defaults" do?
++ It returns every figure to the example
+- It deletes the calculator
+- It sends the budget to the funder
+- It sets every price to zero
+! Reset before each new scenario, so that a change left over from the last test does not affect the next.
+MCQ[5.3]: A project for 30,000 people is cut to 18,000 with the same ratios and prices. What happens to the cost for each person served?
++ It rises, because some costs do not shrink with the population
+- It falls
+- It stays the same
+- It becomes zero
+! Surveys, technical support, the project lead, transport and the office are needed whatever the size. Spread over fewer people, they cost more for each person.
+MCQ[5.3]: In a two-year pilot, about what share of the budget falls in the first year?
++ Nearly six tenths
+- One tenth
+- Exactly half
+- None of it
+! The census, training, equipment and baseline survey all come in the first year.
+CALC[5.3]: A total of 400 units falls to 332 units after a change. What is the fall in percent?
+? Fall in the total = 17 ~ 0.5 | percent
+! 400 - 332 = 68. 68 / 400 = 0.17. Times 100 = 17 percent.
+CALC[5.3]: In a budget of 250 units, 145 units are for staff. What share is staff, in percent?
+? Share for staff = 58 ~ 0.5 | percent
+! 145 / 250 = 0.58. Times 100 = 58 percent.
+MCQ[5.4]: Why does raising the women for each volunteer from 9 to 15 save so little?
++ Volunteers are not paid, so fewer volunteers saves only some training, materials and promoters
+- Because volunteers' salaries are fixed by law
+- Because the calculator ignores volunteers
+- Because fifteen is below the limit
+! The saving is about 4 percent of the total. The cost is a harder job for every volunteer.
+MCQ[5.4]: Which change breaks a quality limit?
++ Twenty households for each Care Group Volunteer
+- Twelve enrolled women for each Care Group Volunteer
+- A population of 24,000 instead of 30,000
+- Ten volunteers in each Care Group
+! Fifteen households is the ceiling for a volunteer. The other three stay inside the limits.
+MCQ[5.4]: Funding covers four fifths of your plan. Which is the soundest first step?
++ Plan for a smaller area and keep the ratios inside their limits
+- Remove the surveys and the registration of deaths
+- Cut the project from five years to one
+- Stop supervision visits
+! Serve a smaller area well. The other choices save little or remove what makes the method work.
+MCQ[5.4]: Switching off surveys and formative research saves about 1 percent. What does the project lose?
++ The means of knowing whether families changed their practices, and why
+- Nothing of value
+- Its CHWs
+- Its census
+! The baseline and final surveys show change. Formative research shows what stands in the way of a behavior. Both are small in the budget and large in value.
+MCQ[5.4]: When you present a reduced plan to a funder, what should you show?
++ The full plan and the reduced plan side by side, with what the reduced plan leaves out
+- Only the reduced plan
+- Only the cost for each person
+- The plan with the example prices unchanged
+! A funder who sees both can choose. A funder who sees only the smaller plan may expect the results of the larger one.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 5 has the steps for running a scenario, the five quality limits, and the table of real and false savings.
+In the next lesson you will download the budget as a spreadsheet and adapt it to your own organization.

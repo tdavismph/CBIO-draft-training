@@ -110,5 +110,20 @@
  "step7a": {
   "status": "in progress",
   "note": "Level 1 narrated (12 lessons, 169 slides, 173 minutes). Later lessons are narrated after they are checked. Runs in progress are noted in .narr/sessions.md (not in the repository)"
+ },
+ "m05-l1": {
+  "status": "checked"
+ },
+ "m05-l2": {
+  "status": "checked"
+ },
+ "m05-l3": {
+  "status": "checked"
+ },
+ "mod05": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done",
+  "bank": "done"
  }
 }

@@ -226,6 +226,10 @@ def parse_lesson(path):
         elif s.startswith("|"):
             flush()
             slide.setdefault("table", []).append([c.strip() for c in s.strip("|").split("|")])
+        elif s.startswith("LINK:"):
+            flush()
+            lab, url = [x.strip() for x in s[5:].split("|", 1)]
+            slide.setdefault("links", []).append({"t": lab, "u": url})
         elif s.startswith("draw:"):
             flush()
             slide["draw"] = int(s.split(":")[1])
