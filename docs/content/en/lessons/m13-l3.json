@@ -2,7 +2,8 @@
 "id": "m13-l3",
 "comps": [
 "13.5",
-"13.6"
+"13.6",
+"13.7"
 ],
 "sources": [
 "Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, \"Vital events\" and \"Verbal autopsies\" (pp. 64 to 67): verbal autopsies of all deaths under five and of maternal deaths, within one week to one month; the purpose (probable cause and the obstacles on \"the road to survival\"); the two sections of the form; the steps; who is interviewed; the interviewer's manner; the recommendation of a trained person without ongoing contact with the family; review at the facility and by a supervisor or physician; the mortality analysis workshop.",
@@ -341,7 +342,7 @@
 {
 "type": "scen",
 "comp": [
-"13.5"
+"13.7"
 ],
 "q": "After a death",
 "why": "",
@@ -597,7 +598,7 @@
 {
 "type": "mcq",
 "comp": [
-"13.5"
+"13.7"
 ],
 "q": "What must the interviewer never offer?",
 "why": "The purpose is to prevent other deaths, never to blame.",
@@ -616,6 +617,58 @@
 },
 {
 "t": "Thanks",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "What does the interviewer say to the family before any question?",
+"why": "Both Curamericas forms open with the purpose, condolences, and the family's freedom to pause.",
+"opts": [
+{
+"t": "Why she has come, that she is sorry for their loss, and that they may pause or stop at any time",
+"ok": true
+},
+{
+"t": "That the interview is required by law",
+"ok": false
+},
+{
+"t": "That the family will be paid",
+"ok": false
+},
+{
+"t": "Nothing. She begins with the date of death",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "The person answering begins to weep during the account. What should the interviewer do?",
+"why": "The forms tell the family they may take a break at any point. The interviewer takes the time that is needed.",
+"opts": [
+{
+"t": "Stop writing, wait, and offer a pause",
+"ok": true
+},
+{
+"t": "Continue with the next question",
+"ok": false
+},
+{
+"t": "End the visit at once and not return",
+"ok": false
+},
+{
+"t": "Tell the person to be strong",
 "ok": false
 }
 ]

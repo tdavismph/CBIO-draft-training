@@ -132,15 +132,15 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut3
 
 ### Module 13: Vital events (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
 | m13-l1 | The vital events registry: births, deaths and pregnancies | M N | checked | none |
 | m13-l2 | Finding and reporting every vital event | M N | checked | none |
 | m13-l3 | Verbal autopsy: learning from each death | M N | checked | none |
-| m13-c1 | Reporting pregnancies, births and deaths | C | not started | none |
-| m13-c2 | When a family has lost a child or a mother | C | not started | none |
+| m13-c1 | Reporting pregnancies, births and deaths | C | checked | none |
+| m13-c2 | When a family has lost a child or a mother | C | checked | none |
 
 ### Module 14: Home visits (Level 2)
 
@@ -246,5 +246,5 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | Piece | Status | Note |
 |---|---|---|
 | Optional lesson: the values behind CBIO+ | not started |  |
-| Six role-play kits (printable) | in progress | kits 1 (first community meeting) and 2 (census interview) written; kits 3 to 6 follow with their modules |
+| Six role-play kits (printable) | in progress | kits 1 (first community meeting), 2 (census interview) and 4 (verbal autopsy) written; kits 3, 5 and 6 follow with their modules |
 | Eight virtual site visit clips | not started |  |

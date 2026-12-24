@@ -149,7 +149,7 @@
  },
  "roleplay": {
   "status": "in progress",
-  "note": "kits 1 (first community meeting) and 2 (census interview) written; kits 3 to 6 follow with their modules"
+  "note": "kits 1 (first community meeting), 2 (census interview) and 4 (verbal autopsy) written; kits 3, 5 and 6 follow with their modules"
  },
  "m07-l1": {
   "status": "checked"
@@ -237,5 +237,17 @@
  },
  "m13-l3": {
   "status": "checked"
+ },
+ "m13-c1": {
+  "status": "checked"
+ },
+ "m13-c2": {
+  "status": "checked"
+ },
+ "mod13": {
+  "plan": "done",
+  "jobaid": "done",
+  "guide": "done",
+  "bank": "done"
  }
 }

@@ -1,0 +1,480 @@
+{
+"id": "m13-c1",
+"comps": [
+"13.1",
+"13.2",
+"13.3",
+"13.8"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, \"Vital events\": ask at each home visit about births and deaths; community members learn of events first; pass the news on as soon as possible; a baby who moved, cried or breathed was born alive; register all live births, including babies who died straight after birth.",
+"CBIO Lecture Transcripts, Lecture 15, 07:14 (volunteers report births, new pregnancies and deaths); Lecture 12, 00:48 to 08:44 (why pregnancies are registered; families may not speak of a death).",
+"CBIO+ MCH Register user manual (version 0.57), sections 4.6, 5.3 and 5.5: adding a pregnant woman; Record birth; the newborn visits on day 1 to 2, day 3 and day 7; Record death.",
+"Lessons m13-l1 and m13-l2 of this course."
+],
+"unverified": [
+"The lesson tells the CHW to visit a newborn within two days of hearing of the birth. This follows the Register's first newborn visit (day 1 to 2). The full visit schedule is taught in Module 14.",
+"The words suggested for asking whether a baby showed signs of life, and the advice not to ask many questions on the day a death is reported, were written for this lesson.",
+"The lesson says that where the project uses paper, the supervisor will show the forms. The Birth, Death and Pregnancy Registry forms in the CBIO Library were not read."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Pregnancies, births and deaths.",
+"nar": "Hello again. I am your guide.\nYou know every home in your area. But things change. A woman becomes pregnant. A baby is born. Sometimes a child or a mother dies.\nToday you will learn how to find out about these things quickly, and how to report them.\nThis is some of the most important work you do. When we know about a new baby in time, we can help that baby live.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A neighbor tells you that a baby was born last night. When do you visit?",
+"why": "Go today or tomorrow. The first days of life are the most dangerous for a baby. An early visit can save a life.",
+"opts": [
+{
+"t": "Today or tomorrow",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "At the end of the month",
+"ok": false,
+"icon": "cross"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A baby was born last night.",
+"nar": "First, try a question. It is fine to get it wrong.\nA neighbor tells you that a baby was born last night in your area. When do you visit? Tap one answer.\nThe first answer is: at the end of the month. The second answer is: today or tomorrow."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Three things we must always know",
+"visual": {
+"type": "icon",
+"args": [
+"pregnant ; baby ; heart"
+]
+},
+"cap": "A new pregnancy. A birth. A death.",
+"nar": "There are three things we must always know.\nOne. A woman is pregnant. Then we can visit her and help her get ready for the birth.\nTwo. A baby is born. Then we can visit the baby in the first days.\nThree. A child or a mother has died. Then we can be with the family. And later we can learn what happened, to help other families.\nWe write each one down. If we do not know about a baby, we cannot help that baby."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "How you find out",
+"visual": {
+"type": "icon",
+"args": [
+"talk ; volunteer ; listen"
+]
+},
+"cap": "Ask at every visit. Listen to your volunteers.",
+"nar": "How do you find out?\nFirst, you ask. At every home visit, ask: is anyone here pregnant? Has a baby been born? Has anyone died since I last came?\nSecond, your volunteers tell you. They live close to the families. They hear the news first. Ask them to tell you the same day.\nThird, other people tell you. The leaders. The women who help at births. The health committee.\nDo not wait for the news to come to you. Go and ask."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "A new pregnancy",
+"visual": {
+"type": "icon",
+"args": [
+"pregnant ; register"
+]
+},
+"cap": "Write her name. Ask when the baby is due.",
+"nar": "When you hear that a woman is pregnant, visit her.\nAsk if she has a card from the health facility. The card shows when the baby is expected.\nAdd her to your register. Write her name, her house, and the date the baby is expected.\nNow she will get her visits before the birth. And you will know when to ask about the baby.\nSome women do not want others to know yet. Keep what she tells you private."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "What do you ask at every home visit?",
+"why": "At every visit, ask about a new pregnancy, a birth and a death. It takes a short time, and it finds what we would miss.",
+"opts": [
+{
+"t": "Is anyone pregnant, has a baby been born, has anyone died",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "How much money the family has",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "What the neighbors are doing",
+"ok": false,
+"icon": "houses"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "What do you ask at every visit?",
+"nar": "Here is a question.\nWhat do you ask at every home visit? Tap one answer.\nThe first answer is: how much money the family has. The second answer is: what the neighbors are doing. The third answer is: is anyone pregnant, has a baby been born, has anyone died."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "A birth",
+"visual": {
+"type": "icon",
+"args": [
+"baby ; calendar"
+]
+},
+"cap": "Visit in the first two days. Record the birth.",
+"nar": "When a baby is born, go in the first two days.\nRecord the birth. Write the day the baby was born. Where the baby was born: at home or at the health facility. Who helped at the birth. If it is a boy or a girl. And the weight, if the baby was weighed.\nOn the tablet, open the mother's name and tap Record birth.\nWhen you save, the baby is in your register. The baby's first visits are now on your list."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Did the baby cry, move or breathe?",
+"visual": {
+"type": "icon",
+"args": [
+"baby ; heart"
+]
+},
+"cap": "A cry, a move or a breath means born alive.",
+"nar": "Sometimes a baby dies at birth, or very soon after. This is a hard time for the family.\nWe need to know one thing. Was the baby born alive?\nA baby who cried, or moved, or took a breath was born alive. It does not matter if it was only for a minute.\nSo ask gently: did the baby cry, or move, or breathe at all?\nIf yes, record a birth, and record a death.\nIf the baby showed no life at all, record that the baby was born dead.\nDo not guess. Ask, and write what the family tells you."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "A death",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; phone"
+]
+},
+"cap": "Tell your supervisor the same day.",
+"nar": "When a child or a mother dies, tell your supervisor the same day.\nGo to the family. Say that you are sorry. Sit with them for a while.\nRecord the death. Write the name, the day, and the place.\nDo not ask many questions on that day. The family is in pain.\nLater, someone will come back to talk with the family about what happened. You will learn about that in the next lesson."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "A baby cried, and then died a few minutes later. What do you record?",
+"why": "He cried, so he was born alive. Record a birth and a death.",
+"opts": [
+{
+"t": "A birth and a death",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "That the baby was born dead",
+"ok": false,
+"icon": "baby"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "Who often hears first about a new baby?",
+"why": "Volunteers live among the families. Ask them to tell you the same day.",
+"opts": [
+{
+"t": "Your volunteers, who live close to the families",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The big hospital in the city",
+"ok": false,
+"icon": "clinic"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The baby cried, then died.",
+"nar": "Here are two questions.\nA baby was born at home. He cried, and then he died a few minutes later. What do you record? Tap one answer.\nThe first answer is: nothing. The second answer is: a birth and a death. The third answer is: that the baby was born dead."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a woman went away to give birth and came back with no baby?",
+"a": "Visit her. Ask gently how she is, and what happened. Listen. Then tell your supervisor."
+},
+{
+"q": "What if a family asks you not to tell anyone about a death?",
+"a": "Tell them that what you write is private. It is used only to help other families. Then tell your supervisor."
+},
+{
+"q": "What if you hear about a birth one month late?",
+"a": "Record it anyway. Then visit the baby as soon as you can."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Which three things must we always know?",
+"why": "We write down each new pregnancy, each birth and each death.",
+"opts": [
+{
+"t": "A new pregnancy, a birth and a death",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "What each family earns",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "How far each family walks",
+"ok": false,
+"icon": "road"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "When should a volunteer tell you about a birth?",
+"why": "The same day. Then you can visit the baby in the first two days.",
+"opts": [
+{
+"t": "The same day",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "After one month",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "What makes a baby born alive?",
+"why": "Any cry, any move, any breath. Even for a minute.",
+"opts": [
+{
+"t": "The baby cried, moved or breathed",
+"ok": true,
+"icon": "baby"
+},
+{
+"t": "The baby was weighed",
+"ok": false,
+"icon": "scale"
+},
+{
+"t": "The baby was born at the health facility",
+"ok": false,
+"icon": "clinic"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "Where do you find the date a baby is expected?",
+"why": "Ask to see her card. If she has no card, your supervisor will show you how to work out the date with her.",
+"opts": [
+{
+"t": "On the mother's card from the health facility",
+"ok": true,
+"icon": "book"
+},
+{
+"t": "From the neighbors",
+"ok": false,
+"icon": "houses"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A child has died. When do you tell your supervisor?",
+"why": "The same day. Then you can plan together how to be with the family.",
+"opts": [
+{
+"t": "The same day",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "At the next monthly meeting",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "What do you do on the day you hear that a child has died?",
+"why": "Be with the family. The questions come later.",
+"opts": [
+{
+"t": "Go to the family, say you are sorry, and sit with them",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Ask the family many questions",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "Stay away from the family",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Why do we write down every pregnancy?",
+"why": "When we know about a pregnancy, we can help before the birth and after it.",
+"opts": [
+{
+"t": "So that we can visit the woman and know when to ask about the baby",
+"ok": true,
+"icon": "pregnant"
+},
+{
+"t": "To collect a fee",
+"ok": false,
+"icon": "money"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. Ask at every visit about a pregnancy, a birth and a death. Visit a new baby in the first two days. And tell your supervisor about a death the same day.\nIn your next lesson, you will learn how to be with a family that has lost a child or a mother."
+}
+],
+"module": 13,
+"title": "Reporting pregnancies, births and deaths",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 837
+}

@@ -1,5 +1,5 @@
 {
-"version": "1a995a518b",
+"version": "a2d8c1b34e",
 "files": [
 "./",
 "index.html",
@@ -93,6 +93,8 @@
 "audio/en/m07-c3/s10.mp3",
 "audio/en/m07-c3/s11.mp3",
 "audio/en/m07-c3/s12.mp3",
-"audio/en/m07-c3/s13.mp3"
+"audio/en/m07-c3/s13.mp3",
+"content/en/lessons/m13-c1.json",
+"content/en/lessons/m13-c2.json"
 ]
 }

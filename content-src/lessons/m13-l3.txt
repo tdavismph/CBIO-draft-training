@@ -1,4 +1,4 @@
-comps: 13.5, 13.6
+comps: 13.5, 13.6, 13.7
 source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Vital events" and "Verbal autopsies" (pp. 64 to 67): verbal autopsies of all deaths under five and of maternal deaths, within one week to one month; the purpose (probable cause and the obstacles on "the road to survival"); the two sections of the form; the steps; who is interviewed; the interviewer's manner; the recommendation of a trained person without ongoing contact with the family; review at the facility and by a supervisor or physician; the mortality analysis workshop.
 source: Curamericas Child Verbal Autopsy Form and Curamericas Maternal Verbal Autopsy Form (CBIO Library): the opening words to the family; the items; the narrative with its prompts; the timed questions on recognizing the problem, deciding to seek care, reaching a facility and receiving care; the questions on follow-up and home care (child form); the supervisor's signature; the instruction to be ready to tell the story at the mortality review session.
 source: CBIO+ MCH Register user manual (version 0.57), section 5.5: the death record and verbal autopsy on the tablet; "visit the family when they are ready"; the four delays and the question on home care or follow-up.
@@ -155,7 +155,7 @@ MCQ[13.6]: Who held the decision to seek care for Kofi?
 == practice | Practice: timing and respect
 V: scene | visit
 N: You are a supervisor. A child in one of your CHW's areas died three days ago. Choose what you do.
-SCEN[13.5]: After a death
+SCEN[13.7]: After a death
 # start: The CHW reports the death. The burial was yesterday. The verbal autopsy form is in your bag. :: CHW :: "Shall we go today, while everything is fresh in their minds?"
 > "Not yet. Let us visit today only to offer condolences, and ask when we may come to talk." -> wait
 > "Yes. Let us do the interview now." -> early
@@ -212,12 +212,24 @@ MCQ[13.5]: How is the verbal autopsy different from the retrospective mortality 
 - It is shorter
 - It is only for adults
 ! The retrospective form gives a first picture at the start. The verbal autopsy is a way of learning from every death as the project goes on.
-MCQ[13.5]: What must the interviewer never offer?
+MCQ[13.7]: What must the interviewer never offer?
 + Judgments or opinions about what the family did
 - Condolences
 - A pause
 - Thanks
 ! The purpose is to prevent other deaths, never to blame.
+MCQ[13.7]: What does the interviewer say to the family before any question?
++ Why she has come, that she is sorry for their loss, and that they may pause or stop at any time
+- That the interview is required by law
+- That the family will be paid
+- Nothing. She begins with the date of death
+! Both Curamericas forms open with the purpose, condolences, and the family's freedom to pause.
+MCQ[13.7]: The person answering begins to weep during the account. What should the interviewer do?
++ Stop writing, wait, and offer a pause
+- Continue with the next question
+- End the visit at once and not return
+- Tell the person to be strong
+! The forms tell the family they may take a break at any point. The interviewer takes the time that is needed.
 MCQ[13.6]: A mother sees that her baby is breathing fast but thinks it is normal. Which delay is this?
 + Delay in recognizing the problem
 - Delay in deciding to seek care

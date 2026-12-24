@@ -1,0 +1,163 @@
+comps: 13.1, 13.2, 13.3, 13.8
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Vital events": ask at each home visit about births and deaths; community members learn of events first; pass the news on as soon as possible; a baby who moved, cried or breathed was born alive; register all live births, including babies who died straight after birth.
+source: CBIO Lecture Transcripts, Lecture 15, 07:14 (volunteers report births, new pregnancies and deaths); Lecture 12, 00:48 to 08:44 (why pregnancies are registered; families may not speak of a death).
+source: CBIO+ MCH Register user manual (version 0.57), sections 4.6, 5.3 and 5.5: adding a pregnant woman; Record birth; the newborn visits on day 1 to 2, day 3 and day 7; Record death.
+source: Lessons m13-l1 and m13-l2 of this course.
+unverified: The lesson tells the CHW to visit a newborn within two days of hearing of the birth. This follows the Register's first newborn visit (day 1 to 2). The full visit schedule is taught in Module 14.
+unverified: The words suggested for asking whether a baby showed signs of life, and the advice not to ask many questions on the day a death is reported, were written for this lesson.
+unverified: The lesson says that where the project uses paper, the supervisor will show the forms. The Birth, Death and Pregnancy Registry forms in the CBIO Library were not read.
+
+== intro | Welcome
+V: icon | guide
+C: Pregnancies, births and deaths.
+N: Hello again. I am your guide.
+You know every home in your area. But things change. A woman becomes pregnant. A baby is born. Sometimes a child or a mother dies.
+Today you will learn how to find out about these things quickly, and how to report them.
+This is some of the most important work you do. When we know about a new baby in time, we can help that baby live.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: A baby was born last night.
+N: First, try a question. It is fine to get it wrong.
+A neighbor tells you that a baby was born last night in your area. When do you visit? Tap one answer.
+The first answer is: at the end of the month. The second answer is: today or tomorrow.
+MCQ[13.8]: A neighbor tells you that a baby was born last night. When do you visit?
++ {calendar} Today or tomorrow
+- {cross} At the end of the month
+! Go today or tomorrow. The first days of life are the most dangerous for a baby. An early visit can save a life.
+
+== teach | Three things we must always know
+V: icon | pregnant ; baby ; heart
+C: A new pregnancy. A birth. A death.
+N: There are three things we must always know.
+One. A woman is pregnant. Then we can visit her and help her get ready for the birth.
+Two. A baby is born. Then we can visit the baby in the first days.
+Three. A child or a mother has died. Then we can be with the family. And later we can learn what happened, to help other families.
+We write each one down. If we do not know about a baby, we cannot help that baby.
+
+== teach | How you find out
+V: icon | talk ; volunteer ; listen
+C: Ask at every visit. Listen to your volunteers.
+N: How do you find out?
+First, you ask. At every home visit, ask: is anyone here pregnant? Has a baby been born? Has anyone died since I last came?
+Second, your volunteers tell you. They live close to the families. They hear the news first. Ask them to tell you the same day.
+Third, other people tell you. The leaders. The women who help at births. The health committee.
+Do not wait for the news to come to you. Go and ask.
+
+== teach | A new pregnancy
+V: icon | pregnant ; register
+C: Write her name. Ask when the baby is due.
+N: When you hear that a woman is pregnant, visit her.
+Ask if she has a card from the health facility. The card shows when the baby is expected.
+Add her to your register. Write her name, her house, and the date the baby is expected.
+Now she will get her visits before the birth. And you will know when to ask about the baby.
+Some women do not want others to know yet. Keep what she tells you private.
+
+== practice | Check what you heard
+V: icon | question
+C: What do you ask at every visit?
+N: Here is a question.
+What do you ask at every home visit? Tap one answer.
+The first answer is: how much money the family has. The second answer is: what the neighbors are doing. The third answer is: is anyone pregnant, has a baby been born, has anyone died.
+MCQ[13.2]: What do you ask at every home visit?
++ {talk} Is anyone pregnant, has a baby been born, has anyone died
+- {money} How much money the family has
+- {houses} What the neighbors are doing
+! At every visit, ask about a new pregnancy, a birth and a death. It takes a short time, and it finds what we would miss.
+
+== teach | A birth
+V: icon | baby ; calendar
+C: Visit in the first two days. Record the birth.
+N: When a baby is born, go in the first two days.
+Record the birth. Write the day the baby was born. Where the baby was born: at home or at the health facility. Who helped at the birth. If it is a boy or a girl. And the weight, if the baby was weighed.
+On the tablet, open the mother's name and tap Record birth.
+When you save, the baby is in your register. The baby's first visits are now on your list.
+
+== teach | Did the baby cry, move or breathe?
+V: icon | baby ; heart
+C: A cry, a move or a breath means born alive.
+N: Sometimes a baby dies at birth, or very soon after. This is a hard time for the family.
+We need to know one thing. Was the baby born alive?
+A baby who cried, or moved, or took a breath was born alive. It does not matter if it was only for a minute.
+So ask gently: did the baby cry, or move, or breathe at all?
+If yes, record a birth, and record a death.
+If the baby showed no life at all, record that the baby was born dead.
+Do not guess. Ask, and write what the family tells you.
+
+== teach | A death
+V: icon | heart ; phone
+C: Tell your supervisor the same day.
+N: When a child or a mother dies, tell your supervisor the same day.
+Go to the family. Say that you are sorry. Sit with them for a while.
+Record the death. Write the name, the day, and the place.
+Do not ask many questions on that day. The family is in pain.
+Later, someone will come back to talk with the family about what happened. You will learn about that in the next lesson.
+
+== practice | Check what you heard
+V: icon | question
+C: The baby cried, then died.
+N: Here are two questions.
+A baby was born at home. He cried, and then he died a few minutes later. What do you record? Tap one answer.
+The first answer is: nothing. The second answer is: a birth and a death. The third answer is: that the baby was born dead.
+MCQ[13.3]: A baby cried, and then died a few minutes later. What do you record?
++ {register} A birth and a death
+- {cross} Nothing
+- {baby} That the baby was born dead
+! He cried, so he was born alive. Record a birth and a death.
+MCQ[13.2]: Who often hears first about a new baby?
++ {volunteer} Your volunteers, who live close to the families
+- {clinic} The big hospital in the city
+! Volunteers live among the families. Ask them to tell you the same day.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if a woman went away to give birth and came back with no baby? || Visit her. Ask gently how she is, and what happened. Listen. Then tell your supervisor.
+W: What if a family asks you not to tell anyone about a death? || Tell them that what you write is private. It is used only to help other families. Then tell your supervisor.
+W: What if you hear about a birth one month late? || Record it anyway. Then visit the baby as soon as you can.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[13.1]: Which three things must we always know?
++ {register} A new pregnancy, a birth and a death
+- {money} What each family earns
+- {road} How far each family walks
+! We write down each new pregnancy, each birth and each death.
+MCQ[13.2]: When should a volunteer tell you about a birth?
++ {calendar} The same day
+- {cross} After one month
+! The same day. Then you can visit the baby in the first two days.
+MCQ[13.3]: What makes a baby born alive?
++ {baby} The baby cried, moved or breathed
+- {scale} The baby was weighed
+- {clinic} The baby was born at the health facility
+! Any cry, any move, any breath. Even for a minute.
+MCQ[13.3]: Where do you find the date a baby is expected?
++ {book} On the mother's card from the health facility
+- {houses} From the neighbors
+! Ask to see her card. If she has no card, your supervisor will show you how to work out the date with her.
+MCQ[13.8]: A child has died. When do you tell your supervisor?
++ {phone} The same day
+- {calendar} At the next monthly meeting
+! The same day. Then you can plan together how to be with the family.
+MCQ[13.8]: What do you do on the day you hear that a child has died?
++ {heart} Go to the family, say you are sorry, and sit with them
+- {clipboard} Ask the family many questions
+- {cross} Stay away from the family
+! Be with the family. The questions come later.
+MCQ[13.1]: Why do we write down every pregnancy?
++ {pregnant} So that we can visit the woman and know when to ask about the baby
+- {money} To collect a fee
+! When we know about a pregnancy, we can help before the birth and after it.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. Ask at every visit about a pregnancy, a birth and a death. Visit a new baby in the first two days. And tell your supervisor about a death the same day.
+In your next lesson, you will learn how to be with a family that has lost a child or a mother.

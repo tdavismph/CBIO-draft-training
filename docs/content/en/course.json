@@ -1034,7 +1034,11 @@
 "C"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 13,
+"words": 837,
+"audio": [],
+"bankModule": 13
 },
 {
 "id": "m13-c2",
@@ -1043,7 +1047,11 @@
 "C"
 ],
 "kind": "chw",
-"built": false
+"built": true,
+"slides": 14,
+"words": 920,
+"audio": [],
+"bankModule": 13
 }
 ]
 },
@@ -1562,6 +1570,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m13.html",
+"title": "Job aid, Module 13: Vital events and the verbal autopsy",
+"kind": "jobaid"
+},
+{
 "file": "roleplay-1-first-community-meeting.html",
 "title": "Role-play kit 1: The first community meeting",
 "kind": "roleplay"
@@ -1569,6 +1582,11 @@
 {
 "file": "roleplay-2-census-interview.html",
 "title": "Role-play kit 2: The census interview",
+"kind": "roleplay"
+},
+{
+"file": "roleplay-4-verbal-autopsy.html",
+"title": "Role-play kit 4: The verbal autopsy interview",
 "kind": "roleplay"
 },
 {
@@ -1619,6 +1637,11 @@
 {
 "file": "study-m10.html",
 "title": "Team study guide, Module 10: The KPC survey",
+"kind": "study"
+},
+{
+"file": "study-m13.html",
+"title": "Team study guide, Module 13: Vital events and the verbal autopsy",
 "kind": "study"
 }
 ],
@@ -1838,5 +1861,5 @@
 ]
 }
 ],
-"version": "1a995a518b"
+"version": "a2d8c1b34e"
 }

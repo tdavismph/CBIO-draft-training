@@ -4,6 +4,377 @@
 "comp": [
 "13.1"
 ],
+"q": "Which three things must we always know?",
+"why": "We write down each new pregnancy, each birth and each death.",
+"opts": [
+{
+"t": "A new pregnancy, a birth and a death",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "What each family earns",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "How far each family walks",
+"ok": false,
+"icon": "road"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.2"
+],
+"q": "When should a volunteer tell you about a birth?",
+"why": "The same day. Then you can visit the baby in the first two days.",
+"opts": [
+{
+"t": "The same day",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "After one month",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "What makes a baby born alive?",
+"why": "Any cry, any move, any breath. Even for a minute.",
+"opts": [
+{
+"t": "The baby cried, moved or breathed",
+"ok": true,
+"icon": "baby"
+},
+{
+"t": "The baby was weighed",
+"ok": false,
+"icon": "scale"
+},
+{
+"t": "The baby was born at the health facility",
+"ok": false,
+"icon": "clinic"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.3"
+],
+"q": "Where do you find the date a baby is expected?",
+"why": "Ask to see her card. If she has no card, your supervisor will show you how to work out the date with her.",
+"opts": [
+{
+"t": "On the mother's card from the health facility",
+"ok": true,
+"icon": "book"
+},
+{
+"t": "From the neighbors",
+"ok": false,
+"icon": "houses"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A child has died. When do you tell your supervisor?",
+"why": "The same day. Then you can plan together how to be with the family.",
+"opts": [
+{
+"t": "The same day",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "At the next monthly meeting",
+"ok": false,
+"icon": "calendar"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "What do you do on the day you hear that a child has died?",
+"why": "Be with the family. The questions come later.",
+"opts": [
+{
+"t": "Go to the family, say you are sorry, and sit with them",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Ask the family many questions",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "Stay away from the family",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
+"q": "Why do we write down every pregnancy?",
+"why": "When we know about a pregnancy, we can help before the birth and after it.",
+"opts": [
+{
+"t": "So that we can visit the woman and know when to ask about the baby",
+"ok": true,
+"icon": "pregnant"
+},
+{
+"t": "To collect a fee",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m13-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Why do you visit a family after a death?",
+"why": "You go as a neighbor and as their health worker.",
+"opts": [
+{
+"t": "To be with them, because you care",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "To fill in a form",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "To teach a lesson",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Which of these should you never say?",
+"why": "We never blame the family.",
+"opts": [
+{
+"t": "Why did you not go to the clinic sooner?",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "I am sorry",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "I am here if you want to talk",
+"ok": false,
+"icon": "listen"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "What do you do with what the family tells you?",
+"why": "What a family tells you is private.",
+"opts": [
+{
+"t": "Keep it private",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Tell the neighbors",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "In the talk to learn what happened, who tells the story?",
+"why": "The family tells the story from the beginning. We listen and write.",
+"opts": [
+{
+"t": "The family, in their own words",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "The health worker",
+"ok": false,
+"icon": "chw"
+},
+{
+"t": "The village leader",
+"ok": false,
+"icon": "leader"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Why do we have the talk to learn what happened?",
+"why": "We want to see what stops families from getting help in time.",
+"opts": [
+{
+"t": "To help other children and mothers",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "To find who is to blame",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "The family says they do not want the talk. What do you do?",
+"why": "It is their right to say no. You still visit the family as before.",
+"opts": [
+{
+"t": "Say thank you, and tell your supervisor",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell them they must",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Come back every day until they agree",
+"ok": false,
+"icon": "calendar"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A baby has died. What do you ask about the mother?",
+"why": "The mother still needs you. If she is sick, help her get to the health facility.",
+"opts": [
+{
+"t": "How she is, and if she needs care",
+"ok": true,
+"icon": "mother"
+},
+{
+"t": "How much she earns",
+"ok": false,
+"icon": "money"
+}
+],
+"lesson": "m13-c2",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.1"
+],
 "q": "Which events are called vital events?",
 "why": "Dr. Perry gives this as the formal definition. Pregnancies are registered as well, for the program's own purposes.",
 "opts": [
@@ -922,7 +1293,7 @@
 {
 "type": "mcq",
 "comp": [
-"13.5"
+"13.7"
 ],
 "q": "What must the interviewer never offer?",
 "why": "The purpose is to prevent other deaths, never to blame.",
@@ -941,6 +1312,68 @@
 },
 {
 "t": "Thanks",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "What does the interviewer say to the family before any question?",
+"why": "Both Curamericas forms open with the purpose, condolences, and the family's freedom to pause.",
+"opts": [
+{
+"t": "Why she has come, that she is sorry for their loss, and that they may pause or stop at any time",
+"ok": true
+},
+{
+"t": "That the interview is required by law",
+"ok": false
+},
+{
+"t": "That the family will be paid",
+"ok": false
+},
+{
+"t": "Nothing. She begins with the date of death",
+"ok": false
+}
+],
+"lesson": "m13-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.7"
+],
+"q": "The person answering begins to weep during the account. What should the interviewer do?",
+"why": "The forms tell the family they may take a break at any point. The interviewer takes the time that is needed.",
+"opts": [
+{
+"t": "Stop writing, wait, and offer a pause",
+"ok": true
+},
+{
+"t": "Continue with the next question",
+"ok": false
+},
+{
+"t": "End the visit at once and not return",
+"ok": false
+},
+{
+"t": "Tell the person to be strong",
 "ok": false
 }
 ],

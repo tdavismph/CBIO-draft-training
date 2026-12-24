@@ -1,0 +1,181 @@
+comps: 13.8
+source: Curamericas Child and Maternal Verbal Autopsy Forms (CBIO Library), opening words to the family: the purpose of the visit, condolences, and that the family may stop at any point; the narrative from the time the illness was noticed; who made each decision.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, "Verbal autopsies": the interview is held between one week and one month after the death, not sooner, out of respect for mourning; the interviewer is gentle and offers no judgments or opinions; the mother is interviewed if possible.
+source: CBIO+ MCH Register user manual (version 0.57), section 5.5: "Visit the family when they are ready, offer condolences, and explain that the questions help to prevent other deaths."
+source: Lesson m13-l3 of this course.
+unverified: Sources differ on who asks the questions of the verbal autopsy: a trained person who does not visit the family (2005 manual), the CHW (Register), or a nurse or supervisor (this course's framework). The lesson tells the CHW that her project decides, and prepares her to introduce the visit and to be present.
+unverified: The advice for the first visit (use the child's name, sit, listen, do not tell the family how to feel, offer practical help) and the list of words that hurt were written for this lesson. They expand the forms' instruction to offer condolences and the manual's instruction to give no judgments.
+unverified: The advice to keep visiting the other children in the home, to ask how the mother herself is, and to tell the supervisor the same day when a mother has died and her baby lives, was written for this lesson. Care of a newborn whose mother has died is not covered in the sources read.
+unverified: The faith content at the end was written for this lesson, following the optional line on prayer in the retrospective mortality form.
+
+== intro | Welcome
+V: icon | guide
+C: When a family has lost a child or a mother.
+N: Hello again. I am your guide.
+This lesson is about a sad part of your work. Sometimes a child dies. Sometimes a mother dies.
+These families are your neighbors. They need you to be kind and calm.
+Today you will learn how to be with a family at this time. You will also learn about a talk that comes later, to understand what happened.
+Take your time with this lesson. Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: You arrive at the home.
+N: First, try a question. It is fine to get it wrong.
+A child died two days ago. You go to the home. What do you do first? Tap one answer.
+The first answer is: say you are sorry, and sit with the family. The second answer is: take out your tablet and ask what happened.
+MCQ[13.8]: A child died two days ago. You go to the home. What do you do first?
++ {heart} Say you are sorry, and sit with the family
+- {clipboard} Take out your tablet and ask what happened
+! First, be with the family. The questions come later, when the family is ready.
+
+== teach | Why you go
+V: icon | heart ; handshake
+C: You go to be with the family.
+N: Why do you go to a home after a death?
+You go because the family is in pain, and you care about them.
+You are not there to teach. You are not there to fill in a form.
+You are there as a neighbor and as their health worker. A short, kind visit tells the family that they are not alone.
+Families remember who came.
+
+== teach | The first visit
+V: icon | listen ; talk
+C: Say sorry. Use the name. Sit. Listen.
+N: Here is what to do on the first visit.
+Greet the family quietly. Say that you are sorry.
+Use the name of the child or the mother who died.
+Sit with the family for a while. You do not need to say much.
+If they want to talk, listen. If they do not want to talk, that is fine.
+Do not tell the family how they should feel.
+Ask if there is anything they need. Then tell them you will come again.
+Keep your tablet in your bag unless you need to record the death.
+
+== teach | Words that hurt
+V: icon | cross ; warning
+C: Never blame. Never ask why they waited.
+N: Some words hurt a family very much. Never say them.
+Never say: why did you not go to the clinic sooner?
+Never say: you should have called me.
+Never say: this could have been stopped.
+The family is already asking these things in their own hearts.
+We do not blame. Not with our words, and not with our face.
+And we keep what we hear private. What the family tells you is not for the neighbors.
+
+== practice | Check what you heard
+V: icon | question
+C: The mother says: it is my fault.
+N: Here is a question.
+The mother says: it is my fault. I waited too long. What do you say? Tap one answer.
+The first answer is: yes, you waited too long. The second answer is: you did what you knew to do. I am so sorry. The third answer is: say nothing, and leave.
+MCQ[13.8]: The mother says: it is my fault. I waited too long. What do you say?
++ {heart} You did what you knew to do. I am so sorry
+- {cross} Yes, you waited too long
+- {road} Say nothing, and leave
+! Do not blame her, and do not leave her alone with those words. Tell her she did what she knew to do.
+
+== teach | The talk that comes later
+V: icon | calendar ; talk
+C: Later, a talk to learn what happened.
+N: Some days later, there is another visit. It has a long name: verbal autopsy. It means a talk with the family to learn what happened.
+We do not have this talk in the first days. The family needs time. We wait a week or more, until the family is ready.
+Who asks the questions? Your project decides. It may be your supervisor or a nurse. It may be you.
+Your part is important. You know the family. You ask them when they are ready. You bring your supervisor to the home, and you say who she is.
+Tell the family why we ask. We want to understand what happened, so that we can help other children and mothers.
+Tell them they can stop at any time.
+
+== teach | What the talk is about
+V: icon | listen ; road
+C: The story, from the first sign of illness.
+N: In this talk, the family tells the story from the beginning.
+When did they first see that the child was sick?
+When did they decide to get help? Who decided?
+How did they get to the health facility? How long did it take?
+What happened there?
+We listen to the whole story. We write it down.
+We do not say what the family should have done.
+After many of these talks, we can see what stops families from getting help in time. Then we can change our work.
+
+== teach | The others in the home
+V: icon | family ; mother
+C: The mother and the other children still need you.
+N: After a death, the rest of the family still needs you.
+If a baby has died, ask how the mother is. If she is sick, help her get to the health facility.
+Keep visiting the other young children in the home.
+If a mother has died and her baby is alive, tell your supervisor the same day. That baby needs extra help.
+Come back to the family in the weeks after. A second visit and a third visit mean a great deal.
+
+== practice | Check what you heard
+V: icon | question
+C: When is the talk?
+N: Here are two questions.
+When do we have the talk to learn what happened? Tap one answer.
+The first answer is: on the day of the death. The second answer is: at the burial. The third answer is: a week or more later, when the family is ready.
+MCQ[13.8]: When do we have the talk to learn what happened?
++ {calendar} A week or more later, when the family is ready
+- {cross} On the day of the death
+- {group} At the burial
+! We wait. The family needs time first.
+MCQ[13.8]: A mother has died. Her new baby is alive. What do you do?
++ {phone} Tell your supervisor the same day
+- {calendar} Wait for the monthly meeting
+! Tell your supervisor the same day. The baby needs extra help.
+
+== whatif | What if?
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if the family is angry with you or with the health facility? || Listen. Do not argue. Say you are sorry for their loss. Then tell your supervisor what they said.
+W: What if the family does not want the talk? || That is their right. Say thank you. Tell your supervisor. You still visit the family as before.
+W: What if you feel very sad after these visits? || That is normal. Talk with your supervisor or another worker. You do not have to carry it alone.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[13.8]: Why do you visit a family after a death?
++ {heart} To be with them, because you care
+- {clipboard} To fill in a form
+- {book} To teach a lesson
+! You go as a neighbor and as their health worker.
+MCQ[13.8]: Which of these should you never say?
++ {cross} Why did you not go to the clinic sooner?
+- {heart} I am sorry
+- {listen} I am here if you want to talk
+! We never blame the family.
+MCQ[13.8]: What do you do with what the family tells you?
++ {check} Keep it private
+- {talk} Tell the neighbors
+! What a family tells you is private.
+MCQ[13.8]: In the talk to learn what happened, who tells the story?
++ {family} The family, in their own words
+- {chw} The health worker
+- {leader} The village leader
+! The family tells the story from the beginning. We listen and write.
+MCQ[13.8]: Why do we have the talk to learn what happened?
++ {group} To help other children and mothers
+- {warning} To find who is to blame
+! We want to see what stops families from getting help in time.
+MCQ[13.8]: The family says they do not want the talk. What do you do?
++ {handshake} Say thank you, and tell your supervisor
+- {cross} Tell them they must
+- {calendar} Come back every day until they agree
+! It is their right to say no. You still visit the family as before.
+MCQ[13.8]: A baby has died. What do you ask about the mother?
++ {mother} How she is, and if she needs care
+- {money} How much she earns
+! The mother still needs you. If she is sick, help her get to the health facility.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson. It was not an easy one.
+Remember three things. First, be with the family. Never blame. And the talk to learn what happened comes later, when the family is ready.
+Your team can practise these visits together. Ask your supervisor.
+
+== faith | Faith content
+V: icon | heart
+C: If the family wishes.
+N: Many families find comfort in prayer at a time of loss.
+If your project allows it, you may ask the family: would you like me to pray with you?
+It is the family's choice. If they say no, that is fine.
+Pray in a way that fits the family's own faith. If you do not share their faith, you can sit with them in silence.

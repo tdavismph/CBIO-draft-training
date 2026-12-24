@@ -1,0 +1,496 @@
+{
+"id": "m13-c2",
+"comps": [
+"13.8"
+],
+"sources": [
+"Curamericas Child and Maternal Verbal Autopsy Forms (CBIO Library), opening words to the family: the purpose of the visit, condolences, and that the family may stop at any point; the narrative from the time the illness was noticed; who made each decision.",
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 8, \"Verbal autopsies\": the interview is held between one week and one month after the death, not sooner, out of respect for mourning; the interviewer is gentle and offers no judgments or opinions; the mother is interviewed if possible.",
+"CBIO+ MCH Register user manual (version 0.57), section 5.5: \"Visit the family when they are ready, offer condolences, and explain that the questions help to prevent other deaths.\"",
+"Lesson m13-l3 of this course."
+],
+"unverified": [
+"Sources differ on who asks the questions of the verbal autopsy: a trained person who does not visit the family (2005 manual), the CHW (Register), or a nurse or supervisor (this course's framework). The lesson tells the CHW that her project decides, and prepares her to introduce the visit and to be present.",
+"The advice for the first visit (use the child's name, sit, listen, do not tell the family how to feel, offer practical help) and the list of words that hurt were written for this lesson. They expand the forms' instruction to offer condolences and the manual's instruction to give no judgments.",
+"The advice to keep visiting the other children in the home, to ask how the mother herself is, and to tell the supervisor the same day when a mother has died and her baby lives, was written for this lesson. Care of a newborn whose mother has died is not covered in the sources read.",
+"The faith content at the end was written for this lesson, following the optional line on prayer in the retrospective mortality form."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "When a family has lost a child or a mother.",
+"nar": "Hello again. I am your guide.\nThis lesson is about a sad part of your work. Sometimes a child dies. Sometimes a mother dies.\nThese families are your neighbors. They need you to be kind and calm.\nToday you will learn how to be with a family at this time. You will also learn about a talk that comes later, to understand what happened.\nTake your time with this lesson. Tap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A child died two days ago. You go to the home. What do you do first?",
+"why": "First, be with the family. The questions come later, when the family is ready.",
+"opts": [
+{
+"t": "Say you are sorry, and sit with the family",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Take out your tablet and ask what happened",
+"ok": false,
+"icon": "clipboard"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "You arrive at the home.",
+"nar": "First, try a question. It is fine to get it wrong.\nA child died two days ago. You go to the home. What do you do first? Tap one answer.\nThe first answer is: say you are sorry, and sit with the family. The second answer is: take out your tablet and ask what happened."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why you go",
+"visual": {
+"type": "icon",
+"args": [
+"heart ; handshake"
+]
+},
+"cap": "You go to be with the family.",
+"nar": "Why do you go to a home after a death?\nYou go because the family is in pain, and you care about them.\nYou are not there to teach. You are not there to fill in a form.\nYou are there as a neighbor and as their health worker. A short, kind visit tells the family that they are not alone.\nFamilies remember who came."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "The first visit",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; talk"
+]
+},
+"cap": "Say sorry. Use the name. Sit. Listen.",
+"nar": "Here is what to do on the first visit.\nGreet the family quietly. Say that you are sorry.\nUse the name of the child or the mother who died.\nSit with the family for a while. You do not need to say much.\nIf they want to talk, listen. If they do not want to talk, that is fine.\nDo not tell the family how they should feel.\nAsk if there is anything they need. Then tell them you will come again.\nKeep your tablet in your bag unless you need to record the death."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Words that hurt",
+"visual": {
+"type": "icon",
+"args": [
+"cross ; warning"
+]
+},
+"cap": "Never blame. Never ask why they waited.",
+"nar": "Some words hurt a family very much. Never say them.\nNever say: why did you not go to the clinic sooner?\nNever say: you should have called me.\nNever say: this could have been stopped.\nThe family is already asking these things in their own hearts.\nWe do not blame. Not with our words, and not with our face.\nAnd we keep what we hear private. What the family tells you is not for the neighbors."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "The mother says: it is my fault. I waited too long. What do you say?",
+"why": "Do not blame her, and do not leave her alone with those words. Tell her she did what she knew to do.",
+"opts": [
+{
+"t": "You did what you knew to do. I am so sorry",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Yes, you waited too long",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Say nothing, and leave",
+"ok": false,
+"icon": "road"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The mother says: it is my fault.",
+"nar": "Here is a question.\nThe mother says: it is my fault. I waited too long. What do you say? Tap one answer.\nThe first answer is: yes, you waited too long. The second answer is: you did what you knew to do. I am so sorry. The third answer is: say nothing, and leave."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The talk that comes later",
+"visual": {
+"type": "icon",
+"args": [
+"calendar ; talk"
+]
+},
+"cap": "Later, a talk to learn what happened.",
+"nar": "Some days later, there is another visit. It has a long name: verbal autopsy. It means a talk with the family to learn what happened.\nWe do not have this talk in the first days. The family needs time. We wait a week or more, until the family is ready.\nWho asks the questions? Your project decides. It may be your supervisor or a nurse. It may be you.\nYour part is important. You know the family. You ask them when they are ready. You bring your supervisor to the home, and you say who she is.\nTell the family why we ask. We want to understand what happened, so that we can help other children and mothers.\nTell them they can stop at any time."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "What the talk is about",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; road"
+]
+},
+"cap": "The story, from the first sign of illness.",
+"nar": "In this talk, the family tells the story from the beginning.\nWhen did they first see that the child was sick?\nWhen did they decide to get help? Who decided?\nHow did they get to the health facility? How long did it take?\nWhat happened there?\nWe listen to the whole story. We write it down.\nWe do not say what the family should have done.\nAfter many of these talks, we can see what stops families from getting help in time. Then we can change our work."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "The others in the home",
+"visual": {
+"type": "icon",
+"args": [
+"family ; mother"
+]
+},
+"cap": "The mother and the other children still need you.",
+"nar": "After a death, the rest of the family still needs you.\nIf a baby has died, ask how the mother is. If she is sick, help her get to the health facility.\nKeep visiting the other young children in the home.\nIf a mother has died and her baby is alive, tell your supervisor the same day. That baby needs extra help.\nCome back to the family in the weeks after. A second visit and a third visit mean a great deal."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "When do we have the talk to learn what happened?",
+"why": "We wait. The family needs time first.",
+"opts": [
+{
+"t": "A week or more later, when the family is ready",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "On the day of the death",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "At the burial",
+"ok": false,
+"icon": "group"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A mother has died. Her new baby is alive. What do you do?",
+"why": "Tell your supervisor the same day. The baby needs extra help.",
+"opts": [
+{
+"t": "Tell your supervisor the same day",
+"ok": true,
+"icon": "phone"
+},
+{
+"t": "Wait for the monthly meeting",
+"ok": false,
+"icon": "calendar"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "When is the talk?",
+"nar": "Here are two questions.\nWhen do we have the talk to learn what happened? Tap one answer.\nThe first answer is: on the day of the death. The second answer is: at the burial. The third answer is: a week or more later, when the family is ready."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the family is angry with you or with the health facility?",
+"a": "Listen. Do not argue. Say you are sorry for their loss. Then tell your supervisor what they said."
+},
+{
+"q": "What if the family does not want the talk?",
+"a": "That is their right. Say thank you. Tell your supervisor. You still visit the family as before."
+},
+{
+"q": "What if you feel very sad after these visits?",
+"a": "That is normal. Talk with your supervisor or another worker. You do not have to carry it alone."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Why do you visit a family after a death?",
+"why": "You go as a neighbor and as their health worker.",
+"opts": [
+{
+"t": "To be with them, because you care",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "To fill in a form",
+"ok": false,
+"icon": "clipboard"
+},
+{
+"t": "To teach a lesson",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Which of these should you never say?",
+"why": "We never blame the family.",
+"opts": [
+{
+"t": "Why did you not go to the clinic sooner?",
+"ok": true,
+"icon": "cross"
+},
+{
+"t": "I am sorry",
+"ok": false,
+"icon": "heart"
+},
+{
+"t": "I am here if you want to talk",
+"ok": false,
+"icon": "listen"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "What do you do with what the family tells you?",
+"why": "What a family tells you is private.",
+"opts": [
+{
+"t": "Keep it private",
+"ok": true,
+"icon": "check"
+},
+{
+"t": "Tell the neighbors",
+"ok": false,
+"icon": "talk"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "In the talk to learn what happened, who tells the story?",
+"why": "The family tells the story from the beginning. We listen and write.",
+"opts": [
+{
+"t": "The family, in their own words",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "The health worker",
+"ok": false,
+"icon": "chw"
+},
+{
+"t": "The village leader",
+"ok": false,
+"icon": "leader"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "Why do we have the talk to learn what happened?",
+"why": "We want to see what stops families from getting help in time.",
+"opts": [
+{
+"t": "To help other children and mothers",
+"ok": true,
+"icon": "group"
+},
+{
+"t": "To find who is to blame",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "The family says they do not want the talk. What do you do?",
+"why": "It is their right to say no. You still visit the family as before.",
+"opts": [
+{
+"t": "Say thank you, and tell your supervisor",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Tell them they must",
+"ok": false,
+"icon": "cross"
+},
+{
+"t": "Come back every day until they agree",
+"ok": false,
+"icon": "calendar"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"13.8"
+],
+"q": "A baby has died. What do you ask about the mother?",
+"why": "The mother still needs you. If she is sick, help her get to the health facility.",
+"opts": [
+{
+"t": "How she is, and if she needs care",
+"ok": true,
+"icon": "mother"
+},
+{
+"t": "How much she earns",
+"ok": false,
+"icon": "money"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson. It was not an easy one.\nRemember three things. First, be with the family. Never blame. And the talk to learn what happened comes later, when the family is ready.\nYour team can practise these visits together. Ask your supervisor."
+},
+{
+"id": "s14",
+"sec": "faith",
+"title": "Faith content",
+"visual": {
+"type": "icon",
+"args": [
+"heart"
+]
+},
+"cap": "If the family wishes.",
+"nar": "Many families find comfort in prayer at a time of loss.\nIf your project allows it, you may ask the family: would you like me to pray with you?\nIt is the family's choice. If they say no, that is fine.\nPray in a way that fits the family's own faith. If you do not share their faith, you can sit with them in silence."
+}
+],
+"module": 13,
+"title": "When a family has lost a child or a mother",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 920
+}
