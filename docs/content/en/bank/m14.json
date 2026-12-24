@@ -370,5 +370,377 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which of these is at high risk?",
+"why": "The first days of life carry the highest risk.",
+"opts": [
+{
+"t": "A baby in the first week of life",
+"ok": true
+},
+{
+"t": "A healthy child of four years",
+"ok": false
+},
+{
+"t": "A father of thirty",
+"ok": false
+},
+{
+"t": "A schoolchild",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A family lost a baby last year, and the mother is pregnant again. How should the program treat this family?",
+"why": "The manual lists families in which a mother or a baby has died among those at high risk.",
+"opts": [
+{
+"t": "As high risk, with early and frequent contact",
+"ok": true
+},
+{
+"t": "As any other family",
+"ok": false
+},
+{
+"t": "As a family to avoid, out of respect",
+"ok": false
+},
+{
+"t": "As a family that needs no visits",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which households is a tired worker most likely to leave for another day?",
+"why": "Distance must not set the order of visits.",
+"opts": [
+{
+"t": "The poorest and farthest, who are also at high risk",
+"ok": true
+},
+{
+"t": "Those nearest her home",
+"ok": false
+},
+{
+"t": "Those with the newest babies",
+"ok": false
+},
+{
+"t": "Those of her relatives",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "On the Register's Due list, what does a red card mean?",
+"why": "Red is urgent, amber needs attention, and green is due now.",
+"opts": [
+{
+"t": "Urgent, such as an open referral or a baby in the first week of life",
+"ok": true
+},
+{
+"t": "A visit that can wait a month",
+"ok": false
+},
+{
+"t": "A family that has moved",
+"ok": false
+},
+{
+"t": "A completed visit",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "A CHW has two visits left today: a referral from three days ago with no word since, and a nine-month visit due this week. Which comes first?",
+"why": "A referral not yet completed comes before a routine visit that is due.",
+"opts": [
+{
+"t": "The referral",
+"ok": true
+},
+{
+"t": "The nine-month visit",
+"ok": false
+},
+{
+"t": "Neither. She should go home",
+"ok": false
+},
+{
+"t": "Whichever is nearer",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A child of eight months takes 54 breaths in one minute while calm. What does this mean?",
+"why": "From 2 to 11 months, 50 or more breaths a minute is fast.",
+"opts": [
+{
+"t": "Fast breathing, a danger sign. Refer now",
+"ok": true
+},
+{
+"t": "Normal for this age",
+"ok": false
+},
+{
+"t": "Too slow",
+"ok": false
+},
+{
+"t": "Count again next week",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Which of these is a danger sign in a newborn?",
+"why": "Not feeding, and feeling hot or cold, are danger signs in a newborn.",
+"opts": [
+{
+"t": "The baby feels cold and has stopped feeding",
+"ok": true
+},
+{
+"t": "The baby sleeps between feeds",
+"ok": false
+},
+{
+"t": "The baby cries when hungry",
+"ok": false
+},
+{
+"t": "The baby passes stool after feeding",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Which of these is a danger sign in pregnancy?",
+"why": "Severe headache or blurred vision, bleeding, fits, fever, swelling of the face or hands, the baby moving less, waters breaking, and severe pain in the belly.",
+"opts": [
+{
+"t": "Severe headache with blurred vision",
+"ok": true
+},
+{
+"t": "Feeling the baby move",
+"ok": false
+},
+{
+"t": "Being hungry",
+"ok": false
+},
+{
+"t": "Mild tiredness in the evening",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A worker finds a danger sign in the middle of a visit. What happens to the lesson she had planned?",
+"why": "When a danger sign is tapped, the Register offers no counselling pages. Teaching waits for the next visit.",
+"opts": [
+{
+"t": "It waits. The referral comes first",
+"ok": true
+},
+{
+"t": "She teaches it quickly before the family leaves",
+"ok": false
+},
+{
+"t": "She teaches it on the way to the facility",
+"ok": false
+},
+{
+"t": "She leaves the picture page behind",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "What do volunteers and CHWs do about illness in this program?",
+"why": "Their task is to find danger early and get the family to care.",
+"opts": [
+{
+"t": "They assess, refer and counsel. They do not treat",
+"ok": true
+},
+{
+"t": "They give medicines for every illness",
+"ok": false
+},
+{
+"t": "They diagnose and prescribe",
+"ok": false
+},
+{
+"t": "They do nothing until a nurse arrives",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "What is the manual's first measure of coverage for a CBIO program?",
+"why": "It shows whether the families who most need visits are receiving them.",
+"opts": [
+{
+"t": "The percentage of high-risk families contacted as planned",
+"ok": true
+},
+{
+"t": "The number of meetings held",
+"ok": false
+},
+{
+"t": "The number of staff trained",
+"ok": false
+},
+{
+"t": "The size of the budget",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "Coverage of newborn visits within two days is 45 percent. Besides the percentage, what should the supervisor ask for?",
+"why": "The records that give the percentage also give the names and the reasons.",
+"opts": [
+{
+"t": "Which newborns were visited late, where they live, and how the birth was reported",
+"ok": true
+},
+{
+"t": "A new census",
+"ok": false
+},
+{
+"t": "More forms",
+"ok": false
+},
+{
+"t": "Nothing more",
+"ok": false
+}
+],
+"lesson": "m14-l2",
+"paths": [
+"M",
+"N"
+]
 }
 ]

@@ -1,0 +1,904 @@
+{
+"id": "m14-l2",
+"comps": [
+"14.3",
+"14.4",
+"14.5",
+"14.9"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 6 (criteria for families at high risk; the Bolivian visiting guidelines; marking high-risk houses on the map), chapter 7 (more frequent visits where risk is higher) and chapter 8 (the first coverage measure: the percentage of high-risk families contacted as planned; coverage as numerator over denominator; early signs of illness).",
+"CBIO+ MCH Register, source code read on 24 December 2026 (lists of danger signs for pregnancy, the mother after birth, the newborn and the child; counselling pages; contact scripts) and user manual version 0.57, sections 4.1, 4.3, 4.5, 4.10, 4.11 and 5.1: the Due list and its colors; what happens when a danger sign is tapped; counting breaths and the cut-offs for fast breathing; signs of dehydration; swelling of both feet; follow-up of referrals; flags for high blood pressure, a small baby and a child with no vaccine; \"volunteers and CHWs do not treat: they assess, refer and counsel\".",
+"Lessons m13-l3 (the four delays) and m09-l2 (coverage) of this course."
+],
+"unverified": [
+"The lists of danger signs are those in the CBIO-MCH-Register as built in December 2026. They must be checked against each country's Ministry of Health guidelines, which take precedence. The 2005 manual gives different cut-offs for fast breathing (over 50 for children older than one, over 60 under one). The lesson uses the Register's.",
+"The list of who is at high risk combines the 2005 manual's criteria with the Register's flags. No single source gives it.",
+"The order for working through a due list (danger first, then newborns in the first week, then open referrals, then overdue scheduled visits, then other visits) follows the Register's colors and the order described for the CHW's list. Its statement as a rule of five levels was written for this lesson.",
+"The steps of a referral (say it plainly, help the family leave, send word ahead, follow up the same day or the next, record the outcome) were written for this lesson from the Register's referral functions and the four delays.",
+"The \"why\" column of the high-risk table, the three signs for a supervisor to watch each month (late first newborn visits, referrals open for days, households with no visit for two months), and the advice \"when in doubt, refer\" were written for this lesson.",
+"The coverage table and the reading of it are invented for practice. The case of Akua is invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome back",
+"points": [
+"Who is at high risk, and why they come first",
+"Danger signs, and what to do",
+"Working through a due list",
+"Finding who is being missed"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "Welcome back. In the last lesson you saw the visit schedule and the eight steps of a visit.\nA schedule treats every family alike. Risk does not. Some mothers and children are in more danger than others, and some are in danger today.\nThis lesson is about putting them first. You will see who is at high risk. You will learn the danger signs that the CBIO-MCH-Register uses, and what a worker does when she finds one. You will practise deciding whom to visit first from a list of visits that are due. And you will use coverage to find the families who are being missed.\nOne rule runs through all of it. In this program, volunteers and CHWs do not treat. They assess, they refer, and they counsel."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "A CHW has time for three of four visits today. Which must not wait?",
+"why": "The first days of life carry the highest risk, and the first newborn visit is due within two days of birth.",
+"opts": [
+{
+"t": "A baby born yesterday",
+"ok": true
+},
+{
+"t": "A nine-month visit due this week",
+"ok": false
+},
+{
+"t": "A pregnant woman whose second visit is due this month",
+"ok": false
+},
+{
+"t": "An eighteen-month visit due this week",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nIt is Monday. A CHW has four visits due and time for three. Which one must she not leave until tomorrow?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Who is at high risk",
+"points": [
+"Risk decides who is seen first, and how often",
+"Mark these homes on the map"
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning ; family"
+]
+},
+"table": [
+[
+"At high risk",
+"Why"
+],
+[
+"A newborn in the first week",
+"Most newborn deaths happen in the first days"
+],
+[
+"A baby born small",
+"Needs warmth, frequent feeding and extra visits"
+],
+[
+"A woman close to giving birth, or just delivered",
+"Most deaths of mothers happen around the birth"
+],
+[
+"A pregnant woman with high blood pressure",
+"A warning of danger to mother and baby"
+],
+[
+"A child with no vaccines",
+"Unprotected, and often missed in other ways too"
+],
+[
+"A child who is not growing, or has a small arm measurement",
+"Undernutrition lies beneath many deaths"
+],
+[
+"A family in which a child or a mother has died",
+"The same dangers are still present"
+],
+[
+"A mother or child with an open referral",
+"Was sent for care and may not have gone"
+],
+[
+"The poorest and farthest households",
+"Least able to reach care"
+]
+],
+"nar": "Who is at high risk?\nThe 2005 manual lists families with a young child, families with a pregnant woman, families in which a mother or a baby has died, families in places that are hard to reach, and families living in the poorest conditions. It advises marking their homes on the map.\nThe CBIO-MCH-Register adds flags from what workers record at visits. A baby in the first week of life. A baby born small. A pregnant woman whose blood pressure was high. A child who has had no vaccine at all. A child whose arm measurement is small. A mother or child who was referred and has not yet been seen at the facility.\nThe table puts these together, with the reason for each.\nWhy do they come first? Because that is where deaths can still be prevented. A program has a limited number of visits to give. The manual says that risk should decide how often a family is seen, and its first measure of success is the share of high-risk families who are in fact contacted as planned.\nNotice the last row. The poorest and farthest households are at high risk, and they are also the ones a tired worker is most likely to leave for another day."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Danger signs in a child",
+"points": [
+"Fast breathing: 60 or more a minute under 2 months; 50 or more from 2 to 11 months; 40 or more from 1 to 4 years",
+"Any one sign: go to the health facility now"
+],
+"visual": {
+"type": "icon",
+"args": [
+"baby ; warning"
+]
+},
+"table": [
+[
+"Danger sign",
+"How it is found"
+],
+[
+"Cannot drink or breastfeed",
+"Ask, and watch"
+],
+[
+"Vomits everything",
+"Ask"
+],
+[
+"Convulsions (fits)",
+"Ask"
+],
+[
+"Unusually sleepy, or cannot be woken",
+"Look"
+],
+[
+"Fast or difficult breathing",
+"Count breaths for one full minute"
+],
+[
+"The chest pulls in with each breath",
+"Look at the lower chest"
+],
+[
+"Fever for 7 days or more",
+"Ask"
+],
+[
+"Blood in the stool",
+"Ask"
+],
+[
+"Diarrhea for 14 days or more",
+"Ask"
+],
+[
+"Swelling of both feet",
+"Press the top of each foot for three seconds"
+],
+[
+"With diarrhea: sunken eyes, or skin that goes back slowly when pinched",
+"Ask, look and pinch"
+]
+],
+"nar": "A danger sign is a sign that a person may die without care today.\nThe table lists the danger signs for a child that the Register asks about at every visit. Learn them as a group. A child who cannot drink or breastfeed. A child who vomits everything. Convulsions, also called fits. A child who is unusually sleepy or cannot be woken. Fast or difficult breathing. A chest that pulls in with each breath. Fever that has lasted seven days or more. Blood in the stool. Diarrhea that has lasted fourteen days or more. And swelling of both feet.\nThree of them need a skill.\nFast breathing is found by counting. Count the child's breaths for one full minute while the child is calm. Sixty or more is fast for a baby under two months. Fifty or more is fast from two to eleven months. Forty or more is fast from one year to four years.\nSwelling of both feet is found by pressing a thumb on the top of each foot for three seconds. If a dent stays on both feet, it is a sign of severe malnutrition.\nAnd when a child has diarrhea, the worker looks for two signs that the body is drying out: sunken eyes, and skin on the belly that goes back slowly after a pinch. Either one is a danger sign. The family gives sips of rehydration solution at once and on the way.\nThese are the Register's lists. Your Ministry of Health's guidelines come first where they differ."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Danger signs in a newborn, and in a mother",
+"points": [
+"A newborn can go from well to dying in hours",
+"Teach every family these signs before the birth"
+],
+"visual": {
+"type": "icon",
+"args": [
+"baby ; mother"
+]
+},
+"table": [
+[
+"Newborn",
+"In pregnancy",
+"Mother, in the six weeks after birth"
+],
+[
+"Not feeding well, or stopped feeding",
+"Bleeding",
+"Heavy bleeding"
+],
+[
+"Convulsions",
+"Severe headache or blurred vision",
+"Fever or chills"
+],
+[
+"Fast breathing, 60 or more a minute",
+"Convulsions",
+"Bad-smelling discharge"
+],
+[
+"The chest pulls in strongly",
+"Fever",
+"Severe headache or convulsions"
+],
+[
+"Feels hot, or feels cold",
+"Swelling of the face or hands",
+"A painful, hot or swollen breast"
+],
+[
+"Moves only when touched, or not at all",
+"The baby moves less, or not at all",
+"Feeling very sad, or unable to care for the baby"
+],
+[
+"Yellow palms or soles",
+"The waters have broken",
+""
+],
+[
+"A cord that is red or has pus",
+"Severe pain in the belly",
+""
+]
+],
+"nar": "Newborn babies and mothers have their own signs.\nFor a newborn: not feeding well, or stopped feeding. Convulsions. Fast breathing, at sixty or more a minute. A chest that pulls in strongly. A baby who feels hot, or feels cold. A baby who moves only when touched, or not at all. Yellow palms or soles. And a cord that is red or has pus.\nA newborn baby can go from well to dying in a few hours. That is why three visits fall in the first week, and why the Register asks about every one of these signs at each.\nFor a pregnant woman: bleeding. Severe headache or blurred vision. Convulsions. Fever. Swelling of the face or hands. A baby that moves less than usual, or not at all. Waters that have broken. And severe pain in the belly.\nFor a mother in the six weeks after birth: heavy bleeding. Fever or chills. Bad-smelling discharge. Severe headache or convulsions. A painful, hot or swollen breast. And feeling very sad, or unable to care for the baby.\nThink back to the four delays in Module 13. The first was failing to recognize the problem. These lists are the answer to that delay. A family that has learned the signs before the birth will know when to go. So the signs are taught in pregnancy, and the visit asks the mother to name them."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "When a danger sign is found",
+"points": [
+"Workers assess, refer and counsel. They do not treat",
+"The referral stays open until the outcome is known",
+"Record every reason a family gives for not going"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Stop the visit. Teaching waits ; Tell the family plainly: go to the health facility now ; Help them to leave: who goes, how, with what ; Send word ahead, and tell the supervisor ; Follow up the same day or the next ; Record what happened"
+]
+},
+"nar": "What does a worker do when she finds a danger sign?\nShe stops the visit. In the Register, as soon as a danger sign is tapped, the questions not yet answered are set aside, and no counselling pages are offered. Teaching waits for another day.\nShe tells the family plainly. This is a danger sign. Go to the health facility now.\nShe helps them to leave. Who will go with the mother? How will they travel? Who will look after the other children? This is where a birth plan or an emergency transport plan, made in calmer days, saves hours.\nShe sends word ahead if she can, and tells her supervisor.\nShe follows up. The mother or child stays at the top of her list, marked as a referral not yet completed, until the outcome is recorded. If the family has not gone, she asks why, and records every reason they give. Those reasons are the second and third delays, written down while there is still time to act on them.\nAt the facility, staff confirm that the person arrived and record what was done and when to come back. The CHW then makes a follow-up visit. Is the child better, the same, or worse? Is the treatment being taken?\nA referral that is made and never followed is only half a referral."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Working through a due list",
+"points": [
+"Red: urgent. Amber: needs attention. Green: due now",
+"Start at the top, every day",
+"Plan the route after the order of need"
+],
+"visual": {
+"type": "steps",
+"args": [
+"1. Any danger sign reported today ; 2. Newborns in their first week ; 3. Referrals not yet completed ; 4. Scheduled visits that are overdue ; 5. Other visits due"
+]
+},
+"nar": "Each morning a CHW faces the same question. Whom do I see first?\nThe Register answers with its Due list. Each card is one woman or child, with a colored label that says why she is on the list. Red cards are urgent: an open referral, or a baby in the first week of life. Amber cards need attention: a vaccine that is overdue, for example. Green cards are visits that are due now.\nThe CHW's list also holds requests for support from her volunteers, follow-up visits after a referral, and any death that still needs a verbal autopsy.\nThis course puts the order into five levels. First, any danger sign reported today, by a volunteer or a family. Second, newborn babies in their first week. Third, referrals not yet completed. Fourth, scheduled visits that are overdue. Fifth, the other visits that are due.\nA project on paper can follow the same order with a list drawn up each week by the CHW and her supervisor.\nTwo cautions. Do not let distance set the order. It is natural to visit the nearest homes first and leave the far ones for a day that never comes. And do not let the list become a count to be finished. Its purpose is that the family in most danger is seen first."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Finding who is being missed",
+"points": [
+"Coverage of visits = families visited as planned / families who should have been visited",
+"Look area by area",
+"Then ask for the names of those not visited"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; houses"
+]
+},
+"table": [
+[
+"Area",
+"High-risk families",
+"Visited as planned",
+"Coverage"
+],
+[
+"A",
+"40",
+"36",
+"90 percent"
+],
+[
+"B",
+"50",
+"44",
+"88 percent"
+],
+[
+"C",
+"45",
+"22",
+"49 percent"
+],
+[
+"All",
+"135",
+"102",
+"76 percent"
+]
+],
+"nar": "A supervisor or manager asks a wider question. Across the whole program, who is being missed?\nThe tool is coverage, from Module 9. The manual's first coverage measure fits here exactly: the percentage of high-risk families who were contacted as planned.\nLook at the table, which uses invented figures. Across the program, one hundred and two of one hundred and thirty-five high-risk families were visited as planned. That is seventy-six percent. It sounds fair. But look area by area. Areas A and B are near ninety percent. Area C is at forty-nine. More than half of its high-risk families were not seen.\nA whole-program figure can hide a failing area. Always look beneath it.\nThen go one step further, as the manual advises. Coverage gives a percentage, and the same records give names. Which twenty-three families in Area C were not visited? Where do they live? Are they the farthest homes? Has the CHW been ill, or has she too many households?\nThree signs deserve a supervisor's eye each month: newborn babies whose first visit came after day two, referrals open for more than a few days, and households with no visit of any kind for two months.\nThe Register shows visits made as a share of those expected for each CHW, and for each volunteer. Module 17 and Module 18 return to these reports."
+},
+{
+"id": "s09",
+"sec": "practice",
+"title": "Practice: order the due list",
+"acts": [
+{
+"type": "order",
+"comp": [
+"14.4"
+],
+"q": "Put the visits in order, most urgent first.",
+"why": "Danger today comes first, then the newborn, then the open referral, then the overdue visit, then the visit that is due.",
+"steps": [
+"A volunteer has just reported that a two-year-old is having fits",
+"A baby born on Sunday, not yet visited",
+"A child referred for fast breathing on Friday, with no word since",
+"A six-week visit that was due last week",
+"A nine-month visit due this week"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Why are high-risk families contacted first?",
+"why": "Risk decides who is seen first and how often.",
+"opts": [
+{
+"t": "That is where deaths can still be prevented, and visits are limited",
+"ok": true
+},
+{
+"t": "They live nearest",
+"ok": false
+},
+{
+"t": "They ask most often",
+"ok": false
+},
+{
+"t": "They are easiest to teach",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clipboard"
+]
+},
+"nar": "A CHW opens her list on Tuesday morning. Put these five in the order she should see them."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: danger signs",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"14.5"
+],
+"q": "A visit that changes",
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "You are visiting Akua, whose baby is ten days old. You begin the checks. The baby has not fed since last night and feels cold to your hand.",
+"who": "Akua",
+"say": "\"He is just a sleepy baby. My mother says to let him rest.\"",
+"ch": [
+[
+"Tell Akua that not feeding and feeling cold are danger signs, and that the baby must go to the health facility now",
+"refer"
+],
+[
+"Agree to let him rest, teach today's lesson on breastfeeding, and plan to come back in three days",
+"rest"
+]
+]
+},
+"rest": {
+"id": "rest",
+"end": "bad",
+"title": "You return to an empty cot",
+"text": "A newborn who stops feeding and feels cold is in danger. Three days was too long. Danger signs come before teaching, and a newborn is referred at once."
+},
+"refer": {
+"id": "refer",
+"ctx": "Akua is frightened. Her husband is at the farm, and the facility is an hour away.",
+"who": "Akua",
+"say": "\"I cannot go without asking my husband. And how would I get there?\"",
+"ch": [
+[
+"Help her now: send a neighbor for her husband, find the family with the motorbike named in her birth plan, keep the baby warm against her skin, and tell your supervisor",
+"help"
+],
+[
+"Tell her firmly that she must go, write the referral, and continue to your next visit",
+"leave"
+]
+]
+},
+"leave": {
+"id": "leave",
+"end": "bad",
+"title": "The referral is not completed",
+"text": "You named the danger and left the family alone with the two delays that kill: deciding, and reaching care. By evening Akua has still not gone."
+},
+"help": {
+"id": "help",
+"end": "good",
+"title": "They leave within the hour",
+"text": "The neighbor finds her husband. The motorbike is ready. You keep the baby on your list as a referral not yet completed, and you visit the next morning. The baby was treated and is feeding again."
+}
+}
+}
+],
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"nar": "You are a CHW at a routine visit. Choose what you do."
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: who is being missed",
+"acts": [
+{
+"type": "calc",
+"comp": [
+"14.9"
+],
+"q": "In Area C, 22 of 45 high-risk families were visited as planned. What is the coverage, to the nearest whole number?",
+"why": "22 / 45 = 0.489. Times 100 = 49 percent.",
+"fields": [
+{
+"label": "Coverage",
+"ans": 49.0,
+"tol": 0.5,
+"unit": "percent"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "The whole program's coverage is 76 percent. What should the manager do next?",
+"why": "A whole-program figure can hide a failing area. Coverage gives a percentage, and the records give the names.",
+"opts": [
+{
+"t": "Look at each area, find that Area C is at 49 percent, and ask for the names of the families not visited",
+"ok": true
+},
+{
+"t": "Report 76 percent and move on",
+"ok": false
+},
+{
+"t": "Ask every CHW to work faster",
+"ok": false
+},
+{
+"t": "Lower the target to 75 percent",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart"
+]
+},
+"nar": "Use the table from the lesson."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the family refuses to go to the facility?",
+"a": "Ask why, and listen. Is it the expense, the distance, the way they were treated last time, or the person who decides? Try to solve that one thing. Record every reason. Tell your supervisor the same day, and visit again within hours."
+},
+{
+"q": "What if the facility sends the child home without treatment?",
+"a": "Record what happened. Visit again and check the danger signs. If any remain, tell your supervisor at once, so that she can speak with the facility."
+},
+{
+"q": "What if a volunteer is unsure whether what she sees is a danger sign?",
+"a": "She asks for her CHW's support the same day. When in doubt, refer. A referral that was not needed does little harm. A referral not made can end a life."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which of these is at high risk?",
+"why": "The first days of life carry the highest risk.",
+"opts": [
+{
+"t": "A baby in the first week of life",
+"ok": true
+},
+{
+"t": "A healthy child of four years",
+"ok": false
+},
+{
+"t": "A father of thirty",
+"ok": false
+},
+{
+"t": "A schoolchild",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "A family lost a baby last year, and the mother is pregnant again. How should the program treat this family?",
+"why": "The manual lists families in which a mother or a baby has died among those at high risk.",
+"opts": [
+{
+"t": "As high risk, with early and frequent contact",
+"ok": true
+},
+{
+"t": "As any other family",
+"ok": false
+},
+{
+"t": "As a family to avoid, out of respect",
+"ok": false
+},
+{
+"t": "As a family that needs no visits",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.3"
+],
+"q": "Which households is a tired worker most likely to leave for another day?",
+"why": "Distance must not set the order of visits.",
+"opts": [
+{
+"t": "The poorest and farthest, who are also at high risk",
+"ok": true
+},
+{
+"t": "Those nearest her home",
+"ok": false
+},
+{
+"t": "Those with the newest babies",
+"ok": false
+},
+{
+"t": "Those of her relatives",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "On the Register's Due list, what does a red card mean?",
+"why": "Red is urgent, amber needs attention, and green is due now.",
+"opts": [
+{
+"t": "Urgent, such as an open referral or a baby in the first week of life",
+"ok": true
+},
+{
+"t": "A visit that can wait a month",
+"ok": false
+},
+{
+"t": "A family that has moved",
+"ok": false
+},
+{
+"t": "A completed visit",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.4"
+],
+"q": "A CHW has two visits left today: a referral from three days ago with no word since, and a nine-month visit due this week. Which comes first?",
+"why": "A referral not yet completed comes before a routine visit that is due.",
+"opts": [
+{
+"t": "The referral",
+"ok": true
+},
+{
+"t": "The nine-month visit",
+"ok": false
+},
+{
+"t": "Neither. She should go home",
+"ok": false
+},
+{
+"t": "Whichever is nearer",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A child of eight months takes 54 breaths in one minute while calm. What does this mean?",
+"why": "From 2 to 11 months, 50 or more breaths a minute is fast.",
+"opts": [
+{
+"t": "Fast breathing, a danger sign. Refer now",
+"ok": true
+},
+{
+"t": "Normal for this age",
+"ok": false
+},
+{
+"t": "Too slow",
+"ok": false
+},
+{
+"t": "Count again next week",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Which of these is a danger sign in a newborn?",
+"why": "Not feeding, and feeling hot or cold, are danger signs in a newborn.",
+"opts": [
+{
+"t": "The baby feels cold and has stopped feeding",
+"ok": true
+},
+{
+"t": "The baby sleeps between feeds",
+"ok": false
+},
+{
+"t": "The baby cries when hungry",
+"ok": false
+},
+{
+"t": "The baby passes stool after feeding",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "Which of these is a danger sign in pregnancy?",
+"why": "Severe headache or blurred vision, bleeding, fits, fever, swelling of the face or hands, the baby moving less, waters breaking, and severe pain in the belly.",
+"opts": [
+{
+"t": "Severe headache with blurred vision",
+"ok": true
+},
+{
+"t": "Feeling the baby move",
+"ok": false
+},
+{
+"t": "Being hungry",
+"ok": false
+},
+{
+"t": "Mild tiredness in the evening",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "A worker finds a danger sign in the middle of a visit. What happens to the lesson she had planned?",
+"why": "When a danger sign is tapped, the Register offers no counselling pages. Teaching waits for the next visit.",
+"opts": [
+{
+"t": "It waits. The referral comes first",
+"ok": true
+},
+{
+"t": "She teaches it quickly before the family leaves",
+"ok": false
+},
+{
+"t": "She teaches it on the way to the facility",
+"ok": false
+},
+{
+"t": "She leaves the picture page behind",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.5"
+],
+"q": "What do volunteers and CHWs do about illness in this program?",
+"why": "Their task is to find danger early and get the family to care.",
+"opts": [
+{
+"t": "They assess, refer and counsel. They do not treat",
+"ok": true
+},
+{
+"t": "They give medicines for every illness",
+"ok": false
+},
+{
+"t": "They diagnose and prescribe",
+"ok": false
+},
+{
+"t": "They do nothing until a nurse arrives",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "What is the manual's first measure of coverage for a CBIO program?",
+"why": "It shows whether the families who most need visits are receiving them.",
+"opts": [
+{
+"t": "The percentage of high-risk families contacted as planned",
+"ok": true
+},
+{
+"t": "The number of meetings held",
+"ok": false
+},
+{
+"t": "The number of staff trained",
+"ok": false
+},
+{
+"t": "The size of the budget",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"14.9"
+],
+"q": "Coverage of newborn visits within two days is 45 percent. Besides the percentage, what should the supervisor ask for?",
+"why": "The records that give the percentage also give the names and the reasons.",
+"opts": [
+{
+"t": "Which newborns were visited late, where they live, and how the birth was reported",
+"ok": true
+},
+{
+"t": "A new census",
+"ok": false
+},
+{
+"t": "More forms",
+"ok": false
+},
+{
+"t": "Nothing more",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 14 has the list of who is at high risk, the danger signs for a child, a newborn and a mother, the steps of a referral, and the order for a due list.\nThis is the end of Module 14 for managers and nurses. Unit test 4 follows. It covers Modules 13 and 14."
+}
+],
+"module": 14,
+"title": "Priority contact with high-risk households",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1625
+}
