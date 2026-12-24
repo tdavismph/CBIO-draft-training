@@ -1,0 +1,115 @@
+{
+ "voice": {
+  "voice_id": "dInDfi2rwzYkrgMV18kn",
+  "voice_name": "Richard - Calm Ghanaian Professional",
+  "model_id": "eleven_multilingual_v2"
+ },
+ "note": "One file per slide, one take per slide. 'text' is the script sent to the voice.",
+ "files": {
+  "m01-l1/s13.mp3": {
+   "text": "Things do not always go as planned in the field. Here are three problems programs meet, with a way to think about each. Open each box to read the answer.",
+   "characters": 153,
+   "seconds": 13.3,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s11.mp3": {
+   "text": "Now practise. Put the seven steps of the C-B-I-O cycle in order. You can drag each step, or use the arrows beside it. Then press Check.",
+   "characters": 135,
+   "seconds": 13.5,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s01.mp3": {
+   "text": "Hello, and welcome to the C-B-I-O plus course. I am your guide. I will be with you in every lesson.\nThis is the first lesson, so there is no earlier lesson to recall. In later lessons I will start with a short reminder of the lesson before.\nC-B-I-O stands for Census-Based, Impact-Oriented. It is a way of running a health program together with a community. C-B-I-O plus is C-B-I-O with two additions, which you will meet in the next lesson.\nIn this lesson you will learn what the two halves of the name mean. You will learn about two kinds of priorities, and about the steps a C-B-I-O program follows. You will also learn why a C-B-I-O program visits every home.\nMost examples in this course come from maternal and child health. The same ideas apply to other health problems, and we will say so when it matters.\nEach lesson follows the same order. First you try a problem. Then comes the teaching, then practice, and then a short knowledge check. Let us begin.",
+   "characters": 961,
+   "seconds": 88.1,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s02.mp3": {
+   "text": "Before I teach anything, try this problem. Use what you already know. A wrong answer here costs you nothing, and you will see why the right answer is right.\nA clinic keeps good records. Last year it vaccinated 400 children. The nurse in charge wants to know one thing: what share of all the children in the area were vaccinated? Which piece of information is the clinic missing?",
+   "characters": 378,
+   "seconds": 34.0,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s03.mp3": {
+   "text": "The name has two halves. Take them one at a time.\n\"Census-based\" means that the program involves every household in its area. A census is a visit to every household to list the people who live there. Dr. Henry Perry, who helped develop C-B-I-O in Bolivia, explains why he keeps this word. A program can call itself \"community-based\" and still leave some households out. \"Census\" means every household and every person is included.\n\"Impact-oriented\" means that the program measures health in a defined population. A defined population is all the people living inside agreed boundaries. The program then checks whether the health of those people has improved. Impact means a change in health itself, such as fewer deaths. It is different from counting the services a program delivered.\nIn places where many young children and mothers die, a C-B-I-O program asks one question above the others. Are fewer people dying in the groups at highest risk?\nSo the name is a short description of the method. Know every household. Measure whether health got better.",
+   "characters": 1051,
+   "seconds": 91.0,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s14.mp3": {
+   "text": "This is the knowledge check for the lesson. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again, and some of the questions will be different.",
+   "characters": 204,
+   "seconds": 16.1,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s05.mp3": {
+   "text": "To diagnose a community, a program has to measure its health. Dr. Perry lists several measures.\nThe first is mortality, which means deaths. Where many children under five and many mothers die, this is the most important measure. In places where deaths are already rare, it is less useful.\nThe second is the nutrition of young children. A child who is undernourished is more likely to die, and may develop less well later.\nThe third is disability, which programs have often neglected.\nHe adds two more that he now thinks belong at the start: how many children are immunized, and how many couples use family planning.\nA program records these at the beginning. This first measurement is called the baseline. Later measurements are compared with it.\nA project on a different health problem would choose different measures. A project on high blood pressure, for example, would measure how many adults have it under control. The principle is the same: decide what you will measure, and measure it for the whole defined population.",
+   "characters": 1024,
+   "seconds": 86.1,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s08.mp3": {
+   "text": "To measure the health of a population, a program must first say exactly who is in it. Dr. Perry describes four tasks.\nFirst, define the boundaries of the area. Second, make a map that shows who lives where. Third, find out who the residents are. This is the census. Fourth, find out who is at high risk. People at high risk are those more likely to die or fall seriously ill, such as pregnant women, newborn babies and undernourished children.\nThis is a lot of work. Dr. Perry says plainly that no program can do it alone. It can be done only together with the community.\nIt also gives the program something most health services do not have. A clinic knows the people who walk in. A C-B-I-O program knows every household, including the ones that never come. Later modules teach each task: the map, household numbers and the census in Module 7, and high-risk households in Module 14.",
+   "characters": 882,
+   "seconds": 82.1,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s04.mp3": {
+   "text": "What is a C-B-I-O program trying to achieve? Dr. Perry names three overall goals.\nThe first is a long-term partnership of trust between the health program and the community. A partnership means the two work together, and each has a say. This is hard for programs paid for from outside, because their funding is often short and aimed at one disease.\nThe second goal is better health for the whole community. A community here can be a village of 500 people. It can also be a much larger population.\nThe third goal is evidence. The program must be able to show, with good information, whether health has improved or has not improved.\nDr. Perry compares this work to a doctor treating a patient. In C-B-I-O the patient is the community. A good doctor examines the patient and makes a diagnosis before choosing a treatment. A C-B-I-O program does the same. It makes a community diagnosis, which is a summary of the community's health problems, built from its own data and its people's views. Then it chooses what to do. The treatment can change over time, as the patient's condition changes.",
+   "characters": 1086,
+   "seconds": 98.3,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s07.mp3": {
+   "text": "The work of a C-B-I-O program follows a cycle. A cycle is a set of steps that repeats. Here are the steps in order.\nOne. Build a relationship of trust between the program and the community.\nTwo. Find the epidemiological priorities and the community's priorities. This is the community diagnosis.\nThree. Focus on the highest priority problems.\nFour. Count the resources available. Resources are money, staff, and what the community itself can give, above all its people.\nFive. Write a plan. Dr. Perry calls it a detailed implementation plan.\nSix. Carry out the plan, and monitor. To monitor is to keep checking what is happening, including births and deaths.\nSeven. After some years, repeat the community diagnosis. Dr. Perry gives five to seven years. Then the cycle starts again, because the community's health problems will have changed.\nNotice what comes first. Trust comes before the census and before any service. The rest of the cycle depends on it. Module 6 of this course is about how to build it.",
+   "characters": 1005,
+   "seconds": 92.2,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s15.mp3": {
+   "text": "You have finished the first lesson. The job aid for Module 1 is a two-page summary you can print. It lists the meaning of census-based and impact-oriented, the two kinds of priorities, and the seven steps of the cycle. There is also a study guide for teams who take this module together.\nIn the next lesson you will learn what the plus in C-B-I-O plus adds: Care Groups and community birthing centers.",
+   "characters": 401,
+   "seconds": 32.9,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s10.mp3": {
+   "text": "Dr. Perry gives several reasons why he believes in this approach. Three are useful to remember.\nFirst, it helps local staff. Local data give them a way to decide how to spend their time. The data also let them see whether they are making progress.\nSecond, it helps the community. With some technical support from the program, a community gets accurate information about its own health. It can use that information to plan.\nThird, the method can take on new problems. As the priorities of a community change, the same steps apply. Dr. Perry points to high blood pressure in communities where it has become a priority and where deaths of mothers and children are no longer as common as they were.\nHe also gives a warning that applies to the whole course. Putting ideas into practice is always harder than it sounds. Every setting is different, and a program has to adapt. The principles are what stay the same: every household, measured results, local priorities and partnership.",
+   "characters": 977,
+   "seconds": 85.1,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s09.mp3": {
+   "text": "C-B-I-O programs visit every home on a schedule. They do not wait for families to come. This is called routine home visitation.\nWhen Dr. Perry and his colleagues began this in Bolivia in the early 1980s, many people thought it was laughable, because it needs so many workers. Over forty years its value has been shown again and again, and there are ways to do it without great expense.\nHome visits do three things.\nThey build trust. Staff come to know the families, and families come to know the staff. Each learns from the other.\nThey carry services to the home. A visitor can teach healthy practices and the warning signs of serious illness. In some programs visitors also immunize children, check their growth, offer family planning and find sick children.\nThey find vital events. Vital events are pregnancies, births and deaths. A worker who goes from home to home can record every one. Dr. Perry explains why this matters. To measure deaths with a survey of only some households, you need a very large number of households. A program that is in contact with every household can simply record each death as it happens. Pregnancies are recorded too, so that the program learns how each one ended.",
+   "characters": 1199,
+   "seconds": 106.7,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s12.mp3": {
+   "text": "Here is a second practice. Each statement describes a priority. Decide whether it is a community priority or an epidemiological priority. Drag each one to its group, or tap the statement and then tap the group.",
+   "characters": 210,
+   "seconds": 18.1,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m01-l1/s06.mp3": {
+   "text": "A program cannot do everything. It has to choose. C-B-I-O uses two kinds of priorities to choose.\nCommunity priorities are the health problems that community members themselves say matter most. The program finds them by asking. It can ask at home visits, in a survey of some households, or in group discussions with mothers, young people or older men. Some programs ask people to vote.\nEpidemiological priorities are found from data. Epidemiology is the study of how often health problems occur in a population and why. Dr. John Wyon, whose work is behind C-B-I-O, gave this definition. Epidemiological priorities are the most frequent, serious, readily preventable or treatable conditions in the local population. Each word matters. A condition is a priority when it is common, when it does real harm, and when something can be done about it.\nThe two lists are often different. A community may put water first while the data point to pneumonia. The lists can also differ from place to place, so national figures are not enough. A program needs local data.\nThe program's own priorities are a mix of both lists. Dr. Perry says that where many people die, deaths that can readily be prevented or treated come first. Serious illness and disability come next, and child undernutrition where it is common.",
+   "characters": 1300,
+   "seconds": 119.9,
+   "date": "2026-12-24",
+   "take": 1
+  }
+ }
+}
