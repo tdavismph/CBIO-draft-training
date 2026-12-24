@@ -1,0 +1,453 @@
+{
+"id": "m01-c1",
+"comps": [
+"1.4",
+"1.5"
+],
+"sources": [
+"CBIO Lecture Transcripts, Lecture 01 (Henry Perry): 01:47 (every household), 22:09 and 22:48 (home visits), 23:42 and 26:11 (Care Groups), 25:37 and 30:23 (birthing centers), 27:42 (volunteers report births and deaths).",
+"Handover note of 22 December 2026: about 8 to 15 households for each Care Group Volunteer.",
+"Outline of 28 November 2026: what \"audio-first\" means for CHW lessons."
+],
+"unverified": [
+"The lesson says a Care Group \"may\" exist in the CHW's project and a birthing center \"may\" exist. Care Groups and birthing centers are optional parts of a project. Whether CHW lesson 1 should describe them at all when a project uses neither is for reviewers to decide."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Welcome. Listen, then tap.",
+"nar": "Hello, and welcome. I am your guide. I will be with you in every lesson.\nYou are a community health worker. Your work saves lives. This course will help you do it well.\nIn each lesson, you listen. Then you tap an answer. You do not need to write.\nToday you will learn what CBIO plus is. You will learn why we visit every home. And you will learn who works with you.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Which children does the clinic not know about?",
+"why": "The clinic knows the children who come. It does not know the children who stay at home. Those children may be the ones who need help most.",
+"opts": [
+{
+"t": "The children who never come",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "The children who come to the clinic",
+"ok": false,
+"icon": "clinic"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"clinic"
+]
+},
+"cap": "Who does the clinic miss?",
+"nar": "First, try a question. It is fine to get it wrong.\nA clinic sits in a village. Some families come to the clinic. Some families never come.\nHere is the question. Which children does the clinic not know about?\nTap one answer. The first answer is: the children who come to the clinic. The second answer is: the children who never come."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Every home counts",
+"visual": {
+"type": "icon",
+"args": [
+"houses"
+]
+},
+"cap": "We count every home.",
+"nar": "CBIO is a way of working. The letters stand for Census-Based, Impact-Oriented. These are big words. Here is what they mean.\nCensus-based means we count every home. We go to every house in our area. We write down who lives there. No family is left out.\nThink about the family that lives far from the road. Think about the young mother who is afraid to come. Think about the family that is very poor. We count them too. They are part of our work."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "We check that health gets better",
+"visual": {
+"type": "icon",
+"args": [
+"down"
+]
+},
+"cap": "Are fewer children dying?",
+"nar": "Impact-oriented means we check if our work is helping.\nWe ask a simple question. Are fewer mothers and children dying than before? Are more children growing well?\nTo answer, we must know about every birth and every death in our area. So we write them down. Later lessons will show you how.\nWhen fewer children die, you will know your visits made a difference."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Why we visit every home",
+"visual": {
+"type": "scene",
+"args": [
+"visit"
+]
+},
+"cap": "Visits build trust and bring help.",
+"nar": "In CBIO, we do not wait for families to come to us. We go to them. We visit every home, again and again, on a plan.\nHome visits do three good things.\nOne. They build trust. The family gets to know you. You get to know the family.\nTwo. They bring help to the home. You teach. You look for signs of danger. You send a sick mother or child to the health facility.\nThree. They help us learn about every pregnancy, every birth and every death. Nothing is missed."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Why do we visit every home?",
+"why": "We visit every home so that no family is left out. Visits build trust, bring help, and tell us about every pregnancy, birth and death.",
+"opts": [
+{
+"t": "So that no family is left out",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Because the clinic is closed",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "To count each family's money",
+"ok": false,
+"icon": "money"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Why do we visit every home?",
+"nar": "Here is a question about what you just heard.\nWhy do we visit every home? Tap one answer.\nThe first answer is: so that no family is left out. The second answer is: because the clinic is closed. The third answer is: to count how much money each family has."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "The plus in CBIO plus",
+"visual": {
+"type": "cascade",
+"args": [
+"CBIO: every home counted and visited ; Plus Care Groups ; Plus a birthing center"
+]
+},
+"cap": "CBIO plus has three parts.",
+"nar": "Now, what is the plus?\nCBIO plus has three parts.\nThe first part is CBIO itself. That is what you just learned. We count every home. We visit every home. We check that health gets better.\nThe second part is Care Groups.\nThe third part is a birthing center close to the community.\nYour project may use all three parts. It may use only some of them. Your supervisor will tell you. Let us look at Care Groups and birthing centers."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Care Groups",
+"visual": {
+"type": "scene",
+"args": [
+"caregroup"
+]
+},
+"cap": "Volunteers teach their neighbors.",
+"nar": "A Care Group is a group of volunteers. Most are mothers. Their neighbors chose them.\nThe volunteers are called Care Group Volunteers. They are not paid.\nThe group meets with a worker like you. In the meeting, they learn one lesson. For example, they learn why a baby needs only breast milk for the first six months.\nThen each volunteer goes home. She visits the homes near her. She has about 8 to 15 homes. She teaches each family the same lesson.\nSo one meeting reaches many homes. The volunteers also tell you when a woman is pregnant, when a baby is born, and when someone dies."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "A birthing center close to home",
+"visual": {
+"type": "icon",
+"args": [
+"bed ; nurse"
+]
+},
+"cap": "A safe place to give birth.",
+"nar": "The third part is a birthing center close to the community.\nIn many places the hospital is far away. So women give birth at home. If something goes wrong, help is too far.\nA community birthing center is a safe place nearby. Trained staff help the woman give birth. If there is danger, they send her on to a hospital quickly.\nThe woman is treated with respect. In the birthing centers of Guatemala, the traditional birth attendant comes with her. She stays with the woman during the birth.\nIf your project has a birthing center, part of your work is to help each pregnant woman plan to go there."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Match the three parts",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What does a Care Group Volunteer do?",
+"why": "A Care Group Volunteer learns a lesson in her group. Then she teaches it to the families near her, about 8 to 15 homes.",
+"opts": [
+{
+"t": "She teaches the families near her home",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "She works in the hospital",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "She builds houses",
+"ok": false,
+"icon": "house"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What is a community birthing center?",
+"why": "A community birthing center is a safe place close to the community where trained staff help women give birth.",
+"opts": [
+{
+"t": "A safe place near home to give birth, with trained staff",
+"ok": true,
+"icon": "bed"
+},
+{
+"t": "A meeting of volunteers",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "A list of every home",
+"ok": false,
+"icon": "map"
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "What is a Care Group?",
+"nar": "Here are two questions about the three parts.\nFirst question. What does a Care Group Volunteer do? Tap one answer.\nThe first answer is: she teaches the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if a family says they are not sick and asks why you visit?",
+"a": "Say that you visit every family, sick or well, so that no mother or child is forgotten. Ask if you may come in. If they say not today, thank them and come back another day."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"talk"
+]
+},
+"cap": "What if a family asks why you came?",
+"nar": "Sometimes things are hard in the field. Here is one example.\nWhat if a family says: we are not sick, so why do you visit us?\nYou can say this. We visit every family, sick or well. We come to share ways to stay healthy. We come so that no mother and no child is forgotten.\nSpeak kindly. Ask if you may come in. If they say not today, thank them, and come back another day."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "In CBIO, which homes do we visit?",
+"why": "Census-based means every home is counted and visited. No family is left out.",
+"opts": [
+{
+"t": "Every home in our area",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Only homes near the clinic",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "Only homes where someone is sick",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "What do home visits build between you and the family?",
+"why": "Home visits build trust. The family gets to know you, and you get to know the family.",
+"opts": [
+{
+"t": "Trust",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Debt",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Fear",
+"ok": false,
+"icon": "warning"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Why do we write down every birth and every death?",
+"why": "Impact-oriented means we check if health is getting better. To know that, we must know about every birth and every death.",
+"opts": [
+{
+"t": "To know if fewer mothers and children are dying",
+"ok": true,
+"icon": "down"
+},
+{
+"t": "To collect money from families",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "To punish families",
+"ok": false,
+"icon": "cross"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What are the three parts of CBIO plus?",
+"why": "CBIO plus is CBIO, with Care Groups and a community birthing center added.",
+"opts": [
+{
+"t": "CBIO, Care Groups and a birthing center",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "A hospital, a school and a market",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "A phone, a radio and a car",
+"ok": false,
+"icon": "phone"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "About how many homes does one Care Group Volunteer visit?",
+"why": "Each Care Group Volunteer visits the homes near her, about 8 to 15.",
+"opts": [
+{
+"t": "About 8 to 15 homes",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Only her own home",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "Every home in the district",
+"ok": false,
+"icon": "map"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "Who helps a woman give birth in a community birthing center?",
+"why": "Trained staff help the woman give birth. If there is danger, they send her to a hospital quickly.",
+"opts": [
+{
+"t": "Trained staff",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "The village chief",
+"ok": false,
+"icon": "leader"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Listen and tap.",
+"nar": "Now a short check. You will hear four questions. Tap one answer for each. To pass, you need most answers right on the first try. If you do not pass, you can try again."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Well done. You finished lesson one.",
+"nar": "Well done. You have finished the first lesson.\nRemember three things. We count every home. We visit every home. We check that health gets better.\nYour supervisor has a picture page for this module. Ask to see it.\nIn your next lesson, you will learn about your team: who supports you, and whom you support."
+}
+],
+"module": 1,
+"title": "What CBIO+ is",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 938
+}

@@ -1,0 +1,262 @@
+[
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "A census records 600 live births and 54 deaths of children under five in the same 12 months. What is the under-five mortality rate?",
+"why": "54 / 600 = 0.09. Times 1,000 = 90 deaths per 1,000 live births.",
+"fields": [
+{
+"label": "Under-five mortality rate",
+"ans": 90.0,
+"tol": 0.5,
+"unit": "per 1,000 live births"
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "In 12 months an area had 1,200 live births. 30 babies died before 28 days of age. What is the neonatal mortality rate?",
+"why": "30 / 1,200 = 0.025. Times 1,000 = 25 deaths per 1,000 live births.",
+"fields": [
+{
+"label": "Neonatal mortality rate",
+"ans": 25.0,
+"tol": 0.5,
+"unit": "per 1,000 live births"
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "An area had 400 live births. 12 babies died before 28 days, 10 more died before their first birthday, and 6 children died at ages 1 to 4. What is the infant mortality rate?",
+"why": "Infant deaths are all deaths before the first birthday: 12 + 10 = 22. 22 / 400 x 1,000 = 55 per 1,000 live births. The 6 deaths at ages 1 to 4 are not infant deaths.",
+"fields": [
+{
+"label": "Infant mortality rate",
+"ans": 55.0,
+"tol": 0.5,
+"unit": "per 1,000 live births"
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "calc",
+"comp": [
+"8.3"
+],
+"q": "Zone A has 300 live births and 30 deaths under five. Zone B has 100 live births and 6 deaths under five. What is the under-five mortality rate for the two zones together?",
+"why": "Add the deaths: 30 + 6 = 36. Add the births: 300 + 100 = 400. 36 / 400 x 1,000 = 90. Averaging the two zone rates (100 and 60) would give 80, which is wrong.",
+"fields": [
+{
+"label": "Under-five mortality rate, both zones",
+"ans": 90.0,
+"tol": 0.5,
+"unit": "per 1,000 live births"
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.3"
+],
+"q": "Which deaths are counted in the infant mortality rate?",
+"why": "The infant mortality rate counts every death before the first birthday. Neonatal deaths are part of it. Stillbirths are not deaths in these rates.",
+"opts": [
+{
+"t": "All deaths before the first birthday, including deaths in the first 28 days",
+"ok": true
+},
+{
+"t": "Only deaths between 28 days and the first birthday",
+"ok": false
+},
+{
+"t": "All deaths before the fifth birthday",
+"ok": false
+},
+{
+"t": "Deaths before the first birthday, and stillbirths",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.3"
+],
+"q": "A baby was born, cried, and died ten minutes later. How is this recorded for the rates?",
+"why": "A baby who breathed, moved or cried was a live birth. The death is counted too, in the neonatal group.",
+"opts": [
+{
+"t": "As a live birth and as a neonatal death",
+"ok": true
+},
+{
+"t": "As a stillbirth, counted in neither births nor deaths",
+"ok": false
+},
+{
+"t": "As a death only, because the baby did not survive",
+"ok": false
+},
+{
+"t": "As a live birth only, because the baby lived too short a time to count as a death",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.3"
+],
+"q": "What is the denominator in each of the four child mortality rates in the CBIO manual?",
+"why": "Each rate divides deaths in an age group by the live births in the same period, then multiplies by 1,000.",
+"opts": [
+{
+"t": "Live births in the same period",
+"ok": true
+},
+{
+"t": "All children under five living in the area",
+"ok": false
+},
+{
+"t": "All households in the census",
+"ok": false
+},
+{
+"t": "All pregnancies, including miscarriages and stillbirths",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "A zone with 120 live births had 6 child deaths one year and 9 the next. The rate rose from 50 to 75 per 1,000. What is the soundest first reading?",
+"why": "Three extra deaths moved the rate by 25 points. Rates built on few deaths are unsteady. Look at the whole area, at more than one year, and at the causes of the deaths.",
+"opts": [
+{
+"t": "With so few deaths the rate can move this much by chance, so look at more data before drawing a conclusion",
+"ok": true
+},
+{
+"t": "The program in that zone has failed and the staff should be replaced",
+"ok": false
+},
+{
+"t": "The rate has risen by half, so a new disease must have arrived",
+"ok": false
+},
+{
+"t": "The second year's figure must be a counting mistake",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "Why is a baseline rate from recalled deaths likely to be lower than the true rate?",
+"why": "The CBIO manual warns that retrospective studies under-report deaths because of faulty memory, uncertainty about stillbirths and early newborn deaths, and unwillingness to share this with a stranger.",
+"opts": [
+{
+"t": "Families forget some deaths or prefer not to report them, above all deaths of newborns",
+"ok": true
+},
+{
+"t": "Census workers count each death twice",
+"ok": false
+},
+{
+"t": "Recalled deaths include stillbirths",
+"ok": false
+},
+{
+"t": "Live births are usually under-counted more than deaths",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"8.6"
+],
+"q": "You have rates for three zones of very different sizes. How do you get the rate for the whole area?",
+"why": "Averaging treats a small zone and a large zone as equal. Adding deaths and births first gives each birth the same weight.",
+"opts": [
+{
+"t": "Add the deaths of all zones, add the births of all zones, then divide and multiply by 1,000",
+"ok": true
+},
+{
+"t": "Add the three rates together",
+"ok": false
+},
+{
+"t": "Take the average of the three rates",
+"ok": false
+},
+{
+"t": "Use the rate of the largest zone",
+"ok": false
+}
+],
+"lesson": "m08-l2",
+"paths": [
+"M"
+]
+}
+]

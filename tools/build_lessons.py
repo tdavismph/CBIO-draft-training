@@ -23,7 +23,10 @@ class SrcError(Exception):
 
 
 def parse_activity(kind, comp, head, lines, where):
-    a = {"type": kind.lower(), "comp": [c.strip() for c in comp.split(",") if c.strip()] if comp else [], "q": head.strip()}
+    cpart, _, ppart = (comp or "").partition("|")
+    a = {"type": kind.lower(), "comp": [c.strip() for c in cpart.split(",") if c.strip()], "q": head.strip()}
+    if ppart.strip():
+        a["paths"] = list(ppart.strip().replace(" ", ""))
     body = [l.rstrip() for l in lines if l.strip()]
     expl = [l[1:].strip() for l in body if l.startswith("!")]
     a["why"] = " ".join(expl)
@@ -372,7 +375,7 @@ def main():
     if os.path.exists(gpath):
         G = []
         for l in open(gpath, encoding="utf8"):
-            if "::" in l:
+            if "::" in l and not l.startswith("//"):
                 t, d = l.split("::", 1)
                 G.append({"term": t.strip(), "def": d.strip()})
         G.sort(key=lambda g: g["term"].lower())
@@ -403,6 +406,9 @@ def main():
         ad = os.path.join(audio_dir, "values")
         course["values"] = {"id": "values", "title": built["values"]["title"], "built": True, "slides": len(built["values"]["slides"]),
                             "audio": sorted(x[:-4] for x in os.listdir(ad) if x.endswith(".mp3")) if os.path.isdir(ad) else []}
+    ck = os.path.join(SRC, "checklists.json")
+    if os.path.exists(ck):
+        course["checklists"] = json.load(open(ck, encoding="utf8"))
     clips = os.path.join(SRC, "clips.json")
     if os.path.exists(clips):
         course["clips"] = json.load(open(clips, encoding="utf8"))

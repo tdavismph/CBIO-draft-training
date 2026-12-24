@@ -1,0 +1,1344 @@
+{
+"levels": {
+"1": "Introduction to CBIO+",
+"2": "Implementing CBIO+",
+"3": "Add-on modules"
+},
+"modules": [
+{
+"n": 0,
+"title": "Start here: choose your role and add-on modules",
+"short": "Start here",
+"level": 1,
+"opt": null,
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": null,
+"lessons": []
+},
+{
+"n": 1,
+"title": "What CBIO+ is and how it differs from other community health approaches",
+"short": "What CBIO+ is",
+"level": 1,
+"opt": null,
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": null,
+"lessons": [
+{
+"id": "m01-l1",
+"title": "What CBIO is",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": true,
+"slides": 15,
+"words": 1900,
+"audio": [],
+"bankModule": 1
+},
+{
+"id": "m01-l2",
+"title": "What CBIO+ adds: Care Groups and community birthing centers",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m01-l3",
+"title": "How CBIO+ differs from other approaches",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m01-c1",
+"title": "What CBIO+ is",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": true,
+"slides": 13,
+"words": 938,
+"audio": [],
+"bankModule": 1
+}
+]
+},
+{
+"n": 2,
+"title": "The evidence for CBIO+",
+"short": "The evidence",
+"level": 1,
+"opt": null,
+"paths": [
+"M",
+"N"
+],
+"test": null,
+"lessons": [
+{
+"id": "m02-l1",
+"title": "What CBIO and CBIO+ projects have achieved",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m02-l2",
+"title": "Programs at scale, and how to judge the evidence",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 3,
+"title": "Deciding whether CBIO+ fits your setting, what you need to start, and how to phase it",
+"short": "Fit, needs and phasing",
+"level": 1,
+"opt": null,
+"paths": [
+"M"
+],
+"test": null,
+"lessons": [
+{
+"id": "m03-l1",
+"title": "Does CBIO+ fit your setting?",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m03-l2",
+"title": "What you need to start",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m03-l3",
+"title": "How to phase a CBIO+ project",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 4,
+"title": "Staffing configurations: nurses, CHWs, promoters and Care Group Volunteers",
+"short": "Staffing",
+"level": 1,
+"opt": null,
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": "ut1",
+"lessons": [
+{
+"id": "m04-l1",
+"title": "Who does what: the roles in a CBIO+ project",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m04-l2",
+"title": "Building a staffing structure for a population",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m04-c1",
+"title": "Your team: who supports you and whom you support",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 5,
+"title": "Budgeting with the CBIO+ Budget Calculator",
+"short": "Budgeting",
+"level": 2,
+"opt": null,
+"paths": [
+"M"
+],
+"test": null,
+"lessons": [
+{
+"id": "m05-l1",
+"title": "What drives the cost of a CBIO+ project",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m05-l2",
+"title": "Three scenarios in the Budget Calculator",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m05-l3",
+"title": "From the calculator to a line-item budget",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+}
+]
+},
+{
+"n": 6,
+"title": "Community entry: trust, first meetings, partnerships, agreements and health committees",
+"short": "Community entry",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": null,
+"lessons": [
+{
+"id": "m06-l1",
+"title": "Building trust before the work begins",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m06-l2",
+"title": "First meetings with community leaders and members",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m06-l3",
+"title": "Working with the Ministry of Health, partnerships and cost-sharing",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m06-l4",
+"title": "Written agreements and health committees",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m06-c1",
+"title": "Entering a community with respect",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 7,
+"title": "Mapping, household numbering and the census, on paper and in an app",
+"short": "Mapping and census",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": "ut2",
+"lessons": [
+{
+"id": "m07-l1",
+"title": "Mapping the project area",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m07-l2",
+"title": "Numbering households",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m07-l3",
+"title": "The census: scope, forms and the interview",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m07-l4",
+"title": "The census in the CBIO-MCH-Register, checks and updates",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m07-c1",
+"title": "Drawing the map and numbering houses",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m07-c2",
+"title": "The census interview",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m07-c3",
+"title": "Recording the census in the register on your phone",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 8,
+"title": "The retrospective mortality study and baseline child mortality rates",
+"short": "Baseline mortality",
+"level": 2,
+"opt": null,
+"paths": [
+"M"
+],
+"test": null,
+"lessons": [
+{
+"id": "m08-l1",
+"title": "Why count deaths, and the retrospective mortality study",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m08-l2",
+"title": "Calculating baseline child mortality rates by hand",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": true,
+"slides": 12,
+"words": 1645,
+"audio": [],
+"bankModule": 8
+},
+{
+"id": "m08-l3",
+"title": "Using the rates: expected deaths and what the baseline can show",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+}
+]
+},
+{
+"n": 9,
+"title": "Choosing the first interventions, setting indicators and writing the implementation plan",
+"short": "Interventions and plan",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N"
+],
+"test": null,
+"lessons": [
+{
+"id": "m09-l1",
+"title": "Choosing the first interventions",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m09-l2",
+"title": "Setting indicators",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m09-l3",
+"title": "Writing the implementation plan",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 10,
+"title": "The KPC survey on the priority intervention areas",
+"short": "KPC survey",
+"level": 2,
+"opt": null,
+"paths": [
+"M"
+],
+"test": "ut3",
+"lessons": [
+{
+"id": "m10-l1",
+"title": "What a KPC survey is and when to do it",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m10-l2",
+"title": "Sampling and the questionnaire",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m10-l3",
+"title": "Planning and budgeting a KPC survey",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m10-l4",
+"title": "Reading KPC results and using them",
+"paths": [
+"M"
+],
+"kind": "data",
+"built": false
+}
+]
+},
+{
+"n": 11,
+"title": "Barrier Analysis on key life-saving behaviors",
+"short": "Barrier Analysis",
+"level": 3,
+"opt": "ba",
+"paths": [
+"M",
+"N"
+],
+"test": null,
+"lessons": [
+{
+"id": "m11-l1",
+"title": "What Barrier Analysis is and when to use it",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m11-l2",
+"title": "The behavior statement and the questionnaire",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m11-l3",
+"title": "Interviewing and coding responses",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m11-l4",
+"title": "Finding significant determinants and using the results",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 12,
+"title": "Positive Deviance Inquiry",
+"short": "Positive Deviance Inquiry",
+"level": 3,
+"opt": "pdi",
+"paths": [
+"M"
+],
+"test": null,
+"lessons": [
+{
+"id": "m12-l1",
+"title": "Positive Deviance Inquiry",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 13,
+"title": "The vital events registry and verbal autopsy",
+"short": "Vital events",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": null,
+"lessons": [
+{
+"id": "m13-l1",
+"title": "The vital events registry: births, deaths and pregnancies",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m13-l2",
+"title": "Finding and reporting every vital event",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m13-l3",
+"title": "Verbal autopsy: learning from each death",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m13-c1",
+"title": "Reporting pregnancies, births and deaths",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m13-c2",
+"title": "When a family has lost a child or a mother",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 14,
+"title": "Routine home visitation and priority contact with high-risk households",
+"short": "Home visits",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": "ut4",
+"lessons": [
+{
+"id": "m14-l1",
+"title": "The routine home visit system",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m14-l2",
+"title": "Priority contact with high-risk households",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m14-c1",
+"title": "The steps of a home visit",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m14-c2",
+"title": "Danger signs and referral",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m14-c3",
+"title": "Your due list in the register",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 15,
+"title": "Setting up and using Care Groups",
+"short": "Care Groups",
+"level": 3,
+"opt": "cg",
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": "ut6",
+"lessons": [
+{
+"id": "m15-l1",
+"title": "What a Care Group is, and the Care Group criteria",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l2",
+"title": "Forming groups and the numbering system",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l3",
+"title": "Roles, and what keeps volunteers motivated",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l4",
+"title": "Lesson design and Care Group meetings",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l5",
+"title": "Home visits by Care Group Volunteers",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l6",
+"title": "Supervision and quality checklists",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l7",
+"title": "Registers and reports",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-l8",
+"title": "Sustaining Care Groups",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m15-c1",
+"title": "What a Care Group is and your part in it",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m15-c2",
+"title": "Leading a Care Group lesson",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+},
+{
+"id": "m15-c3",
+"title": "Supporting your Care Group Volunteers",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 16,
+"title": "Setting up and using community birthing centers",
+"short": "Birthing centers",
+"level": 3,
+"opt": "cbc",
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": "ut7",
+"lessons": [
+{
+"id": "m16-l1",
+"title": "Maternal and newborn deaths and their local causes",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-l2",
+"title": "Respectful maternity care",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-l3",
+"title": "Assessing the local situation",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-l4",
+"title": "Models: the Casa Materna and upgrading a Ministry of Health clinic",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-l5",
+"title": "Partnerships and a local plan",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m16-c1",
+"title": "Helping every woman reach a safe place to give birth",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 17,
+"title": "Supervision and quality assurance",
+"short": "Supervision",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N"
+],
+"test": null,
+"lessons": [
+{
+"id": "m17-l1",
+"title": "Supportive supervision",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m17-l2",
+"title": "Quality checklists: scoring and feedback",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 18,
+"title": "Reviewing vital events and coverage data and changing the approach",
+"short": "Data review",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": null,
+"lessons": [
+{
+"id": "m18-l1",
+"title": "Reviewing births and deaths: the mortality review meeting",
+"paths": [
+"M",
+"N"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m18-l2",
+"title": "Reading coverage data and deciding what to change",
+"paths": [
+"M",
+"N"
+],
+"kind": "data",
+"built": false
+},
+{
+"id": "m18-c1",
+"title": "Using your own numbers",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+}
+]
+},
+{
+"n": 19,
+"title": "Sustainability, handover to the MOH, data protection and the final evaluation",
+"short": "Sustainability",
+"level": 2,
+"opt": null,
+"paths": [
+"M"
+],
+"test": "ut5",
+"lessons": [
+{
+"id": "m19-l1",
+"title": "Sustainability and handover to the Ministry of Health",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m19-l2",
+"title": "Data protection and the final evaluation",
+"paths": [
+"M"
+],
+"kind": "std",
+"built": false
+}
+]
+},
+{
+"n": 20,
+"title": "Final assessment and certificate",
+"short": "Final assessment",
+"level": 2,
+"opt": null,
+"paths": [
+"M",
+"N",
+"C"
+],
+"test": null,
+"lessons": [
+{
+"id": "m20-l1",
+"title": "Final assessment for managers, nurses and supervisors",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"built": false
+},
+{
+"id": "m20-c1",
+"title": "Final check for CHWs",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": false
+}
+]
+}
+],
+"tests": {
+"ut1": {
+"title": "Level 1 unit test: introduction to CBIO+",
+"modules": [
+1,
+2,
+3,
+4
+],
+"built": false
+},
+"ut2": {
+"title": "Unit test: starting up (budget, community entry, mapping and census)",
+"modules": [
+5,
+6,
+7
+],
+"built": false
+},
+"ut3": {
+"title": "Unit test: baseline, priorities and the KPC survey",
+"modules": [
+8,
+9,
+10
+],
+"built": false
+},
+"ut4": {
+"title": "Unit test: vital events and home visits",
+"modules": [
+13,
+14
+],
+"built": false
+},
+"ut5": {
+"title": "Unit test: quality, data review and sustainability",
+"modules": [
+17,
+18,
+19
+],
+"built": false
+},
+"ut6": {
+"title": "Unit test: Care Groups",
+"modules": [
+15
+],
+"built": false
+},
+"ut7": {
+"title": "Unit test: community birthing centers",
+"modules": [
+16
+],
+"built": false
+}
+},
+"print": [],
+"ui": {
+"appTitle": "CBIO+ course",
+"draftBanner": "Draft for review. Content has not yet been checked by CBIO-IGH or IGHA reviewers.",
+"logo1": "CBIO-IGH logo (placeholder)",
+"logo2": "IGHA logo (placeholder)",
+"home": "Home",
+"changeRole": "Change role or modules",
+"glossary": "Glossary",
+"materials": "Printable materials",
+"certificate": "Certificate",
+"practiceNav": "Supervised practice",
+"clipsNav": "Site visit clips",
+"setupTitle": "Start here: choose your role",
+"setupIntro": "This course teaches the CBIO+ approach. CBIO stands for Census-Based, Impact-Oriented. Choose the role that is closest to your work. The course will then show only the lessons for that role. You can change this later.",
+"roleM": "Manager",
+"roleMd": "You plan, budget and lead a project. You see every lesson, about 25 hours for the core course.",
+"roleN": "Nurse or supervisor",
+"roleNd": "You train and supervise CHWs and work with communities and health facilities. You see about 28 core lessons.",
+"roleC": "Community health worker (CHW)",
+"roleCd": "You visit homes and work with Care Group Volunteers. Your lessons are short. You listen and tap. You do not need to type.",
+"optTitle": "Which of these does your project use?",
+"optIntro": "These modules are optional. Tick the ones your project uses. The rest of the course does not depend on them.",
+"opt_ba": "Barrier Analysis (4 lessons)",
+"opt_pdi": "Positive Deviance Inquiry (1 lesson)",
+"opt_cg": "Care Groups (8 lessons, 3 for CHWs)",
+"opt_cbc": "Community birthing centers (5 lessons, 1 for CHWs)",
+"nameLabel": "Your name, as it should appear on a certificate (optional, kept on this device only)",
+"start": "Start the course",
+"privacy": "Your progress and scores are saved on this device only. Nothing is sent to anyone.",
+"level": "Level {0}",
+"module": "Module {0}",
+"optional": "Optional",
+"notBuilt": "not yet built",
+"lessonsDone": "{0} of {1} lessons passed",
+"continue": "Continue",
+"open": "Open",
+"passed": "Passed",
+"started": "Started",
+"unitTest": "Unit test",
+"takeTest": "Take the test",
+"testLocked": "Pass the lessons of these modules first. You may also open the test now to try it.",
+"valuesTitle": "Optional lesson: the values behind CBIO+",
+"valuesNote": "Not scored. It includes faith content behind a button.",
+"offlineBtn": "Download my lessons to use without a connection",
+"offlineBusy": "Downloading {0} of {1} files",
+"offlineDone": "Ready. Your lessons will now open without a connection on this device.",
+"offlineFail": "The download did not finish. Try again when you have a connection.",
+"reset": "Erase my progress on this device",
+"resetAsk": "Erase all progress and scores on this device?",
+"sec_intro": "Introduction",
+"sec_try": "Try it first",
+"sec_teach": "Lesson",
+"sec_practice": "Practice",
+"sec_whatif": "What if?",
+"sec_check": "Knowledge check",
+"sec_jobaid": "Job aid",
+"sec_faith": "Faith content",
+"back": "Back",
+"next": "Next",
+"finish": "Finish the lesson",
+"close": "Close",
+"play": "Play",
+"pause": "Pause",
+"replay": "Play again",
+"listenDevice": "Listen (device voice)",
+"noAudio": "No recorded narration yet for this slide. Read the text below.",
+"subsOn": "Show the words",
+"subsOff": "Hide the words",
+"illustration": "Illustration",
+"slideOf": "Slide {0} of {1}",
+"dirMCQ": "Choose one answer. A right answer earns 3 points on the first try, 2 on the second and 1 on the third.",
+"dirMCQ1": "Choose one answer. You have one try.",
+"dirOrder": "Put the steps in order. Drag a step, or use the arrows. Then press Check. You have four passes.",
+"dirMatch": "Tap an item on the left, then tap its match on the right.",
+"dirSort": "Put each item in the right group. Drag it, or tap the item and then tap the group. Then press Check.",
+"dirCalc": "Work out each answer and type it in. Then press Check. You have three tries.",
+"dirScen": "Choose what you would do. If a choice does not work out, go back and try another.",
+"dirAssign": "Write your answer. Then compare it with the model answer and tick what your answer contains.",
+"dirFlip": "Decide your answer, then tap the card to check.",
+"dirPoll": "Choose the answer that fits you today.",
+"check": "Check",
+"correct": "Correct. +{0}",
+"notRight": "Not right. Tries left: {0}",
+"noPoints": "No points. The right answer is shown in red.",
+"pointsWorth": "Worth up to {0}",
+"scoreOf": "Score: {0} of {1}",
+"up": "Move up",
+"down": "Move down",
+"inPlace": "{0} of {1} in the right place. Passes left: {2}",
+"orderRight": "Correct order. +{0}",
+"allMatched": "All matched.",
+"placeAll": "Place every item in a group first.",
+"sortRes": "{0} of {1} in the right group.",
+"sortFinal": "The right groups are now shown. Items you did not place correctly are in red.",
+"goBack": "Go back one step",
+"startAgain": "Start again",
+"whatDo": "What do you do?",
+"writeMore": "Write at least {0} words first.",
+"compare": "Compare with the model answer",
+"modelAnswer": "Model answer",
+"rubricTitle": "Tick each point your answer contains",
+"iGot": "I got it",
+"iMissed": "I missed it",
+"yourNext": "Your next step",
+"checkIntro": "You pass with {0}% or more. If you do not pass, you can try again with different questions.",
+"checkResult": "Your score: {0} of {1} points ({2}%).",
+"checkPass": "You passed this lesson.",
+"checkFail": "You have not passed yet. Review the lesson, then try again. The questions will be different.",
+"tryAgain": "Try again with different questions",
+"answerAll": "Answer every question to see your score.",
+"jobaidOpen": "Open the job aid for this module",
+"studyOpen": "Open the team study guide for this module",
+"seeFaith": "See Faith content",
+"faithNote": "This part is optional and is never scored.",
+"lessonDone": "Lesson complete",
+"lessonDoneTxt": "Your result is saved on this device.",
+"backHome": "Back to the course",
+"nextLesson": "Next lesson",
+"sourcesTitle": "Source notes for this lesson",
+"sources": "Sources",
+"unverified": "Statements marked [UNVERIFIED], for review",
+"testIntro": "This test is a set of situations. For each one, choose what you would do. You have one try for each. You pass with {0}% or more.",
+"testResult": "Your score: {0} of {1} points ({2}%).",
+"testPass": "You passed this test.",
+"testFail": "You have not passed yet. You can try again. Some situations will be different.",
+"finalTitle": "Final assessment",
+"finalIntro": "The final assessment draws questions from every module in your path. You have one try for each question. You pass with {0}% or more.",
+"startFinal": "Start the final assessment",
+"certTitle": "Your certificate",
+"certIntro": "A certificate is made on this device as a PDF. Every certificate in this version is marked DRAFT.",
+"certNone": "You have not yet met the requirements for a certificate.",
+"cert1": "Introduction to CBIO+",
+"cert2": "CBIO+ Practitioner, level one (knowledge and decisions shown online)",
+"cert3": "CBIO+ Practitioner, level two (with supervised practice)",
+"certNeed1": "Needs: every Level 1 lesson in your path passed, and the Level 1 unit test passed.",
+"certNeed2": "Needs: every core lesson and unit test in your path passed, and the final assessment passed.",
+"certNeed3": "Needs: level one, and each supervised practice checklist for your role entered at 80% or more.",
+"certGet": "Download the PDF",
+"certName": "Name on the certificate",
+"certLine": "has completed",
+"certPath": "Role path: {0}",
+"certAdd": "Add-on modules completed: {0}",
+"certNoAdd": "none",
+"certDate": "Date: {0}",
+"certDraft": "DRAFT",
+"certFoot": "Produced in the learner's browser. Not recorded or verified. Draft course, not yet reviewed.",
+"certOrg": "CBIO Initiatives for Global Health and Impact Global Health Alliance",
+"glossaryIntro": "Every term used in the course, with a plain definition.",
+"search": "Search",
+"materialsIntro": "Pages to print: a two-page job aid and a two-page team study guide for each module, six role-play kits, and the supervisor checklists.",
+"kind_jobaid": "Job aids",
+"kind_study": "Team study guides",
+"kind_roleplay": "Role-play kits",
+"kind_checklists": "Supervisor checklists",
+"kind_storyboard": "Clip storyboards",
+"kind_other": "Other pages",
+"practiceIntro": "For the level-two certificate, a supervisor watches you do each task and scores a checklist. Enter each result here. It is kept on this device only.",
+"practiceScore": "Score (%)",
+"practiceBy": "Supervisor's name",
+"practiceDate": "Date observed",
+"save": "Save",
+"saved": "Saved on this device",
+"clipsIntro": "Short illustrated clips of activities you can observe in a CBIO+ project. Each clip stops two or three times for a question.",
+"clipNotBuilt": "This clip is not built yet. Its storyboard is in the printable materials.",
+"answerToGoOn": "Answer to continue",
+"clipEnd": "End of the clip.",
+"loading": "Loading",
+"loadFail": "This page could not be loaded. Check your connection and try again."
+},
+"checklists": [
+{
+"id": "A",
+"title": "A. Introducing the program (competency 6.8)",
+"roles": [
+"N",
+"C"
+]
+},
+{
+"id": "B",
+"title": "B. Census interview (competencies 7.5 and 7.7)",
+"roles": [
+"N",
+"C"
+]
+},
+{
+"id": "C",
+"title": "C. Routine home visit (competencies 14.7 and 14.5)",
+"roles": [
+"C"
+]
+},
+{
+"id": "D",
+"title": "D. Reporting vital events (competency 13.8)",
+"roles": [
+"C"
+]
+},
+{
+"id": "E",
+"title": "E. Verbal autopsy interview (competency 13.7)",
+"roles": [
+"N"
+]
+},
+{
+"id": "G",
+"title": "G. Supervision feedback (competency 17.6)",
+"roles": [
+"N"
+]
+}
+],
+"version": "a466bf3d06"
+}

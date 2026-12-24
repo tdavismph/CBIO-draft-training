@@ -1,0 +1,486 @@
+[
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "In CBIO, which homes do we visit?",
+"why": "Census-based means every home is counted and visited. No family is left out.",
+"opts": [
+{
+"t": "Every home in our area",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Only homes near the clinic",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "Only homes where someone is sick",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "What do home visits build between you and the family?",
+"why": "Home visits build trust. The family gets to know you, and you get to know the family.",
+"opts": [
+{
+"t": "Trust",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Debt",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Fear",
+"ok": false,
+"icon": "warning"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Why do we write down every birth and every death?",
+"why": "Impact-oriented means we check if health is getting better. To know that, we must know about every birth and every death.",
+"opts": [
+{
+"t": "To know if fewer mothers and children are dying",
+"ok": true,
+"icon": "down"
+},
+{
+"t": "To collect money from families",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "To punish families",
+"ok": false,
+"icon": "cross"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "What are the three parts of CBIO plus?",
+"why": "CBIO plus is CBIO, with Care Groups and a community birthing center added.",
+"opts": [
+{
+"t": "CBIO, Care Groups and a birthing center",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "A hospital, a school and a market",
+"ok": false,
+"icon": "clinic"
+},
+{
+"t": "A phone, a radio and a car",
+"ok": false,
+"icon": "phone"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "About how many homes does one Care Group Volunteer visit?",
+"why": "Each Care Group Volunteer visits the homes near her, about 8 to 15.",
+"opts": [
+{
+"t": "About 8 to 15 homes",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "Only her own home",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "Every home in the district",
+"ok": false,
+"icon": "map"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.4"
+],
+"q": "Who helps a woman give birth in a community birthing center?",
+"why": "Trained staff help the woman give birth. If there is danger, they send her to a hospital quickly.",
+"opts": [
+{
+"t": "Trained staff",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Nobody",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "The village chief",
+"ok": false,
+"icon": "leader"
+}
+],
+"lesson": "m01-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.1"
+],
+"q": "What does \"census-based\" mean in CBIO?",
+"why": "Census-based means the program involves every household in its area, not only those who come for services and not only a sample.",
+"opts": [
+{
+"t": "Every household in the program area is listed and takes part",
+"ok": true
+},
+{
+"t": "The program uses the government's national census figures",
+"ok": false
+},
+{
+"t": "The program counts the people who come to the health facility",
+"ok": false
+},
+{
+"t": "A sample of households is surveyed every five years",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.1"
+],
+"q": "What does \"impact-oriented\" mean in CBIO?",
+"why": "Impact is a change in health itself. A CBIO program measures health in a defined population and looks for improvement, above all fewer deaths in high-risk groups.",
+"opts": [
+{
+"t": "The program measures the health of a defined population and checks whether it has improved",
+"ok": true
+},
+{
+"t": "The program reports how many services it delivered each month",
+"ok": false
+},
+{
+"t": "The program works only on the disease that causes the most deaths",
+"ok": false
+},
+{
+"t": "The program is judged by how much money it spends on each household",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.1"
+],
+"q": "A program describes itself as \"community-based\". Why might it still not be census-based?",
+"why": "Dr. Perry keeps the word \"census\" because a community-based program does not necessarily include every household and every person.",
+"opts": [
+{
+"t": "It may work in a community without including every household",
+"ok": true
+},
+{
+"t": "It may not have a health facility in the community",
+"ok": false
+},
+{
+"t": "It may be run by the government instead of an organization",
+"ok": false
+},
+{
+"t": "It may use volunteers instead of paid workers",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.3"
+],
+"q": "Which of these is the definition of epidemiological priorities used in CBIO?",
+"why": "This is Dr. John Wyon's definition. The problems community members name are community priorities, which are a second and separate list.",
+"opts": [
+{
+"t": "The most frequent, serious, readily preventable or treatable conditions in the local population",
+"ok": true
+},
+{
+"t": "The health problems that community members say matter most to them",
+"ok": false
+},
+{
+"t": "The diseases that the Ministry of Health lists in its national plan",
+"ok": false
+},
+{
+"t": "The conditions that cost the health system the most to treat",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.3"
+],
+"q": "A community asks for help with drinking water. The local data show that pneumonia causes the most child deaths. What should a CBIO program do?",
+"why": "Program priorities are a combination of the epidemiological priorities and the community's priorities.",
+"opts": [
+{
+"t": "Treat both as inputs and set program priorities that combine them",
+"ok": true
+},
+{
+"t": "Work only on pneumonia, because data are more reliable than opinions",
+"ok": false
+},
+{
+"t": "Work only on water, because the community always decides",
+"ok": false
+},
+{
+"t": "Wait until the two lists agree before starting any work",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.3"
+],
+"q": "Why does a CBIO program collect local data when national health figures already exist?",
+"why": "What is true for a country may not be true for one program area, so priorities are set from local data.",
+"opts": [
+{
+"t": "Epidemiological priorities can differ from one place to another",
+"ok": true
+},
+{
+"t": "National figures are usually wrong",
+"ok": false
+},
+{
+"t": "Donors do not accept national figures",
+"ok": false
+},
+{
+"t": "Local data are cheaper to collect than national data",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.2"
+],
+"q": "What is the first step of the CBIO cycle?",
+"why": "Trust comes first. The census, the diagnosis and the plan all depend on the community taking part.",
+"opts": [
+{
+"t": "Building a relationship of trust between the program and the community",
+"ok": true
+},
+{
+"t": "Carrying out the census of every household",
+"ok": false
+},
+{
+"t": "Writing the detailed implementation plan",
+"ok": false
+},
+{
+"t": "Measuring the baseline mortality rate",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.2"
+],
+"q": "In the CBIO cycle, what happens after the program has been carried out and monitored for some years?",
+"why": "Health problems change, so the diagnosis is repeated. Lecture 01 gives five to seven years.",
+"opts": [
+{
+"t": "The community diagnosis is repeated and the cycle starts again",
+"ok": true
+},
+{
+"t": "The program ends and the staff move to a new area",
+"ok": false
+},
+{
+"t": "The census is thrown away and a survey replaces it",
+"ok": false
+},
+{
+"t": "The community takes over and data collection stops",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Why is recording deaths at every home better than a sample survey for measuring mortality in a program area?",
+"why": "Deaths are rare events, so a sample must be very large. A program in contact with every household can register each death directly.",
+"opts": [
+{
+"t": "A survey needs a very large sample to measure deaths, while home visits can record every death as it happens",
+"ok": true
+},
+{
+"t": "Families refuse to answer survey questions about deaths",
+"ok": false
+},
+{
+"t": "Surveys are not allowed to ask about deaths of children",
+"ok": false
+},
+{
+"t": "Home visitors are better trained than survey teams",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"1.5"
+],
+"q": "Which of these is NOT one of the three things routine home visits do in this lesson?",
+"why": "Home visits build trust, deliver teaching and services, and find vital events. They work alongside health facilities and do not replace them.",
+"opts": [
+{
+"t": "They replace the need for a health facility",
+"ok": true
+},
+{
+"t": "They build trust between staff and families",
+"ok": false
+},
+{
+"t": "They bring teaching and services to the home",
+"ok": false
+},
+{
+"t": "They find every pregnancy, birth and death",
+"ok": false
+}
+],
+"lesson": "m01-l1",
+"paths": [
+"M",
+"N"
+]
+}
+]

@@ -1,0 +1,189 @@
+comps: 8.3, 8.6
+source: Shanklin D, Sillan D. The Census-Based, Impact-Oriented Methodology: A Resource Guide. Curamericas and the CORE Group, 2005. Chapter 8, "Measure mortality rates", pages 77 to 78 (formulas for the neonatal, infant, 1 to 4 year and under-five mortality rates; definition of a live birth; guidance on small numbers).
+source: The same manual, Chapter 5, "Establish a community KPC baseline" (deaths recalled over the past twelve months; under-reporting in retrospective studies).
+source: Handover note of 22 December 2026 and outline of 28 November 2026 (the retrospective mortality form is filled in during the census only when a household reports the death of a child under the set age; live births come from the census form; no baseline maternal mortality ratio).
+source: FHI Retrospective Mortality Study Form (Mozambique, 2005): date of birth, date of death and age at death in months.
+unverified: The lesson uses a recall period of 12 months for births and deaths. The course decisions do not state the period. Twelve months is the period the 2005 manual gives for death questions added to a KPC survey (Chapter 5).
+unverified: All figures in the worked example and the practice table are invented for teaching. They are not from a project.
+unverified: The 2005 manual defines the "1 to 4 year mortality rate" as deaths at ages 1 to 4 divided by live births, times 1,000. Demographers usually divide by children who reached age 1. The lesson follows the manual and should be checked by a reviewer.
+
+== intro | Welcome back
+V: icon | guide
+* Four child mortality rates
+* The formula, step by step
+* Practice with census data
+* Why small numbers need care
+N: Welcome back. In the last lesson you learned why a program counts deaths at the start. You learned that the retrospective mortality study is done once, during the census. The census worker fills in the retrospective mortality form only when a household reports the death of a child under the age the project has set. Live births are taken from the census form.
+In this lesson you will turn those counts into rates. You will do the arithmetic by hand, with a pencil or a simple calculator. A manager who has done the calculation by hand understands what the numbers mean, and can spot a wrong result from a computer.
+You will learn four child mortality rates and one formula that serves all four. Then you will practise with census data from an example program area. At the end we look at why rates from small numbers must be read with care.
+You will need paper and a pencil.
+
+== try | Try it first
+V: icon | clipboard
+N: Try this before I teach the method. Use what you already know.
+A census has just finished. In the 12 months before the census, the households reported 500 live births. They also reported 45 deaths of children under five years old.
+How many children died for every 1,000 live births? Work it out and type your answer. You have three tries, and the worked answer will be shown.
+CALC[8.3]: 500 live births and 45 deaths of children under five in the same 12 months. How many deaths is that for every 1,000 live births?
+? Deaths per 1,000 live births = 90 ~ 0.5 | per 1,000 live births
+! 45 divided by 500 is 0.09. Multiply by 1,000 to get 90. The under-five mortality rate is 90 deaths per 1,000 live births. If births doubled to 1,000 and deaths kept the same share, there would be 90 deaths.
+
+== teach | Why a rate, and not a count
+V: bars | Area A: 40 deaths among 400 births = 100 ; Area B: 60 deaths among 1200 births = 50 | per 1,000 live births
+* A count depends on the size of the population
+* A rate lets you compare places and years
+N: Why not simply report the number of deaths?
+A count depends on how many children there are. Suppose Area A reports 40 child deaths and Area B reports 60. Area B looks worse. Now add the births. Area A had 400 live births. Area B had 1,200. In Area A, 40 deaths among 400 births is 100 deaths for every 1,000 births. In Area B, 60 deaths among 1,200 births is 50 for every 1,000. A child born in Area A was twice as likely to die.
+A rate compares the deaths with the number of children who could have died. This makes it fair to compare two places of different size. It also makes it fair to compare the same place in two different years.
+A rate has two parts. The numerator is the top number: the deaths you counted. The denominator is the bottom number: the live births in the same period. In CBIO both come from the program's own work. At the baseline, the deaths come from the retrospective mortality forms and the births from the census forms. Later in the project, both come from the death register and the birth register.
+
+== teach | One formula for four rates
+V: formula | Deaths in the age group, divided by live births in the same period, times 1,000
+| Rate | Deaths counted (numerator) | Divided by | Times |
+| Neonatal mortality rate | Deaths before 28 days of age | Live births | 1,000 |
+| Infant mortality rate | Deaths before the first birthday | Live births | 1,000 |
+| 1 to 4 year mortality rate | Deaths from the first birthday up to the fifth | Live births | 1,000 |
+| Under-five mortality rate | Deaths before the fifth birthday | Live births | 1,000 |
+N: The CBIO manual gives four child mortality rates. All four use the same formula. Divide the deaths in the age group by the live births in the same period. Then multiply by 1,000.
+The neonatal mortality rate counts deaths before 28 days of age.
+The infant mortality rate counts deaths before the first birthday. It includes the neonatal deaths.
+The 1 to 4 year mortality rate counts deaths from the first birthday up to the fifth birthday.
+The under-five mortality rate counts all deaths before the fifth birthday. It is the infant deaths plus the deaths at 1 to 4 years.
+Every rate is stated as deaths per 1,000 live births. Always say the unit. "The rate is 80" means little. "80 deaths per 1,000 live births" is clear.
+There is one more rate you will hear about. The maternal mortality ratio counts deaths of women from pregnancy and childbirth, per 100,000 live births. Maternal deaths are much rarer than child deaths. As you learned in the last lesson, a census finds too few of them to show a pattern, so this course does not calculate a baseline for it.
+
+== teach | What counts as a live birth and as a death
+V: icon | baby
+* Live birth: the baby breathed, moved or cried
+* Stillbirths and miscarriages are recorded, and kept out of both numbers
+* The age at death decides the group
+N: Before you calculate, be sure what you are counting.
+A live birth is a birth in which the newborn breathed, moved or cried. A baby who lived for only a few minutes was a live birth. That baby is counted in the births and also in the deaths.
+A stillbirth is a baby born with no sign of life. A miscarriage is a pregnancy that ends early, before the baby could live. The manual advises programs to record both where they can. They are not counted as live births, and they are not counted as deaths in these rates.
+Families do not always separate a stillbirth from a baby who died just after birth. So the census worker asks gently whether the baby cried or moved at all.
+The age at death decides which group a death belongs to. The retrospective mortality form records the child's date of birth, the date of death and the age at death in months. For a baby who died in the first month, the worker also needs the age in days. A death at 20 days is neonatal. A death at 40 days is an infant death that is not neonatal.
+
+== teach | A worked example, step by step
+V: steps | Write down the live births: 800 ; Write down the deaths in the age group: 64 ; Divide: 64 / 800 = 0.08 ; Multiply by 1,000: 80 ; Write the unit: per 1,000 live births
+N: Here is a worked example. Follow each step on your own paper.
+A program area has finished its census. In the 12 months before the census there were 800 live births. The retrospective mortality forms show 64 deaths of children under five in the same 12 months. Of these, 24 died before 28 days of age. Another 24 died between 28 days and the first birthday. The last 16 died between the first and fifth birthdays.
+Start with the under-five mortality rate. Step one: write down the live births, 800. Step two: write down the deaths under five, 64. Step three: divide 64 by 800. The answer is 0.08. Step four: multiply by 1,000. The answer is 80. Step five: write the unit. The under-five mortality rate is 80 deaths per 1,000 live births.
+Now the neonatal rate. There were 24 deaths before 28 days. Divide 24 by 800 to get 0.03. Multiply by 1,000. The neonatal mortality rate is 30 per 1,000 live births.
+For the infant rate, add the two groups under one year: 24 plus 24 is 48. Divide 48 by 800 to get 0.06. The infant mortality rate is 60 per 1,000 live births.
+For ages 1 to 4, divide 16 by 800 to get 0.02. The rate is 20 per 1,000 live births.
+Check your work. The infant rate plus the 1 to 4 year rate should equal the under-five rate. 60 plus 20 is 80. It does.
+
+== teach | What the pattern tells you
+V: bars | Before 28 days = 24 ; 28 days to 11 months = 24 ; 1 to 4 years = 16 | deaths
+* Look at when children die, not only how many
+* In the example, 3 of every 8 deaths were in the first 28 days
+N: The rates tell you how many children die. The split by age tells you when. Both guide the program.
+In the example, 24 of the 64 deaths were before 28 days of age. Divide 24 by 64. That is 0.375, or about 38 percent. More than a third of all the deaths under five happened in the first four weeks of life.
+A program that sees this pattern will look hard at care around birth and in the first days: where women give birth, who attends them, and how soon a newborn is visited at home. A program where most deaths fall between 1 and 4 years will look at different causes.
+The CBIO manual makes a point about retrospective studies that you should remember here. Families under-report deaths when asked to recall them. Some deaths are forgotten. Some families do not wish to speak of them to a stranger. Early newborn deaths are the most likely to be missed. So a baseline rate from recalled deaths is probably lower than the true rate. The manual says that the pattern by age and sex is still very useful, even where the totals are too low.
+
+== teach | Small numbers move a lot
+V: bars | 12 deaths among 150 births = 80 ; 13 deaths among 150 births = 87 | per 1,000 live births
+* One death can change a small area's rate
+* Add areas or years together for a steadier figure
+* Never average rates: add the deaths and add the births
+N: A rate built on few deaths is unsteady.
+Take a small zone with 150 live births and 12 child deaths in the year. Twelve divided by 150, times 1,000, is 80 per 1,000. Now suppose one more child had died. Thirteen divided by 150, times 1,000, is about 87. One death moved the rate by 7 points. Next year the rate could rise or fall by that much through chance alone.
+The manual reports that experts disagree on how many deaths are enough. Some advise at least 20 deaths before calculating a rate. Others want much larger populations. The manual's practical advice is that a population as small as 5,000 can give data good enough to track rates over time, as long as you remember that the rates will go up and down more from year to year.
+Two habits help. First, calculate the rate for the whole program area as well as for each zone. The whole-area rate rests on more deaths, so it is steadier. Second, when you combine zones, never take the average of their rates. Add all the deaths. Add all the births. Then divide. The practice that follows shows why.
+
+== practice | Practice with census data
+V: icon | clipboard
+| Zone | Live births | Deaths before 28 days | Deaths at 28 days to 11 months | Deaths at 1 to 4 years |
+| North | 250 | 8 | 7 | 5 |
+| South | 400 | 10 | 14 | 12 |
+| East | 150 | 6 | 3 | 3 |
+| Whole area | 800 | 24 | 24 | 20 |
+N: Now it is your turn. The table shows the baseline counts for an example program area with three zones. All counts are for the 12 months before the census. The figures are made up for practice.
+Calculate the four answers by hand and type them in. Each answer is a rate per 1,000 live births. You have three tries for each.
+CALC[8.3]: Use the table. Give each rate per 1,000 live births.
+? Under-five mortality rate, North zone = 80 ~ 0.5 | per 1,000
+? Infant mortality rate, South zone = 60 ~ 0.5 | per 1,000
+? Neonatal mortality rate, whole area = 30 ~ 0.5 | per 1,000
+? Under-five mortality rate, whole area = 85 ~ 0.5 | per 1,000
+! North: 8 + 7 + 5 = 20 deaths under five. 20 / 250 x 1,000 = 80. South: 10 + 14 = 24 infant deaths. 24 / 400 x 1,000 = 60. Whole area, neonatal: 24 / 800 x 1,000 = 30. Whole area, under five: 24 + 24 + 20 = 68 deaths. 68 / 800 x 1,000 = 85.
+
+MCQ[8.6]: The under-five rates of the three zones are 80, 90 and 80. Their average is 83.3. The whole-area rate you calculated is 85. Why do they differ?
++ South is the largest zone and has the highest rate, so it counts for more in the whole-area rate
+- The whole-area rate includes stillbirths and the zone rates do not
+- A mistake was made, because the two figures should always be equal
+- The average is the correct figure and the whole-area rate is too high
+! An average treats each zone as equal. South has half of all the births, so its rate should carry half the weight. Adding all deaths and all births, then dividing, does this correctly.
+
+== whatif | What if?
+V: icon | question
+N: Here are four problems that come up when a team calculates its first rates. Open each box.
+W: What if a family is not sure whether the baby was born alive? || Ask gently whether the baby breathed, moved or cried, even for a moment. If yes, record a live birth and a death. If no, record a stillbirth. If the family cannot say, record what they told you and mark the record for your supervisor.
+W: What if the date of death is not known? || Ask for the age at death, and use local events and seasons to help the family place it: before or after the rains, a festival, a harvest. Record the best estimate and mark it as an estimate.
+W: What if a zone had no child deaths at all in the 12 months? || A rate of zero from a small zone does not prove that children there are safe. With few births, zero deaths can happen by chance, and deaths can be under-reported. Report the whole-area rate, and look at that zone again when more months of data are in.
+W: What if the baseline rate comes out far below the national figure? || Do not announce good news yet. Recalled deaths are under-reported, above all newborn deaths. Check whether the census workers asked every household, and compare the share of newborn deaths with what is usual in the region. The next lesson deals with what a baseline can and cannot show.
+
+== check | Knowledge check
+draw: 5
+N: This is the knowledge check. You will see five questions, and some need a calculation. Keep your paper beside you. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
+CALC[8.3]: A census records 600 live births and 54 deaths of children under five in the same 12 months. What is the under-five mortality rate?
+? Under-five mortality rate = 90 ~ 0.5 | per 1,000 live births
+! 54 / 600 = 0.09. Times 1,000 = 90 deaths per 1,000 live births.
+
+CALC[8.3]: In 12 months an area had 1,200 live births. 30 babies died before 28 days of age. What is the neonatal mortality rate?
+? Neonatal mortality rate = 25 ~ 0.5 | per 1,000 live births
+! 30 / 1,200 = 0.025. Times 1,000 = 25 deaths per 1,000 live births.
+
+CALC[8.3]: An area had 400 live births. 12 babies died before 28 days, 10 more died before their first birthday, and 6 children died at ages 1 to 4. What is the infant mortality rate?
+? Infant mortality rate = 55 ~ 0.5 | per 1,000 live births
+! Infant deaths are all deaths before the first birthday: 12 + 10 = 22. 22 / 400 x 1,000 = 55 per 1,000 live births. The 6 deaths at ages 1 to 4 are not infant deaths.
+
+CALC[8.3]: Zone A has 300 live births and 30 deaths under five. Zone B has 100 live births and 6 deaths under five. What is the under-five mortality rate for the two zones together?
+? Under-five mortality rate, both zones = 90 ~ 0.5 | per 1,000 live births
+! Add the deaths: 30 + 6 = 36. Add the births: 300 + 100 = 400. 36 / 400 x 1,000 = 90. Averaging the two zone rates (100 and 60) would give 80, which is wrong.
+
+MCQ[8.3]: Which deaths are counted in the infant mortality rate?
++ All deaths before the first birthday, including deaths in the first 28 days
+- Only deaths between 28 days and the first birthday
+- All deaths before the fifth birthday
+- Deaths before the first birthday, and stillbirths
+! The infant mortality rate counts every death before the first birthday. Neonatal deaths are part of it. Stillbirths are not deaths in these rates.
+
+MCQ[8.3]: A baby was born, cried, and died ten minutes later. How is this recorded for the rates?
++ As a live birth and as a neonatal death
+- As a stillbirth, counted in neither births nor deaths
+- As a death only, because the baby did not survive
+- As a live birth only, because the baby lived too short a time to count as a death
+! A baby who breathed, moved or cried was a live birth. The death is counted too, in the neonatal group.
+
+MCQ[8.3]: What is the denominator in each of the four child mortality rates in the CBIO manual?
++ Live births in the same period
+- All children under five living in the area
+- All households in the census
+- All pregnancies, including miscarriages and stillbirths
+! Each rate divides deaths in an age group by the live births in the same period, then multiplies by 1,000.
+
+MCQ[8.6]: A zone with 120 live births had 6 child deaths one year and 9 the next. The rate rose from 50 to 75 per 1,000. What is the soundest first reading?
++ With so few deaths the rate can move this much by chance, so look at more data before drawing a conclusion
+- The program in that zone has failed and the staff should be replaced
+- The rate has risen by half, so a new disease must have arrived
+- The second year's figure must be a counting mistake
+! Three extra deaths moved the rate by 25 points. Rates built on few deaths are unsteady. Look at the whole area, at more than one year, and at the causes of the deaths.
+
+MCQ[8.6]: Why is a baseline rate from recalled deaths likely to be lower than the true rate?
++ Families forget some deaths or prefer not to report them, above all deaths of newborns
+- Census workers count each death twice
+- Recalled deaths include stillbirths
+- Live births are usually under-counted more than deaths
+! The CBIO manual warns that retrospective studies under-report deaths because of faulty memory, uncertainty about stillbirths and early newborn deaths, and unwillingness to share this with a stranger.
+
+MCQ[8.6]: You have rates for three zones of very different sizes. How do you get the rate for the whole area?
++ Add the deaths of all zones, add the births of all zones, then divide and multiply by 1,000
+- Add the three rates together
+- Take the average of the three rates
+- Use the rate of the largest zone
+! Averaging treats a small zone and a large zone as equal. Adding deaths and births first gives each birth the same weight.
+
+== jobaid | Job aid
+V: icon | book
+N: You can now calculate the four child mortality rates by hand. The job aid for Module 8 has the formula, the five steps, a blank worksheet for your own census, and the warnings about small numbers and recalled deaths.
+In the next lesson you will use a rate to work out how many deaths to expect in your area in a year. You will also decide what a baseline does and does not allow you to say to a community or a donor.

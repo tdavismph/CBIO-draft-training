@@ -1,0 +1,12 @@
+{
+"version": "a466bf3d06",
+"files": [
+"./",
+"index.html",
+"app.css",
+"app.js",
+"content/en/course.json",
+"content/en/glossary.json",
+"content/en/lessons/m01-c1.json"
+]
+}

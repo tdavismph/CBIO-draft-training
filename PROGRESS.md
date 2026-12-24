@@ -12,9 +12,9 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 1. Source index | in progress | index written; reading continues module by module |
 | Step 2. Competency framework and assessment plan | done | framework 141 competencies; assessment plan |
 | Step 3. Transcript and activity mapping | done | 78 lessons mapped; 24 marked thin |
-| Step 4. Glossary, lesson template and style sheet | not started |  |
-| Step 5. Lesson player and course shell | not started |  |
-| Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | not started |  |
+| Step 4. Glossary, lesson template and style sheet | done |  |
+| Step 5. Lesson player and course shell | done |  |
+| Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | done | m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16 |
 | Step 7. All modules | not started |  |
 | Step 7a. Narration | not started |  |
 | Step 7b. Eight virtual site visit clips | not started |  |
@@ -29,10 +29,10 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m01-l1 | What CBIO is | M N | not started | none |
+| m01-l1 | What CBIO is | M N | checked | none |
 | m01-l2 | What CBIO+ adds: Care Groups and community birthing centers | M N | not started | none |
 | m01-l3 | How CBIO+ differs from other approaches | M N | not started | none |
-| m01-c1 | What CBIO+ is | C | not started | none |
+| m01-c1 | What CBIO+ is | C | checked | none |
 
 ### Module 2: The evidence (Level 1)
 
@@ -106,7 +106,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
 | m08-l1 | Why count deaths, and the retrospective mortality study | M | not started | none |
-| m08-l2 | Calculating baseline child mortality rates by hand | M | not started | none |
+| m08-l2 | Calculating baseline child mortality rates by hand | M | checked | none |
 | m08-l3 | Using the rates: expected deaths and what the baseline can show | M | not started | none |
 
 ### Module 9: Interventions and plan (Level 2)

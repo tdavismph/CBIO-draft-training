@@ -14,5 +14,24 @@
  "step3": {
   "status": "done",
   "note": "78 lessons mapped; 24 marked thin"
+ },
+ "step4": {
+  "status": "done"
+ },
+ "step5": {
+  "status": "done"
+ },
+ "step6": {
+  "status": "done",
+  "note": "m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16"
+ },
+ "m01-l1": {
+  "status": "checked"
+ },
+ "m08-l2": {
+  "status": "checked"
+ },
+ "m01-c1": {
+  "status": "checked"
  }
 }

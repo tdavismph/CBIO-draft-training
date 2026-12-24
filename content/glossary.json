@@ -1,0 +1,334 @@
+[
+ {
+  "term": "Antenatal care",
+  "def": "Health care for a woman during pregnancy."
+ },
+ {
+  "term": "Applied task",
+  "def": "A piece of work the learner produces for their own project, checked against a model answer."
+ },
+ {
+  "term": "Attribution",
+  "def": "Deciding how far a change, such as fewer deaths, was caused by the program and not by something else."
+ },
+ {
+  "term": "Barrier Analysis",
+  "def": "A short survey that compares people who do a behavior (Doers) with people who do not (Non-doers) to find what makes the difference."
+ },
+ {
+  "term": "Baseline",
+  "def": "A measurement taken at the start of a project, used later to see what has changed."
+ },
+ {
+  "term": "Behavior statement",
+  "def": "One sentence that says exactly who does what, and how often, in a Barrier Analysis."
+ },
+ {
+  "term": "Birth plan",
+  "def": "A family's plan for where a woman will give birth, who will go with her, how she will travel and how costs will be met."
+ },
+ {
+  "term": "Birth registry",
+  "def": "The list of every birth in the program area, kept up to date during the project."
+ },
+ {
+  "term": "Branching scenario",
+  "def": "An exercise in which each choice leads to a different result."
+ },
+ {
+  "term": "Bridge to activities",
+  "def": "A sentence that states what a program must change about a determinant found in a Barrier Analysis."
+ },
+ {
+  "term": "Care Group",
+  "def": "A group of about 10 to 15 volunteers who meet regularly with a paid worker to learn one lesson, then teach it to their neighbors at home."
+ },
+ {
+  "term": "Care Group Volunteer (CGV)",
+  "def": "A community member, usually a mother, chosen by her neighbors, who visits about 8 to 15 nearby households to share health lessons and report births, deaths and pregnancies. She is not paid."
+ },
+ {
+  "term": "Casa Materna",
+  "def": "A community birthing center of the kind used in Guatemala, close to home, where trained staff attend births and traditional birth attendants are welcome."
+ },
+ {
+  "term": "Catchment area",
+  "def": "The defined area, and the people living in it, that a program or health facility is responsible for."
+ },
+ {
+  "term": "CBIO",
+  "def": "Census-Based, Impact-Oriented. An approach in which a program lists every household in a defined area, visits every home, and measures whether health has improved."
+ },
+ {
+  "term": "CBIO+",
+  "def": "CBIO with two additions: Care Groups and community birthing centers."
+ },
+ {
+  "term": "CBIO-MCH-Register",
+  "def": "The phone and tablet register used in this course to record households, pregnant women, children, home visits, births, deaths and referrals."
+ },
+ {
+  "term": "Census",
+  "def": "A visit to every household in the program area to list the people who live there."
+ },
+ {
+  "term": "CHW",
+  "def": "Community health worker. A trained worker, usually paid, who visits homes, teaches, checks for danger signs, refers and keeps records."
+ },
+ {
+  "term": "CMD",
+  "def": "Cardiometabolic disease. Diseases of the heart and blood vessels and related conditions, such as high blood pressure and diabetes."
+ },
+ {
+  "term": "Coding",
+  "def": "Sorting open answers from a survey into groups with the same meaning so they can be counted."
+ },
+ {
+  "term": "Comadrona",
+  "def": "A traditional birth attendant in Guatemala."
+ },
+ {
+  "term": "Community birthing center",
+  "def": "A place close to the community where women can give birth with trained staff, in a way that respects local custom."
+ },
+ {
+  "term": "Community diagnosis",
+  "def": "A summary of a community's health problems, built from its own data and its people's views, used to choose what the program will do."
+ },
+ {
+  "term": "Community health committee",
+  "def": "A group of community members who represent the community to the program and help guide its work."
+ },
+ {
+  "term": "Community priorities",
+  "def": "The health problems that community members themselves say matter most."
+ },
+ {
+  "term": "Competency",
+  "def": "Something a learner must know or be able to do at the end of a module."
+ },
+ {
+  "term": "Confidence interval",
+  "def": "The range in which the true value for the whole population probably lies, given that a survey asked only a sample."
+ },
+ {
+  "term": "Consent",
+  "def": "A person's agreement, freely given after a clear explanation, to answer questions or have their information recorded."
+ },
+ {
+  "term": "Cost-sharing",
+  "def": "An arrangement in which the community, the government or another partner pays for or provides part of what a project needs."
+ },
+ {
+  "term": "Coverage",
+  "def": "The share of people who need a service or practice who actually receive or do it."
+ },
+ {
+  "term": "Danger sign",
+  "def": "A sign that a pregnant woman, a mother or a child is seriously ill and must go to a health facility at once."
+ },
+ {
+  "term": "Death registry",
+  "def": "The list of every death in the program area, kept up to date during the project."
+ },
+ {
+  "term": "Denominator",
+  "def": "The bottom number in a rate or percentage: all the people or events that could have been counted."
+ },
+ {
+  "term": "Determinant",
+  "def": "A reason that makes a person more or less likely to do a behavior, such as believing they are able to do it."
+ },
+ {
+  "term": "Doer",
+  "def": "In a Barrier Analysis, a person who does the behavior being studied."
+ },
+ {
+  "term": "Due list",
+  "def": "The list in the register of people who should be visited or contacted, with the most urgent first."
+ },
+ {
+  "term": "Elite capture",
+  "def": "When better-connected community members take a larger share of a program's benefits than others."
+ },
+ {
+  "term": "Epidemiological priorities",
+  "def": "The most frequent, serious, readily preventable or treatable health conditions in a population, found from data."
+ },
+ {
+  "term": "Exclusive breastfeeding",
+  "def": "Giving a baby only breast milk, with no water or other food or drink, for the first 6 months."
+ },
+ {
+  "term": "Fidelity",
+  "def": "Carrying out an approach in the way it was designed."
+ },
+ {
+  "term": "Formative research",
+  "def": "Studies done before or during a project to guide what it does, such as a KPC survey or a Barrier Analysis."
+ },
+ {
+  "term": "Health facility",
+  "def": "A clinic, health center or hospital."
+ },
+ {
+  "term": "High-risk household",
+  "def": "A household where a death or serious illness is more likely, for example one with a pregnant woman, a newborn or a malnourished child."
+ },
+ {
+  "term": "Home visit",
+  "def": "A planned visit by a CHW or volunteer to a family at home."
+ },
+ {
+  "term": "Household",
+  "def": "A group of people who live together and usually cook and eat together."
+ },
+ {
+  "term": "Impact",
+  "def": "A change in health itself, such as fewer deaths, as distinct from services delivered."
+ },
+ {
+  "term": "Indicator",
+  "def": "A number, usually a percentage or a rate, that shows how far a program has reached a goal."
+ },
+ {
+  "term": "Infant mortality rate",
+  "def": "The number of babies who die before their first birthday for every 1,000 live births."
+ },
+ {
+  "term": "Job aid",
+  "def": "A short printed summary a worker can use on the job."
+ },
+ {
+  "term": "KPC survey",
+  "def": "A sample survey of knowledge, practices and coverage, usually of mothers of young children."
+ },
+ {
+  "term": "Live birth",
+  "def": "A baby born showing any sign of life."
+ },
+ {
+  "term": "Maternal death",
+  "def": "The death of a woman while pregnant or within 42 days of the end of the pregnancy, from a cause related to the pregnancy or its care."
+ },
+ {
+  "term": "Maternal mortality ratio",
+  "def": "The number of maternal deaths for every 100,000 live births."
+ },
+ {
+  "term": "MCH",
+  "def": "Maternal and child health."
+ },
+ {
+  "term": "Ministry of Health (MOH)",
+  "def": "The government body responsible for health services."
+ },
+ {
+  "term": "Mortality rate",
+  "def": "The number of deaths in a group over a period, compared with the size of the group."
+ },
+ {
+  "term": "Mortality review",
+  "def": "A regular meeting in which staff look at the deaths recorded, their causes and the delays, and decide what to change."
+ },
+ {
+  "term": "MUAC",
+  "def": "Mid-upper arm circumference. A measurement around a child's upper arm, used to find children who are dangerously thin."
+ },
+ {
+  "term": "Neighbor Group",
+  "def": "The households that one Care Group Volunteer visits."
+ },
+ {
+  "term": "Neonatal death",
+  "def": "The death of a baby in the first 28 days of life."
+ },
+ {
+  "term": "Non-doer",
+  "def": "In a Barrier Analysis, a person who does not do the behavior being studied."
+ },
+ {
+  "term": "Numerator",
+  "def": "The top number in a rate or percentage: the people or events counted."
+ },
+ {
+  "term": "Positive deviance",
+  "def": "The fact that some families do better than their neighbors with the same resources, because of what they do."
+ },
+ {
+  "term": "Positive Deviance Inquiry",
+  "def": "A study that finds such families and learns their practices."
+ },
+ {
+  "term": "Pregnancy registry",
+  "def": "The list of every known pregnancy in the program area, kept up to date during the project."
+ },
+ {
+  "term": "Promoter",
+  "def": "A paid worker who trains and supervises Care Groups. In this course the CHW often has this role."
+ },
+ {
+  "term": "QIVC",
+  "def": "Quality improvement and verification checklist. A list of steps a supervisor watches for while a worker does a task, scored Yes or No."
+ },
+ {
+  "term": "Referral",
+  "def": "Sending a person to a health facility for care, and following up to see that they arrived and were treated."
+ },
+ {
+  "term": "Respectful maternity care",
+  "def": "Care in pregnancy and childbirth that treats the woman with dignity, gives her privacy, and respects her choices and customs."
+ },
+ {
+  "term": "Retrospective mortality study",
+  "def": "Questions asked during the census about children who died in a set period before it, used to estimate the death rate at the start."
+ },
+ {
+  "term": "Routine home visitation",
+  "def": "Visiting every home on a schedule, without waiting for the family to ask."
+ },
+ {
+  "term": "Sample",
+  "def": "The part of a population chosen for a survey."
+ },
+ {
+  "term": "Scenario",
+  "def": "A described situation in which the learner must decide what to do."
+ },
+ {
+  "term": "Simple random sampling",
+  "def": "Choosing people for a survey by chance from a full list, so that each has the same chance of being chosen."
+ },
+ {
+  "term": "Stillbirth",
+  "def": "A baby born with no sign of life."
+ },
+ {
+  "term": "Supportive supervision",
+  "def": "Supervision that helps a worker improve by observing, praising what is done well, and solving problems together."
+ },
+ {
+  "term": "Traditional birth attendant",
+  "def": "A community member, usually an older woman, who helps women give birth and has not had formal clinical training."
+ },
+ {
+  "term": "Under-five mortality rate",
+  "def": "The number of children who die before their fifth birthday for every 1,000 live births."
+ },
+ {
+  "term": "Unit test",
+  "def": "A set of decision scenarios at the end of a group of modules."
+ },
+ {
+  "term": "Verbal autopsy",
+  "def": "An interview with the family after a death to find the probable cause and the delays in getting care."
+ },
+ {
+  "term": "Vital events",
+  "def": "Pregnancies, births and deaths."
+ },
+ {
+  "term": "Vital events registry",
+  "def": "The three lists (pregnancies, births, deaths) that record every vital event in the program area."
+ }
+]

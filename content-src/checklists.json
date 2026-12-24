@@ -1,0 +1,8 @@
+[
+{"id":"A","title":"A. Introducing the program (competency 6.8)","roles":["N","C"]},
+{"id":"B","title":"B. Census interview (competencies 7.5 and 7.7)","roles":["N","C"]},
+{"id":"C","title":"C. Routine home visit (competencies 14.7 and 14.5)","roles":["C"]},
+{"id":"D","title":"D. Reporting vital events (competency 13.8)","roles":["C"]},
+{"id":"E","title":"E. Verbal autopsy interview (competency 13.7)","roles":["N"]},
+{"id":"G","title":"G. Supervision feedback (competency 17.6)","roles":["N"]}
+]
