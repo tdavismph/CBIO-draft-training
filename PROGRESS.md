@@ -156,7 +156,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut4
 
 ### Module 17: Supervision (Level 2)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
@@ -246,5 +246,5 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | Piece | Status | Note |
 |---|---|---|
 | Optional lesson: the values behind CBIO+ | not started |  |
-| Six role-play kits (printable) | in progress | kits 1 (first community meeting), 2 (census interview), 3 (home visit) and 4 (verbal autopsy) written; kits 5 and 6 follow with their modules |
+| Six role-play kits (printable) | in progress | kits 1 (first community meeting), 2 (census interview), 3 (home visit), 4 (verbal autopsy) and 6 (supervision feedback) written; kit 5 (leading a Care Group lesson) follows with Module 15 |
 | Eight virtual site visit clips | not started |  |

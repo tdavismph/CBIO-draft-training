@@ -1679,6 +1679,11 @@
 "kind": "jobaid"
 },
 {
+"file": "jobaid-m17.html",
+"title": "Job aid, Module 17: Supervision and quality",
+"kind": "jobaid"
+},
+{
 "file": "roleplay-1-first-community-meeting.html",
 "title": "Role-play kit 1: The first community meeting",
 "kind": "roleplay"
@@ -1696,6 +1701,11 @@
 {
 "file": "roleplay-4-verbal-autopsy.html",
 "title": "Role-play kit 4: The verbal autopsy interview",
+"kind": "roleplay"
+},
+{
+"file": "roleplay-6-supervision-feedback.html",
+"title": "Role-play kit 6: Feedback after an observation",
 "kind": "roleplay"
 },
 {
@@ -1756,6 +1766,11 @@
 {
 "file": "study-m14.html",
 "title": "Team study guide, Module 14: The home visit",
+"kind": "study"
+},
+{
+"file": "study-m17.html",
+"title": "Team study guide, Module 17: Supervision and quality",
 "kind": "study"
 }
 ],
@@ -1975,5 +1990,5 @@
 ]
 }
 ],
-"version": "af5a603907"
+"version": "70f59eef68"
 }
