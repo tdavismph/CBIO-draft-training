@@ -54,15 +54,15 @@
 "ok": true
 },
 {
-"t": "A nutritionist in the capital",
+"t": "A nutritionist from the capital city",
 "ok": false
 },
 {
-"t": "The richest families in the village",
+"t": "The richest families in the same village",
 "ok": false
 },
 {
-"t": "Families whose children are most underweight",
+"t": "Families whose children are the most underweight",
 "ok": false
 }
 ]
@@ -279,15 +279,15 @@
 "ok": true
 },
 {
-"t": "Count Family D as well, to make up the number",
+"t": "Count Family D as well, to make up the number that the guide asks for",
 "ok": false
 },
 {
-"t": "Interview the two families twice",
+"t": "Interview each of the two families twice, at different meals, to make four",
 "ok": false
 },
 {
-"t": "Use the shopkeeper's family",
+"t": "Add the shopkeeper's family and one other whose children are growing well",
 "ok": false
 }
 ]
@@ -470,15 +470,15 @@
 "ok": true
 },
 {
-"t": "A rich family whose child is well nourished",
+"t": "A rich family, by local standards, whose child is well nourished",
 "ok": false
 },
 {
-"t": "A poor family whose child is malnourished",
+"t": "A poor family, by local standards, whose child is malnourished",
 "ok": false
 },
 {
-"t": "A family that refuses visits",
+"t": "A family of any kind that refuses the visits of the team",
 "ok": false
 }
 ]
@@ -496,15 +496,15 @@
 "ok": true
 },
 {
-"t": "Outside advice is always wrong",
+"t": "Advice from outside is always wrong for a village, whoever gives it and whatever it says",
 "ok": false
 },
 {
-"t": "It costs nothing at all",
+"t": "An inquiry inside the community costs the project nothing at all in staff or time",
 "ok": false
 },
 {
-"t": "The guide forbids nutritionists",
+"t": "The guide does not allow nutritionists or other outside experts to take part",
 "ok": false
 }
 ]
@@ -522,15 +522,15 @@
 "ok": true
 },
 {
-"t": "A family that behaves badly",
+"t": "A family that behaves badly to its neighbors",
 "ok": false
 },
 {
-"t": "A family that left the village",
+"t": "A family that has left the village for a town",
 "ok": false
 },
 {
-"t": "A poor family with a well-nourished child",
+"t": "A poor family whose child is well nourished",
 "ok": false
 }
 ]
@@ -574,15 +574,15 @@
 "ok": true
 },
 {
-"t": "First-born children are never well nourished",
+"t": "First-born children are rarely well nourished, so few would be found",
 "ok": false
 },
 {
-"t": "The guide dislikes small families",
+"t": "The method is meant for large families, and small ones are left out",
 "ok": false
 },
 {
-"t": "Only children are not weighed",
+"t": "An only child is not weighed, so the family cannot be classified",
 "ok": false
 }
 ]
@@ -600,15 +600,15 @@
 "ok": true
 },
 {
-"t": "Yes",
+"t": "Yes. The child is well nourished and the family is poor",
 "ok": false
 },
 {
-"t": "Yes, if the mother agrees",
+"t": "Yes, if the mother agrees to take part in the inquiry",
 "ok": false
 },
 {
-"t": "Only in the dry season",
+"t": "Yes, but only in the months when the program gives no food",
 "ok": false
 }
 ]
@@ -668,15 +668,15 @@
 "ok": true
 },
 {
-"t": "So that the team is fed",
+"t": "So that the team can share the meal and build trust",
 "ok": false
 },
 {
-"t": "Because families are busy at other times",
+"t": "Because families are busy in the fields at other times",
 "ok": false
 },
 {
-"t": "To shorten the visit",
+"t": "So that the visit is short and does not tire the family",
 "ok": false
 }
 ]
@@ -694,15 +694,15 @@
 "ok": true
 },
 {
-"t": "A death rate",
+"t": "A rate of malnutrition and of death for the children of the community, which can be compared with other communities",
 "ok": false
 },
 {
-"t": "A list of families to blame",
+"t": "A list of the families whose children are malnourished, with the practices of each family that are to blame",
 "ok": false
 },
 {
-"t": "A national diet plan",
+"t": "A diet plan drawn up by nutritionists, which the program then teaches in the same form in every community",
 "ok": false
 }
 ]
@@ -746,15 +746,15 @@
 "ok": true
 },
 {
-"t": "Where few children are malnourished",
+"t": "Where few young children are malnourished, and the food that families can afford is varied and plentiful",
 "ok": false
 },
 {
-"t": "In a camp where families live on relief food",
+"t": "In a camp where most families live on relief food, and many of the young children are malnourished",
 "ok": false
 },
 {
-"t": "Where leaders have refused it",
+"t": "Where many young children are malnourished, and the leaders have said they do not want the method",
 "ok": false
 }
 ]
@@ -772,15 +772,15 @@
 "ok": true
 },
 {
-"t": "It has more vehicles",
+"t": "It has more vehicles and staff than other projects, so every home can be reached",
 "ok": false
 },
 {
-"t": "It does not need community leaders",
+"t": "Its census has been agreed, so it does not need the community leaders again",
 "ok": false
 },
 {
-"t": "It can skip the home visits",
+"t": "Its registers already describe each family, so it can skip the home visits",
 "ok": false
 }
 ]

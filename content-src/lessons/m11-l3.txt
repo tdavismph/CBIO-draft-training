@@ -110,9 +110,9 @@ C: "In the dry season I must fetch water from the river."
 ! Answers with the same meaning share a code, whatever the words. Each code is specific enough to act on.
 MCQ[11.4]: A mother says, "It is hard." What should the interviewer have done?
 + Asked her to say more about what makes it hard
-- Written "It is hard" and moved on
-- Chosen the most likely code herself
-- Left the question blank
+- Written "It is hard" and gone on to the next question
+- Written down the reason that seemed most likely to her
+- Left the question blank, and asked it again later
 ! An answer that cannot be coded is lost. Ask her to explain, in the interview.
 MCQ[11.4]: One mother says, "My husband complains that I use too much soap, and he says soap is for clothes." How is she counted?
 + Once, under "husband disapproves"
@@ -147,9 +147,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[11.4]: What is a code?
 + A short label for answers that have the same meaning
-- A secret number for each mother
-- The number of the household
-- A mark given to the interviewer
+- A secret number given to each mother
+- The number of the household visited
+- A mark given to each interviewer
 ! Coding turns many answers in different words into a short list that can be counted.
 MCQ[11.4]: Two answers: "My mother-in-law says it wastes soap" and "My husband's mother does not like it." How should they be coded?
 + Together, as "mother-in-law disapproves"
@@ -159,9 +159,9 @@ MCQ[11.4]: Two answers: "My mother-in-law says it wastes soap" and "My husband's
 ! The same meaning takes the same code.
 MCQ[11.4]: Which code is specific enough to act on?
 + "No water near the cooking place"
-- "Access"
-- "Problems"
-- "Resources"
+- "Problems of access to water"
+- "Many problems in the home"
+- "Lack of the right resources"
 ! A vague code does not tell the team what to change.
 MCQ[11.4]: A mother gives three different answers to one question. How is she counted?
 + Once under each of the three codes
@@ -171,21 +171,21 @@ MCQ[11.4]: A mother gives three different answers to one question. How is she co
 ! One person can count under several codes, and once only for each.
 MCQ[11.4]: What is counted before any coding begins?
 + The number of Doer forms and the number of Non-Doer forms
-- The number of words on each form
-- The number of households in the area
-- The number of interviewers
+- The number of answers written on each of the forms
+- The number of households in each community visited
+- The number of interviewers, and of forms for each one
 ! These totals are the base for every percentage.
 MCQ[11.4]: Why should each interviewer talk with both Doers and Non-Doers?
 + So that one person's way of asking does not look like a difference between the groups
-- So that she walks less
-- So that the forms are easier to sort
-- Because Doers are shy
+- So that each interviewer walks less far, and finishes her forms sooner in the day
+- So that the forms are easier to sort into two piles when the team sits down to code
+- Because Doers are shy with strangers, and speak more freely to someone who has met them
 ! Mix the groups among the interviewers.
 MCQ[11.4]: What is probing?
 + Asking "What else?" until the person has nothing to add
-- Suggesting answers
-- Asking the same question of the neighbors
-- Checking the soap
+- Suggesting some answers that the person may agree with
+- Asking the same question of a neighbor, as a check
+- Looking for soap, to check what the person has said
 ! Most of what the study learns comes from the second and third answers.
 MCQ[11.4]: Which of these is an interviewer's error?
 + Giving an example of an answer
@@ -195,15 +195,15 @@ MCQ[11.4]: Which of these is an interviewer's error?
 ! An example becomes the answer.
 MCQ[11.4]: Why does the guide prefer interviews with one person at a time to a group discussion?
 + In a group, people tend to follow the first speaker
-- Groups take less time
-- Groups are not allowed
-- One person gives shorter answers
+- A group takes less time than interviews
+- A group needs a room and a trained leader
+- One person alone gives shorter answers
 ! Each person's own reasons are what the study needs.
 MCQ[11.4]: From where should the 45 Doers and 45 Non-Doers be drawn?
 + From several communities, near and far from the health center
-- From one community
-- From the project's staff
-- From the health center's waiting room only
+- From one community, so that all answers can be compared
+- From the families of the project's staff and volunteers
+- From mothers in the health center's waiting room only
 ! A mix of places gives a fuller picture of the Priority Group.
 MCQ[11.4]: Only one mother out of ninety mentions a certain reason. What does the guide do with it?
 + It is not made into a code
@@ -213,9 +213,9 @@ MCQ[11.4]: Only one mother out of ninety mentions a certain reason. What does th
 ! Codes are made from answers found on two or more forms.
 MCQ[11.4]: When should the team code the answers?
 + Together, on the day of the interviews or soon after, while interviewers remember what people meant
-- A month later, by one person
-- Never
-- Before the interviews
+- About a month after the interviews, by one trained person working alone with all the forms
+- Never. Each answer is entered in the spreadsheet word for word, and the spreadsheet finds the groups
+- Before the interviews, so that each interviewer can tick a code and need not write the answer
 ! The interviewer who heard the answer can say what was meant.
 
 == jobaid | Job aid

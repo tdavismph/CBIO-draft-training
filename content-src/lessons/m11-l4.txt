@@ -21,9 +21,9 @@ N: Try this first.
 In a study of handwashing, 36 of 45 Doers say that washing hands prevents diarrhea. So do 34 of 45 Non-Doers. Should the project put more effort into teaching that handwashing prevents diarrhea?
 MCQ[11.5]: 36 of 45 Doers and 34 of 45 Non-Doers say handwashing prevents diarrhea. Should the project teach this more?
 + No. Both groups already say it, so it does not explain why Non-Doers do not wash
-- Yes. It is the answer most often given
-- Yes. Non-Doers gave it slightly less often
-- No. Handwashing does not prevent diarrhea
+- Yes. It is the answer most often given, so it matters most to mothers
+- Yes. Non-Doers gave it a little less often, which shows a gap in knowledge
+- No. What both groups say shows that handwashing does not prevent diarrhea
 ! An answer that is common in both groups is not a finding. Look for the answers that differ.
 
 == teach | From counts to percentages
@@ -119,20 +119,20 @@ CALC[11.5]: Work out the percentages for "Forgets": 5 of 45 Doers, and 20 of 45 
 ! 5 / 45 = 11 percent. 20 / 45 = 44 percent. 44 - 11 = 33 points. Far above 15, so this is a finding.
 MCQ[11.5]: "No money for soap": 14 of 45 Doers (31 percent) and 16 of 45 Non-Doers (36 percent). What does this show?
 + A difference of 5 points. Both groups say it about equally, so it does not explain who washes
-- Money is the main barrier, since many people say it
-- Doers are richer
-- The study failed
+- Money is the main barrier to handwashing, since about a third of each group says so
+- Doers are a little richer than Non-Doers, which explains why they are able to wash
+- The study has failed, since a barrier that is real must show a difference between groups
 ! Many Doers lack money too, and wash anyway. Giving out soap would not address what separates the groups.
 MCQ[11.5]: "Uses up water": 6 of 45 Doers (13 percent) and 18 of 45 Non-Doers (40 percent). Is this a finding by the hand rule?
 + Yes. The difference is 27 points, and Non-Doers say it more
 - No. Fewer than half of either group said it
-- No. The difference must be 50 points
-- Yes, because Doers say it more
+- No. The difference must be at least 50 points
+- Yes. The difference is 27 points, and Doers say it more
 ! Only the gap matters. 40 - 13 = 27 points.
 MCQ[11.5]: The spreadsheet shows, for "mother-in-law disapproves", a p-value of 0.01 and an Estimated Relative Risk of 0.25. How do you say this?
 + Non-Doers are 4 times more likely than Doers to say their mother-in-law disapproves
-- Doers are 4 times more likely to say it
-- Doers are 25 percent more likely to say it
+- Doers are 4 times more likely than Non-Doers to say their mother-in-law disapproves
+- Doers are 25 percent more likely than Non-Doers to say their mother-in-law disapproves
 - It is not a finding
 ! Below 1, divide 1 by the figure: 1 / 0.25 = 4. Non-Doers are more likely to give the answer.
 
@@ -186,51 +186,51 @@ MCQ[11.5]: On the spreadsheet, which p-value marks a finding?
 ! Below 0.05 means the difference is unlikely to be due to chance.
 MCQ[11.5]: The spreadsheet shows a p-value of 0.02 and an Estimated Relative Risk of 4.0 for "husband buys the soap". How do you say this?
 + Doers are 4 times more likely than Non-Doers to give this answer
-- Non-Doers are 4 times more likely to give it
-- Four percent of Doers gave it
+- Non-Doers are 4 times more likely than Doers to give this answer
+- Four percent of Doers, and two percent of Non-Doers, gave it
 - It is not a finding
 ! Above 1, Doers are more likely, by that many times.
 MCQ[11.5]: 60 percent of the Doers in a study keep soap near the cooking place. Can the team report that 60 percent of mothers in the area do so?
 + No. The people were not chosen at random, and the percentages serve only to compare the two groups
-- Yes
-- Yes, if the study had 90 people
-- Only for Doers
+- Yes. Sixty percent of the Doers stands for sixty percent of the mothers in the area
+- Yes, as long as the study had the full 90 people, drawn from several communities
+- Yes, but the report must say that the figure applies to mothers who wash their hands
 ! Coverage comes from the KPC survey or the registers.
 MCQ[11.6]: What is a Bridge to Activities?
 + A short statement of what must change for the Priority Group, written before the activity is chosen
-- A list of activities
-- A budget line
-- A percentage
+- A list of the activities that the project will carry out for the Priority Group
+- A line in the budget for the activities that follow from a Barrier Analysis
+- The percentage of Non-Doers who gave an answer, written before the activity
 ! It says what must change, not how.
 MCQ[11.6]: Which is a well-written bridge?
 + Increase the perception that mothers-in-law approve of giving only breast milk
-- Hold three meetings for mothers-in-law
-- 40 percent of Non-Doers said mothers-in-law disapprove
-- Teach mothers about breastfeeding
+- Hold three meetings for mothers-in-law on giving only breast milk
+- Forty percent of Non-Doers said that mothers-in-law disapprove
+- Teach all mothers and mothers-in-law the benefits of breast milk
 ! A word of direction, then "the perception that", with no activity and no percentage.
 MCQ[11.6]: Non-Doers far more often say they cannot remember how to count a child's breaths. Which bridge fits?
 + Increase the ability of mothers to remember how to check a child's breathing
-- Decrease the perception that pneumonia is serious
-- Increase the perception that husbands approve
-- Increase the availability of soap
+- Decrease the perception among mothers that pneumonia is a serious illness
+- Increase the perception that husbands approve of checking a child's breathing
+- Increase the availability of soap and water in the homes of the mothers
 ! The finding is about remembering. That is the determinant called cues for action.
 MCQ[11.6]: The bridge is "increase the perception that husbands approve". Which activity fits?
 + Talks with men's groups, and husbands who support the behavior speaking in public
-- Another lesson for mothers on benefits
-- A poster about germs at the health center
-- Free soap for one month
+- Another lesson for mothers on the benefits of the behavior
+- A poster about germs and illness, placed at the health center
+- Free soap for each household for the first month of the work
 ! The activity must reach the people the bridge is about.
 MCQ[11.6]: Why write the bridge before choosing the activity?
 + So that the team looks at what must change, and does not fall back on the activity it knows best
-- To make the report longer
-- Because funders ask for it
-- To delay the work
+- To make the report of the study longer and more complete for those who read it
+- Because funders ask for bridges, and will not pay for an activity without one
+- To give the team more time to think before it must begin the work
 ! Many different activities could serve one bridge.
 MCQ[11.6]: After the new activities have run for a time, how does the team know whether the bridges were sound?
 + It watches whether the behavior rises, in its registers and its next survey
-- It repeats the same lessons
-- It asks the supervisors
-- It cannot know
+- It repeats the same lessons, and counts how many attend
+- It asks supervisors whether the activities went well
+- It cannot know without a second Barrier Analysis
 ! Measure, act, and measure again.
 
 == jobaid | Job aid

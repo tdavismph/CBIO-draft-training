@@ -50,15 +50,15 @@
 "ok": true
 },
 {
-"t": "Yes. It is the answer most often given",
+"t": "Yes. It is the answer most often given, so it matters most to mothers",
 "ok": false
 },
 {
-"t": "Yes. Non-Doers gave it slightly less often",
+"t": "Yes. Non-Doers gave it a little less often, which shows a gap in knowledge",
 "ok": false
 },
 {
-"t": "No. Handwashing does not prevent diarrhea",
+"t": "No. What both groups say shows that handwashing does not prevent diarrhea",
 "ok": false
 }
 ]
@@ -295,15 +295,15 @@
 "ok": true
 },
 {
-"t": "Money is the main barrier, since many people say it",
+"t": "Money is the main barrier to handwashing, since about a third of each group says so",
 "ok": false
 },
 {
-"t": "Doers are richer",
+"t": "Doers are a little richer than Non-Doers, which explains why they are able to wash",
 "ok": false
 },
 {
-"t": "The study failed",
+"t": "The study has failed, since a barrier that is real must show a difference between groups",
 "ok": false
 }
 ]
@@ -325,11 +325,11 @@
 "ok": false
 },
 {
-"t": "No. The difference must be 50 points",
+"t": "No. The difference must be at least 50 points",
 "ok": false
 },
 {
-"t": "Yes, because Doers say it more",
+"t": "Yes. The difference is 27 points, and Doers say it more",
 "ok": false
 }
 ]
@@ -347,11 +347,11 @@
 "ok": true
 },
 {
-"t": "Doers are 4 times more likely to say it",
+"t": "Doers are 4 times more likely than Non-Doers to say their mother-in-law disapproves",
 "ok": false
 },
 {
-"t": "Doers are 25 percent more likely to say it",
+"t": "Doers are 25 percent more likely than Non-Doers to say their mother-in-law disapproves",
 "ok": false
 },
 {
@@ -619,11 +619,11 @@
 "ok": true
 },
 {
-"t": "Non-Doers are 4 times more likely to give it",
+"t": "Non-Doers are 4 times more likely than Doers to give this answer",
 "ok": false
 },
 {
-"t": "Four percent of Doers gave it",
+"t": "Four percent of Doers, and two percent of Non-Doers, gave it",
 "ok": false
 },
 {
@@ -645,15 +645,15 @@
 "ok": true
 },
 {
-"t": "Yes",
+"t": "Yes. Sixty percent of the Doers stands for sixty percent of the mothers in the area",
 "ok": false
 },
 {
-"t": "Yes, if the study had 90 people",
+"t": "Yes, as long as the study had the full 90 people, drawn from several communities",
 "ok": false
 },
 {
-"t": "Only for Doers",
+"t": "Yes, but the report must say that the figure applies to mothers who wash their hands",
 "ok": false
 }
 ]
@@ -671,15 +671,15 @@
 "ok": true
 },
 {
-"t": "A list of activities",
+"t": "A list of the activities that the project will carry out for the Priority Group",
 "ok": false
 },
 {
-"t": "A budget line",
+"t": "A line in the budget for the activities that follow from a Barrier Analysis",
 "ok": false
 },
 {
-"t": "A percentage",
+"t": "The percentage of Non-Doers who gave an answer, written before the activity",
 "ok": false
 }
 ]
@@ -697,15 +697,15 @@
 "ok": true
 },
 {
-"t": "Hold three meetings for mothers-in-law",
+"t": "Hold three meetings for mothers-in-law on giving only breast milk",
 "ok": false
 },
 {
-"t": "40 percent of Non-Doers said mothers-in-law disapprove",
+"t": "Forty percent of Non-Doers said that mothers-in-law disapprove",
 "ok": false
 },
 {
-"t": "Teach mothers about breastfeeding",
+"t": "Teach all mothers and mothers-in-law the benefits of breast milk",
 "ok": false
 }
 ]
@@ -723,15 +723,15 @@
 "ok": true
 },
 {
-"t": "Decrease the perception that pneumonia is serious",
+"t": "Decrease the perception among mothers that pneumonia is a serious illness",
 "ok": false
 },
 {
-"t": "Increase the perception that husbands approve",
+"t": "Increase the perception that husbands approve of checking a child's breathing",
 "ok": false
 },
 {
-"t": "Increase the availability of soap",
+"t": "Increase the availability of soap and water in the homes of the mothers",
 "ok": false
 }
 ]
@@ -749,15 +749,15 @@
 "ok": true
 },
 {
-"t": "Another lesson for mothers on benefits",
+"t": "Another lesson for mothers on the benefits of the behavior",
 "ok": false
 },
 {
-"t": "A poster about germs at the health center",
+"t": "A poster about germs and illness, placed at the health center",
 "ok": false
 },
 {
-"t": "Free soap for one month",
+"t": "Free soap for each household for the first month of the work",
 "ok": false
 }
 ]
@@ -775,15 +775,15 @@
 "ok": true
 },
 {
-"t": "To make the report longer",
+"t": "To make the report of the study longer and more complete for those who read it",
 "ok": false
 },
 {
-"t": "Because funders ask for it",
+"t": "Because funders ask for bridges, and will not pay for an activity without one",
 "ok": false
 },
 {
-"t": "To delay the work",
+"t": "To give the team more time to think before it must begin the work",
 "ok": false
 }
 ]
@@ -801,15 +801,15 @@
 "ok": true
 },
 {
-"t": "It repeats the same lessons",
+"t": "It repeats the same lessons, and counts how many attend",
 "ok": false
 },
 {
-"t": "It asks the supervisors",
+"t": "It asks supervisors whether the activities went well",
 "ok": false
 },
 {
-"t": "It cannot know",
+"t": "It cannot know without a second Barrier Analysis",
 "ok": false
 }
 ]

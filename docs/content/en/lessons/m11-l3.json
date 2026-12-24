@@ -263,15 +263,15 @@
 "ok": true
 },
 {
-"t": "Written \"It is hard\" and moved on",
+"t": "Written \"It is hard\" and gone on to the next question",
 "ok": false
 },
 {
-"t": "Chosen the most likely code herself",
+"t": "Written down the reason that seemed most likely to her",
 "ok": false
 },
 {
-"t": "Left the question blank",
+"t": "Left the question blank, and asked it again later",
 "ok": false
 }
 ]
@@ -429,15 +429,15 @@
 "ok": true
 },
 {
-"t": "A secret number for each mother",
+"t": "A secret number given to each mother",
 "ok": false
 },
 {
-"t": "The number of the household",
+"t": "The number of the household visited",
 "ok": false
 },
 {
-"t": "A mark given to the interviewer",
+"t": "A mark given to each interviewer",
 "ok": false
 }
 ]
@@ -481,15 +481,15 @@
 "ok": true
 },
 {
-"t": "\"Access\"",
+"t": "\"Problems of access to water\"",
 "ok": false
 },
 {
-"t": "\"Problems\"",
+"t": "\"Many problems in the home\"",
 "ok": false
 },
 {
-"t": "\"Resources\"",
+"t": "\"Lack of the right resources\"",
 "ok": false
 }
 ]
@@ -533,15 +533,15 @@
 "ok": true
 },
 {
-"t": "The number of words on each form",
+"t": "The number of answers written on each of the forms",
 "ok": false
 },
 {
-"t": "The number of households in the area",
+"t": "The number of households in each community visited",
 "ok": false
 },
 {
-"t": "The number of interviewers",
+"t": "The number of interviewers, and of forms for each one",
 "ok": false
 }
 ]
@@ -559,15 +559,15 @@
 "ok": true
 },
 {
-"t": "So that she walks less",
+"t": "So that each interviewer walks less far, and finishes her forms sooner in the day",
 "ok": false
 },
 {
-"t": "So that the forms are easier to sort",
+"t": "So that the forms are easier to sort into two piles when the team sits down to code",
 "ok": false
 },
 {
-"t": "Because Doers are shy",
+"t": "Because Doers are shy with strangers, and speak more freely to someone who has met them",
 "ok": false
 }
 ]
@@ -585,15 +585,15 @@
 "ok": true
 },
 {
-"t": "Suggesting answers",
+"t": "Suggesting some answers that the person may agree with",
 "ok": false
 },
 {
-"t": "Asking the same question of the neighbors",
+"t": "Asking the same question of a neighbor, as a check",
 "ok": false
 },
 {
-"t": "Checking the soap",
+"t": "Looking for soap, to check what the person has said",
 "ok": false
 }
 ]
@@ -637,15 +637,15 @@
 "ok": true
 },
 {
-"t": "Groups take less time",
+"t": "A group takes less time than interviews",
 "ok": false
 },
 {
-"t": "Groups are not allowed",
+"t": "A group needs a room and a trained leader",
 "ok": false
 },
 {
-"t": "One person gives shorter answers",
+"t": "One person alone gives shorter answers",
 "ok": false
 }
 ]
@@ -663,15 +663,15 @@
 "ok": true
 },
 {
-"t": "From one community",
+"t": "From one community, so that all answers can be compared",
 "ok": false
 },
 {
-"t": "From the project's staff",
+"t": "From the families of the project's staff and volunteers",
 "ok": false
 },
 {
-"t": "From the health center's waiting room only",
+"t": "From mothers in the health center's waiting room only",
 "ok": false
 }
 ]
@@ -715,15 +715,15 @@
 "ok": true
 },
 {
-"t": "A month later, by one person",
+"t": "About a month after the interviews, by one trained person working alone with all the forms",
 "ok": false
 },
 {
-"t": "Never",
+"t": "Never. Each answer is entered in the spreadsheet word for word, and the spreadsheet finds the groups",
 "ok": false
 },
 {
-"t": "Before the interviews",
+"t": "Before the interviews, so that each interviewer can tick a code and need not write the answer",
 "ok": false
 }
 ]

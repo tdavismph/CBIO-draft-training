@@ -516,15 +516,15 @@
 "ok": true
 },
 {
-"t": "A group of mothers who receive food",
+"t": "A group of about 10 to 15 mothers of young children who meet regularly to receive food and to hear a health talk",
 "ok": false
 },
 {
-"t": "A committee that manages the health center",
+"t": "A committee of about 10 to 15 community members, chosen by the leaders, that meets to manage the health center",
 "ok": false
 },
 {
-"t": "All the households of a village",
+"t": "All the households of a village, which meet once a month with a paid worker to hear a lesson together",
 "ok": false
 }
 ],
@@ -547,15 +547,15 @@
 "ok": true
 },
 {
-"t": "The supervisor",
+"t": "The supervisor, at a monthly meeting",
 "ok": false
 },
 {
-"t": "The manager",
+"t": "The manager, at the yearly assembly",
 "ok": false
 },
 {
-"t": "The health center nurse",
+"t": "The nurse, when mothers come to her",
 "ok": false
 }
 ],
@@ -578,15 +578,15 @@
 "ok": true
 },
 {
-"t": "A hospital",
+"t": "A hospital to which patients are referred, and a census",
 "ok": false
 },
 {
-"t": "Payment of volunteers",
+"t": "The payment of volunteers, and a list of all households",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. The two approaches have different aims",
 "ok": false
 }
 ],
@@ -702,15 +702,15 @@
 "ok": true
 },
 {
-"t": "Half a day",
+"t": "No more than half a day",
 "ok": false
 },
 {
-"t": "A full day",
+"t": "No more than a full day",
 "ok": false
 },
 {
-"t": "There is no limit",
+"t": "As long as it takes",
 "ok": false
 }
 ],
@@ -733,15 +733,15 @@
 "ok": true
 },
 {
-"t": "Once a year",
+"t": "At least once a year",
 "ok": false
 },
 {
-"t": "Once a quarter",
+"t": "At least once a quarter",
 "ok": false
 },
 {
-"t": "Only when a child is ill",
+"t": "Whenever a child is ill",
 "ok": false
 }
 ],
@@ -764,15 +764,15 @@
 "ok": true
 },
 {
-"t": "The project's office",
+"t": "The staff at the project office",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The funder, from a list of names",
 "ok": false
 },
 {
-"t": "The CHW alone",
+"t": "The CHW, from her own knowledge",
 "ok": false
 }
 ],
@@ -795,15 +795,15 @@
 "ok": true
 },
 {
-"t": "To save paper",
+"t": "A small number saves paper, and makes the registers quicker to fill in",
 "ok": false
 },
 {
-"t": "Because registers have 15 lines",
+"t": "The registers have 15 lines to a page, one line for each household",
 "ok": false
 },
 {
-"t": "To keep volunteers from meeting",
+"t": "A larger number would bring volunteers together too often to meet",
 "ok": false
 }
 ],
@@ -826,15 +826,15 @@
 "ok": true
 },
 {
-"t": "Yes, fully",
+"t": "Yes. It meets them all",
 "ok": false
 },
 {
-"t": "No, the groups are too large",
+"t": "No. The groups are too large",
 "ok": false
 },
 {
-"t": "No, the meetings are too frequent",
+"t": "No. It meets too often",
 "ok": false
 }
 ],
@@ -888,15 +888,15 @@
 "ok": true
 },
 {
-"t": "Who the funder was",
+"t": "Who the funder was, how much it gave, how long the project ran, and which organization carried it out",
 "ok": false
 },
 {
-"t": "Whether the volunteers were paid enough",
+"t": "Whether the volunteers were paid, how much they were paid, and whether payment came on time each month",
 "ok": false
 },
 {
-"t": "Nothing. The approach failed",
+"t": "Nothing. If Care Groups failed in a whole district, the approach does not suit that country",
 "ok": false
 }
 ],

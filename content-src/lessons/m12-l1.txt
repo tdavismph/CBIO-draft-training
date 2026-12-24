@@ -24,9 +24,9 @@ N: Try this first.
 In a village, half of the young children are underweight. A project wants to know which foods to promote. Whom should it ask first?
 MCQ[12.1]: Half the young children in a village are underweight. Whom should the project ask first about what to feed a child?
 + Poor families in the village whose children are growing well
-- A nutritionist in the capital
-- The richest families in the village
-- Families whose children are most underweight
+- A nutritionist from the capital city
+- The richest families in the same village
+- Families whose children are the most underweight
 ! Poor families with well-nourished children have found something that works with what everyone has. The richest families can do things others cannot afford.
 
 == teach | The idea
@@ -124,9 +124,9 @@ C: Family D: poor, child well nourished, money sent from abroad each month
 ! A positive deviant family is poor, typical, and has a well-nourished child without a special advantage. An only child and money from abroad are advantages. A family that is not poor with a malnourished child is a negative deviant.
 MCQ[12.2]: Only two families in Nsanje Hill qualify as positive deviant. The guide asks for at least four. What should the team do?
 + Join the inquiry with a closely linked neighboring community, and look again at the lists
-- Count Family D as well, to make up the number
-- Interview the two families twice
-- Use the shopkeeper's family
+- Count Family D as well, to make up the number that the guide asks for
+- Interview each of the two families twice, at different meals, to make four
+- Add the shopkeeper's family and one other whose children are growing well
 ! The guide allows closely linked communities to share an inquiry. Do not loosen the rules that make a family comparable to its neighbors.
 
 == practice | Practice: is an inquiry worth doing here?
@@ -155,21 +155,21 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[12.1]: In child nutrition, what is a positive deviant family?
 + A poor family, by local standards, whose child is well nourished
-- A rich family whose child is well nourished
-- A poor family whose child is malnourished
-- A family that refuses visits
+- A rich family, by local standards, whose child is well nourished
+- A poor family, by local standards, whose child is malnourished
+- A family of any kind that refuses the visits of the team
 ! They get a better result than their neighbors with the same means.
 MCQ[12.1]: Why does the method look inside the community for solutions?
 + What poor families here already do is affordable, accepted, and can be seen to work
-- Outside advice is always wrong
-- It costs nothing at all
-- The guide forbids nutritionists
+- Advice from outside is always wrong for a village, whoever gives it and whatever it says
+- An inquiry inside the community costs the project nothing at all in staff or time
+- The guide does not allow nutritionists or other outside experts to take part
 ! Solutions found in the community tend to last.
 MCQ[12.1]: What does "negative deviant" mean in this method?
 + A family that is not poor, whose child is malnourished
-- A family that behaves badly
-- A family that left the village
-- A poor family with a well-nourished child
+- A family that behaves badly to its neighbors
+- A family that has left the village for a town
+- A poor family whose child is well nourished
 ! They show that money alone does not make a child grow well.
 MCQ[12.1]: Which four kinds of practice does the inquiry look at?
 + Feeding, caring, hygiene and health care
@@ -179,15 +179,15 @@ MCQ[12.1]: Which four kinds of practice does the inquiry look at?
 ! The difference is sometimes not the food. It may be how the child is fed, or clean water.
 MCQ[12.2]: Why is a first-born or only child left out when choosing positive deviant families?
 + One child is easier to feed and care for, so the family is not comparable with most
-- First-born children are never well nourished
-- The guide dislikes small families
-- Only children are not weighed
+- First-born children are rarely well nourished, so few would be found
+- The method is meant for large families, and small ones are left out
+- An only child is not weighed, so the family cannot be classified
 ! The family must be typical, without a special advantage.
 MCQ[12.2]: A poor family has a well-nourished child and receives food from a feeding program. Is it a positive deviant family?
 + No. The program's food is an advantage that other families lack
-- Yes
-- Yes, if the mother agrees
-- Only in the dry season
+- Yes. The child is well nourished and the family is poor
+- Yes, if the mother agrees to take part in the inquiry
+- Yes, but only in the months when the program gives no food
 ! The method looks for what a family achieves with what everyone has.
 MCQ[12.2]: Who decides what counts as "poor" in the wealth ranking?
 + The community, with signs that fit the place
@@ -205,15 +205,15 @@ ORDER[12.3]: Put the steps in order.
 ! Decide, prepare, visit, analyse, and act.
 MCQ[12.3]: Why are the home visits timed for the cooking and eating of a meal?
 + So that the team can see what is done, not only hear what is said
-- So that the team is fed
-- Because families are busy at other times
-- To shorten the visit
+- So that the team can share the meal and build trust
+- Because families are busy in the fields at other times
+- So that the visit is short and does not tire the family
 ! People describe what they think they do. The team needs to watch.
 MCQ[12.3]: What does a Positive Deviance Inquiry produce?
 + A short list of local foods and practices that poor families with well-nourished children use, and that every family could use
-- A death rate
-- A list of families to blame
-- A national diet plan
+- A rate of malnutrition and of death for the children of the community, which can be compared with other communities
+- A list of the families whose children are malnourished, with the practices of each family that are to blame
+- A diet plan drawn up by nutritionists, which the program then teaches in the same form in every community
 ! The list is built from several families and shaped into sessions, lessons and visits.
 MCQ[12.3]: After the list of practices is made, which test is applied?
 + Could every family in the community do this?
@@ -223,15 +223,15 @@ MCQ[12.3]: After the list of practices is made, which test is applied?
 ! A practice that only a few could afford is set aside.
 MCQ[12.4]: Where does the method fit best?
 + Where about 30 percent or more of young children are malnourished and affordable local food is available
-- Where few children are malnourished
-- In a camp where families live on relief food
-- Where leaders have refused it
+- Where few young children are malnourished, and the food that families can afford is varied and plentiful
+- In a camp where most families live on relief food, and many of the young children are malnourished
+- Where many young children are malnourished, and the leaders have said they do not want the method
 ! It needs many children to help and local means to help them with.
 MCQ[12.4]: Why does a CBIO project have an advantage in preparing an inquiry?
 + Its census and registers already list every child, so every child can be weighed and followed
-- It has more vehicles
-- It does not need community leaders
-- It can skip the home visits
+- It has more vehicles and staff than other projects, so every home can be reached
+- Its census has been agreed, so it does not need the community leaders again
+- Its registers already describe each family, so it can skip the home visits
 ! The method needs a list of every child, regular weighing, and reports of births and deaths.
 
 == jobaid | Job aid
