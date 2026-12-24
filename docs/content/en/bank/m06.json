@@ -680,5 +680,346 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "When should the Ministry of Health first be involved?",
+"why": "The Kenya team's advice is to involve the government at every step from day one.",
+"opts": [
+{
+"t": "From the first day, before field work begins",
+"ok": true
+},
+{
+"t": "After the census",
+"ok": false
+},
+{
+"t": "When the first report is ready",
+"ok": false
+},
+{
+"t": "When the grant ends",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which is a reason to involve the Ministry of Health from the start?",
+"why": "The health service receives referrals, sets the rules for CHWs, can use the data, and is the most likely long-term home for the work.",
+"opts": [
+{
+"t": "It is the most likely body to carry the work on when the project ends",
+"ok": true
+},
+{
+"t": "It will pay all the costs",
+"ok": false
+},
+{
+"t": "It will do the census for you",
+"ok": false
+},
+{
+"t": "It is required by the funder only",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "What should you bring to the first meeting with the district health office?",
+"why": "The manual advises showing the health situation in simple figures, the service network and access, and the proposed approach. Then ask for the officer's views.",
+"opts": [
+{
+"t": "Health figures for the area, a map of services and distances, and a clear proposal",
+"ok": true
+},
+{
+"t": "Only a letter from your funder",
+"ok": false
+},
+{
+"t": "A finished agreement to sign",
+"ok": false
+},
+{
+"t": "Nothing. Listen only",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which point belongs in the first agreement with the Ministry of Health?",
+"why": "Referral must be agreed before the first home visit, or the first sick child found has nowhere to go.",
+"opts": [
+{
+"t": "Where sick children and women in danger are referred",
+"ok": true
+},
+{
+"t": "The price of tablets",
+"ok": false
+},
+{
+"t": "The names of all households",
+"ok": false
+},
+{
+"t": "The date of the final party",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "In Kenya, how did the project answer the Ministry's doubt about its mortality figures?",
+"why": "Figures that a partner has helped to collect are figures the partner believes.",
+"opts": [
+{
+"t": "It took Ministry staff from door to door to see for themselves",
+"ok": true
+},
+{
+"t": "It stopped counting deaths",
+"ok": false
+},
+{
+"t": "It changed its figures",
+"ok": false
+},
+{
+"t": "It complained to the funder",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "What does the account of mosquito nets in Liberia show?",
+"why": "With the Ministry team's consent, nets went first to households where children slept without one. The Ministry's program later adopted the method.",
+"opts": [
+{
+"t": "Census data shared with a government team can be used at once, and wins support",
+"ok": true
+},
+{
+"t": "Nets should not be given out",
+"ok": false
+},
+{
+"t": "A census is only for the project's own use",
+"ok": false
+},
+{
+"t": "Government teams should be kept away from project data",
+"ok": false
+}
+],
+"lesson": "m06-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "Which contribution is it fair to ask of a village?",
+"paths": [
+"M",
+"N"
+],
+"why": "Each partner gives what it is able to give. A community gives people and occasional labor. No arrangement may put a charge between a poor family and care.",
+"opts": [
+{
+"t": "Volunteers, and labor for a few days on a shared task",
+"ok": true
+},
+{
+"t": "A fee from each mother when her child is sick",
+"ok": false
+},
+{
+"t": "Weekly unpaid labor for five years",
+"ok": false
+},
+{
+"t": "The salary of the supervisor",
+"ok": false
+}
+],
+"lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "\"The council will support the project.\" What is wrong with this as an agreement?",
+"paths": [
+"M",
+"N"
+],
+"why": "A contribution should be written down with what is given, how often, and for how long.",
+"opts": [
+{
+"t": "It is not specific: it does not say what, how much, or for how long",
+"ok": true
+},
+{
+"t": "Councils may not support health projects",
+"ok": false
+},
+{
+"t": "It is too generous",
+"ok": false
+},
+{
+"t": "Nothing is wrong with it",
+"ok": false
+}
+],
+"lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "A yearly cost is covered by a promise from one official. What is the risk?",
+"paths": [
+"M",
+"N"
+],
+"why": "Costs that return every year should rest with a body that has a yearly budget, and be written into it.",
+"opts": [
+{
+"t": "The promise may end when the official moves",
+"ok": true
+},
+{
+"t": "The cost will double",
+"ok": false
+},
+{
+"t": "The official will ask for the data",
+"ok": false
+},
+{
+"t": "There is no risk",
+"ok": false
+}
+],
+"lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "An arrangement saves the project money by charging each woman who gives birth at the center. What should the manager do?",
+"paths": [
+"M",
+"N"
+],
+"why": "An arrangement that puts a barrier between the poorest families and care should be refused, however much it saves.",
+"opts": [
+{
+"t": "Refuse it, because it keeps the poorest women away",
+"ok": true
+},
+{
+"t": "Accept it, because it saves money",
+"ok": false
+},
+{
+"t": "Accept it for the first year only",
+"ok": false
+},
+{
+"t": "Charge only women from other villages",
+"ok": false
+}
+],
+"lesson": "m06-l3"
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "Why show each partner's contribution in reports, even when no money changes hands?",
+"paths": [
+"M",
+"N"
+],
+"why": "Recognition keeps partners giving. It also shows what the project depends on.",
+"opts": [
+{
+"t": "So that it is recognized, and so that everyone knows what would be lost if it stopped",
+"ok": true
+},
+{
+"t": "To make the budget look larger",
+"ok": false
+},
+{
+"t": "Because the funder forbids anything else",
+"ok": false
+},
+{
+"t": "It should not be shown",
+"ok": false
+}
+],
+"lesson": "m06-l3"
 }
 ]

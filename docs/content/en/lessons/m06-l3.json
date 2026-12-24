@@ -1,0 +1,769 @@
+{
+"id": "m06-l3",
+"comps": [
+"6.4",
+"6.5"
+],
+"sources": [
+"Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4 (pp. 21 to 25): a separate agreement with the Ministry of Health; the presentation for officials (health figures, service network, access, the CBIO approach); what local players can contribute; firm commitments of funding based on realistic budgets.",
+"CBIO Lecture Transcripts, Lecture 05, 32:35 to 36:43 (KIKOP, Kenya): the Ministry of Health's doubt about the project's mortality figures, taking Ministry staff from door to door, and involving the government from the first day.",
+"Working paper on CBIO (Perry and others, draft of 27 September 2026), as used in Module 2 and Module 3: Montero, Bolivia, funded by the town government, the Ministry of Health and local income; Kisii County, Kenya, where the Ministry of Health provides about a third of the project's support and government facilities serve as the birthing centers; Nimba County, Liberia, run with a local hospital.",
+"Ira Stollak, \"Feedback and takeaways for asynchronous training\": the account of mosquito nets in Liberia, where a Ministry of Health team used the project's fresh census.",
+"\"Community Birthing Center: definition and description\" (Stollak, 2018), section 7: communities as partners who help design, build and manage a center; a memorandum of understanding.",
+"CBIO Lecture Transcripts, Lecture 03 (Ari Johnson): fees at the point of care keep the poorest families away.",
+"CBIO+ Project Budget Calculator: support in kind shown as a note.",
+"Tom Davis's notes of 20 November 2026: Mario Valdez advises that community entry needs more lessons where cost-sharing is involved."
+],
+"unverified": [
+"Cost-sharing has almost no written source. The six tests for judging an arrangement (within each partner's means, no barrier for the poorest, written down, lasting, recognized, a plan if it stops) were written for this lesson from the principles in the sources. For review by Mario Valdez and Ira Stollak.",
+"The list of what to agree with the Ministry of Health at the start (permission and area, referral, roles of government staff, what CHWs may do, sharing of data, supervision and training, review dates) was assembled for this lesson. The manual says an agreement with the Ministry is usual and does not list its contents.",
+"The cost-sharing scenario is invented."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome and recap",
+"points": [
+"Last lesson: the first meetings with the community",
+"This lesson: the Ministry of Health and other partners",
+"What to agree at the start",
+"How to judge an offer to share costs"
+],
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"nar": "In the last lesson you prepared and led the first meetings with a community, answered its concerns honestly, and learned how staff ask permission at each door.\nThe community is one partner. This lesson is about the others. The most important is the government health service, which this course calls the Ministry of Health. You will learn what to agree with it at the start and what each side brings. You will look at other partners, such as local government, hospitals and other organizations. And you will learn how to judge an offer to share costs, so that the arrangement is fair and can last.\nThe section on sharing costs rests on fewer written sources than most of this course. Managers should discuss it with experienced colleagues."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "The district health officer does not believe the project's figures on newborn deaths. What should the manager do?",
+"why": "This happened in Kenya. The project took Ministry of Health staff with it from house to house, and they saw for themselves. Figures that a partner has helped to collect are figures the partner believes.",
+"opts": [
+{
+"t": "Invite district staff to come from door to door with the project and see how deaths are found and reviewed",
+"ok": true
+},
+{
+"t": "Publish the figures in a newspaper",
+"ok": false
+},
+{
+"t": "Stop registering deaths, to avoid conflict",
+"ok": false
+},
+{
+"t": "Lower the figures to match the district's records",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Try this first.\nA project has registered every birth and death for a year. It finds that many more newborn babies are dying than the district's records show. The manager takes the figures to the district health officer. The officer does not believe them. What should the manager do?"
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Why the Ministry of Health comes first",
+"points": [
+"Involve the government at every step from the first day",
+"The project will not be there for ever",
+"A partner, not a visitor to be informed at the end"
+],
+"visual": {
+"type": "steps",
+"args": [
+"It receives the people you refer ; It decides what CHWs may do ; It is the most likely long-term home for the work ; It can use your data, and correct you"
+]
+},
+"nar": "Module 3 gave three reasons for involving the Ministry of Health from the start. Here they are again, with a fourth.\nOne. The health service receives the people you refer. A sick child found at a home visit goes to a government facility. If the facility was not part of the planning, the referral fails.\nTwo. The government sets the rules. It decides what a CHW may do, which forms count, and who may work in its facilities.\nThree. The government is the most likely long-term home for the work. The Kenya team puts it this way. We might not be there for ever, and they need to continue. If the government is involved, it can also take the approach to other areas. In Montero, Bolivia, the program came to be paid for by the town government, the Ministry of Health and local income. In Kisii County, Kenya, the Ministry provides about a third of the project's support.\nFour. The government can use your information, and it can correct you when you drift.\nThe Kenya team's advice is short. Involve the government at every step, from day one.\nNote one thing about the word \"involve\". It does not mean handing over decisions. It does not mean sending a report at the end. It means meeting before the work begins, agreeing who does what, sharing information regularly, and inviting government staff into training, field work and reviews."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "What to bring to the district office",
+"points": [
+"The health situation, in simple figures and pictures",
+"A map of services and of how far families live from them",
+"What you propose, step by step",
+"What you ask of the health service, and what you offer it"
+],
+"visual": {
+"type": "icon",
+"args": [
+"chart ; clinic"
+]
+},
+"nar": "The first meeting with the district health office is different from the meeting with a village assembly. The manual describes what to prepare.\nBring the health situation. Show the main figures for the area: deaths, births attended by trained staff, and immunization. If figures for the area do not exist, use those for the region or the country, and say so. The manual advises showing them as simple pictures and percentages.\nBring a map of the services. Show the health facilities, what each one offers, and how patients are referred from one to the next. Show how far the communities are from each facility, and the roads between them.\nBring your proposal. Explain the cycle of CBIO plus. Explain the census, the baseline, and the registration of births and deaths. Explain the home visits and why they are aimed first at families at highest risk. Explain Care Groups if you plan to use them. Explain the part the community plays.\nThen say what you ask of the health service, and what you offer in return. You offer a list of every household, up-to-date figures on births and deaths, trained workers who refer patients early, and families who use services sooner.\nAsk for the officer's views before you ask for agreement. District staff know the area. They often know why earlier efforts failed."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "What to agree at the start",
+"points": [
+"Agree these points before field work begins",
+"Write them down",
+"The last lesson of this module covers the written agreement"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Permission, and the area to be served ; How referrals will work ; What government staff will do ; What CHWs may do ; How data will be shared ; Who supervises and who trains ; When you will review progress together"
+]
+},
+"nar": "What should be agreed with the Ministry of Health before field work begins? The manual says a separate agreement with the Ministry is usual. Here are seven points to settle.\nOne. Permission, and the area. Which communities will the project serve? Is any other program already working there?\nTwo. Referrals. To which facility is a sick child or a woman in danger sent? How is the facility told? What does it send back?\nThree. The part of government staff. Will facility nurses supervise CHWs? Will district staff join the census or the review of deaths? How much of their time is this?\nFour. What CHWs may do. May they give any treatment? Which forms must they use? If the country already has CHWs or volunteers, how does the project work with them?\nFive. Data. Which figures will the project give the district, and how often? Will project data enter the government's records?\nSix. Supervision and training. Who supervises whom? Will district staff be trained with project staff?\nSeven. Review. On what dates will the two sides sit together and look at progress?\nEach point decides something that will otherwise be argued about later. Write the answers down. The last lesson of this module shows what a written agreement contains."
+},
+{
+"id": "s06",
+"sec": "teach",
+"title": "Share the work, and the data",
+"points": [
+"Take government staff into the field with you",
+"Give them data they can use at once",
+"Shared figures are believed"
+],
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; register"
+]
+},
+"nar": "An agreement on paper is the start. Partnership is built in the field.\nThe Kenya project met doubt at the beginning. The district's own records showed few newborn deaths. The project's house-to-house count showed about three times as many. The health officials could not believe it. So the project invited Ministry staff to walk from door to door with its workers while deaths were being reviewed. They saw the families and heard the accounts. After that the figures were accepted. The Kenya team calls this the power of data that can be checked.\nIra Stollak tells of a day in Liberia. A project team had just finished a practice census of one village. By chance, a Ministry of Health team arrived to give out mosquito nets. Their plan was one net for each household, and there were not enough. The project's census had recorded the sleeping places in each house and whether each had a net. With the Ministry team's consent, the nets went first to the households where children slept without one. Later the Ministry's malaria program adopted this way of giving out nets.\nBoth accounts teach the same thing. Give your government partners something they can use this week. Take them with you when you collect it. They will then defend the work as partly their own."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Other partners",
+"visual": {
+"type": "icon",
+"args": [
+"group ; handshake"
+]
+},
+"table": [
+[
+"Partner",
+"What it may bring"
+],
+[
+"Local government",
+"Funds, permission, a place to meet, transport"
+],
+[
+"A hospital",
+"A place to refer emergencies, clinical training, supervision"
+],
+[
+"Other organizations",
+"Experience of the area, shared training, services you do not offer"
+],
+[
+"Churches, mosques, schools, local groups",
+"Trust, volunteers, a way to reach families"
+],
+[
+"The Alliance",
+"Technical support, tools, checks on quality"
+]
+],
+"nar": "Other partners matter too. Go back to the list of people and groups you made in the first lesson of this module, and ask what each could bring.\nLocal government may bring funds, permission, a place to meet, or transport. In Montero the town government became one of the bodies that paid for the program.\nA hospital receives emergencies. It may also train and supervise. The project in Nimba County, Liberia, was run together with a local hospital.\nOther organizations working in the area know what has been tried. They may share training, or offer services you do not, such as clean water or help with farming. Meet them early. Two organizations that count the same households without speaking to each other waste the community's patience.\nChurches, mosques, schools and local groups are trusted. They can help you find volunteers and reach families.\nThe Impact Global Health Alliance supports organizations that use CBIO plus, with technical advice, tools and checks on quality.\nFor each partner, be as clear as you were with the community. Say what you propose, what you ask, and what you can and cannot offer. Then write down what was agreed."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Sharing costs: who can give what",
+"visual": {
+"type": "icon",
+"args": [
+"scale ; handshake"
+]
+},
+"table": [
+[
+"Partner",
+"Examples of what it has contributed"
+],
+[
+"Ministry of Health",
+"Salaries of nurses and facility staff, facilities, medicines, supervision"
+],
+[
+"Local government",
+"Funds from its own budget"
+],
+[
+"The community",
+"Volunteers, labor and local materials, food for volunteers at community events, help with maps and house numbers"
+],
+[
+"Your organization",
+"Paid field staff, training, equipment, surveys"
+]
+],
+"nar": "A CBIO plus project is rarely paid for by one body. The costs are shared. Sharing is good for the project. A partner who contributes has a reason to care whether the work succeeds, and to keep it going.\nEach partner gives what it is able to give.\nThe Ministry of Health may give the salaries of nurses and facility staff, the use of its buildings, medicines and supervision. In Kenya, government facilities serve as the birthing centers.\nLocal government may give funds from its own budget.\nThe community gives people above all: volunteers, guides and members of committees. The manual also lists food for volunteers during community activities, and help with making maps and numbering houses. In Guatemala, communities gave labor and local materials to build their birthing centers, and they help to manage them.\nYour organization usually gives the paid field staff, training, equipment and surveys.\nIn Module 5 you saw how the Budget Calculator records this. Support that is given without payment is shown as a note beside the budget, so that every partner's part can be seen.\nOne rule comes before any arrangement. The manual says firm commitments of funding, based on realistic budgets, are essential. A partnership cannot be built on money that has only been hoped for."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Six tests of a fair arrangement",
+"points": [
+"Fair: each gives what it is able to give",
+"Lasting: yearly costs rest with a body that has a yearly budget",
+"Never a barrier between the poorest families and care"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Is each contribution within that partner's means? ; Does it keep any family from care? ; Is it written down and specific? ; Will it last beyond the grant? ; Is every contribution recognized? ; What happens if one partner stops?"
+]
+},
+"nar": "How do you judge an offer to share costs? Here are six tests. They were written for this course, and your own experience should add to them.\nOne. Is each contribution within that partner's means? A village can give labor for a few days. It cannot give it every week for five years.\nTwo. Does the arrangement keep any family from care? Module 1 told how fees at the clinic door kept the poorest families away. A contribution asked of the whole community must never become a charge on a mother at the moment her child is sick.\nThree. Is it written down, and specific? \"The council will support the project\" is a wish. \"The council will pay for fuel for the ambulance, each month, for three years\" is an agreement.\nFour. Will it last beyond the grant? Costs that come every year should move, step by step, to a body that has a budget every year. A promise that depends on one official may end when that official moves.\nFive. Is every contribution recognized? Thank each partner in public, and show its contribution in your reports. A partner whose gift goes unseen gives once.\nSix. What happens if one partner stops? Decide beforehand which activity would be protected, and who would be told.\nAn arrangement that passes these tests is fair, and it can last. One that fails the second test should be refused, however much it saves."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Practice: what goes into the first agreement?",
+"acts": [
+{
+"type": "sort",
+"comp": [
+"6.4"
+],
+"q": "Agree it with the Ministry of Health before field work starts, or later?",
+"why": "Area, referral, the scope of CHWs' work, data and review dates decide how the two sides work together. They are agreed first.",
+"cats": [
+"Before field work starts",
+"Can wait"
+],
+"items": [
+[
+"Which communities the project will serve",
+0
+],
+[
+"Where sick children and women in danger are referred",
+0
+],
+[
+"What CHWs are allowed to do",
+0
+],
+[
+"Which figures the project gives the district, and how often",
+0
+],
+[
+"Dates for reviewing progress together",
+0
+],
+[
+"The design of the certificate for volunteers",
+1
+],
+[
+"The title of the final report",
+1
+],
+[
+"The color of the CHWs' shirts",
+1
+]
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "What does it mean to \"involve\" the Ministry of Health?",
+"why": "Involvement is continuous and practical. It is neither a report at the end nor a handing over of control.",
+"opts": [
+{
+"t": "Meet before the work begins, agree who does what, share information regularly, and invite its staff into training, field work and reviews",
+"ok": true
+},
+{
+"t": "Send the final report when the project ends",
+"ok": false
+},
+{
+"t": "Hand over every decision",
+"ok": false
+},
+{
+"t": "Ask for a signature and nothing more",
+"ok": false
+}
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"nar": "Sort each item. Is it something to agree with the Ministry of Health before field work starts, or something that can wait?"
+},
+{
+"id": "s11",
+"sec": "practice",
+"title": "Practice: judge an offer",
+"acts": [
+{
+"type": "scen",
+"comp": [
+"6.5"
+],
+"q": "An offer from the town council",
+"paths": [
+"M"
+],
+"why": "",
+"nodes": {
+"start": {
+"id": "start",
+"ctx": "Your project will support a small government health center so that women can give birth there day and night. The town council wants to help. The chairman makes an offer.",
+"who": "Council chairman",
+"say": "\"We have no money this year. But we can ask every woman who gives birth there to pay a small fee. That will cover the night guard and the fuel.\"",
+"ch": [
+[
+"Accept. Any contribution is welcome",
+"fee"
+],
+[
+"Thank him, explain that a fee at the door keeps the poorest women away, and ask what the council could give from its own budget or in kind",
+"ask"
+],
+[
+"Refuse and say the project will pay for everything itself",
+"alone"
+]
+]
+},
+"fee": {
+"id": "fee",
+"end": "bad",
+"title": "The poorest women stay at home",
+"text": "Within months the women who most need the center give birth at home, as before. The fee is small. For a family with nothing, it is enough to decide the matter. The arrangement fails the second test."
+},
+"alone": {
+"id": "alone",
+"end": "bad",
+"title": "The council has no part in the center",
+"text": "The center opens. When the grant ends, nobody else has ever paid for the guard or the fuel, and nobody takes them on."
+},
+"ask": {
+"id": "ask",
+"ctx": "He thinks about it",
+"who": "Council chairman",
+"say": "\"We could give the guard from our own staff. And next year we may put fuel in the budget. I cannot promise it.\"",
+"ch": [
+[
+"Write that fuel will be paid by the council from next year",
+"wish"
+],
+[
+"Agree the guard in writing now, pay for fuel from the project this year, and set a date to return to the council about next year's budget",
+"staged"
+]
+]
+},
+"wish": {
+"id": "wish",
+"end": "bad",
+"title": "A hope written as a fact",
+"text": "Next year the council's budget has no line for fuel. Your plan assumed it. The ambulance stands still."
+},
+"staged": {
+"id": "staged",
+"end": "good",
+"title": "Fair, written, and moving toward lasting",
+"text": "The council gives what it can give now, in writing. No woman pays at the door. The yearly cost is planned to move to a body with a yearly budget, and you have a date to follow it up."
+}
+}
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"scale"
+]
+},
+"nar": "This practice is for managers. Read the case and choose."
+},
+{
+"id": "s12",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if the district health officer is replaced?",
+"a": "Visit the new officer in the first weeks. Bring the written agreement and your latest figures. Offer a visit to the field. An agreement made with an office lasts longer than one made with a person, and it still needs a relationship."
+},
+{
+"q": "What if the government already has CHWs in your area?",
+"a": "Work with them. Ask the district how the project's workers and the government's workers will share tasks, and avoid two sets of workers visiting the same homes with different messages."
+},
+{
+"q": "What if a partner wants its name on the project in return for very little?",
+"a": "Recognize real contributions generously. Be accurate about who did what. Agree in writing how the project will be described."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"nar": "Here are three situations that arise with partners."
+},
+{
+"id": "s13",
+"sec": "check",
+"title": "Knowledge check",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "When should the Ministry of Health first be involved?",
+"why": "The Kenya team's advice is to involve the government at every step from day one.",
+"opts": [
+{
+"t": "From the first day, before field work begins",
+"ok": true
+},
+{
+"t": "After the census",
+"ok": false
+},
+{
+"t": "When the first report is ready",
+"ok": false
+},
+{
+"t": "When the grant ends",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which is a reason to involve the Ministry of Health from the start?",
+"why": "The health service receives referrals, sets the rules for CHWs, can use the data, and is the most likely long-term home for the work.",
+"opts": [
+{
+"t": "It is the most likely body to carry the work on when the project ends",
+"ok": true
+},
+{
+"t": "It will pay all the costs",
+"ok": false
+},
+{
+"t": "It will do the census for you",
+"ok": false
+},
+{
+"t": "It is required by the funder only",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "What should you bring to the first meeting with the district health office?",
+"why": "The manual advises showing the health situation in simple figures, the service network and access, and the proposed approach. Then ask for the officer's views.",
+"opts": [
+{
+"t": "Health figures for the area, a map of services and distances, and a clear proposal",
+"ok": true
+},
+{
+"t": "Only a letter from your funder",
+"ok": false
+},
+{
+"t": "A finished agreement to sign",
+"ok": false
+},
+{
+"t": "Nothing. Listen only",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "Which point belongs in the first agreement with the Ministry of Health?",
+"why": "Referral must be agreed before the first home visit, or the first sick child found has nowhere to go.",
+"opts": [
+{
+"t": "Where sick children and women in danger are referred",
+"ok": true
+},
+{
+"t": "The price of tablets",
+"ok": false
+},
+{
+"t": "The names of all households",
+"ok": false
+},
+{
+"t": "The date of the final party",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "In Kenya, how did the project answer the Ministry's doubt about its mortality figures?",
+"why": "Figures that a partner has helped to collect are figures the partner believes.",
+"opts": [
+{
+"t": "It took Ministry staff from door to door to see for themselves",
+"ok": true
+},
+{
+"t": "It stopped counting deaths",
+"ok": false
+},
+{
+"t": "It changed its figures",
+"ok": false
+},
+{
+"t": "It complained to the funder",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.4"
+],
+"q": "What does the account of mosquito nets in Liberia show?",
+"why": "With the Ministry team's consent, nets went first to households where children slept without one. The Ministry's program later adopted the method.",
+"opts": [
+{
+"t": "Census data shared with a government team can be used at once, and wins support",
+"ok": true
+},
+{
+"t": "Nets should not be given out",
+"ok": false
+},
+{
+"t": "A census is only for the project's own use",
+"ok": false
+},
+{
+"t": "Government teams should be kept away from project data",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "Which contribution is it fair to ask of a village?",
+"paths": [
+"M"
+],
+"why": "Each partner gives what it is able to give. A community gives people and occasional labor. No arrangement may put a charge between a poor family and care.",
+"opts": [
+{
+"t": "Volunteers, and labor for a few days on a shared task",
+"ok": true
+},
+{
+"t": "A fee from each mother when her child is sick",
+"ok": false
+},
+{
+"t": "Weekly unpaid labor for five years",
+"ok": false
+},
+{
+"t": "The salary of the supervisor",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "\"The council will support the project.\" What is wrong with this as an agreement?",
+"paths": [
+"M"
+],
+"why": "A contribution should be written down with what is given, how often, and for how long.",
+"opts": [
+{
+"t": "It is not specific: it does not say what, how much, or for how long",
+"ok": true
+},
+{
+"t": "Councils may not support health projects",
+"ok": false
+},
+{
+"t": "It is too generous",
+"ok": false
+},
+{
+"t": "Nothing is wrong with it",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "A yearly cost is covered by a promise from one official. What is the risk?",
+"paths": [
+"M"
+],
+"why": "Costs that return every year should rest with a body that has a yearly budget, and be written into it.",
+"opts": [
+{
+"t": "The promise may end when the official moves",
+"ok": true
+},
+{
+"t": "The cost will double",
+"ok": false
+},
+{
+"t": "The official will ask for the data",
+"ok": false
+},
+{
+"t": "There is no risk",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "An arrangement saves the project money by charging each woman who gives birth at the center. What should the manager do?",
+"paths": [
+"M"
+],
+"why": "An arrangement that puts a barrier between the poorest families and care should be refused, however much it saves.",
+"opts": [
+{
+"t": "Refuse it, because it keeps the poorest women away",
+"ok": true
+},
+{
+"t": "Accept it, because it saves money",
+"ok": false
+},
+{
+"t": "Accept it for the first year only",
+"ok": false
+},
+{
+"t": "Charge only women from other villages",
+"ok": false
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.5"
+],
+"q": "Why show each partner's contribution in reports, even when no money changes hands?",
+"paths": [
+"M"
+],
+"why": "Recognition keeps partners giving. It also shows what the project depends on.",
+"opts": [
+{
+"t": "So that it is recognized, and so that everyone knows what would be lost if it stopped",
+"ok": true
+},
+{
+"t": "To make the budget look larger",
+"ok": false
+},
+{
+"t": "Because the funder forbids anything else",
+"ok": false
+},
+{
+"t": "It should not be shown",
+"ok": false
+}
+]
+}
+],
+"draw": 5,
+"nar": "Answer five questions. You need four correct to pass. If you try again, you will see different questions."
+},
+{
+"id": "s14",
+"sec": "jobaid",
+"title": "Job aid",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"nar": "The job aid for Module 6 has the seven points to agree with the Ministry of Health and the six tests of a fair arrangement for sharing costs.\nIn the last lesson of this module you will learn what a written agreement contains, and how community health committees are formed and what they do."
+}
+],
+"module": 6,
+"title": "Working with the Ministry of Health, partnerships and cost-sharing",
+"paths": [
+"M",
+"N"
+],
+"kind": "std",
+"words": 1820
+}

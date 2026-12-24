@@ -521,7 +521,11 @@
 "N"
 ],
 "kind": "std",
-"built": false
+"built": true,
+"slides": 14,
+"words": 1820,
+"audio": [],
+"bankModule": 6
 },
 {
 "id": "m06-l4",
@@ -1633,5 +1637,5 @@
 ]
 }
 ],
-"version": "f49750cafa"
+"version": "98f0c692c9"
 }

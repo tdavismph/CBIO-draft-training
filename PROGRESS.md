@@ -81,7 +81,7 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 |---|---|---|---|---|
 | m06-l1 | Building trust before the work begins | M N | checked | none |
 | m06-l2 | First meetings with community leaders and members | M N | checked | none |
-| m06-l3 | Working with the Ministry of Health, partnerships and cost-sharing | M N | not started | none |
+| m06-l3 | Working with the Ministry of Health, partnerships and cost-sharing | M N | checked | none |
 | m06-l4 | Written agreements and health committees | M N | not started | none |
 | m06-c1 | Entering a community with respect | C | not started | none |
 
