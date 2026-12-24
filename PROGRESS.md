@@ -16,7 +16,7 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 5. Lesson player and course shell | done |  |
 | Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | done | m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16 |
 | Step 7. All modules | done | all 21 modules built and checked: 61 manager and nurse lessons, 17 CHW lessons, 7 unit tests, the final assessment, plans, job aids, study guides, six role-play kits and the supervised practice checklists. The optional values lesson is tracked below |
-| Step 7a. Narration | in progress | narrated: Level 1 (12 lessons) and all 17 CHW lessons. Level 2 and Level 3 manager lessons are being narrated in module order. Procedure in tools/NARRATION.md |
+| Step 7a. Narration | done | all 79 lessons have recorded narration, one file per slide. Level 1 and CHW lessons were recorded slide by slide; manager lessons from Module 5 on were recorded in passages and cut at the pauses (DECISIONS 37 and 38). No recording has been listened to. Credits used: see tools/narration-runs.md |
 | Step 7b. Eight virtual site visit clips | done | eight clips built (tools/build_clips.py); each is 2 to 3 minutes, about 5 to 6 MB |
 | Step 8. Checks on the whole course | done | whole-course checks pass (qa/whole-course-check.md). Independent review of five random lessons done; findings and fixes in qa/independent-review.md. Checks are rerun after each later change |
 | Step 9. Hand over | in progress | README.md and REVIEW-NEEDED.md written; they are updated as narration and clips proceed |
@@ -105,9 +105,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m08-l1 | Why count deaths, and the retrospective mortality study | M | checked | none |
-| m08-l2 | Calculating baseline child mortality rates by hand | M | checked | none |
-| m08-l3 | Using the rates: expected deaths and what the baseline can show | M | checked | none |
+| m08-l1 | Why count deaths, and the retrospective mortality study | M | checked | all 16 slides |
+| m08-l2 | Calculating baseline child mortality rates by hand | M | checked | all 12 slides |
+| m08-l3 | Using the rates: expected deaths and what the baseline can show | M | checked | all 13 slides |
 
 ### Module 9: Interventions and plan (Level 2)
 
@@ -115,9 +115,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m09-l1 | Choosing the first interventions | M N | checked | none |
-| m09-l2 | Setting indicators | M N | checked | none |
-| m09-l3 | Writing the implementation plan | M N | checked | none |
+| m09-l1 | Choosing the first interventions | M N | checked | all 14 slides |
+| m09-l2 | Setting indicators | M N | checked | all 12 slides |
+| m09-l3 | Writing the implementation plan | M N | checked | all 14 slides |
 
 ### Module 10: KPC survey (Level 2)
 
@@ -125,10 +125,10 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut3
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m10-l1 | What a KPC survey is and when to do it | M | checked | none |
-| m10-l2 | Sampling and the questionnaire | M | checked | none |
-| m10-l3 | Planning and budgeting a KPC survey | M | checked | none |
-| m10-l4 | Reading KPC results and using them | M | checked | none |
+| m10-l1 | What a KPC survey is and when to do it | M | checked | all 12 slides |
+| m10-l2 | Sampling and the questionnaire | M | checked | all 13 slides |
+| m10-l3 | Planning and budgeting a KPC survey | M | checked | all 13 slides |
+| m10-l4 | Reading KPC results and using them | M | checked | all 13 slides |
 
 ### Module 13: Vital events (Level 2)
 
@@ -136,9 +136,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m13-l1 | The vital events registry: births, deaths and pregnancies | M N | checked | none |
-| m13-l2 | Finding and reporting every vital event | M N | checked | none |
-| m13-l3 | Verbal autopsy: learning from each death | M N | checked | none |
+| m13-l1 | The vital events registry: births, deaths and pregnancies | M N | checked | all 12 slides |
+| m13-l2 | Finding and reporting every vital event | M N | checked | all 13 slides |
+| m13-l3 | Verbal autopsy: learning from each death | M N | checked | all 13 slides |
 | m13-c1 | Reporting pregnancies, births and deaths | C | checked | all 13 slides |
 | m13-c2 | When a family has lost a child or a mother | C | checked | all 14 slides |
 
@@ -148,8 +148,8 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut4
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m14-l1 | The routine home visit system | M N | checked | none |
-| m14-l2 | Priority contact with high-risk households | M N | checked | none |
+| m14-l1 | The routine home visit system | M N | checked | all 13 slides |
+| m14-l2 | Priority contact with high-risk households | M N | checked | all 14 slides |
 | m14-c1 | The steps of a home visit | C | checked | all 13 slides |
 | m14-c2 | Danger signs and referral | C | checked | all 13 slides |
 | m14-c3 | Your due list in the register | C | checked | all 13 slides |
@@ -160,8 +160,8 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m17-l1 | Supportive supervision | M N | checked | none |
-| m17-l2 | Quality checklists: scoring and feedback | M N | checked | none |
+| m17-l1 | Supportive supervision | M N | checked | all 13 slides |
+| m17-l2 | Quality checklists: scoring and feedback | M N | checked | all 14 slides |
 
 ### Module 18: Data review (Level 2)
 
@@ -169,8 +169,8 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m18-l1 | Reviewing births and deaths: the mortality review meeting | M N | checked | none |
-| m18-l2 | Reading coverage data and deciding what to change | M N | checked | none |
+| m18-l1 | Reviewing births and deaths: the mortality review meeting | M N | checked | all 15 slides |
+| m18-l2 | Reading coverage data and deciding what to change | M N | checked | all 14 slides |
 | m18-c1 | Using your own numbers | C | checked | all 13 slides |
 
 ### Module 19: Sustainability (Level 2)
@@ -179,8 +179,8 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut5
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m19-l1 | Sustainability and handover to the Ministry of Health | M | checked | none |
-| m19-l2 | Data protection and the final evaluation | M | checked | none |
+| m19-l1 | Sustainability and handover to the Ministry of Health | M | checked | all 13 slides |
+| m19-l2 | Data protection and the final evaluation | M | checked | all 14 slides |
 
 ### Module 20: Final assessment (Level 2)
 
@@ -188,7 +188,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: draws from all bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m20-l1 | Final assessment for managers, nurses and supervisors | M N | checked | none |
+| m20-l1 | Final assessment for managers, nurses and supervisors | M N | checked | all 6 slides |
 | m20-c1 | Final check for CHWs | C | checked | all 5 slides |
 
 ### Module 11: Barrier Analysis (Level 3, optional)
@@ -197,10 +197,10 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m11-l1 | What Barrier Analysis is and when to use it | M N | checked | none |
-| m11-l2 | The behavior statement and the questionnaire | M N | checked | none |
-| m11-l3 | Interviewing and coding responses | M N | checked | none |
-| m11-l4 | Finding significant determinants and using the results | M N | checked | none |
+| m11-l1 | What Barrier Analysis is and when to use it | M N | checked | all 12 slides |
+| m11-l2 | The behavior statement and the questionnaire | M N | checked | all 12 slides |
+| m11-l3 | Interviewing and coding responses | M N | checked | all 11 slides |
+| m11-l4 | Finding significant determinants and using the results | M N | checked | all 12 slides |
 
 ### Module 12: Positive Deviance Inquiry (Level 3, optional)
 
@@ -208,7 +208,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m12-l1 | Positive Deviance Inquiry | M | checked | none |
+| m12-l1 | Positive Deviance Inquiry | M | checked | all 12 slides |
 
 ### Module 15: Care Groups (Level 3, optional)
 
@@ -216,14 +216,14 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut6
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m15-l1 | What a Care Group is, and the Care Group criteria | M N | checked | none |
-| m15-l2 | Forming groups and the numbering system | M N | checked | none |
-| m15-l3 | Roles, and what keeps volunteers motivated | M N | checked | none |
-| m15-l4 | Lesson design and Care Group meetings | M N | checked | none |
-| m15-l5 | Home visits by Care Group Volunteers | M N | checked | none |
-| m15-l6 | Supervision and quality checklists | M N | checked | none |
-| m15-l7 | Registers and reports | M N | checked | none |
-| m15-l8 | Sustaining Care Groups | M N | checked | none |
+| m15-l1 | What a Care Group is, and the Care Group criteria | M N | checked | all 12 slides |
+| m15-l2 | Forming groups and the numbering system | M N | checked | all 12 slides |
+| m15-l3 | Roles, and what keeps volunteers motivated | M N | checked | all 12 slides |
+| m15-l4 | Lesson design and Care Group meetings | M N | checked | all 12 slides |
+| m15-l5 | Home visits by Care Group Volunteers | M N | checked | all 12 slides |
+| m15-l6 | Supervision and quality checklists | M N | checked | all 12 slides |
+| m15-l7 | Registers and reports | M N | checked | all 12 slides |
+| m15-l8 | Sustaining Care Groups | M N | checked | all 12 slides |
 | m15-c1 | What a Care Group is and your part in it | C | checked | all 13 slides |
 | m15-c2 | Leading a Care Group lesson | C | checked | all 13 slides |
 | m15-c3 | Supporting your Care Group Volunteers | C | checked | all 13 slides |
@@ -234,11 +234,11 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut7
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m16-l1 | Maternal and newborn deaths and their local causes | M N | checked | none |
-| m16-l2 | Respectful maternity care | M N | checked | none |
-| m16-l3 | Assessing the local situation | M N | checked | none |
-| m16-l4 | Models: the Casa Materna and upgrading a Ministry of Health clinic | M N | checked | none |
-| m16-l5 | Partnerships and a local plan | M N | checked | none |
+| m16-l1 | Maternal and newborn deaths and their local causes | M N | checked | all 12 slides |
+| m16-l2 | Respectful maternity care | M N | checked | all 12 slides |
+| m16-l3 | Assessing the local situation | M N | checked | all 12 slides |
+| m16-l4 | Models: the Casa Materna and upgrading a Ministry of Health clinic | M N | checked | all 12 slides |
+| m16-l5 | Partnerships and a local plan | M N | checked | all 13 slides |
 | m16-c1 | Helping every woman reach a safe place to give birth | C | checked | all 13 slides |
 
 ## Other pieces

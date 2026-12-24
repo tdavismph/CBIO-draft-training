@@ -38,11 +38,11 @@ Every lesson has source notes on its last slide ("Sources"), with the statements
 Voice: ElevenLabs `eleven_multilingual_v2`, "Richard - Calm Ghanaian Professional". One file for each slide, one take for each slide. The script and date of every file are in `docs/audio/en/manifest.json`. The procedure is in `tools/NARRATION.md`.
 
 <!-- narration:start -->
-Recorded narration: **38 of 79 lessons**.
+Recorded narration: **79 of 79 lessons**.
 
-- With recorded audio: m01-l1, m01-l2, m01-l3, m01-c1, m02-l1, m02-l2, m03-l1, m03-l2, m03-l3, m04-l1, m04-l2, m04-c1, m05-l1, m05-l2, m05-l3, m06-l1, m06-l2, m06-l3, m06-l4, m06-c1, m07-l1, m07-l2, m07-l3, m07-l4, m07-c1, m07-c2, m07-c3, m13-c1, m13-c2, m14-c1, m14-c2, m14-c3, m15-c1, m15-c2, m15-c3, m16-c1, m18-c1, m20-c1.
+- With recorded audio: m01-l1, m01-l2, m01-l3, m01-c1, m02-l1, m02-l2, m03-l1, m03-l2, m03-l3, m04-l1, m04-l2, m04-c1, m05-l1, m05-l2, m05-l3, m06-l1, m06-l2, m06-l3, m06-l4, m06-c1, m07-l1, m07-l2, m07-l3, m07-l4, m07-c1, m07-c2, m07-c3, m08-l1, m08-l2, m08-l3, m09-l1, m09-l2, m09-l3, m10-l1, m10-l2, m10-l3, m10-l4, m11-l1, m11-l2, m11-l3, m11-l4, m12-l1, m13-l1, m13-l2, m13-l3, m13-c1, m13-c2, m14-l1, m14-l2, m14-c1, m14-c2, m14-c3, m15-l1, m15-l2, m15-l3, m15-l4, m15-l5, m15-l6, m15-l7, m15-l8, m15-c1, m15-c2, m15-c3, m16-l1, m16-l2, m16-l3, m16-l4, m16-l5, m16-c1, m17-l1, m17-l2, m18-l1, m18-l2, m18-c1, m19-l1, m19-l2, m20-l1, m20-c1, values.
 - Partly recorded: none.
-- Without recorded audio (the text is shown, and a button reads it with the device's own voice): m08-l1, m08-l2, m08-l3, m09-l1, m09-l2, m09-l3, m10-l1, m10-l2, m10-l3, m10-l4, m11-l1, m11-l2, m11-l3, m11-l4, m12-l1, m13-l1, m13-l2, m13-l3, m14-l1, m14-l2, m15-l1, m15-l2, m15-l3, m15-l4, m15-l5, m15-l6, m15-l7, m15-l8, m16-l1, m16-l2, m16-l3, m16-l4, m16-l5, m17-l1, m17-l2, m18-l1, m18-l2, m19-l1, m19-l2, m20-l1, values.
+- Without recorded audio (the text is shown, and a button reads it with the device's own voice): none.
 <!-- narration:end -->
 
 Narration follows the order in the brief: Level 1, every CHW lesson, Level 2 in module order, then Level 3. It stops when 50,000 ElevenLabs credits remain.

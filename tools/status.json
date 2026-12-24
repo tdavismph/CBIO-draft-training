@@ -31,7 +31,7 @@
  },
  "m08-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m01-c1": {
   "status": "checked",
@@ -109,8 +109,8 @@
   "status": "checked"
  },
  "step7a": {
-  "status": "in progress",
-  "note": "narrated: Level 1 (12 lessons) and all 17 CHW lessons. Level 2 and Level 3 manager lessons are being narrated in module order. Procedure in tools/NARRATION.md"
+  "status": "done",
+  "note": "all 79 lessons have recorded narration, one file per slide. Level 1 and CHW lessons were recorded slide by slide; manager lessons from Module 5 on were recorded in passages and cut at the pauses (DECISIONS 37 and 38). No recording has been listened to. Credits used: see tools/narration-runs.md"
  },
  "m05-l1": {
   "status": "checked",
@@ -199,11 +199,11 @@
  },
  "m08-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 16 slides"
  },
  "m08-l3": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "mod08": {
   "plan": "done",
@@ -213,15 +213,15 @@
  },
  "m09-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 14 slides"
  },
  "m09-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m09-l3": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 14 slides"
  },
  "mod09": {
   "plan": "done",
@@ -231,19 +231,19 @@
  },
  "m10-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m10-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "m10-l3": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "m10-l4": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "mod10": {
   "plan": "done",
@@ -256,15 +256,15 @@
  },
  "m13-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m13-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "m13-l3": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "m13-c1": {
   "status": "checked",
@@ -282,11 +282,11 @@
  },
  "m14-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "m14-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 14 slides"
  },
  "m14-c1": {
   "status": "checked",
@@ -311,11 +311,11 @@
  },
  "m17-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "m17-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 14 slides"
  },
  "mod17": {
   "plan": "done",
@@ -325,11 +325,11 @@
  },
  "m18-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 15 slides"
  },
  "m18-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 14 slides"
  },
  "m18-c1": {
   "status": "checked",
@@ -343,11 +343,11 @@
  },
  "m19-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "m19-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 14 slides"
  },
  "mod19": {
   "plan": "done",
@@ -360,7 +360,7 @@
  },
  "m20-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 6 slides"
  },
  "m20-c1": {
   "status": "checked",
@@ -374,19 +374,19 @@
  },
  "m11-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m11-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m11-l3": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 11 slides"
  },
  "m11-l4": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "mod11": {
   "plan": "done",
@@ -396,7 +396,7 @@
  },
  "m12-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "mod12": {
   "plan": "done",
@@ -406,35 +406,35 @@
  },
  "m15-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m15-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m15-l3": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m15-l4": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m15-l5": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m15-l6": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m15-l7": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m15-l8": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m15-c1": {
   "status": "checked",
@@ -459,23 +459,23 @@
  },
  "m16-l1": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m16-l2": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m16-l3": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m16-l4": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "m16-l5": {
   "status": "checked",
-  "narration": "none"
+  "narration": "all 13 slides"
  },
  "m16-c1": {
   "status": "checked",
@@ -493,7 +493,7 @@
  "values": {
   "status": "checked",
   "note": "built from the essay; includes a faith section; not scored",
-  "narration": "none"
+  "narration": "all 12 slides"
  },
  "step8": {
   "status": "done",
