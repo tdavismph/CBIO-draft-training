@@ -1,0 +1,255 @@
+comps: 7.3, 7.4, 7.5, 7.6
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 5 (pp. 29 to 35): the purpose of the census; "everyone counts, and everyone is counted"; the five tasks; the family card and its contents; dates of birth and the calendar of local events; the interview sequence; whom to interview; documents; the rule for residents; review of forms each day; the age groups for tabulation.
+source: Donna Sillan, CBIO Methodology Trainer's Guide (2004), Module 2, Session B: ask whether each member lives in the home or is visiting; return later or the next day if nobody is home; the section on deaths and illnesses in the past year.
+source: CBIO+ MCH Register user manual (version 0.57, 16 December 2026), sections 3.1, 3.4, 7.1 and 7.2: the census pair, the three answers on permission, what was found at the door, call-backs, and the contents of the census form.
+source: Handover note of 22 December 2026: the scope of the census is a choice for each project (every household member, or only pregnant women and children under 24 months); teach both. The study of past child deaths is taught in Module 8.
+source: CBIO Lecture Transcripts, Lecture 05, 34:15 (KIKOP, Kenya): families who move in and out; Henry Perry's advice to register newcomers after six months.
+unverified: The comparison of what each census scope allows a project to measure was reasoned for this lesson from the contents of the two forms. No source compares them. For review.
+unverified: The lesson says both scopes visit every household, and that the narrower scope still counts the people in each household. This follows the Register's census form. A project using paper forms with the narrower scope might do otherwise.
+unverified: The six-month rule for newcomers is advice given to one project. The manual says each project sets its own rule from how much people move.
+unverified: The scenario on choosing a scope is invented.
+unverified: The competency framework cites a census form and a census supervisory checklist from the CBIO Library. Their text could not be read in this build, and the lesson uses the 2005 manual and the Register manual instead.
+
+== intro | Welcome and recap
+V: icon | guide
+* The map is drawn and the houses are numbered
+* This lesson: the census itself
+* Its scope, its form and the interview
+* What to do when things do not go to plan
+N: The map is drawn and each house has its number. Now the team goes to every door.
+A census is a visit to every household to record who lives there. The manual gives its purpose. The census enrolls a defined population. It gives the program a full list of the people it serves. From that list come the totals against which everything else is measured: how many children should be immunized, how many women are pregnant, how many deaths there were for every thousand births.
+The manual also states the principle behind it. Everyone counts, and everyone is counted.
+In this lesson you will compare two ways of setting the scope of a census. You will learn what the form asks, how the interview is carried out, and what to do with the problems every team meets: nobody home, a refusal, two families in one house, a person who is only visiting.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A project will work only with pregnant women and children under two. To save time, the manager proposes that the census teams skip every house where the neighbors say there is no pregnant woman and no small child. What is wrong with this?
+MCQ[7.3]: A manager proposes to skip houses that neighbors say have no pregnant woman or small child. What is wrong?
++ Neighbors can be mistaken, early pregnancies are not known, and the project loses its count of all households and people
+- Nothing. It saves time
+- Those houses should be visited only at night
+- The neighbors should be paid for the information
+! A census goes to every door. A woman may be pregnant and not yet have told anyone. A baby may have arrived last week. And without a count of every household and every person, the project has no totals to measure against. A census can ask less at some houses. It cannot skip them.
+
+== teach | The census in five tasks
+V: steps | Plan the work ; Train the teams and their supervisors ; Map the area and number the houses ; Gather the information, house by house ; Add up the results
+* The first three are done before any interview
+* This lesson covers the fourth
+* The next lesson covers planning, checking and adding up
+N: The manual divides the census into five tasks.
+One. Plan the work: who will do it, when, at what time of day, and with what forms.
+Two. Train the teams and their supervisors.
+Three. Map the area and number the houses. You have done this in the last two lessons.
+Four. Gather the information, house by house.
+Five. Add up the results, so that the figures can be used.
+Before any of this, the manual asks for meetings with the community to explain the purpose. In Module 6 you learned how. It adds one point. The question of informed consent should be discussed and settled with the local leaders before the work goes ahead. Informed consent means a family agrees after it has understood what is asked and why.
+The census can be carried out by health workers, by community members, by students, or by others who can read and write. The Kenya team advises using guides from the community with every team.
+The manual expects the mapping, numbering and census together to take about one month in a project of ordinary size.
+
+== teach | Two ways to set the scope
+V: compare | Every member of every household: Each person listed by name, age and sex; A full picture of the population; Any age group can be served later; A longer interview at each house || Pregnant women and children under two listed: Every house still visited and its people counted; Only pregnant women and young children listed by name; A short interview; Other age groups cannot be followed without going back
+* Both go to every door
+* They differ in whom they list by name
+* The choice belongs to each project
+N: How much should the census record? This course teaches two scopes. The choice between them belongs to each project.
+In the first, every member of every household is listed: name, date of birth, sex and relationship to the head of the household. This is the family card described in the CBIO manual.
+In the second, the team still goes to every door and still counts the people in every household. It lists by name only the pregnant women and the children under twenty-four months. These are the people the home visits and Care Groups will serve. The census form in the CBIO-MCH-Register works this way.
+What does each allow? This comparison was reasoned for the course and is marked for review.
+The full listing gives a picture of the whole population by age and sex. It gives a total for any group you may later wish to serve: children under five, women of childbearing age, or adults at risk of high blood pressure. When priorities change, the list is already there.
+The narrower listing is much quicker at each house. It gives the number of households and people, and the women and young children to enroll. It still asks about births and deaths in recent years, so a starting death rate can be worked out. It does not let you follow people of other ages by name. If the project later adds services for older children or adults, the team must go back to every house.
+
+== teach | What the form asks
+V: icon | register ; family
+| On every form | On a full family card, also | On the Register's form, also |
+| House number or location | Each member's name and relationship to the head | Number of people of all ages |
+| Village | Date of birth and sex of each member | Number of women aged 15 to 49 |
+| Head of household | Occupation and schooling | Whether the health facility is more than one hour away |
+| Pregnant women and young children | Immunization of children | Short risk questions for each pregnant woman and each child under two |
+| Births and deaths in recent years | | Children born alive, stillbirths, and deaths in the last five years |
+N: What does a census form ask?
+Every form begins with where the house is: its number or recorded location, and the village. Then the name of the head of the household.
+A full family card, as the manual describes it, then lists every member: name, relationship to the head, date of birth, sex, occupation and schooling. For children it records immunizations. The manual allows other items if a project needs them, such as the source of water or the kind of floor.
+The census form in the Register is shorter. It records the number of people of all ages in the household, the number of women aged fifteen to forty-nine, and whether the health facility is more than one hour away. It then adds each pregnant woman and each child under twenty-four months, with a few short questions about risk for each one. Last, it asks about the past five years: how many children were born alive, how many were stillborn, whether any woman died in pregnancy, in childbirth or in the six weeks after, and each child born alive who has died.
+The manual gives a warning that applies to both. Do not collect more than you will use, and do not record things that go out of date quickly. A child's weight belongs on a growth card, not on the census form.
+Whatever form you use, translate it and try it in a few households before the census begins.
+
+== teach | Dates of birth, and who is a resident
+V: icon | calendar ; family
+* Ask for a card or certificate, and copy the date from it
+* If the date is unknown, use a calendar of local events
+* Decide beforehand who counts as a resident, and apply the rule the same way everywhere
+N: Two questions need special care.
+The first is the date of birth. Much depends on it. A child under two is enrolled. A child a little older is not. A wrong date puts a child in the wrong group.
+The manual says to ask for documents that identify each person, and to check dates, ages and names against them. Examples are a birth certificate, a child's health card or an identity card. Copy the date from the document.
+If there is no document and the mother does not know the date, use a calendar of local events. This is a list of events that everyone in the area remembers, with their dates: a national holiday, a drought, a flood, an election. Ask whether the child was born before or after each event, and narrow the date down. Prepare this calendar with the leaders before the census.
+The second question is who counts as a resident. The trainer's guide says to ask of each person: does this person live here, or is this person visiting?
+The manual says each project should set its rule beforehand, from how much people move in the area. Where people move a great deal, the period that makes someone a resident should be shorter. Where people seldom move, it should be longer. The Kenya project was advised to register newcomers once they had stayed six months.
+What matters most is that every team applies the same rule. A visitor who is not counted still receives care if care is needed.
+
+== teach | The interview, step by step
+V: steps | Greet, and introduce yourselves ; Explain the purpose, and that answers are kept in confidence ; Ask whether the household agrees ; Ask for cards and certificates ; Ask the questions and fill in the form ; Check the form before you leave ; Thank the family
+* Speak with the head of the family, or another adult who knows the household
+* Ask for agreement before any question
+* Check the form at the door, not at the office
+N: Here is the interview in seven steps.
+One. Greet the family and introduce yourselves, as you learned in Module 6.
+Two. Explain the purpose of the census. Say that the answers are kept in confidence and used only for planning health work. The manual advises training teams in proper greetings and manners, so that families are not afraid their answers will be used for taxes or anything else.
+Three. Ask whether the household agrees. In the Register this question has three answers. Yes: the census is completed and a worker may visit later. Census only: the census is completed, and the household receives no later visits. No: nothing about the family is recorded, and the house is counted as a refusal.
+Four. Ask for cards and certificates.
+Five. Ask the questions and fill in the form as you go. Speak with the head of the family where possible. If not, speak with another adult who can give reliable information.
+Six. Check the form before you leave. Is every line filled in? Do the ages fit the dates? It is easy to ask again at the door. It is costly to come back.
+Seven. Thank the family. Say what will happen next, and when someone may visit again.
+Teams work in pairs. One person speaks with the family while the other records, or marks the number on the house.
+
+== teach | Questions about births and deaths
+V: icon | heart ; family
+* These questions touch grief
+* Ask them plainly and kindly, and give the family time
+* Module 8 teaches how the answers are used
+N: Most census questions are easy to answer. A few are not. The form asks about babies who were born and about children and mothers who have died.
+For a family, this is not information. It is the worst day of their lives. Train every team for this part.
+Ask the questions plainly, in the words families use. Do not hurry. If a mother weeps, stop writing and wait. Say that you are sorry for her loss. Ask whether she is willing to go on.
+Explain why you ask. The program wants to learn why children and mothers die in this place, so that fewer die. Remind the family that it may decline any question.
+Be careful with one distinction. A baby who was born alive, even for a few minutes, and then died, is counted as a live birth and as a death. A baby who showed no sign of life at birth is a stillbirth. Families may not use these words in the way a health worker does. Ask gently what happened: did the baby cry, move or breathe?
+This course follows a rule set for it. When a household reports the death of a child under the age the project has set, the team fills in a second, short form about that death. Module 8 teaches that form and how a starting death rate is worked out. Module 13 teaches the longer interview that is held after a death during the project.
+
+== teach | When things do not go to plan
+V: icon | warning ; house
+| What the team finds | What it does |
+| Nobody home | Notes the house for a call-back and returns at another time of day |
+| Only children at home | Does not interview. Asks when an adult will be home |
+| An adult who cannot talk now, or is too ill | Agrees a time to return |
+| No language in common | Returns with someone who speaks the language |
+| The family refuses | Thanks them, records a refusal and tells the supervisor |
+| Empty, or not a home | Records it, so the building is accounted for |
+N: No census goes entirely to plan. The Register lists what a team may find at a door, and each has an answer.
+Nobody is home. Note the house for a call-back, and return at a different time of day. Ask a neighbor when the family is usually there. The Register keeps a list of houses to visit again.
+Only children are home. Do not interview a child. Ask when an adult will return.
+An adult is home and cannot talk now, or the only adult is too ill to answer. Agree a time to come back.
+There is no language in common. Return with a person who speaks the family's language. Do not guess at answers.
+The family refuses. Thank them and leave. Record the refusal and tell the supervisor. A leader or a member of the health committee may speak with them later.
+The building is empty, or is not a home. Record that, so that every building on the map is accounted for.
+There are also problems inside the house. If two families live there, give each its own record, with the same number and a different letter. If a person is visiting, apply your rule for residents.
+Keep count of the call-backs and close every one. The houses that are hardest to reach often hold the families who most need to be found.
+
+== practice | Practice: which scope?
+V: icon | scale
+N: Read the case and choose a scope for the census. There is room for judgment. The feedback explains the reasoning.
+SCEN[7.3]: Which scope for this project?
+# start: A project will begin with home visits and Care Groups for pregnant women and children under two. The district health officer hopes to add blood pressure checks for adults within three years. The team has five weeks for the census. :: Supervisor :: "Do we list everyone in every house, or only pregnant women and young children?"
+> List only pregnant women and children under two, and count the people in each household -> narrow
+> List every member of every household -> full
+> Visit only the houses with a pregnant woman or young child -> skip
+# skip (bad): The census is no longer a census :: Houses are missed, early pregnancies are missed, and there is no count of households or people. Every later figure rests on a list with holes in it.
+# narrow (good): Quick, and enough for the first three years :: The team finishes on time and has what it needs to enroll women and children and to work out a starting death rate. You should tell the district officer plainly that adults are counted and not listed. When blood pressure checks are added, the team will have to return to every house.
+# full (good): Slower, and ready for what comes next :: Each interview takes longer, and five weeks may not be enough without more teams. In return, the project has a list of every adult when blood pressure checks begin, and a full picture of the population by age and sex. If the plan for adults is firm, this is the stronger choice.
+
+== practice | Practice: the interview and its problems
+V: icon | question
+N: Put the steps of the interview in order. Then match each problem to what the team should do.
+ORDER[7.5]: Put the steps of the census interview in order.
+1. Greet the family and introduce yourselves
+2. Explain the purpose and that answers are kept in confidence
+3. Ask whether the household agrees
+4. Ask for cards and certificates
+5. Ask the questions and fill in the form
+6. Check the form before leaving
+7. Thank the family
+! Agreement comes before any question. The form is checked at the door, while the family is still there to ask.
+MATCH[7.6]: Match each problem to what the team should do.
+Nobody is home => Note a call-back and return at another time of day
+Only a ten-year-old is at home => Ask when an adult will be back, and return then
+Two families share the house => Give each its own record, with the same number and a different letter
+A cousin is staying for two weeks => Apply the rule for residents. A visitor is not listed
+The mother does not know her baby's date of birth => Ask for the health card. If there is none, use the calendar of local events
+The family says no => Thank them, record a refusal and tell the supervisor
+! Each problem has a set answer. Teams that learn these before the census lose less time and make fewer mistakes at the door.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three more situations from the field.
+W: What if a family gives different answers from its documents? || Go by the document for dates and names, and ask gently about the difference. A date on a health card is more reliable than memory. Note anything you could not settle and tell the supervisor.
+W: What if a neighbor answers for an absent family? || Do not fill in the form from a neighbor's account. Ask the neighbor only when the family will be home, and return.
+W: What if a family agrees to the census and says it wants no visits afterward? || Record that choice. The household is counted and is not visited. It may change its mind later, and the question is asked again before any first visit.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[7.3]: What do the two census scopes have in common?
++ Both go to every door
+- Both list every person by name
+- Both skip houses without young children
+- Both take one day
+! The scopes differ in whom they list by name. Neither skips a house.
+MCQ[7.3]: What does listing every member of every household allow that the narrower scope does not?
++ Serving any age group later, without going back to every house
+- Enrolling pregnant women
+- Counting households
+- Asking about deaths
+! With every person listed, the project has totals for any group and can follow people of any age.
+MCQ[7.3]: What is the main advantage of listing only pregnant women and children under two?
++ A much shorter interview at each house
+- It needs no map
+- It needs no consent
+- It finds more deaths
+! The narrower scope is quicker. It still counts the people in every household and asks about births and deaths.
+MCQ[7.4]: Which of these does every census form record?
++ Where the house is, and the head of the household
+- The family's income
+- The weight of each child
+- The family's religion
+! Every form begins with the location of the house and the head of the household.
+MCQ[7.4]: On the Register's census form, which people are added one by one?
++ Each pregnant woman and each child under 24 months
+- Every adult
+- Only the head of the household
+- Nobody
+! The form counts all the people in the household and lists pregnant women and children under two.
+MCQ[7.4]: A mother does not know her child's date of birth and has no card. What does the team use?
++ A calendar of local events that people remember
+- The team's best guess from the child's size
+- The date of the census
+- Nothing. The child is left off
+! Asking whether the child was born before or after known events narrows the date.
+MCQ[7.5]: What must happen before the first census question is asked?
++ The purpose is explained and the household is asked whether it agrees
+- The house is photographed
+- The children are weighed
+- The form is signed by the chief
+! Informed consent comes first. A family may agree, agree to the census only, or decline.
+MCQ[7.5]: Whom should the team interview?
++ The head of the family, or another adult who can give reliable information
+- The oldest child
+- A neighbor
+- Whoever answers the door, even a small child
+! Speak with an adult who knows the household. If none is there, return.
+MCQ[7.5]: When should the form be checked for gaps and mistakes?
++ Before the team leaves the house
+- At the end of the project
+- Never
+- Only if the supervisor asks
+! Checking at the door lets the team ask again at once.
+MCQ[7.6]: The team finds only a ten-year-old at home. What does it do?
++ Asks when an adult will be back, and returns then
+- Interviews the child
+- Fills in the form from what it can see
+- Records a refusal
+! A child is not interviewed. The house is noted for a call-back.
+MCQ[7.6]: A baby was born, cried, and died within the hour. How is this recorded?
++ As a live birth and a death
+- As a stillbirth
+- It is not recorded
+- As a miscarriage
+! A baby who showed any sign of life was born alive. The birth and the death are both counted.
+MCQ[7.6]: How should a refusal be handled?
++ Thank the family, record the refusal, and tell the supervisor
+- Return every day until they agree
+- Fill in the form from the neighbors' account
+- Leave the house off the map
+! A refusal is recorded so that the house is accounted for. A leader or committee member may speak with the family later.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 7 has the two scopes side by side, the seven steps of the interview, and the table of problems at the door. The materials for this module include a role play of a census interview for your team.
+In the next lesson you will see how the census is recorded in the CBIO-MCH-Register, how to plan the teams and days, how the work is checked, and how the census is kept up to date.

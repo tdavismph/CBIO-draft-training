@@ -639,5 +639,377 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"7.3"
+],
+"q": "What do the two census scopes have in common?",
+"why": "The scopes differ in whom they list by name. Neither skips a house.",
+"opts": [
+{
+"t": "Both go to every door",
+"ok": true
+},
+{
+"t": "Both list every person by name",
+"ok": false
+},
+{
+"t": "Both skip houses without young children",
+"ok": false
+},
+{
+"t": "Both take one day",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.3"
+],
+"q": "What does listing every member of every household allow that the narrower scope does not?",
+"why": "With every person listed, the project has totals for any group and can follow people of any age.",
+"opts": [
+{
+"t": "Serving any age group later, without going back to every house",
+"ok": true
+},
+{
+"t": "Enrolling pregnant women",
+"ok": false
+},
+{
+"t": "Counting households",
+"ok": false
+},
+{
+"t": "Asking about deaths",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.3"
+],
+"q": "What is the main advantage of listing only pregnant women and children under two?",
+"why": "The narrower scope is quicker. It still counts the people in every household and asks about births and deaths.",
+"opts": [
+{
+"t": "A much shorter interview at each house",
+"ok": true
+},
+{
+"t": "It needs no map",
+"ok": false
+},
+{
+"t": "It needs no consent",
+"ok": false
+},
+{
+"t": "It finds more deaths",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.4"
+],
+"q": "Which of these does every census form record?",
+"why": "Every form begins with the location of the house and the head of the household.",
+"opts": [
+{
+"t": "Where the house is, and the head of the household",
+"ok": true
+},
+{
+"t": "The family's income",
+"ok": false
+},
+{
+"t": "The weight of each child",
+"ok": false
+},
+{
+"t": "The family's religion",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.4"
+],
+"q": "On the Register's census form, which people are added one by one?",
+"why": "The form counts all the people in the household and lists pregnant women and children under two.",
+"opts": [
+{
+"t": "Each pregnant woman and each child under 24 months",
+"ok": true
+},
+{
+"t": "Every adult",
+"ok": false
+},
+{
+"t": "Only the head of the household",
+"ok": false
+},
+{
+"t": "Nobody",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.4"
+],
+"q": "A mother does not know her child's date of birth and has no card. What does the team use?",
+"why": "Asking whether the child was born before or after known events narrows the date.",
+"opts": [
+{
+"t": "A calendar of local events that people remember",
+"ok": true
+},
+{
+"t": "The team's best guess from the child's size",
+"ok": false
+},
+{
+"t": "The date of the census",
+"ok": false
+},
+{
+"t": "Nothing. The child is left off",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "What must happen before the first census question is asked?",
+"why": "Informed consent comes first. A family may agree, agree to the census only, or decline.",
+"opts": [
+{
+"t": "The purpose is explained and the household is asked whether it agrees",
+"ok": true
+},
+{
+"t": "The house is photographed",
+"ok": false
+},
+{
+"t": "The children are weighed",
+"ok": false
+},
+{
+"t": "The form is signed by the chief",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "Whom should the team interview?",
+"why": "Speak with an adult who knows the household. If none is there, return.",
+"opts": [
+{
+"t": "The head of the family, or another adult who can give reliable information",
+"ok": true
+},
+{
+"t": "The oldest child",
+"ok": false
+},
+{
+"t": "A neighbor",
+"ok": false
+},
+{
+"t": "Whoever answers the door, even a small child",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.5"
+],
+"q": "When should the form be checked for gaps and mistakes?",
+"why": "Checking at the door lets the team ask again at once.",
+"opts": [
+{
+"t": "Before the team leaves the house",
+"ok": true
+},
+{
+"t": "At the end of the project",
+"ok": false
+},
+{
+"t": "Never",
+"ok": false
+},
+{
+"t": "Only if the supervisor asks",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "The team finds only a ten-year-old at home. What does it do?",
+"why": "A child is not interviewed. The house is noted for a call-back.",
+"opts": [
+{
+"t": "Asks when an adult will be back, and returns then",
+"ok": true
+},
+{
+"t": "Interviews the child",
+"ok": false
+},
+{
+"t": "Fills in the form from what it can see",
+"ok": false
+},
+{
+"t": "Records a refusal",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "A baby was born, cried, and died within the hour. How is this recorded?",
+"why": "A baby who showed any sign of life was born alive. The birth and the death are both counted.",
+"opts": [
+{
+"t": "As a live birth and a death",
+"ok": true
+},
+{
+"t": "As a stillbirth",
+"ok": false
+},
+{
+"t": "It is not recorded",
+"ok": false
+},
+{
+"t": "As a miscarriage",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.6"
+],
+"q": "How should a refusal be handled?",
+"why": "A refusal is recorded so that the house is accounted for. A leader or committee member may speak with the family later.",
+"opts": [
+{
+"t": "Thank the family, record the refusal, and tell the supervisor",
+"ok": true
+},
+{
+"t": "Return every day until they agree",
+"ok": false
+},
+{
+"t": "Fill in the form from the neighbors' account",
+"ok": false
+},
+{
+"t": "Leave the house off the map",
+"ok": false
+}
+],
+"lesson": "m07-l3",
+"paths": [
+"M",
+"N"
+]
 }
 ]
