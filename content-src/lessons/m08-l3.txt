@@ -169,9 +169,9 @@ CALC[8.4]: An area expects 1,000 births a year. The maternal mortality ratio is 
 ! 1,000 x 300 / 100,000 = 3 deaths.
 MCQ[8.4]: Why does Ira Stollak advise turning a ratio into the number of deaths expected in the area?
 + To make the figure real and concrete for the team
-- To make the figure look larger
-- Because ratios are always wrong
-- To avoid doing verbal autopsies
+- To make the figure look larger to funders
+- Because a ratio is always less exact
+- So that verbal autopsies are not needed
 ! A number of mothers or children expected to die in a year is easier to picture and plan for than a ratio.
 MCQ[8.4]: After one year a program has recorded 15 child deaths. It expected 50 at the baseline rate. What should the manager do first?
 + Check whether deaths are being missed
@@ -193,9 +193,9 @@ MCQ[8.6]: Which deaths are most often left out when families are asked to recall
 ! A baby who lived briefly may be reported as born dead, or not mentioned.
 MCQ[8.6]: A child died at 10 months and the family reports the age as one year. What is the effect?
 + The death is placed in the wrong age group
-- The death is counted twice
-- Nothing changes
-- The birth is no longer counted
+- The death is counted in two age groups
+- No rate or table is changed
+- The birth is left out of the count
 ! The death moves from the infant group to the group aged one to four. The infant rate falls and the other rises.
 MCQ[8.6]: Even when recalled numbers are too weak for an exact rate, what do they still show?
 + The pattern of deaths by age
@@ -205,27 +205,27 @@ MCQ[8.6]: Even when recalled numbers are too weak for an exact rate, what do the
 ! The manual says the data are of great use for the pattern of deaths, even if the numbers are not reliable for an exact rate.
 MCQ[8.7]: Which sentence reports a baseline honestly?
 + "Households reported 54 child deaths among 600 births in the past year, about 90 per 1,000. The true figure may be higher."
-- "The child death rate here is exactly 90."
-- "This area has the worst child death rate in the country."
-- "Our project will cut the rate of 90 by half within a year."
+- "The child death rate here is exactly 90 per 1,000 live births. Our census counted every death in every household of the area."
+- "With 54 child deaths among 600 births, this area has the worst child death rate in the country, and the need is urgent."
+- "Households reported 54 child deaths among 600 births. Our project will cut this rate of 90 by half within one year."
 ! Give the count, the period, the rate as "about", and the caution.
 MCQ[8.7]: Two villages reported 3 and 5 child deaths. May the manager say the second village is worse?
 + No. The numbers are too small to compare
 - Yes. Five is more than three
-- Yes, if the leaders ask
-- Only in a written report
+- Yes, but only if the leaders ask
+- Yes, but only in a written report
 ! With so few deaths, chance alone explains the difference.
 MCQ[8.7]: A rate falls from a recalled baseline of 85 to a registered rate of 60 after one year. What is the most accurate statement?
 + It is a hopeful finding that needs more years and a check for missed deaths
-- It proves the program saved a third of the children
-- It proves the baseline was wrong
-- It shows registration does not work
+- It proves that the program saved almost a third of the children
+- It proves that the recalled baseline was wrong and should be dropped
+- It shows that registration misses deaths and should be stopped
 ! The two figures were measured in different ways, the numbers are small, and other things may have changed.
 MCQ[8.7]: The Ministry doubts the project's baseline. What did the project in Kenya do?
 + Invited Ministry staff to go door to door with its workers
-- Published the figure in a newspaper
-- Changed its figure to match official records
-- Stopped sharing data
+- Published its figure in a national newspaper
+- Changed its figure to match the official records
+- Stopped sharing its data with the Ministry
 ! Data that others can verify for themselves win trust.
 
 == jobaid | Job aid

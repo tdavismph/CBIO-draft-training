@@ -57,15 +57,15 @@
 "ok": true
 },
 {
-"t": "A larger budget",
+"t": "A budget large enough to pay for a national survey",
 "ok": false
 },
 {
-"t": "A promise from the Ministry of Health",
+"t": "A written promise of support from the Ministry of Health",
 "ok": false
 },
 {
-"t": "Nothing. The change will be obvious",
+"t": "Nothing. A change of that size will be obvious to everyone",
 "ok": false
 }
 ]
@@ -310,15 +310,15 @@
 "ok": true
 },
 {
-"t": "Fills in the retrospective mortality form anyway",
+"t": "Fills in the retrospective mortality form anyway, with no entries",
 "ok": false
 },
 {
-"t": "Asks the neighbors whether a child died",
+"t": "Asks the neighbors whether a child of that household has died",
 "ok": false
 },
 {
-"t": "Asks again until a death is reported",
+"t": "Asks the same question again, in case a death was forgotten",
 "ok": false
 }
 ]
@@ -460,15 +460,15 @@
 "ok": true
 },
 {
-"t": "Looking forward to future deaths",
+"t": "Looking forward, to estimate deaths in future years",
 "ok": false
 },
 {
-"t": "A study done by a hospital",
+"t": "A study that is carried out by a hospital's staff",
 "ok": false
 },
 {
-"t": "A study of adults only",
+"t": "A study that looks at the deaths of adults only",
 "ok": false
 }
 ]
@@ -486,15 +486,15 @@
 "ok": true
 },
 {
-"t": "To delay the start of services",
+"t": "To give the staff time to prepare before services begin for families",
 "ok": false
 },
 {
-"t": "To satisfy the tablet supplier",
+"t": "To test the tablets and the register before they are used for services",
 "ok": false
 },
 {
-"t": "To count the staff",
+"t": "To decide how many staff the Ministry of Health should be asked to lend",
 "ok": false
 }
 ]
@@ -512,15 +512,15 @@
 "ok": true
 },
 {
-"t": "It is less accurate than memory",
+"t": "It is less accurate than what families remember of the deaths of past years",
 "ok": false
 },
 {
-"t": "It cannot be done on a tablet",
+"t": "It cannot be done on a tablet, so the figures cannot be added up",
 "ok": false
 },
 {
-"t": "It counts stillbirths as deaths",
+"t": "It counts stillbirths as deaths of children, so the rate is too high",
 "ok": false
 }
 ]
@@ -538,15 +538,15 @@
 "ok": true
 },
 {
-"t": "The child's date of death",
+"t": "The date on which the child died",
 "ok": false
 },
 {
-"t": "The child's age at death",
+"t": "The age of the child at the time of death",
 "ok": false
 },
 {
-"t": "The family's view of the cause",
+"t": "The family's own view of what caused the death",
 "ok": false
 }
 ]
@@ -564,15 +564,15 @@
 "ok": true
 },
 {
-"t": "At every house",
+"t": "At every house in the census, whether or not a child of the household has died in the period",
 "ok": false
 },
 {
-"t": "Only at the end of the project",
+"t": "Only at the end of the project, at houses where a child's death was registered during the project",
 "ok": false
 },
 {
-"t": "Whenever a family is not at home",
+"t": "Whenever a family is not at home, from what the neighbors can tell the census pair about the household",
 "ok": false
 }
 ]
@@ -616,15 +616,15 @@
 "ok": true
 },
 {
-"t": "With a list of diseases to choose from",
+"t": "By reading the family a list of diseases, and asking which one the child had before the death",
 "ok": false
 },
 {
-"t": "With a medical examination",
+"t": "By asking to see the child's health card and any papers from the health facility or the hospital",
 "ok": false
 },
 {
-"t": "With questions about money",
+"t": "By asking the family how far the health facility is, and what the journey and the care would cost",
 "ok": false
 }
 ]
@@ -642,15 +642,15 @@
 "ok": true
 },
 {
-"t": "A medical diagnosis",
+"t": "A medical diagnosis that can be entered in the child's record",
 "ok": false
 },
 {
-"t": "The family's opinion",
+"t": "The family's own opinion, written down as it was given",
 "ok": false
 },
 {
-"t": "A legal finding",
+"t": "A legal finding that is reported to the district office",
 "ok": false
 }
 ]
@@ -694,15 +694,15 @@
 "ok": true
 },
 {
-"t": "Deaths of mothers are not important",
+"t": "Deaths of mothers are a lower priority than deaths of children",
 "ok": false
 },
 {
-"t": "Families refuse to answer",
+"t": "Families refuse to answer questions about a mother's death",
 "ok": false
 },
 {
-"t": "The ratio cannot be calculated at all",
+"t": "The ratio cannot be calculated from deaths and births at all",
 "ok": false
 }
 ]
@@ -720,15 +720,15 @@
 "ok": true
 },
 {
-"t": "A guess",
+"t": "An estimate by the project's own staff, noted as a guess",
 "ok": false
 },
 {
-"t": "The child death rate",
+"t": "The under-five mortality rate found in its own census",
 "ok": false
 },
 {
-"t": "Zero",
+"t": "Zero, until the first death of a mother is registered",
 "ok": false
 }
 ]

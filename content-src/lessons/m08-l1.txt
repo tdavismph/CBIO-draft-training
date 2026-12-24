@@ -28,9 +28,9 @@ N: Try this first.
 A project begins work today. In three years its manager hopes to tell the community and the funder that fewer children are dying. What must the project have, from the very beginning, to be able to say that?
 MCQ[8.1]: A project hopes to show in three years that fewer children are dying. What must it have from the beginning?
 + A measure of child deaths at the start, to compare with later
-- A larger budget
-- A promise from the Ministry of Health
-- Nothing. The change will be obvious
+- A budget large enough to pay for a national survey
+- A written promise of support from the Ministry of Health
+- Nothing. A change of that size will be obvious to everyone
 ! Without a starting figure there is nothing to compare with. The first measure of deaths is called the baseline.
 
 == teach | Why measure deaths at the start
@@ -158,9 +158,9 @@ B: Used for deaths of mothers as well as children
 ! The retrospective form measures where the project starts. The verbal autopsy, taught in Module 13, is used after each death during the project to learn and to act.
 MCQ[8.2]: A census pair has asked a household about births and deaths. No child has died in the period. What does the pair do?
 + Goes on with the census. The retrospective mortality form is not used
-- Fills in the retrospective mortality form anyway
-- Asks the neighbors whether a child died
-- Asks again until a death is reported
+- Fills in the retrospective mortality form anyway, with no entries
+- Asks the neighbors whether a child of that household has died
+- Asks the same question again, in case a death was forgotten
 ! The second form is filled in only when a household reports the death of a child under the age the project has set.
 
 == practice | Practice: at a house where a child has died
@@ -191,33 +191,33 @@ draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 MCQ[8.1]: What does "retrospective" mean in "retrospective mortality study"?
 + Looking back at deaths that have already happened
-- Looking forward to future deaths
-- A study done by a hospital
-- A study of adults only
+- Looking forward, to estimate deaths in future years
+- A study that is carried out by a hospital's staff
+- A study that looks at the deaths of adults only
 ! The study asks about deaths in a past period, at the time of the census.
 MCQ[8.1]: Why does a project measure deaths before it has given any service?
 + To have a starting point, and to learn at what ages and of what causes children die
-- To delay the start of services
-- To satisfy the tablet supplier
-- To count the staff
+- To give the staff time to prepare before services begin for families
+- To test the tablets and the register before they are used for services
+- To decide how many staff the Ministry of Health should be asked to lend
 ! The baseline is the diagnosis. Later rates are compared with it, and it guides what the project works on first.
 MCQ[8.1]: What is the weakness of waiting to register deaths as they happen, as the only measure?
 + It takes a year or more to give a first rate, and the project may already have changed it
-- It is less accurate than memory
-- It cannot be done on a tablet
-- It counts stillbirths as deaths
+- It is less accurate than what families remember of the deaths of past years
+- It cannot be done on a tablet, so the figures cannot be added up
+- It counts stillbirths as deaths of children, so the rate is too high
 ! Registration is the more complete method. It cannot give a figure for the time before the project.
 MCQ[8.1]: Which of these belongs to the verbal autopsy and not to the retrospective mortality form?
 + Questions on how the family sought care and what delayed it
-- The child's date of death
-- The child's age at death
-- The family's view of the cause
+- The date on which the child died
+- The age of the child at the time of death
+- The family's own view of what caused the death
 ! The verbal autopsy, taught in Module 13, also follows the path to care. The retrospective form gives a first picture of ages and likely causes.
 MCQ[8.2]: When is the retrospective mortality form filled in?
 + During the census, only when a household reports the death of a child under the age the project has set
-- At every house
-- Only at the end of the project
-- Whenever a family is not at home
+- At every house in the census, whether or not a child of the household has died in the period
+- Only at the end of the project, at houses where a child's death was registered during the project
+- Whenever a family is not at home, from what the neighbors can tell the census pair about the household
 ! Every household is asked about births and deaths. The second form is used only where a child's death is reported.
 MCQ[8.2]: How many retrospective mortality forms are filled in for a household where two young children died in the period?
 + Two, one for each child
@@ -227,15 +227,15 @@ MCQ[8.2]: How many retrospective mortality forms are filled in for a household w
 ! There is one form for each child who died.
 MCQ[8.2]: How does section two of the form begin?
 + By asking the family to tell what happened in their own words, with only the prompt "Was there anything else?"
-- With a list of diseases to choose from
-- With a medical examination
-- With questions about money
+- By reading the family a list of diseases, and asking which one the child had before the death
+- By asking to see the child's health card and any papers from the health facility or the hospital
+- By asking the family how far the health facility is, and what the journey and the care would cost
 ! The family's own account comes first. Items are ticked afterward, and three direct questions follow.
 MCQ[8.2]: The interviewer writes up to three suspected causes of death. What is this?
 + A trained interviewer's judgment, useful as a pattern over many deaths
-- A medical diagnosis
-- The family's opinion
-- A legal finding
+- A medical diagnosis that can be entered in the child's record
+- The family's own opinion, written down as it was given
+- A legal finding that is reported to the district office
 ! For one child it proves nothing. Added up over many deaths, it shows which causes are most common.
 MCQ[8.2]: A mother says her child died because of a curse. What does the interviewer write?
 + What the mother said, in her words
@@ -245,15 +245,15 @@ MCQ[8.2]: A mother says her child died because of a curse. What does the intervi
 ! The form asks what the family believes. The interviewer's own view goes in a different place on the form.
 MCQ[8.5]: Why does the census not give a baseline maternal mortality ratio?
 + Deaths of mothers are too few in one project area to give a steady figure
-- Deaths of mothers are not important
-- Families refuse to answer
-- The ratio cannot be calculated at all
+- Deaths of mothers are a lower priority than deaths of children
+- Families refuse to answer questions about a mother's death
+- The ratio cannot be calculated from deaths and births at all
 ! With four or five deaths a year, one more or one fewer changes the ratio greatly. Each death is still recorded and, during the project, reviewed.
 MCQ[8.5]: What should a project use as a starting figure for deaths of mothers?
 + The ratio for its region or country from a national survey, with its source named
-- A guess
-- The child death rate
-- Zero
+- An estimate by the project's own staff, noted as a guess
+- The under-five mortality rate found in its own census
+- Zero, until the first death of a mother is registered
 ! A regional or national ratio, clearly labeled, is more honest than a local ratio built on a handful of deaths.
 MCQ[8.5]: The maternal mortality ratio is counted for every 100,000 live births, and child rates for every 1,000. Why?
 + Deaths of mothers happen far less often than deaths of children
