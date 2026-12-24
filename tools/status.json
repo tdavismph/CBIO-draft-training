@@ -4,8 +4,8 @@
   "note": "see first message; Drive via connector only"
  },
  "step1": {
-  "status": "in progress",
-  "note": "index written; reading continues module by module"
+  "status": "done",
+  "note": "index of project documents and library; what was read, read in part or not read is in sources/ and in each lesson's source notes"
  },
  "step2": {
   "status": "done",
@@ -51,8 +51,8 @@
   "bank": "done"
  },
  "step7": {
-  "status": "in progress",
-  "note": "Level 1 complete. Level 2: Modules 5, 6 and 7 complete with unit test 2; m08-l2 built earlier as a pilot. Next: Module 8 (m08-l1, m08-l3, plan, job aid, study guide)"
+  "status": "done",
+  "note": "all 21 modules built and checked: 61 manager and nurse lessons, 17 CHW lessons, 7 unit tests, the final assessment, plans, job aids, study guides, six role-play kits and the supervised practice checklists. The optional values lesson is tracked below"
  },
  "m02-l1": {
   "status": "checked",
@@ -109,7 +109,7 @@
  },
  "step7a": {
   "status": "in progress",
-  "note": "Level 1 narrated (12 lessons, 169 slides). Not yet narrated: Modules 5, 6, 7 and m08-l2. Procedure in tools/NARRATION.md"
+  "note": "narrated: Level 1 (12 lessons) and CHW lessons m06-c1, m07-c1 to c3, m13-c1, m13-c2, m14-c1 to c3, m18-c1, m20-c1. Not yet narrated: CHW lessons m15-c1 to c3 and m16-c1; all Level 2 and Level 3 manager lessons. Procedure in tools/NARRATION.md"
  },
  "m05-l1": {
   "status": "checked"

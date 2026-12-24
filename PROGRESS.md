@@ -9,14 +9,14 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step | Status | Note |
 |---|---|---|
 | Step 0. Checks | done | see first message; Drive via connector only |
-| Step 1. Source index | in progress | index written; reading continues module by module |
+| Step 1. Source index | done | index of project documents and library; what was read, read in part or not read is in sources/ and in each lesson's source notes |
 | Step 2. Competency framework and assessment plan | done | framework 142 competencies; assessment plan |
 | Step 3. Transcript and activity mapping | done | 78 lessons mapped; 24 marked thin |
 | Step 4. Glossary, lesson template and style sheet | done |  |
 | Step 5. Lesson player and course shell | done |  |
 | Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | done | m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16 |
-| Step 7. All modules | in progress | Level 1 complete. Level 2: Modules 5, 6 and 7 complete with unit test 2; m08-l2 built earlier as a pilot. Next: Module 8 (m08-l1, m08-l3, plan, job aid, study guide) |
-| Step 7a. Narration | in progress | Level 1 narrated (12 lessons, 169 slides). Not yet narrated: Modules 5, 6, 7 and m08-l2. Procedure in tools/NARRATION.md |
+| Step 7. All modules | done | all 21 modules built and checked: 61 manager and nurse lessons, 17 CHW lessons, 7 unit tests, the final assessment, plans, job aids, study guides, six role-play kits and the supervised practice checklists. The optional values lesson is tracked below |
+| Step 7a. Narration | in progress | narrated: Level 1 (12 lessons) and CHW lessons m06-c1, m07-c1 to c3, m13-c1, m13-c2, m14-c1 to c3, m18-c1, m20-c1. Not yet narrated: CHW lessons m15-c1 to c3 and m16-c1; all Level 2 and Level 3 manager lessons. Procedure in tools/NARRATION.md |
 | Step 7b. Eight virtual site visit clips | not started |  |
 | Step 8. Checks on the whole course | not started |  |
 | Step 9. Hand over | not started |  |
