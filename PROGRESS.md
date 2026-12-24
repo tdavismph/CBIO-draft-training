@@ -15,8 +15,8 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 4. Glossary, lesson template and style sheet | done |  |
 | Step 5. Lesson player and course shell | done |  |
 | Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | done | m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16 |
-| Step 7. All modules | in progress | Level 1 complete: Modules 1 to 4 and unit test 1. Next: Module 5 |
-| Step 7a. Narration | in progress | Level 1 narrated (12 lessons, 169 slides, 173 minutes). Later lessons are narrated after they are checked. Runs in progress are noted in .narr/sessions.md (not in the repository) |
+| Step 7. All modules | in progress | Level 1 complete (Modules 1 to 4, unit test 1). Level 2: Modules 5 and 6 complete; m08-l2 built earlier as a pilot. Next: Module 7 |
+| Step 7a. Narration | in progress | Level 1 narrated (12 lessons, 169 slides). Not yet narrated: m05-l1 to l3, m06-l1 to l4, m06-c1, m08-l2. Procedure in tools/NARRATION.md |
 | Step 7b. Eight virtual site visit clips | not started |  |
 | Step 8. Checks on the whole course | not started |  |
 | Step 9. Hand over | not started |  |
@@ -246,5 +246,5 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 | Piece | Status | Note |
 |---|---|---|
 | Optional lesson: the values behind CBIO+ | not started |  |
-| Six role-play kits (printable) | not started |  |
+| Six role-play kits (printable) | in progress | kit 1 (first community meeting) written; kits 2 to 6 follow with their modules |
 | Eight virtual site visit clips | not started |  |

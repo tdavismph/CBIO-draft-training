@@ -52,7 +52,7 @@
  },
  "step7": {
   "status": "in progress",
-  "note": "Level 1 complete: Modules 1 to 4 and unit test 1. Next: Module 5"
+  "note": "Level 1 complete (Modules 1 to 4, unit test 1). Level 2: Modules 5 and 6 complete; m08-l2 built earlier as a pilot. Next: Module 7"
  },
  "m02-l1": {
   "status": "checked",
@@ -109,7 +109,7 @@
  },
  "step7a": {
   "status": "in progress",
-  "note": "Level 1 narrated (12 lessons, 169 slides, 173 minutes). Later lessons are narrated after they are checked. Runs in progress are noted in .narr/sessions.md (not in the repository)"
+  "note": "Level 1 narrated (12 lessons, 169 slides). Not yet narrated: m05-l1 to l3, m06-l1 to l4, m06-c1, m08-l2. Procedure in tools/NARRATION.md"
  },
  "m05-l1": {
   "status": "checked"
@@ -146,5 +146,9 @@
   "jobaid": "done",
   "guide": "done",
   "bank": "done"
+ },
+ "roleplay": {
+  "status": "in progress",
+  "note": "kit 1 (first community meeting) written; kits 2 to 6 follow with their modules"
  }
 }
