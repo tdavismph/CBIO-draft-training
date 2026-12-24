@@ -4,7 +4,7 @@
   "voice_name": "Richard - Calm Ghanaian Professional",
   "model_id": "eleven_multilingual_v2"
  },
- "note": "One file per slide, one take per slide. 'text' is the script sent to the voice.",
+ "note": "One file per slide, one take per slide. 'text' is the script sent to the voice. A file with 'passage' was recorded as part of a passage of several slides and cut at the pause between slides; 'heard' is how closely a transcript of the recording matches the script (1 = every word).",
  "files": {
   "m01-l1/s13.mp3": {
    "text": "Things do not always go as planned in the field. Here are three problems programs meet, with a way to think about each. Open each box to read the answer.",
@@ -2511,6 +2511,416 @@
    "seconds": 47.1,
    "date": "2026-12-24",
    "take": 1
+  },
+  "m05-l1/s01.mp3": {
+   "text": "Welcome to Module 5. This module is for managers.\nIn Module 4 you built a staffing structure for a population. You counted households, CHWs, volunteers and supervisors. This module turns that structure into a budget. You will use a tool made for the purpose, the C-B-I-O plus Budget Calculator.\nThere are three lessons. In this one you learn what makes a C-B-I-O plus budget large or small. In the next you run three scenarios in the calculator. In the third you download the budget as a spreadsheet and adapt it for your own organization.\nYou will not hear prices in these lessons. Prices differ from country to country and from year to year. The calculator holds example prices, and you replace them with your own. What does not change from place to place is the logic. That is what this lesson teaches.",
+   "characters": 805,
+   "seconds": 71.6,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s02.mp3": {
+   "text": "Try this first. A wrong answer costs nothing.\nThink about everything a C-B-I-O plus project pays for over three years. There are the people. There is the census. There is equipment such as tablets and scales. There are meetings, training and supplies. There are surveys. Which of these do you think takes the largest share of the budget?",
+   "characters": 337,
+   "seconds": 29.7,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s03.mp3": {
+   "text": "Ira Stollak has prepared budgets for many C-B-I-O plus projects. He says two things about staff. Staff is always the largest category in the budget. And staff is the hardest limit on what a project can do. That is why C-B-I-O plus relies so much on volunteers.\nThe chart shows the calculator's result for its example project of thirty thousand people over three years. People take nearly six tenths of the budget. Work in the community and yearly running costs take two tenths. This group includes meetings of health committees, refresher training, recognition for volunteers, transport and the office. Equipment takes less than one tenth. So does the census with the rest of the set-up. Technical support and surveys take the rest.\nThese shares come from example prices. Yours will differ. A small project shows a different pattern, because some costs do not shrink with the population. One survey costs much the same for eight communities as for sixty.\nThe lesson for a manager is simple. To understand your budget, look first at your people: how many, at which level, and for how long.",
+   "characters": 1088,
+   "seconds": 92.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s04.mp3": {
+   "text": "The calculator has many inputs. They fall into four groups.\nThe first group is size. How many people live in the area? How many people are in a household, and how many households are in a community? How many births are there each year for every thousand people? These give the number of households, communities and enrolled women.\nThe second group is the ratios you met in Module 4. How many households does one CHW serve? How many communities does one coordinator support? How many enrolled women does one Care Group Volunteer serve, and how many volunteers are in a group? These give the number of people at each level.\nThe third group is the parts of the project. Each can be switched on or off. They include home visits, the census with registration of births and deaths, Care Groups, community birthing centers, health committees, formative research, tablets, and surveys at the start and the end.\nThe fourth group is prices, the length of the project in years, and a reserve for surprises. You will look at these in a moment.\nYou do not need to fill in every figure on the first day. Start with size and ratios. Leave the example prices in place. Then replace the prices that matter most, beginning with pay.",
+   "characters": 1214,
+   "seconds": 109.2,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s05.mp3": {
+   "text": "The calculator works out the number of staff with the steps you learned in Module 4.\nIt divides the population by the people in a household to get households. It divides households by the households for each CHW to get CHWs. It divides communities by the communities for each coordinator to get coordinators. A coordinator in the calculator does the work this course calls supervision.\nIt estimates enrolled women from the number of births. Then it divides enrolled women by the women for each volunteer to get Care Group Volunteers, and divides the volunteers by the size of a group to get Care Groups. At each step it rounds up.\nFor thirty thousand people with the example ratios, the calculator shows six thousand households, sixty CHWs, nine coordinators, two hundred and fifty-seven volunteers and twenty-six Care Groups.\nIn Module 4 you used rounder figures and found two hundred and thirty volunteers in twenty-three groups. The difference comes from the ratio. The calculator's example is nine women for each volunteer. You used ten.\nAlways work out the staff numbers by hand before you trust a tool. If your numbers and the tool's numbers differ, find out why. Usually a ratio was entered differently. Sometimes the plan itself has changed and nobody told the budget.",
+   "characters": 1276,
+   "seconds": 106.9,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p2",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s06.mp3": {
+   "text": "Some costs come once. Others come every year. A manager needs to see the difference, because it decides how the budget is spread over time.\nThe costs that come once are the census and the map, the first training of every level, equipment such as tablets, scales and field kits, the baseline survey, the first formative research, and any building or repair for a birthing center. The calculator places these in the first year.\nThe costs that come every year are salaries and stipends, refresher training and supervision, meetings of health committees, transport, phone airtime, the office, and yearly checks on the quality of data.\nIn the calculator's example, the first year is about half as large again as each later year. If the project includes two birthing centers, the first year is nearly twice a later year.\nTwo things follow. First, a funder who offers the same amount each year has not matched the shape of the work. Ask for more in the first year, or begin smaller. Second, the set-up is an investment. A project that stops after two years has paid for the census, the training and the equipment, and has used them for only a short time. In the example, each year of a five-year project costs less for each person served than each year of a two-year project.",
+   "characters": 1268,
+   "seconds": 109.3,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p2",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s07.mp3": {
+   "text": "The calculator splits the budget by who pays. It has three columns.\nThe first is your own organization. This holds what you pay for from your own funds and grants.\nThe second is the Impact Global Health Alliance. Where the Alliance supports a project, this column holds the technical support, monitoring visits and checks on the evaluation that it provides.\nThe third is support in kind. This means things the project uses without paying for them. Examples are the salary of a government nurse who supervises CHWs, clinical care at a government facility, and medicines supplied by the government. The calculator shows the value of this support as a note. It does not add it to the total, because no money changes hands.\nDo not leave the third column empty because it is not in the total. A funder wants to see what the government contributes. The government wants to see its contribution recognized. And you need to know what you would have to pay for if that support stopped.\nThis matches the three groups of people in Module 4: those you pay, those someone else pays, and those who are not paid.",
+   "characters": 1097,
+   "seconds": 92.6,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s08.mp3": {
+   "text": "Now the fourth group of inputs.\nPrices. Every price in the calculator can be changed. The example prices come from the budgets of Alliance partners and from past proposals. They are planning figures, not quotations. Replace them with local figures. Begin with the prices that are multiplied by many people or many months: stipends, salaries, and the cost of training one person. A small error in a monthly stipend is repeated for every CHW in every month of the project.\nLength. Set the number of years. You have seen that a longer project costs more in total and less for each year of service.\nThe reserve. The calculator adds a small percentage on top of the total. It is called a contingency, which means money kept for costs you cannot foresee. It also covers losses when one currency is exchanged for another. If your grant arrives in one currency and you pay in another, the rate can move against you during the project. The example reserve is four percent. Where prices rise fast or the currency is unstable, set it higher.\nThe calculator also shows the result in your own currency, once you enter the exchange rate.\nOne more figure is useful: the cost for each person in the area for each year. It lets you compare plans of different sizes, and it is the figure funders often ask for.",
+   "characters": 1292,
+   "seconds": 112.0,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s09.mp3": {
+   "text": "First budgets often leave things out. Here are the items to check.\nSurveys. Ira Stollak warns that the baseline and the research that continues afterwards must be in the budget, and that a KPC survey is costly. KPC stands for knowledge, practice and coverage. It is a household survey of what families know and do. Plan one at the start and one at the end. There is a way to make it smaller. If the survey follows the census, households can be chosen at random from the census list. The sample is then smaller than with other methods.\nFormative research. A Barrier Analysis is a short study of why people do or do not practise a behavior. Choose these studies carefully and spread them over the project. Budget for more than one.\nThe census. Treat it as a task with its own small budget: the enumerators, their training and their transport. An enumerator is a person who goes from house to house to collect the census. Do the same for each large task.\nSupervision and refresher training. Supervisors must travel to the field every month, and training is repeated every year. These are easy to cut on paper, and the quality of the work depends on them.\nPer diems, which are daily allowances for staff who travel, and materials that your own organization requires.\nAnd the reserve for exchange-rate losses, if it is not already there.\nThe calculator has lines for most of these. Lesson 3 shows you how to add the ones it does not have.",
+   "characters": 1433,
+   "seconds": 124.2,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s10.mp3": {
+   "text": "Work out the staff for this area by hand, as the calculator would. Round up at each step. In the next lesson you will check your answer in the calculator itself.",
+   "characters": 161,
+   "seconds": 13.1,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s11.mp3": {
+   "text": "A colleague shows you her first budget. Read the list and decide what is missing.",
+   "characters": 81,
+   "seconds": 6.7,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s12.mp3": {
+   "text": "Here are three situations managers meet when they prepare a budget.",
+   "characters": 67,
+   "seconds": 5.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s13.mp3": {
+   "text": "Answer five questions. You need four correct to pass. If you try again, you will see different questions.",
+   "characters": 105,
+   "seconds": 9.2,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l1/s14.mp3": {
+   "text": "The job aid for Module 5 lists the four groups of inputs, the costs that come once and those that come every year, and the items that first budgets leave out.\nIn the next lesson you will open the Budget Calculator and run three scenarios.",
+   "characters": 238,
+   "seconds": 19.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l1-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s01.mp3": {
+   "text": "In the last lesson you learned what drives a C-B-I-O plus budget: the size of the area, the ratios, the parts of the project, prices, the length of the project and the reserve.\nNow you will use the calculator. You will run three scenarios. A scenario is one set of choices that you test to see its result. The first checks the hand count you made in the last lesson. The second is a small pilot project. The third asks you to fit a project to a fixed amount of funding without breaking a quality limit.\nOpen the calculator in a second tab or on a second device, so that you can move between it and this lesson. The button on the next slide opens it.\nI will ask you for numbers of staff, for shares of the budget, and for changes in percent. I will not ask you for amounts of money. Those depend on prices, and you will replace the example prices with your own.",
+   "characters": 860,
+   "seconds": 73.6,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s02.mp3": {
+   "text": "Try this before you open the calculator.\nA project is planned for thirty thousand people. The funder then asks for a plan for eighteen thousand people instead. That is four tenths fewer people. All the ratios and prices stay the same. What happens to the total budget?",
+   "characters": 268,
+   "seconds": 23.5,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s03.mp3": {
+   "text": "Open the calculator with the button on this slide. It opens in a new tab.\nAt the top you can enter the name of your organization, the area, the country, your currency and its exchange rate. You can leave these empty for now.\nNext, choose the project type. This course teaches the first one, Maternal and Child Health and Nutrition. The second type, for projects on high blood pressure, works in the same way with its own inputs.\nThen come the inputs, grouped in cards. You change a figure by typing or by moving its slider. Some cards hold switches that turn a part of the project on or off. A small letter i beside an input opens a short explanation.\nThe results change at once when you change an input.\nAt any time you can press Reset to defaults. This returns every figure to the example. Do this before each scenario in this lesson, so that your answers match.",
+   "characters": 864,
+   "seconds": 76.2,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s04.mp3": {
+   "text": "The calculator shows its results in five panels.\nProgram shape lists the people. It gives the households and communities, the CHWs, the coordinators, the Care Group Volunteers, the Care Groups and the promoters. It also gives the births expected each year. Read this panel first. If the people are wrong, everything after it is wrong.\nBudget by category gives the total for each group of costs: staff, the census and set-up, equipment, community work and running costs, surveys and checks, and technical support. Below these come the reserve and the total.\nBy funder splits the total between your organization and the Alliance. Support in kind is shown as a note.\nBy year shows the first year and each later year.\nUnit costs gives the cost for each person in the area for each year, and for each woman and young child served.\nA sixth panel estimates lives saved. It works only when you enter the present death rates for your area. Treat its result as a rough planning figure. Module 8 teaches how real rates are measured.\nAt the top of the page, three bars show the same split by funder at a glance.",
+   "characters": 1099,
+   "seconds": 97.7,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s05.mp3": {
+   "text": "Scenario one checks the count you made by hand in the last lesson.\nPress Reset to defaults. Then change one input. Set the catchment population to eighteen thousand. The catchment is the area a project serves.\nNow read the Program shape panel. In the last lesson you worked out three thousand six hundred households, thirty-six CHWs, six coordinators, one hundred and fifty-four volunteers and sixteen Care Groups. The panel should show the same numbers.\nThe panel shows one more figure that you did not work out: the promoters. The example setting is two Care Groups for each paid promoter, so sixteen groups need eight promoters. That setting suits promoters who also have other work. Where promoters work only with Care Groups, each can lead five to nine. Where each CHW leads the group in his or her own community, the promoter is the CHW, and you would set the promoter's pay to zero so that it is not counted twice.\nEnter what you read in the boxes below.",
+   "characters": 961,
+   "seconds": 83.5,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p2",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s06.mp3": {
+   "text": "Scenario two is a small pilot. It has twelve thousand people in eight large communities, and it runs for two years. Each community has one CHW, who leads a Care Group of twelve volunteers. One supervisor supports all eight CHWs.\nPress Reset to defaults. Then enter the eight settings in the table. In this scenario the line for the promoter stands for the one supervisor, who supports all eight groups.\nRead the Program shape panel and enter the numbers below.\nThen look at the By year panel. Work out what share of the whole budget falls in the first year. Divide the first year by the total and multiply by one hundred.\nLast, look at Budget by category. Compare the share for staff with the share you saw for the example project.",
+   "characters": 731,
+   "seconds": 66.9,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p2",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s07.mp3": {
+   "text": "Before the third scenario, recall the limits that protect quality. A budget can be made smaller in many ways. Some of them break the method.\nOne. A Care Group Volunteer serves no more than fifteen households. The calculator's slider for this input stops at fifteen.\nTwo. A Care Group has between six and sixteen volunteers.\nThree. Every enrolled woman receives all of her scheduled home visits. If you give each CHW more households, check the workload as you did in Module 4.\nFour. Every supervisor can reach every CHW.\nFive. The project runs long enough. C-B-I-O plus needs at least five years to show its full effect. A plan of two years is a pilot, and it should say so.\nThere is one more limit, which is about knowledge. A project that removes its surveys and its registration of births and deaths can no longer show whether it worked.\nInside these limits, you are free to adjust. Outside them, the saving is false. You pay less, and you no longer have the thing you were paying for.",
+   "characters": 987,
+   "seconds": 93.2,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p2",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s08.mp3": {
+   "text": "Scenario three is the one managers meet most often. Your plan is the example project: thirty thousand people for three years. The funding will cover only about four fifths of it. You must bring the total down by about one fifth.\nPress Reset to defaults and write down the total. Then test each change in the table, one at a time. After each test, press Reset to defaults before the next.\nFor each change, work out the fall in percent. Subtract the new total from the first total. Divide by the first total. Multiply by one hundred.\nThe changes are these. Raise the enrolled women for each volunteer from nine to twelve. Raise them from nine to fifteen. Reduce the population from thirty thousand to twenty-four thousand. Switch off the KPC surveys and the formative research. Shorten the project from three years to two.\nEnter three of your results below. Then decide which plan you would take to the funder.",
+   "characters": 908,
+   "seconds": 79.0,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s09.mp3": {
+   "text": "Look at what the third scenario showed.\nChanging the ratio for volunteers saved little. Volunteers are not paid. Fewer volunteers means fewer promoters, less training and fewer materials, and that is all. Pushing the ratio to its ceiling makes each volunteer's work harder for a small saving. Twelve is a fair middle.\nThe largest real saving came from a smaller area. Module 4 said it in another way: if the structure is more than you can fund, serve a smaller area well. You can expand later, when results bring more funding.\nShortening the project cut the total by nearly three tenths. But each year of service then costs more, and two years is too short to see the full effect.\nSwitching off the surveys and research saved about one percent. For that you would give up the means of knowing whether families changed their practices.\nOther real savings are outside the calculator's sliders. Local prices may be lower than the examples. The government may provide supervisors or facility staff in kind. A partner may lend transport.\nWhen you take a plan to a funder, show the full plan and the plan that fits the funding side by side. Say plainly what the smaller plan leaves out. The next lesson shows how to save and share each version.",
+   "characters": 1238,
+   "seconds": 101.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s10.mp3": {
+   "text": "Two questions about reading the calculator's results.",
+   "characters": 53,
+   "seconds": 3.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s11.mp3": {
+   "text": "Here are three things that happen when people use the calculator.",
+   "characters": 65,
+   "seconds": 4.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s12.mp3": {
+   "text": "Answer five questions. You need four correct to pass. You do not need the calculator for these. If you try again, you will see different questions.",
+   "characters": 147,
+   "seconds": 11.7,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l2/s13.mp3": {
+   "text": "The job aid for Module 5 has the steps for running a scenario, the five quality limits, and the table of real and false savings.\nIn the next lesson you will download the budget as a spreadsheet and adapt it to your own organization.",
+   "characters": 232,
+   "seconds": 18.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l2-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s01.mp3": {
+   "text": "In the last lesson you ran three scenarios in the Budget Calculator. You read staff numbers, shares and changes, and you fitted a plan to its funding without breaking a quality limit.\nThe calculator gives a first draft. Your organization and your funder will want a line-item budget. A line-item budget is a list in which every cost has its own row, with a price, a quantity and a total.\nIn this lesson you will download that list as a spreadsheet. You will learn how it is laid out and how to change it safely. You will add costs that the calculator does not have, and remove those you do not need. At the end you will do this for your own project.\nYou need a spreadsheet program such as Excel, or a free one that opens the same kind of file.",
+   "characters": 743,
+   "seconds": 59.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s02.mp3": {
+   "text": "Try this first. A wrong answer costs nothing.\nYou have downloaded the budget. At the top is a list of inputs: the population, the ratios and the length of the project. Lower down, each cost has a row with its price and its number of units. You learn that your project will have forty CHWs, not sixty. How should you change the spreadsheet?",
+   "characters": 339,
+   "seconds": 29.3,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s03.mp3": {
+   "text": "Start in the calculator, with your scenario on the screen.\nFirst give the scenario a name. Use a name that says what it is, such as the area and the number of years. The name is written into the file.\nThen press Download Excel budget. Your browser saves a workbook. A workbook is a spreadsheet file with more than one sheet. This one has two: Budget and Settings.\nAlso press Save this page. This saves a copy of the calculator itself, with your figures already in it. When you open that copy later, you can go on testing changes from where you stopped. Keep it beside the workbook.\nThere are two more buttons. Copy summary puts a short text version of the result on your clipboard, to paste into a message. Print makes a paper or PDF copy.\nNothing you enter is sent anywhere. The calculation runs in your browser.",
+   "characters": 813,
+   "seconds": 72.4,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s04.mp3": {
+   "text": "Open the Budget sheet. The top of the sheet has a heading with the organization, the area, the country, the name of the scenario and the date.\nBelow it is a block called Calculation drivers. A driver is an input that other figures depend on. Here you find the population, the people in a household, the households for each CHW, the communities for each coordinator, the birth rate, the women for each volunteer, the volunteers in a group, the length of the project, the rate of the reserve and the exchange rate.\nFigures in blue are inputs. You may change them.\nOther rows in this block are marked as calculated. They hold the households, the communities, the CHWs, the coordinators, the volunteers, the Care Groups and the promoters. Each is a formula built from the blue inputs. A formula is an instruction that tells the spreadsheet to work a figure out. Do not type over a calculated row. If you do, the formula is gone and the figure will no longer follow your inputs.\nThis is the answer to the opening problem. To have forty CHWs, change a blue input. Do not type forty anywhere.",
+   "characters": 1085,
+   "seconds": 100.2,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p1",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s05.mp3": {
+   "text": "Below the drivers comes the budget itself.\nEach line has the name of the item, its unit cost, the unit, the number of units and the number of years. The unit says what is being counted: one CHW for one year, one tablet, one community for one year, one round of a survey.\nThe cost of a line is the unit cost, times the number of units, times the number of years. For a line that comes once, the number of years is one.\nThe number of units is usually a formula that points to a driver. The line for CHW stipends takes its number from the CHWs. The line for field kits takes CHWs plus promoters. This is why one change at the top moves many lines.\nThe unit cost is a plain figure. Here you type your own local price.\nTwo columns hold the cost: one for your organization and one for the Alliance. A third adds them.\nLines are grouped into the categories you saw in the calculator. Each category ends with a subtotal. Below the last category come the subtotal of everything, the reserve, the total, and the total in your own currency. At the very bottom is a note for support in kind, which is not part of the total.",
+   "characters": 1111,
+   "seconds": 105.9,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p2",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s06.mp3": {
+   "text": "The second sheet is called Settings. It lists every setting that was chosen in the calculator on the day of the download: the size of the project, every ratio, every switch and every price.\nThese are fixed values. They are copies. They do not change when you edit the Budget sheet.\nWhy keep them? A budget rests on assumptions. An assumption is something you take as true in order to plan, such as five people in a household. Six months later, someone will ask why the budget has sixty CHWs, or which stipend was used. The Settings sheet answers. It also lets a colleague set up the calculator again in exactly the same way.\nDo not edit this sheet. If you change your assumptions, go back to the calculator, make the change there, and download a new workbook with a new date. Or change the blue inputs on the Budget sheet and write a note of what you changed and why.",
+   "characters": 867,
+   "seconds": 77.0,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p2",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s07.mp3": {
+   "text": "Now make the budget your own. Work in six steps.\nOne. Prices. Go down the unit cost column and replace each example price with a local one. Begin with pay, training and transport.\nTwo. Remove what you do not need. If a line does not apply, set its unit cost to zero. Do not type over the number of units, which is usually a formula. The line stays visible, so a reader can see that you considered it. It is better still to switch the item off in the calculator before you download.\nThree. Add what is missing. The next slide shows how.\nFour. Account codes. Your organization or your funder may group costs in their own way. Add a column beside the line items and write the code for each line. Then your finance officer can sort the lines into the format the funder requires.\nFive. Check. Does the total still equal the subtotals plus the reserve? Do the staff numbers at the top match your hand count? Has any cell that should hold a formula been typed over?\nSix. Save a copy with the date in its name. Keep earlier copies. When figures are questioned, you can show what changed and when.\nChange one thing at a time, and look at the total after each change. If the total moves in a way you did not expect, undo the change and find out why.",
+   "characters": 1239,
+   "seconds": 117.3,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p2",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s08.mp3": {
+   "text": "The calculator cannot know every cost of your organization. Here are additions that managers often need.\nPer diems. A per diem is a daily allowance paid to staff who travel, for example supervisors on field visits or staff at a training course.\nMaterials that your organization requires, such as printed registers, uniforms or teaching pictures in a local language.\nA fuller budget for a task. Ira Stollak suggests a small budget for each large task. For the census this means the enumerators, their training and their transport. You can build it on a new sheet and bring its total into the main budget as one line.\nOutside help. List the tasks in the plan and ask which your own staff can do. A survey may need hired enumerators. A study may need a person with special skills.\nTo add a line, find the category it belongs to. Insert a new row between two existing lines of that category. Do not add it below the last line, because the subtotal may not include it there. Enter the name, the unit cost, the unit, the number of units and the years. Copy the cost formulas from the row above.\nThen click on the subtotal of the category and check that its range covers your new row. Last, check that the total has risen by the cost of the new line.",
+   "characters": 1243,
+   "seconds": 114.6,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s09.mp3": {
+   "text": "A budget is not finished on the day the funder accepts it. It is a plan, and it should change as you learn.\nAfter the census, you know the real number of households, communities, pregnant women and young children. Enter them. The staff numbers and many lines will change. This is the same moment at which Module 4 told you to redraw the staffing structure.\nAfter hiring, you know real pay. After the first purchases, you know real prices.\nDuring the project, the manager reviews the financial reports. The purpose is to see that money is being spent in line with the goals. Compare what was spent with the plan every quarter. A quarter is three months. If supervision travel is far below the plan, ask whether supervision visits are being made. If training is far below the plan, ask whether refresher training has stopped. Underspending on these lines is a warning sign, not a saving.\nEach year, update the prices and the exchange rate, and check whether the reserve is still enough.\nShare the main figures with the people who need them: your finance officer, your supervisors, the district health office and the funder. A budget that only one person understands is a risk to the project.",
+   "characters": 1189,
+   "seconds": 102.1,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s10.mp3": {
+   "text": "Put four of the steps for adapting the budget in order. Then answer one question.",
+   "characters": 81,
+   "seconds": 7.9,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s11.mp3": {
+   "text": "This assignment uses your own project, or one you are planning. It will take longer than the other activities. You can do it now, or return to it.\nIn the calculator, enter the size and ratios for your area and download the workbook. Then adapt it: replace at least three prices with local ones, add at least one line the calculator does not have, and set the unit cost to zero, or switch the item off, for at least one line you do not need.\nWhen you have finished, write a short note in the box. Say which three prices you changed and where the new figures came from. Say which line you added, in which category, and how you checked that the total includes it. Say which line you removed and why. Say what the staff numbers at the top of the sheet are, and whether they match your hand count.\nThen compare your note with the model answer and tick the points you covered. Your note stays on this device.",
+   "characters": 902,
+   "seconds": 75.0,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s12.mp3": {
+   "text": "Here are three problems people meet with the downloaded budget.",
+   "characters": 63,
+   "seconds": 4.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s13.mp3": {
+   "text": "Answer five questions. You need four correct to pass. If you try again, you will see different questions.",
+   "characters": 105,
+   "seconds": 8.8,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p3",
+   "heard": 1.0,
+   "heard_differences": []
+  },
+  "m05-l3/s14.mp3": {
+   "text": "The job aid for Module 5 has the layout of the workbook, the six steps for adapting it, and the steps for adding a line.\nYou have finished the lessons of Module 5. You can name what drives a budget, run a scenario, fit a plan to its funding inside the quality limits, and turn the result into a budget for your own organization.\nModule 6 begins the work in the community: building trust, the first meetings, and written agreements.",
+   "characters": 431,
+   "seconds": 35.3,
+   "date": "2026-12-24",
+   "take": 1,
+   "passage": "m05-l3-p3",
+   "heard": 1.0,
+   "heard_differences": []
   }
  }
 }

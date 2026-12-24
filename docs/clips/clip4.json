@@ -1,0 +1,332 @@
+{
+ "subs": [
+  [
+   0.0,
+   3.98,
+   "This morning Esther has a visit on her list."
+  ],
+  [
+   3.98,
+   7.61,
+   "Amina's baby, Yusuf, is five months old."
+  ],
+  [
+   7.61,
+   10.68,
+   "The visit will take about an hour."
+  ],
+  [
+   11.4,
+   15.69,
+   "Esther greets Amina and her mother-in-law by name."
+  ],
+  [
+   15.69,
+   21.27,
+   "She says why she has come today, and asks if this is a good time."
+  ],
+  [
+   21.95,
+   24.73,
+   "First, she asks about last time."
+  ],
+  [
+   24.73,
+   30.21,
+   "At the last visit, Amina agreed to give Yusuf only breast milk."
+  ],
+  [
+   30.21,
+   31.6,
+   "How has it gone?"
+  ],
+  [
+   31.6,
+   34.91,
+   "Esther praises what Amina has managed."
+  ],
+  [
+   35.6,
+   40.84,
+   "Before any teaching, Esther checks for danger signs."
+  ],
+  [
+   40.84,
+   43.06,
+   "Is Yusuf feeding well?"
+  ],
+  [
+   43.06,
+   45.38,
+   "Is he breathing easily?"
+  ],
+  [
+   45.38,
+   47.7,
+   "Is he awake and moving?"
+  ],
+  [
+   47.7,
+   50.83,
+   "She looks at him, and she asks."
+  ],
+  [
+   51.55,
+   54.17,
+   "Today there is no danger sign."
+  ],
+  [
+   54.17,
+   57.4,
+   "If there were, the lesson would wait."
+  ],
+  [
+   57.4,
+   62.73,
+   "Esther would help the family go to the health center at once."
+  ],
+  [
+   63.45,
+   67.85,
+   "Now the lesson for this visit, with the picture page."
+  ],
+  [
+   67.85,
+   70.02,
+   "Esther asks what they see."
+  ],
+  [
+   70.02,
+   78.57,
+   "She invites the grandmother to sit closer, because the grandmother helps to decide what Yusuf is given."
+  ],
+  [
+   79.25,
+   82.72,
+   "Esther asks what could make this hard."
+  ],
+  [
+   82.72,
+   88.92,
+   "The grandmother says the days are hot, and the baby must be thirsty."
+  ],
+  [
+   88.92,
+   90.29,
+   "Esther listens."
+  ],
+  [
+   90.29,
+   92.02,
+   "She does not scold."
+  ],
+  [
+   92.7,
+   94.74,
+   "They talk it through."
+  ],
+  [
+   94.74,
+   99.5,
+   "Breast milk has all the water a young baby needs."
+  ],
+  [
+   99.5,
+   110.57,
+   "The grandmother agrees to one small thing: this week, when Yusuf seems thirsty, Amina will offer the breast first."
+  ],
+  [
+   111.25,
+   114.92,
+   "Esther records the visit in her register."
+  ],
+  [
+   114.92,
+   126.85,
+   "She tells Amina the date of the next visit, and asks her to send word at once if Yusuf will not feed, or breathes fast, or feels hot."
+  ],
+  [
+   127.55,
+   128.28,
+   "Greet."
+  ],
+  [
+   128.28,
+   130.7,
+   "Ask about last time."
+  ],
+  [
+   130.7,
+   133.49,
+   "Check for danger signs."
+  ],
+  [
+   133.49,
+   134.21,
+   "Teach."
+  ],
+  [
+   134.21,
+   136.27,
+   "Ask what is hard."
+  ],
+  [
+   136.27,
+   139.18,
+   "Agree on one small step."
+  ],
+  [
+   139.18,
+   140.03,
+   "Record."
+  ],
+  [
+   140.03,
+   143.06,
+   "Say when you will return."
+  ],
+  [
+   143.06,
+   145.6,
+   "That is a home visit."
+  ]
+ ],
+ "stops": [
+  {
+   "t": 63.3,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "What does the CHW do before she teaches the lesson?",
+    "why": "Danger signs come first. If one is found, the lesson waits and the family goes to the health center at once.",
+    "opts": [
+     {
+      "t": "Checks the mother and baby for danger signs",
+      "ok": true
+     },
+     {
+      "t": "Records the visit",
+      "ok": false
+     },
+     {
+      "t": "Gives the date of the next visit",
+      "ok": false
+     },
+     {
+      "t": "Leaves the picture page",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 92.55,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "The grandmother says the baby needs water. What does the CHW do?",
+    "why": "The grandmother helps to decide. Scolding closes the door. Listening opens the way to one small step.",
+    "opts": [
+     {
+      "t": "Listens, and includes the grandmother in the talk",
+      "ok": true
+     },
+     {
+      "t": "Tells her she is wrong",
+      "ok": false
+     },
+     {
+      "t": "Ignores her and speaks only to the mother",
+      "ok": false
+     },
+     {
+      "t": "Ends the visit",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 111.1,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "How many actions does the family agree on at this visit?",
+    "why": "One small step, chosen with the family, is more likely to be kept.",
+    "opts": [
+     {
+      "t": "One small action",
+      "ok": true
+     },
+     {
+      "t": "Five actions",
+      "ok": false
+     },
+     {
+      "t": "None",
+      "ok": false
+     },
+     {
+      "t": "As many as possible",
+      "ok": false
+     }
+    ]
+   }
+  }
+ ],
+ "seconds": 146.3,
+ "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+ "date": "2026-12-24",
+ "shots": {
+  "s01": {
+   "text": "This morning Esther has a visit on her list. Amina's baby, Yusuf, is five months old. The visit will take about an hour.",
+   "seconds": 10.7,
+   "picture": "Esther walks toward Amina's house in the morning, her cloth bag on her shoulder."
+  },
+  "s02": {
+   "text": "Esther greets Amina and her mother-in-law by name. She says why she has come today, and asks if this is a good time.",
+   "seconds": 9.9,
+   "picture": "Amina welcomes Esther at the door, holding the baby. The grandmother sits on a stool inside the yard."
+  },
+  "s03": {
+   "text": "First, she asks about last time. At the last visit, Amina agreed to give Yusuf only breast milk. How has it gone? Esther praises what Amina has managed.",
+   "seconds": 13.0,
+   "picture": "Esther and Amina sit on a mat. Esther asks a question with an open hand. The baby sits on Amina's lap."
+  },
+  "s04": {
+   "text": "Before any teaching, Esther checks for danger signs. Is Yusuf feeding well? Is he breathing easily? Is he awake and moving? She looks at him, and she asks.",
+   "seconds": 15.2,
+   "picture": "Esther looks carefully at the baby, who is awake and alert on his mother's lap. Esther's bag is closed beside her."
+  },
+  "s05": {
+   "text": "Today there is no danger sign. If there were, the lesson would wait. Esther would help the family go to the health center at once.",
+   "seconds": 11.2,
+   "picture": "The baby reaches for Esther's finger. Amina smiles. The grandmother watches from her stool."
+  },
+  "s06": {
+   "text": "Now the lesson for this visit, with the picture page. Esther asks what they see. She invites the grandmother to sit closer, because the grandmother helps to decide what Yusuf is given.",
+   "seconds": 15.1,
+   "picture": "Esther holds up a picture page showing a simple drawing of a mother breastfeeding. Amina and the grandmother both look at it."
+  },
+  "s07": {
+   "text": "Esther asks what could make this hard. The grandmother says the days are hot, and the baby must be thirsty. Esther listens. She does not scold.",
+   "seconds": 12.8,
+   "picture": "The grandmother speaks, gesturing toward a water pot in the shade. Esther listens with attention."
+  },
+  "s08": {
+   "text": "They talk it through. Breast milk has all the water a young baby needs. The grandmother agrees to one small thing: this week, when Yusuf seems thirsty, Amina will offer the breast first.",
+   "seconds": 17.9,
+   "picture": "Esther, Amina and the grandmother talk together, the grandmother nodding. The baby is at Amina's breast, covered by her wrap."
+  },
+  "s09": {
+   "text": "Esther records the visit in her register. She tells Amina the date of the next visit, and asks her to send word at once if Yusuf will not feed, or breathes fast, or feels hot.",
+   "seconds": 15.6,
+   "picture": "Esther taps on her tablet while Amina looks on. A small calendar hangs on the wall behind them."
+  },
+  "s10": {
+   "text": "Greet. Ask about last time. Check for danger signs. Teach. Ask what is hard. Agree on one small step. Record. Say when you will return. That is a home visit.",
+   "seconds": 18.1,
+   "picture": "Esther waves goodbye from the path. Amina and the grandmother stand at the door with the baby."
+  }
+ }
+}

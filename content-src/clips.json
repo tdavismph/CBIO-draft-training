@@ -329,19 +329,907 @@
   "id": "clip2",
   "title": "Mapping and house numbering",
   "about": "A team draws the map of a village and numbers every house. Goes with Module 7.",
-  "built": false
+  "built": true,
+  "subs": [
+   [
+    0.0,
+    5.27,
+    "Before the census, the team needs a map that shows every house."
+   ],
+   [
+    5.27,
+    12.54,
+    "Esther and Peter begin at the edge of the village, with a guide whom the leaders chose."
+   ],
+   [
+    13.25,
+    16.96,
+    "They walk every path, not only the main road."
+   ],
+   [
+    16.96,
+    24.53,
+    "The houses that are hardest to find are often the ones a health program most needs to reach."
+   ],
+   [
+    25.25,
+    27.61,
+    "Peter draws as they go."
+   ],
+   [
+    27.61,
+    32.14,
+    "Paths, the stream, the big tree, the school."
+   ],
+   [
+    32.14,
+    34.81,
+    "Each building gets a mark."
+   ],
+   [
+    34.81,
+    42.83,
+    "The guide tells them which buildings are homes, and which are stores or empty."
+   ],
+   [
+    43.55,
+    49.58,
+    "Behind the banana plants there is a small house that cannot be seen from the path."
+   ],
+   [
+    49.58,
+    53.19,
+    "Without the guide, the team would have missed it."
+   ],
+   [
+    53.9,
+    55.45,
+    "Now the numbers."
+   ],
+   [
+    55.45,
+    59.14,
+    "The order was agreed with the leaders."
+   ],
+   [
+    59.14,
+    68.27,
+    "At each house, Esther greets the family, explains what the number is for, and asks permission."
+   ],
+   [
+    68.27,
+    72.06,
+    "No number is put on a house without it."
+   ],
+   [
+    72.75,
+    74.59,
+    "The family agrees."
+   ],
+   [
+    74.59,
+    81.96,
+    "Peter paints the number beside the door, small and neat, with a stencil."
+   ],
+   [
+    81.96,
+    85.24,
+    "The same number goes on the map."
+   ],
+   [
+    85.95,
+    92.19,
+    "This building holds two households, each with its own cooking fire."
+   ],
+   [
+    92.19,
+    98.33,
+    "They share one number, with a letter: sixty-one A and sixty-one B."
+   ],
+   [
+    99.05,
+    101.06,
+    "Here is an empty house."
+   ],
+   [
+    101.06,
+    103.86,
+    "The rule was settled beforehand."
+   ],
+   [
+    103.86,
+    110.52,
+    "It gets a mark on the map, so that the team will know when someone moves in."
+   ],
+   [
+    111.2,
+    115.71,
+    "At the end of the day, Joyce checks the map with them."
+   ],
+   [
+    115.71,
+    118.56,
+    "Does every building have an entry?"
+   ],
+   [
+    118.56,
+    124.57,
+    "Were the houses at the edge settled by the rule agreed with the leaders?"
+   ],
+   [
+    125.25,
+    126.95,
+    "The map is ready."
+   ],
+   [
+    126.95,
+    132.06,
+    "Every house is on it, and every house has a number."
+   ],
+   [
+    132.06,
+    139.77,
+    "Now the census can find every family, and no one can be left out by accident."
+   ]
+  ],
+  "stops": [
+   {
+    "t": 53.75,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "Why does the team walk every path with a guide from the village?",
+     "why": "The map must show every house. The hardest to find are often the ones most in need.",
+     "opts": [
+      {
+       "t": "So that no house is missed, including those that cannot be seen from the main path",
+       "ok": true
+      },
+      {
+       "t": "To finish more quickly",
+       "ok": false
+      },
+      {
+       "t": "Because the leaders do not trust the team",
+       "ok": false
+      },
+      {
+       "t": "To avoid meeting families",
+       "ok": false
+      }
+     ]
+    }
+   },
+   {
+    "t": 98.9,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "Two households live in one building. How are they numbered?",
+     "why": "Several households in one building share a number, with a letter: 61A and 61B.",
+     "opts": [
+      {
+       "t": "The same number, with a letter for each household",
+       "ok": true
+      },
+      {
+       "t": "Two numbers far apart",
+       "ok": false
+      },
+      {
+       "t": "Only the larger household is numbered",
+       "ok": false
+      },
+      {
+       "t": "No number is given",
+       "ok": false
+      }
+     ]
+    }
+   }
+  ],
+  "seconds": 140.4,
+  "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+  "date": "2026-12-24",
+  "shots": {
+   "s01": {
+    "text": "Before the census, the team needs a map that shows every house. Esther and Peter begin at the edge of the village, with a guide whom the leaders chose.",
+    "seconds": 12.5,
+    "picture": "Esther and Peter stand at the edge of the village with a village guide, an older woman who points along a path. Peter holds a clipboard."
+   },
+   "s02": {
+    "text": "They walk every path, not only the main road. The houses that are hardest to find are often the ones a health program most needs to reach.",
+    "seconds": 11.3,
+    "picture": "Seen from above: a simple village with houses along winding red paths, a stream and a large tree, drawn like a hand-drawn map."
+   },
+   "s03": {
+    "text": "Peter draws as they go. Paths, the stream, the big tree, the school. Each building gets a mark. The guide tells them which buildings are homes, and which are stores or empty.",
+    "seconds": 17.6,
+    "picture": "Peter kneels and draws on a large sheet of paper spread on a flat stone, marking small squares for houses along lines for paths. Esther points to a house in the distance."
+   },
+   "s04": {
+    "text": "Behind the banana plants there is a small house that cannot be seen from the path. Without the guide, the team would have missed it.",
+    "seconds": 9.6,
+    "picture": "The guide points to a small house half hidden behind banana plants at the end of a narrow path. Esther and Peter look toward it."
+   },
+   "s05": {
+    "text": "Now the numbers. The order was agreed with the leaders. At each house, Esther greets the family, explains what the number is for, and asks permission. No number is put on a house without it.",
+    "seconds": 18.2,
+    "picture": "Esther speaks with a woman at the door of her house. Peter stands a few steps back, holding a small tin of paint and a brush."
+   },
+   "s06": {
+    "text": "The family agrees. Peter paints the number beside the door, small and neat, with a stencil. The same number goes on the map.",
+    "seconds": 12.5,
+    "picture": "Peter paints a small mark beside the door frame of a house, using a stencil held against the wall. The woman of the house watches and smiles."
+   },
+   "s07": {
+    "text": "This building holds two households, each with its own cooking fire. They share one number, with a letter: sixty-one A and sixty-one B.",
+    "seconds": 12.4,
+    "picture": "A long building with two doors and a family standing at each door. Esther talks with both families."
+   },
+   "s08": {
+    "text": "Here is an empty house. The rule was settled beforehand. It gets a mark on the map, so that the team will know when someone moves in.",
+    "seconds": 11.5,
+    "picture": "An empty house with a closed door and grass growing at the step. Peter marks his sheet while the guide explains."
+   },
+   "s09": {
+    "text": "At the end of the day, Joyce checks the map with them. Does every building have an entry? Were the houses at the edge settled by the rule agreed with the leaders?",
+    "seconds": 13.4,
+    "picture": "Under the big tree at the end of the day, Esther, Peter and the guide look at the finished map together. Joyce has joined them and points to one corner of it."
+   },
+   "s10": {
+    "text": "The map is ready. Every house is on it, and every house has a number. Now the census can find every family, and no one can be left out by accident.",
+    "seconds": 14.5,
+    "picture": "The finished hand-drawn map pinned to a wall, with small squares along paths. Esther looks at it with satisfaction."
+   }
+  }
  },
  {
   "id": "clip3",
   "title": "A census interview",
   "about": "A census pair visits one household. Goes with Modules 7 and 8.",
-  "built": false
+  "built": true,
+  "subs": [
+   [
+    0.0,
+    0.89,
+    "Census day."
+   ],
+   [
+    0.89,
+    3.48,
+    "Esther and Peter work as a pair."
+   ],
+   [
+    3.48,
+    10.53,
+    "At each house, the first thing they do is check the number on the door against the map."
+   ],
+   [
+    11.25,
+    15.16,
+    "Esther greets the family and says who they are."
+   ],
+   [
+    15.16,
+    24.57,
+    "She explains what the census is: a count of every family, so that the health workers can visit those who need it."
+   ],
+   [
+    25.25,
+    26.72,
+    "Then she asks."
+   ],
+   [
+    26.72,
+    33.02,
+    "May we count your family, and may a health worker visit you?"
+   ],
+   [
+    33.02,
+    39.42,
+    "The family may say yes to both, yes to the count only, or no."
+   ],
+   [
+    39.42,
+    41.73,
+    "Esther does not press."
+   ],
+   [
+    42.45,
+    43.77,
+    "Amina agrees."
+   ],
+   [
+    43.77,
+    48.25,
+    "Esther asks every question as it is written."
+   ],
+   [
+    48.25,
+    49.78,
+    "Who lives here?"
+   ],
+   [
+    49.78,
+    53.85,
+    "She lists each person, with age and sex."
+   ],
+   [
+    53.85,
+    59.95,
+    "She asks about each one, including those who are away today."
+   ],
+   [
+    60.65,
+    64.82,
+    "She asks whether any woman in the home is pregnant."
+   ],
+   [
+    64.82,
+    67.59,
+    "She asks about children under two."
+   ],
+   [
+    67.59,
+    72.17,
+    "These are the people the health worker will visit first."
+   ],
+   [
+    72.85,
+    79.51,
+    "Then, with care, she asks whether any young child of this household has died."
+   ],
+   [
+    79.51,
+    82.8,
+    "The grandmother is quiet for a moment."
+   ],
+   [
+    82.8,
+    83.93,
+    "Esther waits."
+   ],
+   [
+    83.93,
+    85.57,
+    "She does not hurry."
+   ],
+   [
+    86.25,
+    88.29,
+    "A child died last year."
+   ],
+   [
+    88.29,
+    90.5,
+    "Esther says she is sorry."
+   ],
+   [
+    90.5,
+    99.81,
+    "She asks only the few questions on the form for such a death, and thanks the grandmother for telling her."
+   ],
+   [
+    100.5,
+    106.08,
+    "Before they leave, Peter and Esther check the entry together."
+   ],
+   [
+    106.08,
+    107.82,
+    "Is everyone listed?"
+   ],
+   [
+    107.82,
+    109.93,
+    "Are the ages filled in?"
+   ],
+   [
+    109.93,
+    113.77,
+    "It is easier to ask now than to come back."
+   ],
+   [
+    114.45,
+    116.61,
+    "Esther thanks the family."
+   ],
+   [
+    116.61,
+    126.57,
+    "She says what will happen next: a health worker will come to visit Amina and her baby, and she tells them her name."
+   ],
+   [
+    127.25,
+    129.05,
+    "Then the next house."
+   ],
+   [
+    129.05,
+    135.36,
+    "By the end of the census, the program will know every family in Mwala."
+   ],
+   [
+    135.36,
+    139.68,
+    "From that day, it is answerable for all of them."
+   ]
+  ],
+  "stops": [
+   {
+    "t": 42.3,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "The family is asked whether it agrees to be counted and visited. What does the census worker do if the family hesitates?",
+     "why": "A family may agree to both, agree to be counted only, or decline. The worker does not press for a yes.",
+     "opts": [
+      {
+       "t": "Explains again and respects the answer, without pressing",
+       "ok": true
+      },
+      {
+       "t": "Insists until the family agrees",
+       "ok": false
+      },
+      {
+       "t": "Writes down the family anyway",
+       "ok": false
+      },
+      {
+       "t": "Asks the neighbors to persuade them",
+       "ok": false
+      }
+     ]
+    }
+   },
+   {
+    "t": 100.35,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "How does the census worker ask about a child who has died?",
+     "why": "The question is asked gently and never hurried. A reported death opens the short mortality form.",
+     "opts": [
+      {
+       "t": "With care, waiting for the answer, and asking only the questions on the form",
+       "ok": true
+      },
+      {
+       "t": "Quickly, to get it over with",
+       "ok": false
+      },
+      {
+       "t": "She skips the question",
+       "ok": false
+      },
+      {
+       "t": "She asks the neighbors",
+       "ok": false
+      }
+     ]
+    }
+   },
+   {
+    "t": 114.3,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "What do the pair do before leaving the house?",
+     "why": "Checking at the door saves a return visit and keeps the register complete.",
+     "opts": [
+      {
+       "t": "Check the entry together",
+       "ok": true
+      },
+      {
+       "t": "Paint a new number",
+       "ok": false
+      },
+      {
+       "t": "Give medicine",
+       "ok": false
+      },
+      {
+       "t": "Take a photograph",
+       "ok": false
+      }
+     ]
+    }
+   }
+  ],
+  "seconds": 140.4,
+  "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+  "date": "2026-12-24",
+  "shots": {
+   "s01": {
+    "text": "Census day. Esther and Peter work as a pair. At each house, the first thing they do is check the number on the door against the map.",
+    "seconds": 10.5,
+    "picture": "Esther and Peter walk along a path toward a house with a small mark beside its door. Esther carries a tablet and Peter the map."
+   },
+   "s02": {
+    "text": "Esther greets the family and says who they are. She explains what the census is: a count of every family, so that the health workers can visit those who need it.",
+    "seconds": 13.3,
+    "picture": "At the door, Esther greets Amina, who holds her baby. A grandmother sits on a stool nearby."
+   },
+   "s03": {
+    "text": "Then she asks. May we count your family, and may a health worker visit you? The family may say yes to both, yes to the count only, or no. Esther does not press.",
+    "seconds": 16.5,
+    "picture": "Esther sits with Amina and the grandmother on a mat outside the house, speaking gently. Peter sits a little apart."
+   },
+   "s04": {
+    "text": "Amina agrees. Esther asks every question as it is written. Who lives here? She lists each person, with age and sex. She asks about each one, including those who are away today.",
+    "seconds": 17.5,
+    "picture": "Esther taps on the tablet while Amina counts on her fingers, naming family members. Two children peek from the doorway."
+   },
+   "s05": {
+    "text": "She asks whether any woman in the home is pregnant. She asks about children under two. These are the people the health worker will visit first.",
+    "seconds": 11.5,
+    "picture": "Amina rests a hand on her baby's back while Esther listens closely, leaning slightly forward."
+   },
+   "s06": {
+    "text": "Then, with care, she asks whether any young child of this household has died. The grandmother is quiet for a moment. Esther waits. She does not hurry.",
+    "seconds": 12.7,
+    "picture": "The grandmother looks down at her hands. Esther has set the tablet on her lap and waits quietly, her face kind."
+   },
+   "s07": {
+    "text": "A child died last year. Esther says she is sorry. She asks only the few questions on the form for such a death, and thanks the grandmother for telling her.",
+    "seconds": 13.6,
+    "picture": "Esther writes slowly while the grandmother speaks. Amina sits close to the grandmother."
+   },
+   "s08": {
+    "text": "Before they leave, Peter and Esther check the entry together. Is everyone listed? Are the ages filled in? It is easier to ask now than to come back.",
+    "seconds": 13.3,
+    "picture": "Peter looks over Esther's shoulder at the tablet. Both check it carefully before standing."
+   },
+   "s09": {
+    "text": "Esther thanks the family. She says what will happen next: a health worker will come to visit Amina and her baby, and she tells them her name.",
+    "seconds": 12.1,
+    "picture": "Esther and Peter stand and say goodbye. Amina waves from the doorway with the baby on her hip."
+   },
+   "s10": {
+    "text": "Then the next house. By the end of the census, the program will know every family in Mwala. From that day, it is answerable for all of them.",
+    "seconds": 12.4,
+    "picture": "Esther and Peter walk on along the path toward the next house, which also has a small mark beside its door."
+   }
+  }
  },
  {
   "id": "clip4",
   "title": "A routine home visit",
   "about": "A CHW makes a scheduled visit to a mother and her baby. Goes with Module 14.",
-  "built": false
+  "built": true,
+  "subs": [
+   [
+    0.0,
+    3.98,
+    "This morning Esther has a visit on her list."
+   ],
+   [
+    3.98,
+    7.61,
+    "Amina's baby, Yusuf, is five months old."
+   ],
+   [
+    7.61,
+    10.68,
+    "The visit will take about an hour."
+   ],
+   [
+    11.4,
+    15.69,
+    "Esther greets Amina and her mother-in-law by name."
+   ],
+   [
+    15.69,
+    21.27,
+    "She says why she has come today, and asks if this is a good time."
+   ],
+   [
+    21.95,
+    24.73,
+    "First, she asks about last time."
+   ],
+   [
+    24.73,
+    30.21,
+    "At the last visit, Amina agreed to give Yusuf only breast milk."
+   ],
+   [
+    30.21,
+    31.6,
+    "How has it gone?"
+   ],
+   [
+    31.6,
+    34.91,
+    "Esther praises what Amina has managed."
+   ],
+   [
+    35.6,
+    40.84,
+    "Before any teaching, Esther checks for danger signs."
+   ],
+   [
+    40.84,
+    43.06,
+    "Is Yusuf feeding well?"
+   ],
+   [
+    43.06,
+    45.38,
+    "Is he breathing easily?"
+   ],
+   [
+    45.38,
+    47.7,
+    "Is he awake and moving?"
+   ],
+   [
+    47.7,
+    50.83,
+    "She looks at him, and she asks."
+   ],
+   [
+    51.55,
+    54.17,
+    "Today there is no danger sign."
+   ],
+   [
+    54.17,
+    57.4,
+    "If there were, the lesson would wait."
+   ],
+   [
+    57.4,
+    62.73,
+    "Esther would help the family go to the health center at once."
+   ],
+   [
+    63.45,
+    67.85,
+    "Now the lesson for this visit, with the picture page."
+   ],
+   [
+    67.85,
+    70.02,
+    "Esther asks what they see."
+   ],
+   [
+    70.02,
+    78.57,
+    "She invites the grandmother to sit closer, because the grandmother helps to decide what Yusuf is given."
+   ],
+   [
+    79.25,
+    82.72,
+    "Esther asks what could make this hard."
+   ],
+   [
+    82.72,
+    88.92,
+    "The grandmother says the days are hot, and the baby must be thirsty."
+   ],
+   [
+    88.92,
+    90.29,
+    "Esther listens."
+   ],
+   [
+    90.29,
+    92.02,
+    "She does not scold."
+   ],
+   [
+    92.7,
+    94.74,
+    "They talk it through."
+   ],
+   [
+    94.74,
+    99.5,
+    "Breast milk has all the water a young baby needs."
+   ],
+   [
+    99.5,
+    110.57,
+    "The grandmother agrees to one small thing: this week, when Yusuf seems thirsty, Amina will offer the breast first."
+   ],
+   [
+    111.25,
+    114.92,
+    "Esther records the visit in her register."
+   ],
+   [
+    114.92,
+    126.85,
+    "She tells Amina the date of the next visit, and asks her to send word at once if Yusuf will not feed, or breathes fast, or feels hot."
+   ],
+   [
+    127.55,
+    128.28,
+    "Greet."
+   ],
+   [
+    128.28,
+    130.7,
+    "Ask about last time."
+   ],
+   [
+    130.7,
+    133.49,
+    "Check for danger signs."
+   ],
+   [
+    133.49,
+    134.21,
+    "Teach."
+   ],
+   [
+    134.21,
+    136.27,
+    "Ask what is hard."
+   ],
+   [
+    136.27,
+    139.18,
+    "Agree on one small step."
+   ],
+   [
+    139.18,
+    140.03,
+    "Record."
+   ],
+   [
+    140.03,
+    143.06,
+    "Say when you will return."
+   ],
+   [
+    143.06,
+    145.6,
+    "That is a home visit."
+   ]
+  ],
+  "stops": [
+   {
+    "t": 63.3,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "What does the CHW do before she teaches the lesson?",
+     "why": "Danger signs come first. If one is found, the lesson waits and the family goes to the health center at once.",
+     "opts": [
+      {
+       "t": "Checks the mother and baby for danger signs",
+       "ok": true
+      },
+      {
+       "t": "Records the visit",
+       "ok": false
+      },
+      {
+       "t": "Gives the date of the next visit",
+       "ok": false
+      },
+      {
+       "t": "Leaves the picture page",
+       "ok": false
+      }
+     ]
+    }
+   },
+   {
+    "t": 92.55,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "The grandmother says the baby needs water. What does the CHW do?",
+     "why": "The grandmother helps to decide. Scolding closes the door. Listening opens the way to one small step.",
+     "opts": [
+      {
+       "t": "Listens, and includes the grandmother in the talk",
+       "ok": true
+      },
+      {
+       "t": "Tells her she is wrong",
+       "ok": false
+      },
+      {
+       "t": "Ignores her and speaks only to the mother",
+       "ok": false
+      },
+      {
+       "t": "Ends the visit",
+       "ok": false
+      }
+     ]
+    }
+   },
+   {
+    "t": 111.1,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "How many actions does the family agree on at this visit?",
+     "why": "One small step, chosen with the family, is more likely to be kept.",
+     "opts": [
+      {
+       "t": "One small action",
+       "ok": true
+      },
+      {
+       "t": "Five actions",
+       "ok": false
+      },
+      {
+       "t": "None",
+       "ok": false
+      },
+      {
+       "t": "As many as possible",
+       "ok": false
+      }
+     ]
+    }
+   }
+  ],
+  "seconds": 146.3,
+  "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+  "date": "2026-12-24",
+  "shots": {
+   "s01": {
+    "text": "This morning Esther has a visit on her list. Amina's baby, Yusuf, is five months old. The visit will take about an hour.",
+    "seconds": 10.7,
+    "picture": "Esther walks toward Amina's house in the morning, her cloth bag on her shoulder."
+   },
+   "s02": {
+    "text": "Esther greets Amina and her mother-in-law by name. She says why she has come today, and asks if this is a good time.",
+    "seconds": 9.9,
+    "picture": "Amina welcomes Esther at the door, holding the baby. The grandmother sits on a stool inside the yard."
+   },
+   "s03": {
+    "text": "First, she asks about last time. At the last visit, Amina agreed to give Yusuf only breast milk. How has it gone? Esther praises what Amina has managed.",
+    "seconds": 13.0,
+    "picture": "Esther and Amina sit on a mat. Esther asks a question with an open hand. The baby sits on Amina's lap."
+   },
+   "s04": {
+    "text": "Before any teaching, Esther checks for danger signs. Is Yusuf feeding well? Is he breathing easily? Is he awake and moving? She looks at him, and she asks.",
+    "seconds": 15.2,
+    "picture": "Esther looks carefully at the baby, who is awake and alert on his mother's lap. Esther's bag is closed beside her."
+   },
+   "s05": {
+    "text": "Today there is no danger sign. If there were, the lesson would wait. Esther would help the family go to the health center at once.",
+    "seconds": 11.2,
+    "picture": "The baby reaches for Esther's finger. Amina smiles. The grandmother watches from her stool."
+   },
+   "s06": {
+    "text": "Now the lesson for this visit, with the picture page. Esther asks what they see. She invites the grandmother to sit closer, because the grandmother helps to decide what Yusuf is given.",
+    "seconds": 15.1,
+    "picture": "Esther holds up a picture page showing a simple drawing of a mother breastfeeding. Amina and the grandmother both look at it."
+   },
+   "s07": {
+    "text": "Esther asks what could make this hard. The grandmother says the days are hot, and the baby must be thirsty. Esther listens. She does not scold.",
+    "seconds": 12.8,
+    "picture": "The grandmother speaks, gesturing toward a water pot in the shade. Esther listens with attention."
+   },
+   "s08": {
+    "text": "They talk it through. Breast milk has all the water a young baby needs. The grandmother agrees to one small thing: this week, when Yusuf seems thirsty, Amina will offer the breast first.",
+    "seconds": 17.9,
+    "picture": "Esther, Amina and the grandmother talk together, the grandmother nodding. The baby is at Amina's breast, covered by her wrap."
+   },
+   "s09": {
+    "text": "Esther records the visit in her register. She tells Amina the date of the next visit, and asks her to send word at once if Yusuf will not feed, or breathes fast, or feels hot.",
+    "seconds": 15.6,
+    "picture": "Esther taps on her tablet while Amina looks on. A small calendar hangs on the wall behind them."
+   },
+   "s10": {
+    "text": "Greet. Ask about last time. Check for danger signs. Teach. Ask what is hard. Agree on one small step. Record. Say when you will return. That is a home visit.",
+    "seconds": 18.1,
+    "picture": "Esther waves goodbye from the path. Amina and the grandmother stand at the door with the baby."
+   }
+  }
  },
  {
   "id": "clip5",

@@ -1,0 +1,307 @@
+{
+ "subs": [
+  [
+   0.0,
+   0.89,
+   "Census day."
+  ],
+  [
+   0.89,
+   3.48,
+   "Esther and Peter work as a pair."
+  ],
+  [
+   3.48,
+   10.53,
+   "At each house, the first thing they do is check the number on the door against the map."
+  ],
+  [
+   11.25,
+   15.16,
+   "Esther greets the family and says who they are."
+  ],
+  [
+   15.16,
+   24.57,
+   "She explains what the census is: a count of every family, so that the health workers can visit those who need it."
+  ],
+  [
+   25.25,
+   26.72,
+   "Then she asks."
+  ],
+  [
+   26.72,
+   33.02,
+   "May we count your family, and may a health worker visit you?"
+  ],
+  [
+   33.02,
+   39.42,
+   "The family may say yes to both, yes to the count only, or no."
+  ],
+  [
+   39.42,
+   41.73,
+   "Esther does not press."
+  ],
+  [
+   42.45,
+   43.77,
+   "Amina agrees."
+  ],
+  [
+   43.77,
+   48.25,
+   "Esther asks every question as it is written."
+  ],
+  [
+   48.25,
+   49.78,
+   "Who lives here?"
+  ],
+  [
+   49.78,
+   53.85,
+   "She lists each person, with age and sex."
+  ],
+  [
+   53.85,
+   59.95,
+   "She asks about each one, including those who are away today."
+  ],
+  [
+   60.65,
+   64.82,
+   "She asks whether any woman in the home is pregnant."
+  ],
+  [
+   64.82,
+   67.59,
+   "She asks about children under two."
+  ],
+  [
+   67.59,
+   72.17,
+   "These are the people the health worker will visit first."
+  ],
+  [
+   72.85,
+   79.51,
+   "Then, with care, she asks whether any young child of this household has died."
+  ],
+  [
+   79.51,
+   82.8,
+   "The grandmother is quiet for a moment."
+  ],
+  [
+   82.8,
+   83.93,
+   "Esther waits."
+  ],
+  [
+   83.93,
+   85.57,
+   "She does not hurry."
+  ],
+  [
+   86.25,
+   88.29,
+   "A child died last year."
+  ],
+  [
+   88.29,
+   90.5,
+   "Esther says she is sorry."
+  ],
+  [
+   90.5,
+   99.81,
+   "She asks only the few questions on the form for such a death, and thanks the grandmother for telling her."
+  ],
+  [
+   100.5,
+   106.08,
+   "Before they leave, Peter and Esther check the entry together."
+  ],
+  [
+   106.08,
+   107.82,
+   "Is everyone listed?"
+  ],
+  [
+   107.82,
+   109.93,
+   "Are the ages filled in?"
+  ],
+  [
+   109.93,
+   113.77,
+   "It is easier to ask now than to come back."
+  ],
+  [
+   114.45,
+   116.61,
+   "Esther thanks the family."
+  ],
+  [
+   116.61,
+   126.57,
+   "She says what will happen next: a health worker will come to visit Amina and her baby, and she tells them her name."
+  ],
+  [
+   127.25,
+   129.05,
+   "Then the next house."
+  ],
+  [
+   129.05,
+   135.36,
+   "By the end of the census, the program will know every family in Mwala."
+  ],
+  [
+   135.36,
+   139.68,
+   "From that day, it is answerable for all of them."
+  ]
+ ],
+ "stops": [
+  {
+   "t": 42.3,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "The family is asked whether it agrees to be counted and visited. What does the census worker do if the family hesitates?",
+    "why": "A family may agree to both, agree to be counted only, or decline. The worker does not press for a yes.",
+    "opts": [
+     {
+      "t": "Explains again and respects the answer, without pressing",
+      "ok": true
+     },
+     {
+      "t": "Insists until the family agrees",
+      "ok": false
+     },
+     {
+      "t": "Writes down the family anyway",
+      "ok": false
+     },
+     {
+      "t": "Asks the neighbors to persuade them",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 100.35,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "How does the census worker ask about a child who has died?",
+    "why": "The question is asked gently and never hurried. A reported death opens the short mortality form.",
+    "opts": [
+     {
+      "t": "With care, waiting for the answer, and asking only the questions on the form",
+      "ok": true
+     },
+     {
+      "t": "Quickly, to get it over with",
+      "ok": false
+     },
+     {
+      "t": "She skips the question",
+      "ok": false
+     },
+     {
+      "t": "She asks the neighbors",
+      "ok": false
+     }
+    ]
+   }
+  },
+  {
+   "t": 114.3,
+   "q": {
+    "type": "mcq",
+    "comp": [],
+    "q": "What do the pair do before leaving the house?",
+    "why": "Checking at the door saves a return visit and keeps the register complete.",
+    "opts": [
+     {
+      "t": "Check the entry together",
+      "ok": true
+     },
+     {
+      "t": "Paint a new number",
+      "ok": false
+     },
+     {
+      "t": "Give medicine",
+      "ok": false
+     },
+     {
+      "t": "Take a photograph",
+      "ok": false
+     }
+    ]
+   }
+  }
+ ],
+ "seconds": 140.4,
+ "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+ "date": "2026-12-24",
+ "shots": {
+  "s01": {
+   "text": "Census day. Esther and Peter work as a pair. At each house, the first thing they do is check the number on the door against the map.",
+   "seconds": 10.5,
+   "picture": "Esther and Peter walk along a path toward a house with a small mark beside its door. Esther carries a tablet and Peter the map."
+  },
+  "s02": {
+   "text": "Esther greets the family and says who they are. She explains what the census is: a count of every family, so that the health workers can visit those who need it.",
+   "seconds": 13.3,
+   "picture": "At the door, Esther greets Amina, who holds her baby. A grandmother sits on a stool nearby."
+  },
+  "s03": {
+   "text": "Then she asks. May we count your family, and may a health worker visit you? The family may say yes to both, yes to the count only, or no. Esther does not press.",
+   "seconds": 16.5,
+   "picture": "Esther sits with Amina and the grandmother on a mat outside the house, speaking gently. Peter sits a little apart."
+  },
+  "s04": {
+   "text": "Amina agrees. Esther asks every question as it is written. Who lives here? She lists each person, with age and sex. She asks about each one, including those who are away today.",
+   "seconds": 17.5,
+   "picture": "Esther taps on the tablet while Amina counts on her fingers, naming family members. Two children peek from the doorway."
+  },
+  "s05": {
+   "text": "She asks whether any woman in the home is pregnant. She asks about children under two. These are the people the health worker will visit first.",
+   "seconds": 11.5,
+   "picture": "Amina rests a hand on her baby's back while Esther listens closely, leaning slightly forward."
+  },
+  "s06": {
+   "text": "Then, with care, she asks whether any young child of this household has died. The grandmother is quiet for a moment. Esther waits. She does not hurry.",
+   "seconds": 12.7,
+   "picture": "The grandmother looks down at her hands. Esther has set the tablet on her lap and waits quietly, her face kind."
+  },
+  "s07": {
+   "text": "A child died last year. Esther says she is sorry. She asks only the few questions on the form for such a death, and thanks the grandmother for telling her.",
+   "seconds": 13.6,
+   "picture": "Esther writes slowly while the grandmother speaks. Amina sits close to the grandmother."
+  },
+  "s08": {
+   "text": "Before they leave, Peter and Esther check the entry together. Is everyone listed? Are the ages filled in? It is easier to ask now than to come back.",
+   "seconds": 13.3,
+   "picture": "Peter looks over Esther's shoulder at the tablet. Both check it carefully before standing."
+  },
+  "s09": {
+   "text": "Esther thanks the family. She says what will happen next: a health worker will come to visit Amina and her baby, and she tells them her name.",
+   "seconds": 12.1,
+   "picture": "Esther and Peter stand and say goodbye. Amina waves from the doorway with the baby on her hip."
+  },
+  "s10": {
+   "text": "Then the next house. By the end of the census, the program will know every family in Mwala. From that day, it is answerable for all of them.",
+   "seconds": 12.4,
+   "picture": "Esther and Peter walk on along the path toward the next house, which also has a small mark beside its door."
+  }
+ }
+}

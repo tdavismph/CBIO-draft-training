@@ -21,3 +21,13 @@ Cost: about half a credit for each character. `python3 tools/narration.py report
 - A slide whose narration is changed after recording keeps its old audio until the file is deleted and the slide is narrated again. `tools/narration.py report` does not detect this. Compare the manifest text with the lesson before a release.
 - Knowledge-check questions and "what if" answers are not part of the recorded narration. In CHW lessons the device voice reads them (DECISIONS.md, entry 22).
 - A French version would use `docs/audio/fr/` with the same file names.
+
+## Narration in passages (Module 5 onward)
+
+Manager lessons from Module 5 on are recorded in passages of two to five slides and cut into one file per slide (DECISIONS.md, entry 37).
+
+1. `python3 tools/narr_passage.py prep <lesson> [...]` writes the passages to `.narr/passages/` and prints the list to send. Each item is a reference to a passage file, so the text arrives exactly as written.
+2. Add the list and a speech step as above, and run one take.
+3. When the run has finished, save its status. Then transcribe the recordings (`creative_transcribe_audio`, `connect_from` the speech step) and save that status too.
+4. `python3 tools/narr_passage.py fetch <speech status> <transcript status>` aligns each transcript with its script, cuts each passage in the pause between slides, saves `docs/audio/en/<lesson>/<slide>.mp3`, records each file in the manifest with a score for how closely the recording matches the script, and writes `qa/narration-heard.md`.
+5. The tool prints any cut where the pause is shorter than 0.3 seconds and any slide whose first or last words differ from the script. Listen to those.

@@ -69,9 +69,9 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m05-l1 | What drives the cost of a CBIO+ project | M | checked | none |
-| m05-l2 | Three scenarios in the Budget Calculator | M | checked | none |
-| m05-l3 | From the calculator to a line-item budget | M | checked | none |
+| m05-l1 | What drives the cost of a CBIO+ project | M | checked | all 14 slides |
+| m05-l2 | Three scenarios in the Budget Calculator | M | checked | all 13 slides |
+| m05-l3 | From the calculator to a line-item budget | M | checked | all 14 slides |
 
 ### Module 6: Community entry (Level 2)
 
