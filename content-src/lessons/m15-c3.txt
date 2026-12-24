@@ -21,7 +21,7 @@ One of your volunteers has missed two meetings. What do you do? Tap one answer.
 The first answer is: visit her at home and ask how she is. The second answer is: take her name off the list.
 MCQ[15.13]: One of your volunteers has missed two meetings. What do you do?
 + {houses} Visit her at home and ask how she is
-- {cross} Take her name off the list
+- {book} Take her name off the list
 ! Visit her. She may be sick, or have trouble at home. And her neighbors have had no lesson.
 
 == teach | When a volunteer is absent
@@ -63,7 +63,7 @@ The first answer is: at once, in front of her neighbors. The second answer is: l
 MCQ[15.13]: You watched a volunteer teach. She forgot one step. When do you tell her?
 + {handshake} Later, alone, after you say what went well
 - {warning} At once, in front of her neighbors
-- {cross} Never
+- {listen} Never
 ! Later and alone, after praise. Her neighbors must keep their respect for her.
 
 == teach | Take her report
@@ -125,7 +125,7 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[15.13]: A volunteer misses one meeting. What do you do?
 + {talk} Ask why, and give her the lesson soon
-- {cross} Nothing
+- {listen} Nothing
 ! Her neighbors should not miss the lesson. See her soon.
 MCQ[15.13]: Why do you visit a volunteer who has missed two meetings?
 + {listen} To ask how she is and what is making it hard
@@ -133,19 +133,19 @@ MCQ[15.13]: Why do you visit a volunteer who has missed two meetings?
 ! Go to ask, not to scold. Then look for a way together.
 MCQ[15.13]: How often do you go with a volunteer to see her work?
 + {calendar} One volunteer from each group after each meeting
-- {cross} Never
+- {listen} Never
 ! One from each group each time. Over time, every volunteer.
 MCQ[15.13]: What do you say first after you watch a volunteer?
 + {heart} What went well
-- {cross} What went wrong
+- {talk} What went wrong
 ! Praise first, with real things. Then one thing to try.
 MCQ[15.13]: How many things do you ask her to try next time?
-+ {check} One
++ {talk} One
 - {group} Ten
 ! One thing. Show her how, and practise it together.
 MCQ[15.13]: A volunteer cannot write. How does she report?
 + {talk} She tells you, and you write it down
-- {cross} She does not report
+- {listen} She does not report
 ! She tells you at the meeting. You write it in your register.
 MCQ[15.13]: What helps volunteers stay?
 + {heart} They feel part of a group, valued, and see that their work helps

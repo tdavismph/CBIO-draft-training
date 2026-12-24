@@ -15,7 +15,7 @@
 {
 "t": "Never",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ],
 "lesson": "m18-c1",
@@ -34,12 +34,12 @@
 {
 "t": "Two",
 "ok": true,
-"icon": "check"
+"icon": "person"
 },
 {
 "t": "Eight",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Ten",
@@ -87,12 +87,12 @@
 {
 "t": "No, never",
 "ok": true,
-"icon": "cross"
+"icon": "person"
 },
 {
 "t": "Yes, to make the number look good",
 "ok": false,
-"icon": "check"
+"icon": "sun"
 }
 ],
 "lesson": "m18-c1",
@@ -164,7 +164,7 @@
 {
 "t": "Forget about it",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 }
 ],
 "lesson": "m18-c1",

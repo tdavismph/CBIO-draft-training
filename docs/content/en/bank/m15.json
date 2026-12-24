@@ -58,7 +58,7 @@
 {
 "t": "Two hours or less",
 "ok": true,
-"icon": "check"
+"icon": "sun"
 },
 {
 "t": "All day",
@@ -159,7 +159,7 @@
 {
 "t": "Send four of them away",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "lesson": "m15-c1",
@@ -298,7 +298,7 @@
 {
 "t": "Two hours or less",
 "ok": true,
-"icon": "check"
+"icon": "sun"
 },
 {
 "t": "Five hours",
@@ -351,7 +351,7 @@
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ],
 "lesson": "m15-c3",
@@ -399,7 +399,7 @@
 {
 "t": "Never",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ],
 "lesson": "m15-c3",
@@ -423,7 +423,7 @@
 {
 "t": "What went wrong",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 }
 ],
 "lesson": "m15-c3",
@@ -442,7 +442,7 @@
 {
 "t": "One",
 "ok": true,
-"icon": "check"
+"icon": "talk"
 },
 {
 "t": "Ten",
@@ -471,7 +471,7 @@
 {
 "t": "She does not report",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ],
 "lesson": "m15-c3",

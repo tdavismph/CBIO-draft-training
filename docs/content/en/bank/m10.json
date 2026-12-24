@@ -974,23 +974,23 @@
 "comp": [
 "10.5"
 ],
-"q": "Which line do teams often forget, according to Ira Stollak?",
-"why": "He names the means of transport and fuel as items to count for each activity.",
+"q": "Which of these does Ira Stollak ask teams to count for each activity when planning?",
+"why": "Teams reach the field on foot, by motorbike or by vehicle. Count vehicles by days, and count fuel.",
 "opts": [
 {
-"t": "Transport and fuel",
+"t": "The means of transport and the fuel",
 "ok": true
 },
 {
-"t": "The name of the survey",
+"t": "The color of the forms",
 "ok": false
 },
 {
-"t": "The date of the census",
+"t": "The number of pages in the report",
 "ok": false
 },
 {
-"t": "The list of villages",
+"t": "The names of the donors",
 "ok": false
 }
 ],

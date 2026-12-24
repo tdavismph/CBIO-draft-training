@@ -134,7 +134,7 @@
 {
 "t": "The visit is finished",
 "ok": false,
-"icon": "check"
+"icon": "listen"
 }
 ],
 "fixed": [
@@ -325,7 +325,7 @@
 {
 "t": "Green",
 "ok": false,
-"icon": "check"
+"icon": "sun"
 }
 ]
 },
@@ -345,7 +345,7 @@
 {
 "t": "Take the child off your list",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ]
 },
@@ -425,7 +425,7 @@
 {
 "t": "Make every visit very short",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ]
 }

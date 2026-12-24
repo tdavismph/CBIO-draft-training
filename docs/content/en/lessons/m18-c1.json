@@ -49,7 +49,7 @@
 {
 "t": "Hide the number from your supervisor",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 }
 ],
 "fixed": [
@@ -127,12 +127,12 @@
 {
 "t": "All families have one",
 "ok": false,
-"icon": "check"
+"icon": "listen"
 },
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 }
 ],
 "fixed": [
@@ -211,7 +211,7 @@
 {
 "t": "Stop visiting the far homes",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Write that the visits were on time",
@@ -236,7 +236,7 @@
 {
 "t": "One thing",
 "ok": true,
-"icon": "check"
+"icon": "sun"
 },
 {
 "t": "Ten things",
@@ -303,7 +303,7 @@
 {
 "t": "Never",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ]
 },
@@ -318,12 +318,12 @@
 {
 "t": "Two",
 "ok": true,
-"icon": "check"
+"icon": "person"
 },
 {
 "t": "Eight",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Ten",
@@ -363,12 +363,12 @@
 {
 "t": "No, never",
 "ok": true,
-"icon": "cross"
+"icon": "person"
 },
 {
 "t": "Yes, to make the number look good",
 "ok": false,
-"icon": "check"
+"icon": "sun"
 }
 ]
 },
@@ -428,7 +428,7 @@
 {
 "t": "Forget about it",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 }
 ]
 }

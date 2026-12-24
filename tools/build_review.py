@@ -15,6 +15,10 @@ FIVE = [
 ]
 
 CROSS = [
+ "An independent review of five lessons drawn at random found errors in each (see `qa/independent-review.md`). They were corrected in those five. The same kinds of error are likely in the other lessons: a figure misread from a source, a remark attributed to a person who said something narrower, and an instruction that does not match the tool.",
+ "In many quiz items the correct answer is the longest option, and some wrong answers are not plausible. The item banks need an editing pass.",
+ "Lessons are shorter than STYLE.md asks: about 1,400 to 1,900 words of narration for manager lessons and about 850 to 950 for CHW lessons. With exercises, a manager lesson probably takes 15 to 25 minutes. Time on task should be measured with testers.",
+ "Pictures on answer options in CHW lessons were made neutral after the review. They need a designer's eye, and a test with learners who do not read.",
  "The pass standard of 80 percent, the two-level certificate and the supervised practice checklists are defaults awaiting IGHA's agreement.",
  "Every case, family, village, district and table of figures in exercises and unit tests is invented, unless a lesson says otherwise.",
  "No Ghana CMD material was supplied. The course states once that CBIO+ applies to other areas and gives the Ghana role names; nothing else about the Ghana project is taught.",

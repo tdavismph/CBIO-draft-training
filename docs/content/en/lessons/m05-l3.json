@@ -15,7 +15,9 @@
 "The six steps for adapting the workbook (prices, lines to remove, lines to add, account codes, checks, saving a dated copy) were written for this lesson from the workbook's layout and ordinary spreadsheet practice. No source sets out a procedure.",
 "The advice to insert a new row between two existing lines of a category, and to check the range of the subtotal afterwards, follows from the formulas seen in the sample workbook. It has not been tested in every spreadsheet program.",
 "The advice to update the budget after the census and at the end of each year is reasoning for this lesson. The 2005 manual says only that the manager reviews financial reports.",
-"The assignment is checked by the learner against a model answer. No reviewer sees it."
+"The assignment is checked by the learner against a model answer. No reviewer sees it.",
+"The advice to compare spending with the budget each quarter, and to treat underspending as a sign to look into, was written for this lesson. Chapter 9 of the 2005 manual says only that financial reports are reviewed against goals.",
+"The lesson says \"the Alliance\" where the workbook's column reads \"Cost to IGHA\", and uses plain words for some other labels on the sheet."
 ],
 "slides": [
 {
@@ -182,7 +184,7 @@
 "Replace example prices with local prices ; Remove what you do not need ; Add what is missing ; Add your organization's account codes ; Check the totals ; Save a dated copy"
 ]
 },
-"nar": "Now make the budget your own. Work in six steps.\nOne. Prices. Go down the unit cost column and replace each example price with a local one. Begin with pay, training and transport.\nTwo. Remove what you do not need. If a line does not apply, set its number of units to zero. The line stays visible, so a reader can see that you considered it. It is better still to switch the item off in the calculator before you download.\nThree. Add what is missing. The next slide shows how.\nFour. Account codes. Your organization or your funder may group costs in their own way. Add a column beside the line items and write the code for each line. Then your finance officer can sort the lines into the format the funder requires.\nFive. Check. Does the total still equal the subtotals plus the reserve? Do the staff numbers at the top match your hand count? Has any cell that should hold a formula been typed over?\nSix. Save a copy with the date in its name. Keep earlier copies. When figures are questioned, you can show what changed and when.\nChange one thing at a time, and look at the total after each change. If the total moves in a way you did not expect, undo the change and find out why."
+"nar": "Now make the budget your own. Work in six steps.\nOne. Prices. Go down the unit cost column and replace each example price with a local one. Begin with pay, training and transport.\nTwo. Remove what you do not need. If a line does not apply, set its unit cost to zero. Do not type over the number of units, which is usually a formula. The line stays visible, so a reader can see that you considered it. It is better still to switch the item off in the calculator before you download.\nThree. Add what is missing. The next slide shows how.\nFour. Account codes. Your organization or your funder may group costs in their own way. Add a column beside the line items and write the code for each line. Then your finance officer can sort the lines into the format the funder requires.\nFive. Check. Does the total still equal the subtotals plus the reserve? Do the staff numbers at the top match your hand count? Has any cell that should hold a formula been typed over?\nSix. Save a copy with the date in its name. Keep earlier copies. When figures are questioned, you can show what changed and when.\nChange one thing at a time, and look at the total after each change. If the total moves in a way you did not expect, undo the change and find out why."
 },
 {
 "id": "s08",
@@ -228,13 +230,11 @@
 "comp": [
 "5.6"
 ],
-"q": "Put the steps for adapting the downloaded budget in order.",
-"why": "Prices come first, because every later judgment depends on them. Checking comes after all changes, and a dated copy records the result.",
+"q": "Put these four steps for adapting the downloaded budget in order.",
+"why": "Prices come first, because every later judgment depends on them. Checking comes after all changes, and a dated copy records the result. Removing lines, adding lines and adding account codes can be done in any order in between.",
 "steps": [
 "Replace example prices with local prices",
-"Set to zero the lines you do not need",
-"Add the lines that are missing",
-"Add your organization's account codes",
+"Remove lines you do not need and add lines that are missing",
 "Check the totals and the staff numbers",
 "Save a copy with the date in its name"
 ]
@@ -272,7 +272,7 @@
 "question"
 ]
 },
-"nar": "Put the six steps for adapting the budget in order. Then answer one question."
+"nar": "Put four of the steps for adapting the budget in order. Then answer one question."
 },
 {
 "id": "s11",
@@ -305,7 +305,7 @@
 "clipboard"
 ]
 },
-"nar": "This assignment uses your own project, or one you are planning. It will take longer than the other activities. You can do it now, or return to it.\nIn the calculator, enter the size and ratios for your area and download the workbook. Then adapt it: replace at least three prices with local ones, add at least one line the calculator does not have, and set to zero or switch off at least one line you do not need.\nWhen you have finished, write a short note in the box. Say which three prices you changed and where the new figures came from. Say which line you added, in which category, and how you checked that the total includes it. Say which line you removed and why. Say what the staff numbers at the top of the sheet are, and whether they match your hand count.\nThen compare your note with the model answer and tick the points you covered. Your note stays on this device."
+"nar": "This assignment uses your own project, or one you are planning. It will take longer than the other activities. You can do it now, or return to it.\nIn the calculator, enter the size and ratios for your area and download the workbook. Then adapt it: replace at least three prices with local ones, add at least one line the calculator does not have, and set the unit cost to zero, or switch the item off, for at least one line you do not need.\nWhen you have finished, write a short note in the box. Say which three prices you changed and where the new figures came from. Say which line you added, in which category, and how you checked that the total includes it. Say which line you removed and why. Say what the staff numbers at the top of the sheet are, and whether they match your hand count.\nThen compare your note with the model answer and tick the points you covered. Your note stays on this device."
 },
 {
 "id": "s12",
@@ -477,7 +477,7 @@
 "why": "A line set to zero stays visible and costs nothing. A reader can see that it was considered.",
 "opts": [
 {
-"t": "Set its number of units to zero, or switch the item off in the calculator before downloading",
+"t": "Set its unit cost to zero, or switch the item off in the calculator before downloading",
 "ok": true
 },
 {
@@ -647,5 +647,5 @@
 "M"
 ],
 "kind": "data",
-"words": 1874
+"words": 1893
 }

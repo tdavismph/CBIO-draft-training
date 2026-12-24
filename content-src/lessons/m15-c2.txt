@@ -65,7 +65,7 @@ You ask what the women see in the picture. One volunteer gives a wrong answer. W
 The first answer is: thank her, and ask what the others think. The second answer is: tell her she is wrong. The third answer is: laugh.
 MCQ[15.12]: A volunteer gives a wrong answer about the picture. What do you do?
 + {handshake} Thank her, and ask what the others think
-- {cross} Tell her she is wrong
+- {listen} Tell her she is wrong
 - {warning} Laugh
 ! Thank her and ask the others. Then say the right answer clearly. No one should feel shame for speaking.
 
@@ -147,7 +147,7 @@ MCQ[15.7]: What is step six?
 - {sun} Go home early
 ! Each volunteer teaches the lesson once, then says what she will do before the next meeting.
 MCQ[15.12]: How long is the whole meeting?
-+ {check} Two hours or less
++ {sun} Two hours or less
 - {warning} Five hours
 ! Two hours or less. Keep the story short, so that there is time to do and to practise.
 MCQ[15.12]: In step two, what do you write down?

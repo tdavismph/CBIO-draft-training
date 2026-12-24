@@ -61,7 +61,7 @@ You pass a house where nobody lives now. Do you draw it on the map? Tap one answ
 The first answer is: yes, draw it and mark it as empty. The second answer is: no, leave it off.
 MCQ[7.1]: You pass a house where nobody lives now. Do you draw it on the map?
 + {house} Yes, draw it and mark it as empty
-- {cross} No, leave it off
+- {book} No, leave it off
 ! Draw it and mark it as empty. Then everyone knows it was not forgotten. A family may move in later.
 
 == teach | A number for every house
@@ -97,12 +97,12 @@ The first answer is: one family. The second answer is: two families. The third a
 MCQ[7.2]: Two brothers live in one house. Each wife cooks for her own family. How many families do we record?
 + {houses} Two families
 - {house} One family
-- {cross} No families
+- {book} No families
 ! They do not eat from the same pot. So they are two families, with the same house number and a different letter.
 MCQ[7.2]: What do you do before a number is put on a house?
 + {handshake} Ask the family
 - {register} Write a report
-- {cross} Nothing
+- {book} Nothing
 ! Always ask the family first, and tell them what the number is for.
 
 == whatif | What if?
@@ -121,7 +121,7 @@ N: Now check what you know. There are four questions. Tap Listen to hear each qu
 MCQ[7.1]: Why do we draw a map?
 + {houses} So that no house is missed
 - {money} To sell it
-- {cross} For no reason
+- {book} For no reason
 ! If a house is not on the map, nobody will visit it.
 MCQ[7.1]: Which of these goes on the map?
 + {road} Every house, path and water point
@@ -130,7 +130,7 @@ MCQ[7.1]: Which of these goes on the map?
 ! The map shows places. What we learn about families is kept in their record.
 MCQ[7.1]: Why do you walk with the team?
 + {chw} You know every path and every house
-- {cross} You have nothing else to do
+- {sun} You have nothing else to do
 - {money} To collect money
 ! You know your community. You guide the team so that no house is left out.
 MCQ[7.2]: Why does each house get a number?
@@ -146,12 +146,12 @@ MCQ[7.2]: How do we know who is one family?
 MCQ[7.2]: A family says no to a number on their house. What do you do?
 + {nurse} Do not mark the house, and tell your supervisor
 - {warning} Mark it at night
-- {cross} Leave the family out of the work
+- {listen} Leave the family out of the work
 ! Do not mark the house. It still has its number on the map. Tell your supervisor.
 MCQ[7.2]: Two families in house twelve. What are their numbers?
 + {houses} Twelve A and twelve B
 - {house} Twelve and thirteen
-- {cross} Only one gets a number
+- {sun} Only one gets a number
 ! Same house number, and a letter for each family.
 
 == jobaid | Well done

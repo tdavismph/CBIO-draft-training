@@ -44,7 +44,7 @@
 {
 "t": "After one month",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 }
 ],
 "lesson": "m13-c1",
@@ -150,7 +150,7 @@
 {
 "t": "Stay away from the family",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ],
 "lesson": "m13-c1",
@@ -222,7 +222,7 @@
 {
 "t": "Why did you not go to the clinic sooner?",
 "ok": true,
-"icon": "cross"
+"icon": "talk"
 },
 {
 "t": "I am sorry",
@@ -251,7 +251,7 @@
 {
 "t": "Keep it private",
 "ok": true,
-"icon": "check"
+"icon": "book"
 },
 {
 "t": "Tell the neighbors",
@@ -333,7 +333,7 @@
 {
 "t": "Tell them they must",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 },
 {
 "t": "Come back every day until they agree",

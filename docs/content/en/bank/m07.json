@@ -20,7 +20,7 @@
 {
 "t": "For no reason",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "lesson": "m07-c1",
@@ -73,7 +73,7 @@
 {
 "t": "You have nothing else to do",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 },
 {
 "t": "To collect money",
@@ -165,7 +165,7 @@
 {
 "t": "Leave the family out of the work",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ],
 "lesson": "m07-c1",
@@ -194,7 +194,7 @@
 {
 "t": "Only one gets a number",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ],
 "lesson": "m07-c1",
@@ -281,7 +281,7 @@
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "lesson": "m07-c2",
@@ -300,12 +300,12 @@
 {
 "t": "Check that nothing is missing, and say thank you",
 "ok": true,
-"icon": "check"
+"icon": "listen"
 },
 {
 "t": "Leave quickly",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 },
 {
 "t": "Call the neighbors",
@@ -392,7 +392,7 @@
 {
 "t": "Yes, to save time",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "lesson": "m07-c2",
@@ -445,7 +445,7 @@
 {
 "t": "For no reason",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 },
 {
 "t": "To sell the house",
@@ -508,7 +508,7 @@
 {
 "t": "Nobody",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "lesson": "m07-c3",
@@ -556,12 +556,12 @@
 {
 "t": "Yes. It sends the records later",
 "ok": true,
-"icon": "check"
+"icon": "person"
 },
 {
 "t": "No. You must stop work",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ],
 "lesson": "m07-c3",
@@ -580,12 +580,12 @@
 {
 "t": "No. It holds private things about families",
 "ok": true,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Yes, if the friend asks nicely",
 "ok": false,
-"icon": "check"
+"icon": "book"
 }
 ],
 "lesson": "m07-c3",

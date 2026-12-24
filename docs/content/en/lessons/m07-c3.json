@@ -121,12 +121,12 @@
 {
 "t": "Tap that nobody is home, and save",
 "ok": true,
-"icon": "check"
+"icon": "listen"
 },
 {
 "t": "Do not record anything",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 },
 {
 "t": "Fill in the form with what you think is true",
@@ -205,12 +205,12 @@
 {
 "t": "No, as the family said",
 "ok": true,
-"icon": "cross"
+"icon": "book"
 },
 {
 "t": "Yes, to finish faster",
 "ok": false,
-"icon": "check"
+"icon": "listen"
 },
 {
 "t": "Census only",
@@ -245,7 +245,7 @@
 {
 "t": "Never",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ]
 }
@@ -332,7 +332,7 @@
 {
 "t": "For no reason",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 },
 {
 "t": "To sell the house",
@@ -387,7 +387,7 @@
 {
 "t": "Nobody",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ]
 },
@@ -427,12 +427,12 @@
 {
 "t": "Yes. It sends the records later",
 "ok": true,
-"icon": "check"
+"icon": "person"
 },
 {
 "t": "No. You must stop work",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ]
 },
@@ -447,12 +447,12 @@
 {
 "t": "No. It holds private things about families",
 "ok": true,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Yes, if the friend asks nicely",
 "ok": false,
-"icon": "check"
+"icon": "book"
 }
 ]
 }

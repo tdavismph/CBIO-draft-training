@@ -127,7 +127,7 @@
 {
 "t": "No, leave it off",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "fixed": [
@@ -210,7 +210,7 @@
 {
 "t": "No families",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "fixed": [
@@ -240,7 +240,7 @@
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ]
 }
@@ -307,7 +307,7 @@
 {
 "t": "For no reason",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ]
 },
@@ -352,7 +352,7 @@
 {
 "t": "You have nothing else to do",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 },
 {
 "t": "To collect money",
@@ -432,7 +432,7 @@
 {
 "t": "Leave the family out of the work",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ]
 },
@@ -457,7 +457,7 @@
 {
 "t": "Only one gets a number",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ]
 }

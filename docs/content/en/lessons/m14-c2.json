@@ -10,7 +10,8 @@
 "unverified": [
 "The danger signs are those in the CBIO-MCH-Register as built in December 2026, put into simple words for this lesson. They must be checked against each country's Ministry of Health guidelines, which come first.",
 "The lesson names the signs to know by heart and says that the register lists the rest (fever for seven days or more, blood in the stool, diarrhea for fourteen days or more). The choice of which to name was made for this lesson.",
-"The steps for helping a family to go (who goes, how they travel, who stays with the other children) were written for this lesson."
+"The steps for helping a family to go (who goes, how they travel, who stays with the other children) were written for this lesson.",
+"The advice to go back the same day or the next day after a referral, and the advice to send the family first when unsure and then tell the supervisor, were written for this course. The Register manual gives no timing."
 ],
 "slides": [
 {
@@ -76,7 +77,7 @@
 ]
 },
 "cap": "Cannot drink. Vomits everything. Fits. Very sleepy. Fast breathing.",
-"nar": "Here are the danger signs in a child. Learn them by heart.\nThe child cannot drink or breastfeed.\nThe child vomits everything.\nThe child has fits.\nThe child is very sleepy, or you cannot wake the child.\nThe child breathes fast, or breathing is hard.\nThe chest pulls in with each breath.\nBoth feet are swollen.\nYour register lists a few more. It asks you about each one at every visit.\nIf you see any one of these signs, the child must go to the health facility now."
+"nar": "Here are the danger signs in a child. Learn them by heart.\nThe child cannot drink or breastfeed.\nThe child vomits everything.\nThe child has fits. In a fit, the body shakes and the child does not answer you.\nThe child is very sleepy, or you cannot wake the child.\nThe child breathes fast, or breathing is hard.\nThe chest pulls in with each breath.\nBoth feet are swollen.\nYour register lists a few more. It asks you about each one at every visit.\nIf you see any one of these signs, the child must go to the health facility now."
 },
 {
 "id": "s04",
@@ -102,7 +103,7 @@
 ]
 },
 "cap": "Sunken eyes. Skin that goes back slowly.",
-"nar": "When a child has diarrhea, the body loses water. Look for two signs.\nOne. The eyes are sunken. Ask the mother: do the eyes look different from usual?\nTwo. Pinch the skin of the belly gently, and let go. If the skin goes back slowly, that is a sign.\nIf you see one of these signs, the child must go to the health facility now.\nTell the mother to give the child small sips of rehydration drink now, and on the way."
+"nar": "When a child has diarrhea, the body loses water. Look for two signs.\nOne. The eyes are sunken. Ask the mother: do the eyes look different from usual?\nTwo. Pinch the skin of the belly gently, and let go. If the skin goes back slowly, that is a sign.\nIf you see one of these signs, the child must go to the health facility now.\nTell the mother to give the child small sips of ORS now, and on the way. ORS is the drink for diarrhea, mixed from a packet with clean water."
 },
 {
 "id": "s06",
@@ -125,7 +126,7 @@
 {
 "t": "Stop giving her drinks",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 },
 {
 "t": "Wait for three days",
@@ -160,7 +161,7 @@
 ]
 },
 "cap": "Not feeding. Hot or cold. Fits. Fast breathing. Not moving.",
-"nar": "A new baby can get very sick in a few hours. Here are the danger signs.\nThe baby is not feeding well, or has stopped feeding.\nThe baby feels hot, or feels cold.\nThe baby has fits.\nThe baby breathes fast. Sixty or more in one minute.\nThe baby moves only when you touch him, or does not move.\nThe palms of the hands or the bottoms of the feet are yellow.\nThe cord is red, or has pus.\nAny one of these signs means: go now."
+"nar": "A new baby can get very sick in a few hours. Here are the danger signs.\nThe baby is not feeding well, or has stopped feeding.\nThe baby feels hot, or feels cold.\nThe baby has fits.\nThe baby breathes fast. Sixty or more in one minute.\nThe chest pulls in hard when the baby breathes.\nThe baby moves only when you touch him, or does not move.\nThe palms of the hands or the bottoms of the feet are yellow.\nThe cord on the baby's belly is red, or has pus. Pus is a thick yellow fluid.\nAny one of these signs means: go now."
 },
 {
 "id": "s08",
@@ -173,7 +174,7 @@
 ]
 },
 "cap": "Bleeding. Bad headache. Fits. Fever. Swelling. Baby not moving.",
-"nar": "A pregnant woman is in danger if she has any of these signs.\nBleeding.\nA very bad headache, or she cannot see clearly.\nFits.\nFever.\nSwelling of the face or the hands.\nThe baby inside moves less, or does not move.\nHer waters have broken.\nVery bad pain in the belly.\nAfter the birth, a mother is in danger if she bleeds a lot, has fever, has a discharge that smells bad, or has a very bad headache or fits.\nTeach every pregnant woman and her family these signs before the birth."
+"nar": "A pregnant woman is in danger if she has any of these signs.\nBleeding.\nA very bad headache, or she cannot see clearly.\nFits.\nFever.\nSwelling of the face or the hands.\nThe baby inside moves less, or does not move.\nHer waters have broken. This means fluid comes from the birth passage before labor starts.\nVery bad pain in the belly.\nAfter the birth, a mother is in danger if she bleeds a lot, has fever, or has a very bad headache or fits. She is also in danger if fluid that smells bad comes from the birth passage, if a breast is hot, swollen and painful, or if she feels so sad that she cannot care for her baby.\nTeach every pregnant woman and her family these signs before the birth."
 },
 {
 "id": "s09",
@@ -209,7 +210,7 @@
 {
 "t": "Agree, and leave",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Write it down, and go to your next visit",
@@ -239,7 +240,7 @@
 {
 "t": "Yes, always",
 "ok": false,
-"icon": "check"
+"icon": "person"
 }
 ]
 }
@@ -260,7 +261,7 @@
 "whatif": [
 {
 "q": "What if you are not sure it is a danger sign?",
-"a": "Tell your supervisor now. If you cannot reach her, send the family to the health facility. It is better to go and find that all is well."
+"a": "Send the family to the health facility. It is better to go and find that all is well. Then tell your supervisor."
 },
 {
 "q": "What if the family did not go?",
@@ -301,7 +302,7 @@
 {
 "t": "The child plays and eats well",
 "ok": false,
-"icon": "check"
+"icon": "person"
 },
 {
 "t": "The child cries when hungry",
@@ -326,7 +327,7 @@
 {
 "t": "A few breaths only",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 }
 ]
 },
@@ -346,7 +347,7 @@
 {
 "t": "Normal for a new baby",
 "ok": false,
-"icon": "check"
+"icon": "talk"
 }
 ]
 },
@@ -386,7 +387,7 @@
 {
 "t": "Stop. The lesson waits for another day",
 "ok": true,
-"icon": "cross"
+"icon": "book"
 },
 {
 "t": "Teach it quickly first",
@@ -466,5 +467,5 @@
 "C"
 ],
 "kind": "chw",
-"words": 879
+"words": 964
 }

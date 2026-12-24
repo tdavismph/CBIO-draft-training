@@ -52,7 +52,7 @@
 {
 "t": "At the end of the month",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "fixed": [
@@ -214,7 +214,7 @@
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 },
 {
 "t": "That the baby was born dead",
@@ -331,7 +331,7 @@
 {
 "t": "After one month",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 }
 ]
 },
@@ -421,7 +421,7 @@
 {
 "t": "Stay away from the family",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ]
 },

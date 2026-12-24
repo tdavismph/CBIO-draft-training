@@ -68,7 +68,7 @@ The mother says: it is my fault. I waited too long. What do you say? Tap one ans
 The first answer is: yes, you waited too long. The second answer is: you did what you knew to do. I am so sorry. The third answer is: say nothing, and leave.
 MCQ[13.8]: The mother says: it is my fault. I waited too long. What do you say?
 + {heart} You did what you knew to do. I am so sorry
-- {cross} Yes, you waited too long
+- {talk} Yes, you waited too long
 - {road} Say nothing, and leave
 ! Do not blame her, and do not leave her alone with those words. Tell her she did what she knew to do.
 
@@ -111,7 +111,7 @@ When do we have the talk to learn what happened? Tap one answer.
 The first answer is: on the day of the death. The second answer is: at the burial. The third answer is: a week or more later, when the family is ready.
 MCQ[13.8]: When do we have the talk to learn what happened?
 + {calendar} A week or more later, when the family is ready
-- {cross} On the day of the death
+- {listen} On the day of the death
 - {group} At the burial
 ! We wait. The family needs time first.
 MCQ[13.8]: A mother has died. Her new baby is alive. What do you do?
@@ -138,12 +138,12 @@ MCQ[13.8]: Why do you visit a family after a death?
 - {book} To teach a lesson
 ! You go as a neighbor and as their health worker.
 MCQ[13.8]: Which of these should you never say?
-+ {cross} Why did you not go to the clinic sooner?
++ {talk} Why did you not go to the clinic sooner?
 - {heart} I am sorry
 - {listen} I am here if you want to talk
 ! We never blame the family.
 MCQ[13.8]: What do you do with what the family tells you?
-+ {check} Keep it private
++ {book} Keep it private
 - {talk} Tell the neighbors
 ! What a family tells you is private.
 MCQ[13.8]: In the talk to learn what happened, who tells the story?
@@ -157,7 +157,7 @@ MCQ[13.8]: Why do we have the talk to learn what happened?
 ! We want to see what stops families from getting help in time.
 MCQ[13.8]: The family says they do not want the talk. What do you do?
 + {handshake} Say thank you, and tell your supervisor
-- {cross} Tell them they must
+- {sun} Tell them they must
 - {calendar} Come back every day until they agree
 ! It is their right to say no. You still visit the family as before.
 MCQ[13.8]: A baby has died. What do you ask about the mother?

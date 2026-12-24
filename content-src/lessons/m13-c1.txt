@@ -24,7 +24,7 @@ A neighbor tells you that a baby was born last night in your area. When do you v
 The first answer is: at the end of the month. The second answer is: today or tomorrow.
 MCQ[13.8]: A neighbor tells you that a baby was born last night. When do you visit?
 + {calendar} Today or tomorrow
-- {cross} At the end of the month
+- {book} At the end of the month
 ! Go today or tomorrow. The first days of life are the most dangerous for a baby. An early visit can save a life.
 
 == teach | Three things we must always know
@@ -102,7 +102,7 @@ A baby was born at home. He cried, and then he died a few minutes later. What do
 The first answer is: nothing. The second answer is: a birth and a death. The third answer is: that the baby was born dead.
 MCQ[13.3]: A baby cried, and then died a few minutes later. What do you record?
 + {register} A birth and a death
-- {cross} Nothing
+- {book} Nothing
 - {baby} That the baby was born dead
 ! He cried, so he was born alive. Record a birth and a death.
 MCQ[13.2]: Who often hears first about a new baby?
@@ -130,7 +130,7 @@ MCQ[13.1]: Which three things must we always know?
 ! We write down each new pregnancy, each birth and each death.
 MCQ[13.2]: When should a volunteer tell you about a birth?
 + {calendar} The same day
-- {cross} After one month
+- {person} After one month
 ! The same day. Then you can visit the baby in the first two days.
 MCQ[13.3]: What makes a baby born alive?
 + {baby} The baby cried, moved or breathed
@@ -148,7 +148,7 @@ MCQ[13.8]: A child has died. When do you tell your supervisor?
 MCQ[13.8]: What do you do on the day you hear that a child has died?
 + {heart} Go to the family, say you are sorry, and sit with them
 - {clipboard} Ask the family many questions
-- {cross} Stay away from the family
+- {sun} Stay away from the family
 ! Be with the family. The questions come later.
 MCQ[13.1]: Why do we write down every pregnancy?
 + {pregnant} So that we can visit the woman and know when to ask about the baby

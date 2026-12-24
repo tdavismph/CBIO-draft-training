@@ -3,7 +3,327 @@
   "id": "clip1",
   "title": "The first community meeting",
   "about": "A project team asks a village assembly whether it wants to work together. Goes with Module 6.",
-  "built": false
+  "built": true,
+  "subs": [
+   [
+    0.0,
+    2.6,
+    "This is the village of Mwala."
+   ],
+   [
+    2.6,
+    5.83,
+    "A health project hopes to work here."
+   ],
+   [
+    5.83,
+    10.95,
+    "No home will be visited until the village has been asked."
+   ],
+   [
+    11.65,
+    15.9,
+    "Last week the team met the district health office."
+   ],
+   [
+    15.9,
+    19.56,
+    "Then they sat with the leaders, in private."
+   ],
+   [
+    19.56,
+    23.3,
+    "Joyce, the nurse, and Esther listened first."
+   ],
+   [
+    23.3,
+    27.38,
+    "Today the leaders have called the whole village."
+   ],
+   [
+    28.1,
+    31.39,
+    "The meeting is the village's own."
+   ],
+   [
+    31.39,
+    40.08,
+    "The leader, Daudi, opens it under the tree, in the way meetings here are always opened."
+   ],
+   [
+    40.08,
+    42.08,
+    "The team are guests."
+   ],
+   [
+    42.8,
+    46.93,
+    "Joyce says who they are, and who invited them."
+   ],
+   [
+    46.93,
+    57.69,
+    "She says what the team has heard from the leaders: that too many mothers and small children here fall ill, and some die."
+   ],
+   [
+    58.4,
+    62.84,
+    "Esther explains what they propose to do together."
+   ],
+   [
+    62.84,
+    67.45,
+    "First, a visit to every home, to count each family."
+   ],
+   [
+    67.45,
+    72.61,
+    "Then regular visits to pregnant women and young children."
+   ],
+   [
+    72.61,
+    75.14,
+    "No family would be left out."
+   ],
+   [
+    75.85,
+    77.27,
+    "A woman stands."
+   ],
+   [
+    77.27,
+    79.26,
+    "What will we receive?"
+   ],
+   [
+    79.26,
+    81.34,
+    "Joyce answers plainly."
+   ],
+   [
+    81.34,
+    85.8,
+    "The project brings training, visits and advice."
+   ],
+   [
+    85.8,
+    88.83,
+    "It does not bring food or money."
+   ],
+   [
+    88.83,
+    91.58,
+    "It is better to say so today."
+   ],
+   [
+    92.3,
+    97.71,
+    "A man asks why they will ask about children who have died."
+   ],
+   [
+    97.71,
+    103.58,
+    "Joyce says: to learn why children die here, so that fewer will."
+   ],
+   [
+    103.58,
+    106.75,
+    "Each family may decline to answer."
+   ],
+   [
+    107.45,
+    111.38,
+    "Then Joyce asks the question that matters most."
+   ],
+   [
+    111.38,
+    113.72,
+    "Do you want to work with us?"
+   ],
+   [
+    113.72,
+    115.64,
+    "And she stops speaking."
+   ],
+   [
+    115.64,
+    118.4,
+    "The people talk among themselves."
+   ],
+   [
+    118.4,
+    119.65,
+    "The team waits."
+   ],
+   [
+    120.35,
+    123.11,
+    "Daudi gives the village's answer."
+   ],
+   [
+    123.11,
+    124.78,
+    "They agree to begin."
+   ],
+   [
+    124.78,
+    133.8,
+    "He names two people who will walk with the team as guides, so that every household knows who is at the door."
+   ],
+   [
+    134.5,
+    141.46,
+    "The team thanks the village, and says when they will return, and with what."
+   ],
+   [
+    141.46,
+    146.38,
+    "From today, every promise they keep will build trust."
+   ],
+   [
+    146.38,
+    149.91,
+    "Every promise they break will cost it."
+   ]
+  ],
+  "stops": [
+   {
+    "t": 42.65,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "Whom did the team meet before the village assembly?",
+     "why": "Leaders are met before the assembly, and no household is visited before its leaders have been asked.",
+     "opts": [
+      {
+       "t": "The district health office, and then the leaders in private",
+       "ok": true
+      },
+      {
+       "t": "No one. The assembly came first",
+       "ok": false
+      },
+      {
+       "t": "Only the families with young children",
+       "ok": false
+      },
+      {
+       "t": "A newspaper",
+       "ok": false
+      }
+     ]
+    }
+   },
+   {
+    "t": 92.15,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "A woman asks what the village will receive. What is the best answer?",
+     "why": "Promising what you cannot give damages trust. A modest promise that is kept builds it.",
+     "opts": [
+      {
+       "t": "Say plainly what the project brings, and what it does not",
+       "ok": true
+      },
+      {
+       "t": "Promise food, so that people agree",
+       "ok": false
+      },
+      {
+       "t": "Say that it will be decided later",
+       "ok": false
+      },
+      {
+       "t": "Change the subject",
+       "ok": false
+      }
+     ]
+    }
+   },
+   {
+    "t": 120.2,
+    "q": {
+     "type": "mcq",
+     "comp": [],
+     "q": "After asking whether the village wants to work together, what does the team do?",
+     "why": "The question is real. The village must be free to answer.",
+     "opts": [
+      {
+       "t": "Stops speaking, and listens",
+       "ok": true
+      },
+      {
+       "t": "Begins the census at once",
+       "ok": false
+      },
+      {
+       "t": "Repeats the talk",
+       "ok": false
+      },
+      {
+       "t": "Leaves",
+       "ok": false
+      }
+     ]
+    }
+   }
+  ],
+  "seconds": 150.6,
+  "voice": "ElevenLabs eleven_multilingual_v2, Richard - Calm Ghanaian Professional",
+  "date": "2026-12-24",
+  "shots": {
+   "s01": {
+    "text": "This is the village of Mwala. A health project hopes to work here. No home will be visited until the village has been asked.",
+    "seconds": 10.9,
+    "picture": "Wide view of the village in early morning light, with a large tree in an open space at its center."
+   },
+   "s02": {
+    "text": "Last week the team met the district health office. Then they sat with the leaders, in private. Joyce, the nurse, and Esther listened first. Today the leaders have called the whole village.",
+    "seconds": 15.7,
+    "picture": "Joyce and Esther sit on a bench outside a house with Daudi, talking quietly. A cup of tea stands beside each of them."
+   },
+   "s03": {
+    "text": "The meeting is the village's own. The leader, Daudi, opens it under the tree, in the way meetings here are always opened. The team are guests.",
+    "seconds": 14.0,
+    "picture": "Under the large tree, women, men and elders sit on mats and benches in a half circle. Daudi stands to open the meeting."
+   },
+   "s04": {
+    "text": "Joyce says who they are, and who invited them. She says what the team has heard from the leaders: that too many mothers and small children here fall ill, and some die.",
+    "seconds": 14.9,
+    "picture": "Joyce stands and speaks to the seated assembly with open hands. Esther stands beside her."
+   },
+   "s05": {
+    "text": "Esther explains what they propose to do together. First, a visit to every home, to count each family. Then regular visits to pregnant women and young children. No family would be left out.",
+    "seconds": 16.7,
+    "picture": "Esther holds up a large picture board showing a simple drawing of houses along a path. The people look at it."
+   },
+   "s06": {
+    "text": "A woman stands. What will we receive? Joyce answers plainly. The project brings training, visits and advice. It does not bring food or money. It is better to say so today.",
+    "seconds": 15.7,
+    "picture": "A woman in the assembly stands to ask a question. Others turn to look at her."
+   },
+   "s07": {
+    "text": "A man asks why they will ask about children who have died. Joyce says: to learn why children die here, so that fewer will. Each family may decline to answer.",
+    "seconds": 14.4,
+    "picture": "An older man in the assembly raises his hand, with a doubtful face. Joyce listens with attention."
+   },
+   "s08": {
+    "text": "Then Joyce asks the question that matters most. Do you want to work with us? And she stops speaking. The people talk among themselves. The team waits.",
+    "seconds": 12.2,
+    "picture": "Joyce stands quietly with her hands folded while people in the assembly talk among themselves in small groups."
+   },
+   "s09": {
+    "text": "Daudi gives the village's answer. They agree to begin. He names two people who will walk with the team as guides, so that every household knows who is at the door.",
+    "seconds": 13.5,
+    "picture": "Daudi stands again and speaks, with one hand raised. People in the assembly nod."
+   },
+   "s10": {
+    "text": "The team thanks the village, and says when they will return, and with what. From today, every promise they keep will build trust. Every promise they break will cost it.",
+    "seconds": 15.4,
+    "picture": "Joyce shakes hands with Daudi under the tree while Esther greets women from the assembly."
+   }
+  }
  },
  {
   "id": "clip2",

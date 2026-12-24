@@ -98,11 +98,11 @@ A baby is four months old. The grandmother says: I give him water, as we always 
 The first answer is: tell her that her ways are wrong. The second answer is: say nothing. The third answer is: thank her for her care, tell her why breast milk alone is best, and ask for her help.
 MCQ[14.6]: The grandmother says: I give him water, as we always did. What do you do?
 + {handshake} Thank her for her care, tell her why breast milk alone is best, and ask for her help
-- {cross} Tell her that her ways are wrong
+- {listen} Tell her that her ways are wrong
 - {road} Say nothing
 ! Thank her and explain. A baby needs only breast milk for six months. When she feels respected, she can become your helper.
 MCQ[14.6]: How many new things do you ask a family to try at one visit?
-+ {check} One small thing
++ {sun} One small thing
 - {group} Five things
 ! One small thing. Then you ask about it at the next visit.
 
@@ -121,7 +121,7 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[14.1]: How many times do you visit each mother?
 + {calendar} Eleven times, from pregnancy until the child is two
-- {cross} One time only
+- {listen} One time only
 - {clinic} Only when the child is sick
 ! Eleven visits, each about one hour.
 MCQ[14.1]: When do many of your visits come close together?
@@ -141,12 +141,12 @@ MCQ[14.7]: What is the last thing you do at a visit?
 - {book} Teach a second lesson
 ! Close the visit, say when you will return, and say goodbye.
 MCQ[14.7]: Before you save the visit in your register, what do you check?
-+ {check} That every question has an answer
-- {cross} Nothing
++ {listen} That every question has an answer
+- {talk} Nothing
 ! Look once more before you save. It is easy to fix a mistake while you are still in the home.
 MCQ[14.6]: A mother says she cannot do what you ask. What do you do?
 + {listen} Ask what makes it hard, and look for an answer together
-- {cross} Tell her she must
+- {sun} Tell her she must
 - {road} Leave
 ! Listen first. The best answers often come from the family.
 MCQ[14.6]: Who do you talk with about a new action?

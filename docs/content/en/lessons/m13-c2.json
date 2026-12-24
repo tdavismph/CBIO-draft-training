@@ -128,7 +128,7 @@
 {
 "t": "Yes, you waited too long",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 },
 {
 "t": "Say nothing, and leave",
@@ -212,7 +212,7 @@
 {
 "t": "On the day of the death",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "At the burial",
@@ -324,7 +324,7 @@
 {
 "t": "Why did you not go to the clinic sooner?",
 "ok": true,
-"icon": "cross"
+"icon": "talk"
 },
 {
 "t": "I am sorry",
@@ -349,7 +349,7 @@
 {
 "t": "Keep it private",
 "ok": true,
-"icon": "check"
+"icon": "book"
 },
 {
 "t": "Tell the neighbors",
@@ -419,7 +419,7 @@
 {
 "t": "Tell them they must",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 },
 {
 "t": "Come back every day until they agree",

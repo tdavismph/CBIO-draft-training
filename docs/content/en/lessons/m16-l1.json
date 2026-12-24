@@ -14,7 +14,8 @@
 "\"Newborn death\" is given as a death in the first 28 days of life, the usual definition of a neonatal death. The project documents use the term without defining it. Earlier modules of this course use other windows for a maternal death in places (see REVIEW-NEEDED.md). This lesson uses 42 days, as in the training manual.",
 "The leading causes named (bleeding after birth, then high blood pressure with fits, and infection, for mothers; failure to breathe at birth, then being born too early, for newborns) are those the definition document calls typical. Local causes must come from local data. A clinician should review the plain-language wording.",
 "The figure of 338 maternal deaths for every 100,000 live births is from the abstract of the 2016 paper, for the project area in Guatemala.",
-"The three sources of local information, the table for sorting factors by delay, and the cases of \"Rehema\", \"Asha\" and \"Neema\" were written for this lesson. The cases are invented."
+"The five steps for finding local causes, the table for sorting factors by delay, and the cases of \"Rehema\", \"Asha\" and \"Neema\" were written for this lesson. The cases are invented.",
+"Several general statements in this lesson were not found in the documents read and need a clinician's check: that such bleeding can kill within hours; that most deaths of mothers and newborns happen during the birth or in the hours and days after it; the plain definition of a stillbirth; the rule that deaths at home point to the first two delays, deaths on the road to the third and deaths in a facility to the fourth; and the advice to study women who nearly died."
 ],
 "slides": [
 {
@@ -104,7 +105,7 @@
 ],
 [
 "Stillbirth",
-"A baby born with no sign of life"
+"A baby born with no sign of life, late in pregnancy. Use the Ministry of Health's definition"
 ],
 [
 "Maternal mortality ratio",
@@ -127,10 +128,10 @@
 "args": [
 "Mothers: Heavy bleeding after the birth, High blood pressure with fits, Infection",
 "",
-"Newborns: Not breathing at birth, Born too early or too small"
+"Newborns: Not breathing at birth, Problems of being born too early"
 ]
 },
-"nar": "What do they die of? The document that defines the community birthing center names the causes that are typical in the places where it works.\nFor mothers, the leading cause is heavy bleeding after the birth. A woman can bleed to death in two hours. After that come very high blood pressure, which can lead to fits, and infection.\nFor newborns, the leading cause is failure to breathe at birth. After that come the problems of babies born too early or too small.\nNotice three things.\nThe list is short. A few causes account for most of the deaths.\nEach can kill quickly. There is no time to walk for half a day.\nAnd each can be prevented or treated by trained staff with simple means: a medicine that makes the womb contract, a bag and mask to help a baby breathe, a way to send a woman on to a hospital.\nThis is the reasoning behind a birthing center. The danger cannot be predicted well. Any birth can go wrong. So every woman should give birth where someone can act at once.\nYour own area may differ. Use your Ministry of Health's figures and your own registers to find the local order of causes."
+"nar": "What do they die of? The document that defines the community birthing center names the causes that are typical in the places where it works.\nFor mothers, the leading cause is heavy bleeding after the birth. Such bleeding can kill within hours. After that come very high blood pressure, which can lead to fits, and infection.\nFor newborns, the leading cause is failure to breathe at birth. After that come the problems of babies born too early.\nNotice three things.\nThe list is short. A few causes account for most of the deaths.\nEach can kill quickly. There is no time to walk for half a day.\nAnd each can be prevented or treated by trained staff with simple means: a medicine that makes the womb contract, a bag and mask to help a baby breathe, a way to send a woman on to a hospital.\nThis is the reasoning behind a birthing center. The danger cannot be predicted well. Any birth can go wrong. So every woman should give birth where someone can act at once.\nYour own area may differ. Use your Ministry of Health's figures and your own registers to find the local order of causes."
 },
 {
 "id": "s05",
@@ -201,7 +202,7 @@
 "Count: births and deaths, from registers and Ministry figures ; Listen: a verbal autopsy for every death of a mother or newborn ; Map: where each death happened: at home, on the way, in a facility ; Sort: which delays come up most often ; Ask: women, husbands, birth attendants and staff, why"
 ]
 },
-"nar": "How do you find what breaks down where you work? Ira Stollak calls this a kind of systems analysis. This course suggests five steps.\nCount. How many births in a year? Where do women give birth: at home, at a health post, at a hospital? How many mothers and newborns died? Use your registers and the Ministry's figures. Remember what the course decided in Module 8. In one project area there may be only one or two maternal deaths in a year. That is too few to show a pattern. So add what the district and the country know about causes.\nListen. Do a verbal autopsy for every death of a mother or a newborn, as in Module 13. One family's account, heard with care, can show all four delays.\nMap. Mark where each death happened: at home, on the way, or in a facility. Deaths at home point to the first two delays. Deaths on the road point to the third. Deaths in a facility point to the fourth.\nSort. Across all the accounts, which delays come up most often?\nAsk. Talk with women who gave birth at home and in a facility, with husbands, with traditional birth attendants and with health staff. Why here and not there?\nInclude the women who nearly died and lived. Their accounts are as useful, and they can tell them themselves.\nThe next two lessons take the fourth delay further, and then the whole local picture."
+"nar": "How do you find what breaks down where you work? Ira Stollak calls this a kind of systems analysis: a look at each part of the local system, to see where it breaks down. This course suggests five steps.\nCount. How many births in a year? Where do women give birth: at home, at a health post, at a hospital? How many mothers and newborns died? Use your registers and the Ministry's figures. Remember Module 8. In one project area there may be only one or two maternal deaths in a year. That is too few to show a pattern. So add what the district and the country know about causes.\nListen. Do a verbal autopsy for every death of a mother or a newborn, as in Module 13. One family's account, heard with care, can show all four delays.\nMap. Mark where each death happened: at home, on the way, or in a facility. Deaths at home point to the first two delays. Deaths on the road point to the third. Deaths in a facility point to the fourth.\nSort. Across all the accounts, which delays come up most often?\nAsk. Talk with women who gave birth at home and in a facility, with husbands, with traditional birth attendants and with health staff. Why here and not there?\nInclude the women who nearly died and lived. Their accounts are as useful, and they can tell them themselves.\nThe next two lessons take the fourth delay further, and then the whole local picture."
 },
 {
 "id": "s08",
@@ -497,22 +498,22 @@
 "16.1"
 ],
 "q": "Which cause of maternal death does the definition document name first?",
-"why": "Then high blood pressure with fits, and infection.",
+"why": "Bleeding comes first in the document's list. Then high blood pressure with fits, and infection.",
 "opts": [
 {
 "t": "Heavy bleeding after the birth",
 "ok": true
 },
 {
-"t": "Malaria",
+"t": "Infection",
 "ok": false
 },
 {
-"t": "Road accidents",
+"t": "High blood pressure with fits",
 "ok": false
 },
 {
-"t": "Old age",
+"t": "Labor that lasts too long",
 "ok": false
 }
 ]
@@ -523,22 +524,22 @@
 "16.1"
 ],
 "q": "Which cause of newborn death does it name first?",
-"why": "Then the problems of babies born too early or too small.",
+"why": "Failure to breathe at birth comes first in the document's list. Then the problems of babies born too early.",
 "opts": [
 {
 "t": "Not breathing at birth",
 "ok": true
 },
 {
-"t": "Measles",
+"t": "Problems of being born too early",
 "ok": false
 },
 {
-"t": "Malnutrition",
+"t": "Infection of the cord",
 "ok": false
 },
 {
-"t": "Accidents",
+"t": "Diarrhea",
 "ok": false
 }
 ]
@@ -749,5 +750,5 @@
 "N"
 ],
 "kind": "std",
-"words": 1381
+"words": 1385
 }

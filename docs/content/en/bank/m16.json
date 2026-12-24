@@ -15,7 +15,7 @@
 {
 "t": "Because home is bad",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 }
 ],
 "lesson": "m16-c1",
@@ -159,7 +159,7 @@
 {
 "t": "Tell her to stay at home",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ],
 "lesson": "m16-c1",
@@ -266,22 +266,22 @@
 "16.1"
 ],
 "q": "Which cause of maternal death does the definition document name first?",
-"why": "Then high blood pressure with fits, and infection.",
+"why": "Bleeding comes first in the document's list. Then high blood pressure with fits, and infection.",
 "opts": [
 {
 "t": "Heavy bleeding after the birth",
 "ok": true
 },
 {
-"t": "Malaria",
+"t": "Infection",
 "ok": false
 },
 {
-"t": "Road accidents",
+"t": "High blood pressure with fits",
 "ok": false
 },
 {
-"t": "Old age",
+"t": "Labor that lasts too long",
 "ok": false
 }
 ],
@@ -297,22 +297,22 @@
 "16.1"
 ],
 "q": "Which cause of newborn death does it name first?",
-"why": "Then the problems of babies born too early or too small.",
+"why": "Failure to breathe at birth comes first in the document's list. Then the problems of babies born too early.",
 "opts": [
 {
 "t": "Not breathing at birth",
 "ok": true
 },
 {
-"t": "Measles",
+"t": "Problems of being born too early",
 "ok": false
 },
 {
-"t": "Malnutrition",
+"t": "Infection of the cord",
 "ok": false
 },
 {
-"t": "Accidents",
+"t": "Diarrhea",
 "ok": false
 }
 ],
@@ -1424,7 +1424,7 @@
 "ok": false
 },
 {
-"t": "Painting the walls",
+"t": "Finding nurses for the day shift",
 "ok": false
 },
 {
@@ -1490,7 +1490,7 @@
 "ok": false
 },
 {
-"t": "Move the villages",
+"t": "Close the clinic and send women to the hospital",
 "ok": false
 }
 ],
@@ -1552,7 +1552,7 @@
 "ok": false
 },
 {
-"t": "It is a pharmacy",
+"t": "No. It only gives advice and attends no births",
 "ok": false
 }
 ],
@@ -1568,7 +1568,7 @@
 "16.5"
 ],
 "q": "In two Casas Maternas over a year, about what share of women were sent on to the hospital?",
-"why": "19 of 118. All accepted, and none of them died.",
+"why": "19 of 118. All accepted, and no mother died. Three babies were stillborn and one newborn died.",
 "opts": [
 {
 "t": "About one in six",
@@ -1606,11 +1606,11 @@
 "ok": true
 },
 {
-"t": "The view",
+"t": "Only the size of the plot",
 "ok": false
 },
 {
-"t": "The color of the roof",
+"t": "Only how many people live within a day's walk",
 "ok": false
 },
 {

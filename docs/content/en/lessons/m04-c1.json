@@ -50,7 +50,7 @@
 {
 "t": "Nobody",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "fixed": [
@@ -243,7 +243,7 @@
 {
 "t": "Tell her it is not your work",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ],
 "fixed": [
@@ -301,7 +301,7 @@
 {
 "t": "Nobody",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "fixed": [
@@ -398,7 +398,7 @@
 {
 "t": "Nobody",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ]
 },
@@ -423,7 +423,7 @@
 {
 "t": "Nobody",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ]
 },
@@ -443,7 +443,7 @@
 {
 "t": "She cannot give you the news",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 },
 {
 "t": "She must write a letter",
@@ -468,7 +468,7 @@
 {
 "t": "Do nothing",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Wait for the end of the year",
@@ -513,7 +513,7 @@
 {
 "t": "The lesson stops with the volunteers",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 },
 {
 "t": "The mothers must come to the clinic to hear it",

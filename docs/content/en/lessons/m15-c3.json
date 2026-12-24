@@ -47,7 +47,7 @@
 {
 "t": "Take her name off the list",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "fixed": [
@@ -130,7 +130,7 @@
 {
 "t": "Never",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ],
 "fixed": [
@@ -301,7 +301,7 @@
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ]
 },
@@ -341,7 +341,7 @@
 {
 "t": "Never",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ]
 },
@@ -361,7 +361,7 @@
 {
 "t": "What went wrong",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 }
 ]
 },
@@ -376,7 +376,7 @@
 {
 "t": "One",
 "ok": true,
-"icon": "check"
+"icon": "talk"
 },
 {
 "t": "Ten",
@@ -401,7 +401,7 @@
 {
 "t": "She does not report",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ]
 },

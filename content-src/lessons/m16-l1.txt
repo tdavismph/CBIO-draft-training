@@ -6,7 +6,8 @@ source: Stollak I and others. Casas Maternas in the rural highlands of Guatemala
 unverified: "Newborn death" is given as a death in the first 28 days of life, the usual definition of a neonatal death. The project documents use the term without defining it. Earlier modules of this course use other windows for a maternal death in places (see REVIEW-NEEDED.md). This lesson uses 42 days, as in the training manual.
 unverified: The leading causes named (bleeding after birth, then high blood pressure with fits, and infection, for mothers; failure to breathe at birth, then being born too early, for newborns) are those the definition document calls typical. Local causes must come from local data. A clinician should review the plain-language wording.
 unverified: The figure of 338 maternal deaths for every 100,000 live births is from the abstract of the 2016 paper, for the project area in Guatemala.
-unverified: The three sources of local information, the table for sorting factors by delay, and the cases of "Rehema", "Asha" and "Neema" were written for this lesson. The cases are invented.
+unverified: The five steps for finding local causes, the table for sorting factors by delay, and the cases of "Rehema", "Asha" and "Neema" were written for this lesson. The cases are invented.
+unverified: Several general statements in this lesson were not found in the documents read and need a clinician's check: that such bleeding can kill within hours; that most deaths of mothers and newborns happen during the birth or in the hours and days after it; the plain definition of a stillbirth; the rule that deaths at home point to the first two delays, deaths on the road to the third and deaths in a facility to the fourth; and the advice to study women who nearly died.
 
 == intro | Welcome
 V: icon | guide
@@ -35,7 +36,7 @@ V: icon | mother ; baby
 | Term | Meaning |
 | Maternal death | The death of a woman while pregnant, or within 42 days of the end of the pregnancy, from a cause related to the pregnancy or made worse by it. Accidents are not counted |
 | Newborn death | The death of a baby in the first 28 days of life |
-| Stillbirth | A baby born with no sign of life |
+| Stillbirth | A baby born with no sign of life, late in pregnancy. Use the Ministry of Health's definition |
 | Maternal mortality ratio | Deaths of mothers for every 100,000 live births |
 * Most of these deaths happen around the time of birth
 * Most can be prevented
@@ -48,13 +49,13 @@ In the highland area of Guatemala where the Casa Materna was developed, the rati
 Most of these deaths, of mothers and of newborns, happen during the birth or in the hours and days after it. That is why the place of birth, and who is present, matter so much.
 
 == teach | The main causes
-V: compare | Mothers: Heavy bleeding after the birth, High blood pressure with fits, Infection || Newborns: Not breathing at birth, Born too early or too small
+V: compare | Mothers: Heavy bleeding after the birth, High blood pressure with fits, Infection || Newborns: Not breathing at birth, Problems of being born too early
 * A few causes account for most deaths
 * Each can kill within hours
 * Each can be prevented or treated by skilled staff with simple means
 N: What do they die of? The document that defines the community birthing center names the causes that are typical in the places where it works.
-For mothers, the leading cause is heavy bleeding after the birth. A woman can bleed to death in two hours. After that come very high blood pressure, which can lead to fits, and infection.
-For newborns, the leading cause is failure to breathe at birth. After that come the problems of babies born too early or too small.
+For mothers, the leading cause is heavy bleeding after the birth. Such bleeding can kill within hours. After that come very high blood pressure, which can lead to fits, and infection.
+For newborns, the leading cause is failure to breathe at birth. After that come the problems of babies born too early.
 Notice three things.
 The list is short. A few causes account for most of the deaths.
 Each can kill quickly. There is no time to walk for half a day.
@@ -97,8 +98,8 @@ V: steps | Count: births and deaths, from registers and Ministry figures ; Liste
 * Local deaths are few: add national and district figures
 * Every death is studied
 * Near misses teach too
-N: How do you find what breaks down where you work? Ira Stollak calls this a kind of systems analysis. This course suggests five steps.
-Count. How many births in a year? Where do women give birth: at home, at a health post, at a hospital? How many mothers and newborns died? Use your registers and the Ministry's figures. Remember what the course decided in Module 8. In one project area there may be only one or two maternal deaths in a year. That is too few to show a pattern. So add what the district and the country know about causes.
+N: How do you find what breaks down where you work? Ira Stollak calls this a kind of systems analysis: a look at each part of the local system, to see where it breaks down. This course suggests five steps.
+Count. How many births in a year? Where do women give birth: at home, at a health post, at a hospital? How many mothers and newborns died? Use your registers and the Ministry's figures. Remember Module 8. In one project area there may be only one or two maternal deaths in a year. That is too few to show a pattern. So add what the district and the country know about causes.
 Listen. Do a verbal autopsy for every death of a mother or a newborn, as in Module 13. One family's account, heard with care, can show all four delays.
 Map. Mark where each death happened: at home, on the way, or in a facility. Deaths at home point to the first two delays. Deaths on the road point to the third. Deaths in a facility point to the fourth.
 Sort. Across all the accounts, which delays come up most often?
@@ -175,16 +176,16 @@ MCQ[16.1]: What is the maternal mortality ratio?
 ! It lets places and years be compared.
 MCQ[16.1]: Which cause of maternal death does the definition document name first?
 + Heavy bleeding after the birth
-- Malaria
-- Road accidents
-- Old age
-! Then high blood pressure with fits, and infection.
+- Infection
+- High blood pressure with fits
+- Labor that lasts too long
+! Bleeding comes first in the document's list. Then high blood pressure with fits, and infection.
 MCQ[16.1]: Which cause of newborn death does it name first?
 + Not breathing at birth
-- Measles
-- Malnutrition
-- Accidents
-! Then the problems of babies born too early or too small.
+- Problems of being born too early
+- Infection of the cord
+- Diarrhea
+! Failure to breathe at birth comes first in the document's list. Then the problems of babies born too early.
 MCQ[16.1]: When do most deaths of mothers and newborns happen?
 + During the birth and in the hours and days after it
 - In the third month of pregnancy

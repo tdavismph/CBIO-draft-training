@@ -8,6 +8,8 @@ unverified: The six steps for adapting the workbook (prices, lines to remove, li
 unverified: The advice to insert a new row between two existing lines of a category, and to check the range of the subtotal afterwards, follows from the formulas seen in the sample workbook. It has not been tested in every spreadsheet program.
 unverified: The advice to update the budget after the census and at the end of each year is reasoning for this lesson. The 2005 manual says only that the manager reviews financial reports.
 unverified: The assignment is checked by the learner against a model answer. No reviewer sees it.
+unverified: The advice to compare spending with the budget each quarter, and to treat underspending as a sign to look into, was written for this lesson. Chapter 9 of the 2005 manual says only that financial reports are reviewed against goals.
+unverified: The lesson says "the Alliance" where the workbook's column reads "Cost to IGHA", and uses plain words for some other labels on the sheet.
 
 == intro | Welcome and recap
 V: icon | guide
@@ -87,7 +89,7 @@ V: steps | Replace example prices with local prices ; Remove what you do not nee
 * Look at the total after each change
 N: Now make the budget your own. Work in six steps.
 One. Prices. Go down the unit cost column and replace each example price with a local one. Begin with pay, training and transport.
-Two. Remove what you do not need. If a line does not apply, set its number of units to zero. The line stays visible, so a reader can see that you considered it. It is better still to switch the item off in the calculator before you download.
+Two. Remove what you do not need. If a line does not apply, set its unit cost to zero. Do not type over the number of units, which is usually a formula. The line stays visible, so a reader can see that you considered it. It is better still to switch the item off in the calculator before you download.
 Three. Add what is missing. The next slide shows how.
 Four. Account codes. Your organization or your funder may group costs in their own way. Add a column beside the line items and write the code for each line. Then your finance officer can sort the lines into the format the funder requires.
 Five. Check. Does the total still equal the subtotals plus the reserve? Do the staff numbers at the top match your hand count? Has any cell that should hold a formula been typed over?
@@ -121,15 +123,13 @@ Share the main figures with the people who need them: your finance officer, your
 
 == practice | Practice: put the steps in order
 V: icon | question
-N: Put the six steps for adapting the budget in order. Then answer one question.
-ORDER[5.6]: Put the steps for adapting the downloaded budget in order.
+N: Put four of the steps for adapting the budget in order. Then answer one question.
+ORDER[5.6]: Put these four steps for adapting the downloaded budget in order.
 1. Replace example prices with local prices
-2. Set to zero the lines you do not need
-3. Add the lines that are missing
-4. Add your organization's account codes
-5. Check the totals and the staff numbers
-6. Save a copy with the date in its name
-! Prices come first, because every later judgment depends on them. Checking comes after all changes, and a dated copy records the result.
+2. Remove lines you do not need and add lines that are missing
+3. Check the totals and the staff numbers
+4. Save a copy with the date in its name
+! Prices come first, because every later judgment depends on them. Checking comes after all changes, and a dated copy records the result. Removing lines, adding lines and adding account codes can be done in any order in between.
 MCQ[5.6]: You add a line for supervisors' per diems below the last line of its category. The total does not change. What is the most likely reason?
 + The category's subtotal does not include the new row
 - Per diems are free
@@ -140,7 +140,7 @@ MCQ[5.6]: You add a line for supervisors' per diems below the last line of its c
 == practice | Assignment: adapt the budget for your own project
 V: icon | clipboard
 N: This assignment uses your own project, or one you are planning. It will take longer than the other activities. You can do it now, or return to it.
-In the calculator, enter the size and ratios for your area and download the workbook. Then adapt it: replace at least three prices with local ones, add at least one line the calculator does not have, and set to zero or switch off at least one line you do not need.
+In the calculator, enter the size and ratios for your area and download the workbook. Then adapt it: replace at least three prices with local ones, add at least one line the calculator does not have, and set the unit cost to zero, or switch the item off, for at least one line you do not need.
 When you have finished, write a short note in the box. Say which three prices you changed and where the new figures came from. Say which line you added, in which category, and how you checked that the total includes it. Say which line you removed and why. Say what the staff numbers at the top of the sheet are, and whether they match your hand count.
 Then compare your note with the model answer and tick the points you covered. Your note stays on this device.
 ASSIGN[5.6]: Write a short note on how you adapted the downloaded budget for your own project.
@@ -195,7 +195,7 @@ MCQ[5.6]: Where should a new row be inserted?
 - Above the heading
 ! Inside the category, the subtotal can include the new row. Check the subtotal's range afterwards.
 MCQ[5.6]: A line does not apply to your project. What is a sound way to remove it?
-+ Set its number of units to zero, or switch the item off in the calculator before downloading
++ Set its unit cost to zero, or switch the item off in the calculator before downloading
 - Type zero over the total at the bottom
 - Delete the Settings sheet
 - Change its name to "not needed" and leave the cost

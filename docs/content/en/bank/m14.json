@@ -15,7 +15,7 @@
 {
 "t": "One time only",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Only when the child is sick",
@@ -135,12 +135,12 @@
 {
 "t": "That every question has an answer",
 "ok": true,
-"icon": "check"
+"icon": "listen"
 },
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 }
 ],
 "lesson": "m14-c1",
@@ -164,7 +164,7 @@
 {
 "t": "Tell her she must",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 },
 {
 "t": "Leave",
@@ -217,7 +217,7 @@
 {
 "t": "The child plays and eats well",
 "ok": false,
-"icon": "check"
+"icon": "person"
 },
 {
 "t": "The child cries when hungry",
@@ -246,7 +246,7 @@
 {
 "t": "A few breaths only",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 }
 ],
 "lesson": "m14-c2",
@@ -270,7 +270,7 @@
 {
 "t": "Normal for a new baby",
 "ok": false,
-"icon": "check"
+"icon": "talk"
 }
 ],
 "lesson": "m14-c2",
@@ -318,7 +318,7 @@
 {
 "t": "Stop. The lesson waits for another day",
 "ok": true,
-"icon": "cross"
+"icon": "book"
 },
 {
 "t": "Teach it quickly first",
@@ -419,7 +419,7 @@
 {
 "t": "Green",
 "ok": false,
-"icon": "check"
+"icon": "sun"
 }
 ],
 "lesson": "m14-c3",
@@ -443,7 +443,7 @@
 {
 "t": "Take the child off your list",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 }
 ],
 "lesson": "m14-c3",
@@ -539,7 +539,7 @@
 {
 "t": "Make every visit very short",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ],
 "lesson": "m14-c3",

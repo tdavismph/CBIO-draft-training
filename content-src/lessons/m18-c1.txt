@@ -25,7 +25,7 @@ Your numbers show that six of your ten visits last month were on time. What do y
 The first answer is: hide the number from your supervisor. The second answer is: look at which visits were late, and ask why.
 MCQ[18.7]: Six of your ten visits last month were on time. What do you do?
 + {listen} Look at which visits were late, and ask why
-- {cross} Hide the number from your supervisor
+- {person} Hide the number from your supervisor
 ! Look at which visits were late, and ask why. A number is there to help you, not to shame you.
 
 == teach | Where to find your numbers
@@ -64,8 +64,8 @@ Seven of your ten families have a place to wash hands. What does this tell you? 
 The first answer is: three families do not have one yet. The second answer is: all families have one. The third answer is: nothing.
 MCQ[18.7]: Seven of your ten families have a place to wash hands. What does this tell you?
 + {family} Three families do not have one yet
-- {check} All families have one
-- {cross} Nothing
+- {listen} All families have one
+- {talk} Nothing
 ! Seven have one. Three are still waiting. Those three are your work.
 
 == teach | Ask which, and ask why
@@ -105,11 +105,11 @@ Your late visits are all in the far part of your area. What do you choose to do?
 The first answer is: stop visiting the far homes. The second answer is: write that the visits were on time. The third answer is: visit the far homes first each week, and tell your supervisor.
 MCQ[18.7]: Your late visits are all in the far part of your area. What do you choose to do?
 + {road} Visit the far homes first each week, and tell your supervisor
-- {cross} Stop visiting the far homes
+- {listen} Stop visiting the far homes
 - {register} Write that the visits were on time
 ! Go to the far homes first. Tell your supervisor, so that she can help with the distance.
 MCQ[18.7]: How many things do you choose to do differently in a month?
-+ {check} One thing
++ {sun} One thing
 - {group} Ten things
 ! One thing. Then look at your numbers again next month.
 
@@ -128,11 +128,11 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[18.7]: How often do you look at your numbers?
 + {calendar} Once a month
-- {cross} Never
+- {listen} Never
 ! Look once a month, and compare with last month.
 MCQ[18.7]: Eight of ten visits were on time. How many were late?
-+ {check} Two
-- {cross} Eight
++ {person} Two
+- {listen} Eight
 - {family} Ten
 ! Ten visits, eight on time. Two were late.
 MCQ[18.7]: What is a low number?
@@ -140,8 +140,8 @@ MCQ[18.7]: What is a low number?
 - {warning} A shame to hide
 ! A low number asks a question. It helps you find who is being missed.
 MCQ[18.7]: Do you ever write down a visit you did not make?
-+ {cross} No, never
-- {check} Yes, to make the number look good
++ {person} No, never
+- {sun} Yes, to make the number look good
 ! Never. A false number hides a family that needs you.
 MCQ[18.7]: When a number is low, what two things do you ask?
 + {question} Which ones, and why
@@ -153,7 +153,7 @@ MCQ[18.7]: A volunteer's number goes from seven to eight of ten families. What d
 ! With ten families, one family changes the number a lot.
 MCQ[18.7]: You chose one thing to do differently. What do you do next month?
 + {chart} Look at your numbers again, to see if they moved
-- {cross} Forget about it
+- {talk} Forget about it
 ! Look again. If the number moved, keep going. If not, try another way.
 
 == jobaid | Well done

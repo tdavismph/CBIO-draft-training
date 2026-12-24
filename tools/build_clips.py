@@ -17,7 +17,7 @@ SRC = json.load(open(os.path.join(ROOT, "content-src/clips-src.json"), encoding=
 WORK = os.path.join(ROOT, ".clips")
 OUT = os.path.join(ROOT, "docs/clips")
 GAP = 0.7   # seconds of quiet after each shot's narration
-W, H, FPS = 1280, 720, 25
+W, H, FPS = 960, 540, 20
 
 
 def clip(cid):
@@ -169,7 +169,7 @@ def assemble(cid):
         seg = os.path.join(d, "seg%02d.mp4" % (i + 1))
         vf = "scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,zoompan=z='%s':x='%s':y='%s':d=%d:s=%dx%d:fps=%d,format=yuv420p" % (W * 2, H * 2, W * 2, H * 2, z, x, y, frames, W, H, FPS)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", img, "-i", aud, "-filter_complex", "[0:v]%s[v];[1:a]apad=pad_dur=%.2f,aresample=44100[a]" % (vf, GAP),
-                        "-map", "[v]", "-map", "[a]", "-frames:v", str(frames), "-t", "%.3f" % L, "-c:v", "libx264", "-preset", "medium", "-crf", "27", "-c:a", "aac", "-b:a", "64k", "-ac", "1", seg], check=True)
+                        "-map", "[v]", "-map", "[a]", "-frames:v", str(frames), "-t", "%.3f" % L, "-c:v", "libx264", "-preset", "medium", "-crf", "30", "-c:a", "aac", "-b:a", "48k", "-ac", "1", seg], check=True)
         segs.append(seg)
         # subtitles: sentences of the narration, timed in proportion to their length
         sents = [x.strip() for x in re.split(r"(?<=[.?!])\s+", s["nar"]) if x.strip()]

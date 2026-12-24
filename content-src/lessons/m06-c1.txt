@@ -62,8 +62,8 @@ A mother asks: will you bring medicine for my child next week? You have no medic
 The first answer is: yes, I will bring it. The second answer is: I do not have medicine, but I can tell you where to get care. The third answer is: say nothing and leave.
 MCQ[6.1]: A mother asks if you will bring medicine. You have none. What do you say?
 + {talk} I do not have medicine, but I can tell you where to get care
-- {check} Yes, I will bring it
-- {cross} Say nothing and leave
+- {sun} Yes, I will bring it
+- {person} Say nothing and leave
 ! Tell the truth. Do not promise what you cannot give. Tell her where she can get care, and help her to go.
 
 == teach | At the door: five steps
@@ -140,17 +140,17 @@ N: Now check what you know. There are four questions. Tap Listen to hear each qu
 MCQ[6.1]: Why does trust come first?
 + {heart} A family tells the truth only to a person they trust
 - {register} Because the register needs it
-- {cross} It does not come first
+- {person} It does not come first
 ! Without trust, families say no or give answers that are not true.
 MCQ[6.1]: Which one builds trust?
-+ {check} Keeping your word
++ {talk} Keeping your word
 - {talk} Telling neighbors what a family said
 - {warning} Promising a clinic
 ! Keep your word. Keep secrets. Do not promise what you cannot give.
 MCQ[6.1]: You do not know the answer to a question. What do you say?
 + {talk} I do not know. I will ask and tell you next time
-- {check} Any answer that sounds good
-- {cross} Nothing
+- {listen} Any answer that sounds good
+- {book} Nothing
 ! Tell the truth. Find the answer and bring it on your next visit.
 MCQ[6.8]: What do you say at the door, after you greet the family?
 + {chw} Your name, and why you have come
@@ -165,7 +165,7 @@ MCQ[6.8]: Before you go into a home, you must always do one thing. What is it?
 MCQ[6.8]: A family says no to your visit. Who do you tell?
 + {nurse} Your supervisor
 - {houses} All the neighbors
-- {cross} Nobody
+- {book} Nobody
 ! Tell your supervisor. Together you decide what to do next.
 MCQ[6.1]: A woman in your area is bleeding after a birth. What do you do?
 + {road} Help the family get to the health facility

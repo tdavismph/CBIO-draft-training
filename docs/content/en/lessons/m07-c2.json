@@ -217,7 +217,7 @@
 {
 "t": "Leave the baby off the form",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ],
 "fixed": [
@@ -237,12 +237,12 @@
 {
 "t": "No, the cousin is a visitor",
 "ok": true,
-"icon": "cross"
+"icon": "talk"
 },
 {
 "t": "Yes, everyone in the house today",
 "ok": false,
-"icon": "check"
+"icon": "book"
 }
 ]
 }
@@ -359,7 +359,7 @@
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ]
 },
@@ -374,12 +374,12 @@
 {
 "t": "Check that nothing is missing, and say thank you",
 "ok": true,
-"icon": "check"
+"icon": "listen"
 },
 {
 "t": "Leave quickly",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 },
 {
 "t": "Call the neighbors",
@@ -454,7 +454,7 @@
 {
 "t": "Yes, to save time",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ]
 }

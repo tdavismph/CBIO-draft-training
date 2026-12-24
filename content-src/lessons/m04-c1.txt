@@ -26,7 +26,7 @@ Who should you tell? Tap one answer.
 The first answer is: your supervisor. The second answer is: nobody.
 MCQ[4.6]: You meet a problem you cannot solve. Who should you tell?
 + {nurse} Your supervisor
-- {cross} Nobody
+- {book} Nobody
 ! Tell your supervisor. Your supervisor is there to help you. You are not alone.
 
 == teach | Your supervisor supports you
@@ -106,7 +106,7 @@ The first answer is: write it in the register and visit the home. The second ans
 MCQ[4.6]: A volunteer tells you a baby was born last night. What do you do?
 + {register} Write it in the register and visit the home
 - {calendar} Wait until next year
-- {cross} Tell her it is not your work
+- {listen} Tell her it is not your work
 ! Write the birth in your register. Then visit the mother and her new baby.
 
 == teach | The health committee and the health facility
@@ -126,7 +126,7 @@ The first answer is: your supervisor. The second answer is: a neighbor. The thir
 MCQ[4.6]: Each month you write a report. Who do you give it to?
 + {nurse} Your supervisor
 - {house} A neighbor
-- {cross} Nobody
+- {book} Nobody
 ! You give your report to your supervisor. Your supervisor shares it with the manager.
 MCQ[4.6]: A family will not let you visit. Who in the community can help you?
 + {leader} The health committee
@@ -150,21 +150,21 @@ N: Now check what you know. There are four questions. Listen, then tap. If you t
 MCQ[4.6]: Who supports you and helps you get better at your work?
 + {nurse} Your supervisor
 - {baby} A new baby
-- {cross} Nobody
+- {book} Nobody
 ! Your supervisor teaches you, comes with you on visits, and helps you.
 MCQ[4.6]: Whom do you support?
 + {family} The families in your area and the volunteers
 - {clipboard} Only the manager
-- {cross} Nobody
+- {book} Nobody
 ! You support every family in your area. If your project has Care Group Volunteers, you support them too.
 MCQ[4.6]: A volunteer cannot read or write. How does she give you news of a birth?
 + {talk} She tells you at the meeting
-- {cross} She cannot give you the news
+- {person} She cannot give you the news
 - {book} She must write a letter
 ! She tells you. You write it in your register.
 MCQ[4.6]: A volunteer tells you that a child has died. What do you do?
 + {register} Write it down and tell your supervisor
-- {cross} Do nothing
+- {listen} Do nothing
 - {calendar} Wait for the end of the year
 ! Every death is written down. Your supervisor needs to know, so the team can learn why the child died.
 MCQ[4.6]: Are Care Group Volunteers paid?
@@ -173,7 +173,7 @@ MCQ[4.6]: Are Care Group Volunteers paid?
 ! Care Group Volunteers are not paid. They work only a few hours each week. Thank them for their work.
 MCQ[4.6]: You teach a lesson to the volunteers. What happens next?
 + {houses} Each volunteer teaches the mothers near her home
-- {cross} The lesson stops with the volunteers
+- {sun} The lesson stops with the volunteers
 - {clinic} The mothers must come to the clinic to hear it
 ! Each volunteer takes the lesson to the mothers who live near her.
 MCQ[4.6]: Who chooses the members of the health committee?

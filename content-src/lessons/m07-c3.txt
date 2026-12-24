@@ -63,8 +63,8 @@ N: Here is a question.
 You come to a house. Nobody is home. What do you do on the phone? Tap one answer.
 The first answer is: tap that nobody is home, and save. The second answer is: do not record anything. The third answer is: fill in the form with what you think is true.
 MCQ[7.7]: Nobody is home. What do you do on the phone?
-+ {check} Tap that nobody is home, and save
-- {cross} Do not record anything
++ {listen} Tap that nobody is home, and save
+- {sun} Do not record anything
 - {register} Fill in the form with what you think is true
 ! Tap that nobody is home, and save. The Register puts the house on your Call-backs list, so you do not forget it.
 
@@ -104,14 +104,14 @@ N: Here are two questions.
 A family says no to the census. What do you tap? Tap one answer.
 The first answer is: yes, to finish faster. The second answer is: no, as the family said. The third answer is: census only.
 MCQ[7.7]: A family says no to the census. What do you tap?
-+ {cross} No, as the family said
-- {check} Yes, to finish faster
++ {book} No, as the family said
+- {listen} Yes, to finish faster
 - {register} Census only
 ! Tap what the family really said. For a family that says no, nothing about them is recorded.
 MCQ[7.7]: When do you check your answers?
 + {house} Before you save, while you are still at the door
 - {calendar} At the end of the month
-- {cross} Never
+- {listen} Never
 ! Check before you save. The family is still there, so you can ask again.
 
 == whatif | What if?
@@ -134,7 +134,7 @@ MCQ[7.7]: What is the first thing you record for a new home?
 ! Stand at the door and record the location. Then write how to find the house.
 MCQ[7.7]: Why do you write a few words on how to find the house?
 + {road} So that another worker can find it
-- {cross} For no reason
+- {book} For no reason
 - {money} To sell the house
 ! A new worker, or your supervisor, must be able to find the home.
 MCQ[7.7]: What is the Call-backs list?
@@ -145,7 +145,7 @@ MCQ[7.7]: What is the Call-backs list?
 MCQ[7.7]: Who do you add one by one on the form?
 + {pregnant} Each pregnant woman and each child under two
 - {group} Every person in the village
-- {cross} Nobody
+- {book} Nobody
 ! The form counts the people in the home. You add each pregnant woman and each child under two.
 MCQ[7.7]: The mother does not want to give a phone number. What do you do?
 + {handshake} Accept her answer
@@ -153,12 +153,12 @@ MCQ[7.7]: The mother does not want to give a phone number. What do you do?
 - {houses} Ask the neighbor for it
 ! She may say no. Never take her number from someone else.
 MCQ[7.7]: Does the Register work when there is no signal?
-+ {check} Yes. It sends the records later
-- {cross} No. You must stop work
++ {person} Yes. It sends the records later
+- {sun} No. You must stop work
 ! It saves your records on the phone and sends them when the signal returns.
 MCQ[7.7]: May you lend the phone to a friend?
-+ {cross} No. It holds private things about families
-- {check} Yes, if the friend asks nicely
++ {listen} No. It holds private things about families
+- {book} Yes, if the friend asks nicely
 ! The phone holds what families told you in private. Keep it safe.
 
 == jobaid | Well done

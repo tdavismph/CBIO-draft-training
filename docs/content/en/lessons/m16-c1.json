@@ -242,7 +242,7 @@
 {
 "t": "Tell her to stop",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 }
 ]
 }
@@ -304,7 +304,7 @@
 {
 "t": "Because home is bad",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 }
 ]
 },
@@ -424,7 +424,7 @@
 {
 "t": "Tell her to stay at home",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 }
 ]
 }

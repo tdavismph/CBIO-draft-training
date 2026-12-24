@@ -158,7 +158,7 @@ MCQ[16.4]: Which gap could be put right soonest, at little cost?
 + Allowing a family member and the birth attendant to stay with the woman
 - Building a new hospital
 - Buying an ambulance
-- Moving the villages
+- Adding a second nurse for night duty
 ! Some changes need only a decision. Others need partners and time.
 
 == whatif | What if?

@@ -65,7 +65,7 @@ The first answer is: urgent, go first. The second answer is: this can wait a mon
 MCQ[14.4]: What does a red card mean?
 + {warning} Urgent, go first
 - {calendar} This can wait a month
-- {check} The visit is finished
+- {listen} The visit is finished
 ! Red means urgent. Go to these first.
 
 == teach | Who needs you most
@@ -139,11 +139,11 @@ MCQ[14.4]: What is on each card of your list?
 ! Each card is one mother or one child, and says why she or he is on your list.
 MCQ[14.4]: A baby is in the first week of life. What color is the card?
 + {warning} Red
-- {check} Green
+- {sun} Green
 ! Red. A new baby is urgent.
 MCQ[14.4]: A vaccine is late. What can you do from the card?
 + {phone} Text or call the mother to remind her
-- {cross} Take the child off your list
+- {listen} Take the child off your list
 ! The blue button lets you send a text or make a call. If she has no phone, remind her at your next visit.
 MCQ[14.4]: Where do you start each morning?
 + {register} At the top of your list
@@ -159,7 +159,7 @@ MCQ[14.3]: A family lost a baby last year. The mother is pregnant again. What do
 ! This family needs you more. Visit early and often.
 MCQ[14.4]: You cannot finish your list today. What do you do?
 + {phone} Do the red cards, and tell your supervisor
-- {cross} Make every visit very short
+- {sun} Make every visit very short
 ! Do the urgent visits. Then ask your supervisor to help you plan.
 
 == jobaid | Well done

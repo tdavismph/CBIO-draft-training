@@ -127,7 +127,7 @@
 {
 "t": "Tell her she is wrong",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Laugh",
@@ -398,7 +398,7 @@
 {
 "t": "Two hours or less",
 "ok": true,
-"icon": "check"
+"icon": "sun"
 },
 {
 "t": "Five hours",

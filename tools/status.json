@@ -110,7 +110,7 @@
  },
  "step7a": {
   "status": "in progress",
-  "note": "narrated: Level 1 (12 lessons) and CHW lessons m06-c1, m07-c1 to c3, m13-c1, m13-c2, m14-c1 to c3, m18-c1, m20-c1. Not yet narrated: CHW lessons m15-c1 to c3 and m16-c1; all Level 2 and Level 3 manager lessons. Procedure in tools/NARRATION.md"
+  "note": "narrated: Level 1 (12 lessons) and all 17 CHW lessons. Level 2 and Level 3 manager lessons are being narrated in module order. Procedure in tools/NARRATION.md"
  },
  "m05-l1": {
   "status": "checked",
@@ -496,8 +496,8 @@
   "narration": "none"
  },
  "step8": {
-  "status": "in progress",
-  "note": "whole-course checks run and passed (qa/whole-course-check.md); independent review of five random lessons under way"
+  "status": "done",
+  "note": "whole-course checks pass (qa/whole-course-check.md). Independent review of five random lessons done; findings and fixes in qa/independent-review.md. Checks are rerun after each later change"
  },
  "step9": {
   "status": "in progress",
@@ -505,10 +505,10 @@
  },
  "clips": {
   "status": "in progress",
-  "note": "storyboards and scripts written for all eight (Materials page); stills and assembly under way; none built yet"
+  "note": "clip 1 built and tested (qa/run_clips.mjs). Clips 2 to 8 have storyboards and scripts and are being built"
  },
  "step7b": {
   "status": "in progress",
-  "note": "scripts, storyboards and the assembly tool written (tools/build_clips.py); clips are built one at a time"
+  "note": "clip 1 built; clips 2 to 8 under way (tools/build_clips.py)"
  }
 }

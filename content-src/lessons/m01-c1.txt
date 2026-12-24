@@ -136,7 +136,7 @@ MCQ[1.5]: What do home visits build between you and the family?
 MCQ[1.5]: Why do we write down every birth and every death?
 + {down} To know if fewer mothers and children are dying
 - {money} To collect money from families
-- {cross} To punish families
+- {talk} To punish families
 ! Impact-oriented means we check if health is getting better. To know that, we must know about every birth and every death.
 
 MCQ[1.4]: What are the three parts of CBIO plus?

@@ -104,11 +104,11 @@ The first answer is: ask about events she remembers, to find the date. The secon
 MCQ[7.4]: A mother has no health card for her baby and does not know the date of birth. What do you do?
 + {calendar} Ask about events she remembers, to find the date
 - {baby} Guess from the size of the baby
-- {cross} Leave the baby off the form
+- {sun} Leave the baby off the form
 ! Ask if the baby was born before or after things everyone remembers. Never guess from the size of the child.
 MCQ[7.6]: A cousin is staying with the family for two weeks. Do you write the cousin in the count?
-+ {cross} No, the cousin is a visitor
-- {check} Yes, everyone in the house today
++ {talk} No, the cousin is a visitor
+- {book} Yes, everyone in the house today
 ! We count the people who live in the home. A person who is only visiting is not counted. If the visitor is sick, we still help.
 
 == whatif | What if?
@@ -137,11 +137,11 @@ MCQ[7.4]: Where is the best place to find a child's date of birth?
 MCQ[7.5]: What must you do before you ask the census questions?
 + {handshake} Say why you came, and ask if the family agrees
 - {register} Fill in the form
-- {cross} Nothing
+- {book} Nothing
 ! First say why you came. Then ask if the family agrees, and wait for the answer.
 MCQ[7.5]: What do you do before you leave the home?
-+ {check} Check that nothing is missing, and say thank you
-- {cross} Leave quickly
++ {listen} Check that nothing is missing, and say thank you
+- {person} Leave quickly
 - {phone} Call the neighbors
 ! Check your answers while the family is still there to ask. Then say thank you.
 MCQ[7.5]: What do you tell the family about their answers?
@@ -156,7 +156,7 @@ MCQ[7.6]: A family says no to the census. What do you do?
 ! It is their right to say no. Thank them and tell your supervisor.
 MCQ[7.6]: Someone says there is no baby in the next house. Do you skip it?
 + {house} No. We go to every home
-- {cross} Yes, to save time
+- {book} Yes, to save time
 ! We go to every home. A woman may be pregnant and not have told anyone yet.
 
 == jobaid | Well done

@@ -12,6 +12,10 @@ For Ira Stollak and other reviewers. This file lists every statement the build c
 
 ## Points that apply across the course
 
+- An independent review of five lessons drawn at random found errors in each (see `qa/independent-review.md`). They were corrected in those five. The same kinds of error are likely in the other lessons: a figure misread from a source, a remark attributed to a person who said something narrower, and an instruction that does not match the tool.
+- In many quiz items the correct answer is the longest option, and some wrong answers are not plausible. The item banks need an editing pass.
+- Lessons are shorter than STYLE.md asks: about 1,400 to 1,900 words of narration for manager lessons and about 850 to 950 for CHW lessons. With exercises, a manager lesson probably takes 15 to 25 minutes. Time on task should be measured with testers.
+- Pictures on answer options in CHW lessons were made neutral after the review. They need a designer's eye, and a test with learners who do not read.
 - The pass standard of 80 percent, the two-level certificate and the supervised practice checklists are defaults awaiting IGHA's agreement.
 - Every case, family, village, district and table of figures in exercises and unit tests is invented, unless a lesson says otherwise.
 - No Ghana CMD material was supplied. The course states once that CBIO+ applies to other areas and gives the Ghana role names; nothing else about the Ghana project is taught.
@@ -183,6 +187,8 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 - The advice to insert a new row between two existing lines of a category, and to check the range of the subtotal afterwards, follows from the formulas seen in the sample workbook. It has not been tested in every spreadsheet program.
 - The advice to update the budget after the census and at the end of each year is reasoning for this lesson. The 2005 manual says only that the manager reviews financial reports.
 - The assignment is checked by the learner against a model answer. No reviewer sees it.
+- The advice to compare spending with the budget each quarter, and to treat underspending as a sign to look into, was written for this lesson. Chapter 9 of the 2005 manual says only that financial reports are reviewed against goals.
+- The lesson says "the Alliance" where the workbook's column reads "Cost to IGHA", and uses plain words for some other labels on the sheet.
 
 ### Module 6: Community entry: trust, first meetings, partnerships, agreements and health committees
 
@@ -350,6 +356,7 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 - The lesson builds the budget as a list of quantities (person-days, vehicle-days, items) and asks the learner to apply local daily rates on paper. This follows the rule that the course states no amounts of money. Ira Stollak's note asks that learners work with cost per interviewer per day. A reviewer should confirm that quantities without prices meet that aim.
 - The ratio of one supervisor for two or three teams, the daily check of every form, and the allowance of one spare day in five were written for this lesson from the Kenya report's staffing and from the census guidance in Module 7.
 - Figures from the Kenya report were taken from the report by a reading tool and should be checked against the original.
+- The suggestions on who can serve as interviewers (office staff, students, staff of a neighboring project) and the remark that outside interviewers add to health officials' trust in the results were written for this lesson.
 
 **m10-l4 Reading KPC results and using them**
 
@@ -476,6 +483,7 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 - The danger signs are those in the CBIO-MCH-Register as built in December 2026, put into simple words for this lesson. They must be checked against each country's Ministry of Health guidelines, which come first.
 - The lesson names the signs to know by heart and says that the register lists the rest (fever for seven days or more, blood in the stool, diarrhea for fourteen days or more). The choice of which to name was made for this lesson.
 - The steps for helping a family to go (who goes, how they travel, who stays with the other children) were written for this lesson.
+- The advice to go back the same day or the next day after a referral, and the advice to send the family first when unsure and then tell the supervisor, were written for this course. The Register manual gives no timing.
 
 **m14-c3 Your due list in the register**
 
@@ -583,7 +591,8 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 - "Newborn death" is given as a death in the first 28 days of life, the usual definition of a neonatal death. The project documents use the term without defining it. Earlier modules of this course use other windows for a maternal death in places (see REVIEW-NEEDED.md). This lesson uses 42 days, as in the training manual.
 - The leading causes named (bleeding after birth, then high blood pressure with fits, and infection, for mothers; failure to breathe at birth, then being born too early, for newborns) are those the definition document calls typical. Local causes must come from local data. A clinician should review the plain-language wording.
 - The figure of 338 maternal deaths for every 100,000 live births is from the abstract of the 2016 paper, for the project area in Guatemala.
-- The three sources of local information, the table for sorting factors by delay, and the cases of "Rehema", "Asha" and "Neema" were written for this lesson. The cases are invented.
+- The five steps for finding local causes, the table for sorting factors by delay, and the cases of "Rehema", "Asha" and "Neema" were written for this lesson. The cases are invented.
+- Several general statements in this lesson were not found in the documents read and need a clinician's check: that such bleeding can kill within hours; that most deaths of mothers and newborns happen during the birth or in the hours and days after it; the plain definition of a stillbirth; the rule that deaths at home point to the first two delays, deaths on the road to the third and deaths in a facility to the fourth; and the advice to study women who nearly died.
 
 **m16-l2 Respectful maternity care**
 
@@ -716,4 +725,4 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 
 ## Count
 
-308 unverified statements are listed above, from 79 lessons and 7 unit tests.
+313 unverified statements are listed above, from 79 lessons and 7 unit tests.

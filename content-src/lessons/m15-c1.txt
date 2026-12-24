@@ -62,7 +62,7 @@ What is the most homes one volunteer should have? Tap one answer.
 The first answer is: fifty homes. The second answer is: fifteen homes. The third answer is: one hundred homes.
 MCQ[15.1]: What is the most homes one volunteer should have?
 + {houses} Fifteen homes
-- {cross} Fifty homes
+- {talk} Fifty homes
 - {warning} One hundred homes
 ! Fifteen is the most. With more, she cannot visit them all, and the work becomes too much.
 
@@ -103,11 +103,11 @@ The first answer is: wait until next month. The second answer is: write it down 
 MCQ[15.13]: A volunteer tells you that a baby was born yesterday in one of her homes. What do you do?
 + {register} Write it down and plan to visit the home soon
 - {calendar} Wait until next month
-- {cross} Tell her it is not her job
+- {book} Tell her it is not her job
 ! Write it down and visit soon. A new baby needs a visit in the first days. Thank the volunteer for telling you.
 MCQ[15.1]: How often does a Care Group meet?
 + {calendar} Every two weeks
-- {cross} Once a year
+- {book} Once a year
 ! Every two weeks, for two hours or less.
 
 == whatif | What if?
@@ -132,7 +132,7 @@ MCQ[15.1]: Who chooses the volunteer?
 - {money} The person who pays most
 ! Her neighbors choose her. People listen to someone they chose.
 MCQ[15.1]: How long is a Care Group meeting?
-+ {check} Two hours or less
++ {sun} Two hours or less
 - {sun} All day
 ! Two hours or less. Short meetings respect the volunteers' time.
 MCQ[15.1]: How does one lesson reach every home?
@@ -149,7 +149,7 @@ MCQ[15.13]: What does each volunteer tell you at the meeting?
 ! Listen to every volunteer, and write it down.
 MCQ[15.13]: Your group has grown to twenty volunteers. What do you do?
 + {group} Tell your supervisor. It is time to make two groups
-- {cross} Send four of them away
+- {book} Send four of them away
 ! A group has six to sixteen volunteers. A big group leaves no time for each one to practise.
 
 == jobaid | Well done

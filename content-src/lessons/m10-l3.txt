@@ -8,6 +8,7 @@ unverified: The formulas in this lesson (interviews in a day, interviewer-days, 
 unverified: The lesson builds the budget as a list of quantities (person-days, vehicle-days, items) and asks the learner to apply local daily rates on paper. This follows the rule that the course states no amounts of money. Ira Stollak's note asks that learners work with cost per interviewer per day. A reviewer should confirm that quantities without prices meet that aim.
 unverified: The ratio of one supervisor for two or three teams, the daily check of every form, and the allowance of one spare day in five were written for this lesson from the Kenya report's staffing and from the census guidance in Module 7.
 unverified: Figures from the Kenya report were taken from the report by a reading tool and should be checked against the original.
+unverified: The suggestions on who can serve as interviewers (office staff, students, staff of a neighboring project) and the remark that outside interviewers add to health officials' trust in the results were written for this lesson.
 
 == intro | Welcome back
 V: icon | guide
@@ -38,7 +39,7 @@ The first is the number of interviews. You set this in the last lesson: say one 
 The second is the length of one interview. It depends on the questionnaire. Measure it in your field test. Do not guess.
 The third is the travel time between houses. Here a simple random sample has a price. The chosen houses are scattered across the whole area, so each one may be a long walk from the last. A cluster sample has more interviews and less travel.
 The fourth is the number of hours a day in the field. Do not count the whole working day. Take away the journey from the office to the area and back, the morning meeting, and the check of forms at the end.
-The fifth is whether interviewers work alone or in pairs. In Kenya they worked in teams of two. A pair is safer and makes fewer errors. It also means two people for each interview.
+The fifth is whether interviewers work alone or in pairs. In Kenya they worked in teams of two. A pair means two people for each interview.
 The sixth is the number of interviewers. This is the one you can change most easily.
 
 == teach | Step one: interviews in a day
@@ -51,19 +52,19 @@ V: formula | Interviews in a day = minutes in the field / (minutes for one inter
 N: Start with one interviewer, or one pair, and one day.
 Take the minutes she can spend in the field. Divide by the minutes for one interview plus the minutes of travel to the next house.
 With six hours in the field, that is three hundred and sixty minutes. If an interview takes forty minutes and the travel takes twenty, each interview uses sixty minutes. Three hundred and sixty divided by sixty is six interviews in a day.
-Now look at what happens when one variable changes. If the houses are far apart and travel takes fifty minutes, each interview uses ninety minutes, and the day gives four. If the questionnaire grows to sixty minutes, with thirty of travel, the day again gives four. This is the manual's warning about long questionnaires, turned into days of work.
+Now look at what happens when one variable changes. If the houses are far apart and travel takes fifty minutes, each interview uses ninety minutes, and the day gives four. If the questionnaire grows to sixty minutes, with thirty of travel, the day again gives four. This is the warning about long questionnaires from the last lesson, turned into days of work.
 Always round down. A fraction of an interview is not an interview.
 For comparison, the Kenya survey planned six days for three hundred interviews by six teams. That is a little more than eight interviews a day for each team, in clusters where the houses were close together.
 
 == teach | Step two: interviewer-days, and days in the field
-V: formula | Days in the field = interviews needed / interviews in a day / number of interviewers (round up)
+V: formula | Days in the field = interviews needed / interviews in a day / number of interviewers or pairs (round up)
 * 106 interviews at 6 a day = 18 interviewer-days
 * With 4 interviewers: 5 days
 * With 6 interviewers: 3 days
 * Add spare days for rain and return visits
 N: Next, work out the total effort.
 Divide the interviews needed by the interviews in a day. One hundred and six divided by six is seventeen point seven. Round up to eighteen. The survey needs eighteen interviewer-days. If your interviewers work in pairs, read that as eighteen pair-days.
-Now divide by the number of interviewers. With four interviewers, eighteen divided by four is four and a half. Round up to five days in the field. With six interviewers, it is three days.
+Now divide by the number of interviewers, or the number of pairs if they work in pairs. With four interviewers, eighteen divided by four is four and a half. Round up to five days in the field. With six interviewers, it is three days.
 This is the trade that Ira Stollak describes. If the survey will take too long, add interviewers to shorten it. The total effort stays about the same. What changes is the number of people to train and to supervise, and the number of days that vehicles and supervisors are tied up.
 Add spare days. Some mothers will be away and must be visited again. Rain will stop a day's work. This course suggests one spare day for every five days in the field. So five days become six.
 A short survey has one more advantage. The answers are all gathered in the same few days, before a festival, a harvest or an outbreak changes what mothers report.
@@ -113,13 +114,13 @@ V: icon | clipboard ; road
 | Giving the findings back | Meetings x communities |
 N: The last step is the list of what the survey needs. This is the survey's budget, written in quantities.
 Count the people first, in person-days. For interviewers and supervisors, add the training days to the field days and multiply by the number of people. Six interviewers with four days of training and four days in the field make forty-eight person-days.
-Then transport. How will the teams reach the area: on foot, by motorbike, by vehicle? Count vehicles by days, and remember fuel. Ira Stollak names transport as a line that teams forget.
+Then transport. How will the teams reach the area: on foot, by motorbike, by vehicle? Count vehicles by days, and remember fuel. Ira Stollak asks teams to count the means of transport and the fuel for each activity.
 Then meals in the field, and lodging if teams stay overnight.
 Then the questionnaire itself: printed copies, or tablets with chargers and data. If children are to be weighed and measured, add scales and measuring boards.
 Then the training, the analysis and the report.
 Last, the feedback meetings. A survey whose results never return to the community has missed half its purpose.
 When the list is complete, write your own daily rate and price beside each line and multiply. Carry the total to the line for surveys in your project budget from Module 5. This is what Ira Stollak means by building the budget from the bottom up, one activity at a time.
-Published guidance and Ira agree on one point. KPC surveys are costly. The sample you chose in the last lesson is the main thing that keeps this one affordable.
+Ira Stollak makes one point plainly. KPC surveys are costly. The sample you chose in the last lesson is the main thing that keeps this one affordable.
 
 == practice | Practice: plan the survey
 V: icon | clipboard
@@ -129,7 +130,7 @@ Work out the three answers and type them in.
 CALC[10.4]: 120 interviews. Interview 45 minutes, travel 15 minutes. Five hours a day in the field. Five interviewers, working alone.
 ? Interviews by one interviewer in a day = 5 ~ 0 | interviews
 ? Interviewer-days needed = 24 ~ 0 | interviewer-days
-? Days in the field, rounded up = 5 ~ 0 | days
+? Days in the field, rounded up, before spare days = 5 ~ 0 | days
 ! Five hours is 300 minutes. 45 + 15 = 60 minutes for each interview. 300 / 60 = 5 a day. 120 / 5 = 24 interviewer-days. 24 / 5 interviewers = 4.8, so 5 days. Add one spare day.
 MCQ[10.4]: The same survey must be finished in three days. What is the simplest change?
 + Add interviewers: 24 interviewer-days in 3 days needs 8
@@ -161,7 +162,7 @@ B: Flip charts for Care Group lessons
 V: icon | warning
 N: Here are three situations.
 W: What if the field test shows interviews take twice as long as planned? || Shorten the questionnaire first. Go back to your indicators and remove questions that feed none of them. Then work out the plan again.
-W: What if the only people available as interviewers are your own CHWs? || Send each one to an area that is not her own, and have supervisors from outside the project if you can. Say in the report who the interviewers were.
+W: What if the only people available as interviewers are your own CHWs? || Look first for others. A survey meant to check the program's results should not be carried out by the workers whose results it checks, and the CBIO-MCH-Register lets only census pairs record its survey interviews. If there is truly no one else, send each CHW to an area that is not her own, use supervisors from outside the project, and say in the report who the interviewers were.
 W: What if the plan needs more than you have? || Look again at the sample. A simple random sample from the census list needs far fewer interviews than a cluster sample. Then look at the length of the questionnaire. Do not cut the training.
 
 == check | Knowledge check
@@ -203,12 +204,12 @@ MCQ[10.4]: Why not count the whole working day as time in the field?
 CALC[10.5]: Eight interviewers attend 4 days of training and then work 6 days in the field. How many person-days of interviewers is that?
 ? Person-days = 80 ~ 0 | person-days
 ! Each works 4 + 6 = 10 days. 8 x 10 = 80.
-MCQ[10.5]: Which line do teams often forget, according to Ira Stollak?
-+ Transport and fuel
-- The name of the survey
-- The date of the census
-- The list of villages
-! He names the means of transport and fuel as items to count for each activity.
+MCQ[10.5]: Which of these does Ira Stollak ask teams to count for each activity when planning?
++ The means of transport and the fuel
+- The color of the forms
+- The number of pages in the report
+- The names of the donors
+! Teams reach the field on foot, by motorbike or by vehicle. Count vehicles by days, and count fuel.
 MCQ[10.5]: According to the published field guide's estimate, which part of a KPC survey takes the most days?
 + The preparation before the interviews
 - The interviews

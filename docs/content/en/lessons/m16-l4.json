@@ -135,7 +135,7 @@
 "Like a home of the place, with a kitchen for the family"
 ]
 ],
-"nar": "The first model is the Casa Materna Rural of the Guatemalan highlands.\nHere there was no facility near enough. So the communities built one. A group of neighboring communities, six to fifteen of them, with about two thousand five hundred to three thousand five hundred people in all, formed a committee. They gave the land and the labor. Curamericas and others gave materials that could not be had locally, training and equipment. The building belongs to the communities.\nIt looks like a home of the place. There is a delivery room, a room to recover, and a kitchen where the family cooks.\nThe committee manages the Casa together with the organization. It sees that the building is kept, helps with food and cleaning, and organizes transport for emergencies.\nBirths are attended by nurses who are of the culture, working in teams, with local women employed as support women and with the mother's own birth attendant.\nWhat did it achieve? In a study over one year, seven of every ten women in the partner communities gave birth in a health facility. In nearby communities that were not partners, three of every ten did.\nA later form places the Casa beside a Ministry health post, in a partnership of four: the communities, the organization, the Ministry and the local government.\nThe strength of this model is ownership. Its cost is time, and the need to find, train and keep staff where the Ministry has none."
+"nar": "The first model is the Casa Materna Rural of the Guatemalan highlands.\nHere there was no facility near enough. So the communities built one. A group of neighboring communities, six to fifteen of them, with about two thousand five hundred to three thousand five hundred people in all, formed a committee. They gave the land and the labor. Curamericas and others gave materials that could not be had locally, training and equipment. The building belongs to the communities.\nIt looks like a home of the place. There is a delivery room, a room to recover, and a kitchen where the family cooks.\nThe committee manages the Casa together with the organization. It sees that the building is kept, helps with food and cleaning, and organizes transport for emergencies.\nBirths are attended by nurses who are of the culture, working in teams, with local women employed as support women and with the mother's own birth attendant.\nWhat did it achieve? In a study over one year, seven of every ten women in the partner communities gave birth in a health facility. In communities of the same area that were not partners, three of every ten did. The study compared the two groups over one year. It does not prove that the Casa alone made the difference.\nA later form places the Casa beside a Ministry health post, in a partnership of four: the communities, the organization, the Ministry and the local government.\nThe strength of this model is ownership. Its cost is time, and the need to find, train and keep staff where the Ministry has none."
 },
 {
 "id": "s05",
@@ -230,7 +230,7 @@
 "title": "What the center does not do alone",
 "points": [
 "In two Casas over a year: 118 births, 19 women sent on",
-"All 19 accepted. None of them died",
+"All 19 accepted. No mother died",
 "The link to the hospital must be planned and rehearsed"
 ],
 "visual": {
@@ -239,7 +239,7 @@
 "Normal births: at the center ; A complication: recognize, stabilize, call ahead, send on ; On arrival too late to send: manage with help by telephone ; Afterward: review every referral"
 ]
 },
-"nar": "Whichever model you choose, one feature decides whether it saves lives: the link to the hospital.\nIn the two Casas Maternas studied over twelve months, there were one hundred and eighteen births. Nineteen women, about one in six, were sent on to the hospital. The reasons included bleeding, labor that went on too long, a baby lying across the womb, and very high blood pressure. Every one of the nineteen accepted the referral. None of them died.\nThat does not happen by chance. The definition document asks for a system: a telephone that works, a vehicle or an ambulance on call, an agreement with the hospital so that staff there are warned and ready, and word sent back afterward on what was done. It advises rehearsing the whole chain before it is needed, and reviewing every referral afterward.\nIn Guatemala each Casa has a telephone that works by satellite, drivers on call in the community, and a volunteer ambulance crew at the foot of the mountain.\nSometimes a woman arrives too late to be sent. Then staff manage as best they can, with a senior nurse or doctor guiding them by telephone. Which complications staff may manage in a Ministry clinic is set by the Ministry's rules.\nSo when you compare models, compare this as well. From each possible site, how will a woman in danger reach a hospital, and how long will it take?"
+"nar": "Whichever model you choose, one feature decides whether it saves lives: the link to the hospital.\nIn the two Casas Maternas studied over twelve months, there were one hundred and eighteen births. Nineteen women, about one in six, were sent on to the hospital. The reasons included bleeding, labor that went on too long, a baby lying across the womb, and very high blood pressure. Every one of the nineteen accepted the referral. No mother died. Three babies were stillborn, and one newborn died at the hospital.\nThat does not happen by chance. The definition document asks for a system: a telephone that works, a vehicle or an ambulance on call, an agreement with the hospital so that staff there are warned and ready, and word sent back afterward on what was done. It advises rehearsing the whole chain before it is needed, and reviewing every referral afterward.\nIn Guatemala each Casa has a telephone that works by satellite, drivers on call in the community, and a volunteer ambulance crew at the foot of the mountain.\nSometimes a woman arrives too late to be sent. Then staff manage as best they can, with a senior nurse or doctor guiding them by telephone. Which complications staff may manage in a Ministry clinic is set by the Ministry's rules.\nSo when you compare models, compare this as well. From each possible site, how will a woman in danger reach a hospital, and how long will it take?"
 },
 {
 "id": "s08",
@@ -320,8 +320,8 @@
 "comp": [
 "16.5"
 ],
-"q": "In the Guatemala study, what share of women in partner communities gave birth in a health facility, against other communities nearby?",
-"why": "Partnership, closeness and respectful care more than doubled births in facilities.",
+"q": "In the Guatemala study, what share of women in partner communities gave birth in a health facility, against other communities of the same area?",
+"why": "Far more women in partner communities gave birth in a facility. The comparison covers one year.",
 "opts": [
 {
 "t": "About 70 percent, against about 30 percent",
@@ -576,7 +576,7 @@
 "ok": false
 },
 {
-"t": "Painting the walls",
+"t": "Finding nurses for the day shift",
 "ok": false
 },
 {
@@ -632,7 +632,7 @@
 "ok": false
 },
 {
-"t": "Move the villages",
+"t": "Close the clinic and send women to the hospital",
 "ok": false
 }
 ]
@@ -684,7 +684,7 @@
 "ok": false
 },
 {
-"t": "It is a pharmacy",
+"t": "No. It only gives advice and attends no births",
 "ok": false
 }
 ]
@@ -695,7 +695,7 @@
 "16.5"
 ],
 "q": "In two Casas Maternas over a year, about what share of women were sent on to the hospital?",
-"why": "19 of 118. All accepted, and none of them died.",
+"why": "19 of 118. All accepted, and no mother died. Three babies were stillborn and one newborn died.",
 "opts": [
 {
 "t": "About one in six",
@@ -728,11 +728,11 @@
 "ok": true
 },
 {
-"t": "The view",
+"t": "Only the size of the plot",
 "ok": false
 },
 {
-"t": "The color of the roof",
+"t": "Only how many people live within a day's walk",
 "ok": false
 },
 {
@@ -791,5 +791,5 @@
 "N"
 ],
 "kind": "std",
-"words": 1351
+"words": 1384
 }

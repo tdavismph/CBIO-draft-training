@@ -1840,13 +1840,6 @@
    "date": "2026-12-24",
    "take": 1
   },
-  "m14-c2/s08.mp3": {
-   "text": "A pregnant woman is in danger if she has any of these signs.\nBleeding.\nA very bad headache, or she cannot see clearly.\nFits.\nFever.\nSwelling of the face or the hands.\nThe baby inside moves less, or does not move.\nHer waters have broken.\nVery bad pain in the belly.\nAfter the birth, a mother is in danger if she bleeds a lot, has fever, has a discharge that smells bad, or has a very bad headache or fits.\nTeach every pregnant woman and her family these signs before the birth.",
-   "characters": 476,
-   "seconds": 45.8,
-   "date": "2026-12-24",
-   "take": 1
-  },
   "m14-c2/s13.mp3": {
    "text": "Well done. You have finished this lesson.\nRemember three things. Learn the danger signs by heart. When you see one, stop, and help the family go now. Then go back to see what happened.\nYour supervisor has a page with all the danger signs. Ask to see it.\nIn your next lesson, you will learn how your register tells you whom to visit.",
    "characters": 332,
@@ -1882,13 +1875,6 @@
    "date": "2026-12-24",
    "take": 1
   },
-  "m14-c2/s05.mp3": {
-   "text": "When a child has diarrhea, the body loses water. Look for two signs.\nOne. The eyes are sunken. Ask the mother: do the eyes look different from usual?\nTwo. Pinch the skin of the belly gently, and let go. If the skin goes back slowly, that is a sign.\nIf you see one of these signs, the child must go to the health facility now.\nTell the mother to give the child small sips of rehydration drink now, and on the way.",
-   "characters": 412,
-   "seconds": 39.8,
-   "date": "2026-12-24",
-   "take": 1
-  },
   "m14-c2/s10.mp3": {
    "text": "Here are two questions.\nYou find a danger sign. The family says: we will go tomorrow. What do you do? Tap one answer.\nThe first answer is: agree, and leave. The second answer is: write it down, and go to your next visit. The third answer is: ask what is stopping them, and help them to go now.",
    "characters": 293,
@@ -1903,13 +1889,6 @@
    "date": "2026-12-24",
    "take": 1
   },
-  "m14-c2/s07.mp3": {
-   "text": "A new baby can get very sick in a few hours. Here are the danger signs.\nThe baby is not feeding well, or has stopped feeding.\nThe baby feels hot, or feels cold.\nThe baby has fits.\nThe baby breathes fast. Sixty or more in one minute.\nThe baby moves only when you touch him, or does not move.\nThe palms of the hands or the bottoms of the feet are yellow.\nThe cord is red, or has pus.\nAny one of these signs means: go now.",
-   "characters": 419,
-   "seconds": 39.5,
-   "date": "2026-12-24",
-   "take": 1
-  },
   "m14-c2/s04.mp3": {
    "text": "How do you know if a child breathes fast? You count.\nWait until the child is calm. Watch the chest or the belly. Count each breath for one full minute. Your register has a counter to help you.\nFor a baby under two months, sixty breaths or more is fast.\nFor a baby from two months up to one year, fifty or more is fast.\nFor a child from one year to four years, forty or more is fast.\nYour register tells you if the number is fast. Fast breathing is a danger sign.",
    "characters": 462,
@@ -1921,13 +1900,6 @@
    "text": "Here are three things that can happen. Tap each one to hear what to do.",
    "characters": 71,
    "seconds": 5.7,
-   "date": "2026-12-24",
-   "take": 1
-  },
-  "m14-c2/s03.mp3": {
-   "text": "Here are the danger signs in a child. Learn them by heart.\nThe child cannot drink or breastfeed.\nThe child vomits everything.\nThe child has fits.\nThe child is very sleepy, or you cannot wake the child.\nThe child breathes fast, or breathing is hard.\nThe chest pulls in with each breath.\nBoth feet are swollen.\nYour register lists a few more. It asks you about each one at every visit.\nIf you see any one of these signs, the child must go to the health facility now.",
-   "characters": 464,
-   "seconds": 41.7,
    "date": "2026-12-24",
    "take": 1
   },
@@ -2509,6 +2481,34 @@
    "text": "Families may ask you: our mothers gave birth at home. Why should we go?\nAnswer with respect. Say: many births at home go well. But no one can tell which birth will go wrong. If a mother bleeds, she needs help within the hour. If a baby does not breathe, it needs help within a minute.\nAt the health center there are trained staff. They have medicine to stop bleeding. They can help a baby breathe. And they can send a mother on to the hospital quickly.\nAt home, that help is too far away.",
    "characters": 488,
    "seconds": 43.6,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m14-c2/s03.mp3": {
+   "text": "Here are the danger signs in a child. Learn them by heart.\nThe child cannot drink or breastfeed.\nThe child vomits everything.\nThe child has fits. In a fit, the body shakes and the child does not answer you.\nThe child is very sleepy, or you cannot wake the child.\nThe child breathes fast, or breathing is hard.\nThe chest pulls in with each breath.\nBoth feet are swollen.\nYour register lists a few more. It asks you about each one at every visit.\nIf you see any one of these signs, the child must go to the health facility now.",
+   "characters": 525,
+   "seconds": 46.2,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m14-c2/s08.mp3": {
+   "text": "A pregnant woman is in danger if she has any of these signs.\nBleeding.\nA very bad headache, or she cannot see clearly.\nFits.\nFever.\nSwelling of the face or the hands.\nThe baby inside moves less, or does not move.\nHer waters have broken. This means fluid comes from the birth passage before labor starts.\nVery bad pain in the belly.\nAfter the birth, a mother is in danger if she bleeds a lot, has fever, or has a very bad headache or fits. She is also in danger if fluid that smells bad comes from the birth passage, if a breast is hot, swollen and painful, or if she feels so sad that she cannot care for her baby.\nTeach every pregnant woman and her family these signs before the birth.",
+   "characters": 686,
+   "seconds": 62.2,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m14-c2/s05.mp3": {
+   "text": "When a child has diarrhea, the body loses water. Look for two signs.\nOne. The eyes are sunken. Ask the mother: do the eyes look different from usual?\nTwo. Pinch the skin of the belly gently, and let go. If the skin goes back slowly, that is a sign.\nIf you see one of these signs, the child must go to the health facility now.\nTell the mother to give the child small sips of ORS now, and on the way. ORS is the drink for diarrhea, mixed from a packet with clean water.",
+   "characters": 467,
+   "seconds": 44.6,
+   "date": "2026-12-24",
+   "take": 1
+  },
+  "m14-c2/s07.mp3": {
+   "text": "A new baby can get very sick in a few hours. Here are the danger signs.\nThe baby is not feeding well, or has stopped feeding.\nThe baby feels hot, or feels cold.\nThe baby has fits.\nThe baby breathes fast. Sixty or more in one minute.\nThe chest pulls in hard when the baby breathes.\nThe baby moves only when you touch him, or does not move.\nThe palms of the hands or the bottoms of the feet are yellow.\nThe cord on the baby's belly is red, or has pus. Pus is a thick yellow fluid.\nAny one of these signs means: go now.",
+   "characters": 516,
+   "seconds": 47.1,
    "date": "2026-12-24",
    "take": 1
   }

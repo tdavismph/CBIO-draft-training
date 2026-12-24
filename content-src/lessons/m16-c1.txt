@@ -112,7 +112,7 @@ MCQ[16.9]: A woman who is eight months pregnant has a very bad headache and swol
 ! Go now. These are danger signs. Help them to leave, and tell your supervisor the same day.
 MCQ[16.6]: What do you do about the birth attendant in your village?
 + {handshake} Work with her, and ask her to bring women to the health center
-- {cross} Tell her to stop
+- {talk} Tell her to stop
 ! Work with her. Families trust her, and when she says "go", they go.
 
 == whatif | What if?
@@ -130,7 +130,7 @@ C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[16.9]: Why should a woman give birth at a health center?
 + {clinic} Trained staff can help fast if something goes wrong
-- {cross} Because home is bad
+- {person} Because home is bad
 ! Any birth can go wrong, and help must be near.
 MCQ[16.9]: What is the first question of a birth plan?
 + {clinic} Where will she give birth?
@@ -154,7 +154,7 @@ MCQ[16.9]: A family says they will give birth at home. What do you do first?
 ! Ask why. Then you can look for a way together.
 MCQ[16.6]: What can the birth attendant do when labor starts?
 + {mother} Bring the woman to the health center and stay with her
-- {cross} Tell her to stay at home
+- {sun} Tell her to stay at home
 ! She brings the woman and stays with her. She is your partner.
 
 == jobaid | Well done

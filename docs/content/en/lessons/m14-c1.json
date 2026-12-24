@@ -214,7 +214,7 @@
 {
 "t": "Tell her that her ways are wrong",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Say nothing",
@@ -239,7 +239,7 @@
 {
 "t": "One small thing",
 "ok": true,
-"icon": "check"
+"icon": "sun"
 },
 {
 "t": "Five things",
@@ -306,7 +306,7 @@
 {
 "t": "One time only",
 "ok": false,
-"icon": "cross"
+"icon": "listen"
 },
 {
 "t": "Only when the child is sick",
@@ -406,12 +406,12 @@
 {
 "t": "That every question has an answer",
 "ok": true,
-"icon": "check"
+"icon": "listen"
 },
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 }
 ]
 },
@@ -431,7 +431,7 @@
 {
 "t": "Tell her she must",
 "ok": false,
-"icon": "cross"
+"icon": "sun"
 },
 {
 "t": "Leave",

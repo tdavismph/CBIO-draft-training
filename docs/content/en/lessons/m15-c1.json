@@ -127,7 +127,7 @@
 {
 "t": "Fifty homes",
 "ok": false,
-"icon": "cross"
+"icon": "talk"
 },
 {
 "t": "One hundred homes",
@@ -216,7 +216,7 @@
 {
 "t": "Tell her it is not her job",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "fixed": [
@@ -241,7 +241,7 @@
 {
 "t": "Once a year",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ]
 }
@@ -338,7 +338,7 @@
 {
 "t": "Two hours or less",
 "ok": true,
-"icon": "check"
+"icon": "sun"
 },
 {
 "t": "All day",
@@ -423,7 +423,7 @@
 {
 "t": "Send four of them away",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ]
 }

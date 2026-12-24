@@ -20,7 +20,7 @@
 {
 "t": "It does not come first",
 "ok": false,
-"icon": "cross"
+"icon": "person"
 }
 ],
 "lesson": "m06-c1",
@@ -39,7 +39,7 @@
 {
 "t": "Keeping your word",
 "ok": true,
-"icon": "check"
+"icon": "talk"
 },
 {
 "t": "Telling neighbors what a family said",
@@ -73,12 +73,12 @@
 {
 "t": "Any answer that sounds good",
 "ok": false,
-"icon": "check"
+"icon": "listen"
 },
 {
 "t": "Nothing",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "lesson": "m06-c1",
@@ -165,7 +165,7 @@
 {
 "t": "Nobody",
 "ok": false,
-"icon": "cross"
+"icon": "book"
 }
 ],
 "lesson": "m06-c1",
