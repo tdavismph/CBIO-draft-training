@@ -1,27 +1,21 @@
 [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.1"
 ],
 "q": "Which category is the largest in a CBIO+ budget?",
 "why": "Staff is always the largest category. In the calculator's example it is nearly six tenths of the budget.",
-"opts": [
+"fields": [
 {
-"t": "Staff: salaries and stipends",
-"ok": true
-},
-{
-"t": "Equipment: tablets and motorbikes",
-"ok": false
-},
-{
-"t": "The census",
-"ok": false
-},
-{
-"t": "Surveys",
-"ok": false
+"pre": "",
+"post": ": salaries and stipends.",
+"ans": [
+"staff",
+"people",
+"personnel"
+],
+"why": ""
 }
 ],
 "lesson": "m05-l1",
@@ -90,29 +84,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "5.1"
 ],
-"q": "The government pays the salary of a nurse who supervises your CHWs. How does the calculator show this?",
-"why": "Support in kind is shown so that everyone can see it. It is not added to the total, because no money changes hands.",
-"opts": [
-{
-"t": "As support in kind: a note that is not added to the total",
-"ok": true
-},
-{
-"t": "As a line in your own organization's column, added to the total",
-"ok": false
-},
-{
-"t": "It cannot be shown, since the project does not pay it",
-"ok": false
-},
-{
-"t": "As a loan from the government, to be repaid at the end",
-"ok": false
-}
+"q": "Match each column of the budget to what it holds.",
+"why": "The first two columns are added into the total. Support in kind is shown as a note, so that it is recognized, and it is not added.",
+"pairs": [
+[
+"Your organization",
+"What you pay for from your own funds and grants"
+],
+[
+"The Alliance",
+"Technical support and checks that the Alliance provides"
+],
+[
+"In kind",
+"Salaries, clinical care and medicines given by the government or a partner"
+]
 ],
 "lesson": "m05-l1",
 "paths": [
@@ -120,28 +110,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.1"
 ],
 "q": "What is the reserve at the end of the budget for?",
 "why": "The reserve, or contingency, covers surprises and exchange-rate losses. Set it higher where prices or the currency are unstable.",
-"opts": [
+"fields": [
 {
-"t": "Costs you cannot foresee, and losses when currencies are exchanged",
-"ok": true
-},
-{
-"t": "A bonus for the manager and staff if the targets are met",
-"ok": false
-},
-{
-"t": "Stipends for Care Group Volunteers in the final year",
-"ok": false
-},
-{
-"t": "The cost of the census, if the first estimate was too low",
-"ok": false
+"pre": "Costs you cannot foresee, and losses when",
+"post": "are exchanged.",
+"ans": [
+"currencies",
+"currency",
+"money"
+],
+"why": ""
 }
 ],
 "lesson": "m05-l1",
@@ -330,29 +314,29 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "5.3"
 ],
-"q": "Which panel of the calculator should you read first?",
-"why": "If the people are wrong, every figure after them is wrong. Read \"Program shape\" first and compare it with your hand count.",
-"opts": [
-{
-"t": "Program shape, which lists the households and the staff at each level",
-"ok": true
-},
-{
-"t": "Estimated impact, which shows the deaths averted by the project",
-"ok": false
-},
-{
-"t": "The exchange rate, which sets the value of every line below it",
-"ok": false
-},
-{
-"t": "The total at the bottom, which is what the funder will ask about",
-"ok": false
-}
+"q": "Match each panel of the calculator to what it shows.",
+"why": "Read Program shape first. If the numbers of staff are wrong, every figure after them is wrong too.",
+"pairs": [
+[
+"Program shape",
+"Households, communities and the staff at each level"
+],
+[
+"Budget by category",
+"Staff, set-up, equipment, community work, surveys, technical support, the reserve and the total"
+],
+[
+"By funder",
+"Your organization, the Alliance, and support in kind as a note"
+],
+[
+"By year",
+"Year 1 and each later year"
+]
 ],
 "lesson": "m05-l2",
 "paths": [
@@ -360,28 +344,23 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.3"
 ],
 "q": "What does \"Reset to defaults\" do?",
 "why": "Reset before each new scenario, so that a change left over from the last test does not affect the next.",
-"opts": [
+"fields": [
 {
-"t": "It returns every figure to the example",
-"ok": true
-},
-{
-"t": "It deletes the calculator",
-"ok": false
-},
-{
-"t": "It sends the budget to the funder",
-"ok": false
-},
-{
-"t": "It sets every price to zero",
-"ok": false
+"pre": "It returns every figure to the",
+"post": ".",
+"ans": [
+"example",
+"examples",
+"default",
+"defaults"
+],
+"why": ""
 }
 ],
 "lesson": "m05-l2",
@@ -420,28 +399,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.3"
 ],
 "q": "In a two-year pilot, about what share of the budget falls in the first year?",
 "why": "The census, training, equipment and baseline survey all come in the first year.",
-"opts": [
+"fields": [
 {
-"t": "Nearly six tenths",
-"ok": true
-},
-{
-"t": "About one tenth",
-"ok": false
-},
-{
-"t": "Exactly one half",
-"ok": false
-},
-{
-"t": "About nine tenths",
-"ok": false
+"pre": "Nearly",
+"post": "tenths.",
+"ans": [
+"6"
+],
+"why": ""
 }
 ],
 "lesson": "m05-l2",
@@ -640,29 +611,29 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "5.6"
 ],
-"q": "What do the blue figures on the Budget sheet mean?",
-"why": "Blue figures are inputs. Rows marked as calculated hold formulas and should not be typed over.",
-"opts": [
-{
-"t": "They are inputs that you may change",
-"ok": true
-},
-{
-"t": "They are errors",
-"ok": false
-},
-{
-"t": "They are totals",
-"ok": false
-},
-{
-"t": "They are costs paid by the Alliance",
-"ok": false
-}
+"q": "Match each part of the Budget sheet to what it holds.",
+"why": "Change only the blue figures. The calculated rows follow from them.",
+"pairs": [
+[
+"Heading",
+"Organization, area, country, scenario and date"
+],
+[
+"Calculation drivers",
+"Population, ratios, birth rate, length, reserve rate and exchange rate"
+],
+[
+"Blue figures",
+"Inputs that you may change"
+],
+[
+"\"Calculated\" rows",
+"Households, communities and staff at each level, which you do not type over"
+]
 ],
 "lesson": "m05-l3",
 "paths": [
@@ -670,28 +641,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.6"
 ],
 "q": "How is the cost of one line worked out?",
 "why": "Each line multiplies its price by its quantity and by the number of years. A line that comes once has one year.",
-"opts": [
+"fields": [
 {
-"t": "Unit cost, times number of units, times years",
-"ok": true
-},
-{
-"t": "Unit cost, plus number of units, plus years",
-"ok": false
-},
-{
-"t": "Number of units, divided by the number of years",
-"ok": false
-},
-{
-"t": "It is typed in by hand from the funder's own form",
-"ok": false
+"pre": "Unit cost, times number of units, times",
+"post": ".",
+"ans": [
+"years"
+],
+"why": ""
 }
 ],
 "lesson": "m05-l3",
@@ -880,28 +843,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.5"
 ],
 "q": "What does a task budget for the census contain?",
 "why": "Each large task can have its own small budget. Its total comes into the main budget as one line.",
-"opts": [
+"fields": [
 {
-"t": "The enumerators, their training and their transport",
-"ok": true
-},
-{
-"t": "Only the paint and brushes for the house numbers",
-"ok": false
-},
-{
-"t": "The salaries of all project staff for the first year",
-"ok": false
-},
-{
-"t": "The final survey, its interviewers and its analysis",
-"ok": false
+"pre": "The enumerators, their training and their",
+"post": ".",
+"ans": [
+"transport",
+"travel"
+],
+"why": ""
 }
 ],
 "lesson": "m05-l3",

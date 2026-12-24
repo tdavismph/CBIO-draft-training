@@ -511,28 +511,22 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.1"
 ],
 "q": "Which category is the largest in a CBIO+ budget?",
 "why": "Staff is always the largest category. In the calculator's example it is nearly six tenths of the budget.",
-"opts": [
+"fields": [
 {
-"t": "Staff: salaries and stipends",
-"ok": true
-},
-{
-"t": "Equipment: tablets and motorbikes",
-"ok": false
-},
-{
-"t": "The census",
-"ok": false
-},
-{
-"t": "Surveys",
-"ok": false
+"pre": "",
+"post": ": salaries and stipends.",
+"ans": [
+"staff",
+"people",
+"personnel"
+],
+"why": ""
 }
 ]
 },
@@ -589,54 +583,44 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "5.1"
 ],
-"q": "The government pays the salary of a nurse who supervises your CHWs. How does the calculator show this?",
-"why": "Support in kind is shown so that everyone can see it. It is not added to the total, because no money changes hands.",
-"opts": [
-{
-"t": "As support in kind: a note that is not added to the total",
-"ok": true
-},
-{
-"t": "As a line in your own organization's column, added to the total",
-"ok": false
-},
-{
-"t": "It cannot be shown, since the project does not pay it",
-"ok": false
-},
-{
-"t": "As a loan from the government, to be repaid at the end",
-"ok": false
-}
+"q": "Match each column of the budget to what it holds.",
+"why": "The first two columns are added into the total. Support in kind is shown as a note, so that it is recognized, and it is not added.",
+"pairs": [
+[
+"Your organization",
+"What you pay for from your own funds and grants"
+],
+[
+"The Alliance",
+"Technical support and checks that the Alliance provides"
+],
+[
+"In kind",
+"Salaries, clinical care and medicines given by the government or a partner"
+]
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.1"
 ],
 "q": "What is the reserve at the end of the budget for?",
 "why": "The reserve, or contingency, covers surprises and exchange-rate losses. Set it higher where prices or the currency are unstable.",
-"opts": [
+"fields": [
 {
-"t": "Costs you cannot foresee, and losses when currencies are exchanged",
-"ok": true
-},
-{
-"t": "A bonus for the manager and staff if the targets are met",
-"ok": false
-},
-{
-"t": "Stipends for Care Group Volunteers in the final year",
-"ok": false
-},
-{
-"t": "The cost of the census, if the first estimate was too low",
-"ok": false
+"pre": "Costs you cannot foresee, and losses when",
+"post": "are exchanged.",
+"ans": [
+"currencies",
+"currency",
+"money"
+],
+"why": ""
 }
 ]
 },

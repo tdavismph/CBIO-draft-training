@@ -201,17 +201,14 @@ W: What if the funder asks for the cost for each person? || Read it in the "Unit
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. You do not need the calculator for these. If you try again, you will see different questions.
-MCQ[5.3]: Which panel of the calculator should you read first?
-+ Program shape, which lists the households and the staff at each level
-- Estimated impact, which shows the deaths averted by the project
-- The exchange rate, which sets the value of every line below it
-- The total at the bottom, which is what the funder will ask about
-! If the people are wrong, every figure after them is wrong. Read "Program shape" first and compare it with your hand count.
-MCQ[5.3]: What does "Reset to defaults" do?
-+ It returns every figure to the example
-- It deletes the calculator
-- It sends the budget to the funder
-- It sets every price to zero
+MATCH[5.3]: Match each panel of the calculator to what it shows.
+Program shape => Households, communities and the staff at each level
+Budget by category => Staff, set-up, equipment, community work, surveys, technical support, the reserve and the total
+By funder => Your organization, the Alliance, and support in kind as a note
+By year => Year 1 and each later year
+! Read Program shape first. If the numbers of staff are wrong, every figure after them is wrong too.
+BLANK[5.3]: What does "Reset to defaults" do?
+? It returns every figure to the ___. = example / examples / default / defaults
 ! Reset before each new scenario, so that a change left over from the last test does not affect the next.
 MCQ[5.3]: A project for 30,000 people is cut to 18,000 with the same ratios and prices. What happens to the cost for each person served?
 + It rises, because some costs do not shrink with the population
@@ -219,11 +216,8 @@ MCQ[5.3]: A project for 30,000 people is cut to 18,000 with the same ratios and 
 - It stays the same, because the ratios and prices did not change
 - It cannot be worked out until the census has been done
 ! Surveys, technical support, the project lead, transport and the office are needed whatever the size. Spread over fewer people, they cost more for each person.
-MCQ[5.3]: In a two-year pilot, about what share of the budget falls in the first year?
-+ Nearly six tenths
-- About one tenth
-- Exactly one half
-- About nine tenths
+BLANK[5.3]: In a two-year pilot, about what share of the budget falls in the first year?
+? Nearly ___ tenths. = 6
 ! The census, training, equipment and baseline survey all come in the first year.
 CALC[5.3]: A total of 400 units falls to 332 units after a change. What is the fall in percent?
 ? Fall in the total = 17 ~ 0.5 | percent

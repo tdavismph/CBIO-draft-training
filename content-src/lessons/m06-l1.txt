@@ -172,11 +172,8 @@ MCQ[6.1]: What is the first step of the CBIO cycle?
 - Beginning regular home visits to mothers and children
 - Measuring the baseline with a survey of households
 ! Trust comes first. The census is the second step, and it gives true numbers only where trust exists.
-MCQ[6.1]: According to the CBIO manual, at whose pace is trust built?
-+ At the pace of the community leaders
-- At the pace of the funder
-- At the pace of the project's timetable
-- At the pace of the enumerators
+BLANK[6.1]: According to the CBIO manual, at whose pace is trust built?
+? At the pace of the community ___. = leaders / leader
 ! The manual speaks of patient, respectful dialogue at the pace of the community leaders. It can take several months or longer.
 MCQ[6.1]: Why is a census taken without trust likely to be wrong?
 + Families refuse or give safe answers to people they do not trust
@@ -184,11 +181,8 @@ MCQ[6.1]: Why is a census taken without trust likely to be wrong?
 - Tablets and registers cannot be used where leaders have not agreed
 - Leaders who were not consulted change the numbers afterwards
 ! Questions about deaths and pregnancies are answered truthfully only for people a family trusts.
-MCQ[6.1]: What does the Kenya team say about promises?
-+ Do not promise what you cannot give
-- Promise a little more than you can give, to win support
-- Make no statements of any kind
-- Promise only in writing
+BLANK[6.1]: What does the Kenya team say about promises?
+? Do not ___ what you cannot give. = promise
 ! A broken promise is remembered and repeated for years.
 MCQ[6.1]: How does the Kenya team use community assemblies?
 + It takes part in the assemblies the community already holds

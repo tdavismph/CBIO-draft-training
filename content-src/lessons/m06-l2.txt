@@ -159,11 +159,8 @@ W: What if the assembly asks for something outside your plan, such as a well? ||
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-MCQ[6.3]: Who should call the first public meeting?
-+ The community's leaders, with the project as their guest
-- The project manager, with the leaders as guests
-- The funder, with the project and the leaders as guests
-- The enumerators, on the first day of the census
+BLANK[6.3]: Who should call the first public meeting?
+? The community's ___, with the project as their guest. = leaders / leader
 ! The meeting is prepared with the leaders, and the invitation goes out in their name. Where the community holds assemblies, ask to speak at one.
 MCQ[6.3]: Why visit the meeting place before the day?
 + To check seats, space for pictures, and electricity if it is needed
@@ -183,12 +180,13 @@ MCQ[6.3]: A mother asks whether the project will bring medicines. It will not. W
 - That the question is for the health service, and not for this meeting
 - Nothing about medicines, and go on to describe the home visits
 ! Promise only what you can give. An unwelcome true answer protects the relationship.
-MCQ[6.3]: When should the question of pay for volunteers be settled?
-+ Before any announcement is made
-- After volunteers have worked for a year
-- Never
-- When volunteers complain
-! False hopes about pay cause lasting friction and volunteers leave. Decide first, then say it clearly.
+MATCH[6.3]: Match each concern from the assembly to an honest answer.
+"What will we receive?" => Say what the project brings and what it does not bring
+"Why do you ask about deaths?" => To learn why mothers and children die here, so that the work can be aimed at those causes
+"Will you pay our volunteers?" => Say what is planned, before anyone is chosen
+"Who will see what we tell you?" => Project staff who need it. Results are shown only as totals
+"The last project left. Will you?" => Say how long the funding lasts and what the agreement will say
+! Give the honest answer, also when it is not the answer people hope for. Settle the question of pay before any announcement is made.
 MCQ[6.3]: Someone asks a question you cannot answer. What is the best reply?
 + "I do not know yet. I will find out and come back with the answer."
 - A confident guess, so that people do not lose trust in you
@@ -213,11 +211,8 @@ MCQ[6.8]: A family refuses the visit. What should the worker do?
 - Wait at the door until they agree
 - Ask the neighbors to persuade them at once
 ! Do not argue or press. A family that refuses today may agree later. A family that was pressed will warn others.
-MCQ[6.9]: How should a five-minute talk to an assembly end?
-+ With the question "Do you want to work with us?", and time to listen
-- With a list of the forms and registers the project will use
-- With a promise of gifts for the families who take part
-- With the history of the organization and of its funders
+BLANK[6.9]: How should a five-minute talk to an assembly end?
+? With the question "Do you want to ___ with us?", and time to listen. = work
 ! The answer has to come from the community. End with the question and stop speaking.
 MCQ[6.9]: Which belongs in a five-minute talk to an assembly?
 + What the project cannot offer

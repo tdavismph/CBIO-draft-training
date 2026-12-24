@@ -149,6 +149,12 @@ MCQ[6.4]: What does it mean to "involve" the Ministry of Health?
 - Hand every decision to the district health officer, from the choice of communities to the content of each home visit and each report
 - Ask the district health officer to sign the agreement before the work begins, and do not take up the time of Ministry staff after that
 ! Involvement is continuous and practical. It is neither a report at the end nor a handing over of control.
+MATCH[6.5]: Match each partner to what it may bring.
+Local government => Funds, permission, a place to meet, transport
+A hospital => A place to refer emergencies, clinical training, supervision
+Other organizations => Experience of the area, shared training, services you do not offer
+Churches, mosques, schools and local groups => Trust, volunteers, a way to reach families
+The Alliance => Technical support, tools, checks
 
 == practice | Practice: judge an offer
 V: icon | scale
@@ -176,11 +182,8 @@ W: What if a partner wants its name on the project in return for very little? ||
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-MCQ[6.4]: When should the Ministry of Health first be involved?
-+ From the first day, before field work begins
-- After the census, when there are figures to show
-- When the first yearly report is ready to send
-- When the grant ends and the work is handed over
+BLANK[6.4]: When should the Ministry of Health first be involved?
+? From the first ___, before field work begins. = day
 ! The Kenya team's advice is to involve the government at every step from day one.
 MCQ[6.4]: Which is a reason to involve the Ministry of Health from the start?
 + It is the most likely body to carry the work on when the project ends
@@ -212,11 +215,8 @@ MCQ[6.4]: What does the account of mosquito nets in Liberia show?
 - A census is for the project's own use, and is of no help to a government team
 - Government teams should be kept away from project data, which they may misuse
 ! With the Ministry team's consent, nets went first to households where children slept without one. The Ministry's program later adopted the method.
-MCQ[6.5|M]: Which contribution is it fair to ask of a village?
-+ Volunteers, and labor for a few days on a shared task
-- A fee from each mother when her child is sick
-- Weekly unpaid labor for five years
-- The salary of the supervisor
+BLANK[6.5|M]: Which contribution is it fair to ask of a village?
+? Volunteers, and ___ for a few days on a shared task. = labor / labour / work
 ! Each partner gives what it is able to give. A community gives people and occasional labor. No arrangement may put a charge between a poor family and care.
 MCQ[6.5|M]: "The council will support the project." What is wrong with this as an agreement?
 + It is not specific: it does not say what, how much, or for how long

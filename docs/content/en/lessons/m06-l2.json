@@ -374,28 +374,21 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.3"
 ],
 "q": "Who should call the first public meeting?",
 "why": "The meeting is prepared with the leaders, and the invitation goes out in their name. Where the community holds assemblies, ask to speak at one.",
-"opts": [
+"fields": [
 {
-"t": "The community's leaders, with the project as their guest",
-"ok": true
-},
-{
-"t": "The project manager, with the leaders as guests",
-"ok": false
-},
-{
-"t": "The funder, with the project and the leaders as guests",
-"ok": false
-},
-{
-"t": "The enumerators, on the first day of the census",
-"ok": false
+"pre": "The community's",
+"post": ", with the project as their guest.",
+"ans": [
+"leaders",
+"leader"
+],
+"why": ""
 }
 ]
 },
@@ -478,29 +471,33 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "6.3"
 ],
-"q": "When should the question of pay for volunteers be settled?",
-"why": "False hopes about pay cause lasting friction and volunteers leave. Decide first, then say it clearly.",
-"opts": [
-{
-"t": "Before any announcement is made",
-"ok": true
-},
-{
-"t": "After volunteers have worked for a year",
-"ok": false
-},
-{
-"t": "Never",
-"ok": false
-},
-{
-"t": "When volunteers complain",
-"ok": false
-}
+"q": "Match each concern from the assembly to an honest answer.",
+"why": "Give the honest answer, also when it is not the answer people hope for. Settle the question of pay before any announcement is made.",
+"pairs": [
+[
+"\"What will we receive?\"",
+"Say what the project brings and what it does not bring"
+],
+[
+"\"Why do you ask about deaths?\"",
+"To learn why mothers and children die here, so that the work can be aimed at those causes"
+],
+[
+"\"Will you pay our volunteers?\"",
+"Say what is planned, before anyone is chosen"
+],
+[
+"\"Who will see what we tell you?\"",
+"Project staff who need it. Results are shown only as totals"
+],
+[
+"\"The last project left. Will you?\"",
+"Say how long the funding lasts and what the agreement will say"
+]
 ]
 },
 {
@@ -608,28 +605,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.9"
 ],
 "q": "How should a five-minute talk to an assembly end?",
 "why": "The answer has to come from the community. End with the question and stop speaking.",
-"opts": [
+"fields": [
 {
-"t": "With the question \"Do you want to work with us?\", and time to listen",
-"ok": true
-},
-{
-"t": "With a list of the forms and registers the project will use",
-"ok": false
-},
-{
-"t": "With a promise of gifts for the families who take part",
-"ok": false
-},
-{
-"t": "With the history of the organization and of its funders",
-"ok": false
+"pre": "With the question \"Do you want to",
+"post": "with us?\", and time to listen.",
+"ans": [
+"work"
+],
+"why": ""
 }
 ]
 },

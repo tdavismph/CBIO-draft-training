@@ -297,6 +297,54 @@
 "I saved the file with a date in its name"
 ],
 "min": 60
+},
+{
+"type": "flip",
+"comp": [
+"5.1"
+],
+"q": "Recall Module 5. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"Which category is the largest in a CBIO+ budget?",
+"Staff: salaries and stipends",
+"Nearly six tenths in the calculator's example project."
+],
+[
+"Why does a higher ratio for volunteers save so little?",
+"Volunteers are not paid",
+"Fewer volunteers saves only some training, materials and promoters."
+],
+[
+"Funding covers four fifths of your plan. What is the soundest first step?",
+"Plan for a smaller area, and keep the ratios inside their limits",
+"Show the funder the full plan and the reduced plan side by side."
+],
+[
+"What do first budgets often leave out?",
+"Surveys, formative research, supervision travel, refresher training and a reserve",
+"The reserve covers costs you cannot foresee and exchange-rate losses."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to prepare a budget for your own project?",
+"why": "",
+"levels": [
+"Not yet",
+"With the calculator open",
+"With local prices",
+"Ready to show a funder"
+],
+"tips": [
+"Open the calculator and repeat the three scenarios of lesson 2.",
+"Enter your own population and ratios. Read the Program shape panel first.",
+"Download the Excel budget and replace the example prices with your own.",
+"Prepare the full plan and a reduced plan side by side. Say plainly what the reduced plan leaves out."
+]
 }
 ],
 "visual": {
@@ -339,54 +387,46 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "5.6"
 ],
-"q": "What do the blue figures on the Budget sheet mean?",
-"why": "Blue figures are inputs. Rows marked as calculated hold formulas and should not be typed over.",
-"opts": [
-{
-"t": "They are inputs that you may change",
-"ok": true
-},
-{
-"t": "They are errors",
-"ok": false
-},
-{
-"t": "They are totals",
-"ok": false
-},
-{
-"t": "They are costs paid by the Alliance",
-"ok": false
-}
+"q": "Match each part of the Budget sheet to what it holds.",
+"why": "Change only the blue figures. The calculated rows follow from them.",
+"pairs": [
+[
+"Heading",
+"Organization, area, country, scenario and date"
+],
+[
+"Calculation drivers",
+"Population, ratios, birth rate, length, reserve rate and exchange rate"
+],
+[
+"Blue figures",
+"Inputs that you may change"
+],
+[
+"\"Calculated\" rows",
+"Households, communities and staff at each level, which you do not type over"
+]
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.6"
 ],
 "q": "How is the cost of one line worked out?",
 "why": "Each line multiplies its price by its quantity and by the number of years. A line that comes once has one year.",
-"opts": [
+"fields": [
 {
-"t": "Unit cost, times number of units, times years",
-"ok": true
-},
-{
-"t": "Unit cost, plus number of units, plus years",
-"ok": false
-},
-{
-"t": "Number of units, divided by the number of years",
-"ok": false
-},
-{
-"t": "It is typed in by hand from the funder's own form",
-"ok": false
+"pre": "Unit cost, times number of units, times",
+"post": ".",
+"ans": [
+"years"
+],
+"why": ""
 }
 ]
 },
@@ -547,28 +587,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.5"
 ],
 "q": "What does a task budget for the census contain?",
 "why": "Each large task can have its own small budget. Its total comes into the main budget as one line.",
-"opts": [
+"fields": [
 {
-"t": "The enumerators, their training and their transport",
-"ok": true
-},
-{
-"t": "Only the paint and brushes for the house numbers",
-"ok": false
-},
-{
-"t": "The salaries of all project staff for the first year",
-"ok": false
-},
-{
-"t": "The final survey, its interviewers and its analysis",
-"ok": false
+"pre": "The enumerators, their training and their",
+"post": ".",
+"ans": [
+"transport",
+"travel"
+],
+"why": ""
 }
 ]
 },

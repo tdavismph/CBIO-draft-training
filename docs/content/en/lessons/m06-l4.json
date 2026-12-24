@@ -355,6 +355,54 @@
 "ok": false
 }
 ]
+},
+{
+"type": "flip",
+"comp": [
+"6.1"
+],
+"q": "Recall Module 6. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What must come before any census or home visit?",
+"Trust, and the permission of the leaders",
+"No household is visited before its leaders have been asked."
+],
+[
+"Who should call the first public meeting?",
+"The community's leaders",
+"The project comes as their guest."
+],
+[
+"When should the Ministry of Health first be involved?",
+"From the first day",
+"Before any field work begins."
+],
+[
+"How does the stage of community entry end?",
+"With a written agreement, signed by both sides",
+"It lasts a set time and can be renewed."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to enter a new community?",
+"why": "",
+"levels": [
+"Not yet",
+"I know whom to meet",
+"I have my five-minute talk",
+"I could lead a first meeting"
+],
+"tips": [
+"Read the job aid for this module. List the leaders you would need to meet.",
+"Fill in the audience and actor chart for one community.",
+"Practise it aloud with a colleague. Then ask a community leader to hear it.",
+"Plan the meeting with the leaders, and agree who will speak."
+]
 }
 ],
 "visual": {
@@ -475,54 +523,43 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.6"
 ],
 "q": "How long should an agreement last?",
 "why": "A renewal date gives both sides a reason to sit down and review how the work is going.",
-"opts": [
+"fields": [
 {
-"t": "A set time, with the possibility of renewal",
-"ok": true
-},
-{
-"t": "For ever, with no end date",
-"ok": false
-},
-{
-"t": "One week, renewed each week",
-"ok": false
-},
-{
-"t": "Until the manager leaves her post",
-"ok": false
+"pre": "A set time, with the possibility of",
+"post": ".",
+"ans": [
+"renewal",
+"renew",
+"renewing",
+"renewed"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.6"
 ],
 "q": "In the Bolivian model, what does the health center commit to report to the community, besides health results?",
 "why": "The health center commits to present information on its programs and on the management of its funds. Openness runs in both directions.",
-"opts": [
+"fields": [
 {
-"t": "How its own funds are used",
-"ok": true
-},
-{
-"t": "The private details of families",
-"ok": false
-},
-{
-"t": "The salaries of volunteers",
-"ok": false
-},
-{
-"t": "Nothing else",
-"ok": false
+"pre": "How its own",
+"post": "are used.",
+"ans": [
+"funds",
+"money",
+"fund"
+],
+"why": ""
 }
 ]
 },

@@ -312,6 +312,36 @@
 "ok": false
 }
 ]
+},
+{
+"type": "match",
+"comp": [
+"6.5"
+],
+"q": "Match each partner to what it may bring.",
+"why": "",
+"pairs": [
+[
+"Local government",
+"Funds, permission, a place to meet, transport"
+],
+[
+"A hospital",
+"A place to refer emergencies, clinical training, supervision"
+],
+[
+"Other organizations",
+"Experience of the area, shared training, services you do not offer"
+],
+[
+"Churches, mosques, schools and local groups",
+"Trust, volunteers, a way to reach families"
+],
+[
+"The Alliance",
+"Technical support, tools, checks"
+]
+]
 }
 ],
 "visual": {
@@ -441,28 +471,20 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.4"
 ],
 "q": "When should the Ministry of Health first be involved?",
 "why": "The Kenya team's advice is to involve the government at every step from day one.",
-"opts": [
+"fields": [
 {
-"t": "From the first day, before field work begins",
-"ok": true
-},
-{
-"t": "After the census, when there are figures to show",
-"ok": false
-},
-{
-"t": "When the first yearly report is ready to send",
-"ok": false
-},
-{
-"t": "When the grant ends and the work is handed over",
-"ok": false
+"pre": "From the first",
+"post": ", before field work begins.",
+"ans": [
+"day"
+],
+"why": ""
 }
 ]
 },
@@ -597,7 +619,7 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.5"
 ],
@@ -606,22 +628,16 @@
 "M"
 ],
 "why": "Each partner gives what it is able to give. A community gives people and occasional labor. No arrangement may put a charge between a poor family and care.",
-"opts": [
+"fields": [
 {
-"t": "Volunteers, and labor for a few days on a shared task",
-"ok": true
-},
-{
-"t": "A fee from each mother when her child is sick",
-"ok": false
-},
-{
-"t": "Weekly unpaid labor for five years",
-"ok": false
-},
-{
-"t": "The salary of the supervisor",
-"ok": false
+"pre": "Volunteers, and",
+"post": "for a few days on a shared task.",
+"ans": [
+"labor",
+"labour",
+"work"
+],
+"why": ""
 }
 ]
 },

@@ -609,54 +609,49 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "5.3"
 ],
-"q": "Which panel of the calculator should you read first?",
-"why": "If the people are wrong, every figure after them is wrong. Read \"Program shape\" first and compare it with your hand count.",
-"opts": [
-{
-"t": "Program shape, which lists the households and the staff at each level",
-"ok": true
-},
-{
-"t": "Estimated impact, which shows the deaths averted by the project",
-"ok": false
-},
-{
-"t": "The exchange rate, which sets the value of every line below it",
-"ok": false
-},
-{
-"t": "The total at the bottom, which is what the funder will ask about",
-"ok": false
-}
+"q": "Match each panel of the calculator to what it shows.",
+"why": "Read Program shape first. If the numbers of staff are wrong, every figure after them is wrong too.",
+"pairs": [
+[
+"Program shape",
+"Households, communities and the staff at each level"
+],
+[
+"Budget by category",
+"Staff, set-up, equipment, community work, surveys, technical support, the reserve and the total"
+],
+[
+"By funder",
+"Your organization, the Alliance, and support in kind as a note"
+],
+[
+"By year",
+"Year 1 and each later year"
+]
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.3"
 ],
 "q": "What does \"Reset to defaults\" do?",
 "why": "Reset before each new scenario, so that a change left over from the last test does not affect the next.",
-"opts": [
+"fields": [
 {
-"t": "It returns every figure to the example",
-"ok": true
-},
-{
-"t": "It deletes the calculator",
-"ok": false
-},
-{
-"t": "It sends the budget to the funder",
-"ok": false
-},
-{
-"t": "It sets every price to zero",
-"ok": false
+"pre": "It returns every figure to the",
+"post": ".",
+"ans": [
+"example",
+"examples",
+"default",
+"defaults"
+],
+"why": ""
 }
 ]
 },
@@ -687,28 +682,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "5.3"
 ],
 "q": "In a two-year pilot, about what share of the budget falls in the first year?",
 "why": "The census, training, equipment and baseline survey all come in the first year.",
-"opts": [
+"fields": [
 {
-"t": "Nearly six tenths",
-"ok": true
-},
-{
-"t": "About one tenth",
-"ok": false
-},
-{
-"t": "Exactly one half",
-"ok": false
-},
-{
-"t": "About nine tenths",
-"ok": false
+"pre": "Nearly",
+"post": "tenths.",
+"ans": [
+"6"
+],
+"why": ""
 }
 ]
 },

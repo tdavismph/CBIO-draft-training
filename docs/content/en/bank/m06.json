@@ -234,28 +234,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.1"
 ],
 "q": "According to the CBIO manual, at whose pace is trust built?",
 "why": "The manual speaks of patient, respectful dialogue at the pace of the community leaders. It can take several months or longer.",
-"opts": [
+"fields": [
 {
-"t": "At the pace of the community leaders",
-"ok": true
-},
-{
-"t": "At the pace of the funder",
-"ok": false
-},
-{
-"t": "At the pace of the project's timetable",
-"ok": false
-},
-{
-"t": "At the pace of the enumerators",
-"ok": false
+"pre": "At the pace of the community",
+"post": ".",
+"ans": [
+"leaders",
+"leader"
+],
+"why": ""
 }
 ],
 "lesson": "m06-l1",
@@ -296,28 +289,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.1"
 ],
 "q": "What does the Kenya team say about promises?",
 "why": "A broken promise is remembered and repeated for years.",
-"opts": [
+"fields": [
 {
-"t": "Do not promise what you cannot give",
-"ok": true
-},
-{
-"t": "Promise a little more than you can give, to win support",
-"ok": false
-},
-{
-"t": "Make no statements of any kind",
-"ok": false
-},
-{
-"t": "Promise only in writing",
-"ok": false
+"pre": "Do not",
+"post": "what you cannot give.",
+"ans": [
+"promise"
+],
+"why": ""
 }
 ],
 "lesson": "m06-l1",
@@ -544,28 +529,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.3"
 ],
 "q": "Who should call the first public meeting?",
 "why": "The meeting is prepared with the leaders, and the invitation goes out in their name. Where the community holds assemblies, ask to speak at one.",
-"opts": [
+"fields": [
 {
-"t": "The community's leaders, with the project as their guest",
-"ok": true
-},
-{
-"t": "The project manager, with the leaders as guests",
-"ok": false
-},
-{
-"t": "The funder, with the project and the leaders as guests",
-"ok": false
-},
-{
-"t": "The enumerators, on the first day of the census",
-"ok": false
+"pre": "The community's",
+"post": ", with the project as their guest.",
+"ans": [
+"leaders",
+"leader"
+],
+"why": ""
 }
 ],
 "lesson": "m06-l2",
@@ -668,29 +646,33 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "6.3"
 ],
-"q": "When should the question of pay for volunteers be settled?",
-"why": "False hopes about pay cause lasting friction and volunteers leave. Decide first, then say it clearly.",
-"opts": [
-{
-"t": "Before any announcement is made",
-"ok": true
-},
-{
-"t": "After volunteers have worked for a year",
-"ok": false
-},
-{
-"t": "Never",
-"ok": false
-},
-{
-"t": "When volunteers complain",
-"ok": false
-}
+"q": "Match each concern from the assembly to an honest answer.",
+"why": "Give the honest answer, also when it is not the answer people hope for. Settle the question of pay before any announcement is made.",
+"pairs": [
+[
+"\"What will we receive?\"",
+"Say what the project brings and what it does not bring"
+],
+[
+"\"Why do you ask about deaths?\"",
+"To learn why mothers and children die here, so that the work can be aimed at those causes"
+],
+[
+"\"Will you pay our volunteers?\"",
+"Say what is planned, before anyone is chosen"
+],
+[
+"\"Who will see what we tell you?\"",
+"Project staff who need it. Results are shown only as totals"
+],
+[
+"\"The last project left. Will you?\"",
+"Say how long the funding lasts and what the agreement will say"
+]
 ],
 "lesson": "m06-l2",
 "paths": [
@@ -823,28 +805,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.9"
 ],
 "q": "How should a five-minute talk to an assembly end?",
 "why": "The answer has to come from the community. End with the question and stop speaking.",
-"opts": [
+"fields": [
 {
-"t": "With the question \"Do you want to work with us?\", and time to listen",
-"ok": true
-},
-{
-"t": "With a list of the forms and registers the project will use",
-"ok": false
-},
-{
-"t": "With a promise of gifts for the families who take part",
-"ok": false
-},
-{
-"t": "With the history of the organization and of its funders",
-"ok": false
+"pre": "With the question \"Do you want to",
+"post": "with us?\", and time to listen.",
+"ans": [
+"work"
+],
+"why": ""
 }
 ],
 "lesson": "m06-l2",
@@ -885,28 +859,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.4"
 ],
 "q": "When should the Ministry of Health first be involved?",
 "why": "The Kenya team's advice is to involve the government at every step from day one.",
-"opts": [
+"fields": [
 {
-"t": "From the first day, before field work begins",
-"ok": true
-},
-{
-"t": "After the census, when there are figures to show",
-"ok": false
-},
-{
-"t": "When the first yearly report is ready to send",
-"ok": false
-},
-{
-"t": "When the grant ends and the work is handed over",
-"ok": false
+"pre": "From the first",
+"post": ", before field work begins.",
+"ans": [
+"day"
+],
+"why": ""
 }
 ],
 "lesson": "m06-l3",
@@ -1071,7 +1037,7 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.5"
 ],
@@ -1081,22 +1047,16 @@
 "N"
 ],
 "why": "Each partner gives what it is able to give. A community gives people and occasional labor. No arrangement may put a charge between a poor family and care.",
-"opts": [
+"fields": [
 {
-"t": "Volunteers, and labor for a few days on a shared task",
-"ok": true
-},
-{
-"t": "A fee from each mother when her child is sick",
-"ok": false
-},
-{
-"t": "Weekly unpaid labor for five years",
-"ok": false
-},
-{
-"t": "The salary of the supervisor",
-"ok": false
+"pre": "Volunteers, and",
+"post": "for a few days on a shared task.",
+"ans": [
+"labor",
+"labour",
+"work"
+],
+"why": ""
 }
 ],
 "lesson": "m06-l3"
@@ -1319,28 +1279,23 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.6"
 ],
 "q": "How long should an agreement last?",
 "why": "A renewal date gives both sides a reason to sit down and review how the work is going.",
-"opts": [
+"fields": [
 {
-"t": "A set time, with the possibility of renewal",
-"ok": true
-},
-{
-"t": "For ever, with no end date",
-"ok": false
-},
-{
-"t": "One week, renewed each week",
-"ok": false
-},
-{
-"t": "Until the manager leaves her post",
-"ok": false
+"pre": "A set time, with the possibility of",
+"post": ".",
+"ans": [
+"renewal",
+"renew",
+"renewing",
+"renewed"
+],
+"why": ""
 }
 ],
 "lesson": "m06-l4",
@@ -1350,28 +1305,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.6"
 ],
 "q": "In the Bolivian model, what does the health center commit to report to the community, besides health results?",
 "why": "The health center commits to present information on its programs and on the management of its funds. Openness runs in both directions.",
-"opts": [
+"fields": [
 {
-"t": "How its own funds are used",
-"ok": true
-},
-{
-"t": "The private details of families",
-"ok": false
-},
-{
-"t": "The salaries of volunteers",
-"ok": false
-},
-{
-"t": "Nothing else",
-"ok": false
+"pre": "How its own",
+"post": "are used.",
+"ans": [
+"funds",
+"money",
+"fund"
+],
+"why": ""
 }
 ],
 "lesson": "m06-l4",

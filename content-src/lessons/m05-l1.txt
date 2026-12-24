@@ -183,11 +183,8 @@ W: What if the budget is larger than the funding? || Do not thin out the workers
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-MCQ[5.1]: Which category is the largest in a CBIO+ budget?
-+ Staff: salaries and stipends
-- Equipment: tablets and motorbikes
-- The census
-- Surveys
+BLANK[5.1]: Which category is the largest in a CBIO+ budget?
+? ___: salaries and stipends. = staff / people / personnel
 ! Staff is always the largest category. In the calculator's example it is nearly six tenths of the budget.
 MCQ[5.1]: Which of these is a ratio that the calculator asks for?
 + Households for each CHW
@@ -201,17 +198,13 @@ MCQ[5.1]: Why is the first year of a project larger than a later year?
 - The whole reserve for the project is set aside and spent in the first year
 - Health committees meet, and must be paid for, only in the first year
 ! Costs that come once are placed in the first year. Costs that return every year are spread evenly.
-MCQ[5.1]: The government pays the salary of a nurse who supervises your CHWs. How does the calculator show this?
-+ As support in kind: a note that is not added to the total
-- As a line in your own organization's column, added to the total
-- It cannot be shown, since the project does not pay it
-- As a loan from the government, to be repaid at the end
-! Support in kind is shown so that everyone can see it. It is not added to the total, because no money changes hands.
-MCQ[5.1]: What is the reserve at the end of the budget for?
-+ Costs you cannot foresee, and losses when currencies are exchanged
-- A bonus for the manager and staff if the targets are met
-- Stipends for Care Group Volunteers in the final year
-- The cost of the census, if the first estimate was too low
+MATCH[5.1]: Match each column of the budget to what it holds.
+Your organization => What you pay for from your own funds and grants
+The Alliance => Technical support and checks that the Alliance provides
+In kind => Salaries, clinical care and medicines given by the government or a partner
+! The first two columns are added into the total. Support in kind is shown as a note, so that it is recognized, and it is not added.
+BLANK[5.1]: What is the reserve at the end of the budget for?
+? Costs you cannot foresee, and losses when ___ are exchanged. = currencies / currency / money
 ! The reserve, or contingency, covers surprises and exchange-rate losses. Set it higher where prices or the currency are unstable.
 CALC[5.2]: An area has 24,000 people, 5 people in a household, and one CHW for every 100 households. How many CHWs?
 ? Community Health Workers = 48 ~ 0.5 | CHWs

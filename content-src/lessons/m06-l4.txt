@@ -172,6 +172,16 @@ MCQ[6.7]: A committee has met four times. Each time, staff presented a report an
 - The members want to be paid for each meeting they attend
 - The reports contain too few figures to hold their interest
 ! A committee keeps meeting when it is given real information and its views change what happens. Ask what the members make of the figures, and act on what they decide where you can.
+FLIP[6.1]: Recall Module 6. Say each answer aloud before you turn the card.
+What must come before any census or home visit? => Trust, and the permission of the leaders => No household is visited before its leaders have been asked.
+Who should call the first public meeting? => The community's leaders => The project comes as their guest.
+When should the Ministry of Health first be involved? => From the first day => Before any field work begins.
+How does the stage of community entry end? => With a written agreement, signed by both sides => It lasts a set time and can be renewed.
+POLL: How ready are you to enter a new community?
+- Not yet => Read the job aid for this module. List the leaders you would need to meet.
+- I know whom to meet => Fill in the audience and actor chart for one community.
+- I have my five-minute talk => Practise it aloud with a colleague. Then ask a community leader to hear it.
+- I could lead a first meeting => Plan the meeting with the leaders, and agree who will speak.
 
 == whatif | What if?
 V: icon | warning
@@ -201,17 +211,11 @@ MCQ[6.6]: Which of these is a part of the agreement?
 - The names of the women who are pregnant
 - The project's budget, line by line, in full
 ! In the Bolivian model, either side may ask in writing for a meeting to look at the problem.
-MCQ[6.6]: How long should an agreement last?
-+ A set time, with the possibility of renewal
-- For ever, with no end date
-- One week, renewed each week
-- Until the manager leaves her post
+BLANK[6.6]: How long should an agreement last?
+? A set time, with the possibility of ___. = renewal / renew / renewing / renewed
 ! A renewal date gives both sides a reason to sit down and review how the work is going.
-MCQ[6.6]: In the Bolivian model, what does the health center commit to report to the community, besides health results?
-+ How its own funds are used
-- The private details of families
-- The salaries of volunteers
-- Nothing else
+BLANK[6.6]: In the Bolivian model, what does the health center commit to report to the community, besides health results?
+? How its own ___ are used. = funds / money / fund
 ! The health center commits to present information on its programs and on the management of its funds. Openness runs in both directions.
 MCQ[6.6]: Why draft the agreement within a short, set time?
 + To build on the goodwill from the meetings while it is fresh

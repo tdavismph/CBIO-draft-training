@@ -456,28 +456,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.1"
 ],
 "q": "According to the CBIO manual, at whose pace is trust built?",
 "why": "The manual speaks of patient, respectful dialogue at the pace of the community leaders. It can take several months or longer.",
-"opts": [
+"fields": [
 {
-"t": "At the pace of the community leaders",
-"ok": true
-},
-{
-"t": "At the pace of the funder",
-"ok": false
-},
-{
-"t": "At the pace of the project's timetable",
-"ok": false
-},
-{
-"t": "At the pace of the enumerators",
-"ok": false
+"pre": "At the pace of the community",
+"post": ".",
+"ans": [
+"leaders",
+"leader"
+],
+"why": ""
 }
 ]
 },
@@ -508,28 +501,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "6.1"
 ],
 "q": "What does the Kenya team say about promises?",
 "why": "A broken promise is remembered and repeated for years.",
-"opts": [
+"fields": [
 {
-"t": "Do not promise what you cannot give",
-"ok": true
-},
-{
-"t": "Promise a little more than you can give, to win support",
-"ok": false
-},
-{
-"t": "Make no statements of any kind",
-"ok": false
-},
-{
-"t": "Promise only in writing",
-"ok": false
+"pre": "Do not",
+"post": "what you cannot give.",
+"ans": [
+"promise"
+],
+"why": ""
 }
 ]
 },

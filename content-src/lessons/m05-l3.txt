@@ -153,6 +153,16 @@ min: 60
 - I compared the staff numbers on the sheet with my hand count
 - I did not type over any calculated cell
 - I saved the file with a date in its name
+FLIP[5.1]: Recall Module 5. Say each answer aloud before you turn the card.
+Which category is the largest in a CBIO+ budget? => Staff: salaries and stipends => Nearly six tenths in the calculator's example project.
+Why does a higher ratio for volunteers save so little? => Volunteers are not paid => Fewer volunteers saves only some training, materials and promoters.
+Funding covers four fifths of your plan. What is the soundest first step? => Plan for a smaller area, and keep the ratios inside their limits => Show the funder the full plan and the reduced plan side by side.
+What do first budgets often leave out? => Surveys, formative research, supervision travel, refresher training and a reserve => The reserve covers costs you cannot foresee and exchange-rate losses.
+POLL: How ready are you to prepare a budget for your own project?
+- Not yet => Open the calculator and repeat the three scenarios of lesson 2.
+- With the calculator open => Enter your own population and ratios. Read the Program shape panel first.
+- With local prices => Download the Excel budget and replace the example prices with your own.
+- Ready to show a funder => Prepare the full plan and a reduced plan side by side. Say plainly what the reduced plan leaves out.
 
 == whatif | What if?
 V: icon | warning
@@ -164,17 +174,14 @@ W: What if prices rise sharply during the project? || Update the unit costs and 
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-MCQ[5.6]: What do the blue figures on the Budget sheet mean?
-+ They are inputs that you may change
-- They are errors
-- They are totals
-- They are costs paid by the Alliance
-! Blue figures are inputs. Rows marked as calculated hold formulas and should not be typed over.
-MCQ[5.6]: How is the cost of one line worked out?
-+ Unit cost, times number of units, times years
-- Unit cost, plus number of units, plus years
-- Number of units, divided by the number of years
-- It is typed in by hand from the funder's own form
+MATCH[5.6]: Match each part of the Budget sheet to what it holds.
+Heading => Organization, area, country, scenario and date
+Calculation drivers => Population, ratios, birth rate, length, reserve rate and exchange rate
+Blue figures => Inputs that you may change
+"Calculated" rows => Households, communities and staff at each level, which you do not type over
+! Change only the blue figures. The calculated rows follow from them.
+BLANK[5.6]: How is the cost of one line worked out?
+? Unit cost, times number of units, times ___. = years
 ! Each line multiplies its price by its quantity and by the number of years. A line that comes once has one year.
 MCQ[5.6]: What is the Settings sheet for?
 + It records every setting chosen in the calculator on the day of the download
@@ -212,11 +219,8 @@ MCQ[5.5]: Which of these would you add to the downloaded budget, if your staff t
 - Pay for Care Group Volunteers
 - A new census every month
 ! A per diem is a daily allowance for staff who travel. The calculator has no line for it, so you add one.
-MCQ[5.5]: What does a task budget for the census contain?
-+ The enumerators, their training and their transport
-- Only the paint and brushes for the house numbers
-- The salaries of all project staff for the first year
-- The final survey, its interviewers and its analysis
+BLANK[5.5]: What does a task budget for the census contain?
+? The enumerators, their training and their ___. = transport / travel
 ! Each large task can have its own small budget. Its total comes into the main budget as one line.
 MCQ[5.6]: After the census, the real number of households is higher than the estimate. What do you do with the budget?
 + Enter the real number, see what changes, and discuss the result with the funder if needed

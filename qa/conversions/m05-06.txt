@@ -1,0 +1,77 @@
+@ m05-l1
+B 1: ___: salaries and stipends. = staff / people / personnel
+M 4: Match each column of the budget to what it holds.
+Your organization => What you pay for from your own funds and grants
+The Alliance => Technical support and checks that the Alliance provides
+In kind => Salaries, clinical care and medicines given by the government or a partner
+! The first two columns are added into the total. Support in kind is shown as a note, so that it is recognized, and it is not added.
+B 5: Costs you cannot foresee, and losses when ___ are exchanged. = currencies / currency / money
+
+@ m05-l2
+M 1: Match each panel of the calculator to what it shows.
+Program shape => Households, communities and the staff at each level
+Budget by category => Staff, set-up, equipment, community work, surveys, technical support, the reserve and the total
+By funder => Your organization, the Alliance, and support in kind as a note
+By year => Year 1 and each later year
+! Read Program shape first. If the numbers of staff are wrong, every figure after them is wrong too.
+B 2: It returns every figure to the ___. = example / examples / default / defaults
+B 4: Nearly ___ tenths. = 6
+
+@ m05-l3
+M 1: Match each part of the Budget sheet to what it holds.
+Heading => Organization, area, country, scenario and date
+Calculation drivers => Population, ratios, birth rate, length, reserve rate and exchange rate
+Blue figures => Inputs that you may change
+"Calculated" rows => Households, communities and staff at each level, which you do not type over
+! Change only the blue figures. The calculated rows follow from them.
+B 2: Unit cost, times number of units, times ___. = years
+B 9: The enumerators, their training and their ___. = transport / travel
++ s11 FLIP[5.1]: Recall Module 5. Say each answer aloud before you turn the card.
+Which category is the largest in a CBIO+ budget? => Staff: salaries and stipends => Nearly six tenths in the calculator's example project.
+Why does a higher ratio for volunteers save so little? => Volunteers are not paid => Fewer volunteers saves only some training, materials and promoters.
+Funding covers four fifths of your plan. What is the soundest first step? => Plan for a smaller area, and keep the ratios inside their limits => Show the funder the full plan and the reduced plan side by side.
+What do first budgets often leave out? => Surveys, formative research, supervision travel, refresher training and a reserve => The reserve covers costs you cannot foresee and exchange-rate losses.
++ s11 POLL: How ready are you to prepare a budget for your own project?
+- Not yet => Open the calculator and repeat the three scenarios of lesson 2.
+- With the calculator open => Enter your own population and ratios. Read the Program shape panel first.
+- With local prices => Download the Excel budget and replace the example prices with your own.
+- Ready to show a funder => Prepare the full plan and a reduced plan side by side. Say plainly what the reduced plan leaves out.
+
+@ m06-l1
+B 2: At the pace of the community ___. = leaders / leader
+B 4: Do not ___ what you cannot give. = promise
+
+@ m06-l2
+B 1: The community's ___, with the project as their guest. = leaders / leader
+M 5: Match each concern from the assembly to an honest answer.
+"What will we receive?" => Say what the project brings and what it does not bring
+"Why do you ask about deaths?" => To learn why mothers and children die here, so that the work can be aimed at those causes
+"Will you pay our volunteers?" => Say what is planned, before anyone is chosen
+"Who will see what we tell you?" => Project staff who need it. Results are shown only as totals
+"The last project left. Will you?" => Say how long the funding lasts and what the agreement will say
+! Give the honest answer, also when it is not the answer people hope for. Settle the question of pay before any announcement is made.
+B 10: With the question "Do you want to ___ with us?", and time to listen. = work
+
+@ m06-l3
+B 1: From the first ___, before field work begins. = day
+B 7: Volunteers, and ___ for a few days on a shared task. = labor / labour / work
++ s10 MATCH[6.5]: Match each partner to what it may bring.
+Local government => Funds, permission, a place to meet, transport
+A hospital => A place to refer emergencies, clinical training, supervision
+Other organizations => Experience of the area, shared training, services you do not offer
+Churches, mosques, schools and local groups => Trust, volunteers, a way to reach families
+The Alliance => Technical support, tools, checks
+
+@ m06-l4
+B 4: A set time, with the possibility of ___. = renewal / renew / renewing / renewed
+B 5: How its own ___ are used. = funds / money / fund
++ s12 FLIP[6.1]: Recall Module 6. Say each answer aloud before you turn the card.
+What must come before any census or home visit? => Trust, and the permission of the leaders => No household is visited before its leaders have been asked.
+Who should call the first public meeting? => The community's leaders => The project comes as their guest.
+When should the Ministry of Health first be involved? => From the first day => Before any field work begins.
+How does the stage of community entry end? => With a written agreement, signed by both sides => It lasts a set time and can be renewed.
++ s12 POLL: How ready are you to enter a new community?
+- Not yet => Read the job aid for this module. List the leaders you would need to meet.
+- I know whom to meet => Fill in the audience and actor chart for one community.
+- I have my five-minute talk => Practise it aloud with a colleague. Then ask a community leader to hear it.
+- I could lead a first meeting => Plan the meeting with the leaders, and agree who will speak.
