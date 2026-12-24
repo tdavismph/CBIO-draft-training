@@ -130,13 +130,13 @@ MCQ[16.5]: What is a community birthing center's first task?
 + To attend normal births safely
 - To perform operations
 - To replace the hospital
-- To train doctors
+- To train new midwives
 ! Its second task is to recognize a complication, stabilize, and send the woman on.
 MCQ[16.5]: In the Guatemala study, what share of women in partner communities gave birth in a health facility, against other communities of the same area?
 + About 70 percent, against about 30 percent
-- 10 percent, against 90 percent
-- The same in both
-- None in either
+- About 10 percent, against about 90 percent
+- About 50 percent in both groups
+- About 95 percent, against about 5 percent
 ! Far more women in partner communities gave birth in a facility. The comparison covers one year.
 
 == practice | Practice: two areas
@@ -165,39 +165,39 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[16.5]: What is essential to a community birthing center, according to its definition?
 + The communities are fully engaged in designing, creating and running it
-- It is built of concrete
-- It has an operating room
-- It is run by a foreign organization
+- It is built of concrete and brick, to a plan that the Ministry has approved
+- It has an operating room and a doctor, so that no woman need be sent on
+- It is managed by an outside organization that has experience of birth care
 ! Without that engagement, women do not come.
 MCQ[16.5]: In the first model, who owns the building?
 + The communities that built it
-- The funder
-- The nurses
-- A private company
+- The funder that paid for it
+- The nurses who work in it
+- The Ministry of Health
 ! Communities give land and labor. Others give materials, training and equipment.
 MCQ[16.5]: In the second model, what is the starting point?
 + An existing Ministry of Health clinic that is near enough to the villages
-- An empty field
-- A hospital in the capital
-- A private house
+- An empty plot of land that the leaders of the communities have offered
+- A hospital in the district capital that already has an operating room
+- The house of a traditional birth attendant whom the families trust
 ! Its building and its way of working are both changed.
 MCQ[16.5]: What is the main advantage of upgrading a Ministry clinic?
 + Its staff belong to the health system and will remain after the project
-- It needs no change
-- It needs no community
-- It is always closer
+- The building is already there, so nothing in it needs to change
+- The Ministry owns it, so the communities need not be involved
+- A Ministry clinic is always closer to the villages than a new site
 ! It is also faster, and already has its place in the chain of referral.
 MCQ[16.5]: What is the hard part of upgrading a clinic?
 + Changing how the clinic works with women, families and the community
-- Installing a solar panel
-- Finding nurses for the day shift
-- Finding the clinic
+- Installing solar panels and a water supply for the delivery room
+- Finding trained nurses who are willing to work the day shift
+- Finding a clinic that the Ministry is willing to have upgraded
 ! Habits change more slowly than buildings.
 MCQ[16.5]: No facility lies within two hours of a group of villages. Their leaders offer land and labor. Which model fits?
 + A center of their own, tied to the Ministry from the start
-- Upgrading a clinic that is three hours away
-- Doing nothing
-- Telling women to walk to the hospital
+- Upgrading a Ministry clinic that is three hours away
+- Doing nothing until the Ministry builds a clinic
+- Telling women to stay near the hospital
 ! Travel time defines the area a center can serve.
 MCQ[16.5]: A clinic is 15 minutes from all its villages, and the district supports change. Which model fits?
 + Upgrade the clinic
@@ -207,9 +207,9 @@ MCQ[16.5]: A clinic is 15 minutes from all its villages, and the district suppor
 ! Build on staff and a system that will last.
 MCQ[16.5]: Neither the communities nor the Ministry are ready. What does this lesson advise?
 + Do not build. Begin with outreach, birth plans and transport, and build the partnership first
-- Build quickly and persuade them later
-- Abandon the area
-- Pay the leaders to agree
+- Build quickly while the funds are there, and persuade the communities and the Ministry afterward
+- Abandon the area, and choose another where the communities and the Ministry are already willing
+- Offer the leaders and the district officers a payment or a post at the center if they will agree
 ! A building without partnership stands empty.
 MCQ[16.5]: Is a community birthing center a small hospital?
 + No. It attends normal births and sends complications on
@@ -219,21 +219,21 @@ MCQ[16.5]: Is a community birthing center a small hospital?
 ! It is the link between the household and the hospital.
 MCQ[16.5]: In two Casas Maternas over a year, about what share of women were sent on to the hospital?
 + About one in six
-- None
-- All of them
-- Nine in ten
+- About one in sixty
+- About one in two
+- About nine in ten
 ! 19 of 118. All accepted, and no mother died. Three babies were stillborn and one newborn died.
 MCQ[16.5]: What should be compared for each possible site, besides distance from the villages?
 + How a woman in danger will reach a hospital from there, and how long it takes
-- Only the size of the plot
-- Only how many people live within a day's walk
-- The price of land only
+- Only the size of the plot, and whether the land is flat and dry
+- Only the number of people who live within a day's walk of it
+- Only the price of the land and of the building materials
 ! The link to the hospital decides whether the center saves lives.
 MCQ[16.5]: A building is finished and there are no staff the Ministry recognizes. What does this show?
 + Staff should have been planned before the building
-- The building is too small
-- The community failed
-- Nothing
+- The building is too small for the Ministry
+- The community failed to find its own staff
+- Nothing. Staff always follow a building
 ! Plan the people first.
 
 == jobaid | Job aid

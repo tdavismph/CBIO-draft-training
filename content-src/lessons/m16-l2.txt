@@ -24,9 +24,9 @@ N: Try this first.
 A health center is twenty minutes' walk from a village. It has a trained midwife, and care is free. Yet eight of ten women in the village give birth at home. What is the most likely reason?
 MCQ[16.3]: A free health center with a trained midwife is 20 minutes away. Eight of ten women still give birth at home. What is the most likely reason?
 + Something about how women are treated there keeps them away
-- The women do not care about their babies
-- The village is too far
-- Home birth is safer
+- The women care less about a safe birth than about custom
+- Twenty minutes is too far to travel once labor has begun
+- Birth at home is safer than birth with a trained midwife
 ! Distance and cost are not the barrier here. Ask women what they have experienced or heard about the center.
 
 == teach | What keeps women away
@@ -126,15 +126,15 @@ B: She is kept at the center until a fee is paid
 ! Respect from staff, her choice of position, companions, privacy and customs. No coercion and no detention.
 MCQ[16.3]: How does disrespectful care lead to deaths?
 + Families hesitate or refuse to go, so women in danger stay at home or arrive too late
-- It does not
-- It makes labor longer
-- It raises the price of medicines
+- It does not. Rude staff are unpleasant, but they have no effect on who lives or dies
+- It makes labor longer and more painful, and a long labor is the main cause of death
+- It raises the price that families must pay for care, and the poorest cannot pay it
 ! It feeds the second delay. Careless treatment on arrival is the fourth.
 MCQ[16.6]: In a community birthing center, what does the traditional birth attendant do during the birth?
 + She stays with the woman and assists the trained staff, who attend the birth
-- She delivers the baby alone while staff watch
-- She waits outside
-- She is not allowed to come
+- She delivers the baby by herself, while the trained staff watch and step in if needed
+- She waits outside the room, and is called in to see the baby after the birth
+- She stays in the village, since only trained staff may enter the center
 ! Her role changes from delivering alone to accompanying and assisting.
 
 == practice | Practice: a center that women avoid
@@ -163,68 +163,68 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[16.3]: Which of these is one of the five components of respectful care in this lesson?
 + The woman chooses her position for giving birth
-- The woman pays a fee on arrival
-- The woman lies flat for every birth
-- The woman is alone with the staff
+- The woman pays a small fee when she arrives
+- The woman lies flat on a bed for every birth
+- The woman is alone with the trained staff
 ! The five: respectful staff, choice of position, companions, privacy, and customs welcomed.
 MCQ[16.3]: Why are facilities that are near and free sometimes little used?
 + Care there is disrespectful, in an unfamiliar language, or closed to the family and birth attendant
-- Women do not want healthy babies
-- They are too clean
-- They are too quiet
+- Women in those villages care less about the health of their babies than about custom
+- Families distrust a building that is cleaner and better equipped than their own homes
+- Free care is thought to be poor care, and families prefer to pay a birth attendant
 ! Respect decides whether women come.
 MCQ[16.3]: Which is a right of every woman in childbirth?
 + To be given information and to consent or refuse
-- To be examined without being asked
-- To be held until she pays
-- To be cared for only if she is married
+- To be examined without being asked first
+- To be kept at the facility until she pays
+- To be cared for if her husband consents
 ! Also freedom from harm, privacy, dignity, equal care, the best care possible, and liberty.
 MCQ[16.3]: Who should ask a woman whether her care was respectful?
 + Someone who was not her nurse, in private, as she leaves
-- The nurse who attended her
-- Her husband, in front of the staff
-- No one
+- The nurse who attended her, before she leaves the room
+- Her husband, in front of the staff, on the day of the birth
+- No one. Women will complain to the committee if they wish
 ! She must be free to answer honestly.
 MCQ[16.3]: Who defines what good care means in a place?
 + The community and the health staff together
-- The funder
-- The staff alone
-- A textbook
+- The funder, in its guidelines
+- The health staff, by themselves
+- A textbook on care in childbirth
 ! What matters most differs from place to place.
 MCQ[16.3]: In Guatemala, what hangs in the delivery room?
 + A rope, for women who prefer to kneel or squat
-- A list of fees
-- A sign forbidding visitors
+- A list of fees for each kind of birth
+- A sign that tells visitors to wait outside
 - Nothing
 ! The woman chooses her position.
 MCQ[16.3]: A nurse works alone at night, without supplies, and is rude to women. What does this lesson say?
 + Respectful care needs a facility that respects its staff: enough of them, in teams, with support
-- She should be dismissed at once
-- Rudeness does not matter
-- Women should bring their own supplies
+- Rudeness is a fault of character, and she should be dismissed at once, whatever her conditions of work
+- Rudeness does not matter in a nurse who is skilled. What counts is whether she can manage a birth
+- Women should bring their own supplies and a companion, so that the nurse is under less strain
 ! Rudeness often grows from exhaustion and fear of blame.
 MCQ[16.6]: Why bring the traditional birth attendant into the center?
 + She is trusted and helps decide where women give birth, and when included she urges them to come
-- To save on staff
-- So that she can manage complications
-- There is no reason
+- To save the cost of a second nurse, since the birth attendant can do the same work without pay
+- So that she can manage complications at the center, where she has equipment she lacks at home
+- There is no reason beyond courtesy. Her presence makes no difference to what families decide
 ! In Guatemala, birth attendants were among the strongest supporters of the Casa Materna.
 MCQ[16.6]: How does her role change?
 + From delivering alone at home to following the pregnancy, bringing the woman, and assisting the staff
-- She stops all contact with pregnant women
-- She becomes the nurse
-- It does not change
+- From delivering alone at home to having no further contact with pregnant women or their families
+- From delivering alone at home to attending births at the center as a nurse, after a short course
+- It does not change. She delivers at home as before, and reports each birth to the center afterward
 ! The birth is attended by trained staff, and complications are theirs to manage.
 MCQ[16.6]: What happens to her fee in the Guatemala model?
 + She keeps her usual fee from the family
-- The center takes it
-- She must work without it
-- The woman pays twice
+- The center collects it
+- She gives up her fee
+- The family pays it twice
 ! She keeps her living and her standing.
 MCQ[16.6]: What are the center's staff asked to teach traditional birth attendants?
 + To know the danger signs and bring or send women at once
-- To perform operations
-- To stop visiting pregnant women
+- To carry out an operation when a labor does not advance
+- To stop their visits to pregnant women in the villages
 - Nothing
 ! She follows each pregnancy and is often the first to see a danger sign.
 MCQ[16.6]: A project tells birth attendants to stop attending births and gives them no other role. What is likely?

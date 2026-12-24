@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "The women do not care about their babies",
+"t": "The women care less about a safe birth than about custom",
 "ok": false
 },
 {
-"t": "The village is too far",
+"t": "Twenty minutes is too far to travel once labor has begun",
 "ok": false
 },
 {
-"t": "Home birth is safer",
+"t": "Birth at home is safer than birth with a trained midwife",
 "ok": false
 }
 ]
@@ -268,15 +268,15 @@
 "ok": true
 },
 {
-"t": "It does not",
+"t": "It does not. Rude staff are unpleasant, but they have no effect on who lives or dies",
 "ok": false
 },
 {
-"t": "It makes labor longer",
+"t": "It makes labor longer and more painful, and a long labor is the main cause of death",
 "ok": false
 },
 {
-"t": "It raises the price of medicines",
+"t": "It raises the price that families must pay for care, and the poorest cannot pay it",
 "ok": false
 }
 ]
@@ -294,15 +294,15 @@
 "ok": true
 },
 {
-"t": "She delivers the baby alone while staff watch",
+"t": "She delivers the baby by herself, while the trained staff watch and step in if needed",
 "ok": false
 },
 {
-"t": "She waits outside",
+"t": "She waits outside the room, and is called in to see the baby after the birth",
 "ok": false
 },
 {
-"t": "She is not allowed to come",
+"t": "She stays in the village, since only trained staff may enter the center",
 "ok": false
 }
 ]
@@ -434,15 +434,15 @@
 "ok": true
 },
 {
-"t": "The woman pays a fee on arrival",
+"t": "The woman pays a small fee when she arrives",
 "ok": false
 },
 {
-"t": "The woman lies flat for every birth",
+"t": "The woman lies flat on a bed for every birth",
 "ok": false
 },
 {
-"t": "The woman is alone with the staff",
+"t": "The woman is alone with the trained staff",
 "ok": false
 }
 ]
@@ -460,15 +460,15 @@
 "ok": true
 },
 {
-"t": "Women do not want healthy babies",
+"t": "Women in those villages care less about the health of their babies than about custom",
 "ok": false
 },
 {
-"t": "They are too clean",
+"t": "Families distrust a building that is cleaner and better equipped than their own homes",
 "ok": false
 },
 {
-"t": "They are too quiet",
+"t": "Free care is thought to be poor care, and families prefer to pay a birth attendant",
 "ok": false
 }
 ]
@@ -486,15 +486,15 @@
 "ok": true
 },
 {
-"t": "To be examined without being asked",
+"t": "To be examined without being asked first",
 "ok": false
 },
 {
-"t": "To be held until she pays",
+"t": "To be kept at the facility until she pays",
 "ok": false
 },
 {
-"t": "To be cared for only if she is married",
+"t": "To be cared for if her husband consents",
 "ok": false
 }
 ]
@@ -512,15 +512,15 @@
 "ok": true
 },
 {
-"t": "The nurse who attended her",
+"t": "The nurse who attended her, before she leaves the room",
 "ok": false
 },
 {
-"t": "Her husband, in front of the staff",
+"t": "Her husband, in front of the staff, on the day of the birth",
 "ok": false
 },
 {
-"t": "No one",
+"t": "No one. Women will complain to the committee if they wish",
 "ok": false
 }
 ]
@@ -538,15 +538,15 @@
 "ok": true
 },
 {
-"t": "The funder",
+"t": "The funder, in its guidelines",
 "ok": false
 },
 {
-"t": "The staff alone",
+"t": "The health staff, by themselves",
 "ok": false
 },
 {
-"t": "A textbook",
+"t": "A textbook on care in childbirth",
 "ok": false
 }
 ]
@@ -564,11 +564,11 @@
 "ok": true
 },
 {
-"t": "A list of fees",
+"t": "A list of fees for each kind of birth",
 "ok": false
 },
 {
-"t": "A sign forbidding visitors",
+"t": "A sign that tells visitors to wait outside",
 "ok": false
 },
 {
@@ -590,15 +590,15 @@
 "ok": true
 },
 {
-"t": "She should be dismissed at once",
+"t": "Rudeness is a fault of character, and she should be dismissed at once, whatever her conditions of work",
 "ok": false
 },
 {
-"t": "Rudeness does not matter",
+"t": "Rudeness does not matter in a nurse who is skilled. What counts is whether she can manage a birth",
 "ok": false
 },
 {
-"t": "Women should bring their own supplies",
+"t": "Women should bring their own supplies and a companion, so that the nurse is under less strain",
 "ok": false
 }
 ]
@@ -616,15 +616,15 @@
 "ok": true
 },
 {
-"t": "To save on staff",
+"t": "To save the cost of a second nurse, since the birth attendant can do the same work without pay",
 "ok": false
 },
 {
-"t": "So that she can manage complications",
+"t": "So that she can manage complications at the center, where she has equipment she lacks at home",
 "ok": false
 },
 {
-"t": "There is no reason",
+"t": "There is no reason beyond courtesy. Her presence makes no difference to what families decide",
 "ok": false
 }
 ]
@@ -642,15 +642,15 @@
 "ok": true
 },
 {
-"t": "She stops all contact with pregnant women",
+"t": "From delivering alone at home to having no further contact with pregnant women or their families",
 "ok": false
 },
 {
-"t": "She becomes the nurse",
+"t": "From delivering alone at home to attending births at the center as a nurse, after a short course",
 "ok": false
 },
 {
-"t": "It does not change",
+"t": "It does not change. She delivers at home as before, and reports each birth to the center afterward",
 "ok": false
 }
 ]
@@ -668,15 +668,15 @@
 "ok": true
 },
 {
-"t": "The center takes it",
+"t": "The center collects it",
 "ok": false
 },
 {
-"t": "She must work without it",
+"t": "She gives up her fee",
 "ok": false
 },
 {
-"t": "The woman pays twice",
+"t": "The family pays it twice",
 "ok": false
 }
 ]
@@ -694,11 +694,11 @@
 "ok": true
 },
 {
-"t": "To perform operations",
+"t": "To carry out an operation when a labor does not advance",
 "ok": false
 },
 {
-"t": "To stop visiting pregnant women",
+"t": "To stop their visits to pregnant women in the villages",
 "ok": false
 },
 {

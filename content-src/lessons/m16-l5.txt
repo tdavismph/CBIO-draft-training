@@ -23,9 +23,9 @@ N: Try this first.
 An organization wants to open a birthing center. Whom should it meet first?
 MCQ[16.7]: An organization wants to open a birthing center. Whom should it meet first?
 + The community's leaders and health committee, and the district health office
-- A building contractor
-- A supplier of equipment
-- A journalist
+- A building contractor and an architect, for a plan and a price
+- A supplier of medical equipment, for a list of what is needed
+- A journalist and the local radio, to announce the project
 ! The center will belong to the community and the health system. They come first, before any plan is fixed.
 
 == teach | Who is needed, and what each gives
@@ -120,15 +120,15 @@ Training, equipment, and bringing the partners together => The organization
 ! Each partner gives what only it can give. The organization's part is the smallest, and the first to end.
 MCQ[16.7]: What does a written agreement between the partners contain?
 + What each side commits to, how it will be followed, and how disagreements will be settled
-- The organization's promises only
-- A list of the community's faults
-- Nothing specific
+- What the organization promises to the community and the Ministry, and nothing from them
+- What the community has failed to do in the past, and the penalty if it fails again
+- A general statement of goodwill between the partners, with no specific commitments
 ! It is signed in public, so that everyone knows what was agreed.
 MCQ[16.7]: Which part of a local plan can begin before any building or equipment?
 + A transport plan in every village, and a birth plan with every pregnant woman
-- The delivery room
-- The solar panels
-- The ambulance
+- The delivery room, with its bed, its light and its supplies
+- The solar panels and the water supply for the health center
+- The purchase of an ambulance and the hiring of its driver
 ! These answer the second and third delays, and need only people.
 
 == practice | Your own partnership plan
@@ -173,27 +173,27 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[16.7]: Why can an organization not create a birthing center alone?
 + The center belongs to a community and a health system, and women come only where both are part of it
-- It has too little equipment
-- It is against the law
-- It can
+- An organization by itself has too little equipment and too few trained staff to run a center
+- The law in every country forbids an organization to open a health facility of its own
+- It can, if it has the funds, and the community and the Ministry will follow once it is open
 ! Where a center was built without the communities as partners, it stood unused.
 MCQ[16.7]: What do the communities give?
 + Land, labor, a committee, a transport plan, and their trust
-- The nurses' salaries
-- The hospital
+- The salaries of the nurses, and the medicines and supplies
+- The hospital to which women in danger are sent, and its staff
 - Nothing
 ! Without their trust no woman comes.
 MCQ[16.7]: What does the Ministry of Health give?
 + Staff, medicines, rules of practice, supervision, and a place in the health system
-- The land
-- The birth attendants
-- The village assemblies
+- The land and the labor for the building, and a committee to run it
+- The traditional birth attendants who bring women to the center
+- The village assemblies at which the center is discussed and agreed
 ! A center without staff the health system recognizes has no future.
 MCQ[16.7]: Whom should village assemblies include?
 + Men and women, together or apart as custom requires
-- Men only
-- Children only
-- Project staff only
+- Men only, as heads of households
+- Leaders and elders, and no one else
+- Project staff and nurses, without families
 ! Husbands and mothers-in-law decide much about where a woman gives birth.
 MCQ[16.7]: What does the definition document warn against when meeting communities?
 + Promising too much
@@ -203,27 +203,27 @@ MCQ[16.7]: What does the definition document warn against when meeting communiti
 ! Say what you can give, and for how long.
 MCQ[16.7]: What does the community's committee do?
 + Shares in running the center, sees its figures, organizes transport, and speaks for it in the villages
-- Attends the births
-- Pays the Ministry
-- Writes the Ministry's protocols
+- Attends the births with the nurse, hires and dismisses the staff, and sets their pay
+- Collects fees from families, pays the Ministry for its staff, and keeps the remainder
+- Writes the rules of clinical practice that the Ministry's nurses must follow at the center
 ! It meets every month or quarter, and reviews the year.
 MCQ[16.7]: What does an emergency transport plan settle in advance?
 + Who is called, which vehicle, who goes with her, and how it is paid for
-- The name of the baby
-- The price of the building
-- The nurse's holiday
+- Where the woman will give birth, and who will attend her
+- How much the center cost, and who paid for each part of it
+- When the nurse is on leave, and who replaces her on those days
 ! It answers the third delay, and can begin before any center opens.
 MCQ[16.7]: In Guatemala, how did communities make transport to hospital possible for families?
 + A fund that families pay into, which pays half the transport if needed
-- The hospital paid
-- Families sold their land
-- They did not
+- The hospital paid for the transport of every woman
+- Each family sold land or animals when the need came
+- They did not. Families found the money themselves
 ! The communities set it up with help from Curamericas.
 MCQ[16.7]: What are the first three steps this lesson suggests?
 + Share the assessment, form or strengthen the committee, and agree in writing what each partner will do
-- Build, equip, and open
-- Hire, pay, and report
-- Wait, watch, and see
+- Choose the site and build, equip the delivery room, and open the center to the villages
+- Hire the nurses, agree their pay with the Ministry, and send the first report to the funder
+- Wait for the Ministry to act, watch what the communities do, and see whether a center is needed
 ! And begin at once with what needs no building.
 MCQ[16.7]: Which question should be asked from the start, as in Module 19?
 + What will remain when the project ends?
@@ -233,27 +233,27 @@ MCQ[16.7]: Which question should be asked from the start, as in Module 19?
 ! A center staffed by the Ministry and watched over by its community can go on.
 MCQ[16.8|N]: A nurse at a birthing center sees a danger sign. What is the reasoning?
 + Act now: stabilize, call the hospital and the driver, and send her with someone who can help
-- Wait to see whether it passes
-- Send the family home
-- Finish the paperwork first
+- Wait for an hour to see whether the sign passes, and act only if it grows worse
+- Tell the family what the sign means, and send them home to decide what to do
+- Complete the referral form and the register first, and then call the hospital
 ! When in doubt, send early.
 MCQ[16.8|N]: A family refuses referral. What does the nurse do first?
 + Explains again, and asks a committee member or the birth attendant to help
-- Hands them a form to sign at once
-- Leaves the room
-- Calls the police
+- Hands them a form to sign at once, and returns to her other work
+- Leaves the room, so that the family can talk it over in private
+- Tells the family that she will call the leaders or the police
 ! A refusal is recorded only after every effort.
 MCQ[16.8|N]: Why does the nurse call the hospital before the woman leaves?
 + So that staff there are ready when she arrives
-- To ask permission to go home
-- To report the family
-- There is no need
+- To ask the hospital's permission
+- To report the family's delay
+- There is no need to call first
 ! Calling ahead shortens the fourth delay at the hospital.
 MCQ[16.8|N]: What happens after every referral?
 + The team reviews it: what went well, and what was slow
 - Nothing
-- The nurse is blamed
-- The register is closed
+- The nurse is asked to explain the delay
+- The woman's record at the center is closed
 ! The definition document asks for every referral to be reviewed, and the chain rehearsed.
 
 == jobaid | Job aid

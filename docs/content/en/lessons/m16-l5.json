@@ -51,15 +51,15 @@
 "ok": true
 },
 {
-"t": "A building contractor",
+"t": "A building contractor and an architect, for a plan and a price",
 "ok": false
 },
 {
-"t": "A supplier of equipment",
+"t": "A supplier of medical equipment, for a list of what is needed",
 "ok": false
 },
 {
-"t": "A journalist",
+"t": "A journalist and the local radio, to announce the project",
 "ok": false
 }
 ]
@@ -269,15 +269,15 @@
 "ok": true
 },
 {
-"t": "The organization's promises only",
+"t": "What the organization promises to the community and the Ministry, and nothing from them",
 "ok": false
 },
 {
-"t": "A list of the community's faults",
+"t": "What the community has failed to do in the past, and the penalty if it fails again",
 "ok": false
 },
 {
-"t": "Nothing specific",
+"t": "A general statement of goodwill between the partners, with no specific commitments",
 "ok": false
 }
 ]
@@ -295,15 +295,15 @@
 "ok": true
 },
 {
-"t": "The delivery room",
+"t": "The delivery room, with its bed, its light and its supplies",
 "ok": false
 },
 {
-"t": "The solar panels",
+"t": "The solar panels and the water supply for the health center",
 "ok": false
 },
 {
-"t": "The ambulance",
+"t": "The purchase of an ambulance and the hiring of its driver",
 "ok": false
 }
 ]
@@ -472,15 +472,15 @@
 "ok": true
 },
 {
-"t": "It has too little equipment",
+"t": "An organization by itself has too little equipment and too few trained staff to run a center",
 "ok": false
 },
 {
-"t": "It is against the law",
+"t": "The law in every country forbids an organization to open a health facility of its own",
 "ok": false
 },
 {
-"t": "It can",
+"t": "It can, if it has the funds, and the community and the Ministry will follow once it is open",
 "ok": false
 }
 ]
@@ -498,11 +498,11 @@
 "ok": true
 },
 {
-"t": "The nurses' salaries",
+"t": "The salaries of the nurses, and the medicines and supplies",
 "ok": false
 },
 {
-"t": "The hospital",
+"t": "The hospital to which women in danger are sent, and its staff",
 "ok": false
 },
 {
@@ -524,15 +524,15 @@
 "ok": true
 },
 {
-"t": "The land",
+"t": "The land and the labor for the building, and a committee to run it",
 "ok": false
 },
 {
-"t": "The birth attendants",
+"t": "The traditional birth attendants who bring women to the center",
 "ok": false
 },
 {
-"t": "The village assemblies",
+"t": "The village assemblies at which the center is discussed and agreed",
 "ok": false
 }
 ]
@@ -550,15 +550,15 @@
 "ok": true
 },
 {
-"t": "Men only",
+"t": "Men only, as heads of households",
 "ok": false
 },
 {
-"t": "Children only",
+"t": "Leaders and elders, and no one else",
 "ok": false
 },
 {
-"t": "Project staff only",
+"t": "Project staff and nurses, without families",
 "ok": false
 }
 ]
@@ -602,15 +602,15 @@
 "ok": true
 },
 {
-"t": "Attends the births",
+"t": "Attends the births with the nurse, hires and dismisses the staff, and sets their pay",
 "ok": false
 },
 {
-"t": "Pays the Ministry",
+"t": "Collects fees from families, pays the Ministry for its staff, and keeps the remainder",
 "ok": false
 },
 {
-"t": "Writes the Ministry's protocols",
+"t": "Writes the rules of clinical practice that the Ministry's nurses must follow at the center",
 "ok": false
 }
 ]
@@ -628,15 +628,15 @@
 "ok": true
 },
 {
-"t": "The name of the baby",
+"t": "Where the woman will give birth, and who will attend her",
 "ok": false
 },
 {
-"t": "The price of the building",
+"t": "How much the center cost, and who paid for each part of it",
 "ok": false
 },
 {
-"t": "The nurse's holiday",
+"t": "When the nurse is on leave, and who replaces her on those days",
 "ok": false
 }
 ]
@@ -654,15 +654,15 @@
 "ok": true
 },
 {
-"t": "The hospital paid",
+"t": "The hospital paid for the transport of every woman",
 "ok": false
 },
 {
-"t": "Families sold their land",
+"t": "Each family sold land or animals when the need came",
 "ok": false
 },
 {
-"t": "They did not",
+"t": "They did not. Families found the money themselves",
 "ok": false
 }
 ]
@@ -680,15 +680,15 @@
 "ok": true
 },
 {
-"t": "Build, equip, and open",
+"t": "Choose the site and build, equip the delivery room, and open the center to the villages",
 "ok": false
 },
 {
-"t": "Hire, pay, and report",
+"t": "Hire the nurses, agree their pay with the Ministry, and send the first report to the funder",
 "ok": false
 },
 {
-"t": "Wait, watch, and see",
+"t": "Wait for the Ministry to act, watch what the communities do, and see whether a center is needed",
 "ok": false
 }
 ]
@@ -735,15 +735,15 @@
 "ok": true
 },
 {
-"t": "Wait to see whether it passes",
+"t": "Wait for an hour to see whether the sign passes, and act only if it grows worse",
 "ok": false
 },
 {
-"t": "Send the family home",
+"t": "Tell the family what the sign means, and send them home to decide what to do",
 "ok": false
 },
 {
-"t": "Finish the paperwork first",
+"t": "Complete the referral form and the register first, and then call the hospital",
 "ok": false
 }
 ]
@@ -764,15 +764,15 @@
 "ok": true
 },
 {
-"t": "Hands them a form to sign at once",
+"t": "Hands them a form to sign at once, and returns to her other work",
 "ok": false
 },
 {
-"t": "Leaves the room",
+"t": "Leaves the room, so that the family can talk it over in private",
 "ok": false
 },
 {
-"t": "Calls the police",
+"t": "Tells the family that she will call the leaders or the police",
 "ok": false
 }
 ]
@@ -793,15 +793,15 @@
 "ok": true
 },
 {
-"t": "To ask permission to go home",
+"t": "To ask the hospital's permission",
 "ok": false
 },
 {
-"t": "To report the family",
+"t": "To report the family's delay",
 "ok": false
 },
 {
-"t": "There is no need",
+"t": "There is no need to call first",
 "ok": false
 }
 ]
@@ -826,11 +826,11 @@
 "ok": false
 },
 {
-"t": "The nurse is blamed",
+"t": "The nurse is asked to explain the delay",
 "ok": false
 },
 {
-"t": "The register is closed",
+"t": "The woman's record at the center is closed",
 "ok": false
 }
 ]

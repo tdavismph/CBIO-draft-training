@@ -52,15 +52,15 @@
 "ok": true
 },
 {
-"t": "The time on a dry day",
+"t": "The time on a dry day, since most days of the year are dry",
 "ok": false
 },
 {
-"t": "The distance in kilometers",
+"t": "The distance in kilometers, which does not change with seasons",
 "ok": false
 },
 {
-"t": "The average of the two",
+"t": "The average of the two, about an hour, to be fair to the post",
 "ok": false
 }
 ]
@@ -254,15 +254,15 @@
 "ok": true
 },
 {
-"t": "Met",
+"t": "Met, since staff say that it was",
 "ok": false
 },
 {
-"t": "Not met",
+"t": "Not met, since it cannot be shown",
 "ok": false
 },
 {
-"t": "Leave it blank",
+"t": "Nothing. She leaves the line blank",
 "ok": false
 }
 ]
@@ -280,15 +280,15 @@
 "ok": true
 },
 {
-"t": "An inspector from the capital, alone",
+"t": "An inspector from the capital, working alone",
 "ok": false
 },
 {
-"t": "The funder",
+"t": "The funder's officer, with the project manager",
 "ok": false
 },
 {
-"t": "The project's driver",
+"t": "The project's staff, without the facility's",
 "ok": false
 }
 ]
@@ -362,15 +362,15 @@
 "ok": true
 },
 {
-"t": "They should be ignored",
+"t": "They can be left out of the plan. Three villages are a small share of the area, and the post serves the rest well",
 "ok": false
 },
 {
-"t": "The women there should walk faster",
+"t": "The women there should set out sooner. With birth plans and earlier decisions, the post can serve them as it serves the others",
 "ok": false
 },
 {
-"t": "Nothing. The average distance is acceptable",
+"t": "Nothing changes. The average travel time for all the villages is acceptable, so the post can be counted as close enough for all",
 "ok": false
 }
 ]
@@ -388,15 +388,15 @@
 "ok": true
 },
 {
-"t": "Building a new hospital",
+"t": "Building a new hospital within reach of all the villages",
 "ok": false
 },
 {
-"t": "Buying an ambulance",
+"t": "Buying an ambulance and hiring a driver for night duty",
 "ok": false
 },
 {
-"t": "Adding a second nurse for night duty",
+"t": "Adding a second trained nurse to the post for night duty",
 "ok": false
 }
 ]
@@ -492,15 +492,15 @@
 "ok": true
 },
 {
-"t": "Who pays, who signs, who reports and who audits",
+"t": "Who pays for the facility, who signs for supplies, who reports to the district, and who audits it",
 "ok": false
 },
 {
-"t": "What staff earn, what they wear, where they live and when they retire",
+"t": "What the staff earn, what they wear at work, where they live, and when each of them is due to retire",
 "ok": false
 },
 {
-"t": "None in particular",
+"t": "None in particular. The assessor visits the facility and the villages, and writes down what she notices",
 "ok": false
 }
 ]
@@ -518,15 +518,15 @@
 "ok": true
 },
 {
-"t": "In kilometers on the map",
+"t": "In kilometers, measured on the map of the program area",
 "ok": false
 },
 {
-"t": "By the time on a dry day",
+"t": "In travel time, by the usual journey on a dry day",
 "ok": false
 },
 {
-"t": "By asking the driver to guess",
+"t": "In travel time, as estimated by the project's driver",
 "ok": false
 }
 ]
@@ -596,15 +596,15 @@
 "ok": true
 },
 {
-"t": "The family's wealth",
+"t": "The wealth of the woman's family",
 "ok": false
 },
 {
-"t": "The mother's schooling",
+"t": "The mother's years of schooling",
 "ok": false
 },
 {
-"t": "The season",
+"t": "The season in which she gave birth",
 "ok": false
 }
 ]
@@ -622,15 +622,15 @@
 "ok": true
 },
 {
-"t": "Good, bad or average",
+"t": "Good, average, or poor",
 "ok": false
 },
 {
-"t": "A, B or C",
+"t": "Grade A, grade B, or grade C",
 "ok": false
 },
 {
-"t": "True or false",
+"t": "True, false, or does not apply",
 "ok": false
 }
 ]
@@ -648,15 +648,15 @@
 "ok": true
 },
 {
-"t": "It is not checked",
+"t": "It is not checked, since staff know their own hours",
 "ok": false
 },
 {
-"t": "By asking the same staff again",
+"t": "By asking the same staff again on another day",
 "ok": false
 },
 {
-"t": "By reading the sign on the door",
+"t": "By reading the sign on the door and the register",
 "ok": false
 }
 ]
@@ -674,15 +674,15 @@
 "ok": true
 },
 {
-"t": "Staff wear a blue uniform",
+"t": "All staff wear a uniform that families can recognize",
 "ok": false
 },
 {
-"t": "Staff own a vehicle",
+"t": "Every member of staff owns a vehicle or a motorbike",
 "ok": false
 },
 {
-"t": "Staff are from the capital",
+"t": "Staff were trained in the capital, and not locally",
 "ok": false
 }
 ]
@@ -700,15 +700,15 @@
 "ok": true
 },
 {
-"t": "Never",
+"t": "Never. Once is enough",
 "ok": false
 },
 {
-"t": "Every ten years",
+"t": "Every ten years or so",
 "ok": false
 },
 {
-"t": "Every day",
+"t": "Each day, by the nurse",
 "ok": false
 }
 ]
@@ -726,15 +726,15 @@
 "ok": true
 },
 {
-"t": "Inside the facility",
+"t": "Inside the facility: its staff and its supplies",
 "ok": false
 },
 {
-"t": "In the registers",
+"t": "In the registers: births are not being recorded",
 "ok": false
 },
 {
-"t": "Nowhere",
+"t": "Nowhere. A fine facility will fill in time",
 "ok": false
 }
 ]
@@ -752,15 +752,15 @@
 "ok": true
 },
 {
-"t": "No one",
+"t": "No one, until they are final",
 "ok": false
 },
 {
-"t": "Only the funder",
+"t": "The funder, and no one else",
 "ok": false
 },
 {
-"t": "Only the project's staff",
+"t": "The project's own staff only",
 "ok": false
 }
 ]
@@ -778,15 +778,15 @@
 "ok": true
 },
 {
-"t": "To make the report longer",
+"t": "A table by village makes the report longer and more convincing",
 "ok": false
 },
 {
-"t": "Villages compete for prizes",
+"t": "Villages compete, and the one with the most births is rewarded",
 "ok": false
 },
 {
-"t": "There is no reason",
+"t": "There is no reason. The total tells the manager all she needs",
 "ok": false
 }
 ]

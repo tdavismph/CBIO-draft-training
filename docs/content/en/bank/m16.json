@@ -552,15 +552,15 @@
 "ok": true
 },
 {
-"t": "The woman pays a fee on arrival",
+"t": "The woman pays a small fee when she arrives",
 "ok": false
 },
 {
-"t": "The woman lies flat for every birth",
+"t": "The woman lies flat on a bed for every birth",
 "ok": false
 },
 {
-"t": "The woman is alone with the staff",
+"t": "The woman is alone with the trained staff",
 "ok": false
 }
 ],
@@ -583,15 +583,15 @@
 "ok": true
 },
 {
-"t": "Women do not want healthy babies",
+"t": "Women in those villages care less about the health of their babies than about custom",
 "ok": false
 },
 {
-"t": "They are too clean",
+"t": "Families distrust a building that is cleaner and better equipped than their own homes",
 "ok": false
 },
 {
-"t": "They are too quiet",
+"t": "Free care is thought to be poor care, and families prefer to pay a birth attendant",
 "ok": false
 }
 ],
@@ -614,15 +614,15 @@
 "ok": true
 },
 {
-"t": "To be examined without being asked",
+"t": "To be examined without being asked first",
 "ok": false
 },
 {
-"t": "To be held until she pays",
+"t": "To be kept at the facility until she pays",
 "ok": false
 },
 {
-"t": "To be cared for only if she is married",
+"t": "To be cared for if her husband consents",
 "ok": false
 }
 ],
@@ -645,15 +645,15 @@
 "ok": true
 },
 {
-"t": "The nurse who attended her",
+"t": "The nurse who attended her, before she leaves the room",
 "ok": false
 },
 {
-"t": "Her husband, in front of the staff",
+"t": "Her husband, in front of the staff, on the day of the birth",
 "ok": false
 },
 {
-"t": "No one",
+"t": "No one. Women will complain to the committee if they wish",
 "ok": false
 }
 ],
@@ -676,15 +676,15 @@
 "ok": true
 },
 {
-"t": "The funder",
+"t": "The funder, in its guidelines",
 "ok": false
 },
 {
-"t": "The staff alone",
+"t": "The health staff, by themselves",
 "ok": false
 },
 {
-"t": "A textbook",
+"t": "A textbook on care in childbirth",
 "ok": false
 }
 ],
@@ -707,11 +707,11 @@
 "ok": true
 },
 {
-"t": "A list of fees",
+"t": "A list of fees for each kind of birth",
 "ok": false
 },
 {
-"t": "A sign forbidding visitors",
+"t": "A sign that tells visitors to wait outside",
 "ok": false
 },
 {
@@ -738,15 +738,15 @@
 "ok": true
 },
 {
-"t": "She should be dismissed at once",
+"t": "Rudeness is a fault of character, and she should be dismissed at once, whatever her conditions of work",
 "ok": false
 },
 {
-"t": "Rudeness does not matter",
+"t": "Rudeness does not matter in a nurse who is skilled. What counts is whether she can manage a birth",
 "ok": false
 },
 {
-"t": "Women should bring their own supplies",
+"t": "Women should bring their own supplies and a companion, so that the nurse is under less strain",
 "ok": false
 }
 ],
@@ -769,15 +769,15 @@
 "ok": true
 },
 {
-"t": "To save on staff",
+"t": "To save the cost of a second nurse, since the birth attendant can do the same work without pay",
 "ok": false
 },
 {
-"t": "So that she can manage complications",
+"t": "So that she can manage complications at the center, where she has equipment she lacks at home",
 "ok": false
 },
 {
-"t": "There is no reason",
+"t": "There is no reason beyond courtesy. Her presence makes no difference to what families decide",
 "ok": false
 }
 ],
@@ -800,15 +800,15 @@
 "ok": true
 },
 {
-"t": "She stops all contact with pregnant women",
+"t": "From delivering alone at home to having no further contact with pregnant women or their families",
 "ok": false
 },
 {
-"t": "She becomes the nurse",
+"t": "From delivering alone at home to attending births at the center as a nurse, after a short course",
 "ok": false
 },
 {
-"t": "It does not change",
+"t": "It does not change. She delivers at home as before, and reports each birth to the center afterward",
 "ok": false
 }
 ],
@@ -831,15 +831,15 @@
 "ok": true
 },
 {
-"t": "The center takes it",
+"t": "The center collects it",
 "ok": false
 },
 {
-"t": "She must work without it",
+"t": "She gives up her fee",
 "ok": false
 },
 {
-"t": "The woman pays twice",
+"t": "The family pays it twice",
 "ok": false
 }
 ],
@@ -862,11 +862,11 @@
 "ok": true
 },
 {
-"t": "To perform operations",
+"t": "To carry out an operation when a labor does not advance",
 "ok": false
 },
 {
-"t": "To stop visiting pregnant women",
+"t": "To stop their visits to pregnant women in the villages",
 "ok": false
 },
 {
@@ -924,15 +924,15 @@
 "ok": true
 },
 {
-"t": "Who pays, who signs, who reports and who audits",
+"t": "Who pays for the facility, who signs for supplies, who reports to the district, and who audits it",
 "ok": false
 },
 {
-"t": "What staff earn, what they wear, where they live and when they retire",
+"t": "What the staff earn, what they wear at work, where they live, and when each of them is due to retire",
 "ok": false
 },
 {
-"t": "None in particular",
+"t": "None in particular. The assessor visits the facility and the villages, and writes down what she notices",
 "ok": false
 }
 ],
@@ -955,15 +955,15 @@
 "ok": true
 },
 {
-"t": "In kilometers on the map",
+"t": "In kilometers, measured on the map of the program area",
 "ok": false
 },
 {
-"t": "By the time on a dry day",
+"t": "In travel time, by the usual journey on a dry day",
 "ok": false
 },
 {
-"t": "By asking the driver to guess",
+"t": "In travel time, as estimated by the project's driver",
 "ok": false
 }
 ],
@@ -1048,15 +1048,15 @@
 "ok": true
 },
 {
-"t": "The family's wealth",
+"t": "The wealth of the woman's family",
 "ok": false
 },
 {
-"t": "The mother's schooling",
+"t": "The mother's years of schooling",
 "ok": false
 },
 {
-"t": "The season",
+"t": "The season in which she gave birth",
 "ok": false
 }
 ],
@@ -1079,15 +1079,15 @@
 "ok": true
 },
 {
-"t": "Good, bad or average",
+"t": "Good, average, or poor",
 "ok": false
 },
 {
-"t": "A, B or C",
+"t": "Grade A, grade B, or grade C",
 "ok": false
 },
 {
-"t": "True or false",
+"t": "True, false, or does not apply",
 "ok": false
 }
 ],
@@ -1110,15 +1110,15 @@
 "ok": true
 },
 {
-"t": "It is not checked",
+"t": "It is not checked, since staff know their own hours",
 "ok": false
 },
 {
-"t": "By asking the same staff again",
+"t": "By asking the same staff again on another day",
 "ok": false
 },
 {
-"t": "By reading the sign on the door",
+"t": "By reading the sign on the door and the register",
 "ok": false
 }
 ],
@@ -1141,15 +1141,15 @@
 "ok": true
 },
 {
-"t": "Staff wear a blue uniform",
+"t": "All staff wear a uniform that families can recognize",
 "ok": false
 },
 {
-"t": "Staff own a vehicle",
+"t": "Every member of staff owns a vehicle or a motorbike",
 "ok": false
 },
 {
-"t": "Staff are from the capital",
+"t": "Staff were trained in the capital, and not locally",
 "ok": false
 }
 ],
@@ -1172,15 +1172,15 @@
 "ok": true
 },
 {
-"t": "Never",
+"t": "Never. Once is enough",
 "ok": false
 },
 {
-"t": "Every ten years",
+"t": "Every ten years or so",
 "ok": false
 },
 {
-"t": "Every day",
+"t": "Each day, by the nurse",
 "ok": false
 }
 ],
@@ -1203,15 +1203,15 @@
 "ok": true
 },
 {
-"t": "Inside the facility",
+"t": "Inside the facility: its staff and its supplies",
 "ok": false
 },
 {
-"t": "In the registers",
+"t": "In the registers: births are not being recorded",
 "ok": false
 },
 {
-"t": "Nowhere",
+"t": "Nowhere. A fine facility will fill in time",
 "ok": false
 }
 ],
@@ -1234,15 +1234,15 @@
 "ok": true
 },
 {
-"t": "No one",
+"t": "No one, until they are final",
 "ok": false
 },
 {
-"t": "Only the funder",
+"t": "The funder, and no one else",
 "ok": false
 },
 {
-"t": "Only the project's staff",
+"t": "The project's own staff only",
 "ok": false
 }
 ],
@@ -1265,15 +1265,15 @@
 "ok": true
 },
 {
-"t": "To make the report longer",
+"t": "A table by village makes the report longer and more convincing",
 "ok": false
 },
 {
-"t": "Villages compete for prizes",
+"t": "Villages compete, and the one with the most births is rewarded",
 "ok": false
 },
 {
-"t": "There is no reason",
+"t": "There is no reason. The total tells the manager all she needs",
 "ok": false
 }
 ],
@@ -1296,15 +1296,15 @@
 "ok": true
 },
 {
-"t": "It is built of concrete",
+"t": "It is built of concrete and brick, to a plan that the Ministry has approved",
 "ok": false
 },
 {
-"t": "It has an operating room",
+"t": "It has an operating room and a doctor, so that no woman need be sent on",
 "ok": false
 },
 {
-"t": "It is run by a foreign organization",
+"t": "It is managed by an outside organization that has experience of birth care",
 "ok": false
 }
 ],
@@ -1327,15 +1327,15 @@
 "ok": true
 },
 {
-"t": "The funder",
+"t": "The funder that paid for it",
 "ok": false
 },
 {
-"t": "The nurses",
+"t": "The nurses who work in it",
 "ok": false
 },
 {
-"t": "A private company",
+"t": "The Ministry of Health",
 "ok": false
 }
 ],
@@ -1358,15 +1358,15 @@
 "ok": true
 },
 {
-"t": "An empty field",
+"t": "An empty plot of land that the leaders of the communities have offered",
 "ok": false
 },
 {
-"t": "A hospital in the capital",
+"t": "A hospital in the district capital that already has an operating room",
 "ok": false
 },
 {
-"t": "A private house",
+"t": "The house of a traditional birth attendant whom the families trust",
 "ok": false
 }
 ],
@@ -1389,15 +1389,15 @@
 "ok": true
 },
 {
-"t": "It needs no change",
+"t": "The building is already there, so nothing in it needs to change",
 "ok": false
 },
 {
-"t": "It needs no community",
+"t": "The Ministry owns it, so the communities need not be involved",
 "ok": false
 },
 {
-"t": "It is always closer",
+"t": "A Ministry clinic is always closer to the villages than a new site",
 "ok": false
 }
 ],
@@ -1420,15 +1420,15 @@
 "ok": true
 },
 {
-"t": "Installing a solar panel",
+"t": "Installing solar panels and a water supply for the delivery room",
 "ok": false
 },
 {
-"t": "Finding nurses for the day shift",
+"t": "Finding trained nurses who are willing to work the day shift",
 "ok": false
 },
 {
-"t": "Finding the clinic",
+"t": "Finding a clinic that the Ministry is willing to have upgraded",
 "ok": false
 }
 ],
@@ -1451,15 +1451,15 @@
 "ok": true
 },
 {
-"t": "Upgrading a clinic that is three hours away",
+"t": "Upgrading a Ministry clinic that is three hours away",
 "ok": false
 },
 {
-"t": "Doing nothing",
+"t": "Doing nothing until the Ministry builds a clinic",
 "ok": false
 },
 {
-"t": "Telling women to walk to the hospital",
+"t": "Telling women to stay near the hospital",
 "ok": false
 }
 ],
@@ -1513,15 +1513,15 @@
 "ok": true
 },
 {
-"t": "Build quickly and persuade them later",
+"t": "Build quickly while the funds are there, and persuade the communities and the Ministry afterward",
 "ok": false
 },
 {
-"t": "Abandon the area",
+"t": "Abandon the area, and choose another where the communities and the Ministry are already willing",
 "ok": false
 },
 {
-"t": "Pay the leaders to agree",
+"t": "Offer the leaders and the district officers a payment or a post at the center if they will agree",
 "ok": false
 }
 ],
@@ -1575,15 +1575,15 @@
 "ok": true
 },
 {
-"t": "None",
+"t": "About one in sixty",
 "ok": false
 },
 {
-"t": "All of them",
+"t": "About one in two",
 "ok": false
 },
 {
-"t": "Nine in ten",
+"t": "About nine in ten",
 "ok": false
 }
 ],
@@ -1606,15 +1606,15 @@
 "ok": true
 },
 {
-"t": "Only the size of the plot",
+"t": "Only the size of the plot, and whether the land is flat and dry",
 "ok": false
 },
 {
-"t": "Only how many people live within a day's walk",
+"t": "Only the number of people who live within a day's walk of it",
 "ok": false
 },
 {
-"t": "The price of land only",
+"t": "Only the price of the land and of the building materials",
 "ok": false
 }
 ],
@@ -1637,15 +1637,15 @@
 "ok": true
 },
 {
-"t": "The building is too small",
+"t": "The building is too small for the Ministry",
 "ok": false
 },
 {
-"t": "The community failed",
+"t": "The community failed to find its own staff",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Staff always follow a building",
 "ok": false
 }
 ],
@@ -1668,15 +1668,15 @@
 "ok": true
 },
 {
-"t": "It has too little equipment",
+"t": "An organization by itself has too little equipment and too few trained staff to run a center",
 "ok": false
 },
 {
-"t": "It is against the law",
+"t": "The law in every country forbids an organization to open a health facility of its own",
 "ok": false
 },
 {
-"t": "It can",
+"t": "It can, if it has the funds, and the community and the Ministry will follow once it is open",
 "ok": false
 }
 ],
@@ -1699,11 +1699,11 @@
 "ok": true
 },
 {
-"t": "The nurses' salaries",
+"t": "The salaries of the nurses, and the medicines and supplies",
 "ok": false
 },
 {
-"t": "The hospital",
+"t": "The hospital to which women in danger are sent, and its staff",
 "ok": false
 },
 {
@@ -1730,15 +1730,15 @@
 "ok": true
 },
 {
-"t": "The land",
+"t": "The land and the labor for the building, and a committee to run it",
 "ok": false
 },
 {
-"t": "The birth attendants",
+"t": "The traditional birth attendants who bring women to the center",
 "ok": false
 },
 {
-"t": "The village assemblies",
+"t": "The village assemblies at which the center is discussed and agreed",
 "ok": false
 }
 ],
@@ -1761,15 +1761,15 @@
 "ok": true
 },
 {
-"t": "Men only",
+"t": "Men only, as heads of households",
 "ok": false
 },
 {
-"t": "Children only",
+"t": "Leaders and elders, and no one else",
 "ok": false
 },
 {
-"t": "Project staff only",
+"t": "Project staff and nurses, without families",
 "ok": false
 }
 ],
@@ -1823,15 +1823,15 @@
 "ok": true
 },
 {
-"t": "Attends the births",
+"t": "Attends the births with the nurse, hires and dismisses the staff, and sets their pay",
 "ok": false
 },
 {
-"t": "Pays the Ministry",
+"t": "Collects fees from families, pays the Ministry for its staff, and keeps the remainder",
 "ok": false
 },
 {
-"t": "Writes the Ministry's protocols",
+"t": "Writes the rules of clinical practice that the Ministry's nurses must follow at the center",
 "ok": false
 }
 ],
@@ -1854,15 +1854,15 @@
 "ok": true
 },
 {
-"t": "The name of the baby",
+"t": "Where the woman will give birth, and who will attend her",
 "ok": false
 },
 {
-"t": "The price of the building",
+"t": "How much the center cost, and who paid for each part of it",
 "ok": false
 },
 {
-"t": "The nurse's holiday",
+"t": "When the nurse is on leave, and who replaces her on those days",
 "ok": false
 }
 ],
@@ -1885,15 +1885,15 @@
 "ok": true
 },
 {
-"t": "The hospital paid",
+"t": "The hospital paid for the transport of every woman",
 "ok": false
 },
 {
-"t": "Families sold their land",
+"t": "Each family sold land or animals when the need came",
 "ok": false
 },
 {
-"t": "They did not",
+"t": "They did not. Families found the money themselves",
 "ok": false
 }
 ],
@@ -1916,15 +1916,15 @@
 "ok": true
 },
 {
-"t": "Build, equip, and open",
+"t": "Choose the site and build, equip the delivery room, and open the center to the villages",
 "ok": false
 },
 {
-"t": "Hire, pay, and report",
+"t": "Hire the nurses, agree their pay with the Ministry, and send the first report to the funder",
 "ok": false
 },
 {
-"t": "Wait, watch, and see",
+"t": "Wait for the Ministry to act, watch what the communities do, and see whether a center is needed",
 "ok": false
 }
 ],
@@ -1982,15 +1982,15 @@
 "ok": true
 },
 {
-"t": "Wait to see whether it passes",
+"t": "Wait for an hour to see whether the sign passes, and act only if it grows worse",
 "ok": false
 },
 {
-"t": "Send the family home",
+"t": "Tell the family what the sign means, and send them home to decide what to do",
 "ok": false
 },
 {
-"t": "Finish the paperwork first",
+"t": "Complete the referral form and the register first, and then call the hospital",
 "ok": false
 }
 ],
@@ -2013,15 +2013,15 @@
 "ok": true
 },
 {
-"t": "Hands them a form to sign at once",
+"t": "Hands them a form to sign at once, and returns to her other work",
 "ok": false
 },
 {
-"t": "Leaves the room",
+"t": "Leaves the room, so that the family can talk it over in private",
 "ok": false
 },
 {
-"t": "Calls the police",
+"t": "Tells the family that she will call the leaders or the police",
 "ok": false
 }
 ],
@@ -2044,15 +2044,15 @@
 "ok": true
 },
 {
-"t": "To ask permission to go home",
+"t": "To ask the hospital's permission",
 "ok": false
 },
 {
-"t": "To report the family",
+"t": "To report the family's delay",
 "ok": false
 },
 {
-"t": "There is no need",
+"t": "There is no need to call first",
 "ok": false
 }
 ],
@@ -2079,11 +2079,11 @@
 "ok": false
 },
 {
-"t": "The nurse is blamed",
+"t": "The nurse is asked to explain the delay",
 "ok": false
 },
 {
-"t": "The register is closed",
+"t": "The woman's record at the center is closed",
 "ok": false
 }
 ],

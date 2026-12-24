@@ -310,7 +310,7 @@
 "ok": false
 },
 {
-"t": "To train doctors",
+"t": "To train new midwives",
 "ok": false
 }
 ]
@@ -328,15 +328,15 @@
 "ok": true
 },
 {
-"t": "10 percent, against 90 percent",
+"t": "About 10 percent, against about 90 percent",
 "ok": false
 },
 {
-"t": "The same in both",
+"t": "About 50 percent in both groups",
 "ok": false
 },
 {
-"t": "None in either",
+"t": "About 95 percent, against about 5 percent",
 "ok": false
 }
 ]
@@ -468,15 +468,15 @@
 "ok": true
 },
 {
-"t": "It is built of concrete",
+"t": "It is built of concrete and brick, to a plan that the Ministry has approved",
 "ok": false
 },
 {
-"t": "It has an operating room",
+"t": "It has an operating room and a doctor, so that no woman need be sent on",
 "ok": false
 },
 {
-"t": "It is run by a foreign organization",
+"t": "It is managed by an outside organization that has experience of birth care",
 "ok": false
 }
 ]
@@ -494,15 +494,15 @@
 "ok": true
 },
 {
-"t": "The funder",
+"t": "The funder that paid for it",
 "ok": false
 },
 {
-"t": "The nurses",
+"t": "The nurses who work in it",
 "ok": false
 },
 {
-"t": "A private company",
+"t": "The Ministry of Health",
 "ok": false
 }
 ]
@@ -520,15 +520,15 @@
 "ok": true
 },
 {
-"t": "An empty field",
+"t": "An empty plot of land that the leaders of the communities have offered",
 "ok": false
 },
 {
-"t": "A hospital in the capital",
+"t": "A hospital in the district capital that already has an operating room",
 "ok": false
 },
 {
-"t": "A private house",
+"t": "The house of a traditional birth attendant whom the families trust",
 "ok": false
 }
 ]
@@ -546,15 +546,15 @@
 "ok": true
 },
 {
-"t": "It needs no change",
+"t": "The building is already there, so nothing in it needs to change",
 "ok": false
 },
 {
-"t": "It needs no community",
+"t": "The Ministry owns it, so the communities need not be involved",
 "ok": false
 },
 {
-"t": "It is always closer",
+"t": "A Ministry clinic is always closer to the villages than a new site",
 "ok": false
 }
 ]
@@ -572,15 +572,15 @@
 "ok": true
 },
 {
-"t": "Installing a solar panel",
+"t": "Installing solar panels and a water supply for the delivery room",
 "ok": false
 },
 {
-"t": "Finding nurses for the day shift",
+"t": "Finding trained nurses who are willing to work the day shift",
 "ok": false
 },
 {
-"t": "Finding the clinic",
+"t": "Finding a clinic that the Ministry is willing to have upgraded",
 "ok": false
 }
 ]
@@ -598,15 +598,15 @@
 "ok": true
 },
 {
-"t": "Upgrading a clinic that is three hours away",
+"t": "Upgrading a Ministry clinic that is three hours away",
 "ok": false
 },
 {
-"t": "Doing nothing",
+"t": "Doing nothing until the Ministry builds a clinic",
 "ok": false
 },
 {
-"t": "Telling women to walk to the hospital",
+"t": "Telling women to stay near the hospital",
 "ok": false
 }
 ]
@@ -650,15 +650,15 @@
 "ok": true
 },
 {
-"t": "Build quickly and persuade them later",
+"t": "Build quickly while the funds are there, and persuade the communities and the Ministry afterward",
 "ok": false
 },
 {
-"t": "Abandon the area",
+"t": "Abandon the area, and choose another where the communities and the Ministry are already willing",
 "ok": false
 },
 {
-"t": "Pay the leaders to agree",
+"t": "Offer the leaders and the district officers a payment or a post at the center if they will agree",
 "ok": false
 }
 ]
@@ -702,15 +702,15 @@
 "ok": true
 },
 {
-"t": "None",
+"t": "About one in sixty",
 "ok": false
 },
 {
-"t": "All of them",
+"t": "About one in two",
 "ok": false
 },
 {
-"t": "Nine in ten",
+"t": "About nine in ten",
 "ok": false
 }
 ]
@@ -728,15 +728,15 @@
 "ok": true
 },
 {
-"t": "Only the size of the plot",
+"t": "Only the size of the plot, and whether the land is flat and dry",
 "ok": false
 },
 {
-"t": "Only how many people live within a day's walk",
+"t": "Only the number of people who live within a day's walk of it",
 "ok": false
 },
 {
-"t": "The price of land only",
+"t": "Only the price of the land and of the building materials",
 "ok": false
 }
 ]
@@ -754,15 +754,15 @@
 "ok": true
 },
 {
-"t": "The building is too small",
+"t": "The building is too small for the Ministry",
 "ok": false
 },
 {
-"t": "The community failed",
+"t": "The community failed to find its own staff",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing. Staff always follow a building",
 "ok": false
 }
 ]
