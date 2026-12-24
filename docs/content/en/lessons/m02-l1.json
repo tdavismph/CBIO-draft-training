@@ -322,28 +322,20 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "2.2"
 ],
 "q": "What did the 1980 review of ten programs conclude about taking basic services to every household?",
 "why": "This is the usual size of effect Dr. Perry cites from the review by Gwatkin, Wilcox and Wray.",
-"opts": [
+"fields": [
 {
-"t": "It can reduce under-five mortality by a third to a half in three to five years",
-"ok": true
-},
-{
-"t": "It has no measurable effect on the deaths of children under five",
-"ok": false
-},
-{
-"t": "It can end nearly all deaths of children under five within one year",
-"ok": false
-},
-{
-"t": "It reduces under-five mortality only where a hospital is close by",
-"ok": false
+"pre": "It can reduce under-five mortality by a third to a",
+"post": "in three to five years.",
+"ans": [
+"half"
+],
+"why": ""
 }
 ]
 },
@@ -374,28 +366,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "2.1"
 ],
 "q": "Which project reported, as of 2018, no maternal death in more than ten years and an infant mortality rate of 3 per 1,000 live births?",
 "why": "Montero's program has run for more than three decades and came to be funded locally. Its priorities then moved to high blood pressure.",
-"opts": [
+"fields": [
 {
-"t": "Montero, Bolivia",
-"ok": true
-},
-{
-"t": "Nimba County, Liberia",
-"ok": false
-},
-{
-"t": "Gaza, Mozambique",
-"ok": false
-},
-{
-"t": "Kisii County, Kenya",
-"ok": false
+"pre": "The project in",
+"post": ", Bolivia.",
+"ans": [
+"Montero"
+],
+"why": ""
 }
 ]
 },

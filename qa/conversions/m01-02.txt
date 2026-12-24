@@ -1,0 +1,58 @@
+@ m01-l1
+B 1: ___ household in the program area is listed and takes part. = every / each / all
+M 2,4: Match each term to its meaning in CBIO.
+Census-based => Every household in the program area is listed and takes part
+Impact-oriented => The program checks whether the health of its population has improved
+Epidemiological priorities => The most frequent, serious, preventable or treatable conditions in the local population
+Community priorities => The problems that community members themselves name
+Program priorities => A combination of the other two kinds of priority
+! The name CBIO holds the first two ideas. The three kinds of priority come from Dr. John Wyon: what the local data show, what the community names, and the program's own list, which combines them.
+B 7: The first step is building a relationship of ___ between the program and the community. = trust
+
+@ m01-l2
+B 3: The upper limit is ___ households for one volunteer. = 15
+B 5: About three to ___ hours a week. = 4
+M 2,6: Match each part of CBIO+ to what it does.
+Care Group => Volunteers learn one lesson with a paid worker, then teach it to their neighbors at home
+Community birthing center => A place close to home to give birth with trained staff, with quick referral if there is danger
+CBIO foundation => Lists every household, keeps the registers and follows each family with home visits
+Traditional birth attendant => Comes with the woman and takes part in the birth beside the trained staff
+! The foundation finds and follows every household. Care Groups carry lessons into every home. The birthing center gives skilled care at birth, with the traditional birth attendant welcome beside the staff.
+
+@ m01-l3
+B 1: CBIO is community-___ public health. = oriented / orientated
+M 5: Match each level of result to its example.
+Services counted => The number of home visits made last month
+Coverage => The share of all children in the area who are fully vaccinated
+Impact => Deaths of children under five for every 1,000 live births
+! Counting services shows effort. Coverage shows how much of the whole population was reached. Impact shows whether health itself changed.
++ s10 FLIP[1.1]: Recall Module 1. Say each answer aloud before you turn the card.
+What does "census-based" mean? => Every household in the program area is listed and takes part => Not a sample, and not only the people who come for services.
+What does the "plus" in CBIO+ add? => Care Groups and community birthing centers => They are added to the CBIO foundation of census, registers and home visits.
+What is the first step of the CBIO cycle? => Building trust between the program and the community => The census, the diagnosis and the plan all depend on it.
+What is the largest number of households for one Care Group Volunteer? => 15 => The course teaches about 8 to 15, with 15 as the upper limit.
++ s10 POLL: How well could you explain CBIO+ to a colleague today?
+- Not yet => Go through the three lessons of this module again. Listen to the voice and read the words together.
+- With my notes open => Use the job aid for this module as your notes. Then try once with the job aid closed.
+- In my own words => Explain CBIO+ to one colleague this week. Ask which part was not clear, and look at that part again.
+- With examples from my own area => Write down two examples from your area and bring them to the team study session.
+- Well enough to teach it => Offer to lead the team study session for this module. The study guide is with the printable materials.
+
+@ m02-l1
+B 1: It can reduce under-five mortality by a third to a ___ in three to five years. = half
+B 3: The project in ___, Bolivia. = Montero
+
+@ m02-l2
+B 7: As a ___ birth and a death. = live
+B 8: A claim about a program's effect is reasonable and fits the other evidence, but it is not proved. What is this quality called? || It is called ___. = plausibility / plausible
++ s11 FLIP[2.5]: Recall Module 2. Say each answer aloud before you turn the card.
+What do Matlab, BRAC, Ethiopia's health extension program and CBIO have in common? => Health workers visit every home on a regular round => That is why they are used as evidence for home visiting at scale.
+Mortality fell in a program area. Is that proof that the program caused the fall? => No => Deaths may be falling everywhere, other things may have changed, or the counting may have changed.
+What does coverage tell you that a count of services does not? => How much of the whole population was reached => A count of services shows effort only.
+A result was "estimated with the Lives Saved Tool". What does that mean? => It is an estimate worked out from coverage data => It is not a count of deaths.
++ s11 POLL: How ready are you to judge a claim that a program reduced deaths?
+- Not yet => Go back to the slide on the four ways to make a claim believable, and read it with the job aid beside you.
+- I know what to ask => Write the questions you would ask on a card, and keep it with your reports.
+- I could check one report => Take one report from your own organization and test its main claim this week.
+- I could explain it to my team => Use the team study guide for this module at your next meeting.
+- I could teach it => Offer to lead the session, and ask each person to bring one claim to test.

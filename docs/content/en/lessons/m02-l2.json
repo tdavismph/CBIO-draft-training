@@ -372,6 +372,56 @@
 "text": "You accepted the limits of small numbers. You explained that each death counted and reviewed shows who is missed and why. And you named how you would make a claim believable: comparison with wider trends, matching coverage, a second method, and open reporting."
 }
 }
+},
+{
+"type": "flip",
+"comp": [
+"2.5"
+],
+"q": "Recall Module 2. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What do Matlab, BRAC, Ethiopia's health extension program and CBIO have in common?",
+"Health workers visit every home on a regular round",
+"That is why they are used as evidence for home visiting at scale."
+],
+[
+"Mortality fell in a program area. Is that proof that the program caused the fall?",
+"No",
+"Deaths may be falling everywhere, other things may have changed, or the counting may have changed."
+],
+[
+"What does coverage tell you that a count of services does not?",
+"How much of the whole population was reached",
+"A count of services shows effort only."
+],
+[
+"A result was \"estimated with the Lives Saved Tool\". What does that mean?",
+"It is an estimate worked out from coverage data",
+"It is not a count of deaths."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How ready are you to judge a claim that a program reduced deaths?",
+"why": "",
+"levels": [
+"Not yet",
+"I know what to ask",
+"I could check one report",
+"I could explain it to my team",
+"I could teach it"
+],
+"tips": [
+"Go back to the slide on the four ways to make a claim believable, and read it with the job aid beside you.",
+"Write the questions you would ask on a card, and keep it with your reports.",
+"Take one report from your own organization and test its main claim this week.",
+"Use the team study guide for this module at your next meeting.",
+"Offer to lead the session, and ask each person to bring one claim to test."
+]
 }
 ],
 "nar": "This practice is for managers. A donor's adviser doubts that your project should spend effort on registering deaths. Choose your answers. If one does not work out, go back and try another."
@@ -576,54 +626,39 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "2.5"
 ],
 "q": "A baby breathed for a minute after birth and then died. For mortality rates, how must this be recorded?",
 "why": "A baby who moved or breathed after birth was born alive. Rates are based on live births, so telling live births from stillbirths matters.",
-"opts": [
+"fields": [
 {
-"t": "As a live birth and a death",
-"ok": true
-},
-{
-"t": "As a stillbirth",
-"ok": false
-},
-{
-"t": "As neither a birth nor a death",
-"ok": false
-},
-{
-"t": "As a miscarriage",
-"ok": false
+"pre": "As a",
+"post": "birth and a death.",
+"ans": [
+"live"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "2.5"
 ],
-"q": "What does \"plausibility\" mean when judging a program's effect on deaths?",
+"q": "A claim about a program's effect is reasonable and fits the other evidence, but it is not proved. What is this quality called?",
 "why": "Dr. Perry says programs can rarely prove their effect. They can make it plausible with comparisons, coverage data and careful counting.",
-"opts": [
+"fields": [
 {
-"t": "The claim is reasonable and fits the other evidence, though it is not proved",
-"ok": true
-},
-{
-"t": "The claim has been proved by a trial with a comparison area",
-"ok": false
-},
-{
-"t": "The claim was made by a senior and experienced person",
-"ok": false
-},
-{
-"t": "The claim is supported by one year with very good results",
-"ok": false
+"pre": "It is called",
+"post": ".",
+"ans": [
+"plausibility",
+"plausible"
+],
+"why": ""
 }
 ]
 },

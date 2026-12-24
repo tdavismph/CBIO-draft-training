@@ -297,6 +297,7 @@ ACT.budget = (a, cb, o = {}) => {
   return box;
 };
 const renderAct = (a, cb, o) => (ACT[a.type] || ACT.mcq)(a, cb, o);
+window.__cbioTest = { blankOK, normAns };   // read by qa/check_blanks.mjs; changes nothing in the course
 
 /* ---------- drawing items from a bank ---------- */
 function drawItems(items, n, avoid) {

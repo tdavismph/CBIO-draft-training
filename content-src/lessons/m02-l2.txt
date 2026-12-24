@@ -144,6 +144,17 @@ SCEN[2.6|M]: The adviser's doubt
 > Say that you will compare with district and national trends, show the coverage changes that fit the fall, check the count with a second method if you can, and report the limits openly. -> b2
 # b1 (bad): This gives up the argument. :: A claim that is not defended will not be believed.
 # b2 (good): The adviser supports the plan. :: You accepted the limits of small numbers. You explained that each death counted and reviewed shows who is missed and why. And you named how you would make a claim believable: comparison with wider trends, matching coverage, a second method, and open reporting.
+FLIP[2.5]: Recall Module 2. Say each answer aloud before you turn the card.
+What do Matlab, BRAC, Ethiopia's health extension program and CBIO have in common? => Health workers visit every home on a regular round => That is why they are used as evidence for home visiting at scale.
+Mortality fell in a program area. Is that proof that the program caused the fall? => No => Deaths may be falling everywhere, other things may have changed, or the counting may have changed.
+What does coverage tell you that a count of services does not? => How much of the whole population was reached => A count of services shows effort only.
+A result was "estimated with the Lives Saved Tool". What does that mean? => It is an estimate worked out from coverage data => It is not a count of deaths.
+POLL: How ready are you to judge a claim that a program reduced deaths?
+- Not yet => Go back to the slide on the four ways to make a claim believable, and read it with the job aid beside you.
+- I know what to ask => Write the questions you would ask on a card, and keep it with your reports.
+- I could check one report => Take one report from your own organization and test its main claim this week.
+- I could explain it to my team => Use the team study guide for this module at your next meeting.
+- I could teach it => Offer to lead the session, and ask each person to bring one claim to test.
 
 == whatif | What if?
 V: icon | question
@@ -197,18 +208,12 @@ MCQ[2.5]: Which of these is one of the four ways to make a claim about mortality
 - Using a different way of counting the deaths in each year
 ! The four ways are: a similar comparison area, local and national trends, matching services and coverage, and your own rates and causes over time.
 
-MCQ[2.5]: A baby breathed for a minute after birth and then died. For mortality rates, how must this be recorded?
-+ As a live birth and a death
-- As a stillbirth
-- As neither a birth nor a death
-- As a miscarriage
+BLANK[2.5]: A baby breathed for a minute after birth and then died. For mortality rates, how must this be recorded?
+? As a ___ birth and a death. = live
 ! A baby who moved or breathed after birth was born alive. Rates are based on live births, so telling live births from stillbirths matters.
 
-MCQ[2.5]: What does "plausibility" mean when judging a program's effect on deaths?
-+ The claim is reasonable and fits the other evidence, though it is not proved
-- The claim has been proved by a trial with a comparison area
-- The claim was made by a senior and experienced person
-- The claim is supported by one year with very good results
+BLANK[2.5]: A claim about a program's effect is reasonable and fits the other evidence, but it is not proved. What is this quality called?
+? It is called ___. = plausibility / plausible
 ! Dr. Perry says programs can rarely prove their effect. They can make it plausible with comparisons, coverage data and careful counting.
 
 MCQ[2.6|M]: Which is a sound reason for a project to measure deaths?

@@ -305,54 +305,46 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "1.4"
 ],
-"q": "What is a Care Group?",
-"why": "Volunteers, mostly mothers, meet to learn a lesson and then teach it to the households near them.",
-"opts": [
-{
-"t": "A group of volunteers who learn one lesson with a paid worker and then teach it to their neighbors at home",
-"ok": true
-},
-{
-"t": "A group of sick children who are cared for together at a clinic by nurses and their own mothers",
-"ok": false
-},
-{
-"t": "A committee of community leaders who meet each month with a paid worker to manage the health facility",
-"ok": false
-},
-{
-"t": "A team of paid nurses who visit each home together after a birth to care for the mother and the baby",
-"ok": false
-}
+"q": "Match each part of CBIO+ to what it does.",
+"why": "The foundation finds and follows every household. Care Groups carry lessons into every home. The birthing center gives skilled care at birth, with the traditional birth attendant welcome beside the staff.",
+"pairs": [
+[
+"Care Group",
+"Volunteers learn one lesson with a paid worker, then teach it to their neighbors at home"
+],
+[
+"Community birthing center",
+"A place close to home to give birth with trained staff, with quick referral if there is danger"
+],
+[
+"CBIO foundation",
+"Lists every household, keeps the registers and follows each family with home visits"
+],
+[
+"Traditional birth attendant",
+"Comes with the woman and takes part in the birth beside the trained staff"
+]
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.4"
 ],
 "q": "About how many households does this course teach for one Care Group Volunteer?",
 "why": "A volunteer with about 8 to 15 nearby households can visit them in a few hours a week. Fifteen is the ceiling.",
-"opts": [
+"fields": [
 {
-"t": "About 8 to 15, with 15 as the upper limit",
-"ok": true
-},
-{
-"t": "About 30 to 40",
-"ok": false
-},
-{
-"t": "Exactly 100",
-"ok": false
-},
-{
-"t": "As many as the volunteer is willing to take",
-"ok": false
+"pre": "The upper limit is",
+"post": "households for one volunteer.",
+"ans": [
+"15"
+],
+"why": ""
 }
 ]
 },
@@ -383,54 +375,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.4"
 ],
 "q": "According to Dr. Perry, about how much time does a Care Group Volunteer generally give?",
 "why": "He says three to four hours a week is a reasonable request of a volunteer, and that work of eight hours or more a week should be paid.",
-"opts": [
+"fields": [
 {
-"t": "Three to four hours a week",
-"ok": true
-},
-{
-"t": "Eight to ten hours a week",
-"ok": false
-},
-{
-"t": "Two full days a week",
-"ok": false
-},
-{
-"t": "One to two hours a month",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"1.4"
+"pre": "About three to",
+"post": "hours a week.",
+"ans": [
+"4"
 ],
-"q": "What is the main purpose of a community birthing center?",
-"why": "A community birthing center is near the community, attends normal births, and refers complications. A maternity waiting home, beside a hospital, is a different thing.",
-"opts": [
-{
-"t": "To give women a place close to home to give birth with trained staff, with quick referral if there is danger",
-"ok": true
-},
-{
-"t": "To house pregnant women beside a hospital for the last weeks before the birth, far from their families",
-"ok": false
-},
-{
-"t": "To train traditional birth attendants, so that they can attend births at home more safely than before",
-"ok": false
-},
-{
-"t": "To replace the district hospital for the villages near it, including for births that need an operation",
-"ok": false
+"why": ""
 }
 ]
 },

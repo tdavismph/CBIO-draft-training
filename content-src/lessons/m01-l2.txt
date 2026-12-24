@@ -139,18 +139,15 @@ MCQ[1.4]: What does the "plus" in CBIO+ add to the CBIO foundation?
 - Paid volunteers and school health clubs
 ! Dr. Perry defines CBIO+ as CBIO with two parts added: Care Groups and local birthing centers.
 
-MCQ[1.4]: What is a Care Group?
-+ A group of volunteers who learn one lesson with a paid worker and then teach it to their neighbors at home
-- A group of sick children who are cared for together at a clinic by nurses and their own mothers
-- A committee of community leaders who meet each month with a paid worker to manage the health facility
-- A team of paid nurses who visit each home together after a birth to care for the mother and the baby
-! Volunteers, mostly mothers, meet to learn a lesson and then teach it to the households near them.
+MATCH[1.4]: Match each part of CBIO+ to what it does.
+Care Group => Volunteers learn one lesson with a paid worker, then teach it to their neighbors at home
+Community birthing center => A place close to home to give birth with trained staff, with quick referral if there is danger
+CBIO foundation => Lists every household, keeps the registers and follows each family with home visits
+Traditional birth attendant => Comes with the woman and takes part in the birth beside the trained staff
+! The foundation finds and follows every household. Care Groups carry lessons into every home. The birthing center gives skilled care at birth, with the traditional birth attendant welcome beside the staff.
 
-MCQ[1.4]: About how many households does this course teach for one Care Group Volunteer?
-+ About 8 to 15, with 15 as the upper limit
-- About 30 to 40
-- Exactly 100
-- As many as the volunteer is willing to take
+BLANK[1.4]: About how many households does this course teach for one Care Group Volunteer?
+? The upper limit is ___ households for one volunteer. = 15
 ! A volunteer with about 8 to 15 nearby households can visit them in a few hours a week. Fifteen is the ceiling.
 
 MCQ[1.4]: Besides teaching, what second job do Care Group Volunteers do?
@@ -160,19 +157,9 @@ MCQ[1.4]: Besides teaching, what second job do Care Group Volunteers do?
 - They attend the births that take place in their households
 ! Volunteers learn of vital events when they visit and report them at the next Care Group meeting.
 
-MCQ[1.4]: According to Dr. Perry, about how much time does a Care Group Volunteer generally give?
-+ Three to four hours a week
-- Eight to ten hours a week
-- Two full days a week
-- One to two hours a month
+BLANK[1.4]: According to Dr. Perry, about how much time does a Care Group Volunteer generally give?
+? About three to ___ hours a week. = 4
 ! He says three to four hours a week is a reasonable request of a volunteer, and that work of eight hours or more a week should be paid.
-
-MCQ[1.4]: What is the main purpose of a community birthing center?
-+ To give women a place close to home to give birth with trained staff, with quick referral if there is danger
-- To house pregnant women beside a hospital for the last weeks before the birth, far from their families
-- To train traditional birth attendants, so that they can attend births at home more safely than before
-- To replace the district hospital for the villages near it, including for births that need an operation
-! A community birthing center is near the community, attends normal births, and refers complications. A maternity waiting home, beside a hospital, is a different thing.
 
 MCQ[1.4]: In the Guatemala birthing centers, what is the role of the traditional birth attendant?
 + She comes with the woman and takes part in the birth beside the trained staff

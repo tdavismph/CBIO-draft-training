@@ -1,27 +1,19 @@
 [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "2.2"
 ],
 "q": "What did the 1980 review of ten programs conclude about taking basic services to every household?",
 "why": "This is the usual size of effect Dr. Perry cites from the review by Gwatkin, Wilcox and Wray.",
-"opts": [
+"fields": [
 {
-"t": "It can reduce under-five mortality by a third to a half in three to five years",
-"ok": true
-},
-{
-"t": "It has no measurable effect on the deaths of children under five",
-"ok": false
-},
-{
-"t": "It can end nearly all deaths of children under five within one year",
-"ok": false
-},
-{
-"t": "It reduces under-five mortality only where a hospital is close by",
-"ok": false
+"pre": "It can reduce under-five mortality by a third to a",
+"post": "in three to five years.",
+"ans": [
+"half"
+],
+"why": ""
 }
 ],
 "lesson": "m02-l1",
@@ -62,28 +54,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "2.1"
 ],
 "q": "Which project reported, as of 2018, no maternal death in more than ten years and an infant mortality rate of 3 per 1,000 live births?",
 "why": "Montero's program has run for more than three decades and came to be funded locally. Its priorities then moved to high blood pressure.",
-"opts": [
+"fields": [
 {
-"t": "Montero, Bolivia",
-"ok": true
-},
-{
-"t": "Nimba County, Liberia",
-"ok": false
-},
-{
-"t": "Gaza, Mozambique",
-"ok": false
-},
-{
-"t": "Kisii County, Kenya",
-"ok": false
+"pre": "The project in",
+"post": ", Bolivia.",
+"ans": [
+"Montero"
+],
+"why": ""
 }
 ],
 "lesson": "m02-l1",
@@ -496,28 +480,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "2.5"
 ],
 "q": "A baby breathed for a minute after birth and then died. For mortality rates, how must this be recorded?",
 "why": "A baby who moved or breathed after birth was born alive. Rates are based on live births, so telling live births from stillbirths matters.",
-"opts": [
+"fields": [
 {
-"t": "As a live birth and a death",
-"ok": true
-},
-{
-"t": "As a stillbirth",
-"ok": false
-},
-{
-"t": "As neither a birth nor a death",
-"ok": false
-},
-{
-"t": "As a miscarriage",
-"ok": false
+"pre": "As a",
+"post": "birth and a death.",
+"ans": [
+"live"
+],
+"why": ""
 }
 ],
 "lesson": "m02-l2",
@@ -527,28 +503,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "2.5"
 ],
-"q": "What does \"plausibility\" mean when judging a program's effect on deaths?",
+"q": "A claim about a program's effect is reasonable and fits the other evidence, but it is not proved. What is this quality called?",
 "why": "Dr. Perry says programs can rarely prove their effect. They can make it plausible with comparisons, coverage data and careful counting.",
-"opts": [
+"fields": [
 {
-"t": "The claim is reasonable and fits the other evidence, though it is not proved",
-"ok": true
-},
-{
-"t": "The claim has been proved by a trial with a comparison area",
-"ok": false
-},
-{
-"t": "The claim was made by a senior and experienced person",
-"ok": false
-},
-{
-"t": "The claim is supported by one year with very good results",
-"ok": false
+"pre": "It is called",
+"post": ".",
+"ans": [
+"plausibility",
+"plausible"
+],
+"why": ""
 }
 ],
 "lesson": "m02-l2",

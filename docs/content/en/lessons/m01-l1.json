@@ -320,55 +320,53 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.1"
 ],
 "q": "What does \"census-based\" mean in CBIO?",
 "why": "Census-based means the program involves every household in its area, not only those who come for services and not only a sample.",
-"opts": [
+"fields": [
 {
-"t": "Every household in the program area is listed and takes part",
-"ok": true
-},
-{
-"t": "The program uses the government's national census figures",
-"ok": false
-},
-{
-"t": "The program counts the people who come to the health facility",
-"ok": false
-},
-{
-"t": "A sample of households is surveyed every five years",
-"ok": false
+"pre": "",
+"post": "household in the program area is listed and takes part.",
+"ans": [
+"every",
+"each",
+"all"
+],
+"why": ""
 }
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "1.1"
 ],
-"q": "What does \"impact-oriented\" mean in CBIO?",
-"why": "Impact is a change in health itself. A CBIO program measures health in a defined population and looks for improvement, above all fewer deaths in high-risk groups.",
-"opts": [
-{
-"t": "The program measures the health of a defined population and checks whether it has improved",
-"ok": true
-},
-{
-"t": "The program reports how many services it delivered to the population each month",
-"ok": false
-},
-{
-"t": "The program works only on the one disease that causes the most deaths in the population",
-"ok": false
-},
-{
-"t": "The program is judged by how much money it spends on each household in the population",
-"ok": false
-}
+"q": "Match each term to its meaning in CBIO.",
+"why": "The name CBIO holds the first two ideas. The three kinds of priority come from Dr. John Wyon: what the local data show, what the community names, and the program's own list, which combines them.",
+"pairs": [
+[
+"Census-based",
+"Every household in the program area is listed and takes part"
+],
+[
+"Impact-oriented",
+"The program checks whether the health of its population has improved"
+],
+[
+"Epidemiological priorities",
+"The most frequent, serious, preventable or treatable conditions in the local population"
+],
+[
+"Community priorities",
+"The problems that community members themselves name"
+],
+[
+"Program priorities",
+"A combination of the other two kinds of priority"
+]
 ]
 },
 {
@@ -393,32 +391,6 @@
 },
 {
 "t": "It may use volunteers instead of paid workers",
-"ok": false
-}
-]
-},
-{
-"type": "mcq",
-"comp": [
-"1.3"
-],
-"q": "Which of these is the definition of epidemiological priorities used in CBIO?",
-"why": "This is Dr. John Wyon's definition. The problems community members name are community priorities, which are a second and separate list.",
-"opts": [
-{
-"t": "The most frequent, serious, readily preventable or treatable conditions in the local population",
-"ok": true
-},
-{
-"t": "The health problems that community members say matter most to them and to their families",
-"ok": false
-},
-{
-"t": "The diseases that the Ministry of Health lists as priorities in its national health plan",
-"ok": false
-},
-{
-"t": "The conditions that cost the health system the most to treat in hospitals and health centers",
 "ok": false
 }
 ]
@@ -476,28 +448,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.2"
 ],
 "q": "What is the first step of the CBIO cycle?",
 "why": "Trust comes first. The census, the diagnosis and the plan all depend on the community taking part.",
-"opts": [
+"fields": [
 {
-"t": "Building a relationship of trust between the program and the community",
-"ok": true
-},
-{
-"t": "Carrying out the census of every household in the program area",
-"ok": false
-},
-{
-"t": "Writing the detailed implementation plan with the health office",
-"ok": false
-},
-{
-"t": "Measuring the baseline mortality rate of children under five",
-"ok": false
+"pre": "The first step is building a relationship of",
+"post": "between the program and the community.",
+"ans": [
+"trust"
+],
+"why": ""
 }
 ]
 },

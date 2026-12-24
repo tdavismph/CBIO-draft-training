@@ -136,11 +136,8 @@ W: What if deaths seem to rise in the first years of a project? || This happened
 == check | Knowledge check
 draw: 5
 N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
-MCQ[2.2]: What did the 1980 review of ten programs conclude about taking basic services to every household?
-+ It can reduce under-five mortality by a third to a half in three to five years
-- It has no measurable effect on the deaths of children under five
-- It can end nearly all deaths of children under five within one year
-- It reduces under-five mortality only where a hospital is close by
+BLANK[2.2]: What did the 1980 review of ten programs conclude about taking basic services to every household?
+? It can reduce under-five mortality by a third to a ___ in three to five years. = half
 ! This is the usual size of effect Dr. Perry cites from the review by Gwatkin, Wilcox and Wray.
 
 MCQ[2.2]: In the Bolivia comparison of 1992 to 1993, how did under-five mortality in CBIO areas compare with neighboring communities?
@@ -150,11 +147,8 @@ MCQ[2.2]: In the Bolivia comparison of 1992 to 1993, how did under-five mortalit
 - It was one hundredth of the rate in the neighboring communities
 ! 98.5 is a little less than half of 205.5. This fits the range of a third to a half found in the earlier review.
 
-MCQ[2.1]: Which project reported, as of 2018, no maternal death in more than ten years and an infant mortality rate of 3 per 1,000 live births?
-+ Montero, Bolivia
-- Nimba County, Liberia
-- Gaza, Mozambique
-- Kisii County, Kenya
+BLANK[2.1]: Which project reported, as of 2018, no maternal death in more than ten years and an infant mortality rate of 3 per 1,000 live births?
+? The project in ___, Bolivia. = Montero
 ! Montero's program has run for more than three decades and came to be funded locally. Its priorities then moved to high blood pressure.
 
 MCQ[2.1]: What did the first Guatemala project (2002 to 2007) find that led to the building of birthing centers?

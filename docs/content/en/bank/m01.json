@@ -174,28 +174,22 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.1"
 ],
 "q": "What does \"census-based\" mean in CBIO?",
 "why": "Census-based means the program involves every household in its area, not only those who come for services and not only a sample.",
-"opts": [
+"fields": [
 {
-"t": "Every household in the program area is listed and takes part",
-"ok": true
-},
-{
-"t": "The program uses the government's national census figures",
-"ok": false
-},
-{
-"t": "The program counts the people who come to the health facility",
-"ok": false
-},
-{
-"t": "A sample of households is surveyed every five years",
-"ok": false
+"pre": "",
+"post": "household in the program area is listed and takes part.",
+"ans": [
+"every",
+"each",
+"all"
+],
+"why": ""
 }
 ],
 "lesson": "m01-l1",
@@ -205,29 +199,33 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "1.1"
 ],
-"q": "What does \"impact-oriented\" mean in CBIO?",
-"why": "Impact is a change in health itself. A CBIO program measures health in a defined population and looks for improvement, above all fewer deaths in high-risk groups.",
-"opts": [
-{
-"t": "The program measures the health of a defined population and checks whether it has improved",
-"ok": true
-},
-{
-"t": "The program reports how many services it delivered to the population each month",
-"ok": false
-},
-{
-"t": "The program works only on the one disease that causes the most deaths in the population",
-"ok": false
-},
-{
-"t": "The program is judged by how much money it spends on each household in the population",
-"ok": false
-}
+"q": "Match each term to its meaning in CBIO.",
+"why": "The name CBIO holds the first two ideas. The three kinds of priority come from Dr. John Wyon: what the local data show, what the community names, and the program's own list, which combines them.",
+"pairs": [
+[
+"Census-based",
+"Every household in the program area is listed and takes part"
+],
+[
+"Impact-oriented",
+"The program checks whether the health of its population has improved"
+],
+[
+"Epidemiological priorities",
+"The most frequent, serious, preventable or treatable conditions in the local population"
+],
+[
+"Community priorities",
+"The problems that community members themselves name"
+],
+[
+"Program priorities",
+"A combination of the other two kinds of priority"
+]
 ],
 "lesson": "m01-l1",
 "paths": [
@@ -257,37 +255,6 @@
 },
 {
 "t": "It may use volunteers instead of paid workers",
-"ok": false
-}
-],
-"lesson": "m01-l1",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"1.3"
-],
-"q": "Which of these is the definition of epidemiological priorities used in CBIO?",
-"why": "This is Dr. John Wyon's definition. The problems community members name are community priorities, which are a second and separate list.",
-"opts": [
-{
-"t": "The most frequent, serious, readily preventable or treatable conditions in the local population",
-"ok": true
-},
-{
-"t": "The health problems that community members say matter most to them and to their families",
-"ok": false
-},
-{
-"t": "The diseases that the Ministry of Health lists as priorities in its national health plan",
-"ok": false
-},
-{
-"t": "The conditions that cost the health system the most to treat in hospitals and health centers",
 "ok": false
 }
 ],
@@ -360,28 +327,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.2"
 ],
 "q": "What is the first step of the CBIO cycle?",
 "why": "Trust comes first. The census, the diagnosis and the plan all depend on the community taking part.",
-"opts": [
+"fields": [
 {
-"t": "Building a relationship of trust between the program and the community",
-"ok": true
-},
-{
-"t": "Carrying out the census of every household in the program area",
-"ok": false
-},
-{
-"t": "Writing the detailed implementation plan with the health office",
-"ok": false
-},
-{
-"t": "Measuring the baseline mortality rate of children under five",
-"ok": false
+"pre": "The first step is building a relationship of",
+"post": "between the program and the community.",
+"ans": [
+"trust"
+],
+"why": ""
 }
 ],
 "lesson": "m01-l1",
@@ -515,29 +474,29 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "1.4"
 ],
-"q": "What is a Care Group?",
-"why": "Volunteers, mostly mothers, meet to learn a lesson and then teach it to the households near them.",
-"opts": [
-{
-"t": "A group of volunteers who learn one lesson with a paid worker and then teach it to their neighbors at home",
-"ok": true
-},
-{
-"t": "A group of sick children who are cared for together at a clinic by nurses and their own mothers",
-"ok": false
-},
-{
-"t": "A committee of community leaders who meet each month with a paid worker to manage the health facility",
-"ok": false
-},
-{
-"t": "A team of paid nurses who visit each home together after a birth to care for the mother and the baby",
-"ok": false
-}
+"q": "Match each part of CBIO+ to what it does.",
+"why": "The foundation finds and follows every household. Care Groups carry lessons into every home. The birthing center gives skilled care at birth, with the traditional birth attendant welcome beside the staff.",
+"pairs": [
+[
+"Care Group",
+"Volunteers learn one lesson with a paid worker, then teach it to their neighbors at home"
+],
+[
+"Community birthing center",
+"A place close to home to give birth with trained staff, with quick referral if there is danger"
+],
+[
+"CBIO foundation",
+"Lists every household, keeps the registers and follows each family with home visits"
+],
+[
+"Traditional birth attendant",
+"Comes with the woman and takes part in the birth beside the trained staff"
+]
 ],
 "lesson": "m01-l2",
 "paths": [
@@ -546,28 +505,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.4"
 ],
 "q": "About how many households does this course teach for one Care Group Volunteer?",
 "why": "A volunteer with about 8 to 15 nearby households can visit them in a few hours a week. Fifteen is the ceiling.",
-"opts": [
+"fields": [
 {
-"t": "About 8 to 15, with 15 as the upper limit",
-"ok": true
-},
-{
-"t": "About 30 to 40",
-"ok": false
-},
-{
-"t": "Exactly 100",
-"ok": false
-},
-{
-"t": "As many as the volunteer is willing to take",
-"ok": false
+"pre": "The upper limit is",
+"post": "households for one volunteer.",
+"ans": [
+"15"
+],
+"why": ""
 }
 ],
 "lesson": "m01-l2",
@@ -608,59 +559,20 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.4"
 ],
 "q": "According to Dr. Perry, about how much time does a Care Group Volunteer generally give?",
 "why": "He says three to four hours a week is a reasonable request of a volunteer, and that work of eight hours or more a week should be paid.",
-"opts": [
+"fields": [
 {
-"t": "Three to four hours a week",
-"ok": true
-},
-{
-"t": "Eight to ten hours a week",
-"ok": false
-},
-{
-"t": "Two full days a week",
-"ok": false
-},
-{
-"t": "One to two hours a month",
-"ok": false
-}
+"pre": "About three to",
+"post": "hours a week.",
+"ans": [
+"4"
 ],
-"lesson": "m01-l2",
-"paths": [
-"M",
-"N"
-]
-},
-{
-"type": "mcq",
-"comp": [
-"1.4"
-],
-"q": "What is the main purpose of a community birthing center?",
-"why": "A community birthing center is near the community, attends normal births, and refers complications. A maternity waiting home, beside a hospital, is a different thing.",
-"opts": [
-{
-"t": "To give women a place close to home to give birth with trained staff, with quick referral if there is danger",
-"ok": true
-},
-{
-"t": "To house pregnant women beside a hospital for the last weeks before the birth, far from their families",
-"ok": false
-},
-{
-"t": "To train traditional birth attendants, so that they can attend births at home more safely than before",
-"ok": false
-},
-{
-"t": "To replace the district hospital for the villages near it, including for births that need an operation",
-"ok": false
+"why": ""
 }
 ],
 "lesson": "m01-l2",
@@ -763,28 +675,21 @@
 ]
 },
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.7"
 ],
 "q": "In Dr. Wyon's picture of three kinds of public health work, which kind is CBIO?",
 "why": "CBIO is a form of community-oriented public health: working with communities to help them improve their own health. Dr. Perry says this is the weakest of the three legs worldwide.",
-"opts": [
+"fields": [
 {
-"t": "Community-oriented",
-"ok": true
-},
-{
-"t": "Disease-oriented",
-"ok": false
-},
-{
-"t": "Services-oriented",
-"ok": false
-},
-{
-"t": "Hospital-oriented",
-"ok": false
+"pre": "CBIO is community-",
+"post": "public health.",
+"ans": [
+"oriented",
+"orientated"
+],
+"why": ""
 }
 ],
 "lesson": "m01-l3",
@@ -887,29 +792,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "1.7"
 ],
-"q": "A program reports that 80 percent of children are fully vaccinated. Which level of result is this?",
-"why": "Coverage is the share of those who need a service who received it. Impact would be a change in health itself, such as deaths per 1,000 live births.",
-"opts": [
-{
-"t": "Coverage",
-"ok": true
-},
-{
-"t": "Services counted",
-"ok": false
-},
-{
-"t": "Impact",
-"ok": false
-},
-{
-"t": "Community priority",
-"ok": false
-}
+"q": "Match each level of result to its example.",
+"why": "Counting services shows effort. Coverage shows how much of the whole population was reached. Impact shows whether health itself changed.",
+"pairs": [
+[
+"Services counted",
+"The number of home visits made last month"
+],
+[
+"Coverage",
+"The share of all children in the area who are fully vaccinated"
+],
+[
+"Impact",
+"Deaths of children under five for every 1,000 live births"
+]
 ],
 "lesson": "m01-l3",
 "paths": [

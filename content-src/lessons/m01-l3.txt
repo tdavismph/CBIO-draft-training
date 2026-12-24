@@ -126,6 +126,17 @@ SCEN[1.6]: The district health officer's question
 > Say that patients will arrive earlier and when they truly need care, that preventable illness will fall, and offer to share the project's data on births, deaths and referrals with her team. -> b2
 # b1 (bad): This misses her concern. :: She is thinking about her staff's workload and her patients, not about reports.
 # b2 (good): You have a partner. :: You described CBIO+ as a complement to her facilities. It increases the right use of services, prevents disease, and gives her team information on every birth and death in the area, which facility records alone cannot give.
+FLIP[1.1]: Recall Module 1. Say each answer aloud before you turn the card.
+What does "census-based" mean? => Every household in the program area is listed and takes part => Not a sample, and not only the people who come for services.
+What does the "plus" in CBIO+ add? => Care Groups and community birthing centers => They are added to the CBIO foundation of census, registers and home visits.
+What is the first step of the CBIO cycle? => Building trust between the program and the community => The census, the diagnosis and the plan all depend on it.
+What is the largest number of households for one Care Group Volunteer? => 15 => The course teaches about 8 to 15, with 15 as the upper limit.
+POLL: How well could you explain CBIO+ to a colleague today?
+- Not yet => Go through the three lessons of this module again. Listen to the voice and read the words together.
+- With my notes open => Use the job aid for this module as your notes. Then try once with the job aid closed.
+- In my own words => Explain CBIO+ to one colleague this week. Ask which part was not clear, and look at that part again.
+- With examples from my own area => Write down two examples from your area and bring them to the team study session.
+- Well enough to teach it => Offer to lead the team study session for this module. The study guide is with the printable materials.
 
 == whatif | What if?
 V: icon | question
@@ -137,11 +148,8 @@ W: What if the main health problem in our area is among adults? || The method fo
 == check | Knowledge check
 draw: 5
 N: This is the knowledge check. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again with different questions.
-MCQ[1.7]: In Dr. Wyon's picture of three kinds of public health work, which kind is CBIO?
-+ Community-oriented
-- Disease-oriented
-- Services-oriented
-- Hospital-oriented
+BLANK[1.7]: In Dr. Wyon's picture of three kinds of public health work, which kind is CBIO?
+? CBIO is community-___ public health. = oriented / orientated
 ! CBIO is a form of community-oriented public health: working with communities to help them improve their own health. Dr. Perry says this is the weakest of the three legs worldwide.
 
 MCQ[1.7]: According to Dr. Ari Johnson, when does a census-based program's responsibility for a person begin?
@@ -165,12 +173,11 @@ MCQ[1.7]: What is "elite capture"?
 - Collecting data on the richest households before the others are visited
 ! Dr. Perry warns that a few influential people can take control of decisions. Reaching every home and hearing women in every home helps prevent it.
 
-MCQ[1.7]: A program reports that 80 percent of children are fully vaccinated. Which level of result is this?
-+ Coverage
-- Services counted
-- Impact
-- Community priority
-! Coverage is the share of those who need a service who received it. Impact would be a change in health itself, such as deaths per 1,000 live births.
+MATCH[1.7]: Match each level of result to its example.
+Services counted => The number of home visits made last month
+Coverage => The share of all children in the area who are fully vaccinated
+Impact => Deaths of children under five for every 1,000 live births
+! Counting services shows effort. Coverage shows how much of the whole population was reached. Impact shows whether health itself changed.
 
 MCQ[1.6]: How does CBIO+ relate to health facilities?
 + It works with them: it sends people to facilities when needed and prevents illness they would have to treat

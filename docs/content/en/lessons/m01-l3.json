@@ -318,6 +318,56 @@
 "text": "You described CBIO+ as a complement to her facilities. It increases the right use of services, prevents disease, and gives her team information on every birth and death in the area, which facility records alone cannot give."
 }
 }
+},
+{
+"type": "flip",
+"comp": [
+"1.1"
+],
+"q": "Recall Module 1. Say each answer aloud before you turn the card.",
+"why": "",
+"cards": [
+[
+"What does \"census-based\" mean?",
+"Every household in the program area is listed and takes part",
+"Not a sample, and not only the people who come for services."
+],
+[
+"What does the \"plus\" in CBIO+ add?",
+"Care Groups and community birthing centers",
+"They are added to the CBIO foundation of census, registers and home visits."
+],
+[
+"What is the first step of the CBIO cycle?",
+"Building trust between the program and the community",
+"The census, the diagnosis and the plan all depend on it."
+],
+[
+"What is the largest number of households for one Care Group Volunteer?",
+"15",
+"The course teaches about 8 to 15, with 15 as the upper limit."
+]
+]
+},
+{
+"type": "poll",
+"comp": [],
+"q": "How well could you explain CBIO+ to a colleague today?",
+"why": "",
+"levels": [
+"Not yet",
+"With my notes open",
+"In my own words",
+"With examples from my own area",
+"Well enough to teach it"
+],
+"tips": [
+"Go through the three lessons of this module again. Listen to the voice and read the words together.",
+"Use the job aid for this module as your notes. Then try once with the job aid closed.",
+"Explain CBIO+ to one colleague this week. Ask which part was not clear, and look at that part again.",
+"Write down two examples from your area and bring them to the team study session.",
+"Offer to lead the team study session for this module. The study guide is with the printable materials."
+]
 }
 ],
 "nar": "Here is a second practice. A district health officer asks you a direct question. Choose your answers and see where they lead. If an answer does not work out, go back and try another."
@@ -354,28 +404,21 @@
 "title": "Knowledge check",
 "acts": [
 {
-"type": "mcq",
+"type": "blank",
 "comp": [
 "1.7"
 ],
 "q": "In Dr. Wyon's picture of three kinds of public health work, which kind is CBIO?",
 "why": "CBIO is a form of community-oriented public health: working with communities to help them improve their own health. Dr. Perry says this is the weakest of the three legs worldwide.",
-"opts": [
+"fields": [
 {
-"t": "Community-oriented",
-"ok": true
-},
-{
-"t": "Disease-oriented",
-"ok": false
-},
-{
-"t": "Services-oriented",
-"ok": false
-},
-{
-"t": "Hospital-oriented",
-"ok": false
+"pre": "CBIO is community-",
+"post": "public health.",
+"ans": [
+"oriented",
+"orientated"
+],
+"why": ""
 }
 ]
 },
@@ -458,29 +501,25 @@
 ]
 },
 {
-"type": "mcq",
+"type": "match",
 "comp": [
 "1.7"
 ],
-"q": "A program reports that 80 percent of children are fully vaccinated. Which level of result is this?",
-"why": "Coverage is the share of those who need a service who received it. Impact would be a change in health itself, such as deaths per 1,000 live births.",
-"opts": [
-{
-"t": "Coverage",
-"ok": true
-},
-{
-"t": "Services counted",
-"ok": false
-},
-{
-"t": "Impact",
-"ok": false
-},
-{
-"t": "Community priority",
-"ok": false
-}
+"q": "Match each level of result to its example.",
+"why": "Counting services shows effort. Coverage shows how much of the whole population was reached. Impact shows whether health itself changed.",
+"pairs": [
+[
+"Services counted",
+"The number of home visits made last month"
+],
+[
+"Coverage",
+"The share of all children in the area who are fully vaccinated"
+],
+[
+"Impact",
+"Deaths of children under five for every 1,000 live births"
+]
 ]
 },
 {
