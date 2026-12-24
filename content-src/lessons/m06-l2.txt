@@ -1,0 +1,232 @@
+comps: 6.3, 6.8, 6.9
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 4 (pp. 22 to 25): what to present at first contact; "Develop local community commitment to the CBIO approach" (setting the meeting with leaders, invitations, preparation, later formal meetings, what local players can contribute, choosing where to begin).
+source: CBIO Lecture Transcripts, Lecture 05, 31:08 and 35:25, and Lecture 08, 06:13 to 10:12 (KIKOP, Kenya): asking permission, community dialogues, joining the community's assemblies, not promising what cannot be given, community guides.
+source: CBIO Lecture Transcripts, Lecture 01 (Henry Perry): elite capture, and making sure that women are heard.
+source: Ira Stollak, "Feedback and takeaways for asynchronous training": the activity of writing a script for a presentation to a village health committee or committee of elders; role plays with role cards and a checklist.
+source: Zoom meeting of 25 November 2026 (Ira Stollak): community entry calls for role play; fit the presentation to the culture.
+source: "Community Birthing Center: definition and description" (Stollak, 2018), section 7: begin with leaders and the health committee, hold village assemblies of men and women, do not over-promise.
+unverified: The seven-part outline for a five-minute presentation was written for this lesson. The manual lists the content of a much longer presentation for officials and leaders. Ira Stollak proposed the activity and did not supply a script.
+unverified: The table of common concerns and honest answers was written for this lesson from the principles in the sources (permission, no false promises, shared data, voluntary work). The sources do not list these questions.
+unverified: The steps for introducing yourself at a household were written for this lesson. Lecture 05 states that permission is asked before activities. No source gives the wording.
+unverified: The advice on fitting the talk to local custom (greeting, language, who speaks first) is general. No source describes the customs of a particular place.
+
+== intro | Welcome and recap
+V: icon | guide
+* Last lesson: trust first, and whom to meet
+* This lesson: the first meetings
+* Preparing with leaders, speaking to the assembly, answering concerns
+* Introducing yourself at a household
+N: In the last lesson you learned why trust comes before the census, what builds it, and whom to meet first. You made a list of people and groups, and you put the first contacts in order.
+This lesson is about the meetings themselves. You will learn how to prepare a first meeting together with the leaders, what to say to the assembly in about five minutes, and how to answer the concerns people raise. You will also learn how staff introduce themselves at a household and ask permission.
+Ira Stollak, who has trained many teams, says this subject cannot be learned by reading. It has to be practised. So this lesson has a scenario and an assignment, and the materials for this module include a role play for your team.
+
+== try | Try it first
+V: icon | question
+N: Try this first, using what you learned in the last lesson.
+The leaders of a village have agreed that you may speak at their next assembly. About eighty people will be there. You will have a few minutes. What do you think is the most important thing to do in those minutes?
+MCQ[6.3]: You have a few minutes at a village assembly. What matters most?
++ Say plainly what you propose, what you will ask of the community, and what you can and cannot offer, then listen to questions
+- Describe every form and register in detail
+- List the achievements of your organization in other countries
+- Promise benefits that will make people agree
+! People decide whether to work with you from what you propose, what it asks of them, and whether you are honest about its limits. Detail can come later. Promises you cannot keep will be remembered.
+
+== teach | Prepare the meeting with the leaders
+V: steps | Visit the leaders and agree a place and date ; Agree with them who should be invited ; Write and deliver the invitation together ; Check that people received it ; Visit the place beforehand ; Agree the order of the meeting and who will speak
+* The leaders call the meeting. You are their guest
+* Use the community's own assembly where there is one
+* Give one person the task of practical arrangements
+N: A first public meeting is prepared with the leaders, not for them.
+Visit the senior leaders, formal and traditional, and agree a place and a date. Where the community already holds assemblies, ask to speak at one. The Kenya team does this. It does not call its own meetings.
+Agree with the leaders who should be invited. Use the list you made in the last lesson. The manual advises asking for the most senior representative of each neighborhood or community.
+Write the invitation together, and let it go out in the leaders' name. Then check that people received it, and tell them their presence matters.
+Prepare the practical side. Visit the place before the day. Are there enough seats? Is there room to show a map or a picture? If you plan to use a projector, is there electricity? The manual says to make one person responsible for all of these arrangements.
+Agree the order of the meeting with the leaders. Who opens it? Who introduces you? When may people ask questions? Decide which member of your team speaks on which point.
+In many places a meeting opens with a prayer or a greeting from the eldest person present. Follow the custom of the place. Ask the leaders beforehand what is expected of a guest.
+
+== teach | Who is in the room
+V: icon | group ; mother
+* Senior leaders, formal and traditional
+* Women, and people who are seldom heard
+* A second meeting may be needed for those who could not speak
+N: Look at who will be in the room, and who will not.
+Module 1 warned about elite capture. In many communities a few people, usually men, make most decisions. You must work with them. You must also make sure that others are heard, above all women. The project is about mothers and young children. If only men attend, the people most concerned have had no say.
+Ask the leaders how women can take part. In some places women attend the assembly and speak freely. In others they attend and stay silent. There, ask whether you may also meet the women separately: at a women's group, at the well, at a church or mosque group, or wherever women already gather. In Guatemala, the program held village assemblies with both men and women before any birthing center was planned.
+Think also of the families who live far from the center of the village, the poorest families, and those who belong to a smaller group. They may not come to a meeting at all. The CHW from that part of the village, or a trusted neighbor, can carry the news to them and bring back their questions.
+A first meeting does not have to do everything. It is common to hold one meeting with leaders, one with the whole assembly, and smaller ones afterwards.
+
+== teach | Five minutes: what to say
+V: steps | Who we are, and who invited us ; What we have heard from you ; What we propose to do together ; What we will ask of the community ; What we can offer, and what we cannot ; What will happen to the information ; The question: do you want to work with us?
+* Seven short parts
+* Plain words, in the language of the place
+* End with a question, not a speech
+N: Here is an outline for a talk of about five minutes. It has seven short parts.
+One. Who we are, and who invited us. Give your name and your organization. Thank the leaders who allowed you to speak.
+Two. What we have heard. Repeat, in a sentence or two, the health concerns the leaders and families told you about. People listen when they hear their own words.
+Three. What we propose. Say it simply. We would like to know every family, visit every home, and work with you so that fewer mothers and children die.
+Four. What we will ask of you. Be direct. We will ask to count every household. We will ask about births and deaths. We will ask you to choose people from this community to work with us.
+Five. What we can offer, and what we cannot. If the project brings no medicines and builds no clinic, say so now.
+Six. What will happen to the information. It will be kept with care. Families will not be named in public. And the results will be brought back to this assembly.
+Seven. The question. Do you want to work with us? Then stop and listen.
+The manual describes a longer presentation for officials, with maps, figures on health and a picture of the health services. Keep that for the district office and for later meetings. For the assembly, speak plainly, in the language of the place, and bring one or two pictures at most.
+
+== teach | Concerns, and honest answers
+V: icon | talk ; question
+| Concern | An honest answer |
+| "What will we receive?" | Say what the project does and does not bring. Promise nothing you cannot give |
+| "Why do you ask about deaths?" | To learn why mothers and children die here, so that the work can be aimed at those causes. Each family may decline |
+| "Will you pay our volunteers?" | Say what is planned before anyone is chosen. Do not leave it unclear |
+| "Who will see what we tell you?" | Project staff who need it. No family is named in public. Results are shown as totals |
+| "The last project left. Will you?" | Say how long the funding lasts and what the agreement will say. Do not promise to stay for ever |
+N: After you stop, people will ask questions. The same concerns come up in many places. Here are five, with honest answers.
+What will we receive? Say what the project does and what it does not do. If you are not sure, say you will find out, and return with the answer.
+Why do you ask about deaths? Because the work is aimed at the causes of death in this place, and no one knows them yet. Add that every family is free to decline to answer.
+Will you pay our volunteers? The manual is firm on this point. Decide what you will offer before any announcement is made. False hopes about pay cause lasting friction between staff and volunteers, and volunteers then leave. If volunteers will not be paid, say so, and say how many hours a week the work takes.
+Who will see what we tell you? Staff who need the information to do their work. Volunteers and staff commit to keeping what they learn in confidence. Results are shown to the community as totals, without names.
+The last project left. Will you? Do not promise to stay for ever. Say how long the funding lasts. Say that the agreement will be for a set time and can be renewed, and that the government health service is a partner so that the work can continue.
+You will also hear questions you cannot answer. Say so. An honest "I do not know yet" builds more trust than a confident guess.
+
+== teach | After the first meeting
+V: steps | Thank the leaders and ask how it went ; Hold further meetings where commitments are discussed ; Agree what each side will contribute ; Choose together where to begin ; Move toward a written agreement
+* One meeting is a beginning
+* Later meetings turn interest into commitments
+* Choose the first communities with care
+N: One meeting is a beginning. Afterward, visit the leaders, thank them, and ask how they think it went. They will tell you what people said after you left.
+If the first meeting went well, the manual describes further meetings that become more formal step by step. Each has a written list of points. People who need to know one another are introduced. The project and the health service explain what services exist now. The harm done by the main illnesses in the area is shown.
+Then each side considers what it can contribute. The manual lists what local people and bodies have given in past projects: support from the funds of the local government, the backing of the Ministry of Health, knowledge of local values and customs, people willing to be trained as volunteers, help with transport and other practical needs, food for volunteers during community activities, and help with making maps and numbering houses.
+These meetings also decide where to begin. If you will start in a few communities first, the manual gives four points for choosing them. Choose communities with many pregnant women and young children and many preventable deaths. Choose communities with clear leadership and a history of working together. Choose places where volunteers can be found. And choose places you can reach easily, because the first sites need frequent visits.
+The last lesson of this module covers the written agreement that closes this stage.
+
+== teach | At the door of a household
+V: scene | visit
+* Greet, and give your name
+* Say who you work with and that the leaders have agreed
+* Say why you have come and how long it will take
+* Ask: may I come in? Accept a no
+N: The same respect applies at every door. Nurses, supervisors, enumerators and CHWs all introduce themselves in the same way. The CHW lesson of this module teaches these steps too.
+Greet the family in the way that is proper in that place. Give your name.
+Say who you work with. Say that the leaders of the community have agreed to the work. If a guide from the community is with you, let the guide introduce you.
+Say why you have come and how long it will take. For example: we are visiting every home to learn how many people live here, and it will take about twenty minutes.
+Then ask permission. May I come in? Is this a good time? If it is not, ask when you may return, and return at that time.
+Tell the family that they may decline any question, and that what they say will be kept in confidence.
+If the family says no, thank them and leave. Tell your supervisor. Do not argue and do not press. A family that refuses today may agree later, once neighbors have told them what the visit was like. A family that was pressed will warn others.
+This takes one minute. It is done at every first visit, and a shorter form of it at every visit after that.
+
+== practice | Practice: questions from the assembly
+V: scene | meeting
+N: You have given your five-minute talk at a village assembly. Now come the questions. Choose your answers. If one does not work out, go back and try another.
+SCEN[6.3]: Questions from the assembly
+# start: About eighty people are present. You have finished speaking. An older man stands. :: Elder :: "You say you will count us and ask about our dead. The last people who counted us never came back. Why should we answer you?"
+> Say that your organization is known for its good work in many countries -> boast
+> Say that you understand, that the results will be brought back to this assembly, and that each family is free to decline -> return
+> Say that the count is required and everyone must take part -> force
+# boast (bad): The elder sits down, unconvinced :: Your organization's name means nothing here. You have not answered his question, which was about what happened to this village.
+# force (bad): The assembly goes quiet :: Nothing in this work is forced. People now see the census as an order from outside. Some will refuse. Others will give answers that keep them safe.
+# return: Several people nod. A woman near the back raises her hand :: Mother :: "Will you bring medicines? My child has fever again and the clinic is far."
+> Say that medicines will come soon -> meds
+> Say honestly that the project does not bring medicines, explain what it does do for a child with fever, and say what you will ask the health service about -> honest
+# meds (bad): A promise you cannot keep :: Your project has no medicines. Within weeks, mothers will ask where they are. The chief will remind you of your words at the next assembly.
+# honest: She is disappointed, and she is listening :: Chief :: "And our young women who will help you. Will they be paid?"
+> Say that this will be decided later -> later
+> Say what is planned: who is paid, who volunteers, and how many hours a week a volunteer gives -> clear
+# later (bad): An open question becomes a rumor :: By evening the village believes that volunteers will be paid. When they learn otherwise, several withdraw, and the families feel deceived.
+# clear (good): The assembly has what it needs to decide :: You answered each question truthfully, including the ones with unwelcome answers. The chief says the elders will discuss it and send word. People stay to talk with your team as the meeting ends.
+
+== practice | Assignment: draft your five-minute talk
+V: icon | clipboard
+N: This assignment was suggested by Ira Stollak. Draft the points of a five-minute talk to the leaders or the assembly of a community where you work or plan to work.
+Write short notes, not full sentences. Cover the seven parts: who you are and who invited you, what you have heard, what you propose, what you will ask, what you can and cannot offer, what will happen to the information, and the question.
+Then compare your notes with the model answer and tick the points you covered. Your notes stay on this device. Afterward, try the talk aloud with a colleague, using the role play for this module.
+ASSIGN[6.9]: Draft the points of a five-minute talk introducing CBIO+ to community leaders or an assembly.
+min: 60
+= A good draft opens by giving the speaker's name and organization and thanking the leaders who gave permission to speak. It repeats one or two health concerns that people in this community have raised. It states the proposal in plain words: to know every family, visit every home, and work together so that fewer mothers and children die. It says directly what will be asked: a count of every household, questions about births and deaths, and people chosen by the community to work with the project. It says what the project can offer and names at least one thing it cannot offer. It says that information will be kept in confidence and that results will be brought back to the community. It ends by asking whether the community wants to work with the project, and leaves time for questions. It makes no promise that cannot be kept and uses no technical terms.
+- I said who I am and thanked those who invited me
+- I repeated a concern I heard from this community
+- I stated the proposal in plain words
+- I said what we will ask of the community
+- I named at least one thing the project cannot offer
+- I said what will happen to the information and that results come back
+- I ended with a question and left time to listen
+- I made no promise I cannot keep
+
+== whatif | What if?
+V: icon | warning
+N: Here are three things that happen at first meetings.
+W: What if only men come to the assembly? || Give your talk, then ask the leaders how the women can be reached. Arrange to meet them where they already gather. Do not treat the community as having agreed until women have been heard.
+W: What if someone speaks angrily against the project? || Listen to the end. Thank the person. Answer the concern, not the anger. Often the speaker is saying aloud what others think. Afterward, ask the leaders about the history behind it.
+W: What if the assembly asks for something outside your plan, such as a well? || Say honestly that the project cannot build it. Say whether you can help the community raise the matter with those who can. A health need that the community ranks first deserves a real answer, even when the answer is no.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
+MCQ[6.3]: Who should call the first public meeting?
++ The community's leaders, with the project as their guest
+- The project manager
+- The funder
+- The enumerators
+! The meeting is prepared with the leaders, and the invitation goes out in their name. Where the community holds assemblies, ask to speak at one.
+MCQ[6.3]: Why visit the meeting place before the day?
++ To check seats, space for pictures, and electricity if it is needed
+- To choose the best seat for yourself
+- To count the houses nearby
+- It is not necessary
+! The manual lists these checks and says one person should be responsible for the arrangements.
+MCQ[6.3]: Only men attend the assembly. What should you do?
++ Ask the leaders how women can be reached, and meet them where they already gather
+- Treat the community as having agreed
+- Cancel the project
+- Ask the men to answer for the women
+! The project concerns mothers and young children. Women must be heard before the community can be said to agree.
+MCQ[6.3]: A mother asks whether the project will bring medicines. It will not. What do you say?
++ That it will not, what the project does do, and what you will raise with the health service
+- That medicines will come soon
+- That the question is not relevant
+- Nothing
+! Promise only what you can give. An unwelcome true answer protects the relationship.
+MCQ[6.3]: When should the question of pay for volunteers be settled?
++ Before any announcement is made
+- After volunteers have worked for a year
+- Never
+- When volunteers complain
+! False hopes about pay cause lasting friction and volunteers leave. Decide first, then say it clearly.
+MCQ[6.3]: Someone asks a question you cannot answer. What is the best reply?
++ "I do not know yet. I will find out and come back with the answer."
+- A confident guess
+- "That is not important."
+- Silence
+! An honest "I do not know yet", followed by a real answer later, builds trust.
+MCQ[6.3]: Which of these is a good reason to choose a community as one of the first sites?
++ It has clear leadership and a history of working together
+- It is the hardest to reach
+- Its leaders are in conflict
+- It has the fewest young children
+! First sites should give the approach its best chance: many families at risk, clear leadership, volunteers available and easy access for frequent visits.
+MCQ[6.8]: What is the last step before entering a household?
++ Asking permission, and accepting a no
+- Opening the register
+- Counting the children
+- Taking a photograph
+! Greet, give your name, say who you work with and why you have come, then ask. A family may decline.
+MCQ[6.8]: A family refuses the visit. What should the worker do?
++ Thank them, leave, and tell the supervisor
+- Explain that the visit is required
+- Wait at the door until they agree
+- Ask the neighbors to persuade them at once
+! Do not argue or press. A family that refuses today may agree later. A family that was pressed will warn others.
+MCQ[6.9]: How should a five-minute talk to an assembly end?
++ With the question "Do you want to work with us?", and time to listen
+- With a list of forms
+- With a promise of gifts
+- With the history of the organization
+! The answer has to come from the community. End with the question and stop speaking.
+MCQ[6.9]: Which belongs in a five-minute talk to an assembly?
++ What the project cannot offer
+- The formula for a mortality rate
+- The full budget
+- The names of families who have refused
+! Saying what you cannot offer, at the start, prevents false hopes.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 6 has the steps for preparing a meeting, the seven parts of a five-minute talk, the common concerns with honest answers, and the steps at the door of a household. The materials for this module also include a role play of a first community meeting, with role cards and a checklist for your team.
+In the next lesson you will look at the Ministry of Health and other partners, and at how costs can be shared.

@@ -339,5 +339,346 @@
 "M",
 "N"
 ]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "Who should call the first public meeting?",
+"why": "The meeting is prepared with the leaders, and the invitation goes out in their name. Where the community holds assemblies, ask to speak at one.",
+"opts": [
+{
+"t": "The community's leaders, with the project as their guest",
+"ok": true
+},
+{
+"t": "The project manager",
+"ok": false
+},
+{
+"t": "The funder",
+"ok": false
+},
+{
+"t": "The enumerators",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "Why visit the meeting place before the day?",
+"why": "The manual lists these checks and says one person should be responsible for the arrangements.",
+"opts": [
+{
+"t": "To check seats, space for pictures, and electricity if it is needed",
+"ok": true
+},
+{
+"t": "To choose the best seat for yourself",
+"ok": false
+},
+{
+"t": "To count the houses nearby",
+"ok": false
+},
+{
+"t": "It is not necessary",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "Only men attend the assembly. What should you do?",
+"why": "The project concerns mothers and young children. Women must be heard before the community can be said to agree.",
+"opts": [
+{
+"t": "Ask the leaders how women can be reached, and meet them where they already gather",
+"ok": true
+},
+{
+"t": "Treat the community as having agreed",
+"ok": false
+},
+{
+"t": "Cancel the project",
+"ok": false
+},
+{
+"t": "Ask the men to answer for the women",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "A mother asks whether the project will bring medicines. It will not. What do you say?",
+"why": "Promise only what you can give. An unwelcome true answer protects the relationship.",
+"opts": [
+{
+"t": "That it will not, what the project does do, and what you will raise with the health service",
+"ok": true
+},
+{
+"t": "That medicines will come soon",
+"ok": false
+},
+{
+"t": "That the question is not relevant",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "When should the question of pay for volunteers be settled?",
+"why": "False hopes about pay cause lasting friction and volunteers leave. Decide first, then say it clearly.",
+"opts": [
+{
+"t": "Before any announcement is made",
+"ok": true
+},
+{
+"t": "After volunteers have worked for a year",
+"ok": false
+},
+{
+"t": "Never",
+"ok": false
+},
+{
+"t": "When volunteers complain",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "Someone asks a question you cannot answer. What is the best reply?",
+"why": "An honest \"I do not know yet\", followed by a real answer later, builds trust.",
+"opts": [
+{
+"t": "\"I do not know yet. I will find out and come back with the answer.\"",
+"ok": true
+},
+{
+"t": "A confident guess",
+"ok": false
+},
+{
+"t": "\"That is not important.\"",
+"ok": false
+},
+{
+"t": "Silence",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.3"
+],
+"q": "Which of these is a good reason to choose a community as one of the first sites?",
+"why": "First sites should give the approach its best chance: many families at risk, clear leadership, volunteers available and easy access for frequent visits.",
+"opts": [
+{
+"t": "It has clear leadership and a history of working together",
+"ok": true
+},
+{
+"t": "It is the hardest to reach",
+"ok": false
+},
+{
+"t": "Its leaders are in conflict",
+"ok": false
+},
+{
+"t": "It has the fewest young children",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "What is the last step before entering a household?",
+"why": "Greet, give your name, say who you work with and why you have come, then ask. A family may decline.",
+"opts": [
+{
+"t": "Asking permission, and accepting a no",
+"ok": true
+},
+{
+"t": "Opening the register",
+"ok": false
+},
+{
+"t": "Counting the children",
+"ok": false
+},
+{
+"t": "Taking a photograph",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.8"
+],
+"q": "A family refuses the visit. What should the worker do?",
+"why": "Do not argue or press. A family that refuses today may agree later. A family that was pressed will warn others.",
+"opts": [
+{
+"t": "Thank them, leave, and tell the supervisor",
+"ok": true
+},
+{
+"t": "Explain that the visit is required",
+"ok": false
+},
+{
+"t": "Wait at the door until they agree",
+"ok": false
+},
+{
+"t": "Ask the neighbors to persuade them at once",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.9"
+],
+"q": "How should a five-minute talk to an assembly end?",
+"why": "The answer has to come from the community. End with the question and stop speaking.",
+"opts": [
+{
+"t": "With the question \"Do you want to work with us?\", and time to listen",
+"ok": true
+},
+{
+"t": "With a list of forms",
+"ok": false
+},
+{
+"t": "With a promise of gifts",
+"ok": false
+},
+{
+"t": "With the history of the organization",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"6.9"
+],
+"q": "Which belongs in a five-minute talk to an assembly?",
+"why": "Saying what you cannot offer, at the start, prevents false hopes.",
+"opts": [
+{
+"t": "What the project cannot offer",
+"ok": true
+},
+{
+"t": "The formula for a mortality rate",
+"ok": false
+},
+{
+"t": "The full budget",
+"ok": false
+},
+{
+"t": "The names of families who have refused",
+"ok": false
+}
+],
+"lesson": "m06-l2",
+"paths": [
+"M",
+"N"
+]
 }
 ]
