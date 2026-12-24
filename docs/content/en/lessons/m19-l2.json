@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "Hand over the list",
+"t": "Hand over the list of names, since an official has the right to ask for it",
 "ok": false
 },
 {
-"t": "Read the names aloud to him",
+"t": "Read the names aloud to him, so that no written copy leaves the program",
 "ok": false
 },
 {
-"t": "Refuse to speak with him",
+"t": "Refuse to speak with him, and report the request to the village leader",
 "ok": false
 }
 ]
@@ -298,15 +298,15 @@
 "ok": true
 },
 {
-"t": "It is reported at the monthly meeting",
+"t": "It is reported at the next monthly meeting, and a new tablet is issued",
 "ok": false
 },
 {
-"t": "Nothing, since the tablet has a secret number",
+"t": "Nothing, since no one can open the tablet without the secret number",
 "ok": false
 },
 {
-"t": "The worker buys another and says nothing",
+"t": "The worker buys another tablet herself, and says nothing to anyone",
 "ok": false
 }
 ]
@@ -438,15 +438,15 @@
 "ok": true
 },
 {
-"t": "Speed, cost, size and color",
+"t": "Speed, cost, size, and the kind of tablet",
 "ok": false
 },
 {
-"t": "Census, survey, register and report",
+"t": "The census, the survey, the register and the report",
 "ok": false
 },
 {
-"t": "Plan, act, review and plan again",
+"t": "Plan the work, act, review it, and plan again",
 "ok": false
 }
 ]
@@ -490,15 +490,15 @@
 "ok": true
 },
 {
-"t": "Visits go on until the child is two",
+"t": "Visits go on until the child is two, as she first agreed",
 "ok": false
 },
 {
-"t": "Her records are shown to the village leader",
+"t": "Visits stop, and her records are passed to the village leader",
 "ok": false
 },
 {
-"t": "She is pressed to change her mind",
+"t": "Visits stop for a month, and then she is pressed to agree again",
 "ok": false
 }
 ]
@@ -568,15 +568,15 @@
 "ok": true
 },
 {
-"t": "Every record with names",
+"t": "A full copy of every record, with names",
 "ok": false
 },
 {
-"t": "Nothing at all",
+"t": "Nothing at all. No copy leaves the country",
 "ok": false
 },
 {
-"t": "Photographs of each family",
+"t": "A copy with photographs of each family",
 "ok": false
 }
 ]
@@ -594,15 +594,15 @@
 "ok": true
 },
 {
-"t": "The color of the tablets",
+"t": "Which make of tablet the workers will carry, how many are needed, and what each one costs",
 "ok": false
 },
 {
-"t": "The funder's preferences only",
+"t": "What the funder would prefer, and whether the funder has used the same system in other countries",
 "ok": false
 },
 {
-"t": "Nothing. The system looks after it",
+"t": "Nothing more than how to enter a record. A system that asks for a secret number looks after the rest",
 "ok": false
 }
 ]
@@ -620,15 +620,15 @@
 "ok": true
 },
 {
-"t": "To save printing",
+"t": "To save the cost of printing new forms",
 "ok": false
 },
 {
-"t": "Because interviewers know them by heart",
+"t": "Because the interviewers know them by heart",
 "ok": false
 },
 {
-"t": "It need not",
+"t": "It need not. Better questions give better data",
 "ok": false
 }
 ]
@@ -672,15 +672,15 @@
 "ok": true
 },
 {
-"t": "National figures are always wrong",
+"t": "National figures are always out of date",
 "ok": false
 },
 {
-"t": "It takes too long",
+"t": "It takes too long to obtain the figures",
 "ok": false
 },
 {
-"t": "It is not allowed",
+"t": "A project is not allowed to make it",
 "ok": false
 }
 ]
@@ -698,15 +698,15 @@
 "ok": true
 },
 {
-"t": "It would take too many staff",
+"t": "It would take too many staff to follow two groups of families",
 "ok": false
 },
 {
-"t": "Families would not notice",
+"t": "The families left out would learn of it and would complain",
 "ok": false
 },
 {
-"t": "It gives the wrong answer",
+"t": "A comparison of that kind always gives the wrong answer",
 "ok": false
 }
 ]
@@ -724,15 +724,15 @@
 "ok": true
 },
 {
-"t": "\"The program caused the fall.\"",
+"t": "\"Every death was registered, and deaths fell while services rose. The program caused the fall, and the report can say so.\"",
 "ok": false
 },
 {
-"t": "\"Nothing can be said.\"",
+"t": "\"A program without a comparison group cannot say anything about a fall in deaths, so the report should not mention it.\"",
 "ok": false
 },
 {
-"t": "\"The fall was caused by the weather.\"",
+"t": "\"Deaths fell across the whole country in the same years, so the fall was caused by national trends and not by the program.\"",
 "ok": false
 }
 ]
@@ -750,15 +750,15 @@
 "ok": true
 },
 {
-"t": "Leave it out",
+"t": "Leave it out of the report",
 "ok": false
 },
 {
-"t": "Change the baseline",
+"t": "Change the baseline to fit",
 "ok": false
 },
 {
-"t": "Blame the community",
+"t": "Include it, and blame families",
 "ok": false
 }
 ]

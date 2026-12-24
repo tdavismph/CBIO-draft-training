@@ -27,9 +27,9 @@ N: Try this first.
 A four-year project is entering its last six months. Its manager now visits the district health office for the first time, to ask it to take over forty CHWs, their supervision and the registers. What is the most likely answer?
 MCQ[19.3]: In its last six months, a project asks the district for the first time to take over 40 CHWs, their supervision and the registers. What is the likely answer?
 + The district has no posts, no budget and no plan for them, and cannot
-- The district agrees at once
-- The district takes the registers and dismisses the CHWs
-- The district asks for forty more
+- The district agrees at once, since the CHWs are already trained
+- The district takes the registers, and dismisses the 40 CHWs
+- The district agrees, and asks the project for forty more CHWs
 ! A health office plans its staff and budget years ahead. What was never part of its plan cannot be added in six months.
 
 == teach | Begin with the end
@@ -124,14 +124,14 @@ Supplies for lessons, such as bed nets => The Ministry of Health and other progr
 MCQ[19.1]: Which part of a CBIO+ program is most likely to last without outside funds?
 + Unpaid volunteers visiting and teaching their neighbors
 - A full census every year by hired teams
-- Eleven hour-long visits by paid workers
-- The project's vehicles
+- Eleven hour-long visits to each mother by paid workers
+- The vehicles and tablets that the project bought
 ! In Mozambique, most volunteers were still visiting years after projects ended.
 MCQ[19.1]: Why does this course advise against paying volunteers?
 + Where it was tried, it brought jealousy and suspicion, and it cannot be kept up after the project
-- Volunteers do not want recognition
-- Volunteers work too few hours
-- The Ministry forbids all recognition
+- Volunteers do not want recognition of any kind, and are offended when a project offers it
+- Volunteers work too few hours for a payment to be worked out fairly for each one of them
+- Ministries of health forbid projects to give volunteers any recognition, in money or in kind
 ! Light work, recognition, visible results and a link to the health service keep volunteers engaged.
 
 == practice | Practice: what can the district take over?
@@ -175,27 +175,27 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[19.1]: When should planning for handover begin?
 + In the first months, in the first agreement with the Ministry
-- In the final three months
-- After the final evaluation
-- When funds run out
+- In the final three months of the project
+- After the final evaluation has reported
+- When the project's funds begin to run out
 ! Handover is built throughout the project. What is done together for years goes on.
 MCQ[19.1]: What did the studies in Mozambique find, years after projects had ended?
 + Most volunteers were still visiting mothers at least once a month
-- All volunteers had stopped
-- Volunteers were being paid by the government
-- The projects had restarted
+- All the volunteers had stopped within the first year
+- Most volunteers were being paid by the government
+- The projects had restarted with new outside funds
 ! Tom Davis reports 93 percent still visiting, and practices holding.
 MCQ[19.1]: Which of these helps volunteer work to last?
 + Light work, of a few hours a week, with a small number of households
-- Twenty households for each volunteer
-- Payment for each lesson
-- No contact with the health service
+- Twenty or more households for each volunteer, visited each week
+- A small payment for each lesson taught and each birth reported
+- Independence from the health service and from its staff
 ! Do not overwork volunteers. Keep them known, thanked and linked to the health service.
 MCQ[19.1]: What should volunteers be told from the first day?
 + That the project will train them and will then leave
-- That the project will stay for ever
-- That they will be employed one day
-- Nothing about the future
+- That the project will stay for as long as they work
+- That the best of them will be employed one day
+- Nothing about what happens when the project ends
 ! Honesty at the start prevents disappointment at the end.
 MCQ[19.1]: Be honest about what will stop. Which is most likely to be more than anyone can take on?
 + A full census every year by hired teams
@@ -205,45 +205,45 @@ MCQ[19.1]: Be honest about what will stop. Which is most likely to be more than 
 ! Hand over a smaller program that will live.
 MCQ[19.3]: What happened when the Ministry in Bolivia tried to copy the model?
 + It trained staff but could not put the method in place, for lack of people and resources
-- It copied it in every district within a year
-- It rejected the model as poor in quality
-- It asked the project to leave
+- It trained staff, and put the method in place in every district within a year
+- It studied the model, and rejected it as too poor in quality to be copied
+- It took over the project's own area, and asked the project to leave the country
 ! Quality was admired. The conditions made copying it very hard. A lighter version was discussed.
 MCQ[19.3]: According to Dr. Perry, what does a Ministry need in order to support Care Groups?
 + A person with time given to it: a new post, or part of a community health worker's time
-- A new hospital
-- A vehicle for each volunteer
-- Nothing
+- A new hospital or health center in each district that has Care Groups
+- A bicycle or a motorbike for each volunteer and each health worker
+- Nothing more than it has. Care Groups run by themselves once trained
 ! Governments have found it hard to give that time.
 MCQ[19.3]: Which part can a district most easily take over?
 + A task that fits the duties of staff it already has, and that those staff have already been doing with the project
-- A task that needs a new kind of worker
-- A task that needs transport it does not have
-- A task no one in the district has seen
+- A task that needs a new kind of worker, whom the district would have to recruit and pay
+- A task that needs transport and fuel which the district does not have in its budget
+- A task that no one in the district has seen done, handed over with a written guide
 ! Fit with existing duties, means to do it, and practice alongside the project.
 MCQ[19.3]: A part of the program fails the tests. What does the course advise?
 + Make it lighter, and test the lighter version with the Ministry
-- Hand it over anyway
-- Hide it from the Ministry
-- End the whole program
+- Hand it over as it is, and let the Ministry adapt it
+- Leave it out of the plan that the Ministry is shown
+- End the whole program, since one part cannot last
 ! A streamlined version that lasts is better than a full one that stops.
 MCQ[19.3]: How should monthly reports be shared during the project?
 + Each CHW's with the local health facility, and the manager's with the district
-- With the funder only
-- With no one until the end
-- With the community only
+- With the funder only, since it pays for the work that is reported
+- With no one until the end, when all are sent in the final report
+- With the community only, at its meeting each quarter of the year
 ! Sharing at two levels builds ownership in the health service, and avoids a second system of records.
 MCQ[19.2]: Which is a part of a handover plan?
 + How we will know it is working after we leave
-- The project's staff holiday list
-- The price of the vehicles
-- The names of all household members
+- The holiday list of the project's staff
+- The price paid for each of the vehicles
+- The names of every member of each household
 ! What continues, who carries it, what they need, the timetable, what is handed over, and how we will know.
 MCQ[19.2]: In which order do the phases of a handover run?
 + Together, then the district leads with the project beside it, then the district alone
-- The district alone, then together
-- The project alone until the last day
-- No order is needed
+- The district alone at first, then the project and the district together, then the project
+- The project alone until the last day, then the district alone from the day after that
+- No order is needed. Each part is handed over whenever the district says that it is ready
 ! Each phase gives district staff more of the lead while help is still at hand.
 
 == jobaid | Job aid

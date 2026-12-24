@@ -49,15 +49,15 @@
 "ok": true
 },
 {
-"t": "Mothers should know about hygiene",
+"t": "Mothers of children under two should know about hygiene and handwashing",
 "ok": false
 },
 {
-"t": "Better handwashing in the community",
+"t": "Better handwashing with soap in every household of the community",
 "ok": false
 },
 {
-"t": "Families do not wash their hands",
+"t": "Families of children under two do not wash their hands with soap",
 "ok": false
 }
 ]
@@ -283,15 +283,15 @@
 "ok": true
 },
 {
-"t": "Mothers will understand the danger signs in newborns",
+"t": "Mothers of newborns will understand the danger signs and why they matter",
 "ok": false
 },
 {
-"t": "Mothers and fathers will be more aware of danger signs",
+"t": "Mothers and fathers of newborns will be more aware of the danger signs",
 "ok": false
 },
 {
-"t": "Newborn danger signs are known",
+"t": "Newborn danger signs are known by every mother in the community",
 "ok": false
 }
 ]
@@ -309,7 +309,7 @@
 "ok": true
 },
 {
-"t": "Families stop open defecation",
+"t": "Families of children under five stop open defecation",
 "ok": false
 },
 {
@@ -317,7 +317,7 @@
 "ok": false
 },
 {
-"t": "Families do not want dirty yards",
+"t": "Caregivers do not want feces left in their yards",
 "ok": false
 }
 ]
@@ -335,15 +335,15 @@
 "ok": true
 },
 {
-"t": "It is too short",
+"t": "It is too short, and leaves out the details of time and place",
 "ok": false
 },
 {
-"t": "It does not name a group",
+"t": "It does not name the group of people who should do it",
 "ok": false
 },
 {
-"t": "It uses the present",
+"t": "It uses the present, where the future is the rule",
 "ok": false
 }
 ]
@@ -501,15 +501,15 @@
 "ok": true
 },
 {
-"t": "The problem, the cause and the solution",
+"t": "The problem, its cause, and the solution that is proposed",
 "ok": false
 },
 {
-"t": "The goal, the budget and the date",
+"t": "The goal of the project, its budget, and the date",
 "ok": false
 },
 {
-"t": "The Doers, the Non-Doers and the interviewers",
+"t": "The Doers, the Non-Doers, and the interviewers",
 "ok": false
 }
 ]
@@ -553,15 +553,15 @@
 "ok": true
 },
 {
-"t": "The people who approve or disapprove",
+"t": "The people who approve or disapprove of the behavior",
 "ok": false
 },
 {
-"t": "The project's staff",
+"t": "The staff and volunteers who promote the behavior",
 "ok": false
 },
 {
-"t": "The interviewers",
+"t": "The people who are chosen to carry out the interviews",
 "ok": false
 }
 ]
@@ -579,15 +579,15 @@
 "ok": true
 },
 {
-"t": "A person who meets at least one condition",
+"t": "A person who meets at least one condition of the statement",
 "ok": false
 },
 {
-"t": "A person who says she agrees with the behavior",
+"t": "A person who says that she agrees with the behavior statement",
 "ok": false
 },
 {
-"t": "Anyone the interviewer chooses",
+"t": "Anyone whom the interviewer judges to be doing the behavior",
 "ok": false
 }
 ]
@@ -605,15 +605,15 @@
 "ok": true
 },
 {
-"t": "\"Do people here wash their hands?\"",
+"t": "\"Do people here wash their hands before preparing food?\"",
 "ok": false
 },
 {
-"t": "\"You always use soap, don't you?\"",
+"t": "\"You always wash your hands with soap, don't you?\"",
 "ok": false
 },
 {
-"t": "\"Why is handwashing important?\"",
+"t": "\"Why is it important to wash hands before cooking?\"",
 "ok": false
 }
 ]
@@ -631,15 +631,15 @@
 "ok": true
 },
 {
-"t": "To promote an easier behavior from now on",
+"t": "To promote an easier version of the behavior to all families from now on",
 "ok": false
 },
 {
-"t": "To count Non-Doers as Doers",
+"t": "To count some of the Non-Doers as Doers, so that the two groups are equal",
 "ok": false
 },
 {
-"t": "To drop the screening questions",
+"t": "To drop the screening questions, and let each person say which group she is in",
 "ok": false
 }
 ]
@@ -683,15 +683,15 @@
 "ok": true
 },
 {
-"t": "Her belief that the problem is serious",
+"t": "A person's belief that the problem is serious, and that it could happen to her",
 "ok": false
 },
 {
-"t": "Her income",
+"t": "A person's income, and what she can afford to buy in order to do the behavior",
 "ok": false
 },
 {
-"t": "The approval of her family",
+"t": "The approval of a person's family and neighbors when she does the behavior",
 "ok": false
 }
 ]
@@ -735,7 +735,7 @@
 "ok": true
 },
 {
-"t": "All twelve",
+"t": "All twelve of the determinants in the guide's list",
 "ok": false
 },
 {
@@ -743,7 +743,7 @@
 "ok": false
 },
 {
-"t": "Only divine will and culture",
+"t": "Only two of the others: divine will, and culture",
 "ok": false
 }
 ]
@@ -791,11 +791,11 @@
 "ok": false
 },
 {
-"t": "All ninety",
+"t": "All ninety of the sample",
 "ok": false
 },
 {
-"t": "Two members of staff",
+"t": "Two members of the staff",
 "ok": false
 }
 ]

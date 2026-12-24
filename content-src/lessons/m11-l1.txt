@@ -25,9 +25,9 @@ N: Try this first.
 A survey shows that eight of ten mothers know that a baby should have only breast milk for six months. Only three of ten do it. What should the project do?
 MCQ[11.1]: Eight of ten mothers know about exclusive breastfeeding. Three of ten do it. What should the project do first?
 + Find out what stops the mothers who know and do not do it
-- Teach the benefits again, more often
-- Give up on this behavior
-- Tell mothers that it is the rule
+- Teach the benefits again, more often and to more people
+- Give up on this behavior, and choose an easier one
+- Tell the mothers that exclusive breastfeeding is the rule
 ! Knowing is not the gap here. Something else stands in the way. Barrier Analysis is one way to find it.
 
 == teach | Knowing is not doing
@@ -118,9 +118,9 @@ C: Both groups say the center is clean
 ! An answer that one group gives far more often than the other points to a barrier or an enabler. An answer both groups give equally does not explain why one group acts.
 MCQ[11.1]: Why does Barrier Analysis interview Doers as well as Non-Doers?
 + To see which answers differ between the two groups
-- To praise the Doers
-- To double the size of the survey
-- Because Doers are easier to find
+- To praise the Doers and encourage them to go on
+- To double the size of the survey sample
+- Because Doers are easier to find and to ask
 ! Without Doers you cannot tell which of the Non-Doers' answers matter.
 
 == practice | Practice: which behaviors deserve a study?
@@ -149,21 +149,21 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[11.1]: What is Barrier Analysis for?
 + Finding what stops people from doing a behavior, and what helps them
-- Counting how many people do a behavior
-- Measuring death rates
-- Testing what mothers know
+- Counting how many people in an area do a behavior, and how many do not
+- Measuring the deaths that a behavior prevents, and the rates that result
+- Testing what mothers know about a behavior, and what they still need to learn
 ! It asks why. The KPC survey counts how many.
 MCQ[11.1]: Who are the Doers?
 + People in the group who already do the behavior
-- The interviewers
-- The project's staff
+- The people who carry out the interviews
+- The staff who promote the behavior
 - People who promise to do the behavior
 ! Non-Doers are people in the same group who do not do it.
 MCQ[11.1]: Both Doers and Non-Doers say that handwashing prevents diarrhea. What does this tell the team?
 + This knowledge does not explain why one group washes and the other does not
-- The team should teach it more
-- The survey has failed
-- Handwashing does not prevent diarrhea
+- The team should teach this knowledge more often, since both groups value it
+- The survey has failed, since the two groups should always give different answers
+- Handwashing does not prevent diarrhea in this area, whatever the two groups say
 ! Look for answers that differ between the groups.
 MCQ[11.1]: About how many people does the guide recommend interviewing?
 + About 45 Doers and 45 Non-Doers
@@ -173,21 +173,21 @@ MCQ[11.1]: About how many people does the guide recommend interviewing?
 ! About 90 interviews in all.
 MCQ[11.1]: Which four determinants are studied every time?
 + Self-efficacy, social norms, positive consequences and negative consequences
-- Age, sex, income and schooling
-- Access, policy, culture and divine will
-- Knowledge, attitude, practice and coverage
+- The person's age, sex, income and years of schooling
+- Access, policy, culture, and the belief in divine will
+- Knowledge, attitudes, practices, and the level of coverage
 ! The other eight are added as they fit the behavior.
 MCQ[11.1]: What does the guide say about lack of knowledge?
 + It is usually not the biggest barrier
 - It is always the main barrier
-- It cannot be studied
-- It matters only for men
+- It cannot be studied by survey
+- It matters only for the men
 ! Planners often put too much effort into teaching benefits.
 MCQ[11.1]: Where does Barrier Analysis come in the order of a project's studies?
 + After the mortality study, the choice of interventions and the KPC survey
-- Before anything else
-- Only at the final evaluation
-- In place of the census
+- Before anything else, in the first month of the project
+- At the final evaluation only, to explain the results
+- In place of the census, where time for studies is short
 ! You need to know which behavior you are studying, and that few people do it.
 ORDER[11.1]: Put these steps of a Barrier Analysis in order.
 1. Write the behavior statement
@@ -199,21 +199,21 @@ ORDER[11.1]: Put these steps of a Barrier Analysis in order.
 ! The behavior comes first. Everything else depends on saying exactly who should do what.
 MCQ[11.7]: Nine of ten families already sleep under a bed net. Should the project do a Barrier Analysis on this behavior?
 + No. Most people already do it, and Non-Doers would be hard to find
-- Yes, since the figure is high
-- Yes, every behavior needs a study
-- Only if a funder asks
+- Yes. A figure as high as that shows the behavior matters
+- Yes. Every behavior that is promoted needs its own study
+- Yes, but only if a funder asks for one in its guidelines
 ! Study behaviors that few people do and that matter for the deaths you want to prevent.
 MCQ[11.7]: Few children are vaccinated, and the health post has had no vaccine for months. What should the team do?
 + Raise the supply problem with the district. A survey is not needed to find the reason
-- Do a Barrier Analysis
-- Teach mothers the benefits of vaccines
-- Stop promoting vaccination
+- Do a Barrier Analysis, to find out why mothers do not bring their children
+- Teach mothers the benefits of vaccines again, at every visit and meeting
+- Stop promoting vaccination, and remove it from the program's priorities
 ! When the reason is plain, act on it.
 MCQ[11.7]: A team has time for two studies this year. Which pair should it choose?
 + Two rare behaviors linked to the leading causes of death in its area
-- The two behaviors with the highest coverage
-- The two that are easiest to ask about
-- Whichever the newest staff member suggests
+- The two behaviors with the highest coverage in its last survey
+- The two that are the easiest to ask about and to observe
+- The two that its newest member of staff knows most about
 ! Matters for deaths, few do it, the reason is unknown, and the team can act.
 MCQ[11.7]: Almost no one in the area does a new behavior. What does the guide advise?
 + Another method, since Barrier Analysis needs Doers to compare

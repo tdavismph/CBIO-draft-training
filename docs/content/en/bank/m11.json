@@ -12,15 +12,15 @@
 "ok": true
 },
 {
-"t": "Counting how many people do a behavior",
+"t": "Counting how many people in an area do a behavior, and how many do not",
 "ok": false
 },
 {
-"t": "Measuring death rates",
+"t": "Measuring the deaths that a behavior prevents, and the rates that result",
 "ok": false
 },
 {
-"t": "Testing what mothers know",
+"t": "Testing what mothers know about a behavior, and what they still need to learn",
 "ok": false
 }
 ],
@@ -43,11 +43,11 @@
 "ok": true
 },
 {
-"t": "The interviewers",
+"t": "The people who carry out the interviews",
 "ok": false
 },
 {
-"t": "The project's staff",
+"t": "The staff who promote the behavior",
 "ok": false
 },
 {
@@ -74,15 +74,15 @@
 "ok": true
 },
 {
-"t": "The team should teach it more",
+"t": "The team should teach this knowledge more often, since both groups value it",
 "ok": false
 },
 {
-"t": "The survey has failed",
+"t": "The survey has failed, since the two groups should always give different answers",
 "ok": false
 },
 {
-"t": "Handwashing does not prevent diarrhea",
+"t": "Handwashing does not prevent diarrhea in this area, whatever the two groups say",
 "ok": false
 }
 ],
@@ -136,15 +136,15 @@
 "ok": true
 },
 {
-"t": "Age, sex, income and schooling",
+"t": "The person's age, sex, income and years of schooling",
 "ok": false
 },
 {
-"t": "Access, policy, culture and divine will",
+"t": "Access, policy, culture, and the belief in divine will",
 "ok": false
 },
 {
-"t": "Knowledge, attitude, practice and coverage",
+"t": "Knowledge, attitudes, practices, and the level of coverage",
 "ok": false
 }
 ],
@@ -171,11 +171,11 @@
 "ok": false
 },
 {
-"t": "It cannot be studied",
+"t": "It cannot be studied by survey",
 "ok": false
 },
 {
-"t": "It matters only for men",
+"t": "It matters only for the men",
 "ok": false
 }
 ],
@@ -198,15 +198,15 @@
 "ok": true
 },
 {
-"t": "Before anything else",
+"t": "Before anything else, in the first month of the project",
 "ok": false
 },
 {
-"t": "Only at the final evaluation",
+"t": "At the final evaluation only, to explain the results",
 "ok": false
 },
 {
-"t": "In place of the census",
+"t": "In place of the census, where time for studies is short",
 "ok": false
 }
 ],
@@ -250,15 +250,15 @@
 "ok": true
 },
 {
-"t": "Yes, since the figure is high",
+"t": "Yes. A figure as high as that shows the behavior matters",
 "ok": false
 },
 {
-"t": "Yes, every behavior needs a study",
+"t": "Yes. Every behavior that is promoted needs its own study",
 "ok": false
 },
 {
-"t": "Only if a funder asks",
+"t": "Yes, but only if a funder asks for one in its guidelines",
 "ok": false
 }
 ],
@@ -281,15 +281,15 @@
 "ok": true
 },
 {
-"t": "Do a Barrier Analysis",
+"t": "Do a Barrier Analysis, to find out why mothers do not bring their children",
 "ok": false
 },
 {
-"t": "Teach mothers the benefits of vaccines",
+"t": "Teach mothers the benefits of vaccines again, at every visit and meeting",
 "ok": false
 },
 {
-"t": "Stop promoting vaccination",
+"t": "Stop promoting vaccination, and remove it from the program's priorities",
 "ok": false
 }
 ],
@@ -312,15 +312,15 @@
 "ok": true
 },
 {
-"t": "The two behaviors with the highest coverage",
+"t": "The two behaviors with the highest coverage in its last survey",
 "ok": false
 },
 {
-"t": "The two that are easiest to ask about",
+"t": "The two that are the easiest to ask about and to observe",
 "ok": false
 },
 {
-"t": "Whichever the newest staff member suggests",
+"t": "The two that its newest member of staff knows most about",
 "ok": false
 }
 ],
@@ -374,15 +374,15 @@
 "ok": true
 },
 {
-"t": "The problem, the cause and the solution",
+"t": "The problem, its cause, and the solution that is proposed",
 "ok": false
 },
 {
-"t": "The goal, the budget and the date",
+"t": "The goal of the project, its budget, and the date",
 "ok": false
 },
 {
-"t": "The Doers, the Non-Doers and the interviewers",
+"t": "The Doers, the Non-Doers, and the interviewers",
 "ok": false
 }
 ],
@@ -436,15 +436,15 @@
 "ok": true
 },
 {
-"t": "The people who approve or disapprove",
+"t": "The people who approve or disapprove of the behavior",
 "ok": false
 },
 {
-"t": "The project's staff",
+"t": "The staff and volunteers who promote the behavior",
 "ok": false
 },
 {
-"t": "The interviewers",
+"t": "The people who are chosen to carry out the interviews",
 "ok": false
 }
 ],
@@ -467,15 +467,15 @@
 "ok": true
 },
 {
-"t": "A person who meets at least one condition",
+"t": "A person who meets at least one condition of the statement",
 "ok": false
 },
 {
-"t": "A person who says she agrees with the behavior",
+"t": "A person who says that she agrees with the behavior statement",
 "ok": false
 },
 {
-"t": "Anyone the interviewer chooses",
+"t": "Anyone whom the interviewer judges to be doing the behavior",
 "ok": false
 }
 ],
@@ -498,15 +498,15 @@
 "ok": true
 },
 {
-"t": "\"Do people here wash their hands?\"",
+"t": "\"Do people here wash their hands before preparing food?\"",
 "ok": false
 },
 {
-"t": "\"You always use soap, don't you?\"",
+"t": "\"You always wash your hands with soap, don't you?\"",
 "ok": false
 },
 {
-"t": "\"Why is handwashing important?\"",
+"t": "\"Why is it important to wash hands before cooking?\"",
 "ok": false
 }
 ],
@@ -529,15 +529,15 @@
 "ok": true
 },
 {
-"t": "To promote an easier behavior from now on",
+"t": "To promote an easier version of the behavior to all families from now on",
 "ok": false
 },
 {
-"t": "To count Non-Doers as Doers",
+"t": "To count some of the Non-Doers as Doers, so that the two groups are equal",
 "ok": false
 },
 {
-"t": "To drop the screening questions",
+"t": "To drop the screening questions, and let each person say which group she is in",
 "ok": false
 }
 ],
@@ -591,15 +591,15 @@
 "ok": true
 },
 {
-"t": "Her belief that the problem is serious",
+"t": "A person's belief that the problem is serious, and that it could happen to her",
 "ok": false
 },
 {
-"t": "Her income",
+"t": "A person's income, and what she can afford to buy in order to do the behavior",
 "ok": false
 },
 {
-"t": "The approval of her family",
+"t": "The approval of a person's family and neighbors when she does the behavior",
 "ok": false
 }
 ],
@@ -653,7 +653,7 @@
 "ok": true
 },
 {
-"t": "All twelve",
+"t": "All twelve of the determinants in the guide's list",
 "ok": false
 },
 {
@@ -661,7 +661,7 @@
 "ok": false
 },
 {
-"t": "Only divine will and culture",
+"t": "Only two of the others: divine will, and culture",
 "ok": false
 }
 ],
@@ -719,11 +719,11 @@
 "ok": false
 },
 {
-"t": "All ninety",
+"t": "All ninety of the sample",
 "ok": false
 },
 {
-"t": "Two members of staff",
+"t": "Two members of the staff",
 "ok": false
 }
 ],

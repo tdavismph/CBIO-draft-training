@@ -20,9 +20,9 @@ N: Try this first.
 A team wants to study handwashing. Which of these is the best statement of the behavior?
 MCQ[11.2]: Which is the best behavior statement?
 + Mothers of children under two wash their hands with soap before preparing food
-- Mothers should know about hygiene
-- Better handwashing in the community
-- Families do not wash their hands
+- Mothers of children under two should know about hygiene and handwashing
+- Better handwashing with soap in every household of the community
+- Families of children under two do not wash their hands with soap
 ! It names who, uses an action that can be seen, and gives the details: with soap, before preparing food.
 
 == teach | The behavior statement
@@ -125,21 +125,21 @@ V: icon | question
 N: Each statement has a fault. Choose the best correction.
 MCQ[11.2]: "Mothers will be aware of the danger signs in newborns." What is the best correction?
 + Mothers of newborns take the baby to the health center the same day they see a danger sign
-- Mothers will understand the danger signs in newborns
-- Mothers and fathers will be more aware of danger signs
-- Newborn danger signs are known
+- Mothers of newborns will understand the danger signs and why they matter
+- Mothers and fathers of newborns will be more aware of the danger signs
+- Newborn danger signs are known by every mother in the community
 ! "Be aware" cannot be seen. The correction names an action, with its details.
 MCQ[11.2]: "Families do not let children defecate in the open." What is the best correction?
 + Caregivers of children under five put the child's feces in a latrine each time
-- Families stop open defecation
+- Families of children under five stop open defecation
 - Children are discouraged from defecating in the open
-- Families do not want dirty yards
+- Caregivers do not want feces left in their yards
 ! State the behavior positively: what to do, who does it, and when.
 MCQ[11.2]: "Pregnant women attend antenatal care and give birth at the health center." What is the fault?
 + It holds two behaviors, which have different barriers. Study one at a time
-- It is too short
-- It does not name a group
-- It uses the present
+- It is too short, and leaves out the details of time and place
+- It does not name the group of people who should do it
+- It uses the present, where the future is the rule
 ! One behavior for each study.
 MCQ[11.2]: The behavior is: mothers of children 6 to 23 months give the child food from four or more food groups each day. Who is a Non-Doer?
 + A mother of a child of ten months who gave food from two groups yesterday
@@ -178,9 +178,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[11.2]: What are the three parts of a behavior statement?
 + The Priority Group, an action verb in the present, and the details
-- The problem, the cause and the solution
-- The goal, the budget and the date
-- The Doers, the Non-Doers and the interviewers
+- The problem, its cause, and the solution that is proposed
+- The goal of the project, its budget, and the date
+- The Doers, the Non-Doers, and the interviewers
 ! Who does what, and how, when, where or how often.
 MCQ[11.2]: Which of these is a behavior?
 + Giving a child with diarrhea oral rehydration solution
@@ -190,27 +190,27 @@ MCQ[11.2]: Which of these is a behavior?
 ! A behavior is an action that another person could see.
 MCQ[11.2]: Who is the Priority Group?
 + The people who should do the behavior, or who make sure a child does
-- The people who approve or disapprove
-- The project's staff
-- The interviewers
+- The people who approve or disapprove of the behavior
+- The staff and volunteers who promote the behavior
+- The people who are chosen to carry out the interviews
 ! Those who support or block the behavior are the Influencing Group.
 MCQ[11.2]: In the classification table, who is a Doer?
 + A person who meets every condition of the behavior statement
-- A person who meets at least one condition
-- A person who says she agrees with the behavior
-- Anyone the interviewer chooses
+- A person who meets at least one condition of the statement
+- A person who says that she agrees with the behavior statement
+- Anyone whom the interviewer judges to be doing the behavior
 ! A Non-Doer fails any one condition.
 MCQ[11.2]: Which screening question follows the guide's rules?
 + "Yesterday, did you wash your hands before preparing food?"
-- "Do people here wash their hands?"
-- "You always use soap, don't you?"
-- "Why is handwashing important?"
+- "Do people here wash their hands before preparing food?"
+- "You always wash your hands with soap, don't you?"
+- "Why is it important to wash hands before cooking?"
 ! Closed, about the person herself, about a set time, and not leading.
 MCQ[11.2]: What does it mean to relax the definition of the behavior?
 + To accept a slightly easier version on the day of the study only, so that enough Doers can be found
-- To promote an easier behavior from now on
-- To count Non-Doers as Doers
-- To drop the screening questions
+- To promote an easier version of the behavior to all families from now on
+- To count some of the Non-Doers as Doers, so that the two groups are equal
+- To drop the screening questions, and let each person say which group she is in
 ! Relax it only as far as needed. The project still promotes the full behavior.
 MCQ[11.3]: Which determinant asks "Who approves, and who disapproves?"
 + Social norms
@@ -220,9 +220,9 @@ MCQ[11.3]: Which determinant asks "Who approves, and who disapproves?"
 ! Social norms are about the people who matter to the person.
 MCQ[11.3]: What is self-efficacy?
 + A person's belief that she can do the behavior with the knowledge, skills and things she has
-- Her belief that the problem is serious
-- Her income
-- The approval of her family
+- A person's belief that the problem is serious, and that it could happen to her
+- A person's income, and what she can afford to buy in order to do the behavior
+- The approval of a person's family and neighbors when she does the behavior
 ! It is asked with two questions: what makes it easy, and what makes it difficult.
 MCQ[11.3]: "If you wash your hands with soap, how likely is it that your child will avoid diarrhea?" Which determinant is this?
 + Action efficacy: whether the behavior works
@@ -232,9 +232,9 @@ MCQ[11.3]: "If you wash your hands with soap, how likely is it that your child w
 ! Susceptibility asks how likely the problem is. Action efficacy asks whether the behavior prevents it.
 MCQ[11.3]: Which determinants are asked with open questions?
 + The four main ones: self-efficacy, social norms, positive and negative consequences
-- All twelve
+- All twelve of the determinants in the guide's list
 - None
-- Only divine will and culture
+- Only two of the others: divine will, and culture
 ! The other eight are mostly closed questions with set answers.
 MCQ[11.3]: What is a cue for action?
 + A reminder to do the behavior
@@ -245,8 +245,8 @@ MCQ[11.3]: What is a cue for action?
 MCQ[11.2]: With how many people does the guide suggest testing the questionnaire before copying it?
 + Six to ten people from the Priority Group
 - None
-- All ninety
-- Two members of staff
+- All ninety of the sample
+- Two members of the staff
 ! Test in the local language, correct, and then copy.
 
 == jobaid | Job aid

@@ -55,15 +55,15 @@
 "ok": true
 },
 {
-"t": "The district agrees at once",
+"t": "The district agrees at once, since the CHWs are already trained",
 "ok": false
 },
 {
-"t": "The district takes the registers and dismisses the CHWs",
+"t": "The district takes the registers, and dismisses the 40 CHWs",
 "ok": false
 },
 {
-"t": "The district asks for forty more",
+"t": "The district agrees, and asks the project for forty more CHWs",
 "ok": false
 }
 ]
@@ -261,11 +261,11 @@
 "ok": false
 },
 {
-"t": "Eleven hour-long visits by paid workers",
+"t": "Eleven hour-long visits to each mother by paid workers",
 "ok": false
 },
 {
-"t": "The project's vehicles",
+"t": "The vehicles and tablets that the project bought",
 "ok": false
 }
 ]
@@ -283,15 +283,15 @@
 "ok": true
 },
 {
-"t": "Volunteers do not want recognition",
+"t": "Volunteers do not want recognition of any kind, and are offended when a project offers it",
 "ok": false
 },
 {
-"t": "Volunteers work too few hours",
+"t": "Volunteers work too few hours for a payment to be worked out fairly for each one of them",
 "ok": false
 },
 {
-"t": "The Ministry forbids all recognition",
+"t": "Ministries of health forbid projects to give volunteers any recognition, in money or in kind",
 "ok": false
 }
 ]
@@ -456,15 +456,15 @@
 "ok": true
 },
 {
-"t": "In the final three months",
+"t": "In the final three months of the project",
 "ok": false
 },
 {
-"t": "After the final evaluation",
+"t": "After the final evaluation has reported",
 "ok": false
 },
 {
-"t": "When funds run out",
+"t": "When the project's funds begin to run out",
 "ok": false
 }
 ]
@@ -482,15 +482,15 @@
 "ok": true
 },
 {
-"t": "All volunteers had stopped",
+"t": "All the volunteers had stopped within the first year",
 "ok": false
 },
 {
-"t": "Volunteers were being paid by the government",
+"t": "Most volunteers were being paid by the government",
 "ok": false
 },
 {
-"t": "The projects had restarted",
+"t": "The projects had restarted with new outside funds",
 "ok": false
 }
 ]
@@ -508,15 +508,15 @@
 "ok": true
 },
 {
-"t": "Twenty households for each volunteer",
+"t": "Twenty or more households for each volunteer, visited each week",
 "ok": false
 },
 {
-"t": "Payment for each lesson",
+"t": "A small payment for each lesson taught and each birth reported",
 "ok": false
 },
 {
-"t": "No contact with the health service",
+"t": "Independence from the health service and from its staff",
 "ok": false
 }
 ]
@@ -534,15 +534,15 @@
 "ok": true
 },
 {
-"t": "That the project will stay for ever",
+"t": "That the project will stay for as long as they work",
 "ok": false
 },
 {
-"t": "That they will be employed one day",
+"t": "That the best of them will be employed one day",
 "ok": false
 },
 {
-"t": "Nothing about the future",
+"t": "Nothing about what happens when the project ends",
 "ok": false
 }
 ]
@@ -586,15 +586,15 @@
 "ok": true
 },
 {
-"t": "It copied it in every district within a year",
+"t": "It trained staff, and put the method in place in every district within a year",
 "ok": false
 },
 {
-"t": "It rejected the model as poor in quality",
+"t": "It studied the model, and rejected it as too poor in quality to be copied",
 "ok": false
 },
 {
-"t": "It asked the project to leave",
+"t": "It took over the project's own area, and asked the project to leave the country",
 "ok": false
 }
 ]
@@ -612,15 +612,15 @@
 "ok": true
 },
 {
-"t": "A new hospital",
+"t": "A new hospital or health center in each district that has Care Groups",
 "ok": false
 },
 {
-"t": "A vehicle for each volunteer",
+"t": "A bicycle or a motorbike for each volunteer and each health worker",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing more than it has. Care Groups run by themselves once trained",
 "ok": false
 }
 ]
@@ -638,15 +638,15 @@
 "ok": true
 },
 {
-"t": "A task that needs a new kind of worker",
+"t": "A task that needs a new kind of worker, whom the district would have to recruit and pay",
 "ok": false
 },
 {
-"t": "A task that needs transport it does not have",
+"t": "A task that needs transport and fuel which the district does not have in its budget",
 "ok": false
 },
 {
-"t": "A task no one in the district has seen",
+"t": "A task that no one in the district has seen done, handed over with a written guide",
 "ok": false
 }
 ]
@@ -664,15 +664,15 @@
 "ok": true
 },
 {
-"t": "Hand it over anyway",
+"t": "Hand it over as it is, and let the Ministry adapt it",
 "ok": false
 },
 {
-"t": "Hide it from the Ministry",
+"t": "Leave it out of the plan that the Ministry is shown",
 "ok": false
 },
 {
-"t": "End the whole program",
+"t": "End the whole program, since one part cannot last",
 "ok": false
 }
 ]
@@ -690,15 +690,15 @@
 "ok": true
 },
 {
-"t": "With the funder only",
+"t": "With the funder only, since it pays for the work that is reported",
 "ok": false
 },
 {
-"t": "With no one until the end",
+"t": "With no one until the end, when all are sent in the final report",
 "ok": false
 },
 {
-"t": "With the community only",
+"t": "With the community only, at its meeting each quarter of the year",
 "ok": false
 }
 ]
@@ -716,15 +716,15 @@
 "ok": true
 },
 {
-"t": "The project's staff holiday list",
+"t": "The holiday list of the project's staff",
 "ok": false
 },
 {
-"t": "The price of the vehicles",
+"t": "The price paid for each of the vehicles",
 "ok": false
 },
 {
-"t": "The names of all household members",
+"t": "The names of every member of each household",
 "ok": false
 }
 ]
@@ -742,15 +742,15 @@
 "ok": true
 },
 {
-"t": "The district alone, then together",
+"t": "The district alone at first, then the project and the district together, then the project",
 "ok": false
 },
 {
-"t": "The project alone until the last day",
+"t": "The project alone until the last day, then the district alone from the day after that",
 "ok": false
 },
 {
-"t": "No order is needed",
+"t": "No order is needed. Each part is handed over whenever the district says that it is ready",
 "ok": false
 }
 ]

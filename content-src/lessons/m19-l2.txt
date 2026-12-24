@@ -25,9 +25,9 @@ N: Try this first.
 A local official asks a supervisor for the list of all pregnant women in one village, with their names, so that his office can plan. What should the supervisor do?
 MCQ[19.4]: An official asks for the names of all pregnant women in a village. What should the supervisor do?
 + Offer the number of pregnant women, without names, and refer the request for names to the manager
-- Hand over the list
-- Read the names aloud to him
-- Refuse to speak with him
+- Hand over the list of names, since an official has the right to ask for it
+- Read the names aloud to him, so that no written copy leaves the program
+- Refuse to speak with him, and report the request to the village leader
 ! Totals can be shared. Names are shared only as families agreed, and only with those who need them to give care.
 
 == teach | Why household data need protecting
@@ -147,9 +147,9 @@ B: Pressing a mother until she agrees to visits
 ! Consent is asked and respected. Each person sees what she needs. Records are kept safe. Figures are shared, and names hardly ever.
 MCQ[19.4]: A tablet is lost on a bus. What must happen, and when?
 + It is reported the same day, and the worker's secret number is changed at once
-- It is reported at the monthly meeting
-- Nothing, since the tablet has a secret number
-- The worker buys another and says nothing
+- It is reported at the next monthly meeting, and a new tablet is issued
+- Nothing, since no one can open the tablet without the secret number
+- The worker buys another tablet herself, and says nothing to anyone
 ! A lost tablet can no longer send or receive once the number is changed. Records already on it remain there, so speed matters.
 
 == practice | Practice: the final evaluation
@@ -178,9 +178,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[19.4]: What are the four rules for protecting household data in this lesson?
 + Consent, who may see, storage, and what is shared
-- Speed, cost, size and color
-- Census, survey, register and report
-- Plan, act, review and plan again
+- Speed, cost, size, and the kind of tablet
+- The census, the survey, the register and the report
+- Plan the work, act, review it, and plan again
 ! Ask and respect the answer. Limit access. Keep records safe. Share figures, and names hardly ever.
 MCQ[19.4]: A family declines at the census. What is recorded about it in the Register?
 + Nothing about the family. The house is counted as a refusal
@@ -190,9 +190,9 @@ MCQ[19.4]: A family declines at the census. What is recorded about it in the Reg
 ! "No" means that nothing about the family is recorded.
 MCQ[19.4]: A mother has agreed to visits, and then asks for them to stop. What happens?
 + Visits stop, and workers no longer receive her earlier health records
-- Visits go on until the child is two
-- Her records are shown to the village leader
-- She is pressed to change her mind
+- Visits go on until the child is two, as she first agreed
+- Visits stop, and her records are passed to the village leader
+- Visits stop for a month, and then she is pressed to agree again
 ! A family may stop at any time. A danger sign is still acted on, and a referral is still followed.
 MCQ[19.4]: Why may a mother ask that messages to her phone stay general?
 + Others may read a shared phone
@@ -208,21 +208,21 @@ MCQ[19.4]: What does a volunteer see in the Register?
 ! Each person sees what she needs for her work.
 MCQ[19.4]: What does the international office that supports the Register receive?
 + A copy without names, villages, locations or written notes
-- Every record with names
-- Nothing at all
-- Photographs of each family
+- A full copy of every record, with names
+- Nothing at all. No copy leaves the country
+- A copy with photographs of each family
 ! Beyond the program, the rule is totals and records that cannot identify anyone.
 MCQ[19.4]: Before records of real families are entered into any system, what must the manager know?
 + Where the data are stored, what the country's law requires, and whether the system's security has been reviewed
-- The color of the tablets
-- The funder's preferences only
-- Nothing. The system looks after it
+- Which make of tablet the workers will carry, how many are needed, and what each one costs
+- What the funder would prefer, and whether the funder has used the same system in other countries
+- Nothing more than how to enter a record. A system that asks for a secret number looks after the rest
 ! The Register's own manual sets these three conditions.
 MCQ[19.5]: Why must the final KPC survey use the same questions and method as the baseline?
 + So that a change in the result reflects a real change
-- To save printing
-- Because interviewers know them by heart
-- It need not
+- To save the cost of printing new forms
+- Because the interviewers know them by heart
+- It need not. Better questions give better data
 ! Results can be compared only when they were measured in the same way.
 MCQ[19.5]: What are the three lines of evidence that belong together in a final evaluation?
 + Services given, coverage, and deaths
@@ -232,27 +232,27 @@ MCQ[19.5]: What are the three lines of evidence that belong together in a final 
 ! A fall in deaths is far more believable when services and coverage are shown beside it.
 MCQ[19.5]: Why is a comparison with national figures the weakest of the manual's four?
 + The national figures were gathered in a different way
-- National figures are always wrong
-- It takes too long
-- It is not allowed
+- National figures are always out of date
+- It takes too long to obtain the figures
+- A project is not allowed to make it
 ! It is still useful. It shows whether deaths were falling everywhere.
 MCQ[19.5]: Why does the manual reject leaving one group of families without services in order to compare?
 + It is not acceptable to withhold care from people who need it
-- It would take too many staff
-- Families would not notice
-- It gives the wrong answer
+- It would take too many staff to follow two groups of families
+- The families left out would learn of it and would complain
+- A comparison of that kind always gives the wrong answer
 ! The manual calls for alternatives that do not withhold care.
 MCQ[19.5]: Which statement about a fall in deaths is most accurate?
 + "The fall is consistent with the program's work and was faster than the national fall. It does not prove the program was the cause."
-- "The program caused the fall."
-- "Nothing can be said."
-- "The fall was caused by the weather."
+- "Every death was registered, and deaths fell while services rose. The program caused the fall, and the report can say so."
+- "A program without a comparison group cannot say anything about a fall in deaths, so the report should not mention it."
+- "Deaths fell across the whole country in the same years, so the fall was caused by national trends and not by the program."
 ! Say what you measured, how, and what else could explain it.
 MCQ[19.5]: An indicator did not improve. What should the report do?
 + Include it, with the likely reason
-- Leave it out
-- Change the baseline
-- Blame the community
+- Leave it out of the report
+- Change the baseline to fit
+- Include it, and blame families
 ! An evaluation that reports its failures is believed, and teaches the next team.
 
 == jobaid | Job aid

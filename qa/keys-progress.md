@@ -7,6 +7,6 @@ Method: `python3 qa/keys_show.py content-src/lessons/<lesson>.txt full` lists th
 | Unit tests 1 to 7 | done |
 | Modules 1 to 4 (Level 1) | done |
 | Module 5 | done |
-| Modules 6 to 10, 13, 14, 17, 18 | done |
-| Module 19 (rest of Level 2) | not started |
-| Modules 11, 12, 15, 16 (Level 3) | not started |
+| Modules 6 to 10, 13, 14, 17, 18, 19 (all of Level 2) | done |
+| Module 11, lessons 1 and 2 | done |
+| Module 11 lessons 3 and 4, Modules 12, 15, 16 (rest of Level 3) | not started |

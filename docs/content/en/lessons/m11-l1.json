@@ -52,15 +52,15 @@
 "ok": true
 },
 {
-"t": "Teach the benefits again, more often",
+"t": "Teach the benefits again, more often and to more people",
 "ok": false
 },
 {
-"t": "Give up on this behavior",
+"t": "Give up on this behavior, and choose an easier one",
 "ok": false
 },
 {
-"t": "Tell mothers that it is the rule",
+"t": "Tell the mothers that exclusive breastfeeding is the rule",
 "ok": false
 }
 ]
@@ -252,15 +252,15 @@
 "ok": true
 },
 {
-"t": "To praise the Doers",
+"t": "To praise the Doers and encourage them to go on",
 "ok": false
 },
 {
-"t": "To double the size of the survey",
+"t": "To double the size of the survey sample",
 "ok": false
 },
 {
-"t": "Because Doers are easier to find",
+"t": "Because Doers are easier to find and to ask",
 "ok": false
 }
 ]
@@ -392,15 +392,15 @@
 "ok": true
 },
 {
-"t": "Counting how many people do a behavior",
+"t": "Counting how many people in an area do a behavior, and how many do not",
 "ok": false
 },
 {
-"t": "Measuring death rates",
+"t": "Measuring the deaths that a behavior prevents, and the rates that result",
 "ok": false
 },
 {
-"t": "Testing what mothers know",
+"t": "Testing what mothers know about a behavior, and what they still need to learn",
 "ok": false
 }
 ]
@@ -418,11 +418,11 @@
 "ok": true
 },
 {
-"t": "The interviewers",
+"t": "The people who carry out the interviews",
 "ok": false
 },
 {
-"t": "The project's staff",
+"t": "The staff who promote the behavior",
 "ok": false
 },
 {
@@ -444,15 +444,15 @@
 "ok": true
 },
 {
-"t": "The team should teach it more",
+"t": "The team should teach this knowledge more often, since both groups value it",
 "ok": false
 },
 {
-"t": "The survey has failed",
+"t": "The survey has failed, since the two groups should always give different answers",
 "ok": false
 },
 {
-"t": "Handwashing does not prevent diarrhea",
+"t": "Handwashing does not prevent diarrhea in this area, whatever the two groups say",
 "ok": false
 }
 ]
@@ -496,15 +496,15 @@
 "ok": true
 },
 {
-"t": "Age, sex, income and schooling",
+"t": "The person's age, sex, income and years of schooling",
 "ok": false
 },
 {
-"t": "Access, policy, culture and divine will",
+"t": "Access, policy, culture, and the belief in divine will",
 "ok": false
 },
 {
-"t": "Knowledge, attitude, practice and coverage",
+"t": "Knowledge, attitudes, practices, and the level of coverage",
 "ok": false
 }
 ]
@@ -526,11 +526,11 @@
 "ok": false
 },
 {
-"t": "It cannot be studied",
+"t": "It cannot be studied by survey",
 "ok": false
 },
 {
-"t": "It matters only for men",
+"t": "It matters only for the men",
 "ok": false
 }
 ]
@@ -548,15 +548,15 @@
 "ok": true
 },
 {
-"t": "Before anything else",
+"t": "Before anything else, in the first month of the project",
 "ok": false
 },
 {
-"t": "Only at the final evaluation",
+"t": "At the final evaluation only, to explain the results",
 "ok": false
 },
 {
-"t": "In place of the census",
+"t": "In place of the census, where time for studies is short",
 "ok": false
 }
 ]
@@ -590,15 +590,15 @@
 "ok": true
 },
 {
-"t": "Yes, since the figure is high",
+"t": "Yes. A figure as high as that shows the behavior matters",
 "ok": false
 },
 {
-"t": "Yes, every behavior needs a study",
+"t": "Yes. Every behavior that is promoted needs its own study",
 "ok": false
 },
 {
-"t": "Only if a funder asks",
+"t": "Yes, but only if a funder asks for one in its guidelines",
 "ok": false
 }
 ]
@@ -616,15 +616,15 @@
 "ok": true
 },
 {
-"t": "Do a Barrier Analysis",
+"t": "Do a Barrier Analysis, to find out why mothers do not bring their children",
 "ok": false
 },
 {
-"t": "Teach mothers the benefits of vaccines",
+"t": "Teach mothers the benefits of vaccines again, at every visit and meeting",
 "ok": false
 },
 {
-"t": "Stop promoting vaccination",
+"t": "Stop promoting vaccination, and remove it from the program's priorities",
 "ok": false
 }
 ]
@@ -642,15 +642,15 @@
 "ok": true
 },
 {
-"t": "The two behaviors with the highest coverage",
+"t": "The two behaviors with the highest coverage in its last survey",
 "ok": false
 },
 {
-"t": "The two that are easiest to ask about",
+"t": "The two that are the easiest to ask about and to observe",
 "ok": false
 },
 {
-"t": "Whichever the newest staff member suggests",
+"t": "The two that its newest member of staff knows most about",
 "ok": false
 }
 ]

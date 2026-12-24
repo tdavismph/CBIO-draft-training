@@ -12,15 +12,15 @@
 "ok": true
 },
 {
-"t": "In the final three months",
+"t": "In the final three months of the project",
 "ok": false
 },
 {
-"t": "After the final evaluation",
+"t": "After the final evaluation has reported",
 "ok": false
 },
 {
-"t": "When funds run out",
+"t": "When the project's funds begin to run out",
 "ok": false
 }
 ],
@@ -42,15 +42,15 @@
 "ok": true
 },
 {
-"t": "All volunteers had stopped",
+"t": "All the volunteers had stopped within the first year",
 "ok": false
 },
 {
-"t": "Volunteers were being paid by the government",
+"t": "Most volunteers were being paid by the government",
 "ok": false
 },
 {
-"t": "The projects had restarted",
+"t": "The projects had restarted with new outside funds",
 "ok": false
 }
 ],
@@ -72,15 +72,15 @@
 "ok": true
 },
 {
-"t": "Twenty households for each volunteer",
+"t": "Twenty or more households for each volunteer, visited each week",
 "ok": false
 },
 {
-"t": "Payment for each lesson",
+"t": "A small payment for each lesson taught and each birth reported",
 "ok": false
 },
 {
-"t": "No contact with the health service",
+"t": "Independence from the health service and from its staff",
 "ok": false
 }
 ],
@@ -102,15 +102,15 @@
 "ok": true
 },
 {
-"t": "That the project will stay for ever",
+"t": "That the project will stay for as long as they work",
 "ok": false
 },
 {
-"t": "That they will be employed one day",
+"t": "That the best of them will be employed one day",
 "ok": false
 },
 {
-"t": "Nothing about the future",
+"t": "Nothing about what happens when the project ends",
 "ok": false
 }
 ],
@@ -162,15 +162,15 @@
 "ok": true
 },
 {
-"t": "It copied it in every district within a year",
+"t": "It trained staff, and put the method in place in every district within a year",
 "ok": false
 },
 {
-"t": "It rejected the model as poor in quality",
+"t": "It studied the model, and rejected it as too poor in quality to be copied",
 "ok": false
 },
 {
-"t": "It asked the project to leave",
+"t": "It took over the project's own area, and asked the project to leave the country",
 "ok": false
 }
 ],
@@ -192,15 +192,15 @@
 "ok": true
 },
 {
-"t": "A new hospital",
+"t": "A new hospital or health center in each district that has Care Groups",
 "ok": false
 },
 {
-"t": "A vehicle for each volunteer",
+"t": "A bicycle or a motorbike for each volunteer and each health worker",
 "ok": false
 },
 {
-"t": "Nothing",
+"t": "Nothing more than it has. Care Groups run by themselves once trained",
 "ok": false
 }
 ],
@@ -222,15 +222,15 @@
 "ok": true
 },
 {
-"t": "A task that needs a new kind of worker",
+"t": "A task that needs a new kind of worker, whom the district would have to recruit and pay",
 "ok": false
 },
 {
-"t": "A task that needs transport it does not have",
+"t": "A task that needs transport and fuel which the district does not have in its budget",
 "ok": false
 },
 {
-"t": "A task no one in the district has seen",
+"t": "A task that no one in the district has seen done, handed over with a written guide",
 "ok": false
 }
 ],
@@ -252,15 +252,15 @@
 "ok": true
 },
 {
-"t": "Hand it over anyway",
+"t": "Hand it over as it is, and let the Ministry adapt it",
 "ok": false
 },
 {
-"t": "Hide it from the Ministry",
+"t": "Leave it out of the plan that the Ministry is shown",
 "ok": false
 },
 {
-"t": "End the whole program",
+"t": "End the whole program, since one part cannot last",
 "ok": false
 }
 ],
@@ -282,15 +282,15 @@
 "ok": true
 },
 {
-"t": "With the funder only",
+"t": "With the funder only, since it pays for the work that is reported",
 "ok": false
 },
 {
-"t": "With no one until the end",
+"t": "With no one until the end, when all are sent in the final report",
 "ok": false
 },
 {
-"t": "With the community only",
+"t": "With the community only, at its meeting each quarter of the year",
 "ok": false
 }
 ],
@@ -312,15 +312,15 @@
 "ok": true
 },
 {
-"t": "The project's staff holiday list",
+"t": "The holiday list of the project's staff",
 "ok": false
 },
 {
-"t": "The price of the vehicles",
+"t": "The price paid for each of the vehicles",
 "ok": false
 },
 {
-"t": "The names of all household members",
+"t": "The names of every member of each household",
 "ok": false
 }
 ],
@@ -342,15 +342,15 @@
 "ok": true
 },
 {
-"t": "The district alone, then together",
+"t": "The district alone at first, then the project and the district together, then the project",
 "ok": false
 },
 {
-"t": "The project alone until the last day",
+"t": "The project alone until the last day, then the district alone from the day after that",
 "ok": false
 },
 {
-"t": "No order is needed",
+"t": "No order is needed. Each part is handed over whenever the district says that it is ready",
 "ok": false
 }
 ],
@@ -372,15 +372,15 @@
 "ok": true
 },
 {
-"t": "Speed, cost, size and color",
+"t": "Speed, cost, size, and the kind of tablet",
 "ok": false
 },
 {
-"t": "Census, survey, register and report",
+"t": "The census, the survey, the register and the report",
 "ok": false
 },
 {
-"t": "Plan, act, review and plan again",
+"t": "Plan the work, act, review it, and plan again",
 "ok": false
 }
 ],
@@ -432,15 +432,15 @@
 "ok": true
 },
 {
-"t": "Visits go on until the child is two",
+"t": "Visits go on until the child is two, as she first agreed",
 "ok": false
 },
 {
-"t": "Her records are shown to the village leader",
+"t": "Visits stop, and her records are passed to the village leader",
 "ok": false
 },
 {
-"t": "She is pressed to change her mind",
+"t": "Visits stop for a month, and then she is pressed to agree again",
 "ok": false
 }
 ],
@@ -522,15 +522,15 @@
 "ok": true
 },
 {
-"t": "Every record with names",
+"t": "A full copy of every record, with names",
 "ok": false
 },
 {
-"t": "Nothing at all",
+"t": "Nothing at all. No copy leaves the country",
 "ok": false
 },
 {
-"t": "Photographs of each family",
+"t": "A copy with photographs of each family",
 "ok": false
 }
 ],
@@ -552,15 +552,15 @@
 "ok": true
 },
 {
-"t": "The color of the tablets",
+"t": "Which make of tablet the workers will carry, how many are needed, and what each one costs",
 "ok": false
 },
 {
-"t": "The funder's preferences only",
+"t": "What the funder would prefer, and whether the funder has used the same system in other countries",
 "ok": false
 },
 {
-"t": "Nothing. The system looks after it",
+"t": "Nothing more than how to enter a record. A system that asks for a secret number looks after the rest",
 "ok": false
 }
 ],
@@ -582,15 +582,15 @@
 "ok": true
 },
 {
-"t": "To save printing",
+"t": "To save the cost of printing new forms",
 "ok": false
 },
 {
-"t": "Because interviewers know them by heart",
+"t": "Because the interviewers know them by heart",
 "ok": false
 },
 {
-"t": "It need not",
+"t": "It need not. Better questions give better data",
 "ok": false
 }
 ],
@@ -642,15 +642,15 @@
 "ok": true
 },
 {
-"t": "National figures are always wrong",
+"t": "National figures are always out of date",
 "ok": false
 },
 {
-"t": "It takes too long",
+"t": "It takes too long to obtain the figures",
 "ok": false
 },
 {
-"t": "It is not allowed",
+"t": "A project is not allowed to make it",
 "ok": false
 }
 ],
@@ -672,15 +672,15 @@
 "ok": true
 },
 {
-"t": "It would take too many staff",
+"t": "It would take too many staff to follow two groups of families",
 "ok": false
 },
 {
-"t": "Families would not notice",
+"t": "The families left out would learn of it and would complain",
 "ok": false
 },
 {
-"t": "It gives the wrong answer",
+"t": "A comparison of that kind always gives the wrong answer",
 "ok": false
 }
 ],
@@ -702,15 +702,15 @@
 "ok": true
 },
 {
-"t": "\"The program caused the fall.\"",
+"t": "\"Every death was registered, and deaths fell while services rose. The program caused the fall, and the report can say so.\"",
 "ok": false
 },
 {
-"t": "\"Nothing can be said.\"",
+"t": "\"A program without a comparison group cannot say anything about a fall in deaths, so the report should not mention it.\"",
 "ok": false
 },
 {
-"t": "\"The fall was caused by the weather.\"",
+"t": "\"Deaths fell across the whole country in the same years, so the fall was caused by national trends and not by the program.\"",
 "ok": false
 }
 ],
@@ -732,15 +732,15 @@
 "ok": true
 },
 {
-"t": "Leave it out",
+"t": "Leave it out of the report",
 "ok": false
 },
 {
-"t": "Change the baseline",
+"t": "Change the baseline to fit",
 "ok": false
 },
 {
-"t": "Blame the community",
+"t": "Include it, and blame families",
 "ok": false
 }
 ],
