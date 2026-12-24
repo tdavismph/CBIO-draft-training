@@ -502,5 +502,13 @@
  "step9": {
   "status": "in progress",
   "note": "README.md and REVIEW-NEEDED.md written; they are updated as narration and clips proceed"
+ },
+ "clips": {
+  "status": "in progress",
+  "note": "storyboards and scripts written for all eight (Materials page); stills and assembly under way; none built yet"
+ },
+ "step7b": {
+  "status": "in progress",
+  "note": "scripts, storyboards and the assembly tool written (tools/build_clips.py); clips are built one at a time"
  }
 }

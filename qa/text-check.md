@@ -124,6 +124,14 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 | docs/print/roleplay-4-verbal-autopsy.html | ok |
 | docs/print/roleplay-5-care-group-lesson.html | ok |
 | docs/print/roleplay-6-supervision-feedback.html | ok |
+| docs/print/storyboard-1-the-first-community-meeting.html | ok |
+| docs/print/storyboard-2-mapping-and-house-numbering.html | ok |
+| docs/print/storyboard-3-a-census-interview.html | ok |
+| docs/print/storyboard-4-a-routine-home-visit.html | ok |
+| docs/print/storyboard-5-a-care-group-meeting.html | ok |
+| docs/print/storyboard-6-a-verbal-autopsy-interview.html | ok |
+| docs/print/storyboard-7-a-supervision-visit.html | ok |
+| docs/print/storyboard-8-a-data-review-meeting.html | ok |
 | docs/print/study-m01.html | ok |
 | docs/print/study-m02.html | ok |
 | docs/print/study-m03.html | ok |

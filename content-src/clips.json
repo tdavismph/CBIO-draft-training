@@ -1,0 +1,50 @@
+[
+ {
+  "id": "clip1",
+  "title": "The first community meeting",
+  "about": "A project team asks a village assembly whether it wants to work together. Goes with Module 6.",
+  "built": false
+ },
+ {
+  "id": "clip2",
+  "title": "Mapping and house numbering",
+  "about": "A team draws the map of a village and numbers every house. Goes with Module 7.",
+  "built": false
+ },
+ {
+  "id": "clip3",
+  "title": "A census interview",
+  "about": "A census pair visits one household. Goes with Modules 7 and 8.",
+  "built": false
+ },
+ {
+  "id": "clip4",
+  "title": "A routine home visit",
+  "about": "A CHW makes a scheduled visit to a mother and her baby. Goes with Module 14.",
+  "built": false
+ },
+ {
+  "id": "clip5",
+  "title": "A Care Group meeting",
+  "about": "A CHW leads a lesson for her Care Group Volunteers. Goes with Module 15, which is optional.",
+  "built": false
+ },
+ {
+  "id": "clip6",
+  "title": "A verbal autopsy interview",
+  "about": "A nurse visits a family some weeks after the death of a baby, to learn what happened. Shown with restraint. Goes with Module 13.",
+  "built": false
+ },
+ {
+  "id": "clip7",
+  "title": "A supervision visit",
+  "about": "A supervisor observes a CHW at a home visit and gives feedback. Goes with Module 17.",
+  "built": false
+ },
+ {
+  "id": "clip8",
+  "title": "A data review meeting",
+  "about": "Health workers, supervisors, facility staff and community leaders review deaths and coverage, and decide what to change. Goes with Module 18.",
+  "built": false
+ }
+]

@@ -1,0 +1,25 @@
+# Clip storyboard 8: A data review meeting
+
+Health workers, supervisors, facility staff and community leaders review deaths and coverage, and decide what to change. Goes with Module 18. About 324 words of narration, roughly 2.4 minutes. Status: not built; this storyboard and script stand in for it.
+
+Each still is a drawing, labelled "Illustration" in the player. No photographs and no realistic images of people are used. The people and the village are the same in all eight clips: Esther, a community health worker in her thirties, with a blue headscarf, a green dress and a cloth shoulder bag; Joyce, a nurse supervisor in her forties, with glasses, a white blouse and a grey skirt; Mary, a Care Group Volunteer, with a yellow dress and a red headscarf; Amina, a young mother in an orange wrap, carrying her baby; Daudi, an elderly village leader with a brown hat and a walking stick; Peter, a young man with a red cap and a clipboard. Names, people and events are invented.
+
+| Shot | Picture | Narration |
+|---|---|---|
+| 1 | A simple meeting room at a health post. Joyce, Esther, three other health workers, a clinic nurse and Daudi sit around a table. A large sheet of paper hangs on the wall behind them. | Every three months, the team meets to look at its own numbers. Health workers, supervisors, staff of the health center, and leaders of the community. The people who can act are in the room. |
+| 2 | Joyce stands beside a large sheet of paper on the wall showing a simple grid of boxes with small marks in them, like a tally chart. | Joyce begins with the deaths. She has drawn a table: by age, and by cause. The team reads the totals first. Then it looks for the largest box. |
+| 3 | Joyce points to one box in the grid that holds more marks than the others. The people at the table look closely. | More than half of the deaths were of babies in their first month. Most of those were in the first two days of life. That is the finding to put into plain words. |
+| | **Question stop** | The team has a table of deaths by age and cause. What does it do first? **Answer:** Reads the totals, then finds the largest box Read the totals, find the largest cell, and state the finding in plain words. |
+| 4 | Esther stands and speaks to the group, her hands folded. The others listen seriously. | Then one account is told, without the family's name. Esther tells what the family told the nurse. The baby would not feed. They thought he was tired. They set out late. |
+| 5 | On a second sheet of paper, Joyce makes tally marks in four columns. One column has many more marks than the others. | Across all the accounts, the team tallies the delays. Where was the road to care blocked? Most often, at the very start. Families did not see the danger. |
+| 6 | The clinic nurse speaks, looking concerned. Daudi listens with his hat on his knee. | No one is blamed. Not the families, and not the workers. The nurse from the health center says that two babies also waited too long at her door. She will take that to her own team. |
+| | **Question stop** | How is a family's account told at the review? **Answer:** Without the family's name, and without blame Accounts are told without names where community members are present. No one is blamed. |
+| 7 | Joyce writes on a fresh sheet of paper divided into four columns while the group discusses. | Now the plan. Each action has four parts. What will change. Who will do it. By when. And how we will know. |
+| | **Question stop** | What are the four parts of each action in the plan? **Answer:** What will change, who, by when, and how we will know An action without a name and a date is a wish. The next review begins with what became of the plan. |
+| 8 | Esther and the other health workers nod as Joyce points at them in turn. Daudi raises his hand to speak. | Every health worker will teach newborn danger signs again at each visit in pregnancy, starting this month. Daudi offers to speak of it at the village assembly. In three months, the team will count how many newborns were seen in their first two days. |
+| 9 | The group looks at a third sheet of paper with simple bars of different heights for three areas. | They look at coverage too, area by area. One area is behind on every measure. Its health worker has homes across the river. The team will not scold her. It will ask what she needs. |
+| 10 | Outside the health post, the group breaks up. Daudi shakes hands with Joyce. Esther walks away with another health worker, talking. | The plan is written before the meeting ends. At the next review, the first question will be what became of it. Count, look, decide, act, and look again. That is what impact-oriented means. |
+
+Other answers offered at the question stops: (1) Looks for someone to blame; Works out a rate from a handful of deaths; Sets the table aside. (2) With the family's name, so that all know; It is not told; Only in writing to the district. (3) Problem, cause, blame and penalty; Budget, vehicle, fuel and allowance; Date, place, time and chair.
+
+Source: the lessons of Module 18 and the sources listed in them. Draft for review.

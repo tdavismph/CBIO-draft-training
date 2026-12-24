@@ -17,7 +17,7 @@ Resume rule: read this file and DECISIONS.md, then continue from the first item 
 | Step 6. Three pilot lessons (m01-l1 standard, m08-l2 data, m01-c1 CHW) | done | m01-l1, m08-l2, m01-c1 pass start to finish; see DECISIONS 16 |
 | Step 7. All modules | done | all 21 modules built and checked: 61 manager and nurse lessons, 17 CHW lessons, 7 unit tests, the final assessment, plans, job aids, study guides, six role-play kits and the supervised practice checklists. The optional values lesson is tracked below |
 | Step 7a. Narration | in progress | narrated: Level 1 (12 lessons) and CHW lessons m06-c1, m07-c1 to c3, m13-c1, m13-c2, m14-c1 to c3, m18-c1, m20-c1. Not yet narrated: CHW lessons m15-c1 to c3 and m16-c1; all Level 2 and Level 3 manager lessons. Procedure in tools/NARRATION.md |
-| Step 7b. Eight virtual site visit clips | not started |  |
+| Step 7b. Eight virtual site visit clips | in progress | scripts, storyboards and the assembly tool written (tools/build_clips.py); clips are built one at a time |
 | Step 8. Checks on the whole course | in progress | whole-course checks run and passed (qa/whole-course-check.md); independent review of five random lessons under way |
 | Step 9. Hand over | in progress | README.md and REVIEW-NEEDED.md written; they are updated as narration and clips proceed |
 
@@ -247,4 +247,4 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut7
 |---|---|---|
 | Optional lesson: the values behind CBIO+ | checked | built from the essay; includes a faith section; not scored |
 | Six role-play kits (printable) | done | six kits written: first community meeting, census interview, home visit, verbal autopsy, leading a Care Group lesson, supervision feedback. Untested with learners. |
-| Eight virtual site visit clips | not started |  |
+| Eight virtual site visit clips | in progress | storyboards and scripts written for all eight (Materials page); stills and assembly under way; none built yet |

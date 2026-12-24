@@ -1,0 +1,180 @@
+{
+ "style": "Flat, simple hand-drawn illustration in warm colors, like a page of a community health picture book. A rural African village with thatched and tin-roofed houses, red earth paths, banana plants and green hills. People are drawn as simple, friendly figures with plain features and modest everyday clothes. This is a drawing, not a photograph. No writing, letters, numbers or logos anywhere in the picture. Wide picture, 16 by 9.",
+ "cast": {
+  "Esther": "Esther, a community health worker in her thirties, with a blue headscarf, a green dress and a cloth shoulder bag",
+  "Joyce": "Joyce, a nurse supervisor in her forties, with glasses, a white blouse and a grey skirt",
+  "Mary": "Mary, a Care Group Volunteer, with a yellow dress and a red headscarf",
+  "Amina": "Amina, a young mother in an orange wrap, carrying her baby",
+  "Daudi": "Daudi, an elderly village leader with a brown hat and a walking stick",
+  "Peter": "Peter, a young man with a red cap and a clipboard"
+ },
+ "clips": [
+  {
+   "id": "clip1", "module": 6, "title": "The first community meeting",
+   "about": "A project team asks a village assembly whether it wants to work together. Goes with Module 6.",
+   "shots": [
+    {"img": "Wide view of the village in early morning light, with a large tree in an open space at its center.", "nar": "This is the village of Mwala. A health project hopes to work here. No home will be visited until the village has been asked."},
+    {"img": "Joyce and Esther sit on a bench outside a house with Daudi, talking quietly. A cup of tea stands beside each of them.", "nar": "Last week the team met the district health office. Then they sat with the leaders, in private. Joyce, the nurse, and Esther listened first. Today the leaders have called the whole village."},
+    {"img": "Under the large tree, women, men and elders sit on mats and benches in a half circle. Daudi stands to open the meeting.", "nar": "The meeting is the village's own. The leader, Daudi, opens it under the tree, in the way meetings here are always opened. The team are guests."},
+    {"img": "Joyce stands and speaks to the seated assembly with open hands. Esther stands beside her.", "nar": "Joyce says who they are, and who invited them. She says what the team has heard from the leaders: that too many mothers and small children here fall ill, and some die."},
+    {"img": "Esther holds up a large picture board showing a simple drawing of houses along a path. The people look at it.", "nar": "Esther explains what they propose to do together. First, a visit to every home, to count each family. Then regular visits to pregnant women and young children. No family would be left out."},
+    {"img": "A woman in the assembly stands to ask a question. Others turn to look at her.", "nar": "A woman stands. What will we receive? Joyce answers plainly. The project brings training, visits and advice. It does not bring food or money. It is better to say so today."},
+    {"img": "An older man in the assembly raises his hand, with a doubtful face. Joyce listens with attention.", "nar": "A man asks why they will ask about children who have died. Joyce says: to learn why children die here, so that fewer will. Each family may decline to answer."},
+    {"img": "Joyce stands quietly with her hands folded while people in the assembly talk among themselves in small groups.", "nar": "Then Joyce asks the question that matters most. Do you want to work with us? And she stops speaking. The people talk among themselves. The team waits."},
+    {"img": "Daudi stands again and speaks, with one hand raised. People in the assembly nod.", "nar": "Daudi gives the village's answer. They agree to begin. He names two people who will walk with the team as guides, so that every household knows who is at the door."},
+    {"img": "Joyce shakes hands with Daudi under the tree while Esther greets women from the assembly.", "nar": "The team thanks the village, and says when they will return, and with what. From today, every promise they keep will build trust. Every promise they break will cost it."}
+   ],
+   "stops": [
+    {"after": 3, "q": "Whom did the team meet before the village assembly?", "opts": ["The district health office, and then the leaders in private", "No one. The assembly came first", "Only the families with young children", "A newspaper"], "why": "Leaders are met before the assembly, and no household is visited before its leaders have been asked."},
+    {"after": 6, "q": "A woman asks what the village will receive. What is the best answer?", "opts": ["Say plainly what the project brings, and what it does not", "Promise food, so that people agree", "Say that it will be decided later", "Change the subject"], "why": "Promising what you cannot give damages trust. A modest promise that is kept builds it."},
+    {"after": 8, "q": "After asking whether the village wants to work together, what does the team do?", "opts": ["Stops speaking, and listens", "Begins the census at once", "Repeats the talk", "Leaves"], "why": "The question is real. The village must be free to answer."}
+   ]
+  },
+  {
+   "id": "clip2", "module": 7, "title": "Mapping and house numbering",
+   "about": "A team draws the map of a village and numbers every house. Goes with Module 7.",
+   "shots": [
+    {"img": "Esther and Peter stand at the edge of the village with a village guide, an older woman who points along a path. Peter holds a clipboard.", "nar": "Before the census, the team needs a map that shows every house. Esther and Peter begin at the edge of the village, with a guide whom the leaders chose."},
+    {"img": "Seen from above: a simple village with houses along winding red paths, a stream and a large tree, drawn like a hand-drawn map.", "nar": "They walk every path, not only the main road. The houses that are hardest to find are often the ones a health program most needs to reach."},
+    {"img": "Peter kneels and draws on a large sheet of paper spread on a flat stone, marking small squares for houses along lines for paths. Esther points to a house in the distance.", "nar": "Peter draws as they go. Paths, the stream, the big tree, the school. Each building gets a mark. The guide tells them which buildings are homes, and which are stores or empty."},
+    {"img": "The guide points to a small house half hidden behind banana plants at the end of a narrow path. Esther and Peter look toward it.", "nar": "Behind the banana plants there is a small house that cannot be seen from the path. Without the guide, the team would have missed it."},
+    {"img": "Esther speaks with a woman at the door of her house. Peter stands a few steps back, holding a small tin of paint and a brush.", "nar": "Now the numbers. The order was agreed with the leaders. At each house, Esther greets the family, explains what the number is for, and asks permission. No number is put on a house without it."},
+    {"img": "Peter paints a small mark beside the door frame of a house, using a stencil held against the wall. The woman of the house watches and smiles.", "nar": "The family agrees. Peter paints the number beside the door, small and neat, with a stencil. The same number goes on the map."},
+    {"img": "A long building with two doors and a family standing at each door. Esther talks with both families.", "nar": "This building holds two households, each with its own cooking fire. They share one number, with a letter: sixty-one A and sixty-one B."},
+    {"img": "An empty house with a closed door and grass growing at the step. Peter marks his sheet while the guide explains.", "nar": "Here is an empty house. The rule was settled beforehand. It gets a mark on the map, so that the team will know when someone moves in."},
+    {"img": "Under the big tree at the end of the day, Esther, Peter and the guide look at the finished map together. Joyce has joined them and points to one corner of it.", "nar": "At the end of the day, Joyce checks the map with them. Does every building have an entry? Were the houses at the edge settled by the rule agreed with the leaders?"},
+    {"img": "The finished hand-drawn map pinned to a wall, with small squares along paths. Esther looks at it with satisfaction.", "nar": "The map is ready. Every house is on it, and every house has a number. Now the census can find every family, and no one can be left out by accident."}
+   ],
+   "stops": [
+    {"after": 4, "q": "Why does the team walk every path with a guide from the village?", "opts": ["So that no house is missed, including those that cannot be seen from the main path", "To finish more quickly", "Because the leaders do not trust the team", "To avoid meeting families"], "why": "The map must show every house. The hardest to find are often the ones most in need."},
+    {"after": 7, "q": "Two households live in one building. How are they numbered?", "opts": ["The same number, with a letter for each household", "Two numbers far apart", "Only the larger household is numbered", "No number is given"], "why": "Several households in one building share a number, with a letter: 61A and 61B."}
+   ]
+  },
+  {
+   "id": "clip3", "module": 7, "title": "A census interview",
+   "about": "A census pair visits one household. Goes with Modules 7 and 8.",
+   "shots": [
+    {"img": "Esther and Peter walk along a path toward a house with a small mark beside its door. Esther carries a tablet and Peter the map.", "nar": "Census day. Esther and Peter work as a pair. At each house, the first thing they do is check the number on the door against the map."},
+    {"img": "At the door, Esther greets Amina, who holds her baby. A grandmother sits on a stool nearby.", "nar": "Esther greets the family and says who they are. She explains what the census is: a count of every family, so that the health workers can visit those who need it."},
+    {"img": "Esther sits with Amina and the grandmother on a mat outside the house, speaking gently. Peter sits a little apart.", "nar": "Then she asks. May we count your family, and may a health worker visit you? The family may say yes to both, yes to the count only, or no. Esther does not press."},
+    {"img": "Esther taps on the tablet while Amina counts on her fingers, naming family members. Two children peek from the doorway.", "nar": "Amina agrees. Esther asks every question as it is written. Who lives here? She lists each person, with age and sex. She asks about each one, including those who are away today."},
+    {"img": "Amina rests a hand on her baby's back while Esther listens closely, leaning slightly forward.", "nar": "She asks whether any woman in the home is pregnant. She asks about children under two. These are the people the health worker will visit first."},
+    {"img": "The grandmother looks down at her hands. Esther has set the tablet on her lap and waits quietly, her face kind.", "nar": "Then, with care, she asks whether any young child of this household has died. The grandmother is quiet for a moment. Esther waits. She does not hurry."},
+    {"img": "Esther writes slowly while the grandmother speaks. Amina sits close to the grandmother.", "nar": "A child died last year. Esther says she is sorry. She asks only the few questions on the form for such a death, and thanks the grandmother for telling her."},
+    {"img": "Peter looks over Esther's shoulder at the tablet. Both check it carefully before standing.", "nar": "Before they leave, Peter and Esther check the entry together. Is everyone listed? Are the ages filled in? It is easier to ask now than to come back."},
+    {"img": "Esther and Peter stand and say goodbye. Amina waves from the doorway with the baby on her hip.", "nar": "Esther thanks the family. She says what will happen next: a health worker will come to visit Amina and her baby, and she tells them her name."},
+    {"img": "Esther and Peter walk on along the path toward the next house, which also has a small mark beside its door.", "nar": "Then the next house. By the end of the census, the program will know every family in Mwala. From that day, it is answerable for all of them."}
+   ],
+   "stops": [
+    {"after": 3, "q": "The family is asked whether it agrees to be counted and visited. What does the census worker do if the family hesitates?", "opts": ["Explains again and respects the answer, without pressing", "Insists until the family agrees", "Writes down the family anyway", "Asks the neighbors to persuade them"], "why": "A family may agree to both, agree to be counted only, or decline. The worker does not press for a yes."},
+    {"after": 7, "q": "How does the census worker ask about a child who has died?", "opts": ["With care, waiting for the answer, and asking only the questions on the form", "Quickly, to get it over with", "She skips the question", "She asks the neighbors"], "why": "The question is asked gently and never hurried. A reported death opens the short mortality form."},
+    {"after": 8, "q": "What do the pair do before leaving the house?", "opts": ["Check the entry together", "Paint a new number", "Give medicine", "Take a photograph"], "why": "Checking at the door saves a return visit and keeps the register complete."}
+   ]
+  },
+  {
+   "id": "clip4", "module": 14, "title": "A routine home visit",
+   "about": "A CHW makes a scheduled visit to a mother and her baby. Goes with Module 14.",
+   "shots": [
+    {"img": "Esther walks toward Amina's house in the morning, her cloth bag on her shoulder.", "nar": "This morning Esther has a visit on her list. Amina's baby, Yusuf, is five months old. The visit will take about an hour."},
+    {"img": "Amina welcomes Esther at the door, holding the baby. The grandmother sits on a stool inside the yard.", "nar": "Esther greets Amina and her mother-in-law by name. She says why she has come today, and asks if this is a good time."},
+    {"img": "Esther and Amina sit on a mat. Esther asks a question with an open hand. The baby sits on Amina's lap.", "nar": "First, she asks about last time. At the last visit, Amina agreed to give Yusuf only breast milk. How has it gone? Esther praises what Amina has managed."},
+    {"img": "Esther looks carefully at the baby, who is awake and alert on his mother's lap. Esther's bag is closed beside her.", "nar": "Before any teaching, Esther checks for danger signs. Is Yusuf feeding well? Is he breathing easily? Is he awake and moving? She looks at him, and she asks."},
+    {"img": "The baby reaches for Esther's finger. Amina smiles. The grandmother watches from her stool.", "nar": "Today there is no danger sign. If there were, the lesson would wait. Esther would help the family go to the health center at once."},
+    {"img": "Esther holds up a picture page showing a simple drawing of a mother breastfeeding. Amina and the grandmother both look at it.", "nar": "Now the lesson for this visit, with the picture page. Esther asks what they see. She invites the grandmother to sit closer, because the grandmother helps to decide what Yusuf is given."},
+    {"img": "The grandmother speaks, gesturing toward a water pot in the shade. Esther listens with attention.", "nar": "Esther asks what could make this hard. The grandmother says the days are hot, and the baby must be thirsty. Esther listens. She does not scold."},
+    {"img": "Esther, Amina and the grandmother talk together, the grandmother nodding. The baby is at Amina's breast, covered by her wrap.", "nar": "They talk it through. Breast milk has all the water a young baby needs. The grandmother agrees to one small thing: this week, when Yusuf seems thirsty, Amina will offer the breast first."},
+    {"img": "Esther taps on her tablet while Amina looks on. A small calendar hangs on the wall behind them.", "nar": "Esther records the visit in her register. She tells Amina the date of the next visit, and asks her to send word at once if Yusuf will not feed, or breathes fast, or feels hot."},
+    {"img": "Esther waves goodbye from the path. Amina and the grandmother stand at the door with the baby.", "nar": "Greet. Ask about last time. Check for danger signs. Teach. Ask what is hard. Agree on one small step. Record. Say when you will return. That is a home visit."}
+   ],
+   "stops": [
+    {"after": 5, "q": "What does the CHW do before she teaches the lesson?", "opts": ["Checks the mother and baby for danger signs", "Records the visit", "Gives the date of the next visit", "Leaves the picture page"], "why": "Danger signs come first. If one is found, the lesson waits and the family goes to the health center at once."},
+    {"after": 7, "q": "The grandmother says the baby needs water. What does the CHW do?", "opts": ["Listens, and includes the grandmother in the talk", "Tells her she is wrong", "Ignores her and speaks only to the mother", "Ends the visit"], "why": "The grandmother helps to decide. Scolding closes the door. Listening opens the way to one small step."},
+    {"after": 8, "q": "How many actions does the family agree on at this visit?", "opts": ["One small action", "Five actions", "None", "As many as possible"], "why": "One small step, chosen with the family, is more likely to be kept."}
+   ]
+  },
+  {
+   "id": "clip5", "module": 15, "title": "A Care Group meeting",
+   "about": "A CHW leads a lesson for her Care Group Volunteers. Goes with Module 15, which is optional.",
+   "shots": [
+    {"img": "A dozen women in bright dresses arrive at a shaded place beside a house, greeting one another. Esther welcomes them.", "nar": "Every two weeks, Esther meets her Care Group: twelve volunteers, each chosen by her own neighbors. Each one looks after about ten homes near her own."},
+    {"img": "The women stand in a circle clapping and singing. Esther claps with them.", "nar": "Step one. Greet and sing. Esther welcomes each woman by name and says what today's lesson is for. Then a song. Women who have laughed together speak more freely."},
+    {"img": "The women sit in a circle on mats. Esther writes in a register on her lap while Mary speaks.", "nar": "Step two. Who is here, and what happened? Esther marks who came. Each volunteer reports. Mary says that a baby was born in one of her homes three days ago. Esther writes it down."},
+    {"img": "Esther holds up a large flip chart with a simple drawing of a woman cooking beside a hanging water can. The women lean in to look.", "nar": "Step three. The story. Esther holds the pictures high. She does not explain them. She asks: what do you see? What do mothers here do before they cook?"},
+    {"img": "Two women hang a tin can from a post with string while others watch. One woman washes her hands under a thin stream of water from the can.", "nar": "Step four. Do it together. Every volunteer helps to make a hanging can, and washes her hands with soap. Watching is not doing."},
+    {"img": "A woman in the circle speaks with a worried face while others listen. Esther gestures to invite others to answer.", "nar": "Step five. What is hard? One volunteer says her husband will complain that it wastes water. Esther does not answer for the group. She asks: has anyone found a way?"},
+    {"img": "Mary speaks and points to the hanging can. The worried woman nods and smiles.", "nar": "Mary has. She showed her husband how little water the can uses. Now he fills it himself. The group has solved its own problem."},
+    {"img": "The women sit in pairs facing each other, each pair with a small picture page. Esther walks among them.", "nar": "Step six. Practise and promise. In pairs, each volunteer teaches the lesson to a partner. Esther walks among them and coaches. No one leaves without having taught it once."},
+    {"img": "The women sit in the circle again. One woman speaks with her hand on her chest while the others listen.", "nar": "Then each one says aloud what she will do. I will make a hanging can at home. I will teach my ten neighbors before we meet again."},
+    {"img": "The women leave along different paths, each carrying a small picture page. Esther closes her register.", "nar": "Two hours, and the meeting is over. In the coming days, twelve volunteers will carry this lesson to about a hundred and twenty homes. And Esther will visit the new baby today."}
+   ],
+   "stops": [
+    {"after": 3, "q": "A volunteer reports that a baby was born three days ago. What does the CHW do?", "opts": ["Writes it down and plans to visit the home soon", "Waits for the monthly report", "Tells the volunteer it is not her task", "Nothing"], "why": "Volunteers report births, deaths and pregnancies at each meeting. A newborn needs a visit in the first days."},
+    {"after": 6, "q": "A volunteer says the behavior will be hard at home. What does the CHW do?", "opts": ["Asks the group whether anyone has found a way", "Gives the answer herself at once", "Tells her to try harder", "Moves on to the next step"], "why": "Often another woman has already solved the same problem. The group finds its own solutions."},
+    {"after": 8, "q": "What must every volunteer have done before she leaves the meeting?", "opts": ["Taught the lesson once to a partner", "Written a report", "Paid a fee", "Recited the lesson from memory"], "why": "In two weeks she will teach it alone. She practises first, with coaching."}
+   ]
+  },
+  {
+   "id": "clip6", "module": 13, "title": "A verbal autopsy interview",
+   "about": "A nurse visits a family some weeks after the death of a baby, to learn what happened. Shown with restraint. Goes with Module 13.",
+   "shots": [
+    {"img": "A quiet house seen from the path in soft evening light. A small lamp glows in the doorway. No people are shown.", "nar": "Three weeks ago, a newborn baby died in this home. The health program does not look away from a death. It asks what happened, so that other babies may live."},
+    {"img": "Joyce and Esther walk slowly along the path toward the house, without bags or papers in their hands.", "nar": "Joyce, the nurse, has waited until the family is ready. Esther, who knows the family, sent word and asked when they might come. Today the family has agreed."},
+    {"img": "At the door, an older woman receives Joyce and Esther. They greet her with both hands. Their faces are calm and respectful.", "nar": "They greet the family in the way of the village. Joyce says she is sorry for their loss. She does not begin with questions."},
+    {"img": "Inside a simple room, seen from behind: Joyce and Esther sit on a mat facing two family members, whose faces are not shown. A cup of water stands before each person.", "nar": "Joyce explains why she has come. She would like to hear what happened, to learn how to protect other babies. She asks whether the family is willing. They may say no, or stop at any time."},
+    {"img": "Close view of Joyce's hands resting still in her lap, a closed notebook beside her.", "nar": "The family agrees. Joyce asks them to tell it in their own words, from the beginning. She does not interrupt. Her notebook stays closed."},
+    {"img": "The lamp on a low table and the shadows of people sitting, seen on the wall. No faces are shown.", "nar": "They tell her. The baby was born at home, at night. On the second day he would not feed. They thought he was tired. By the time they set out for the health center, it was late."},
+    {"img": "Joyce writes in her notebook, her head bowed. Esther sits beside her with her hands folded.", "nar": "Only then does Joyce open the form and ask its questions, one section at a time. When was the sign first seen? When was it decided to go? How long was the road? What happened on arrival?"},
+    {"img": "Joyce leans forward slightly with an open hand, speaking gently toward the family, who are seen only from behind.", "nar": "She never says: you should have gone sooner. No one is blamed. The purpose is to find where the road to care was blocked, for this family and for others."},
+    {"img": "At the door, Joyce and Esther take leave. The older woman holds Joyce's hands for a moment.", "nar": "Joyce thanks the family. She tells them what will be done with what they have said. It will be studied with the health team, without their name, to change the program's work."},
+    {"img": "Joyce and Esther walk away along the path under a wide evening sky.", "nar": "At the next review, this account will stand beside others. If many families did not know that a baby who will not feed is in danger, every home visit will teach it. That is how a death is learned from."}
+   ],
+   "stops": [
+    {"after": 4, "q": "What does the nurse do before asking any question about the death?", "opts": ["Explains the purpose and asks whether the family is willing", "Opens the form and begins", "Asks the neighbors what happened", "Tells the family what they did wrong"], "why": "The family is asked for its consent, and may decline or stop at any time."},
+    {"after": 6, "q": "How does the interview begin?", "opts": ["The family tells what happened in its own words, without interruption", "With the first question on the form", "With advice on newborn care", "With a list of the family's mistakes"], "why": "The family's own account comes first. The questions on the form follow."},
+    {"after": 8, "q": "What is never said in a verbal autopsy?", "opts": ["Words that blame the family", "Words of sympathy", "Thanks", "The purpose of the visit"], "why": "No one is blamed. The purpose is to find where the road to care was blocked."}
+   ]
+  },
+  {
+   "id": "clip7", "module": 17, "title": "A supervision visit",
+   "about": "A supervisor observes a CHW at a home visit and gives feedback. Goes with Module 17.",
+   "shots": [
+    {"img": "Joyce arrives on a motorbike taxi at the edge of the village. Esther walks to meet her, smiling.", "nar": "Twice a month, Joyce visits each of her health workers. Today she will go with Esther to a home visit. Esther knew she was coming. This is support, not inspection."},
+    {"img": "Joyce and Esther walk side by side along a path, talking.", "nar": "On the way, Joyce asks how the work is going. Which families are hard to reach? Is anything missing from her bag? She listens before she observes."},
+    {"img": "At a house, Esther greets a mother at the door while Joyce stands a step behind.", "nar": "At the house, Esther introduces Joyce and asks the mother whether Joyce may sit with them. The mother agrees."},
+    {"img": "Esther sits with the mother and her child on a mat. Joyce sits to one side on a stool with a sheet of paper on her knee.", "nar": "Joyce sits to one side. She has a checklist of the steps of a home visit. She marks each one, yes or no, as it happens."},
+    {"img": "Esther shows the mother a picture page. Joyce watches quietly and makes a small mark on her paper.", "nar": "She does not interrupt. Even when Esther forgets to ask what could make the practice hard, Joyce says nothing. The visit is Esther's to lead."},
+    {"img": "Esther and Joyce walk away from the house along the path, and stop in the shade of a tree.", "nar": "Afterward, on the path and out of hearing, Joyce gives her feedback. It is private. A health worker corrected in front of a family loses their respect."},
+    {"img": "Under the tree, Joyce speaks warmly with an open hand. Esther listens and smiles.", "nar": "Joyce begins with what went well, point by point. You checked for danger signs before you taught. You drew the grandmother in. Then she asks: how did it feel to you?"},
+    {"img": "Esther speaks thoughtfully, one hand raised. Joyce nods.", "nar": "Esther says it herself: I forgot to ask what would be hard. Joyce agrees, and they talk about how to fit it in. They practise the question once, there under the tree."},
+    {"img": "Joyce shows Esther the sheet of paper. Both look at it together.", "nar": "Joyce shares the score. Eight steps done of nine: eighty-nine percent. The goal is eighty or more. They agree on one thing for next time."},
+    {"img": "Joyce and Esther shake hands. Esther walks on toward her next visit while Joyce waves.", "nar": "Joyce will add this score to the others in her report. If many workers miss the same step, the fault is in the training, and the training will change. Esther goes on to her next visit."}
+   ],
+   "stops": [
+    {"after": 5, "q": "The CHW forgets a step during the visit. What does the supervisor do at that moment?", "opts": ["Nothing. She marks the checklist and does not interrupt", "Corrects her in front of the family", "Takes over the visit", "Leaves the house"], "why": "The observer does not interrupt. Feedback comes afterward, in private."},
+    {"after": 7, "q": "How does the feedback begin?", "opts": ["With what went well, point by point", "With the score", "With the step that was missed", "With a warning"], "why": "Positives first, then the worker's own view, then the points to improve, then one agreed next step."},
+    {"after": 9, "q": "The checklist has 8 marked yes and 1 marked no. What is the score?", "opts": ["89 percent", "80 percent", "8 percent", "100 percent"], "why": "Yes divided by yes plus no: 8 divided by 9 is 89 percent."}
+   ]
+  },
+  {
+   "id": "clip8", "module": 18, "title": "A data review meeting",
+   "about": "Health workers, supervisors, facility staff and community leaders review deaths and coverage, and decide what to change. Goes with Module 18.",
+   "shots": [
+    {"img": "A simple meeting room at a health post. Joyce, Esther, three other health workers, a clinic nurse and Daudi sit around a table. A large sheet of paper hangs on the wall behind them.", "nar": "Every three months, the team meets to look at its own numbers. Health workers, supervisors, staff of the health center, and leaders of the community. The people who can act are in the room."},
+    {"img": "Joyce stands beside a large sheet of paper on the wall showing a simple grid of boxes with small marks in them, like a tally chart.", "nar": "Joyce begins with the deaths. She has drawn a table: by age, and by cause. The team reads the totals first. Then it looks for the largest box."},
+    {"img": "Joyce points to one box in the grid that holds more marks than the others. The people at the table look closely.", "nar": "More than half of the deaths were of babies in their first month. Most of those were in the first two days of life. That is the finding to put into plain words."},
+    {"img": "Esther stands and speaks to the group, her hands folded. The others listen seriously.", "nar": "Then one account is told, without the family's name. Esther tells what the family told the nurse. The baby would not feed. They thought he was tired. They set out late."},
+    {"img": "On a second sheet of paper, Joyce makes tally marks in four columns. One column has many more marks than the others.", "nar": "Across all the accounts, the team tallies the delays. Where was the road to care blocked? Most often, at the very start. Families did not see the danger."},
+    {"img": "The clinic nurse speaks, looking concerned. Daudi listens with his hat on his knee.", "nar": "No one is blamed. Not the families, and not the workers. The nurse from the health center says that two babies also waited too long at her door. She will take that to her own team."},
+    {"img": "Joyce writes on a fresh sheet of paper divided into four columns while the group discusses.", "nar": "Now the plan. Each action has four parts. What will change. Who will do it. By when. And how we will know."},
+    {"img": "Esther and the other health workers nod as Joyce points at them in turn. Daudi raises his hand to speak.", "nar": "Every health worker will teach newborn danger signs again at each visit in pregnancy, starting this month. Daudi offers to speak of it at the village assembly. In three months, the team will count how many newborns were seen in their first two days."},
+    {"img": "The group looks at a third sheet of paper with simple bars of different heights for three areas.", "nar": "They look at coverage too, area by area. One area is behind on every measure. Its health worker has homes across the river. The team will not scold her. It will ask what she needs."},
+    {"img": "Outside the health post, the group breaks up. Daudi shakes hands with Joyce. Esther walks away with another health worker, talking.", "nar": "The plan is written before the meeting ends. At the next review, the first question will be what became of it. Count, look, decide, act, and look again. That is what impact-oriented means."}
+   ],
+   "stops": [
+    {"after": 3, "q": "The team has a table of deaths by age and cause. What does it do first?", "opts": ["Reads the totals, then finds the largest box", "Looks for someone to blame", "Works out a rate from a handful of deaths", "Sets the table aside"], "why": "Read the totals, find the largest cell, and state the finding in plain words."},
+    {"after": 6, "q": "How is a family's account told at the review?", "opts": ["Without the family's name, and without blame", "With the family's name, so that all know", "It is not told", "Only in writing to the district"], "why": "Accounts are told without names where community members are present. No one is blamed."},
+    {"after": 7, "q": "What are the four parts of each action in the plan?", "opts": ["What will change, who, by when, and how we will know", "Problem, cause, blame and penalty", "Budget, vehicle, fuel and allowance", "Date, place, time and chair"], "why": "An action without a name and a date is a wish. The next review begins with what became of the plan."}
+   ]
+  }
+ ]
+}
