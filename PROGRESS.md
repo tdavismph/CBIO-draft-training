@@ -160,8 +160,8 @@ Plan: not started. Job aid: not started. Study guide: not started. Question bank
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m17-l1 | Supportive supervision | M N | not started | none |
-| m17-l2 | Quality checklists: scoring and feedback | M N | not started | none |
+| m17-l1 | Supportive supervision | M N | checked | none |
+| m17-l2 | Quality checklists: scoring and feedback | M N | checked | none |
 
 ### Module 18: Data review (Level 2)
 

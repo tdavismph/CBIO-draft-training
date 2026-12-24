@@ -1,0 +1,252 @@
+comps: 17.1, 17.2
+source: Food Security and Nutrition Network Social and Behavioral Change Task Force (2014). Care Groups: A Training Manual for Program Design and Implementation. The TOPS Program. https://coregroup.org/wp-content/uploads/media-backup/documents/Resources/Tools/tops_care_group_training_manual_2014.pdf . Lesson 11, "Supportive Supervision" (pp. 118 to 142): the definition and its four points; supervision as the usual weak link; scheduled and surprise visits; the supervision checklists and their categories; the table of who supervises whom and how often; the activities to plan for and the sample work plans. Lesson 2 (pp. 15 to 16) and Lesson 3 (pp. 28 and 32): ratios and minimum frequencies. Lesson 13 (pp. 158 to 159): more frequent observation for workers who score under 80 percent.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9: a supervisor for eight to ten CHWs; skill checklists during frequent field visits; more visits to weaker CHWs and pairing them with stronger ones; spot checks of data; the two questions of supervision.
+source: CBIO+ MCH Register user manual (version 0.57), "Who uses it" and sections 5.1 and 8: the supervisor observes CHWs and volunteers with a checklist; the CHW observes her volunteers; priority supervision visits on the Due list; spot checks of where visits were recorded.
+source: CBIO+ Learning Activities page, activity 9: programs report that supervisors have no transport.
+unverified: The Care Groups manual was read through a web reading tool, in paraphrase. Page numbers and figures should be checked against the PDF.
+unverified: The Care Groups manual speaks of Promoters, Supervisors and Coordinators. This lesson applies its frequencies to the CBIO+ roles of this course (the CHW in the place of the Promoter). That mapping, and the table of who supervises whom, were made for this lesson.
+unverified: The table contrasting supportive supervision with inspection was written for this lesson. The manual asks trainees to draw the contrast themselves.
+unverified: Sources differ on how many workers one supervisor can support: four to six (Care Groups manual) or eight to ten (2005 manual). The lesson gives both.
+unverified: The steps for planning a supervisor's month and the worked figures (working days, days for reports and meetings) were written for this lesson from the manual's list of activities to plan for.
+
+== intro | Welcome
+V: icon | guide
+* The visits are running
+* Who looks after the visitors?
+* This lesson: what supportive supervision is, and how to plan it
+* Next: the checklist, the score and the feedback
+N: Welcome to Module 17.
+Your CHWs are visiting homes. Your volunteers are meeting their neighbors. Every day, alone and far from the office, they make judgments that matter. Is this a danger sign? Did that mother understand?
+Who looks after them? Who notices when a good worker is tiring, or when a new one has learned a step wrongly?
+That is the work of supervision. The Care Groups training manual calls it the weak link of most programs. This module is about making it a strong one.
+There are two lessons, for managers and for nurses and supervisors. This one explains what supportive supervision is and how to plan a supervisor's month. The next teaches the checklist used to observe a worker, how to score it by hand, and how to give feedback.
+
+== try | Try it first
+V: icon | question
+N: Try this first.
+A supervisor makes a surprise visit to a CHW. She finds two home visits recorded with the wrong dates. What should she do first?
+MCQ[17.1]: A supervisor finds two visits recorded with the wrong dates. What does she do first?
++ Ask the CHW to show her how she records a visit, and find out where the mistake comes from
+- Tell the CHW she will be reported
+- Correct the dates herself and say nothing
+- Record a failing mark and leave
+! The purpose of supervision is to help the worker do the work well. First find the cause. It may be a step she was never taught.
+
+== teach | What supportive supervision is
+V: steps | It is continuous, not a single event ; It is planned ; Its purpose is to mentor and coach ; The worker gains independence, confidence and skill
+* Observation and feedback, at every level
+* Two questions: are we doing the right things? Are we doing them right?
+N: The Care Groups manual defines supportive supervision as an ongoing process, meant to mentor and coach a worker so that she gains independence, self-confidence and skills.
+It asks trainers to stress four points.
+It is continuous. It is not a visit made once, or only when something has gone wrong.
+It is planned. Each supervisor knows whom she will see this month, and when.
+Its purpose is to mentor and to coach. To mentor is to guide someone with less experience. To coach is to help someone practise a skill until she does it well.
+And its result is a worker who needs the supervisor less. She gains independence, confidence and skill.
+The same manual describes supervision as a process of observation and feedback at each level of the program, which builds respectful working relationships.
+The 2005 CBIO manual puts the task in two questions. Are we doing the right things? And are we doing these things right? The first is about the plan. The second is about quality. A supervisor carries both into the field.
+
+== teach | Supervision and inspection
+V: compare | Inspection: Looks for faults; The worker hides problems; Ends with a mark; The worker learns to fear the visit || Supportive supervision: Looks for what is done well, and what can improve; The worker brings her problems; Ends with an agreed next step; The worker learns from the visit
+* A worker who fears her supervisor hides her mistakes
+* Hidden mistakes cannot be corrected
+* Records still get checked. The manner differs
+N: Many health workers have known only one kind of supervision. An official arrives, looks through the books, finds what is wrong, and leaves. Call this inspection.
+Supportive supervision is different in purpose, and so in manner.
+An inspector looks for faults. A supportive supervisor looks first for what the worker does well, and then for what can improve.
+Under inspection, a worker hides her problems. Under supportive supervision, she brings them. This is the difference that matters most. A CHW who is afraid will not say that she is unsure how to count breaths, or that one family refuses her. Hidden problems cannot be solved.
+An inspection ends with a mark. A supportive visit ends with a next step that both have agreed.
+None of this means that standards are relaxed. The supervisor still checks records. She still watches the work with a checklist and gives it a score. The 2005 manual expects spot checks of data. What changes is the purpose. The check is made to help the worker reach the standard.
+This comparison was written for the course. The Care Groups manual asks its trainees to draw the contrast themselves, and your team may wish to do the same.
+
+== teach | Who supervises whom, and how often
+V: cascade | Manager ; Coordinator ; Supervisor ; CHW ; Care Group Volunteer
+| Who | Supervises | How often, in the Care Groups manual |
+| Manager | Coordinators | Twice every three months |
+| Coordinator | 3 to 6 supervisors | Every month |
+| Supervisor | 4 to 6 paid field workers | Twice a month |
+| Paid field worker | Her volunteers | One volunteer from each Care Group every two weeks |
+| | Each volunteer | Observed at least once every six months |
+* Supervision runs through every level
+* The 2005 CBIO manual allows eight to ten CHWs for one supervisor
+* Fewer workers for each supervisor means more time with each
+N: Supervision runs through every level of a program. Each person supervises, and each is supervised.
+The table shows the frequencies in the Care Groups manual. In that manual the paid field worker who leads Care Groups is called a Promoter. In this course that place is taken by the CHW.
+A manager sees each coordinator twice every three months.
+A coordinator sees each of her supervisors every month.
+A supervisor sees each of her paid field workers twice a month.
+A field worker observes one volunteer from each of her Care Groups every two weeks, so that each volunteer is observed at least once every six months.
+How many workers can one supervisor support? The Care Groups manual says four to six. The older CBIO manual says eight to ten CHWs. The difference is real, and it is a choice. With five workers, a supervisor can see each one twice a month. With ten, she can see each one once, if travel allows.
+These are standards from Care Group projects. Your own will depend on distances and on what your workers do. Whatever you choose, write it down, so that it can be checked.
+In the CBIO-MCH-Register, the supervisor observes CHWs and volunteers, and the CHW observes her own volunteers. Her list shows which volunteer to observe next.
+
+== teach | What a supervisor looks at
+V: steps | The worker at work: a home visit, a group session ; Her registers and records ; Her monthly report ; Her equipment and supplies ; Her volunteers, and some of the families ; Her links with leaders and with the health facility
+* Watch the work itself, not only the books
+* Visit some families without the worker
+* Scheduled visits and surprise visits both have a place
+N: What does a supervisor look at on a visit? The Care Groups manual gives a checklist for each level. For the paid field worker it has nine headings. This course groups them into six.
+The worker at work. Watch a home visit or a group session from beginning to end. This is the heart of the visit, and the next lesson covers it.
+Her registers and records. Are they complete, and kept safe and dry? Do the visits recorded match what families say?
+Her monthly report. Does it agree with her registers?
+Her equipment and supplies. Is her tablet charged? Does she have picture pages, a measuring tape, referral slips? If she has a bicycle, does it work?
+Her volunteers and families. Visit a volunteer, and a few families, without the worker present. Ask how the visits are going.
+Her links. How are her relations with community leaders, and with the staff of the health facility?
+The manual's checklist adds one more heading: the worker's own home. Does it have a latrine and a place to wash hands? A worker teaches by example.
+Some visits are announced, and some are a surprise. The manual is plain that surprise visits are routine. They are not a sign of distrust, and workers should be told so from the first day. In its plan, a supervisor's two visits each month are one of each kind.
+
+== teach | More support where it is needed
+V: icon | chw ; handshake
+* New workers and weaker workers are seen more often
+* Pair a weaker worker with a stronger one
+* A good score earns fewer visits, not none
+N: Supervision is not shared out equally. Like home visits, it goes first where the need is greatest.
+The 2005 manual tells supervisors to visit weaker CHWs more often, and to pair a weaker worker with a stronger one, so that she can watch and learn.
+The Care Groups manual gives a rule based on the checklist score, which you will meet in the next lesson. A worker who scores under eighty percent is observed every month. Once she has scored eighty percent or more twice in a row, she can be observed less often.
+Three groups need the most support: new workers, workers whose scores are low, and workers who are far away. The third group is the one most often neglected. A CHW in the most distant area may go months without a visit, for the same reason that distant families do. It takes a day to reach her.
+So a supervisor's plan begins from need, and then fits the travel around it.
+A strong worker still needs visits. She needs to hear that her work is seen. She may be ready to help train others. And strong workers, too, can drift from the standard when no one is watching.
+
+== teach | Planning a supervisor's month
+V: steps | List every worker, and how often each must be seen ; Mark those who need more: new, low scores, far away ; Count the visits ; Count the days for reports, meetings and training ; Place the far visits first, and plan the travel ; Leave room for the unplanned
+| A supervisor with five CHWs | Days |
+| Two visits to each CHW | 10 visits |
+| Reports | About 3 days |
+| Meetings with the team and the health office | 2 to 3 days |
+| Left for extra visits, problems and leave | The rest of about 22 working days |
+N: A plan for the month turns these principles into days. Here is a way to make one.
+List every worker you supervise, and beside each name write how often she must be seen.
+Mark those who need more: the new, those with low scores, and those far away.
+Count the visits. A supervisor with five CHWs, seeing each twice a month, has ten visits. The Care Groups manual's sample plan for a supervisor shows about that number.
+Count the days that are not for visits. The manual allows about three days a month for reports. Add the monthly meeting with your team and the meeting with the health office.
+Place the far visits first. If two workers live along the same road, see them on the same day. Decide how you will travel.
+Leave room. A death to review, a worker who falls ill, a referral that went wrong: each month brings something unplanned.
+Then check the sum. A month has about twenty-two working days. If the visits, the reports and the meetings need thirty, the plan cannot be kept. Either the supervisor has too many workers, or she lacks transport. Raise it with the manager. Programs often report that supervisors have no means to travel, and a supervisor who cannot travel is not supervising.
+Share the plan with the workers, apart from the surprise visits.
+
+== practice | Practice: supervision or inspection?
+V: icon | question
+N: Sort each action. Does it belong to supportive supervision, or to inspection?
+SORT[17.1]: Supportive supervision, or inspection?
+@ Supportive supervision | Inspection
+A: Begins by naming what the worker did well
+A: Asks the worker what she finds difficult
+A: Watches a whole home visit before saying anything
+A: Ends with one agreed next step
+B: Looks only through the books
+B: Lists the faults and leaves
+B: Comes only when something has gone wrong
+B: Speaks of the worker's mistakes in front of the family
+! Supportive supervision is planned, continuous, and aimed at helping the worker improve. It still checks the records.
+MCQ[17.1]: A CHW is afraid of her supervisor. What is the most likely result?
++ She hides her problems, and they go unsolved
+- She works harder and better
+- She reports every mistake
+- Nothing changes
+! Fear closes the conversation that supervision depends on.
+
+== practice | Practice: plan the month
+V: icon | calendar
+N: Plan a month by hand.
+A supervisor has six CHWs. Four are doing well and are seen twice a month. Two are new and are seen three times a month. She needs three days for reports and three days for meetings. The month has twenty-two working days, and she can make one visit a day.
+CALC[17.2]: Six CHWs: four seen twice a month and two seen three times. Three days for reports and three for meetings. Twenty-two working days, one visit a day.
+? Visits in the month = 14 ~ 0 | visits
+? Days needed in all = 20 ~ 0 | days
+? Days left for the unplanned = 2 ~ 0 | days
+! Visits: 4 x 2 + 2 x 3 = 14. Days: 14 + 3 + 3 = 20. Left: 22 - 20 = 2.
+MCQ[17.2]: The same supervisor is given two more CHWs, both far away, each needing a full day of travel for each visit. What should she tell her manager?
++ That the plan no longer fits the month, and that she needs transport, fewer workers, or another supervisor
+- Nothing. She will visit the near ones more
+- That the far CHWs do not need supervision
+- That she will stop writing reports
+! Two more workers at two visits each, with a travel day for each visit, add far more days than remain. An honest plan shows this before the month begins.
+MCQ[17.2]: Which three kinds of worker should be seen most often?
++ New workers, workers with low scores, and workers far away
+- The nearest, the oldest and the friendliest
+- Only those who ask
+- Those with the best scores
+! Supervision goes first where the need is greatest. The far workers are the ones most often missed.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if a worker takes a surprise visit as an insult? || Explain again that surprise visits are routine for everyone, at every level, and were announced at the start. Then begin with what you find that is good.
+W: What if the supervisor has no transport this month? || Say so to the manager at once, in writing. Meanwhile, use what you have: call each worker, meet those who come to the health facility, and review their records together. Do not report visits that were not made.
+W: What if a strong CHW and a weak CHW live near each other? || Pair them. Ask the stronger one to let the other watch two of her visits. Thank her for it. Then observe the weaker one again.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. You need four correct to pass.
+MCQ[17.1]: How does the Care Groups manual define supportive supervision?
++ An ongoing process of mentoring and coaching, so that the worker gains independence, confidence and skill
+- A yearly inspection of registers
+- A way to choose which workers to dismiss
+- A meeting held when a complaint is received
+! It is continuous and planned, and its purpose is to mentor and coach.
+MCQ[17.1]: Which is a result of good supportive supervision?
++ The worker needs the supervisor less over time
+- The worker depends on the supervisor more each month
+- The worker stops keeping records
+- The supervisor does the worker's visits for her
+! The aim is independence, confidence and skill.
+MCQ[17.1]: What are the two questions of supervision in the 2005 manual?
++ Are we doing the right things, and are we doing them right?
+- Who is to blame, and what is the penalty?
+- How much was spent, and by whom?
+- Who is late, and who is absent?
+! The first is about the plan. The second is about quality.
+MCQ[17.1]: What does the Care Groups manual say about surprise visits?
++ They are routine and not a sign of distrust
+- They should never be made
+- They are only for workers who are suspected
+- They replace scheduled visits
+! Workers are told from the first day that both kinds of visit are part of the plan.
+MCQ[17.1]: Besides the registers, what should a supervisor always try to see?
++ The worker at work, in a home visit or a group session
+- The worker's bank book
+- The village market
+- The district office
+! Watching the work itself is the heart of the visit.
+MCQ[17.1]: Does supportive supervision mean that records are no longer checked?
++ No. Records are still checked. The purpose is to help the worker reach the standard
+- Yes. Checking shows distrust
+- Yes. Only praise is given
+- Only at the end of the project
+! Standards stay. The manner and the purpose change.
+MCQ[17.2]: In the Care Groups manual, how often does a supervisor see each paid field worker?
++ Twice a month
+- Once a year
+- Every day
+- Only on request
+! One scheduled visit and one surprise visit each month.
+MCQ[17.2]: How often should each volunteer be observed at work, at the least?
++ Once every six months
+- Never
+- Once every five years
+- Every day
+! The field worker observes one volunteer from each Care Group every two weeks, so that each is seen at least every six months.
+MCQ[17.2]: A worker scores under 80 percent on her checklist. How often should she be observed?
++ Every month, until she reaches 80 percent or more twice in a row
+- Once a year
+- Not again
+- Only if she asks
+! More support goes to those who need it. A good score earns fewer visits.
+CALC[17.2]: A supervisor has five CHWs and sees each twice a month. She needs three days for reports and two for meetings. How many working days does that take, at one visit a day?
+? Days needed = 15 ~ 0 | days
+! 5 x 2 = 10 visits. 10 + 3 + 2 = 15 days.
+MCQ[17.2]: A supervisor's plan needs 30 days in a month of 22 working days. What does this show?
++ She has too many workers or too little transport, and the manager must act
+- She should work at night
+- She should shorten every visit to a few minutes
+- Plans never fit, so it does not matter
+! A plan that cannot be kept will not be kept. Say so before the month begins.
+MCQ[17.2]: Why place the far visits in the plan first?
++ They take the most time and are the first to be dropped
+- They are the least important
+- The far workers are the best
+- To finish early
+! Distance must not decide who is supervised.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 17 has the four points of supportive supervision, the table of who supervises whom, the six things a supervisor looks at, and the steps for planning a month.
+In the next lesson you will observe a worker with a checklist, work out her score, and give feedback.

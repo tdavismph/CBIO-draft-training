@@ -1,0 +1,270 @@
+comps: 17.3, 17.4, 17.5, 17.6
+source: Food Security and Nutrition Network Social and Behavioral Change Task Force (2014). Care Groups: A Training Manual for Program Design and Implementation. The TOPS Program. https://coregroup.org/wp-content/uploads/media-backup/documents/Resources/Tools/tops_care_group_training_manual_2014.pdf . Lesson 12, "QIVCs and Giving Feedback" (pp. 143 to 156): what a Quality Improvement and Verification Checklist is and its three purposes; the checklist for facilitating a meeting (31 items in three groups); observing without interrupting; scoring after the event; the scoring guide; the steps for giving feedback. Lesson 13, "Calculating Scores and Using Data from the QIVC" (pp. 157 to 172): the goal of 80 percent for each worker; the program goal that 80 percent of checklists in a quarter reach 80 percent; how often to observe; scores for a group of workers.
+source: CBIO+ MCH Register user manual (version 0.57), "Who uses it" and section 5.1: the supervisor fills out a checklist for each observation; the CHW observes her volunteers.
+source: Shanklin and Sillan, CBIO Methodology: A Resource Guide (2005), chapter 9: skill checklists used during field visits.
+unverified: The Care Groups manual was read through a web reading tool, in paraphrase. Page numbers, the wording of the feedback steps and the scoring rule should be checked against the PDF.
+unverified: The manual's checklist is for facilitating a group meeting. A checklist for observing a home visit, built on the eight steps of Module 14, is given in role-play kit 3 of this course and was written for the course. The quality checklists in the CBIO Library and the Register's own checklist were not read.
+unverified: The manual lists twenty steps for giving feedback. The lesson groups them into seven. The grouping was made for this lesson.
+unverified: The rule that an observer steps in when a danger sign is being missed was written for this lesson. The manual says only that the observer does not interrupt.
+unverified: The table of six workers' scores and the reading of it are invented for practice.
+
+== intro | Welcome back
+V: icon | guide
+* A checklist for watching a worker at work
+* How to work out the score by hand
+* How to give feedback
+* How to use scores across the whole team
+N: Welcome back. In the last lesson you saw what supportive supervision is, and you planned a supervisor's month.
+The heart of each visit is watching the worker at work. This lesson gives you the tool for that. It is a checklist with a long name: the Quality Improvement and Verification Checklist. People call it the QIVC.
+You will learn what it is and how to use it while you watch. You will work out a score by hand. You will learn how to give feedback so that the worker leaves encouraged and clear about what to change. And you will use the scores of a whole team to decide where training and support should go.
+You will need paper and a pencil.
+
+== try | Try it first
+V: icon | clipboard
+N: Try this first.
+A supervisor watches a CHW make a home visit. Her checklist has twenty-five questions. She marks twenty with yes and five with no. What is the score, as a percentage?
+CALC[17.3]: A checklist has 20 answers of "yes" and 5 of "no". What is the score?
+? Score = 80 ~ 0.5 | percent
+! 20 / (20 + 5) = 0.8. Times 100 = 80 percent.
+
+== teach | What the checklist is for
+V: steps | To encourage ; To monitor ; To improve
+* A list of what good work looks like, step by step
+* Each item is marked yes or no
+* It is for improvement, never for shaming
+N: A QIVC is a list of the things a worker should do during one task, written as questions that can be answered yes or no. Did she greet the family? Did she check for danger signs before teaching? Did she ask what would make the new practice hard?
+The Care Groups manual gives it three purposes: to encourage, to monitor and to improve.
+To encourage. The checklist shows the worker, item by item, how much she does well. Most workers are surprised by how long that list is.
+To monitor. The score lets the supervisor and the program follow quality over time.
+To improve. The items marked no are exactly the things to work on.
+The manual insists on one point. The checklist is for improvement. It is not for failing or shaming a worker.
+It can be used with anyone who teaches or leads: a CHW at a home visit, a volunteer with her group, a supervisor giving feedback. The manual notes that it is the only tool of supervision for volunteers, because they are not employees and have no other review.
+In the CBIO-MCH-Register, the supervisor fills out a checklist for each observation, and the CHW does the same for her volunteers.
+
+== teach | What is on it
+V: icon | clipboard ; check
+| Group | Examples from the manual's checklist for leading a meeting |
+| Methods | Seating, voice, eye contact, pace, demonstrations, checking that people understood |
+| Discussion | Open questions, asking about barriers, drawing out quiet people, asking for a commitment |
+| Content | Was it correct, relevant and complete? |
+| Overall | The score |
+* A good item can be seen or heard
+* The same list is used for every worker
+* For a home visit, follow the eight steps
+N: What is on a checklist? The Care Groups manual gives one for leading a group meeting. It has thirty-one items in three groups, and a line for the score.
+The first group is about methods. How did she arrange the seating? Could everyone hear her? Did she look at people as she spoke? Did she go at a pace they could follow? Did she show as well as tell? Did she check that people had understood?
+The second group is about discussion. Did she ask open questions, which cannot be answered with yes or no? Did she ask what could make the practice hard? Did she draw out the quiet people? Did she ask each person to commit to trying something?
+The third group is about content. Was what she taught correct? Was it relevant? Was it complete?
+Notice what kind of items these are. Each one can be seen or heard. "Was she a good teacher?" cannot be marked. "Did she ask what could make the practice hard?" can.
+For a home visit, a checklist follows the eight steps from Module 14. Role-play kit 3 has one, written for this course. Your project may have its own, or use the Register's.
+Whatever list you use, use the same one for every worker. Then the scores can be compared.
+
+== teach | How to observe
+V: steps | Before: tell the worker what you will do, and ask the family's leave ; During: sit to one side, stay silent, and mark each item ; After: work out the score, away from the family ; Then: give feedback in private
+* Do not interrupt, correct or comment
+* Mark what you see, not what you expect
+* Step in only if someone is in danger
+N: How you watch matters as much as what you mark.
+Before the visit, tell the worker what you will do. You will watch, you will not speak, and afterward you will talk together. Ask the family whether they are willing to have you there.
+During the visit, sit to one side. Stay silent. The manual is firm that the observer does not interrupt or comment. If you correct a CHW in front of a family, you take away the family's trust in her, and you will see a nervous performance for the rest of the visit.
+Mark each item as you see it: yes, no, or does not apply. Mark what happened, not what you know she can do on a better day.
+There is one exception, which this course adds. If the worker is about to miss a danger sign, the mother or child comes first. Step in quietly: "May I ask one question?" Then talk about it afterward.
+After the visit, work out the score away from the family. The manual says to score after the event, not during it. While you watch, your attention belongs to the visit.
+Then give feedback, in private, the same day.
+
+== teach | Working out the score
+V: formula | Score = number of "yes" / (number of "yes" + number of "no") x 100
+| Checklist of 30 items | Count |
+| Yes | 21 |
+| No | 7 |
+| Does not apply | 2 |
+| Score | 21 / (21 + 7) = 75 percent |
+* Items that do not apply are left out
+* Goal for each worker: 80 percent or more
+* Goal for the program: 80 percent of checklists in a quarter at 80 percent or more
+N: The score is simple arithmetic.
+Count the items marked yes. Count the items marked no. Leave out the items that did not apply. Divide the number of yes answers by the number of yes and no answers together. Multiply by one hundred.
+Take the example in the table. A checklist has thirty items. Twenty-one are marked yes, seven are marked no, and two did not apply. Twenty-one plus seven is twenty-eight. Twenty-one divided by twenty-eight is zero point seven five. The score is seventy-five percent.
+Why leave out the items that did not apply? Suppose an item asks whether the worker referred a child with a danger sign, and no child had one. She cannot be marked down for something that did not arise. Dividing by thirty would have given seventy percent, which is unfair to her.
+What is a good score? The Care Groups manual sets two goals. Each worker should reach eighty percent or more on each checklist. And across the program, eighty percent of all the checklists filled in during a quarter should reach eighty percent or more.
+The score also sets the pace of supervision. Below eighty percent, a worker is observed every month. After two scores in a row of eighty or more, she can be observed less often.
+
+== teach | Giving feedback
+V: steps | 1. In private, the same day ; 2. Ask her first: how do you think it went? ; 3. Go through what she did well, point by point ; 4. Then the points to improve, a few at a time ; 5. Show or describe the correct way, and find solutions together ; 6. She says what she will work on, and commits to it ; 7. She says again what she did well
+* Three good points for each point to improve
+* Be exact: say what you saw
+* End on what she does well
+N: A score helps no one until it is talked through. The Care Groups manual lists twenty steps for giving feedback. This course groups them into seven.
+One. Give feedback in private, the same day. Invite her to take notes.
+Two. Ask her first. How do you think the visit went? Most workers name their own weak points, and it is easier to hear them in one's own voice.
+Three. Go through what she did well, point by point. Be exact. "You did well" teaches nothing. "You asked the grandmother what she had noticed, and she began to talk" tells her what to keep doing.
+Four. Then the points to improve. The manual's rule is three good points for each point to improve. Choose the few that matter most. A worker who is handed ten faults will mend none.
+Five. For each point, show or describe the correct way, and find solutions together. Why was the danger sign check left to the end? What would help her remember?
+Six. Ask her to say in her own words what she will work on. Add anything she left out. Ask for her commitment.
+Seven. Ask her to say again what she did well, and add any strong point she missed. The visit ends on that.
+The manual explains why so much weight falls on the good points. It cites a study of people learning to bowl. Those who were shown what they did right improved faster than those who were shown their mistakes.
+
+== teach | Using scores across the team
+V: icon | chart ; group
+| CHW | Score | Danger signs before teaching | Asked about barriers | Agreed one action |
+| A | 90 | Yes | Yes | Yes |
+| B | 87 | Yes | No | Yes |
+| C | 83 | Yes | No | Yes |
+| D | 80 | Yes | No | Yes |
+| E | 63 | No | No | No |
+| F | 60 | No | No | Yes |
+* Read down the list of workers: who needs support?
+* Read across the items: what does everyone find hard?
+* Individual gaps need coaching. Shared gaps need training
+N: One checklist helps one worker. A set of checklists helps the manager.
+The table shows six CHWs observed in one quarter, with invented figures. It gives each score, and three of the items.
+Read it in two directions.
+Read down the list of workers. Four have reached eighty percent or more. Two, E and F, are near sixty. They need a visit every month, and each could be paired with A, as the 2005 manual advises.
+Now read across the items. "Asked about barriers" is marked no for five of the six workers. That is not five separate weaknesses. It is one gap in training. The answer is to teach that step again to the whole team, and to look at how it was taught the first time.
+"Danger signs before teaching" is marked no for only two workers, the same two with low scores. That is a matter for coaching those two, and soon, because it is a matter of safety.
+So the rule is this. A gap in one worker calls for coaching. A gap shared by most workers calls for training, or for a change in the system.
+Last, check the program's goal. Four of six checklists reached eighty percent. That is sixty-seven percent, below the goal of eighty.
+Follow the scores from quarter to quarter. A team whose scores rise is a team whose supervision is working.
+
+== practice | Practice: work out the score
+V: icon | clipboard
+N: Work these out by hand. Give each answer to the nearest whole number.
+CALC[17.3]: Three checklists. First: 24 yes, 6 no. Second: 18 yes, 9 no, 3 that did not apply. Third: 22 yes, 4 no, 4 that did not apply.
+? First score = 80 ~ 0.5 | percent
+? Second score = 67 ~ 0.5 | percent
+? Third score = 85 ~ 0.5 | percent
+! First: 24 / 30 = 80 percent. Second: 18 / 27 = 67 percent. The three items that did not apply are left out. Third: 22 / 26 = 85 percent.
+MCQ[17.3]: A checklist has 15 yes, 5 no and 10 that did not apply. A new supervisor writes 50 percent. What did she do wrong?
++ She divided by all 30 items. The score is 15 / 20, which is 75 percent
+- Nothing. 50 percent is right
+- She should have counted the items that did not apply as yes
+- She should have divided by 5
+! Items that do not apply are left out of the sum.
+
+== practice | Practice: give the feedback
+V: scene | review
+N: You have just watched a CHW, Esi, make a home visit. Her score is seventy-two percent. She greeted the family warmly, used the picture page well, and asked the father to join. She taught the lesson before checking for danger signs, and she did not agree on an action. Choose what you do.
+SCEN[17.4]: Feedback after a visit
+# start: You and Esi leave the house. The family is still at the door. Esi looks at you anxiously. :: Esi :: "Was it bad? Tell me now."
+> "Let us walk to the meeting tree and talk there. First, how do you think it went?" -> private
+> "You forgot the danger signs. That is the most serious mistake a CHW can make." -> public
+# public (bad): Esi is shamed in front of the family :: The family hears that their CHW has failed. Esi hears nothing else you say. Feedback is given in private, and it begins with the worker's own view.
+# private: Under the tree, Esi says the family was friendly, but that she felt hurried and may have forgotten things. :: Esi :: "What did you see?"
+> Go through three things she did well, with examples. Then raise the danger sign check, ask what would help her remember it, and agree what she will practise -> good
+> Read her all eight items marked "no", one after another, and give her the score -> list
+# list (bad): Esi goes home discouraged :: She remembers that she scored 72 and that there were eight faults. She does not remember what to do differently. A few points, each with a way forward, would have served her better.
+# good (good): Esi knows what to keep and what to change :: You tell her exactly what you saw her do well. She herself says that danger signs must come before the lesson, and decides to touch the top of her tablet as a reminder before she opens the picture page. She commits to agreeing on one action at every visit this month. You end by asking her to name what she did well. You will observe her again next month.
+
+== practice | Practice: read the team's scores
+V: icon | chart
+| Volunteer | Score | Used the picture page | Asked open questions | Asked for a commitment |
+| 1 | 92 | Yes | Yes | Yes |
+| 2 | 85 | Yes | Yes | Yes |
+| 3 | 81 | Yes | No | Yes |
+| 4 | 78 | Yes | No | Yes |
+| 5 | 74 | Yes | No | Yes |
+| 6 | 55 | No | No | No |
+N: A CHW has observed six of her volunteers this quarter. Use the table.
+MCQ[17.5]: Which finding calls for training the whole group again?
++ "Asked open questions" is marked no for four of the six volunteers
+- Volunteer 6 did not use the picture page
+- Volunteer 1 scored 92
+- Volunteer 2 asked for a commitment
+! A gap shared by most workers is a gap in training. A gap in one worker calls for coaching.
+MCQ[17.5]: What should the CHW do about volunteer 6?
++ Observe her every month, coach her, and pair her with volunteer 1 or 2
+- Remove her at once
+- Leave her alone, since she is a volunteer
+- Wait for next quarter's score
+! Below 80 percent, a worker is observed monthly. Pairing with a stronger worker helps.
+CALC[17.5]: How many of the six checklists reached 80 percent or more, as a percentage of all six?
+? Checklists at 80 percent or more = 50 ~ 0.5 | percent
+! Three of six: volunteers 1, 2 and 3. 3 / 6 = 50 percent, below the program goal of 80 percent.
+
+== whatif | What if?
+V: icon | warning
+N: Here are three situations.
+W: What if the worker disagrees with a mark? || Listen. Ask her to describe what she did. If she is right, change the mark. If you still differ, agree to look for that item together at the next visit. The checklist is a tool for talking, and the talk matters more than the mark.
+W: What if a worker scores 100 percent? || Tell her so, with examples. Ask what she would like to learn next, and whether she would help a colleague. Then observe her less often, but do not stop.
+W: What if a supervisor gives every worker a high score? || Have two people observe the same visit and compare their marks, item by item. Differences show where the items are unclear, or where a supervisor is being too kind to be useful.
+
+== check | Knowledge check
+draw: 5
+N: Answer five questions. Some need a calculation. You need four correct to pass.
+CALC[17.3]: A checklist has 16 yes and 4 no. What is the score?
+? Score = 80 ~ 0.5 | percent
+! 16 / 20 x 100 = 80 percent.
+CALC[17.3]: A checklist has 14 yes, 6 no and 5 that did not apply. What is the score?
+? Score = 70 ~ 0.5 | percent
+! 14 / (14 + 6) = 0.7. The five that did not apply are left out.
+MCQ[17.3]: What score should each worker reach on each checklist, according to the Care Groups manual?
++ 80 percent or more
+- 50 percent or more
+- 100 percent, always
+- Any score
+! The program goal is that 80 percent of checklists in a quarter reach 80 percent or more.
+MCQ[17.3]: Why are items that did not apply left out of the score?
++ A worker cannot be marked down for something that did not arise
+- To make the arithmetic shorter
+- To raise every score to 100
+- Because they are counted as no
+! Only items that could be marked yes or no are counted.
+MCQ[17.4]: Where and when is feedback given?
++ In private, the same day
+- In front of the family, at once
+- At the yearly meeting
+- By letter
+! Private feedback, soon after the visit, is heard and remembered.
+MCQ[17.4]: How does the feedback conversation begin?
++ By asking the worker how she thinks it went
+- With the score
+- With the worst mistake
+- With a warning
+! Most workers name their own weak points, and hear them better in their own voice.
+MCQ[17.4]: How many good points does the manual ask for with each point to improve?
++ Three
+- None
+- One
+- Ten
+! Focusing on what people do well helps them learn faster.
+MCQ[17.4]: Which is the most useful praise?
++ "You asked the grandmother what she had noticed, and she began to talk"
+- "Good job"
+- "You are my best worker"
+- "That was fine"
+! Exact praise tells the worker what to keep doing.
+MCQ[17.4]: How does the feedback conversation end?
++ The worker says what she will work on, commits to it, and names again what she did well
+- The supervisor reads the list of faults once more
+- The worker signs a warning
+- The supervisor leaves without a word
+! It ends with a commitment and on a strong point.
+MCQ[17.5]: Five of six workers miss the same item on the checklist. What does this suggest?
++ A gap in training or in the system, to be addressed for the whole team
+- Five careless workers
+- A fault in one worker
+- Nothing
+! Shared gaps need training. Individual gaps need coaching.
+MCQ[17.6]: What does the observer do during the visit?
++ Sits to one side, stays silent, and marks each item
+- Corrects each mistake as it happens
+- Takes over the lesson
+- Talks with the neighbors
+! The observer does not interrupt or comment. She steps in only if someone is in danger.
+MCQ[17.6]: When is the score worked out?
++ After the visit, away from the family
+- During the visit, aloud
+- Before the visit
+- At the end of the year
+! While you watch, your attention belongs to the visit.
+MCQ[17.6]: Before the visit begins, what does the observer do?
++ Tells the worker what she will do, and asks the family whether she may stay
+- Hides outside the door
+- Tells the family the worker is being tested
+- Nothing
+! The worker and the family both know why the observer is there.
+
+== jobaid | Job aid
+V: icon | book
+N: The job aid for Module 17 has the scoring formula, the two goals, the steps for observing, and the seven steps of feedback. Role-play kit 6 lets supervisors practise feedback with one another.
+In the next module you will use what the registers and surveys have gathered, to review deaths and coverage and decide what to change.

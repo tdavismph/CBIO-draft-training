@@ -1,0 +1,747 @@
+[
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "How does the Care Groups manual define supportive supervision?",
+"why": "It is continuous and planned, and its purpose is to mentor and coach.",
+"opts": [
+{
+"t": "An ongoing process of mentoring and coaching, so that the worker gains independence, confidence and skill",
+"ok": true
+},
+{
+"t": "A yearly inspection of registers",
+"ok": false
+},
+{
+"t": "A way to choose which workers to dismiss",
+"ok": false
+},
+{
+"t": "A meeting held when a complaint is received",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Which is a result of good supportive supervision?",
+"why": "The aim is independence, confidence and skill.",
+"opts": [
+{
+"t": "The worker needs the supervisor less over time",
+"ok": true
+},
+{
+"t": "The worker depends on the supervisor more each month",
+"ok": false
+},
+{
+"t": "The worker stops keeping records",
+"ok": false
+},
+{
+"t": "The supervisor does the worker's visits for her",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "What are the two questions of supervision in the 2005 manual?",
+"why": "The first is about the plan. The second is about quality.",
+"opts": [
+{
+"t": "Are we doing the right things, and are we doing them right?",
+"ok": true
+},
+{
+"t": "Who is to blame, and what is the penalty?",
+"ok": false
+},
+{
+"t": "How much was spent, and by whom?",
+"ok": false
+},
+{
+"t": "Who is late, and who is absent?",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "What does the Care Groups manual say about surprise visits?",
+"why": "Workers are told from the first day that both kinds of visit are part of the plan.",
+"opts": [
+{
+"t": "They are routine and not a sign of distrust",
+"ok": true
+},
+{
+"t": "They should never be made",
+"ok": false
+},
+{
+"t": "They are only for workers who are suspected",
+"ok": false
+},
+{
+"t": "They replace scheduled visits",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Besides the registers, what should a supervisor always try to see?",
+"why": "Watching the work itself is the heart of the visit.",
+"opts": [
+{
+"t": "The worker at work, in a home visit or a group session",
+"ok": true
+},
+{
+"t": "The worker's bank book",
+"ok": false
+},
+{
+"t": "The village market",
+"ok": false
+},
+{
+"t": "The district office",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.1"
+],
+"q": "Does supportive supervision mean that records are no longer checked?",
+"why": "Standards stay. The manner and the purpose change.",
+"opts": [
+{
+"t": "No. Records are still checked. The purpose is to help the worker reach the standard",
+"ok": true
+},
+{
+"t": "Yes. Checking shows distrust",
+"ok": false
+},
+{
+"t": "Yes. Only praise is given",
+"ok": false
+},
+{
+"t": "Only at the end of the project",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "In the Care Groups manual, how often does a supervisor see each paid field worker?",
+"why": "One scheduled visit and one surprise visit each month.",
+"opts": [
+{
+"t": "Twice a month",
+"ok": true
+},
+{
+"t": "Once a year",
+"ok": false
+},
+{
+"t": "Every day",
+"ok": false
+},
+{
+"t": "Only on request",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "How often should each volunteer be observed at work, at the least?",
+"why": "The field worker observes one volunteer from each Care Group every two weeks, so that each is seen at least every six months.",
+"opts": [
+{
+"t": "Once every six months",
+"ok": true
+},
+{
+"t": "Never",
+"ok": false
+},
+{
+"t": "Once every five years",
+"ok": false
+},
+{
+"t": "Every day",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "A worker scores under 80 percent on her checklist. How often should she be observed?",
+"why": "More support goes to those who need it. A good score earns fewer visits.",
+"opts": [
+{
+"t": "Every month, until she reaches 80 percent or more twice in a row",
+"ok": true
+},
+{
+"t": "Once a year",
+"ok": false
+},
+{
+"t": "Not again",
+"ok": false
+},
+{
+"t": "Only if she asks",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.2"
+],
+"q": "A supervisor has five CHWs and sees each twice a month. She needs three days for reports and two for meetings. How many working days does that take, at one visit a day?",
+"why": "5 x 2 = 10 visits. 10 + 3 + 2 = 15 days.",
+"fields": [
+{
+"label": "Days needed",
+"ans": 15.0,
+"tol": 0.0,
+"unit": "days"
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "A supervisor's plan needs 30 days in a month of 22 working days. What does this show?",
+"why": "A plan that cannot be kept will not be kept. Say so before the month begins.",
+"opts": [
+{
+"t": "She has too many workers or too little transport, and the manager must act",
+"ok": true
+},
+{
+"t": "She should work at night",
+"ok": false
+},
+{
+"t": "She should shorten every visit to a few minutes",
+"ok": false
+},
+{
+"t": "Plans never fit, so it does not matter",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.2"
+],
+"q": "Why place the far visits in the plan first?",
+"why": "Distance must not decide who is supervised.",
+"opts": [
+{
+"t": "They take the most time and are the first to be dropped",
+"ok": true
+},
+{
+"t": "They are the least important",
+"ok": false
+},
+{
+"t": "The far workers are the best",
+"ok": false
+},
+{
+"t": "To finish early",
+"ok": false
+}
+],
+"lesson": "m17-l1",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A checklist has 16 yes and 4 no. What is the score?",
+"why": "16 / 20 x 100 = 80 percent.",
+"fields": [
+{
+"label": "Score",
+"ans": 80.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "calc",
+"comp": [
+"17.3"
+],
+"q": "A checklist has 14 yes, 6 no and 5 that did not apply. What is the score?",
+"why": "14 / (14 + 6) = 0.7. The five that did not apply are left out.",
+"fields": [
+{
+"label": "Score",
+"ans": 70.0,
+"tol": 0.5,
+"unit": "percent"
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.3"
+],
+"q": "What score should each worker reach on each checklist, according to the Care Groups manual?",
+"why": "The program goal is that 80 percent of checklists in a quarter reach 80 percent or more.",
+"opts": [
+{
+"t": "80 percent or more",
+"ok": true
+},
+{
+"t": "50 percent or more",
+"ok": false
+},
+{
+"t": "100 percent, always",
+"ok": false
+},
+{
+"t": "Any score",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.3"
+],
+"q": "Why are items that did not apply left out of the score?",
+"why": "Only items that could be marked yes or no are counted.",
+"opts": [
+{
+"t": "A worker cannot be marked down for something that did not arise",
+"ok": true
+},
+{
+"t": "To make the arithmetic shorter",
+"ok": false
+},
+{
+"t": "To raise every score to 100",
+"ok": false
+},
+{
+"t": "Because they are counted as no",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "Where and when is feedback given?",
+"why": "Private feedback, soon after the visit, is heard and remembered.",
+"opts": [
+{
+"t": "In private, the same day",
+"ok": true
+},
+{
+"t": "In front of the family, at once",
+"ok": false
+},
+{
+"t": "At the yearly meeting",
+"ok": false
+},
+{
+"t": "By letter",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "How does the feedback conversation begin?",
+"why": "Most workers name their own weak points, and hear them better in their own voice.",
+"opts": [
+{
+"t": "By asking the worker how she thinks it went",
+"ok": true
+},
+{
+"t": "With the score",
+"ok": false
+},
+{
+"t": "With the worst mistake",
+"ok": false
+},
+{
+"t": "With a warning",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "How many good points does the manual ask for with each point to improve?",
+"why": "Focusing on what people do well helps them learn faster.",
+"opts": [
+{
+"t": "Three",
+"ok": true
+},
+{
+"t": "None",
+"ok": false
+},
+{
+"t": "One",
+"ok": false
+},
+{
+"t": "Ten",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "Which is the most useful praise?",
+"why": "Exact praise tells the worker what to keep doing.",
+"opts": [
+{
+"t": "\"You asked the grandmother what she had noticed, and she began to talk\"",
+"ok": true
+},
+{
+"t": "\"Good job\"",
+"ok": false
+},
+{
+"t": "\"You are my best worker\"",
+"ok": false
+},
+{
+"t": "\"That was fine\"",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.4"
+],
+"q": "How does the feedback conversation end?",
+"why": "It ends with a commitment and on a strong point.",
+"opts": [
+{
+"t": "The worker says what she will work on, commits to it, and names again what she did well",
+"ok": true
+},
+{
+"t": "The supervisor reads the list of faults once more",
+"ok": false
+},
+{
+"t": "The worker signs a warning",
+"ok": false
+},
+{
+"t": "The supervisor leaves without a word",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.5"
+],
+"q": "Five of six workers miss the same item on the checklist. What does this suggest?",
+"why": "Shared gaps need training. Individual gaps need coaching.",
+"opts": [
+{
+"t": "A gap in training or in the system, to be addressed for the whole team",
+"ok": true
+},
+{
+"t": "Five careless workers",
+"ok": false
+},
+{
+"t": "A fault in one worker",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.6"
+],
+"q": "What does the observer do during the visit?",
+"why": "The observer does not interrupt or comment. She steps in only if someone is in danger.",
+"opts": [
+{
+"t": "Sits to one side, stays silent, and marks each item",
+"ok": true
+},
+{
+"t": "Corrects each mistake as it happens",
+"ok": false
+},
+{
+"t": "Takes over the lesson",
+"ok": false
+},
+{
+"t": "Talks with the neighbors",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.6"
+],
+"q": "When is the score worked out?",
+"why": "While you watch, your attention belongs to the visit.",
+"opts": [
+{
+"t": "After the visit, away from the family",
+"ok": true
+},
+{
+"t": "During the visit, aloud",
+"ok": false
+},
+{
+"t": "Before the visit",
+"ok": false
+},
+{
+"t": "At the end of the year",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"17.6"
+],
+"q": "Before the visit begins, what does the observer do?",
+"why": "The worker and the family both know why the observer is there.",
+"opts": [
+{
+"t": "Tells the worker what she will do, and asks the family whether she may stay",
+"ok": true
+},
+{
+"t": "Hides outside the door",
+"ok": false
+},
+{
+"t": "Tells the family the worker is being tested",
+"ok": false
+},
+{
+"t": "Nothing",
+"ok": false
+}
+],
+"lesson": "m17-l2",
+"paths": [
+"M",
+"N"
+]
+}
+]
