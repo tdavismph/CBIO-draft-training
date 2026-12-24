@@ -1,0 +1,147 @@
+title: Unit test 7: Community birthing centers
+draw: 10
+comps: 16.2, 16.4, 16.5, 16.8
+source: The lessons of Module 16 and the sources listed in them. Every case in this test was written for the course.
+unverified: The cases and their figures are invented. The keyed answers apply what the lessons teach. The answers on choosing a model (16.5) rest on questions written for the course. The cases on referral (16.8) give reasoning without clinical detail and must be reviewed by a clinician against the Ministry of Health's protocol.
+
+== intro | Unit test 7
+N: This test covers Module 16, on community birthing centers. Each question is a short case from the field. One needs a calculation, so keep paper and a pencil beside you. You have one try at each question. You pass with 80 percent. If you do not pass, you may take the test again and you will see different cases.
+
+== check | Cases
+N: Read each case and choose or work out the best answer.
+MCQ[16.2]: A woman had fits at home in the eighth month. Her husband was away. His mother said they must wait for him. She died the next day at home. Which delay does this account show most clearly?
++ The second: deciding to seek help
+- The third: reaching the facility
+- The fourth: receiving care
+- None
+! The danger was seen and no one who could decide was present. Birth plans made with the whole family answer this.
+
+MCQ[16.2]: A woman began to bleed after a home birth. The family set out at once on foot, since no vehicle could be found. She died on the path after three hours. Which delay is this?
++ The third: reaching the facility
+- The first: recognizing the danger
+- The second: deciding
+- The fourth: receiving care
+! They recognized and decided at once. Distance and transport failed.
+
+MCQ[16.2]: A woman reached the health post at midnight in labor with a baby lying across the womb. The one nurse was away at a training. She was sent on by motorbike and died on the way. Which delays does this show?
++ The fourth at the health post, and then the third on the road to the hospital
+- The first only
+- The second only
+- None
+! No staff on duty, and no proper way to send her on. A death usually involves more than one delay.
+
+MCQ[16.2]: Of six deaths of mothers and newborns in two years, five happened at home, and in four the family did not think the signs were serious. Where should the team act first?
++ Teaching danger signs to families and birth attendants, and making birth plans
+- Buying equipment for the hospital
+- Mending the road
+- Nothing
+! Deaths at home with signs not recognized point to the first two delays.
+
+MCQ[16.2]: Three deaths in a year happened inside a health center that families reached in time. What should the team look at?
++ What happened after arrival: staff on duty, supplies, how quickly and how carefully women were cared for
+- The road
+- Families' knowledge of danger signs
+- The census
+! Deaths in a facility point to the fourth delay.
+
+CALC[16.4]: An area had 300 births last year. 75 were at the health post. What percentage is that?
+? Births at the post = 25 ~ 0.5 | percent
+! 75 / 300 = 25 percent.
+
+MCQ[16.4]: A post is 12 minutes from its nearest village and 80 minutes from its furthest in the rains. Births at the post come almost only from the three nearest villages. What does the assessment conclude?
++ The post can serve the near villages as a birthing center. The far villages need another answer
+- The post serves the whole area well
+- Women in the far villages are careless
+- The post should be closed
+! Travel time by the worst journey defines the area a center can serve.
+
+MCQ[16.4]: Staff say that family members may stay during birth. Six women who gave birth there say their families were sent outside. What should the assessor record?
++ The criterion is not met, with a note of both accounts
+- The criterion is met, since staff said so
+- Nothing
+- That the women are mistaken
+! Check what staff say against what women say. The women's experience is what keeps others away or brings them.
+
+MCQ[16.4]: An assessment finds: no one on duty at night; no light; staff speak the local language; a hospital 70 minutes away with no agreed way to send women. Which finding is a strength to build on?
++ Staff speak the local language
+- No one on duty at night
+- No light
+- No agreed way to send women on
+! An assessment shows what is already in place as well as what is missing.
+
+MCQ[16.4]: Which pair of findings most needs partners outside the facility to put right?
++ A third nurse for night duty, and an agreement with the hospital
+- A mat for women who wish to kneel, and a bench for a companion
+- A duty list on the door
+- A greeting for each woman
+! Some changes need only a decision by the staff. Staff and referral need the Ministry and the hospital.
+
+MCQ[16.5]: A Ministry clinic stands 20 minutes from all its villages. It has two nurses. The district is willing to add a third and to let families in. Which model fits?
++ Upgrade the clinic, with a community committee
+- Build a new center beside it
+- Build a center in the capital
+- Do nothing
+! Build on staff and a system that will last.
+
+MCQ[16.5]: A group of nine villages lies three hours from any facility. Leaders offer land and labor. The Ministry agrees to employ two local women once trained. Which model fits?
++ A center built by the communities, tied to the Ministry from the start
+- Upgrading the facility three hours away
+- A mobile clinic once a year
+- Telling women to move
+! Nothing is near enough to upgrade. Staff are planned before the building.
+
+MCQ[16.5]: A funder offers a building now. The communities have not been consulted and the Ministry has no staff to send. What should the manager advise?
++ Do not build yet. Begin with the communities and the Ministry, and with birth plans and transport
+- Accept and build at once
+- Build, and look for staff later
+- Refuse all help
+! A building without partners or staff stands empty.
+
+MCQ[16.5]: A clinic is 15 minutes from five villages and 90 minutes from two others. What plan fits?
++ Upgrade the clinic for the five, and plan a separate answer for the two
+- Upgrade the clinic and count all seven as served
+- Ignore the two
+- Build seven centers
+! Often the answer is mixed.
+
+MCQ[16.5]: Two sites are possible for a new center. Site A is nearer to the villages. From Site B the hospital can be reached in 60 minutes, and from Site A in four hours because of a river crossing. What must be weighed?
++ How a woman in danger will reach the hospital from each site, as well as how near the villages are
+- Only the distance to the villages
+- Only the price of land
+- Nothing. Either will do
+! The link to the hospital decides whether the center saves lives.
+
+MCQ[16.8|N]: At a birthing center, a woman in labor develops a severe headache and blurred vision. What is the nurse's reasoning?
++ These are danger signs. Stabilize as trained, call the hospital and the driver, and send her with someone who can help
+- Wait an hour to see whether it passes
+- Send her home to rest
+- Continue as for a normal birth
+! A danger sign means: act now.
+
+MCQ[16.8|N]: A nurse is unsure whether a labor is advancing as it should. It is night, and the hospital is 80 minutes away. What should she do?
++ Call her supervisor now, and send early if doubt remains
+- Wait until morning to decide
+- Decide alone and tell no one
+- Ask the family to choose
+! Do not decide alone. When in doubt, send early.
+
+MCQ[16.8|N]: A family refuses referral. The nurse has explained twice. What next?
++ Ask the birth attendant and a committee member to speak with the family, and record what is decided
+- Let the matter drop
+- Send the woman by force
+- Stop caring for her
+! A refusal is recorded only after every effort, and care continues.
+
+MCQ[16.8|N]: A woman arrives fully in labor with a complication, too late to be sent. What does the nurse do?
++ Manages as she was trained and as the Ministry allows, with a senior colleague guiding her by telephone and help called
+- Sends her on the road regardless
+- Leaves her to the birth attendant
+- Waits outside
+! Sometimes there is no time to send. Staff then work as a team, with help by telephone.
+
+MCQ[16.8|N]: After a referral, the hospital sends no word back. Why does this matter?
++ The center cannot follow up the mother, or learn whether its decision and timing were right
+- It does not matter
+- The hospital owns the patient
+- Word back is only for the funder
+! Word sent back is part of the agreement with the hospital. Every referral is reviewed.

@@ -230,7 +230,7 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut6
 
 ### Module 16: Birthing centers (Level 3, optional)
 
-Plan: not started. Job aid: not started. Study guide: not started. Question bank: not started. Unit test ut7: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut7: checked.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|

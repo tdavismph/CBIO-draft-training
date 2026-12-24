@@ -1750,7 +1750,7 @@
 "modules": [
 16
 ],
-"built": false
+"built": true
 }
 },
 "print": [
@@ -1832,6 +1832,11 @@
 {
 "file": "jobaid-m15.html",
 "title": "Job aid, Module 15: Care Groups",
+"kind": "jobaid"
+},
+{
+"file": "jobaid-m16.html",
+"title": "Job aid, Module 16: Community birthing centers",
 "kind": "jobaid"
 },
 {
@@ -1957,6 +1962,11 @@
 {
 "file": "study-m15.html",
 "title": "Team study guide, Module 15: Care Groups",
+"kind": "study"
+},
+{
+"file": "study-m16.html",
+"title": "Team study guide, Module 16: Community birthing centers",
 "kind": "study"
 },
 {
@@ -2204,5 +2214,5 @@
 ]
 }
 ],
-"version": "8ae81f79ab"
+"version": "759d385604"
 }
