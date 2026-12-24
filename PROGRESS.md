@@ -175,12 +175,12 @@ Plan: done. Job aid: done. Study guide: done. Question bank: done.
 
 ### Module 19: Sustainability (Level 2)
 
-Plan: done. Job aid: done. Study guide: done. Question bank: not started. Unit test ut5: not started.
+Plan: done. Job aid: done. Study guide: done. Question bank: done. Unit test ut5: checked.
 
 | Lesson | Title | Paths | Status | Narration |
 |---|---|---|---|---|
-| m19-l1 | Sustainability and handover to the Ministry of Health | M | built | none |
-| m19-l2 | Data protection and the final evaluation | M | built | none |
+| m19-l1 | Sustainability and handover to the Ministry of Health | M | checked | none |
+| m19-l2 | Data protection and the final evaluation | M | checked | none |
 
 ### Module 20: Final assessment (Level 2)
 

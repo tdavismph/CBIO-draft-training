@@ -302,14 +302,18 @@
   "bank": "done"
  },
  "m19-l1": {
-  "status": "built"
+  "status": "checked"
  },
  "m19-l2": {
-  "status": "built"
+  "status": "checked"
  },
  "mod19": {
   "plan": "done",
   "jobaid": "done",
-  "guide": "done"
+  "guide": "done",
+  "bank": "done"
+ },
+ "ut5": {
+  "status": "checked"
  }
 }
