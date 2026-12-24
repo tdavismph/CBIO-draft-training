@@ -53,15 +53,15 @@
 "ok": true
 },
 {
-"t": "No. The target is met",
+"t": "No. The target is met, so the team can move on",
 "ok": false
 },
 {
-"t": "Only the budget",
+"t": "Only the budget line for newborn visits this year",
 "ok": false
 },
 {
-"t": "Only next year's target",
+"t": "Only whether next year's target should be raised",
 "ok": false
 }
 ]
@@ -310,15 +310,15 @@
 "ok": true
 },
 {
-"t": "The health facility in South is turning families away",
+"t": "The health facility in South is turning referred families away: take the finding to the district health office",
 "ok": false
 },
 {
-"t": "Families in South refuse birth plans",
+"t": "Families in South do not accept home visits: ask the leaders there to speak for the program at an assembly",
 "ok": false
 },
 {
-"t": "The census in South is wrong",
+"t": "The census in South is wrong: count the households again before any conclusion is drawn about the CHW",
 "ok": false
 }
 ]
@@ -332,7 +332,7 @@
 "why": "Read the last two columns. Birth plans rose by 12 points and are above target in every area.",
 "opts": [
 {
-"t": "Pregnant women with a birth plan, up from 60 to 72",
+"t": "Pregnant women with a birth plan",
 "ok": true
 },
 {
@@ -439,15 +439,15 @@
 "ok": true
 },
 {
-"t": "\"Coverage of early postnatal home visits was 74 percent against a target of 80.\"",
+"t": "\"Coverage of early postnatal home visits was 74 percent this quarter, against a target of 80 percent, and the gap was 6 points.\"",
 "ok": false
 },
 {
-"t": "\"We did not reach the target.\"",
+"t": "\"We did not reach the target for newborn visits this quarter. The figure was 74. We will work harder to reach 80 next time.\"",
 "ok": false
 },
 {
-"t": "Hand out the printed table",
+"t": "Hand out the printed table of indicators for the quarter, by area, and ask the leaders to explain it to the meeting afterward.",
 "ok": false
 }
 ]
@@ -491,15 +491,15 @@
 "ok": true
 },
 {
-"t": "Insist that the figures are correct",
+"t": "Insist that the figures are correct, since every household is visited",
 "ok": false
 },
 {
-"t": "Stop sharing figures with the district",
+"t": "Stop sharing figures with the district until the doubt has passed",
 "ok": false
 },
 {
-"t": "Change the figures to match the district's",
+"t": "Change the program's figures to match the district's own records",
 "ok": false
 }
 ]
@@ -557,15 +557,15 @@
 "ok": true
 },
 {
-"t": "Cost, staff, vehicles and fuel",
+"t": "Cost, staff, vehicles, and the fuel used",
 "ok": false
 },
 {
-"t": "Who, what, where and when",
+"t": "Who, what, where, and at what time",
 "ok": false
 },
 {
-"t": "Baseline, midline, endline and target",
+"t": "Baseline, midline, endline, and target",
 "ok": false
 }
 ]
@@ -583,15 +583,15 @@
 "ok": true
 },
 {
-"t": "Nothing. It is above target",
+"t": "Nothing. It is still above the target",
 "ok": false
 },
 {
-"t": "Raise the target",
+"t": "Raise the target to 91, the best figure",
 "ok": false
 },
 {
-"t": "Stop measuring it",
+"t": "Stop measuring it, since it is met",
 "ok": false
 }
 ]
@@ -609,15 +609,15 @@
 "ok": true
 },
 {
-"t": "A large improvement",
+"t": "A large improvement of ten points in one month",
 "ok": false
 },
 {
-"t": "A recording error",
+"t": "A recording error. Coverage cannot move so fast",
 "ok": false
 },
 {
-"t": "She has gained two households",
+"t": "She has gained two new households this month",
 "ok": false
 }
 ]
@@ -635,15 +635,15 @@
 "ok": true
 },
 {
-"t": "In the CHW's effort",
+"t": "In the effort that the CHW of that area puts into her work",
 "ok": false
 },
 {
-"t": "In the census",
+"t": "In the census of that area, which counted too many families",
 "ok": false
 },
 {
-"t": "In the weather",
+"t": "In the weather, which is the same for all the indicators",
 "ok": false
 }
 ]
@@ -661,15 +661,15 @@
 "ok": true
 },
 {
-"t": "Writing to the funder",
+"t": "Writing to the funder about the gap",
 "ok": false
 },
 {
-"t": "Changing the target",
+"t": "Changing the target to fit the result",
 "ok": false
 },
 {
-"t": "Replacing the CHW",
+"t": "Replacing the CHW of the weakest area",
 "ok": false
 }
 ]
@@ -687,15 +687,15 @@
 "ok": true
 },
 {
-"t": "Collect everything, in case it is useful",
+"t": "Collect everything, in case it is useful later",
 "ok": false
 },
 {
-"t": "Collect nothing",
+"t": "Collect nothing that takes a worker's time",
 "ok": false
 },
 {
-"t": "Collect only what the funder asks for",
+"t": "Collect only what the funder has asked for",
 "ok": false
 }
 ]
@@ -713,15 +713,15 @@
 "ok": true
 },
 {
-"t": "To make the reports longer",
+"t": "To make the reports longer and more convincing to the funder and the district",
 "ok": false
 },
 {
-"t": "Because surveys are always wrong",
+"t": "Because surveys are always wrong, and the records show by how much they are wrong",
 "ok": false
 },
 {
-"t": "To replace the census",
+"t": "So that the two together can replace the census and its yearly update",
 "ok": false
 }
 ]
@@ -739,15 +739,15 @@
 "ok": true
 },
 {
-"t": "Program staff only",
+"t": "Program staff and supervisors only, to prepare the report",
 "ok": false
 },
 {
-"t": "The funder only",
+"t": "The funder and the district officer, with the manager",
 "ok": false
 },
 {
-"t": "Children under five",
+"t": "Mothers of children under five, and no one else",
 "ok": false
 }
 ]
@@ -765,11 +765,11 @@
 "ok": true
 },
 {
-"t": "Successes only",
+"t": "Its successes only",
 "ok": false
 },
 {
-"t": "Problems only",
+"t": "Its problems only",
 "ok": false
 },
 {
@@ -791,15 +791,15 @@
 "ok": true
 },
 {
-"t": "A bar chart",
+"t": "A bar chart of coverage in each area of the program",
 "ok": false
 },
 {
-"t": "A percentage",
+"t": "A percentage, since many people cannot read one",
 "ok": false
 },
 {
-"t": "The scoreboard",
+"t": "The scoreboard of indicators against their targets",
 "ok": false
 }
 ]
@@ -817,11 +817,11 @@
 "ok": true
 },
 {
-"t": "Songs",
+"t": "Songs and stories about the results",
 "ok": false
 },
 {
-"t": "Drawings only",
+"t": "Drawings in place of the figures",
 "ok": false
 },
 {
@@ -843,7 +843,7 @@
 "ok": true
 },
 {
-"t": "It sends them by itself",
+"t": "It sends them by itself each month",
 "ok": false
 },
 {
@@ -851,7 +851,7 @@
 "ok": false
 },
 {
-"t": "It prints them for each family",
+"t": "It prints a copy for each family",
 "ok": false
 }
 ]

@@ -54,15 +54,15 @@
 "ok": true
 },
 {
-"t": "Tell the CHW she will be reported",
+"t": "Tell the CHW that two false dates will be reported to the manager this month",
 "ok": false
 },
 {
-"t": "Correct the dates herself and say nothing",
+"t": "Correct the two dates herself in the register, and say nothing to the CHW",
 "ok": false
 },
 {
-"t": "Record a failing mark and leave",
+"t": "Record a failing mark for record keeping on her checklist, and leave",
 "ok": false
 }
 ]
@@ -292,15 +292,15 @@
 "ok": true
 },
 {
-"t": "She works harder and better",
+"t": "She works harder and better than before",
 "ok": false
 },
 {
-"t": "She reports every mistake",
+"t": "She reports each mistake that she makes",
 "ok": false
 },
 {
-"t": "Nothing changes",
+"t": "Her work stays as it was before",
 "ok": false
 }
 ]
@@ -360,15 +360,15 @@
 "ok": true
 },
 {
-"t": "Nothing. She will visit the near ones more",
+"t": "Nothing. She will visit the near CHWs more often, and the far ones when time allows",
 "ok": false
 },
 {
-"t": "That the far CHWs do not need supervision",
+"t": "That the two far CHWs are experienced, and do not need a supervisor's visits",
 "ok": false
 },
 {
-"t": "That she will stop writing reports",
+"t": "That she will stop writing her monthly report, to free days for travel",
 "ok": false
 }
 ]
@@ -386,15 +386,15 @@
 "ok": true
 },
 {
-"t": "The nearest, the oldest and the friendliest",
+"t": "The nearest workers, the oldest, and the friendliest",
 "ok": false
 },
 {
-"t": "Only those who ask",
+"t": "Those who ask, those who complain, and leaders",
 "ok": false
 },
 {
-"t": "Those with the best scores",
+"t": "Workers with the best scores, as a reward",
 "ok": false
 }
 ]
@@ -452,15 +452,15 @@
 "ok": true
 },
 {
-"t": "A yearly inspection of registers",
+"t": "A yearly inspection of each worker's registers and supplies, with a written score that goes to the manager",
 "ok": false
 },
 {
-"t": "A way to choose which workers to dismiss",
+"t": "A way of finding the weakest workers, so that they can be warned, and dismissed if they do not improve",
 "ok": false
 },
 {
-"t": "A meeting held when a complaint is received",
+"t": "A meeting between a worker and her supervisor that is held whenever a family or a leader makes a complaint",
 "ok": false
 }
 ]
@@ -504,15 +504,15 @@
 "ok": true
 },
 {
-"t": "Who is to blame, and what is the penalty?",
+"t": "Who is to blame for it, and what is the penalty?",
 "ok": false
 },
 {
-"t": "How much was spent, and by whom?",
+"t": "How much has been spent, and who has spent it?",
 "ok": false
 },
 {
-"t": "Who is late, and who is absent?",
+"t": "Who came late, and who was absent this month?",
 "ok": false
 }
 ]
@@ -556,15 +556,15 @@
 "ok": true
 },
 {
-"t": "The worker's bank book",
+"t": "The worker's own home and her family",
 "ok": false
 },
 {
-"t": "The village market",
+"t": "The village market, where families meet",
 "ok": false
 },
 {
-"t": "The district office",
+"t": "The district office, to compare figures",
 "ok": false
 }
 ]
@@ -582,15 +582,15 @@
 "ok": true
 },
 {
-"t": "Yes. Checking shows distrust",
+"t": "Yes. Checking a worker's records shows that she is not trusted",
 "ok": false
 },
 {
-"t": "Yes. Only praise is given",
+"t": "Yes. Only praise is given, and errors are left for training",
 "ok": false
 },
 {
-"t": "Only at the end of the project",
+"t": "Records are checked only once, at the end of the project",
 "ok": false
 }
 ]
@@ -664,11 +664,11 @@
 "ok": false
 },
 {
-"t": "Not again",
+"t": "Not again, since she has already been scored",
 "ok": false
 },
 {
-"t": "Only if she asks",
+"t": "Only when she herself asks to be observed",
 "ok": false
 }
 ]
@@ -702,15 +702,15 @@
 "ok": true
 },
 {
-"t": "She should work at night",
+"t": "She should work in the evenings and at weekends",
 "ok": false
 },
 {
-"t": "She should shorten every visit to a few minutes",
+"t": "She should shorten every visit to a few minutes each",
 "ok": false
 },
 {
-"t": "Plans never fit, so it does not matter",
+"t": "Plans never fit the month, so it does not matter",
 "ok": false
 }
 ]
@@ -728,15 +728,15 @@
 "ok": true
 },
 {
-"t": "They are the least important",
+"t": "They are the least important, and can be done quickly",
 "ok": false
 },
 {
-"t": "The far workers are the best",
+"t": "The far workers are the best, and set the standard",
 "ok": false
 },
 {
-"t": "To finish early",
+"t": "So that the month's travel is finished in its first week",
 "ok": false
 }
 ]

@@ -12,15 +12,15 @@
 "ok": true
 },
 {
-"t": "A yearly inspection of registers",
+"t": "A yearly inspection of each worker's registers and supplies, with a written score that goes to the manager",
 "ok": false
 },
 {
-"t": "A way to choose which workers to dismiss",
+"t": "A way of finding the weakest workers, so that they can be warned, and dismissed if they do not improve",
 "ok": false
 },
 {
-"t": "A meeting held when a complaint is received",
+"t": "A meeting between a worker and her supervisor that is held whenever a family or a leader makes a complaint",
 "ok": false
 }
 ],
@@ -74,15 +74,15 @@
 "ok": true
 },
 {
-"t": "Who is to blame, and what is the penalty?",
+"t": "Who is to blame for it, and what is the penalty?",
 "ok": false
 },
 {
-"t": "How much was spent, and by whom?",
+"t": "How much has been spent, and who has spent it?",
 "ok": false
 },
 {
-"t": "Who is late, and who is absent?",
+"t": "Who came late, and who was absent this month?",
 "ok": false
 }
 ],
@@ -136,15 +136,15 @@
 "ok": true
 },
 {
-"t": "The worker's bank book",
+"t": "The worker's own home and her family",
 "ok": false
 },
 {
-"t": "The village market",
+"t": "The village market, where families meet",
 "ok": false
 },
 {
-"t": "The district office",
+"t": "The district office, to compare figures",
 "ok": false
 }
 ],
@@ -167,15 +167,15 @@
 "ok": true
 },
 {
-"t": "Yes. Checking shows distrust",
+"t": "Yes. Checking a worker's records shows that she is not trusted",
 "ok": false
 },
 {
-"t": "Yes. Only praise is given",
+"t": "Yes. Only praise is given, and errors are left for training",
 "ok": false
 },
 {
-"t": "Only at the end of the project",
+"t": "Records are checked only once, at the end of the project",
 "ok": false
 }
 ],
@@ -264,11 +264,11 @@
 "ok": false
 },
 {
-"t": "Not again",
+"t": "Not again, since she has already been scored",
 "ok": false
 },
 {
-"t": "Only if she asks",
+"t": "Only when she herself asks to be observed",
 "ok": false
 }
 ],
@@ -312,15 +312,15 @@
 "ok": true
 },
 {
-"t": "She should work at night",
+"t": "She should work in the evenings and at weekends",
 "ok": false
 },
 {
-"t": "She should shorten every visit to a few minutes",
+"t": "She should shorten every visit to a few minutes each",
 "ok": false
 },
 {
-"t": "Plans never fit, so it does not matter",
+"t": "Plans never fit the month, so it does not matter",
 "ok": false
 }
 ],
@@ -343,15 +343,15 @@
 "ok": true
 },
 {
-"t": "They are the least important",
+"t": "They are the least important, and can be done quickly",
 "ok": false
 },
 {
-"t": "The far workers are the best",
+"t": "The far workers are the best, and set the standard",
 "ok": false
 },
 {
-"t": "To finish early",
+"t": "So that the month's travel is finished in its first week",
 "ok": false
 }
 ],
@@ -447,15 +447,15 @@
 "ok": true
 },
 {
-"t": "To make the arithmetic shorter",
+"t": "To make the arithmetic shorter for the supervisor",
 "ok": false
 },
 {
-"t": "To raise every score to 100",
+"t": "So that every worker can reach a score of 100 percent",
 "ok": false
 },
 {
-"t": "Because they are counted as no",
+"t": "Because the checklist counts each of them as a \"no\"",
 "ok": false
 }
 ],
@@ -509,15 +509,15 @@
 "ok": true
 },
 {
-"t": "With the score",
+"t": "With the score, as a percentage",
 "ok": false
 },
 {
-"t": "With the worst mistake",
+"t": "With the most serious mistake",
 "ok": false
 },
 {
-"t": "With a warning",
+"t": "With a warning about the score",
 "ok": false
 }
 ],
@@ -571,15 +571,15 @@
 "ok": true
 },
 {
-"t": "\"Good job\"",
+"t": "\"Good job. That was a very good visit, from start to finish\"",
 "ok": false
 },
 {
-"t": "\"You are my best worker\"",
+"t": "\"You are my best worker, and I tell the others so every month\"",
 "ok": false
 },
 {
-"t": "\"That was fine\"",
+"t": "\"That was fine. I have nothing to add about the way you teach\"",
 "ok": false
 }
 ],
@@ -602,15 +602,15 @@
 "ok": true
 },
 {
-"t": "The supervisor reads the list of faults once more",
+"t": "The supervisor reads the list of faults once more, and the worker repeats it",
 "ok": false
 },
 {
-"t": "The worker signs a warning",
+"t": "The worker signs the checklist, and a warning if her score was under 80",
 "ok": false
 },
 {
-"t": "The supervisor leaves without a word",
+"t": "The supervisor gives the score, and says when she will come to observe again",
 "ok": false
 }
 ],
@@ -633,11 +633,11 @@
 "ok": true
 },
 {
-"t": "Five careless workers",
+"t": "Five careless workers, who each need a warning",
 "ok": false
 },
 {
-"t": "A fault in one worker",
+"t": "A fault in the one worker who did not miss it",
 "ok": false
 },
 {
@@ -664,15 +664,15 @@
 "ok": true
 },
 {
-"t": "Corrects each mistake as it happens",
+"t": "Corrects each mistake at once, as it happens",
 "ok": false
 },
 {
-"t": "Takes over the lesson",
+"t": "Takes over the lesson if the worker falters",
 "ok": false
 },
 {
-"t": "Talks with the neighbors",
+"t": "Talks with the neighbors about the worker",
 "ok": false
 }
 ],
@@ -695,15 +695,15 @@
 "ok": true
 },
 {
-"t": "During the visit, aloud",
+"t": "During the visit, and aloud",
 "ok": false
 },
 {
-"t": "Before the visit",
+"t": "Before the visit, from memory",
 "ok": false
 },
 {
-"t": "At the end of the year",
+"t": "At the end of the year, in the office",
 "ok": false
 }
 ],
@@ -726,11 +726,11 @@
 "ok": true
 },
 {
-"t": "Hides outside the door",
+"t": "Waits outside the door, so that the family does not know she is there",
 "ok": false
 },
 {
-"t": "Tells the family the worker is being tested",
+"t": "Tells the family that the worker is being tested and may lose her post",
 "ok": false
 },
 {

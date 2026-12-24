@@ -167,15 +167,15 @@ V: icon | chart
 N: A CHW has observed six of her volunteers this quarter. Use the table.
 MCQ[17.5]: Which finding calls for training the whole group again?
 + "Asked open questions" is marked no for four of the six volunteers
-- Volunteer 6 did not use the picture page
-- Volunteer 1 scored 92
-- Volunteer 2 asked for a commitment
+- "Used the picture page" is marked no for volunteer 6 only
+- Volunteer 1 scored 92 percent, the highest of the six
+- "Asked for a commitment" is marked yes for volunteer 2
 ! A gap shared by most workers is a gap in training. A gap in one worker calls for coaching.
 MCQ[17.5]: What should the CHW do about volunteer 6?
 + Observe her every month, coach her, and pair her with volunteer 1 or 2
-- Remove her at once
-- Leave her alone, since she is a volunteer
-- Wait for next quarter's score
+- Ask her neighbors to choose a new volunteer in her place
+- Leave her alone, since she is a volunteer and gives her time
+- Wait, and see whether her score is better next quarter
 ! Below 80 percent, a worker is observed monthly. Pairing with a stronger worker helps.
 CALC[17.5]: How many of the six checklists reached 80 percent or more, as a percentage of all six?
 ? Checklists at 80 percent or more = 50 ~ 0.5 | percent
@@ -205,9 +205,9 @@ MCQ[17.3]: What score should each worker reach on each checklist, according to t
 ! The program goal is that 80 percent of checklists in a quarter reach 80 percent or more.
 MCQ[17.3]: Why are items that did not apply left out of the score?
 + A worker cannot be marked down for something that did not arise
-- To make the arithmetic shorter
-- To raise every score to 100
-- Because they are counted as no
+- To make the arithmetic shorter for the supervisor
+- So that every worker can reach a score of 100 percent
+- Because the checklist counts each of them as a "no"
 ! Only items that could be marked yes or no are counted.
 MCQ[17.4]: Where and when is feedback given?
 + In private, the same day
@@ -217,9 +217,9 @@ MCQ[17.4]: Where and when is feedback given?
 ! Private feedback, soon after the visit, is heard and remembered.
 MCQ[17.4]: How does the feedback conversation begin?
 + By asking the worker how she thinks it went
-- With the score
-- With the worst mistake
-- With a warning
+- With the score, as a percentage
+- With the most serious mistake
+- With a warning about the score
 ! Most workers name their own weak points, and hear them better in their own voice.
 MCQ[17.4]: How many good points does the manual ask for with each point to improve?
 + Three
@@ -229,38 +229,38 @@ MCQ[17.4]: How many good points does the manual ask for with each point to impro
 ! Focusing on what people do well helps them learn faster.
 MCQ[17.4]: Which is the most useful praise?
 + "You asked the grandmother what she had noticed, and she began to talk"
-- "Good job"
-- "You are my best worker"
-- "That was fine"
+- "Good job. That was a very good visit, from start to finish"
+- "You are my best worker, and I tell the others so every month"
+- "That was fine. I have nothing to add about the way you teach"
 ! Exact praise tells the worker what to keep doing.
 MCQ[17.4]: How does the feedback conversation end?
 + The worker says what she will work on, commits to it, and names again what she did well
-- The supervisor reads the list of faults once more
-- The worker signs a warning
-- The supervisor leaves without a word
+- The supervisor reads the list of faults once more, and the worker repeats it
+- The worker signs the checklist, and a warning if her score was under 80
+- The supervisor gives the score, and says when she will come to observe again
 ! It ends with a commitment and on a strong point.
 MCQ[17.5]: Five of six workers miss the same item on the checklist. What does this suggest?
 + A gap in training or in the system, to be addressed for the whole team
-- Five careless workers
-- A fault in one worker
+- Five careless workers, who each need a warning
+- A fault in the one worker who did not miss it
 - Nothing
 ! Shared gaps need training. Individual gaps need coaching.
 MCQ[17.6]: What does the observer do during the visit?
 + Sits to one side, stays silent, and marks each item
-- Corrects each mistake as it happens
-- Takes over the lesson
-- Talks with the neighbors
+- Corrects each mistake at once, as it happens
+- Takes over the lesson if the worker falters
+- Talks with the neighbors about the worker
 ! The observer does not interrupt or comment. She steps in only if someone is in danger.
 MCQ[17.6]: When is the score worked out?
 + After the visit, away from the family
-- During the visit, aloud
-- Before the visit
-- At the end of the year
+- During the visit, and aloud
+- Before the visit, from memory
+- At the end of the year, in the office
 ! While you watch, your attention belongs to the visit.
 MCQ[17.6]: Before the visit begins, what does the observer do?
 + Tells the worker what she will do, and asks the family whether she may stay
-- Hides outside the door
-- Tells the family the worker is being tested
+- Waits outside the door, so that the family does not know she is there
+- Tells the family that the worker is being tested and may lose her post
 - Nothing
 ! The worker and the family both know why the observer is there.
 

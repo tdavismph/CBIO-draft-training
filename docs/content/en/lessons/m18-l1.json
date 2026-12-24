@@ -56,15 +56,15 @@
 "ok": true
 },
 {
-"t": "At the feeding of children aged two to four",
+"t": "At the feeding of children aged two to four years: what families give, how often, and what the volunteers teach about it",
 "ok": false
 },
 {
-"t": "At school attendance",
+"t": "At deaths of children of school age: where they happened, and whether the families had been visited that year",
 "ok": false
 },
 {
-"t": "Nowhere. The numbers are too small to mean anything",
+"t": "Nowhere yet. Twenty-four deaths in one year are too few to show where the problem lies, so the team should wait",
 "ok": false
 }
 ]
@@ -308,15 +308,15 @@
 "ok": true
 },
 {
-"t": "Newborn deaths are the main problem, and malaria is rare",
+"t": "Newborn deaths are the main problem, with most deaths in the first month of life, and malaria is rare",
 "ok": false
 },
 {
-"t": "Pneumonia causes most deaths, and children over one are safe",
+"t": "Pneumonia is the leading cause, with most of the 30 deaths, and children over one year are safe",
 "ok": false
 },
 {
-"t": "Nothing can be said from 30 deaths",
+"t": "Nothing can be said about cause or age from as few as 30 deaths, so no finding should be stated",
 "ok": false
 }
 ]
@@ -485,15 +485,15 @@
 "ok": true
 },
 {
-"t": "Report it. A third is a large fall",
+"t": "Report it. A fall of a third is large, and every death was registered",
 "ok": false
 },
 {
-"t": "Report that deaths fell by exactly 33.3 percent",
+"t": "Report that child deaths fell by exactly 33.3 percent in one year",
 "ok": false
 },
 {
-"t": "Hide last year's figure",
+"t": "Report this year's figure only, and leave last year's out of it",
 "ok": false
 }
 ]
@@ -511,15 +511,15 @@
 "ok": true
 },
 {
-"t": "The program is harming children",
+"t": "The program's work is doing harm to children",
 "ok": false
 },
 {
-"t": "The census was wrong",
+"t": "The census counted too few of the births",
 "ok": false
 },
 {
-"t": "Chance alone",
+"t": "Chance alone, in so small an area",
 "ok": false
 }
 ]
@@ -577,15 +577,15 @@
 "ok": true
 },
 {
-"t": "To decide who is to blame",
+"t": "To decide who is to blame for each death, and what should follow",
 "ok": false
 },
 {
-"t": "To fill in the death register",
+"t": "To fill in the death register for the months since the last meeting",
 "ok": false
 },
 {
-"t": "To report to the funder",
+"t": "To prepare the figures on deaths for the yearly report to the funder",
 "ok": false
 }
 ]
@@ -603,15 +603,15 @@
 "ok": true
 },
 {
-"t": "The manager alone",
+"t": "The manager alone, with the registers, so that families' accounts stay private",
 "ok": false
 },
 {
-"t": "Only doctors",
+"t": "Only doctors and nurses, since the causes of death are a medical matter",
 "ok": false
 },
 {
-"t": "Only the families concerned",
+"t": "Only the families concerned and their CHW, so that each can speak freely",
 "ok": false
 }
 ]
@@ -629,15 +629,15 @@
 "ok": true
 },
 {
-"t": "Every day",
+"t": "Every week, whatever the number of deaths",
 "ok": false
 },
 {
-"t": "Once, at the end of the project",
+"t": "Once only, at the end of the whole project",
 "ok": false
 },
 {
-"t": "Only after a mother dies",
+"t": "Only after a mother dies, and never for a child",
 "ok": false
 }
 ]
@@ -655,15 +655,15 @@
 "ok": true
 },
 {
-"t": "Count the deaths by cause",
+"t": "Count the deaths by age and by cause",
 "ok": false
 },
 {
-"t": "Choose cases to study",
+"t": "Choose some cases to study in depth",
 "ok": false
 },
 {
-"t": "Draw conclusions",
+"t": "Draw conclusions from the cases",
 "ok": false
 }
 ]
@@ -681,15 +681,15 @@
 "ok": true
 },
 {
-"t": "Newspaper reports",
+"t": "Newspaper reports and what neighbors have said",
 "ok": false
 },
 {
-"t": "The project budget",
+"t": "The project budget and the supervisors' reports",
 "ok": false
 },
 {
-"t": "The census map only",
+"t": "The census map and the list of house numbers only",
 "ok": false
 }
 ]
@@ -707,15 +707,15 @@
 "ok": true
 },
 {
-"t": "The smallest cell",
+"t": "The cell with the smallest number",
 "ok": false
 },
 {
-"t": "The footnotes",
+"t": "The notes below the table only",
 "ok": false
 },
 {
-"t": "The title only",
+"t": "The title, and nothing further",
 "ok": false
 }
 ]
@@ -759,15 +759,15 @@
 "ok": true
 },
 {
-"t": "A new lesson on danger signs",
+"t": "A new lesson on danger signs for mothers",
 "ok": false
 },
 {
-"t": "A stricter talk with mothers",
+"t": "A stricter talk with the mothers and elders",
 "ok": false
 },
 {
-"t": "A longer census",
+"t": "A census form with questions on transport",
 "ok": false
 }
 ]
@@ -785,15 +785,15 @@
 "ok": true
 },
 {
-"t": "Ignore it, since it is not the project's",
+"t": "Leave it aside, since the facility is not the project's",
 "ok": false
 },
 {
-"t": "Blame the nurse in the meeting",
+"t": "Name the nurse in the meeting, and ask her to explain",
 "ok": false
 },
 {
-"t": "Tell families to use another facility",
+"t": "Tell families to use a different facility from now on",
 "ok": false
 }
 ]
@@ -837,15 +837,15 @@
 "ok": true
 },
 {
-"t": "Its staff cannot count",
+"t": "Its staff make errors in counting, so no rate from registers can be exact",
 "ok": false
 },
 {
-"t": "Rates are never useful",
+"t": "Rates are of no use to a program that already knows every family by name",
 "ok": false
 },
 {
-"t": "Its homes change every day",
+"t": "Families move in and out each day, so the population is never the same",
 "ok": false
 }
 ]
@@ -863,15 +863,15 @@
 "ok": true
 },
 {
-"t": "Report each month's rate",
+"t": "Report the rate for each month by itself",
 "ok": false
 },
 {
-"t": "Compare one village with another",
+"t": "Compare each village with its neighbor",
 "ok": false
 },
 {
-"t": "Stop measuring deaths",
+"t": "Report coverage, and stop counting deaths",
 "ok": false
 }
 ]

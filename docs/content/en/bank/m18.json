@@ -185,15 +185,15 @@
 "ok": true
 },
 {
-"t": "To decide who is to blame",
+"t": "To decide who is to blame for each death, and what should follow",
 "ok": false
 },
 {
-"t": "To fill in the death register",
+"t": "To fill in the death register for the months since the last meeting",
 "ok": false
 },
 {
-"t": "To report to the funder",
+"t": "To prepare the figures on deaths for the yearly report to the funder",
 "ok": false
 }
 ],
@@ -216,15 +216,15 @@
 "ok": true
 },
 {
-"t": "The manager alone",
+"t": "The manager alone, with the registers, so that families' accounts stay private",
 "ok": false
 },
 {
-"t": "Only doctors",
+"t": "Only doctors and nurses, since the causes of death are a medical matter",
 "ok": false
 },
 {
-"t": "Only the families concerned",
+"t": "Only the families concerned and their CHW, so that each can speak freely",
 "ok": false
 }
 ],
@@ -247,15 +247,15 @@
 "ok": true
 },
 {
-"t": "Every day",
+"t": "Every week, whatever the number of deaths",
 "ok": false
 },
 {
-"t": "Once, at the end of the project",
+"t": "Once only, at the end of the whole project",
 "ok": false
 },
 {
-"t": "Only after a mother dies",
+"t": "Only after a mother dies, and never for a child",
 "ok": false
 }
 ],
@@ -278,15 +278,15 @@
 "ok": true
 },
 {
-"t": "Count the deaths by cause",
+"t": "Count the deaths by age and by cause",
 "ok": false
 },
 {
-"t": "Choose cases to study",
+"t": "Choose some cases to study in depth",
 "ok": false
 },
 {
-"t": "Draw conclusions",
+"t": "Draw conclusions from the cases",
 "ok": false
 }
 ],
@@ -309,15 +309,15 @@
 "ok": true
 },
 {
-"t": "Newspaper reports",
+"t": "Newspaper reports and what neighbors have said",
 "ok": false
 },
 {
-"t": "The project budget",
+"t": "The project budget and the supervisors' reports",
 "ok": false
 },
 {
-"t": "The census map only",
+"t": "The census map and the list of house numbers only",
 "ok": false
 }
 ],
@@ -340,15 +340,15 @@
 "ok": true
 },
 {
-"t": "The smallest cell",
+"t": "The cell with the smallest number",
 "ok": false
 },
 {
-"t": "The footnotes",
+"t": "The notes below the table only",
 "ok": false
 },
 {
-"t": "The title only",
+"t": "The title, and nothing further",
 "ok": false
 }
 ],
@@ -402,15 +402,15 @@
 "ok": true
 },
 {
-"t": "A new lesson on danger signs",
+"t": "A new lesson on danger signs for mothers",
 "ok": false
 },
 {
-"t": "A stricter talk with mothers",
+"t": "A stricter talk with the mothers and elders",
 "ok": false
 },
 {
-"t": "A longer census",
+"t": "A census form with questions on transport",
 "ok": false
 }
 ],
@@ -433,15 +433,15 @@
 "ok": true
 },
 {
-"t": "Ignore it, since it is not the project's",
+"t": "Leave it aside, since the facility is not the project's",
 "ok": false
 },
 {
-"t": "Blame the nurse in the meeting",
+"t": "Name the nurse in the meeting, and ask her to explain",
 "ok": false
 },
 {
-"t": "Tell families to use another facility",
+"t": "Tell families to use a different facility from now on",
 "ok": false
 }
 ],
@@ -495,15 +495,15 @@
 "ok": true
 },
 {
-"t": "Its staff cannot count",
+"t": "Its staff make errors in counting, so no rate from registers can be exact",
 "ok": false
 },
 {
-"t": "Rates are never useful",
+"t": "Rates are of no use to a program that already knows every family by name",
 "ok": false
 },
 {
-"t": "Its homes change every day",
+"t": "Families move in and out each day, so the population is never the same",
 "ok": false
 }
 ],
@@ -526,15 +526,15 @@
 "ok": true
 },
 {
-"t": "Report each month's rate",
+"t": "Report the rate for each month by itself",
 "ok": false
 },
 {
-"t": "Compare one village with another",
+"t": "Compare each village with its neighbor",
 "ok": false
 },
 {
-"t": "Stop measuring deaths",
+"t": "Report coverage, and stop counting deaths",
 "ok": false
 }
 ],
@@ -557,15 +557,15 @@
 "ok": true
 },
 {
-"t": "Cost, staff, vehicles and fuel",
+"t": "Cost, staff, vehicles, and the fuel used",
 "ok": false
 },
 {
-"t": "Who, what, where and when",
+"t": "Who, what, where, and at what time",
 "ok": false
 },
 {
-"t": "Baseline, midline, endline and target",
+"t": "Baseline, midline, endline, and target",
 "ok": false
 }
 ],
@@ -588,15 +588,15 @@
 "ok": true
 },
 {
-"t": "Nothing. It is above target",
+"t": "Nothing. It is still above the target",
 "ok": false
 },
 {
-"t": "Raise the target",
+"t": "Raise the target to 91, the best figure",
 "ok": false
 },
 {
-"t": "Stop measuring it",
+"t": "Stop measuring it, since it is met",
 "ok": false
 }
 ],
@@ -619,15 +619,15 @@
 "ok": true
 },
 {
-"t": "A large improvement",
+"t": "A large improvement of ten points in one month",
 "ok": false
 },
 {
-"t": "A recording error",
+"t": "A recording error. Coverage cannot move so fast",
 "ok": false
 },
 {
-"t": "She has gained two households",
+"t": "She has gained two new households this month",
 "ok": false
 }
 ],
@@ -650,15 +650,15 @@
 "ok": true
 },
 {
-"t": "In the CHW's effort",
+"t": "In the effort that the CHW of that area puts into her work",
 "ok": false
 },
 {
-"t": "In the census",
+"t": "In the census of that area, which counted too many families",
 "ok": false
 },
 {
-"t": "In the weather",
+"t": "In the weather, which is the same for all the indicators",
 "ok": false
 }
 ],
@@ -681,15 +681,15 @@
 "ok": true
 },
 {
-"t": "Writing to the funder",
+"t": "Writing to the funder about the gap",
 "ok": false
 },
 {
-"t": "Changing the target",
+"t": "Changing the target to fit the result",
 "ok": false
 },
 {
-"t": "Replacing the CHW",
+"t": "Replacing the CHW of the weakest area",
 "ok": false
 }
 ],
@@ -712,15 +712,15 @@
 "ok": true
 },
 {
-"t": "Collect everything, in case it is useful",
+"t": "Collect everything, in case it is useful later",
 "ok": false
 },
 {
-"t": "Collect nothing",
+"t": "Collect nothing that takes a worker's time",
 "ok": false
 },
 {
-"t": "Collect only what the funder asks for",
+"t": "Collect only what the funder has asked for",
 "ok": false
 }
 ],
@@ -743,15 +743,15 @@
 "ok": true
 },
 {
-"t": "To make the reports longer",
+"t": "To make the reports longer and more convincing to the funder and the district",
 "ok": false
 },
 {
-"t": "Because surveys are always wrong",
+"t": "Because surveys are always wrong, and the records show by how much they are wrong",
 "ok": false
 },
 {
-"t": "To replace the census",
+"t": "So that the two together can replace the census and its yearly update",
 "ok": false
 }
 ],
@@ -774,15 +774,15 @@
 "ok": true
 },
 {
-"t": "Program staff only",
+"t": "Program staff and supervisors only, to prepare the report",
 "ok": false
 },
 {
-"t": "The funder only",
+"t": "The funder and the district officer, with the manager",
 "ok": false
 },
 {
-"t": "Children under five",
+"t": "Mothers of children under five, and no one else",
 "ok": false
 }
 ],
@@ -805,11 +805,11 @@
 "ok": true
 },
 {
-"t": "Successes only",
+"t": "Its successes only",
 "ok": false
 },
 {
-"t": "Problems only",
+"t": "Its problems only",
 "ok": false
 },
 {
@@ -836,15 +836,15 @@
 "ok": true
 },
 {
-"t": "A bar chart",
+"t": "A bar chart of coverage in each area of the program",
 "ok": false
 },
 {
-"t": "A percentage",
+"t": "A percentage, since many people cannot read one",
 "ok": false
 },
 {
-"t": "The scoreboard",
+"t": "The scoreboard of indicators against their targets",
 "ok": false
 }
 ],
@@ -867,11 +867,11 @@
 "ok": true
 },
 {
-"t": "Songs",
+"t": "Songs and stories about the results",
 "ok": false
 },
 {
-"t": "Drawings only",
+"t": "Drawings in place of the figures",
 "ok": false
 },
 {
@@ -898,7 +898,7 @@
 "ok": true
 },
 {
-"t": "It sends them by itself",
+"t": "It sends them by itself each month",
 "ok": false
 },
 {
@@ -906,7 +906,7 @@
 "ok": false
 },
 {
-"t": "It prints them for each family",
+"t": "It prints a copy for each family",
 "ok": false
 }
 ],

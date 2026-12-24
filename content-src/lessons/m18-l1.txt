@@ -28,9 +28,9 @@ N: Try this first.
 In one year, a program records twenty-four deaths of children under five. Fourteen were in the first month of life. Where should the team look first?
 MCQ[18.2]: Of 24 child deaths in a year, 14 were in the first month of life. Where should the team look first?
 + At care around birth and in the first days: who attended, when the first visit was made, and what the families' accounts say
-- At the feeding of children aged two to four
-- At school attendance
-- Nowhere. The numbers are too small to mean anything
+- At the feeding of children aged two to four years: what families give, how often, and what the volunteers teach about it
+- At deaths of children of school age: where they happened, and whether the families had been visited that year
+- Nowhere yet. Twenty-four deaths in one year are too few to show where the problem lies, so the team should wait
 ! More than half the deaths fall in one month of life. The pattern points to pregnancy, birth and the first week.
 
 == teach | The mortality review meeting
@@ -156,9 +156,9 @@ MCQ[18.2]: Which age group had the most deaths?
 ! Read the last column first. The largest number is 13.
 MCQ[18.2]: Which two findings best sum up this table?
 + Diarrhea is the leading cause, with 11 of 30 deaths, and most deaths come after the first month of life
-- Newborn deaths are the main problem, and malaria is rare
-- Pneumonia causes most deaths, and children over one are safe
-- Nothing can be said from 30 deaths
+- Newborn deaths are the main problem, with most deaths in the first month of life, and malaria is rare
+- Pneumonia is the leading cause, with most of the 30 deaths, and children over one year are safe
+- Nothing can be said about cause or age from as few as 30 deaths, so no finding should be stated
 ! Read the bottom row and the last column. This program's pattern differs from the one in the lesson, and so will its priorities.
 CALC[18.2]: What percentage of the 30 deaths were from diarrhea? Give a whole number.
 ? Deaths from diarrhea = 37 ~ 0.5 | percent
@@ -183,15 +183,15 @@ V: icon | question
 N: Two questions on judging a change.
 MCQ[18.5]: A program of 6,000 people recorded 9 child deaths last year and 6 this year. The manager wants to report that child deaths fell by a third. What is the best advice?
 + The numbers are too small. Report the counts, combine several years, and wait for a trend
-- Report it. A third is a large fall
-- Report that deaths fell by exactly 33.3 percent
-- Hide last year's figure
+- Report it. A fall of a third is large, and every death was registered
+- Report that child deaths fell by exactly 33.3 percent in one year
+- Report this year's figure only, and leave last year's out of it
 ! Three deaths fewer can be chance. Dr. Perry's rule of thumb is not to work out a rate from fewer than 30 deaths.
 MCQ[18.5]: In its first year of registration, a program's child death rate is 70. In the second year it is 85. Registration was known to be weak at the start. What is the most likely explanation?
 + More deaths are being found as registration improves
-- The program is harming children
-- The census was wrong
-- Chance alone
+- The program's work is doing harm to children
+- The census counted too few of the births
+- Chance alone, in so small an area
 ! In Guatemala the rate seemed to rise at first for this reason. Check how many events the second look finds.
 
 == whatif | What if?
@@ -206,39 +206,39 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[18.1]: What is the purpose of the mortality review meeting?
 + To find what contributes to deaths and to decide on actions that may prevent others
-- To decide who is to blame
-- To fill in the death register
-- To report to the funder
+- To decide who is to blame for each death, and what should follow
+- To fill in the death register for the months since the last meeting
+- To prepare the figures on deaths for the yearly report to the funder
 ! The manual's purpose is to determine the factors that contribute to deaths and to identify actions.
 MCQ[18.1]: Who should attend?
 + CHWs, supervisors and health facility staff, with volunteers and community leaders encouraged to come
-- The manager alone
-- Only doctors
-- Only the families concerned
+- The manager alone, with the registers, so that families' accounts stay private
+- Only doctors and nurses, since the causes of death are a medical matter
+- Only the families concerned and their CHW, so that each can speak freely
 ! Those who can act on the findings need to be in the room.
 MCQ[18.1]: How often is the meeting held?
 + Every three, six or twelve months, depending on the number of deaths
-- Every day
-- Once, at the end of the project
-- Only after a mother dies
+- Every week, whatever the number of deaths
+- Once only, at the end of the whole project
+- Only after a mother dies, and never for a child
 ! Often enough to review every death and every verbal autopsy with care.
 MCQ[18.1]: Which is the last of the manual's five steps?
 + Create a work plan for corrective action
-- Count the deaths by cause
-- Choose cases to study
-- Draw conclusions
+- Count the deaths by age and by cause
+- Choose some cases to study in depth
+- Draw conclusions from the cases
 ! The meeting ends with a plan: what will change, who, and by when.
 MCQ[18.1]: Which sources does the meeting use?
 + The death register, the verbal autopsy forms and health records
-- Newspaper reports
-- The project budget
-- The census map only
+- Newspaper reports and what neighbors have said
+- The project budget and the supervisors' reports
+- The census map and the list of house numbers only
 ! The manual lists the death register, verbal autopsy forms, family health records and clinical records.
 MCQ[18.2]: When reading a table of deaths by age and cause, what should you read first?
 + The totals for each row and each column
-- The smallest cell
-- The footnotes
-- The title only
+- The cell with the smallest number
+- The notes below the table only
+- The title, and nothing further
 ! Totals show which ages and which causes account for most deaths.
 MCQ[18.2]: How many findings should the team try to state from one table?
 + Two clear ones
@@ -248,15 +248,15 @@ MCQ[18.2]: How many findings should the team try to state from one table?
 ! A team with two clear findings will act.
 MCQ[18.3]: Accounts show that families knew the danger but had no transport at night. Which action fits?
 + A community transport plan with named owners
-- A new lesson on danger signs
-- A stricter talk with mothers
-- A longer census
+- A new lesson on danger signs for mothers
+- A stricter talk with the mothers and elders
+- A census form with questions on transport
 ! The action must fit the blockage. These families had already recognized the danger and decided to go.
 MCQ[18.3]: A blockage is found in the health facility. What should the team do?
 + Take the finding, with the cases, to the district health office
-- Ignore it, since it is not the project's
-- Blame the nurse in the meeting
-- Tell families to use another facility
+- Leave it aside, since the facility is not the project's
+- Name the nurse in the meeting, and ask her to explain
+- Tell families to use a different facility from now on
 ! Some blockages are for others to remove. The team's task is to make them known.
 MCQ[18.3]: What is the first item at the next review?
 + What became of the last plan
@@ -266,15 +266,15 @@ MCQ[18.3]: What is the first item at the next review?
 ! A plan that is not checked is soon forgotten.
 MCQ[18.5]: A program that visits every home has no sampling error. Why must it still be careful with its rates?
 + Small numbers are unstable. A few deaths more or fewer by chance move the rate
-- Its staff cannot count
-- Rates are never useful
-- Its homes change every day
+- Its staff make errors in counting, so no rate from registers can be exact
+- Rates are of no use to a program that already knows every family by name
+- Families move in and out each day, so the population is never the same
 ! Dr. Perry distinguishes sampling error from the instability of small numbers.
 MCQ[18.5]: What can a small program do to judge change more safely?
 + Combine several years or areas, and look for a trend that lasts
-- Report each month's rate
-- Compare one village with another
-- Stop measuring deaths
+- Report the rate for each month by itself
+- Compare each village with its neighbor
+- Report coverage, and stop counting deaths
 ! In Guatemala two years were set against two years. In Bolivia two areas were combined.
 
 == jobaid | Job aid

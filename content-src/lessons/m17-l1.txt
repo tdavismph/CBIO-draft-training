@@ -27,9 +27,9 @@ N: Try this first.
 A supervisor makes a surprise visit to a CHW. She finds two home visits recorded with the wrong dates. What should she do first?
 MCQ[17.1]: A supervisor finds two visits recorded with the wrong dates. What does she do first?
 + Ask the CHW to show her how she records a visit, and find out where the mistake comes from
-- Tell the CHW she will be reported
-- Correct the dates herself and say nothing
-- Record a failing mark and leave
+- Tell the CHW that two false dates will be reported to the manager this month
+- Correct the two dates herself in the register, and say nothing to the CHW
+- Record a failing mark for record keeping on her checklist, and leave
 ! The purpose of supervision is to help the worker do the work well. First find the cause. It may be a step she was never taught.
 
 == teach | What supportive supervision is
@@ -139,9 +139,9 @@ B: Speaks of the worker's mistakes in front of the family
 ! Supportive supervision is planned, continuous, and aimed at helping the worker improve. It still checks the records.
 MCQ[17.1]: A CHW is afraid of her supervisor. What is the most likely result?
 + She hides her problems, and they go unsolved
-- She works harder and better
-- She reports every mistake
-- Nothing changes
+- She works harder and better than before
+- She reports each mistake that she makes
+- Her work stays as it was before
 ! Fear closes the conversation that supervision depends on.
 
 == practice | Practice: plan the month
@@ -155,15 +155,15 @@ CALC[17.2]: Six CHWs: four seen twice a month and two seen three times. Three da
 ! Visits: 4 x 2 + 2 x 3 = 14. Days: 14 + 3 + 3 = 20. Left: 22 - 20 = 2.
 MCQ[17.2]: The same supervisor is given two more CHWs, both far away, each needing a full day of travel for each visit. What should she tell her manager?
 + That the plan no longer fits the month, and that she needs transport, fewer workers, or another supervisor
-- Nothing. She will visit the near ones more
-- That the far CHWs do not need supervision
-- That she will stop writing reports
+- Nothing. She will visit the near CHWs more often, and the far ones when time allows
+- That the two far CHWs are experienced, and do not need a supervisor's visits
+- That she will stop writing her monthly report, to free days for travel
 ! Two more workers at two visits each, with a travel day for each visit, add far more days than remain. An honest plan shows this before the month begins.
 MCQ[17.2]: Which three kinds of worker should be seen most often?
 + New workers, workers with low scores, and workers far away
-- The nearest, the oldest and the friendliest
-- Only those who ask
-- Those with the best scores
+- The nearest workers, the oldest, and the friendliest
+- Those who ask, those who complain, and leaders
+- Workers with the best scores, as a reward
 ! Supervision goes first where the need is greatest. The far workers are the ones most often missed.
 
 == whatif | What if?
@@ -178,9 +178,9 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[17.1]: How does the Care Groups manual define supportive supervision?
 + An ongoing process of mentoring and coaching, so that the worker gains independence, confidence and skill
-- A yearly inspection of registers
-- A way to choose which workers to dismiss
-- A meeting held when a complaint is received
+- A yearly inspection of each worker's registers and supplies, with a written score that goes to the manager
+- A way of finding the weakest workers, so that they can be warned, and dismissed if they do not improve
+- A meeting between a worker and her supervisor that is held whenever a family or a leader makes a complaint
 ! It is continuous and planned, and its purpose is to mentor and coach.
 MCQ[17.1]: Which is a result of good supportive supervision?
 + The worker needs the supervisor less over time
@@ -190,9 +190,9 @@ MCQ[17.1]: Which is a result of good supportive supervision?
 ! The aim is independence, confidence and skill.
 MCQ[17.1]: What are the two questions of supervision in the 2005 manual?
 + Are we doing the right things, and are we doing them right?
-- Who is to blame, and what is the penalty?
-- How much was spent, and by whom?
-- Who is late, and who is absent?
+- Who is to blame for it, and what is the penalty?
+- How much has been spent, and who has spent it?
+- Who came late, and who was absent this month?
 ! The first is about the plan. The second is about quality.
 MCQ[17.1]: What does the Care Groups manual say about surprise visits?
 + They are routine and not a sign of distrust
@@ -202,15 +202,15 @@ MCQ[17.1]: What does the Care Groups manual say about surprise visits?
 ! Workers are told from the first day that both kinds of visit are part of the plan.
 MCQ[17.1]: Besides the registers, what should a supervisor always try to see?
 + The worker at work, in a home visit or a group session
-- The worker's bank book
-- The village market
-- The district office
+- The worker's own home and her family
+- The village market, where families meet
+- The district office, to compare figures
 ! Watching the work itself is the heart of the visit.
 MCQ[17.1]: Does supportive supervision mean that records are no longer checked?
 + No. Records are still checked. The purpose is to help the worker reach the standard
-- Yes. Checking shows distrust
-- Yes. Only praise is given
-- Only at the end of the project
+- Yes. Checking a worker's records shows that she is not trusted
+- Yes. Only praise is given, and errors are left for training
+- Records are checked only once, at the end of the project
 ! Standards stay. The manner and the purpose change.
 MCQ[17.2]: In the Care Groups manual, how often does a supervisor see each paid field worker?
 + Twice a month
@@ -227,23 +227,23 @@ MCQ[17.2]: How often should each volunteer be observed at work, at the least?
 MCQ[17.2]: A worker scores under 80 percent on her checklist. How often should she be observed?
 + Every month, until she reaches 80 percent or more twice in a row
 - Once a year
-- Not again
-- Only if she asks
+- Not again, since she has already been scored
+- Only when she herself asks to be observed
 ! More support goes to those who need it. A good score earns fewer visits.
 CALC[17.2]: A supervisor has five CHWs and sees each twice a month. She needs three days for reports and two for meetings. How many working days does that take, at one visit a day?
 ? Days needed = 15 ~ 0 | days
 ! 5 x 2 = 10 visits. 10 + 3 + 2 = 15 days.
 MCQ[17.2]: A supervisor's plan needs 30 days in a month of 22 working days. What does this show?
 + She has too many workers or too little transport, and the manager must act
-- She should work at night
-- She should shorten every visit to a few minutes
-- Plans never fit, so it does not matter
+- She should work in the evenings and at weekends
+- She should shorten every visit to a few minutes each
+- Plans never fit the month, so it does not matter
 ! A plan that cannot be kept will not be kept. Say so before the month begins.
 MCQ[17.2]: Why place the far visits in the plan first?
 + They take the most time and are the first to be dropped
-- They are the least important
-- The far workers are the best
-- To finish early
+- They are the least important, and can be done quickly
+- The far workers are the best, and set the standard
+- So that the month's travel is finished in its first week
 ! Distance must not decide who is supervised.
 
 == jobaid | Job aid

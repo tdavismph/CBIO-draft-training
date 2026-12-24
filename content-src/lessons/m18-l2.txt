@@ -24,9 +24,9 @@ N: Try this first.
 A program's report shows that eighty-two percent of newborns were visited at home within two days of birth. The target is eighty percent. Is there anything more to look at?
 MCQ[18.4]: Newborn visits within two days stand at 82 percent, above the target of 80. Is there more to look at?
 + Yes. The figure for each area, and the direction since last quarter
-- No. The target is met
-- Only the budget
-- Only next year's target
+- No. The target is met, so the team can move on
+- Only the budget line for newborn visits this year
+- Only whether next year's target should be raised
 ! A program-wide figure can hide an area in trouble, and a figure above target can still be falling.
 
 == teach | What the reports show
@@ -148,12 +148,12 @@ MCQ[18.4]: Which area needs action first?
 ! South is far below target on newborn visits and on scheduled visits. The other two areas are above target on every line.
 MCQ[18.4]: South is weak on newborn visits and on scheduled visits, and at target on referrals and birth plans. What does this pattern suggest?
 + The CHW in South is not reaching homes in time: look at her load, distance, health, and how births are reported
-- The health facility in South is turning families away
-- Families in South refuse birth plans
-- The census in South is wrong
+- The health facility in South is turning referred families away: take the finding to the district health office
+- Families in South do not accept home visits: ask the leaders there to speak for the program at an assembly
+- The census in South is wrong: count the households again before any conclusion is drawn about the CHW
 ! Both weak indicators depend on visits being made on time. Referrals, once made, are completed.
 MCQ[18.4]: Which indicator shows the clearest improvement for the whole program?
-+ Pregnant women with a birth plan, up from 60 to 72
++ Pregnant women with a birth plan
 - Newborns visited within 2 days
 - Scheduled visits made on time
 - None improved
@@ -167,9 +167,9 @@ V: icon | flipchart
 N: Three questions on sharing results.
 MCQ[18.6]: Which is the best way to tell a community meeting that 74 percent of newborns were visited within two days?
 + "Of every four newborn babies, three were visited in the first two days. One was not. We want to reach that one."
-- "Coverage of early postnatal home visits was 74 percent against a target of 80."
-- "We did not reach the target."
-- Hand out the printed table
+- "Coverage of early postnatal home visits was 74 percent this quarter, against a target of 80 percent, and the gap was 6 points."
+- "We did not reach the target for newborn visits this quarter. The figure was 74. We will work harder to reach 80 next time."
+- Hand out the printed table of indicators for the quarter, by area, and ask the leaders to explain it to the meeting afterward.
 ! Plain words, the whole picture, and what comes next.
 MCQ[18.6]: At a quarterly community meeting, the program has a problem to report: families in two villages cannot reach the health center at night. What does the manual advise?
 + Present the problem and invite the community to suggest local solutions
@@ -179,9 +179,9 @@ MCQ[18.6]: At a quarterly community meeting, the program has a problem to report
 ! Communities often see solutions that staff do not. Record what they decide.
 MCQ[18.6]: The district health officer doubts the program's figures. What is the best response?
 + Give the numerators, denominators and method, and invite district staff to check in the field
-- Insist that the figures are correct
-- Stop sharing figures with the district
-- Change the figures to match the district's
+- Insist that the figures are correct, since every household is visited
+- Stop sharing figures with the district until the doubt has passed
+- Change the program's figures to match the district's own records
 ! Data that others can verify for themselves win trust.
 
 == whatif | What if?
@@ -196,75 +196,75 @@ draw: 5
 N: Answer five questions. You need four correct to pass.
 MCQ[18.4]: Which four questions does this lesson ask of every indicator?
 + Level, direction, place, and the numbers behind it
-- Cost, staff, vehicles and fuel
-- Who, what, where and when
-- Baseline, midline, endline and target
+- Cost, staff, vehicles, and the fuel used
+- Who, what, where, and at what time
+- Baseline, midline, endline, and target
 ! Where it stands, which way it is moving, which areas, and how many people.
 MCQ[18.4]: An indicator stands at 82 percent, above target. Last quarter it was 91. What should the team do?
 + Find out why it is falling, before it drops below target
-- Nothing. It is above target
-- Raise the target
-- Stop measuring it
+- Nothing. It is still above the target
+- Raise the target to 91, the best figure
+- Stop measuring it, since it is met
 ! Direction matters as well as level.
 MCQ[18.4]: A volunteer's coverage moves from 70 to 80 percent in a month. She has ten households. What does this mean?
 + One family changed. The difference is too small to mean anything
-- A large improvement
-- A recording error
-- She has gained two households
+- A large improvement of ten points in one month
+- A recording error. Coverage cannot move so fast
+- She has gained two new households this month
 ! With about ten households, one family changes the percentage by about ten points.
 MCQ[18.4]: An area is weak on one indicator only, referrals completed, and strong on all others. Where is the cause most likely to lie?
 + In a particular obstacle, such as the health facility that area uses or the way to it
-- In the CHW's effort
-- In the census
-- In the weather
+- In the effort that the CHW of that area puts into her work
+- In the census of that area, which counted too many families
+- In the weather, which is the same for all the indicators
 ! A weak column is an area in trouble. One weak cell in a strong column is a particular obstacle.
 MCQ[18.4]: After finding a gap, what comes before deciding what to change?
 + Asking why: the records, the workers, and where needed the families
-- Writing to the funder
-- Changing the target
-- Replacing the CHW
+- Writing to the funder about the gap
+- Changing the target to fit the result
+- Replacing the CHW of the weakest area
 ! A figure does not say why. The workers usually know.
 MCQ[18.4]: What is the manual's rule about collecting data?
 + Only collect what you use, and use what you collect
-- Collect everything, in case it is useful
-- Collect nothing
-- Collect only what the funder asks for
+- Collect everything, in case it is useful later
+- Collect nothing that takes a worker's time
+- Collect only what the funder has asked for
 ! If a figure is never looked at, stop gathering it.
 MCQ[18.4]: Why does the Register set home-visit records beside the KPC survey?
 + The records are made by the workers themselves, and the survey is an independent check
-- To make the reports longer
-- Because surveys are always wrong
-- To replace the census
+- To make the reports longer and more convincing to the funder and the district
+- Because surveys are always wrong, and the records show by how much they are wrong
+- So that the two together can replace the census and its yearly update
 ! Where the two disagree widely, find out why.
 MCQ[18.6]: According to the manual, who attends the quarterly community meeting?
 + Community leaders and members, local health staff, program staff and volunteers
-- Program staff only
-- The funder only
-- Children under five
+- Program staff and supervisors only, to prepare the report
+- The funder and the district officer, with the manager
+- Mothers of children under five, and no one else
 ! Everyone with a part in the solutions.
 MCQ[18.6]: What should a program report to the community?
 + Its activities, its problems and its successes
-- Successes only
-- Problems only
+- Its successes only
+- Its problems only
 - Nothing until the final evaluation
 ! A program that brings only good news is not believed for long.
 MCQ[18.6]: What must never be shown at a community meeting?
 + A figure or an account that could identify a family, without its leave
-- A bar chart
-- A percentage
-- The scoreboard
+- A bar chart of coverage in each area of the program
+- A percentage, since many people cannot read one
+- The scoreboard of indicators against their targets
 ! In a small village, one death may point to one household.
 MCQ[18.6]: What does the health service need that a community meeting does not?
 + Numerators, denominators and the method behind each figure
-- Songs
-- Drawings only
+- Songs and stories about the results
+- Drawings in place of the figures
 - Nothing
 ! Health officers will ask how each figure was counted.
 MCQ[18.6]: What does the Register do with the monthly figures for the national health information system?
 + It prepares a file. Someone must pass it on
-- It sends them by itself
+- It sends them by itself each month
 - Nothing
-- It prints them for each family
+- It prints a copy for each family
 ! The Reports page prepares a monthly file. It does not send data by itself.
 
 == jobaid | Job aid

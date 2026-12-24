@@ -424,15 +424,15 @@
 "ok": true
 },
 {
-"t": "Volunteer 6 did not use the picture page",
+"t": "\"Used the picture page\" is marked no for volunteer 6 only",
 "ok": false
 },
 {
-"t": "Volunteer 1 scored 92",
+"t": "Volunteer 1 scored 92 percent, the highest of the six",
 "ok": false
 },
 {
-"t": "Volunteer 2 asked for a commitment",
+"t": "\"Asked for a commitment\" is marked yes for volunteer 2",
 "ok": false
 }
 ]
@@ -450,15 +450,15 @@
 "ok": true
 },
 {
-"t": "Remove her at once",
+"t": "Ask her neighbors to choose a new volunteer in her place",
 "ok": false
 },
 {
-"t": "Leave her alone, since she is a volunteer",
+"t": "Leave her alone, since she is a volunteer and gives her time",
 "ok": false
 },
 {
-"t": "Wait for next quarter's score",
+"t": "Wait, and see whether her score is better next quarter",
 "ok": false
 }
 ]
@@ -641,15 +641,15 @@
 "ok": true
 },
 {
-"t": "To make the arithmetic shorter",
+"t": "To make the arithmetic shorter for the supervisor",
 "ok": false
 },
 {
-"t": "To raise every score to 100",
+"t": "So that every worker can reach a score of 100 percent",
 "ok": false
 },
 {
-"t": "Because they are counted as no",
+"t": "Because the checklist counts each of them as a \"no\"",
 "ok": false
 }
 ]
@@ -693,15 +693,15 @@
 "ok": true
 },
 {
-"t": "With the score",
+"t": "With the score, as a percentage",
 "ok": false
 },
 {
-"t": "With the worst mistake",
+"t": "With the most serious mistake",
 "ok": false
 },
 {
-"t": "With a warning",
+"t": "With a warning about the score",
 "ok": false
 }
 ]
@@ -745,15 +745,15 @@
 "ok": true
 },
 {
-"t": "\"Good job\"",
+"t": "\"Good job. That was a very good visit, from start to finish\"",
 "ok": false
 },
 {
-"t": "\"You are my best worker\"",
+"t": "\"You are my best worker, and I tell the others so every month\"",
 "ok": false
 },
 {
-"t": "\"That was fine\"",
+"t": "\"That was fine. I have nothing to add about the way you teach\"",
 "ok": false
 }
 ]
@@ -771,15 +771,15 @@
 "ok": true
 },
 {
-"t": "The supervisor reads the list of faults once more",
+"t": "The supervisor reads the list of faults once more, and the worker repeats it",
 "ok": false
 },
 {
-"t": "The worker signs a warning",
+"t": "The worker signs the checklist, and a warning if her score was under 80",
 "ok": false
 },
 {
-"t": "The supervisor leaves without a word",
+"t": "The supervisor gives the score, and says when she will come to observe again",
 "ok": false
 }
 ]
@@ -797,11 +797,11 @@
 "ok": true
 },
 {
-"t": "Five careless workers",
+"t": "Five careless workers, who each need a warning",
 "ok": false
 },
 {
-"t": "A fault in one worker",
+"t": "A fault in the one worker who did not miss it",
 "ok": false
 },
 {
@@ -823,15 +823,15 @@
 "ok": true
 },
 {
-"t": "Corrects each mistake as it happens",
+"t": "Corrects each mistake at once, as it happens",
 "ok": false
 },
 {
-"t": "Takes over the lesson",
+"t": "Takes over the lesson if the worker falters",
 "ok": false
 },
 {
-"t": "Talks with the neighbors",
+"t": "Talks with the neighbors about the worker",
 "ok": false
 }
 ]
@@ -849,15 +849,15 @@
 "ok": true
 },
 {
-"t": "During the visit, aloud",
+"t": "During the visit, and aloud",
 "ok": false
 },
 {
-"t": "Before the visit",
+"t": "Before the visit, from memory",
 "ok": false
 },
 {
-"t": "At the end of the year",
+"t": "At the end of the year, in the office",
 "ok": false
 }
 ]
@@ -875,11 +875,11 @@
 "ok": true
 },
 {
-"t": "Hides outside the door",
+"t": "Waits outside the door, so that the family does not know she is there",
 "ok": false
 },
 {
-"t": "Tells the family the worker is being tested",
+"t": "Tells the family that the worker is being tested and may lose her post",
 "ok": false
 },
 {
