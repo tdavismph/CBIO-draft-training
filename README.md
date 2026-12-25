@@ -49,9 +49,29 @@ Narration followed the order in the brief: Level 1, every CHW lesson, Level 2 in
 
 No person has listened to the recorded voice, since the build environment cannot play audio. From Module 5 on, manager lessons were recorded in passages of two to five slides and cut into one file per slide in the pause between slides (`DECISIONS.md`, entry 37). The cut points come from word timings supplied by the speech service. The length of the pause at each cut is recorded in the manifest (`pause_at_cut`), so the shortest can be listened to first. No recording has been checked against its script by ear or by an independent transcript.
 
+## Added on 25 December 2026
+
+Asked for by the project lead after the first draft was delivered. Each item has an entry in `DECISIONS.md` (41 to 49).
+
+| Addition | Where | Checked how |
+|---|---|---|
+| CBIO-IGH and IGHA logos on every page, lesson bar, printed page and certificate | `docs/img/` | Viewed in headless Chrome |
+| Settings: speed of the voice, whether the voice starts by itself, show the words, build up diagrams, light or dark, text size, language (English only) | "Settings" in the top bar; gear button in a lesson | Tested in headless Chrome. Dark colours have been looked at on five kinds of page only |
+| The voice no longer starts by itself in manager and nurse lessons (it still does in CHW lessons). Both can be changed in Settings | player | Tested |
+| Progress box at the top right of every page | player | Viewed in light and dark colours |
+| Fill in the blank (117 items) and 30 more sets of matching pairs, replacing 166 multiple-choice items in the manager and nurse lessons; flip cards and a self-check at the end of Modules 1 to 19 | lesson files; lists in `qa/conversions/` | Every lesson rerun; `qa/check_blanks.mjs` |
+| Budget slider exercises (three): reach a cost target by changing project structure and staff ratios, inside the quality limits | Module 4 lesson 2; Module 5 lessons 1 and 2; `docs/budget.js` | `qa/check_budget.mjs`: the model agrees with the Budget Calculator on 301 plans |
+| Register practice: the CBIO+ MCH Register Training by role, a panel in 37 lessons, ticks for finished Register lessons, and the Register video | "Register practice" in the top bar; `content-src/register.json` | Page and panels tested. The map to Register lessons was made from their titles. The video plays from Google Drive and was not watched |
+| Diagrams redesigned, and built up in time with the voice | player | `qa/check_buildup.mjs` (232 diagrams) |
+| A drawn opening scene on the first slide of every lesson (79), and five counselling pictures from the Register in two CHW lessons | `docs/img/scenes/`, `docs/img/cp/`; `content-src/scenes.json` | Each picture looked at on a sheet of small copies, not at full size |
+| All the words of the course written out for review, one file for each module | `review/course-text/` (made by `tools/export_text.py`) | Generated from the built lessons |
+
 ## What was not built
 
 - **A listening check of the narration and a viewing check of the clips.** The build environment cannot play sound or video.
+- **A check of the pictures by a person.** The 79 opening scenes and the eight clips were drawn by an image model. Each was looked at only as a small copy during the build.
+- **Fill in the blank and the other new kinds of exercise in the CHW lessons and the unit tests.** These still use multiple choice, calculation and sorting only.
+- **Register lessons as a condition for a certificate.** The course shows which Register lessons are finished but does not require them.
 - **A second reading of the quiz answers.** After the independent review, about 1,900 wrong answers in the unit tests and the manager lessons were rewritten so that the correct answer cannot be found by its length (`DECISIONS.md`, entries 39 and 40). They have not been read by a second person, and the CHW lessons were not changed, because their answers are in the recorded narration.
 - **A check of every lesson against its sources by a second reader.** Five lessons drawn at random were checked, and each had errors, which were corrected.
 - Left out of this run, as the brief directs: the French version, generated video, the dashboard and organization report, sending completion records to any service, and changes to any other repository.
