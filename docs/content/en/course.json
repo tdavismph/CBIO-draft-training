@@ -3049,7 +3049,12 @@
 "regDone": "Done",
 "minutes": "{0} min",
 "regGoesWith": "Goes with: {0}",
-"regVideoTitle": "Video: the Register in use"
+"regVideoTitle": "Video: the Register in use",
+"setBuild": "Build up each diagram in time with the voice",
+"regVideoNote": "The video plays from Google Drive and needs a connection.",
+"regVideoOpen": "Open the video in a new tab",
+"regWatch": "Watch the Register video, and see all Register practice",
+"progTitle": "You have passed {0} of {1} lessons"
 },
 "values": {
 "id": "values",
@@ -5714,7 +5719,11 @@
 "register": "https://tdavismph.github.io/CBIO-MCH-Register/#example",
 "manual": "https://tdavismph.github.io/CBIO-MCH-Register/docs/CBIO_MCH_Register_User_Manual.pdf",
 "key": "mchtrain1",
-"video": null,
+"video": {
+"drive": "16nnYwt7c2TNrGVdBeZcznB2i5YmeNP5_",
+"title": "Video: the CBIO-MCH-Register in use",
+"file": "CBIO_MCH_Register_v4.mp4 (9 December 2026), played from the project lead's Google Drive"
+},
 "roles": {
 "M": [
 "1",
@@ -6396,5 +6405,5 @@
 ]
 }
 },
-"version": "45c667ee26"
+"version": "6c970a49d5"
 }

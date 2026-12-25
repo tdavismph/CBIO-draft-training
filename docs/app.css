@@ -58,9 +58,34 @@ label.opt input{width:22px;height:22px;margin-top:2px;flex:none}
 .slide{display:grid;gap:18px;margin-top:14px}
 @media(min-width:900px){.slide.hasvis{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}}
 .points{margin:0;padding-left:22px;font-size:calc(18px*var(--fs,1))}.points li{margin:.3em 0}
-.vis{background:var(--panel);border-radius:14px;padding:12px;text-align:center}
+.vis{background:linear-gradient(160deg,#f6f8fe 0%,#e9effc 100%);border:1px solid #d5ddef;border-radius:18px;padding:16px;text-align:center;box-shadow:0 2px 10px rgba(31,58,147,.08);color:#141b33}
 .vis svg{max-width:100%;height:auto}
-.vis figcaption{font-size:calc(12px*var(--fs,1));color:var(--muted);margin-top:4px}
+.vis figcaption{font-size:calc(12px*var(--fs,1));color:#4d577a;margin-top:6px}
+.vis [data-step]{transition:opacity .5s ease,transform .5s ease}
+.vis.anim [data-step].wait{opacity:.13;transform:translateY(8px)}
+.vicons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.vicons .tile{display:grid;place-items:center;width:176px;height:176px;border-radius:32px;background:radial-gradient(circle at 30% 25%,#fff 0%,#dfe8fb 100%);box-shadow:0 6px 16px rgba(31,58,147,.14),inset 0 0 0 1px #fff}
+.vicons .tile.t1{background:radial-gradient(circle at 30% 25%,#fff 0%,#dff2e3 100%)}.vicons .tile.t2{background:radial-gradient(circle at 30% 25%,#fff 0%,#fbecd4 100%)}
+.vscene{border-radius:14px;box-shadow:0 4px 14px rgba(20,27,51,.16)}
+.vsteps{list-style:none;margin:0;padding:0;text-align:left;display:grid;gap:10px;position:relative}
+.vsteps li{display:flex;gap:12px;align-items:center;background:#fff;border-radius:12px;padding:10px 12px;box-shadow:0 2px 6px rgba(20,27,51,.08);border-left:5px solid var(--c);position:relative}
+.vsteps li b{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;font-size:calc(16px*var(--fs,1))}
+.vsteps li+li::before{content:"";position:absolute;left:26px;top:-10px;height:10px;border-left:3px dotted #9fb0e6}
+.vcasc{display:grid;gap:8px;justify-items:center}
+.vcasc .lvl{background:linear-gradient(180deg,var(--c),color-mix(in srgb,var(--c) 82%,#000));color:#fff;border-radius:12px;padding:9px 14px;font-weight:600;box-shadow:0 3px 8px rgba(20,27,51,.18);display:flex;gap:10px;align-items:center;justify-content:center;position:relative}
+.vcasc .lvl+.lvl::before{content:"";position:absolute;top:-8px;left:50%;margin-left:-7px;border:7px solid transparent;border-top-color:#9fb0e6;border-bottom:0}
+.vcasc .dots{display:flex;gap:3px;flex:none}.vcasc .dots i{display:block;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.85)}
+.vbars{display:grid;gap:10px;text-align:left}.vbars .lab{font-size:calc(14px*var(--fs,1));font-weight:600}
+.vbars .row2{display:flex;gap:10px;align-items:center}.vbars .track{flex:1;height:24px;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 1px #d5ddef;overflow:hidden}
+.vbars .track i{display:block;height:100%;border-radius:12px;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 70%,#fff),var(--c));transition:width .9s ease}
+.vis.anim .vbars .b.wait .track i{width:0!important}.vbars b{min-width:2.6em;font-size:calc(18px*var(--fs,1))}.vbars .unit{font-size:calc(13px*var(--fs,1));color:#4d577a;text-align:right}
+.vcmp{display:grid;gap:12px;text-align:left}.vcmp.n2{grid-template-columns:1fr 1fr}.vcmp.n3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:520px){.vcmp.n2,.vcmp.n3{grid-template-columns:1fr}}
+.vcmp .col{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 8px rgba(20,27,51,.1)}
+.vcmp h4{margin:0;padding:8px 12px;color:#fff;font-size:calc(15px*var(--fs,1));background:#1f3a93}.vcmp .c1 h4{background:#22803a}.vcmp .c2 h4{background:#b45309}
+.vcmp ul{list-style:none;margin:0;padding:8px 12px 10px;font-size:calc(15px*var(--fs,1))}.vcmp li{padding:4px 0 4px 20px;position:relative}
+.vcmp li::before{content:"";position:absolute;left:2px;top:.72em;width:9px;height:9px;border-radius:50%;background:#1f3a93}.vcmp .c1 li::before{background:#22803a}.vcmp .c2 li::before{background:#b45309}
+.vform{background:#fff;border-radius:14px;padding:16px;font-size:calc(19px*var(--fs,1));font-weight:600;box-shadow:0 2px 8px rgba(20,27,51,.1);border-top:6px solid #1f3a93;display:grid;gap:6px}
 figure{margin:0}
 .subs{background:var(--panel);border-left:4px solid var(--blue);border-radius:0 10px 10px 0;padding:12px 16px;font-size:calc(17px*var(--fs,1));white-space:pre-line}
 .audio{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
@@ -171,7 +196,7 @@ body.chw .spk{display:block;margin:4px 0 10px;font-size:calc(20px*var(--fs,1));p
 
 /* dark theme (Settings). The drawings and logos keep a light background so that they stay readable. */
 html[data-theme="dark"]{color-scheme:dark;--fill:#2b49b3;--bg:#12162a;--panel:#1b2140;--line:#39457a;--ink:#eef1fb;--muted:#b3bbdc;--blue:#a9bcff;--blueSoft:#243060;--green:#6ed58a;--greenSoft:#173a22;--amber:#f3b25a;--amberSoft:#3d2c10;--red:#ff958b;--redSoft:#421c18;--draftInk:#f3d9ae}
-html[data-theme="dark"] .vis,html[data-theme="dark"] .opt svg,html[data-theme="dark"] .card svg,html[data-theme="dark"] .clipscreen{background:#f3f6fc;color:#141b33;border-radius:12px}
+html[data-theme="dark"] .opt svg,html[data-theme="dark"] .card svg,html[data-theme="dark"] .clipscreen{background:#f3f6fc;color:#141b33;border-radius:12px}
 html[data-theme="dark"] .vis figcaption{color:#4d577a}
 html[data-theme="dark"] .budr .bbar .mark{border-color:#fff}
 input,textarea,select{background:var(--bg);color:var(--ink)}
@@ -188,3 +213,10 @@ dialog.setdlg{border:1.5px solid var(--line);border-radius:16px;padding:18px;wid
 .regl .no{flex:none;min-width:3.2em;font-weight:700;color:var(--blue)}.regl .t{flex:1}
 .panel.reg{border:1.5px solid var(--blue);margin-top:16px}.panel.reg h3{color:var(--blue)}
 a.linkbtn{display:inline-block;text-decoration:none;padding:11px 18px;border-radius:10px;font:600 calc(16px*var(--fs,1)) system-ui,sans-serif}a.btn.linkbtn{color:#fff}
+/* progress box, top right of every page: dark blue in light colours, yellow in dark colours */
+.prog{display:inline-grid;place-items:center;min-width:3.4em;padding:5px 10px;border-radius:10px;background:#16296b;color:#fff;font:800 calc(17px*var(--fs,1)) system-ui,sans-serif;text-decoration:none;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25);flex:none}
+.prog.fix{position:fixed;top:6px;right:max(8px,calc((100vw - 1040px)/2 - 4px));z-index:30}
+html[data-theme="dark"] .prog{background:#ffd43b;color:#141b33;border-color:#141b33}
+@media print{.prog{display:none}}
+@media(max-width:600px){.draft .wrap{padding-right:76px;text-align:left}}
+@media(max-width:600px){.ltop .wrap:first-child{flex-wrap:wrap}.ltop .lt{order:9;flex-basis:100%;white-space:normal}.ltop .wrap:first-child>.small{flex:1}}

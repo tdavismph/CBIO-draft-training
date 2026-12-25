@@ -254,5 +254,10 @@
  "regDone": "Done",
  "minutes": "{0} min",
  "regGoesWith": "Goes with: {0}",
- "regVideoTitle": "Video: the Register in use"
+ "regVideoTitle": "Video: the Register in use",
+ "setBuild": "Build up each diagram in time with the voice",
+ "regVideoNote": "The video plays from Google Drive and needs a connection.",
+ "regVideoOpen": "Open the video in a new tab",
+ "regWatch": "Watch the Register video, and see all Register practice",
+ "progTitle": "You have passed {0} of {1} lessons"
 }

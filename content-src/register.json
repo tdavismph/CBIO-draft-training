@@ -4,7 +4,11 @@
  "register": "https://tdavismph.github.io/CBIO-MCH-Register/#example",
  "manual": "https://tdavismph.github.io/CBIO-MCH-Register/docs/CBIO_MCH_Register_User_Manual.pdf",
  "key": "mchtrain1",
- "video": null,
+ "video": {
+  "drive": "16nnYwt7c2TNrGVdBeZcznB2i5YmeNP5_",
+  "title": "Video: the CBIO-MCH-Register in use",
+  "file": "CBIO_MCH_Register_v4.mp4 (9 December 2026), played from the project lead's Google Drive"
+ },
  "roles": {
   "M": [
    "1",
