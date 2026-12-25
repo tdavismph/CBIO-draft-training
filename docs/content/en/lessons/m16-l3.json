@@ -27,9 +27,10 @@
 "Reading the findings"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m16-l3.jpg",
+"Grace and Joyce walk along a long path between the village and a small health post on a far hill. Joyce pushes a bicycle."
 ]
 },
 "nar": "Welcome back. You know the four delays, and you know why respect matters. Before you propose any answer, you need the facts of your own area.\nThis lesson gives four questions to ask, and shows where the answers are found. Much of what you need you already have, from your census, your map and your registers.\nThen it introduces a tool made for this purpose: the Rapid Community Birthing Center Assessment. It is a list of criteria for judging whether a facility is, or could become, a place where women will choose to give birth and will be safe.\nYou will practise reading a set of findings and deciding what they call for."

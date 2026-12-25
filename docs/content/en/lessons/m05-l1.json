@@ -30,9 +30,10 @@
 "No prices here. Prices are local. You will enter your own"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m05-l1.jpg",
+"Grace sits at a desk with an open laptop whose screen shows three plain colored bars. Through the open door, two bicycles and some shoulder bags stand ready."
 ]
 },
 "nar": "Welcome to Module 5. This module is for managers.\nIn Module 4 you built a staffing structure for a population. You counted households, CHWs, volunteers and supervisors. This module turns that structure into a budget. You will use a tool made for the purpose, the CBIO plus Budget Calculator.\nThere are three lessons. In this one you learn what makes a CBIO plus budget large or small. In the next you run three scenarios in the calculator. In the third you download the budget as a spreadsheet and adapt it for your own organization.\nYou will not hear prices in these lessons. Prices differ from country to country and from year to year. The calculator holds example prices, and you replace them with your own. What does not change from place to place is the logic. That is what this lesson teaches."
