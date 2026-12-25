@@ -25,6 +25,12 @@ BUDGET_FIGURES = {"pop", "years", "hhPerCHV", "commPerCoord", "womenPerCGV", "cg
 NOT_IN_CHECK = {"flip", "poll", "budget"}
 
 
+try:
+    SCENE_TEXT = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "content-src/scenes.json"), encoding="utf8"))["scenes"]
+except (OSError, ValueError):
+    SCENE_TEXT = {}
+
+
 class SrcError(Exception):
     pass
 
@@ -318,6 +324,13 @@ def parse_lesson(path):
             pos = [nar.find(_n(o_["t"])) for o_ in a_["opts"]]
             if all(p_ >= 0 for p_ in pos) and len(set(pos)) == len(pos):
                 a_["fixed"] = sorted(range(len(pos)), key=lambda k: pos[k])
+    # the opening scene of the lesson, when its picture has been made (tools/build_scenes.py)
+    if L["slides"] and os.path.exists(os.path.join(ROOT, "docs/img/scenes", lid + ".jpg")):
+        L["slides"][0]["visual"] = {"type": "pic", "args": ["img/scenes/%s.jpg" % lid, SCENE_TEXT.get(lid, "")]}
+    for sl in L["slides"]:
+        v = sl.get("visual")
+        if v and v["type"] == "pic" and not os.path.exists(os.path.join(ROOT, "docs", v["args"][0])):
+            raise SrcError("%s %s: picture not found: %s" % (lid, sl["id"], v["args"][0]))
     return L
 
 
@@ -482,7 +495,8 @@ def main():
     if "values" in built:
         ad = os.path.join(audio_dir, "values")
         course["values"] = {"id": "values", "title": built["values"]["title"], "built": True, "slides": len(built["values"]["slides"]),
-                            "audio": sorted(x[:-4] for x in os.listdir(ad) if x.endswith(".mp3")) if os.path.isdir(ad) else []}
+                            "audio": sorted(x[:-4] for x in os.listdir(ad) if x.endswith(".mp3")) if os.path.isdir(ad) else [],
+                            "pics": sorted({sl["visual"]["args"][0] for sl in built[lid]["slides"] if sl.get("visual", {}).get("type") == "pic"}) if lid in built else []}
     ck = os.path.join(SRC, "checklists.json")
     if os.path.exists(ck):
         course["checklists"] = json.load(open(ck, encoding="utf8"))
@@ -500,6 +514,7 @@ def main():
     for lid, mod, lt, lp, kind in LESSONS:
         if kind == "chw" and lid in built:
             files.append("content/en/lessons/%s.json" % lid)
+            files += sorted({sl["visual"]["args"][0] for sl in built[lid]["slides"] if sl.get("visual", {}).get("type") == "pic"})
             ad = os.path.join(audio_dir, lid)
             if os.path.isdir(ad):
                 files += ["audio/en/%s/%s" % (lid, x) for x in sorted(os.listdir(ad)) if x.endswith(".mp3")]

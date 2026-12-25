@@ -32,9 +32,10 @@
 "What to do when things do not go to plan"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m07-l3.jpg",
+"Esther and Peter stand at the door of a house and talk with Amina. Peter holds his clipboard with a blank sheet."
 ]
 },
 "nar": "The map is drawn and each house has its number. Now the team goes to every door.\nA census is a visit to every household to record who lives there. The manual gives its purpose. The census enrolls a defined population. It gives the program a full list of the people it serves. From that list come the totals against which everything else is measured: how many children should be immunized, how many women are pregnant, how many deaths there were for every thousand births.\nThe manual also states the principle behind it. Everyone counts, and everyone is counted.\nIn this lesson you will compare two ways of setting the scope of a census. You will learn what the form asks, how the interview is carried out, and what to do with the problems every team meets: nobody home, a refusal, two families in one house, a person who is only visiting."

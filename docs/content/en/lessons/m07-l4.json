@@ -34,9 +34,10 @@
 "A plan for your own census"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m07-l4.jpg",
+"At a doorway, Esther holds a phone with a plain blank screen and talks with a mother. Behind her, Joyce sits on a bench and looks through a small pile of papers."
 ]
 },
 "nar": "In the last lesson you compared two scopes for the census, learned what the form asks, and followed the interview step by step.\nThis lesson has four parts. First, you will see how a census is recorded in the CBIO-MCH-Register, and you will try it yourself with example data. Second, you will plan a census: how many people, for how many days. Third, you will learn how the work is checked while it is under way and how the results are added up and returned to the community. Fourth, you will learn how a census is kept up to date, because a list of households begins to age on the day it is finished.\nThe Register is one tool. The same steps apply to a census on paper, and the lesson says where the two differ."

@@ -23,9 +23,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m14-c1.jpg",
+"Esther sits on a mat with Amina and her baby inside their home. Esther shows a card with a simple picture of a mother and a baby."
 ]
 },
 "cap": "The steps of a home visit.",

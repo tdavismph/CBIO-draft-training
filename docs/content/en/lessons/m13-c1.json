@@ -23,9 +23,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m13-c1.jpg",
+"Mary tells Esther some news on the village path. Esther writes in a small open notebook. Behind them a mother holds a newborn baby at her door."
 ]
 },
 "cap": "Pregnancies, births and deaths.",

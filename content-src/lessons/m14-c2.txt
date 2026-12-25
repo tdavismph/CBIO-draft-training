@@ -41,7 +41,7 @@ Your register lists a few more. It asks you about each one at every visit.
 If you see any one of these signs, the child must go to the health facility now.
 
 == teach | Counting breaths
-V: icon | listen ; baby
+V: pic | img/cp/pneu.jpg | A mother lifts her child's shirt so that the chest can be seen. A health worker kneels beside them.
 C: Count for one full minute.
 N: How do you know if a child breathes fast? You count.
 Wait until the child is calm. Watch the chest or the belly. Count each breath for one full minute. Your register has a counter to help you.
@@ -72,7 +72,7 @@ MCQ[14.5]: A child has diarrhea. Her eyes are sunken. What do you tell the mothe
 ! Sunken eyes with diarrhea is a danger sign. Go now, and keep giving small sips.
 
 == teach | Danger signs in a new baby
-V: icon | baby ; heart
+V: pic | img/cp/ndanger.jpg | Four small pictures of a new baby who is not well. Beside them, a family takes the baby to the health center at night.
 C: Not feeding. Hot or cold. Fits. Fast breathing. Not moving.
 N: A new baby can get very sick in a few hours. Here are the danger signs.
 The baby is not feeding well, or has stopped feeding.
@@ -86,7 +86,7 @@ The cord on the baby's belly is red, or has pus. Pus is a thick yellow fluid.
 Any one of these signs means: go now.
 
 == teach | Danger signs in a mother
-V: icon | pregnant ; mother
+V: pic | img/cp/mdanger.jpg | Four small pictures of a mother who is not well after giving birth. Beside them, her family walks with her to the health center.
 C: Bleeding. Bad headache. Fits. Fever. Swelling. Baby not moving.
 N: A pregnant woman is in danger if she has any of these signs.
 Bleeding.

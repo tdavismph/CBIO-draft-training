@@ -47,7 +47,7 @@ Five. Who stays? Who will look after the other children and the home?
 Write the answers in your register. Ask the family to say the plan out loud.
 
 == teach | When to make the plan
-V: icon | calendar ; pregnant
+V: pic | img/cp/plan.jpg | A pregnant woman sits with her husband, an elder and an older woman outside their house. They have put money aside. A packed bag and a motorbike are ready.
 C: Start early. Finish before the last month.
 N: Start the birth plan early in the pregnancy. Talk about it at your first visit.
 At your second visit in pregnancy, about six weeks before the baby is due, make the plan complete. All five questions should have an answer.
@@ -67,7 +67,7 @@ MCQ[16.9]: Which of these is one of the five questions of a birth plan?
 ! How will she get there. Where, how, money, who goes, who stays.
 
 == teach | Danger signs in pregnancy
-V: icon | warning ; pregnant
+V: pic | img/cp/pdanger.jpg | Four small pictures of a pregnant woman who is not well. Beside them, her husband takes her to the health center.
 C: Any danger sign: go at once, day or night.
 N: Teach every pregnant woman and her family the danger signs. If she has any one of these, she goes to the health center at once, by day or by night.
 Bleeding.

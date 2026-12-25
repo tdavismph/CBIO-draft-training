@@ -21,9 +21,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m16-c1.jpg",
+"Esther sits with a pregnant woman and her husband outside their house. A small packed cloth bag stands ready beside them. A path leads to a small clean building far away."
 ]
 },
 "cap": "A safe place to give birth.",
@@ -99,9 +100,10 @@
 "sec": "teach",
 "title": "When to make the plan",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"calendar ; pregnant"
+"img/cp/plan.jpg",
+"A pregnant woman sits with her husband, an elder and an older woman outside their house. They have put money aside. A packed bag and a motorbike are ready."
 ]
 },
 "cap": "Start early. Finish before the last month.",
@@ -157,9 +159,10 @@
 "sec": "teach",
 "title": "Danger signs in pregnancy",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"warning ; pregnant"
+"img/cp/pdanger.jpg",
+"Four small pictures of a pregnant woman who is not well. Beside them, her husband takes her to the health center."
 ]
 },
 "cap": "Any danger sign: go at once, day or night.",

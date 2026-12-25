@@ -29,9 +29,10 @@
 "How to write one well"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m09-l2.jpg",
+"Joyce points to a wall chart with a plain line that rises toward a dotted line near the top. Esther sits and looks at it."
 ]
 },
 "nar": "Welcome back. In the last lesson you chose a small number of program priorities with the community. The planning chart ended with a question. How will we know that we are doing it?\nThis lesson answers that question. The answer is an indicator. An indicator is a measure that shows whether something is happening, or changing. The share of children who are fully immunized is an indicator. The number of home visits made last month is an indicator. The under-five mortality rate is an indicator.\nYou will learn three kinds of indicator and what each can tell you. Then you will learn to write an indicator so that two people who work it out will get the same answer.\nThis lesson is for managers and for nurses and supervisors."

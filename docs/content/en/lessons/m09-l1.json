@@ -27,9 +27,10 @@
 "Then: indicators, and the written plan"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m09-l1.jpg",
+"Under the shade tree, villagers and Esther stand around a large sheet with four simple pictures: a drop of water, a baby, a house and a bowl of food. A woman places a small stone on one of the pictures."
 ]
 },
 "nar": "Welcome to Module 9.\nThe census is finished. In Module 8 you measured where the community starts: how many children die, at what ages, and of what likely causes.\nModule 9 turns those findings into a plan. It has three lessons. This one is about choosing the first things the program will work on. The second is about indicators, which are the measures you will follow. The third is about writing the plan.\nIn CBIO the choice rests on two lists. One is drawn from the data. The other comes from the community. You met this idea in Module 1 as the community diagnosis. In this lesson you will see how each list is made, how the findings are given back to the community, and how the two lists are joined into a small number of program priorities.\nThe examples are from maternal and child health. A project on another group of conditions, such as high blood pressure and diabetes, follows the same steps with its own list."

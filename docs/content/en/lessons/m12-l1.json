@@ -29,9 +29,10 @@
 "When an inquiry is worth doing"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m12-l1.jpg",
+"In the yard of a small, plain and tidy house, a mother feeds a healthy toddler from a bowl with green leaves and beans in it. Joyce sits to one side and watches with a friendly face."
 ]
 },
 "nar": "Welcome to Module 12. This is an optional module for managers. It has one lesson, and one lesson can only introduce the subject.\nIn almost every poor community, a few families have children who are growing well, although the family has no more than its neighbors. What are they doing?\nA Positive Deviance Inquiry is a way to find out. It was developed for child malnutrition, and it is usually followed by cooking and feeding sessions in the neighborhood, called Hearth.\nIn this lesson you will learn the idea, how such families are found, the steps of the inquiry, and how to judge whether one is worth doing where you work."

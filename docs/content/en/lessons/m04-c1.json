@@ -21,9 +21,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m04-c1.jpg",
+"Esther stands in the middle. On one side Joyce stands beside her. On the other side Mary and two other women stand. Houses are behind them."
 ]
 },
 "cap": "Your team. Listen, then tap.",

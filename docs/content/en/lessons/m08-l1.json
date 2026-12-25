@@ -32,9 +32,10 @@
 "Next lesson: working out the rates"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m08-l1.jpg",
+"Inside a simple clean room, Joyce sits on a mat with a mother and a grandmother. Joyce listens quietly with her hands folded. The mood is calm and respectful."
 ]
 },
 "nar": "Welcome to Module 8. This module is for managers.\nIn Module 7 you planned and carried out the census. You saw that the census form asks about babies who were born and about children and mothers who have died.\nModule 8 is about what is done with those answers. It has three lessons. This one explains why a program measures deaths at the very start, when a second short form is filled in, what that form asks, and how it differs from the longer interview used later in the project. It also explains why the census does not give a starting figure for deaths of mothers. The second lesson teaches you to work out child death rates by hand. The third shows how to use them and what they can and cannot show.\nA study that looks back at deaths that have already happened is called a retrospective mortality study. Retrospective means looking back. Mortality means deaths."

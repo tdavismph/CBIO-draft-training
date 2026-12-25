@@ -22,9 +22,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m14-c3.jpg",
+"In the early morning, Esther stands at the door of her own house, looks at the phone in her hand, and has her shoulder bag ready."
 ]
 },
 "cap": "Your list of visits.",

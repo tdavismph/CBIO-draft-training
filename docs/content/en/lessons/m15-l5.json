@@ -26,9 +26,10 @@
 "Agreeing on one small step"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-l5.jpg",
+"Mary visits a neighbor at her cooking place and helps her hang a small piece of soap in a net beside the cooking stones."
 ]
 },
 "nar": "Welcome back. In the last lesson the volunteer taught her neighbors in a group. In this lesson she goes to their homes.\nThe Care Groups manual says plainly that group meetings alone are unlikely to bring many families to adopt a new practice. The home visit is where a general lesson meets one family's kitchen, one husband, one grandmother.\nYou will see how a volunteer's visit differs from the CHW's scheduled visits of Module 14, how to plan whom she visits and when, the steps of the visit, and the skill at its center: agreeing with the mother on one small thing to try."

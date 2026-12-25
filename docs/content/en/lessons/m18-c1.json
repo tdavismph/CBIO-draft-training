@@ -20,9 +20,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m18-c1.jpg",
+"Esther and Joyce sit on a bench and look together at a sheet of paper with three plain bars. Esther points at the tallest bar and smiles."
 ]
 },
 "cap": "Your own numbers.",

@@ -13,9 +13,10 @@
 "sec": "intro",
 "title": "Your final check",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m20-c1.jpg",
+"Esther smiles and holds a plain sheet of paper with a ribbon on it. Joyce stands beside her and claps."
 ]
 },
 "cap": "Your final check",

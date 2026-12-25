@@ -29,9 +29,10 @@
 "Why every home is visited"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m01-l1.jpg",
+"Esther walks along a red path that passes every house in the village. At each door a family waves to her. Joyce walks a few steps behind."
 ]
 },
 "nar": "Hello, and welcome to the CBIO+ course. I am your guide. I will be with you in every lesson.\nThis is the first lesson, so there is no earlier lesson to recall. In later lessons I will start with a short reminder of the lesson before.\nCBIO stands for Census-Based, Impact-Oriented. It is a way of running a health program together with a community. CBIO+ is CBIO with two additions, which you will meet in the next lesson.\nIn this lesson you will learn what the two halves of the name mean. You will learn about two kinds of priorities, and about the steps a CBIO program follows. You will also learn why a CBIO program visits every home.\nMost examples in this course come from maternal and child health. The same ideas apply to other health problems, and we will say so when it matters.\nEach lesson follows the same order. First you try a problem. Then comes the teaching, then practice, and then a short knowledge check. Let us begin."

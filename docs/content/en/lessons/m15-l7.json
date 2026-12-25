@@ -25,9 +25,10 @@
 "Finding the problem in the figures"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-l7.jpg",
+"At a meeting under the tree, Esther writes in a large open book with empty ruled lines while two of the seated women raise their hands."
 ]
 },
 "nar": "Welcome back. A Care Group program promises to reach every household, every month. The registers and reports are how it knows whether it does.\nThere are two registers. The CHW keeps one for each Care Group. Each volunteer keeps one for her neighbors, or reports it aloud. Once a month the CHW sums them up in a report, and the reports pass upward.\nIn this lesson you will read both registers and a report, work out attendance and coverage, and find where a program is slipping.\nThe manual gives one warning before all else. Keep registers simple. Every added column takes time from the meeting, and tempts tired people to fill it with guesses."

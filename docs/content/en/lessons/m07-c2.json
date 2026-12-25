@@ -21,9 +21,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m07-c2.jpg",
+"Esther stands at an open door and speaks politely with a mother who holds a small child. Esther holds a clipboard with a blank sheet."
 ]
 },
 "cap": "The census visit.",

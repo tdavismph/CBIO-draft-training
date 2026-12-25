@@ -20,9 +20,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-c1.jpg",
+"Under the shade tree, Esther sits in a circle with eight women. Mary sits next to her. Everyone is smiling."
 ]
 },
 "cap": "Care Groups, and your part.",

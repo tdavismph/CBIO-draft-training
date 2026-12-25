@@ -3054,7 +3054,8 @@
 "regVideoNote": "The video plays from Google Drive and needs a connection.",
 "regVideoOpen": "Open the video in a new tab",
 "regWatch": "Watch the Register video, and see all Register practice",
-"progTitle": "You have passed {0} of {1} lessons"
+"progTitle": "You have passed {0} of {1} lessons",
+"cpCredit": "Picture from Care Group flip charts by Food for the Hungry and partners, shared on caregroupinfo.org"
 },
 "values": {
 "id": "values",
@@ -3074,6 +3075,9 @@
 "s10",
 "s11",
 "s12"
+],
+"pics": [
+"img/scenes/m20-c1.jpg"
 ]
 },
 "checklists": [
@@ -6405,5 +6409,5 @@
 ]
 }
 },
-"version": "6c970a49d5"
+"version": "0938ebd9b3"
 }

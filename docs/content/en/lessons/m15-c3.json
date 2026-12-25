@@ -18,9 +18,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-c3.jpg",
+"Esther and Mary walk together toward a house. Esther speaks encouragingly and Mary smiles."
 ]
 },
 "cap": "Support your volunteers.",

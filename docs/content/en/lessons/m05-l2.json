@@ -30,9 +30,10 @@
 "You need the calculator open beside this lesson"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m05-l2.jpg",
+"Grace and Peter sit side by side and look at a laptop screen that shows a few plain colored bars of different heights. Grace points at the tallest bar."
 ]
 },
 "nar": "In the last lesson you learned what drives a CBIO plus budget: the size of the area, the ratios, the parts of the project, prices, the length of the project and the reserve.\nNow you will use the calculator. You will run three scenarios. A scenario is one set of choices that you test to see its result. The first checks the hand count you made in the last lesson. The second is a small pilot project. The third asks you to fit a project to a fixed amount of funding without breaking a quality limit.\nOpen the calculator in a second tab or on a second device, so that you can move between it and this lesson. The button on the next slide opens it.\nI will ask you for numbers of staff, for shares of the budget, and for changes in percent. I will not ask you for amounts of money. Those depend on prices, and you will replace the example prices with your own."

@@ -20,9 +20,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m07-c1.jpg",
+"Esther draws small houses on a sheet of paper that rests on a flat stone. A village man beside her points along the path to show where the next houses are."
 ]
 },
 "cap": "The map and the house numbers.",

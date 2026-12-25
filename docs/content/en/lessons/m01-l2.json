@@ -28,9 +28,10 @@
 "How the three fit together"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m01-l2.jpg",
+"Under the large shade tree, Mary sits in a small circle with five other women. In the background, at a small clean building, a nurse welcomes a pregnant woman at the door."
 ]
 },
 "nar": "Welcome back. In the last lesson you learned what CBIO means. Census-based means every household takes part. Impact-oriented means the program measures whether health improved. You learned about community priorities and epidemiological priorities, the seven steps of the cycle, and why every home is visited.\nThis lesson is about the plus in CBIO+. Dr. Henry Perry defines CBIO+ as CBIO with two parts added: Care Groups and local birthing centers. In this course we call the original method the CBIO foundation.\nYou will learn what each of the two additions is, what problem it solves, and how the three parts work together. Later modules teach each one in detail. Care Groups and birthing centers are optional modules, because not every project uses them."

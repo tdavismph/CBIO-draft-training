@@ -28,9 +28,10 @@
 "Next: finding every event, then learning from each death"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m13-l1.jpg",
+"Esther sits with Amina and her baby outside their house and writes in a large open book with empty ruled lines."
 ]
 },
 "nar": "Welcome to Module 13.\nThe census counted everyone once. From that day on, the count begins to go out of date. Babies are born. People die. Women become pregnant. Families move.\nIn CBIO these changes are recorded as they happen. Births and deaths are called vital events. Recording them is called vital events registration. It is what lets a CBIO program say something few programs can: how many children were born here this year, how many died, and whether that number is falling.\nModule 13 has three lessons for managers and for nurses and supervisors. This one sets out the three registers and what each records. The second is about finding every event, so that none is missed. The third is about the verbal autopsy, the interview that follows a death.\nCHWs have two lessons of their own in this module."

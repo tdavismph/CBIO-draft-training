@@ -31,9 +31,10 @@
 "How to tell when the registers are incomplete"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m13-l2.jpg",
+"On the path, Mary speaks to Esther and points to a nearby house, where a mother stands at the door holding a newborn baby wrapped in cloth."
 ]
 },
 "nar": "Welcome back. You know the three registers. A register is only as good as what reaches it.\nThis lesson is about finding every pregnancy, birth and death in your area, and recording each one correctly. You will see five ways in which events come to light. You will look at why some are missed. And you will use the expected numbers from Module 8 to check whether your registers are complete.\nManagers will find the arithmetic familiar. Nurses and supervisors will use it every month."

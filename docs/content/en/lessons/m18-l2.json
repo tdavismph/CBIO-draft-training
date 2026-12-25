@@ -28,9 +28,10 @@
 "Sharing results with the community and the health service"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m18-l2.jpg",
+"Under the shade tree, Joyce holds up a large sheet with four plain bars and shows it to the seated men and women of the village."
 ]
 },
 "nar": "Welcome back. In the last lesson you reviewed deaths. Deaths are the final measure, and they are few. A program cannot wait for them to learn whether it is working.\nCoverage comes sooner. Every month the records show how many newborns were visited in time, how many referrals were completed, how many children are immunized. These figures move within weeks of a change in the work.\nThis lesson teaches you to read a table of coverage indicators, to find the indicator and the area that need action, and to move from a figure to a decision. Then it turns to sharing results, in plain terms, with the community and with the Ministry of Health."

@@ -30,9 +30,10 @@
 "This lesson: what it is, and when to do it"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m10-l1.jpg",
+"Peter talks with a mother at her door and holds his clipboard. Far behind him, at another house, a second interviewer with a clipboard talks with another mother."
 ]
 },
 "nar": "Welcome to Module 10. This module is for managers.\nIn Module 9 you wrote indicators. Some can be worked out from the records your team keeps: visits made, children immunized, births attended. Others cannot. Does a mother wash her hands with soap before she feeds her child? Does she know the signs that a sick baby needs care at once? No register holds the answers. Someone has to go and ask.\nThe survey that asks is called a KPC survey. The letters stand for knowledge, practices and coverage.\nModule 10 has four lessons. This one explains what a KPC survey measures, how it differs from the census and the mortality study, and when to do it. The next covers the sample and the questionnaire. The third covers planning the survey by hand. The fourth covers reading the results."

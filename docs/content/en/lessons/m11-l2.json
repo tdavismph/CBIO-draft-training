@@ -24,9 +24,10 @@
 "The questionnaire"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m11-l2.jpg",
+"Grace and Peter write at a table. Through the window behind them, a simple hand-washing place with a hanging water container can be seen beside a house."
 ]
 },
 "nar": "Welcome back. In the last lesson you saw what Barrier Analysis is, and how to choose a behavior to study.\nIn this lesson you prepare the study. You will write a behavior statement, which says exactly who should do what. You will see how screening questions sort people into Doers and Non-Doers. You will meet all twelve determinants. And you will see how the questionnaire is built, translated and tested.\nOne behavior runs through the lesson as an example: washing hands with soap before preparing food."

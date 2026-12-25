@@ -25,9 +25,10 @@
 "Choose activities"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m11-l4.jpg",
+"Grace, Joyce and Peter sort small paper slips into four neat piles on a table."
 ]
 },
 "nar": "Welcome back. The interviews are done and the answers are coded. For each code you have two numbers: how many Doers gave it, and how many Non-Doers.\nIn this last lesson of the module you find which answers matter, and you turn them into activities.\nThere are three steps. Work out percentages. Find the differences that are large enough to trust. Then, for each one, write a short statement called a bridge, which says what must change. The activity comes last."

@@ -19,9 +19,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m07-c3.jpg",
+"Esther stands at the door of a house and touches the plain blank screen of the phone in her hand. A mother stands in the doorway."
 ]
 },
 "cap": "The census on your phone.",

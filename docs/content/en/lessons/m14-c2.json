@@ -19,9 +19,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m14-c2.jpg",
+"Esther walks quickly beside Amina, who carries her baby, along the path toward a small health center that can be seen ahead. Esther points the way."
 ]
 },
 "cap": "Danger signs.",
@@ -84,9 +85,10 @@
 "sec": "teach",
 "title": "Counting breaths",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"listen ; baby"
+"img/cp/pneu.jpg",
+"A mother lifts her child's shirt so that the chest can be seen. A health worker kneels beside them."
 ]
 },
 "cap": "Count for one full minute.",
@@ -155,9 +157,10 @@
 "sec": "teach",
 "title": "Danger signs in a new baby",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"baby ; heart"
+"img/cp/ndanger.jpg",
+"Four small pictures of a new baby who is not well. Beside them, a family takes the baby to the health center at night."
 ]
 },
 "cap": "Not feeding. Hot or cold. Fits. Fast breathing. Not moving.",
@@ -168,9 +171,10 @@
 "sec": "teach",
 "title": "Danger signs in a mother",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"pregnant ; mother"
+"img/cp/mdanger.jpg",
+"Four small pictures of a mother who is not well after giving birth. Beside them, her family walks with her to the health center."
 ]
 },
 "cap": "Bleeding. Bad headache. Fits. Fever. Swelling. Baby not moving.",

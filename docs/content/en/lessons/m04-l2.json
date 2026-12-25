@@ -33,9 +33,10 @@
 "How to adjust for distance, terrain and housing density"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m04-l2.jpg",
+"Grace and Joyce sit at a table with a large sheet of paper that shows a simple tree of circles joined by lines. Small stones lie on the paper as counters."
 ]
 },
 "nar": "In the last lesson you learned what each role does. This lesson is about numbers. How many CHWs, volunteers and supervisors does a population need?\nYou will work through five steps, starting from the size of the population. You will use a set of planning ratios. A ratio here means the number of households or workers that one person can serve or support.\nThen you will learn how to change those ratios when homes are far apart, when the land is hard to cross, or when people live close together.\nAt the end you will build a staffing structure for a population of thirty thousand people. You will use the same numbers again in Module 5, when you prepare a budget."

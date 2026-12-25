@@ -30,9 +30,10 @@
 "Arguing for or against measuring deaths"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m02-l2.jpg",
+"A wide landscape of many small villages across green hills. On the paths between the houses of each village, a few health workers with shoulder bags walk from home to home."
 ]
 },
 "nar": "Welcome back. In the last lesson you saw results from projects in Bolivia, Guatemala, Liberia, Kenya, Mozambique and Haiti. You learned the usual size of effect: a third to a half fewer deaths of children under five. And you learned to ask which level of result a report gives: services counted, coverage, or impact.\nThose projects were small. The largest served about 140,000 people. So this lesson asks two further questions.\nFirst, can the principles work across a whole country? You will look at Bangladesh and Ethiopia, and more briefly at other places.\nSecond, how do you judge a claim? Deaths of children are falling in most countries. When they fall in a program area, how much of the fall is due to the program? You will learn four ways to make a claim believable, and you will practise judging some claims."

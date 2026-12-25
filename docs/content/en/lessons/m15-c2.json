@@ -20,9 +20,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-c2.jpg",
+"Esther stands beside a flip chart with a simple picture of hands being washed, and speaks to six seated women."
 ]
 },
 "cap": "How to lead a Care Group lesson.",

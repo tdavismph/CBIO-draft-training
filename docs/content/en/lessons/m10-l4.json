@@ -30,9 +30,10 @@
 "Which behaviors to study further"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m10-l4.jpg",
+"Grace, Joyce and Peter sit around a table and look at a sheet of paper with a few plain bars. Joyce points to the shortest bar."
 ]
 },
 "nar": "Welcome back. The interviews are finished and the answers are tabulated. A table of results is in front of you.\nThis lesson teaches you to read that table and to decide what to do. You will learn the four numbers in each row. You will learn what the range beside each percentage means, and why some ranges are wider than others. Then you will decide which results call for action, which should be protected, and which behaviors deserve a closer study.\nThe table in this lesson is real. It comes from the baseline KPC survey that the KIKOP project carried out in Kisii, in Kenya, in 2018, with Curamericas."

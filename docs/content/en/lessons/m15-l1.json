@@ -28,9 +28,10 @@
 "Is this program a Care Group program?"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-l1.jpg",
+"Under the shade tree, Esther stands beside a flip chart that shows a simple picture of a mother and child. Ten women sit in a half circle in front of her. Mary is one of them."
 ]
 },
 "nar": "Welcome to Module 15. This is an optional module on Care Groups, for managers, nurses and supervisors. CHWs have three lessons of their own.\nYou met Care Groups in Level 1. They are the first \"plus\" in CBIO plus. Dr. Perry calls them CBIO Lite, because they bring regular contact with every household at little cost.\nThis module follows the Care Groups training manual of 2014, in eight lessons. This first lesson covers what a Care Group is, how one lesson reaches every household, and the criteria that a program must meet to be called a Care Group program.\nA note on names. This course says CHW for the paid worker who leads a Care Group. The manual calls that worker a promoter. In the Ghana cardiometabolic project the same worker is called a Leader Neighbor Trainer, and the Care Group Volunteer is called a Leader Neighbor."

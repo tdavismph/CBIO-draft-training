@@ -33,9 +33,10 @@
 "How messages go down and reports come up"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m04-l1.jpg",
+"Grace, Joyce, Esther and Mary stand in a row, each a step behind the other, with three families and their houses behind them."
 ]
 },
 "nar": "Welcome to Module 4. In Module 3 you asked whether CBIO plus fits your setting, what you need to start, and in what order to begin.\nThis module is about people. A CBIO plus project reaches every household. No single group of workers can do that alone. The work is shared between several levels, and each level has its own job.\nIn this lesson you will learn what each level does. You will learn which roles are paid and which are voluntary, and the reason for the difference. You will also see how health messages travel down to each home, and how reports of births and deaths travel back up.\nThe next lesson uses this to work out how many people you need for a given population."

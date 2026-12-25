@@ -27,9 +27,10 @@
 "Why small numbers need care"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m08-l2.jpg",
+"Grace and Joyce sit at a table with sheets of paper covered in simple tally strokes. Joyce counts on her fingers."
 ]
 },
 "nar": "Welcome back. In the last lesson you learned why a program counts deaths at the start. You learned that the retrospective mortality study is done once, during the census. The census worker fills in the retrospective mortality form only when a household reports the death of a child under the age the project has set. Live births are taken from the census form.\nIn this lesson you will turn those counts into rates. You will do the arithmetic by hand, with a pencil or a simple calculator. A manager who has done the calculation by hand understands what the numbers mean, and can spot a wrong result from a computer.\nYou will learn four child mortality rates and one formula that serves all four. Then you will practise with census data from an example program area. At the end we look at why rates from small numbers must be read with care.\nYou will need paper and a pencil."

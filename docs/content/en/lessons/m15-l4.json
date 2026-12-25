@@ -26,9 +26,10 @@
 "What makes a lesson change behavior"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-l4.jpg",
+"Esther shows a group of seated women how to stir a drink in a cup with a spoon. A flip chart with a simple picture of a cup stands behind her."
 ]
 },
 "nar": "Welcome back. This lesson goes inside the Care Group meeting.\nA Care Group meeting is not a talk. It has eight parts, in a set order, and each part is there for a reason. The same eight parts are used twice: once when the CHW teaches her volunteers, and again when each volunteer teaches her neighbors.\nYou will learn the parts and their order, how lessons are grouped into modules, and what separates a lesson that changes behavior from one that only informs.\nRole-play kit 5, on the Materials page, lets a team rehearse a full lesson."

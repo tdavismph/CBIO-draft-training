@@ -26,9 +26,10 @@
 "Recognition that can be kept up"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-l3.jpg",
+"At a small village celebration, the women of the village clap for Mary, who stands smiling in the middle. Daudi hands her a plain rolled paper."
 ]
 },
 "nar": "Welcome back. You have the numbers and the groups. This lesson is about the people.\nFirst, each role: the volunteer, the CHW who leads the Care Group, the supervisor and the coordinator. What does each one do, and to whom does she answer?\nThen the question every manager asks. Why would a woman do this work for years without pay? The answer is not that she should be grateful. There are three things that keep volunteers at work, and each of them is something a program can provide or neglect."

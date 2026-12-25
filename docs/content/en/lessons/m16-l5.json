@@ -26,9 +26,10 @@
 "For nurses: deciding when to refer"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m16-l5.jpg",
+"Daudi, Grace, Samuel, a nurse in a plain blue dress and two village women sit around a table outdoors and talk. Behind them stands a small clean building."
 ]
 },
 "nar": "Welcome back. This is the last lesson of the module.\nYou have studied why mothers and newborns die, what respectful care is, how to assess your area, and two models. All of it comes to nothing without partners. A birthing center belongs to a community and to a health system, and an organization that tries to create one alone will fail.\nIn this lesson you will see who is needed and what each can give, how the partnership is built, and what a local plan contains. You will draft one for a case.\nNurses and supervisors have one further part, on deciding when a woman must be sent on from a birthing center. It gives the reasoning, not clinical instruction."

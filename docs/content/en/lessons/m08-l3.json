@@ -31,9 +31,10 @@
 "What it does not let you say"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m08-l3.jpg",
+"Grace stands beside a wall chart with four plain bars and speaks to Joyce, Esther and Peter, who sit and listen."
 ]
 },
 "nar": "Welcome back. In the last lesson you worked out four child death rates by hand.\nA rate is a tool for comparing. It is hard to feel. Eighty-five deaths for every thousand live births is a figure that few people can picture, and a figure for every hundred thousand is harder still.\nThis lesson does three things. First, you will turn a rate into the number of deaths to expect in your own area in one year. Second, you will look at the weak points of a baseline built on what families recall. Third, you will decide what a baseline does and does not justify saying to a community, to the Ministry of Health, or to a funder.\nKeep your paper and pencil beside you."

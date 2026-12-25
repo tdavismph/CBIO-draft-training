@@ -220,3 +220,4 @@ html[data-theme="dark"] .prog{background:#ffd43b;color:#141b33;border-color:#141
 @media print{.prog{display:none}}
 @media(max-width:600px){.draft .wrap{padding-right:76px;text-align:left}}
 @media(max-width:600px){.ltop .wrap:first-child{flex-wrap:wrap}.ltop .lt{order:9;flex-basis:100%;white-space:normal}.ltop .wrap:first-child>.small{flex:1}}
+.vpic{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 4px 14px rgba(20,27,51,.16)}

@@ -27,9 +27,10 @@
 "What it is for, what it shows, and who draws it"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m07-l1.jpg",
+"Peter and Esther kneel beside a large sheet of paper on the ground and draw small houses and paths on it. Daudi and two villagers point to where the houses go."
 ]
 },
 "nar": "Welcome to Module 7. In Module 6 the community and the government agreed to the work, and each community has a committee to work with.\nNow the census-based work begins. Module 7 has four lessons. This one is about the map. The second is about numbering houses. The third is about the census itself: what it covers, its form and the interview. The fourth is about recording the census in the CBIO-MCH-Register, planning the work, checking it, and keeping it up to date.\nIn Module 1 you heard the four tasks Dr. Perry gives for defining a population. Define the boundaries. Make a map that shows who lives where. Find out who the residents are. And find out who is at high risk. This lesson covers the first two.\nA map may seem a small thing. It is the first place where \"every household\" stops being a phrase and becomes a list of real houses."

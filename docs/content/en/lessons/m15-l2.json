@@ -27,9 +27,10 @@
 "A number for every volunteer and household"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-l2.jpg",
+"A view from above of the village. The houses stand in four small clusters, and beside each cluster one woman stands in a bright dress."
 ]
 },
 "nar": "Welcome back. In the last lesson you learned the criteria for a Care Group program. In this lesson you turn them into numbers and names on a list.\nYou will work out how many volunteers, Care Groups, CHWs and supervisors an area needs. You will see how to form neighbor groups from your census list and map. And you will learn the numbering system that lets a report from any volunteer be traced to her group and to her households.\nKeep paper and a pencil beside you."

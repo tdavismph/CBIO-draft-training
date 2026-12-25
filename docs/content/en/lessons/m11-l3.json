@@ -23,9 +23,10 @@
 "Counting each group"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m11-l3.jpg",
+"Peter sits on a bench with one mother, away from other people. He listens and writes on his clipboard while she speaks."
 ]
 },
 "nar": "Welcome back. You have a behavior statement and a tested questionnaire. Now the team goes to the field.\nThis lesson covers two skills.\nThe first is the interview. A Barrier Analysis depends on open questions, and open questions depend on the interviewer. You will see how to ask, how to probe, and what to avoid.\nThe second is coding. Ninety people will give several hundred answers in their own words. Coding turns them into a short list that can be counted."

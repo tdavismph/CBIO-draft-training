@@ -20,9 +20,10 @@
 "Then your certificate"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m20-l1.jpg",
+"Grace sits at a desk and writes carefully on a sheet of paper. A plain framed paper with a ribbon hangs on the wall behind her."
 ]
 },
 "nar": "Welcome to the last module of the core course.\nYou have worked through the principles of CBIO plus, the steps of setting up a program, the census, the registers, home visits, supervision and the review of data. Managers have also looked at handover and the final evaluation.\nThis short lesson explains the final assessment and the certificates. It has no questions of its own. When you reach the end, the final assessment opens."

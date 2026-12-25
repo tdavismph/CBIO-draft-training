@@ -27,9 +27,10 @@
 "Which behaviors deserve a study"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m11-l1.jpg",
+"On the left, two mothers wash their hands at a simple water container that hangs from a wooden frame. On the right, two other mothers cook without one. Peter stands between the two groups with his clipboard."
 ]
 },
 "nar": "Welcome to Module 11. This is an optional module, for managers, nurses and supervisors.\nYour home visits and group lessons promote behaviors: breastfeeding only, handwashing with soap, giving birth with a skilled attendant. Some families take them up. Many do not. Why?\nThe usual answer is that they do not know enough. So projects teach more. Often that answer is wrong.\nBarrier Analysis is a short survey that finds out what really stands in the way. Tom Davis developed it, and it is now used around the world.\nThis module has four lessons. This one explains what Barrier Analysis is and when to use it. The next three cover the questionnaire, the interviews and coding, and the results."

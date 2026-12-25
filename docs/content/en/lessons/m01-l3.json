@@ -32,9 +32,10 @@
 "CBIO+ beyond mothers and children"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m01-l3.jpg",
+"In the foreground Esther greets a family at a house at the far edge of the village. Far in the background a small clinic stands with a few people waiting at its door."
 ]
 },
 "nar": "Welcome back. In the last lesson you learned the three parts of CBIO+: the CBIO foundation, Care Groups and community birthing centers. You saw how one pregnancy is found by a volunteer, registered and followed by the CHW, and cared for at the birthing center.\nMany countries already have community health workers. So a fair question is: what is different about CBIO+? This lesson answers it.\nYou will learn about three kinds of public health work, and where CBIO fits. You will compare CBIO+ with a typical community health worker program on a few plain points. You will see how CBIO+ works with health facilities. And you will see how the same method is being used for health problems other than those of mothers and children."

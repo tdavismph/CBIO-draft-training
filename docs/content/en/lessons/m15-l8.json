@@ -26,9 +26,10 @@
 "Preparing from the first day"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m15-l8.jpg",
+"Mary and six women meet in a circle under the shade tree on their own. Samuel walks up to join them. Far away, Grace waves goodbye from the path."
 ]
 },
 "nar": "Welcome back. This is the last lesson of the Care Groups module.\nA project lasts a few years. Children will be born in these villages for generations. So the question is fair: when the project has gone, what remains?\nManagers who completed Module 19 have looked at handover for a whole program. This lesson asks the question for Care Groups. You will see what can last, what the evidence shows, the conditions that help, and how to prepare for the end from the first day."

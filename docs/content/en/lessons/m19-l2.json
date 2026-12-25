@@ -28,9 +28,10 @@
 "What can honestly be claimed"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m19-l2.jpg",
+"In a simple office, Grace closes the door of a small metal cupboard with a key. On the table lies a tablet with a plain blank screen."
 ]
 },
 "nar": "Welcome back. This is the last teaching lesson for managers in the core course.\nIt has two subjects. Both are about trust.\nThe first is the protection of household data. Your program knows which women are pregnant, which children have died, which families declined a visit. Families told you these things because they trusted you. This lesson gives four rules for keeping that trust.\nThe second is the final evaluation. At the end of a project, people will ask what changed. You will plan how to answer: by repeating the survey, by comparing death rates, and by saying plainly what the comparison can and cannot show."

@@ -31,9 +31,10 @@
 "An assignment for your own project"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m05-l3.jpg",
+"Grace writes in a large ruled ledger with empty lines. A closed laptop and a cup of tea are on the table beside her."
 ]
 },
 "nar": "In the last lesson you ran three scenarios in the Budget Calculator. You read staff numbers, shares and changes, and you fitted a plan to its funding without breaking a quality limit.\nThe calculator gives a first draft. Your organization and your funder will want a line-item budget. A line-item budget is a list in which every cost has its own row, with a price, a quantity and a total.\nIn this lesson you will download that list as a spreadsheet. You will learn how it is laid out and how to change it safely. You will add costs that the calculator does not have, and remove those you do not need. At the end you will do this for your own project.\nYou need a spreadsheet program such as Excel, or a free one that opens the same kind of file."

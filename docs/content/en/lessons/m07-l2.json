@@ -28,9 +28,10 @@
 "What counts as one household"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m07-l2.jpg",
+"Peter paints a small plain blue mark beside the door of a house with a brush and a little tin. The woman of the house stands beside him and watches with interest."
 ]
 },
 "nar": "In the last lesson you learned what the map is for, what it shows, and how it is drawn with the community.\nA map shows where the houses are. To record a family, find it again next month, and be sure it was not counted twice, each house needs a name of its own. In most villages houses have no address. So the program gives each one a number.\nIn this lesson you will learn why houses are numbered and in what order. You will learn how the number is put on the house, and why permission is asked first. You will meet the cases that cause trouble, such as two families under one roof. And you will learn the test for what counts as one household.\nThis lesson is for managers, nurses and supervisors. CHWs have their own lesson on the map and the numbers."

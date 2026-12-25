@@ -31,9 +31,10 @@
 "How to build a short questionnaire"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m10-l2.jpg",
+"Grace holds a basket of small folded paper slips. Peter draws one slip from the basket. A plain list of lines lies on the table beside them."
 ]
 },
 "nar": "Welcome back. In the last lesson you saw what a KPC survey measures, and why a census lets you use a small sample.\nThis lesson is practical. It has three parts. First, you will decide which mothers must be asked for each indicator. Second, you will learn to draw a sample from your census list, by hand if need be. Third, you will see how to build a questionnaire that is short enough to be answered well.\nYou will need paper and a pencil."

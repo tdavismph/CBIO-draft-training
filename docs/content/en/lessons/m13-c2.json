@@ -21,9 +21,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m13-c2.jpg",
+"Inside a simple room, Esther sits close beside a sad mother with a gentle hand on her shoulder. An older woman sits with them. The mood is quiet and caring."
 ]
 },
 "cap": "When a family has lost a child or a mother.",

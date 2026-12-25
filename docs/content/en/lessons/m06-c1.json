@@ -19,9 +19,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m06-c1.jpg",
+"Esther greets Daudi respectfully at the door of his house, with a small bow of the head. Daudi smiles and welcomes her."
 ]
 },
 "cap": "Entering a home with respect.",

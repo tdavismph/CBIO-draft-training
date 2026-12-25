@@ -29,9 +29,10 @@
 "Finding what breaks down locally: the four delays"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m16-l1.jpg",
+"At dusk, a pregnant woman stands outside her house with her husband and her mother-in-law. A long path leads from the house to a small health center far away, with one lit window."
 ]
 },
 "nar": "Welcome to Module 16. This is an optional module on community birthing centers, for managers, nurses and supervisors. CHWs have one lesson of their own.\nA community birthing center is the second \"plus\" in CBIO plus. It is a place close to the community where women can give birth with skilled and respectful care, and from which a woman in danger can be sent on quickly.\nThe module follows five lessons proposed by Ira Stollak. It does not teach how to deliver a baby. It teaches how to understand why mothers and newborns die where you work, and how to plan a local answer with the community.\nThis first lesson defines the deaths we want to prevent, names their main causes, and shows how to find what breaks down locally."

@@ -30,9 +30,10 @@
 "A handover plan"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m19-l1.jpg",
+"Grace hands a thick folder to Samuel. Esther, Mary and Joyce stand beside them. Everyone looks pleased."
 ]
 },
 "nar": "Welcome to Module 19. This module is for managers.\nEvery project has a last day. The families will still be there the day after, with new pregnancies and new babies.\nA manager in Kenya put it this way. We need to involve the government, because we might not be there for ever, and they need to continue with this.\nThis module has two lessons. This one is about what should go on after the project, who will carry each part, and how to plan the handover to the Ministry of Health. The second covers the protection of household data and the final evaluation.\nOne idea runs through this lesson. Handover is not something done in the last three months. It begins in the first."

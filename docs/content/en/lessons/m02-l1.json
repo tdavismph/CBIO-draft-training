@@ -31,9 +31,10 @@
 "Three levels of result"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m02-l1.jpg",
+"Grace and Joyce stand in a simple office and look at a large wall chart that shows one plain line going down from left to right. Through the window, children play in the village."
 ]
 },
 "nar": "Welcome back. In Module 1 you learned what CBIO+ is: every household known and visited, results measured, and two additions, Care Groups and community birthing centers. You compared it with programs that wait for patients and report only services.\nA manager who proposes this approach will be asked a fair question. Does it work? This module gives the evidence. In this lesson you will see what projects found when they measured. In the next lesson you will learn how to judge such evidence, because not every fall in deaths is caused by a program.\nI will give you figures from named projects. Each one comes from a published paper or report, listed in the source notes for this lesson. Where two sources disagree, the source notes say so."

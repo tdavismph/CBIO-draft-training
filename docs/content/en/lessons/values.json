@@ -25,9 +25,10 @@
 "What they ask of you"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"heart"
+"img/scenes/values.jpg",
+"Sunrise over the village. Men, women and children of all ages walk together along the red path toward the large shade tree."
 ]
 },
 "nar": "Welcome. This lesson is optional, and nothing in it is scored.\nCBIO plus is usually taught as a set of procedures: a census of every household, a schedule of home visits, a register of births and deaths, a review of each death, Care Groups, a birthing center. Each one takes staff time. Each one can be cut when a budget tightens.\nPrograms keep them when the people who run the program hold the convictions that produced them. A manager who believes that the families who never come to the clinic are the program's responsibility will protect the census. A manager who sees the census as a donor's requirement will let it lapse.\nThis lesson states those convictions. It follows an essay by Tom Davis, which names seven values built into the method."

@@ -27,9 +27,10 @@
 "Choosing for your area"
 ],
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m16-l4.jpg",
+"A small, neat house for births, newly built of earth bricks with a tin roof. A group of villagers who built it stand proudly in front of it. Daudi is among them."
 ]
 },
 "nar": "Welcome back. You have assessed your area. Now comes the question Ira Stollak puts this way: if we are going to fix this, what are the options?\nThere are two main models. In one, communities build and own a birthing center of their own, as in the highlands of Guatemala. In the other, an existing Ministry of Health clinic is upgraded, in its building and in the way it works, as in Kisii County in Kenya.\nThis lesson sets out what the two have in common, how they differ, and how to choose between them for a described area."

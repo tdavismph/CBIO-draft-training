@@ -18,9 +18,10 @@
 "sec": "intro",
 "title": "Welcome",
 "visual": {
-"type": "icon",
+"type": "pic",
 "args": [
-"guide"
+"img/scenes/m01-c1.jpg",
+"Esther walks toward a house with her shoulder bag and waves. A mother and two children wave back from the door. Other houses stand along the same path."
 ]
 },
 "cap": "Welcome. Listen, then tap.",
