@@ -207,7 +207,7 @@ W: What if a community has no health committee? || Help the community form one, 
 == check | Knowledge check
 draw: 5
 N: Answer five questions. You need four correct to pass. If you try again, you will see different questions.
-MATCH[4.1]: Match each role to its main work.
+MATCH[4.1]: Which role does each kind of work?
 Community Health Worker => Makes the scheduled home visits and keeps the registers
 Care Group Volunteer => Passes one lesson at a time to nearby households and reports pregnancies, births and deaths
 Supervisor => Works mostly in the field, watching work with a checklist and giving feedback

@@ -293,7 +293,7 @@ Help the community form one, with members the community chooses. Ask that one me
 
 Answer five questions. You need four correct to pass. If you try again, you will see different questions.
 
-**Exercise 1. Matching pairs (competency 4.1).** Match each role to its main work.
+**Exercise 1. Matching pairs (competency 4.1).** Which role does each kind of work?
 
 - Community Health Worker  =  Makes the scheduled home visits and keeps the registers
 - Care Group Volunteer  =  Passes one lesson at a time to nearby households and reports pregnancies, births and deaths

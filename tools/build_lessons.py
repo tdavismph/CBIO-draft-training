@@ -324,6 +324,12 @@ def parse_lesson(path):
             pos = [nar.find(_n(o_["t"])) for o_ in a_["opts"]]
             if all(p_ >= 0 for p_ in pos) and len(set(pos)) == len(pos):
                 a_["fixed"] = sorted(range(len(pos)), key=lambda k: pos[k])
+    seen = set()
+    for sl in L["slides"]:
+        for a_ in sl.get("acts", []):
+            if a_["q"] in seen:
+                raise SrcError("%s %s: two exercises in this lesson have the same heading: %s" % (lid, sl["id"], a_["q"]))
+            seen.add(a_["q"])
     # the opening scene of the lesson, when its picture has been made (tools/build_scenes.py)
     if L["slides"] and os.path.exists(os.path.join(ROOT, "docs/img/scenes", lid + ".jpg")):
         L["slides"][0]["visual"] = {"type": "pic", "args": ["img/scenes/%s.jpg" % lid, SCENE_TEXT.get(lid, "")]}
