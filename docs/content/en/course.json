@@ -3108,7 +3108,8 @@
 "regQ": "How does your project keep its records?",
 "regQNote": "Some lessons teach the census, the map and the records in two ways. You see the way your project uses. You can change this later in Settings.",
 "regYes": "On a phone or tablet, in the CBIO-MCH-Register",
-"regNo": "On paper forms and a paper map"
+"regNo": "On paper forms and a paper map",
+"lessonOf": "Lesson {0} of {1}"
 },
 "values": {
 "id": "values",
@@ -6462,5 +6463,5 @@
 ]
 }
 },
-"version": "ef67611112"
+"version": "ab25981637"
 }
