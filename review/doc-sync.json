@@ -1,0 +1,158 @@
+{
+ "about": "State of the daily check of the shared review document. Read review/SYNC.md before changing this file.",
+ "doc": {
+  "id": "a16a9bd7-aff8-4acd-a0e5-ee3bdc232152",
+  "url": "https://claude.ai/artifact/Lw5ZXF6uN9PiEoQDXU8uNy",
+  "name": "CBIO+ course: full text for review"
+ },
+ "last_check": "2026-12-25 (set up; no daily check has run yet)",
+ "comments_after_seq": 0,
+ "tabs": [
+  {
+   "text": null,
+   "name": "How to use this document",
+   "tab": "99e7d1f2-6c2d",
+   "node": "4fdef800-cee9",
+   "rev": 5,
+   "note": "The daily check writes under the heading 'Where editing stands' here (heading block mv647d823j6.2161, fixed explanation mv647d823j6.2182, status paragraph first written as mv647d823j6.2396). Replace only the status text that follows the explanation, up to the next heading. Edits by people to this tab are reported, not applied."
+  },
+  {
+   "text": "01-what-cbio-is",
+   "tab": "7ac4da50-44d1",
+   "node": "c6252ed7-922d",
+   "rev": 1
+  },
+  {
+   "text": "02-the-evidence",
+   "tab": "75db946f-abf6",
+   "node": "8569484d-199a",
+   "rev": 1
+  },
+  {
+   "text": "03-fit-needs-and-phasing",
+   "tab": "766a581c-124e",
+   "node": "4f4d100f-763a",
+   "rev": 1
+  },
+  {
+   "text": "04-staffing",
+   "tab": "88eaf6bd-5a7d",
+   "node": "4956ad12-e940",
+   "rev": 4
+  },
+  {
+   "text": "05-budgeting",
+   "tab": "95a6a24c-15e6",
+   "node": "8c7ac975-b8b2",
+   "rev": 7
+  },
+  {
+   "text": "06-community-entry",
+   "tab": "359ccecd-e2b3",
+   "node": "c446ca5c-7f28",
+   "rev": 1
+  },
+  {
+   "text": "07-mapping-and-census",
+   "tab": "92937453-618c",
+   "node": "4e833e01-533e",
+   "rev": 1
+  },
+  {
+   "text": "08-baseline-mortality",
+   "tab": "516a4a09-47c1",
+   "node": "e079bad3-edb5",
+   "rev": 1
+  },
+  {
+   "text": "09-interventions-and-plan",
+   "tab": "7e671ac7-28e6",
+   "node": "d7b37ca7-990d",
+   "rev": 1
+  },
+  {
+   "text": "10-kpc-survey",
+   "tab": "6a66c5b5-833e",
+   "node": "f9608003-23bf",
+   "rev": 1
+  },
+  {
+   "text": "11-barrier-analysis",
+   "tab": "815864e3-9501",
+   "node": "7126f1d4-c881",
+   "rev": 1
+  },
+  {
+   "text": "12-positive-deviance-inquiry",
+   "tab": "c9f87546-a5de",
+   "node": "0bf186f6-013e",
+   "rev": 1
+  },
+  {
+   "text": "13-vital-events",
+   "tab": "a5e9dc36-2dea",
+   "node": "17ddaf99-5774",
+   "rev": 1
+  },
+  {
+   "text": "14-home-visits",
+   "tab": "4a9db5f0-5b87",
+   "node": "20d1cc22-2a79",
+   "rev": 1
+  },
+  {
+   "text": "15-care-groups",
+   "tab": "7f6e9b4f-b0b4",
+   "node": "094e867f-c45a",
+   "rev": 1
+  },
+  {
+   "text": "16-birthing-centers",
+   "tab": "99b0d1cb-c4b4",
+   "node": "b4dda42b-6db4",
+   "rev": 1
+  },
+  {
+   "text": "17-supervision",
+   "tab": "6f31e069-eee3",
+   "node": "d54d79a8-e96b",
+   "rev": 1
+  },
+  {
+   "text": "18-data-review",
+   "tab": "db90cbea-25d1",
+   "node": "459bc63a-27f2",
+   "rev": 1
+  },
+  {
+   "text": "19-sustainability",
+   "tab": "8c238954-c3f7",
+   "node": "7bc633d9-6650",
+   "rev": 1
+  },
+  {
+   "text": "20-final-assessment",
+   "tab": "40397923-275e",
+   "node": "b9ffd368-3e23",
+   "rev": 1
+  },
+  {
+   "text": "90-values",
+   "tab": "45cc0bbe-5b59",
+   "node": "222ea5a1-3531",
+   "rev": 1
+  },
+  {
+   "text": "91-clips",
+   "tab": "df865ea0-1409",
+   "node": "81816b70-c4a5",
+   "rev": 1
+  },
+  {
+   "text": "92-glossary",
+   "tab": "114725ad-8804",
+   "node": "cf3d340f-12d4",
+   "rev": 1
+  }
+ ]
+}
