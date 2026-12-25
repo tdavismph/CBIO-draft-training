@@ -231,6 +231,7 @@
 ],
 "q": "What is a community birthing center?",
 "why": "A community birthing center is a safe place close to the community where trained staff help women give birth.",
+"nar": "Second question. What is a community birthing center? Tap one answer.\nThe first answer is: a meeting of volunteers. The second answer is: a safe place near home to give birth, with trained staff. The third answer is: a list of every home.",
 "opts": [
 {
 "t": "A safe place near home to give birth, with trained staff",
@@ -247,6 +248,11 @@
 "ok": false,
 "icon": "map"
 }
+],
+"fixed": [
+1,
+0,
+2
 ]
 }
 ],

@@ -233,6 +233,7 @@
 ],
 "q": "How many things do you choose to do differently in a month?",
 "why": "One thing. Then look at your numbers again next month.",
+"nar": "Second question. How many things do you choose to do differently in a month? Tap one answer.\nThe first answer is: one thing. The second answer is: ten things.",
 "opts": [
 {
 "t": "One thing",
@@ -244,6 +245,10 @@
 "ok": false,
 "icon": "group"
 }
+],
+"fixed": [
+0,
+1
 ]
 }
 ],

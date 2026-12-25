@@ -69,5 +69,15 @@ N: Text shown only after the learner presses "See Faith content".
 // = Model answer                                                   | value | value |
 // - Rubric line
 // CHW answer buttons may carry a picture: + {house} Every home
+// CHW lessons: the voice must introduce every question. The slide's narration (N:) reads the first question and its answers.
+// Each further question on the same slide carries its own narration, written as N: lines inside the exercise, and gets its
+// own recording (<slide>-q<number>.mp3), played when the question before it is finished:
+//   MCQ[1.4]: What is a community birthing center?
+//   N: Second question. What is a community birthing center? Tap one answer.
+//   N: The first answer is: a meeting of volunteers. The second answer is: a safe place near home to give birth, with trained staff.
+//   - {group} A meeting of volunteers
+//   + {bed} A safe place near home to give birth, with trained staff
+// The answers appear on screen in the order the narration reads them, and the narration must use the words on the screen
+// (qa/check_items.py reports a difference).
 // Visuals (V:): icon | name ; steps | a ; b ; c ; cycle | a ; b ; c ; cascade | a ; b ; c ; bars | label=number ; label=number | unit ;
 //               compare | Left title: a, b || Right title: c, d ; formula | text ; scene | name

@@ -2861,6 +2861,11 @@ The first answer is: wait until next month. The second answer is: write it down 
 
 **Exercise 2. Multiple choice (competency 15.1).** How often does a Care Group meet?
 
+**Narration for exercise 2:**
+
+Second question. How often does a Care Group meet? Tap one answer.
+The first answer is: every two weeks. The second answer is: once a year.
+
 - **Correct:** Every two weeks
 - Wrong: Once a year
 
@@ -3105,6 +3110,11 @@ The first answer is: a second song. The second answer is: a long talk from you. 
 
 **Exercise 2. Multiple choice (competency 15.7).** What is step two?
 
+**Narration for exercise 2:**
+
+Second question. What is step two? Tap one answer.
+The first answer is: the story. The second answer is: who is here, and what happened?
+
 - **Correct:** Who is here, and what happened?
 - Wrong: The story
 
@@ -3344,6 +3354,11 @@ The first answer is: you have failed. The second answer is: write that you reach
 *Explanation:* Thank her, and ask which and why. Now you can help her reach them.
 
 **Exercise 2. Multiple choice (competency 15.13).** When you go with a volunteer, who leads the lesson?
+
+**Narration for exercise 2:**
+
+Second question. When you go with a volunteer, who leads the lesson? Tap one answer.
+The first answer is: you. The second answer is: the volunteer.
 
 - **Correct:** The volunteer
 - Wrong: You

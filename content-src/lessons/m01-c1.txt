@@ -102,6 +102,8 @@ MCQ[1.4]: What does a Care Group Volunteer do?
 ! A Care Group Volunteer learns a lesson in her group. Then she teaches it to the families near her, about 8 to 15 homes.
 
 MCQ[1.4]: What is a community birthing center?
+N: Second question. What is a community birthing center? Tap one answer.
+N: The first answer is: a meeting of volunteers. The second answer is: a safe place near home to give birth, with trained staff. The third answer is: a list of every home.
 + {bed} A safe place near home to give birth, with trained staff
 - {group} A meeting of volunteers
 - {map} A list of every home

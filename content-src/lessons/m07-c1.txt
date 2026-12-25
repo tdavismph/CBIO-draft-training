@@ -100,6 +100,8 @@ MCQ[7.2]: Two brothers live in one house. Each wife cooks for her own family. Ho
 - {book} No families
 ! They do not eat from the same pot. So they are two families, with the same house number and a different letter.
 MCQ[7.2]: What do you do before a number is put on a house?
+N: Second question. What do you do before a number is put on a house? Tap one answer.
+N: The first answer is: write a report. The second answer is: ask the family. The third answer is: nothing.
 + {handshake} Ask the family
 - {register} Write a report
 - {book} Nothing

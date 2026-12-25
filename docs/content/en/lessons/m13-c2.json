@@ -234,6 +234,7 @@
 ],
 "q": "A mother has died. Her new baby is alive. What do you do?",
 "why": "Tell your supervisor the same day. The baby needs extra help.",
+"nar": "Second question. A mother has died. Her new baby is alive. What do you do? Tap one answer.\nThe first answer is: wait for the monthly meeting. The second answer is: tell your supervisor the same day.",
 "opts": [
 {
 "t": "Tell your supervisor the same day",
@@ -245,6 +246,10 @@
 "ok": false,
 "icon": "calendar"
 }
+],
+"fixed": [
+1,
+0
 ]
 }
 ],

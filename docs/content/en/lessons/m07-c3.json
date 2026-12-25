@@ -232,6 +232,7 @@
 ],
 "q": "When do you check your answers?",
 "why": "Check before you save. The family is still there, so you can ask again.",
+"nar": "Second question. When do you check your answers? Tap one answer.\nThe first answer is: at the end of the month. The second answer is: never. The third answer is: before you save, while you are still at the door.",
 "opts": [
 {
 "t": "Before you save, while you are still at the door",
@@ -248,6 +249,11 @@
 "ok": false,
 "icon": "listen"
 }
+],
+"fixed": [
+1,
+2,
+0
 ]
 }
 ],

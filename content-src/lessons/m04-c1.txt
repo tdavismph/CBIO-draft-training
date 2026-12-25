@@ -129,6 +129,8 @@ MCQ[4.6]: Each month you write a report. Who do you give it to?
 - {book} Nobody
 ! You give your report to your supervisor. Your supervisor shares it with the manager.
 MCQ[4.6]: A family will not let you visit. Who in the community can help you?
+N: Second question. A family will not let you visit. Who in the community can help you? Tap one answer.
+N: The first answer is: the children of the family. The second answer is: a person passing on the road. The third answer is: the health committee.
 + {leader} The health committee
 - {baby} The children of the family
 - {road} A person passing on the road

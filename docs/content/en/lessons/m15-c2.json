@@ -233,6 +233,7 @@
 ],
 "q": "What is step two?",
 "why": "Mark who came. Ask about pregnancies, births and deaths, and about the last lesson.",
+"nar": "Second question. What is step two? Tap one answer.\nThe first answer is: the story. The second answer is: who is here, and what happened?",
 "opts": [
 {
 "t": "Who is here, and what happened?",
@@ -244,6 +245,10 @@
 "ok": false,
 "icon": "flipchart"
 }
+],
+"fixed": [
+1,
+0
 ]
 }
 ],

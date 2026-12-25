@@ -118,6 +118,12 @@ const table = rows => rows ? '<div class="tw"><table class="t"><thead><tr>' + ro
 const synth = window.speechSynthesis;
 function say(text) { try { if (!synth || !window.SpeechSynthesisUtterance) return; synth.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = LANG; u.rate = .92 * (+SET('rate') || 1); synth.speak(u); } catch (e) { } }
 function hush() { try { synth && synth.cancel(); } catch (e) { } }
+/* ---------- recorded narration of one question (CHW lessons). Where a slide has more than one question, each question
+   after the first has its own recording (<slide>-q<number>.mp3). It plays when the question before it is finished,
+   once the device voice has read that question's explanation, and again whenever the learner taps Listen. ---------- */
+let QCLIP = null, QT = 0;
+function stopClip() { clearTimeout(QT); if (QCLIP) { try { QCLIP.pause(); } catch (e) { } QCLIP = null; } }
+function afterSpeech(fn) { clearTimeout(QT); let n = 0; const tick = () => { n++; if (synth && (synth.speaking || synth.pending) && n < 75) QT = setTimeout(tick, 400); else fn(); }; QT = setTimeout(tick, 1200); }
 
 /* ---------- drag helper: pointer drag with tap alternative ---------- */
 function makeDraggable(item, onDrop, onTap) {
@@ -145,9 +151,13 @@ ACT.mcq = (a, cb, o = {}) => {
   let tries = 0, done = false;
   box.innerHTML = `<h3>${esc(a.q)}</h3>${o.chw ? `<button class="ghost spk" aria-label="${T('listenQ')}">&#128266; ${T('listenQ')}</button>` : ''}<p class="dir">${T(o.single ? 'dirMCQ1' : 'dirMCQ')}</p><div class="opts">${order.map(i => `<button class="opt" data-i="${i}">${a.opts[i].icon ? icon(a.opts[i].icon, 56) : ''}<span>${esc(a.opts[i].t)}</span></button>`).join('')}</div><div class="f"></div>`;
   cb({ pts: 0, max: 3, done: false });
-  if ($('.spk', box)) $('.spk', box).onclick = () => say(a.q + ' ' + order.map((i, n) => (n + 1) + '. ' + a.opts[i].t + '.').join(' '));
+  const readOut = () => a.nar || (a.q + ' ' + order.map((i, n) => (n + 1) + '. ' + a.opts[i].t + '.').join(' '));
+  // o.clip: the recording that introduces this question, if it has one. Without a recording the device voice reads the same words.
+  const hear = () => { stopClip(); if (o.quiet) o.quiet(); if (!o.clip) { say(readOut()); return; } hush(); const c = new Audio(o.clip); c.playbackRate = Math.min(1.5, Math.max(0.5, +SET('rate') || 1)); QCLIP = c; c.play().catch(() => { if (QCLIP === c) { QCLIP = null; say(readOut()); } }); };
+  if ($('.spk', box)) $('.spk', box).onclick = hear;
+  if (o.intro) o.intro(() => { if (!done && box.isConnected) hear(); });
   $$('.opt', box).forEach(b => b.onclick = () => {
-    if (done || b.classList.contains('no')) return; const op = a.opts[+b.dataset.i];
+    if (done || b.classList.contains('no')) return; const op = a.opts[+b.dataset.i]; if (o.chw) stopClip();
     if (op.ok) { done = true; const p = o.single ? 3 : 3 - tries; b.classList.add('ok'); $('.f', box).innerHTML = fb('ok', T('correct', p), a.why); cb({ pts: p, max: 3, done: true }); if (o.chw) say(a.why || ''); }
     else { tries++; b.classList.add('no'); if (tries >= maxTry) { done = true; $$('.opt', box).forEach(x => { if (a.opts[+x.dataset.i].ok) x.classList.add('fail'); }); $('.f', box).innerHTML = fb('fail', T('noPoints'), a.why); cb({ pts: 0, max: 3, done: true }); if (o.chw) say(a.why || ''); } else $('.f', box).innerHTML = fb('no', T('notRight', maxTry - tries), ''); }
   });
@@ -392,7 +402,7 @@ const LOGOS = [{ f: 'img/logo-cbioigh', w: 184, h: 96, k: 'logo1' }, { f: 'img/l
 const progBox = cls => { if (!ST.role || !C) return ''; const all = allMyLessons().filter(l => l.built), n = all.filter(l => passed(l.id)).length, pc = all.length ? Math.round(100 * n / all.length) : 0; return `<a class="prog ${cls || ''}" href="#/" title="${T('progTitle', n, all.length)}" aria-label="${T('progTitle', n, all.length)}">${pc}%</a>`; };
 const logoImg = (n, cls) => `<span class="logo ${cls || ''}"><img src="${LOGOS[n].f}.png" width="${LOGOS[n].w}" height="${LOGOS[n].h}" alt="${T(LOGOS[n].k)}"></span>`;
 function shell(inner, o = {}) {
-  hush(); CUR = null; SETHOOK = null; document.body.classList.toggle('chw', ST.role === 'C');
+  hush(); stopClip(); CUR = null; SETHOOK = null; document.body.classList.toggle('chw', ST.role === 'C');
   app().innerHTML = `${progBox('fix')}<div class="draft"><div class="wrap">${T('draftBanner')}</div></div><header class="top"><div class="wrap">${logoImg(0)}<h1>${T('appTitle')}</h1>${logoImg(1)}</div>${ST.role && !o.bare ? `<div class="wrap small" style="margin-top:8px"><a href="#/">${T('home')}</a><a href="#/materials">${T('materials')}</a><a href="#/glossary">${T('glossary')}</a><a href="#/clips">${T('clipsNav')}</a>${C.register ? `<a href="#/register">${T('regNav')}</a>` : ''}<a href="#/practice">${T('practiceNav')}</a><a href="#/cert">${T('certificate')}</a><a href="#/setup">${T('changeRole')}</a><a href="#/settings">${T('settings')}</a></div>` : `<div class="wrap small" style="margin-top:8px"><a href="#/settings">${T('settings')}</a></div>`}</header><main><div class="wrap" id="view">${inner}</div></main>`;
   window.scrollTo(0, 0);
 }
@@ -447,7 +457,7 @@ async function viewLesson(id, at) {
   const main = L.slides.filter(s => s.sec !== 'faith'), faith = L.slides.filter(s => s.sec === 'faith'), st = LS(id), chw = L.kind === 'chw';
   let i = Math.min(at != null ? at : (st.slide || 0), main.length - 1), audio = null;
   document.body.classList.toggle('chw', chw);
-  const stopAudio = () => { if (audio) { audio.pause(); audio = null; } hush(); };
+  const stopAudio = () => { if (audio) { audio.pause(); audio = null; } hush(); stopClip(); };
   function draw() {
     stopAudio(); const s = main[i]; st.slide = i; save(); history.replaceState(null, '', '#/lesson/' + id + '/' + i);
     const hasVis = !!(s.visual) && !chw;
@@ -464,7 +474,7 @@ async function viewLesson(id, at) {
     if ($('#gear')) $('#gear').onclick = openSettings;
     if (ha) {
       audio = new Audio('audio/' + LANG + '/' + id + '/' + s.id + '.mp3'); const pl = $('#pl'), lab = p => { pl.innerHTML = chw ? (p ? '&#10074;&#10074;' : '&#9654;') : T(p ? 'pause' : 'play'); };
-      pl.onclick = () => { if (audio.paused) audio.play().catch(() => { }); else audio.pause(); }; audio.onplay = () => lab(true); audio.onpause = () => lab(false); audio.onended = () => lab(false);
+      pl.onclick = () => { if (audio.paused) audio.play().catch(() => { }); else audio.pause(); }; audio.onplay = () => { stopClip(); lab(true); }; audio.onpause = () => lab(false); audio.onended = () => lab(false);
       $('#rp').onclick = () => { audio.currentTime = 0; audio.play().catch(() => { }); };
       CUR = audio; applyRate(); buildUp(audio, $('.vis', app()), s.nar);
       if (ST.set.played && SET('auto')) audio.play().catch(() => { });
@@ -476,7 +486,15 @@ async function viewLesson(id, at) {
     if (s.whatif) { host.appendChild(el('div', 'whatif', s.whatif.map(w => `<details><summary>${esc(w.q)}</summary><p>${esc(w.a)}</p></details>`).join(''))); if (chw) $$('.whatif details', host).forEach((d, k) => d.addEventListener('toggle', () => { if (d.open) say(s.whatif[k].q + ' ' + s.whatif[k].a); })); }
     if (s.links) host.appendChild(el('div', 'row', s.links.map(l => `<a class="btn" style="text-decoration:none;color:#fff;padding:12px 18px;border-radius:10px" target="_blank" rel="noopener" href="${esc(l.u)}">${esc(l.t)}</a>`).join('')));
     if (s.sec === 'check' && s.acts) drawCheck(host, s);
-    else (s.acts || []).filter(forRole).forEach((a, k) => host.appendChild(renderAct(a, r => { if (r.done) { st.pts[s.id + '_' + k] = [r.pts, r.max]; save(); } }, { chw, key: id + s.id + k })));
+    else {
+      // A question with its own narration (a.nar) is introduced by its recording as soon as the question before it is finished.
+      const intro = [];
+      (s.acts || []).filter(forRole).forEach((a, k) => {
+        const o = { chw, key: id + s.id + k };
+        if (chw && a.nar) { const f = s.id + '-q' + (s.acts.indexOf(a) + 1); o.clip = hasAud(f) ? 'audio/' + LANG + '/' + id + '/' + f + '.mp3' : ''; o.quiet = () => { if (audio) audio.pause(); }; o.intro = fn => { intro[k] = fn; }; }
+        host.appendChild(renderAct(a, r => { if (r.done) { st.pts[s.id + '_' + k] = [r.pts, r.max]; save(); if (intro[k + 1] && SET('auto')) afterSpeech(intro[k + 1]); } }, o));
+      });
+    }
     if (i === main.length - 1) { const rp = regPanel(id); if (rp) host.appendChild(rp); }
     if (s.sec === 'jobaid' && L.module) host.appendChild(el('div', 'row', `<a class="btn" style="text-decoration:none;color:#fff;padding:12px 18px;border-radius:10px" href="print/jobaid-m${String(L.module).padStart(2, '0')}.html">${T('jobaidOpen')}</a><a class="ghost" style="text-decoration:none;padding:11px 16px;border-radius:10px" href="print/study-m${String(L.module).padStart(2, '0')}.html">${T('studyOpen')}</a>`));
     if (i === main.length - 1 && faith.length) { const f = el('div', 'faith', `<button class="ghost" id="fbtn">${T('seeFaith')}</button> <span class="small muted">${T('faithNote')}</span><div id="fbody" hidden></div>`); host.appendChild(f); $('#fbtn').onclick = () => { $('#fbody').hidden = false; $('#fbody').innerHTML = faith.map(x => `<h3>${esc(x.title)}</h3><div class="subs">${esc(x.nar)}</div>`).join(''); }; }

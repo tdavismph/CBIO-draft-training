@@ -109,6 +109,8 @@ MCQ[7.7]: A family says no to the census. What do you tap?
 - {register} Census only
 ! Tap what the family really said. For a family that says no, nothing about them is recorded.
 MCQ[7.7]: When do you check your answers?
+N: Second question. When do you check your answers? Tap one answer.
+N: The first answer is: at the end of the month. The second answer is: never. The third answer is: before you save, while you are still at the door.
 + {house} Before you save, while you are still at the door
 - {calendar} At the end of the month
 - {listen} Never

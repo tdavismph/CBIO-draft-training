@@ -13,6 +13,8 @@ for m in C["modules"]:
             try:
                 L = json.load(open(p, encoding="utf8"))
                 ids = [s["id"] for s in L["slides"]]
+                # a question with its own narration has its own file: <slide>-q<number of the exercise>
+                ids += ["%s-q%d" % (s["id"], k) for s in L["slides"] for k, a_ in enumerate(s.get("acts", []), 1) if a_.get("nar")]
                 for a in l.get("audio", []):
                     n += 1
                     if a not in ids:

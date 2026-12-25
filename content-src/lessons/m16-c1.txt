@@ -111,6 +111,8 @@ MCQ[16.9]: A woman who is eight months pregnant has a very bad headache and swol
 - {water} Drink more water
 ! Go now. These are danger signs. Help them to leave, and tell your supervisor the same day.
 MCQ[16.6]: What do you do about the birth attendant in your village?
+N: Second question. What do you do about the birth attendant in your village? Tap one answer.
+N: The first answer is: tell her to stop. The second answer is: work with her, and ask her to bring women to the health center.
 + {handshake} Work with her, and ask her to bring women to the health center
 - {talk} Tell her to stop
 ! Work with her. Families trust her, and when she says "go", they go.

@@ -235,6 +235,7 @@
 ],
 "q": "Do you give medicine to a sick child?",
 "why": "You find the danger and help the family to go. The health facility gives the care.",
+"nar": "Second question. Do you give medicine to a sick child? Tap one answer.\nThe first answer is: no. You help the family get to the health facility. The second answer is: yes, always.",
 "opts": [
 {
 "t": "No. You help the family get to the health facility",
@@ -246,6 +247,10 @@
 "ok": false,
 "icon": "person"
 }
+],
+"fixed": [
+0,
+1
 ]
 }
 ],

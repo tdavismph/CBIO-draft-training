@@ -1917,6 +1917,11 @@ The first answer is: rest, and I will come back next week. The second answer is:
 
 **Exercise 2. Multiple choice (competency 16.6).** What do you do about the birth attendant in your village?
 
+**Narration for exercise 2:**
+
+Second question. What do you do about the birth attendant in your village? Tap one answer.
+The first answer is: tell her to stop. The second answer is: work with her, and ask her to bring women to the health center.
+
 - **Correct:** Work with her, and ask her to bring women to the health center
 - Wrong: Tell her to stop
 

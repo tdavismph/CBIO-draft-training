@@ -236,6 +236,7 @@
 ],
 "q": "Who often hears first about a new baby?",
 "why": "Volunteers live among the families. Ask them to tell you the same day.",
+"nar": "Second question. Who often hears first about a new baby? Tap one answer.\nThe first answer is: your volunteers, who live close to the families. The second answer is: the big hospital in the city.",
 "opts": [
 {
 "t": "Your volunteers, who live close to the families",
@@ -247,6 +248,10 @@
 "ok": false,
 "icon": "clinic"
 }
+],
+"fixed": [
+0,
+1
 ]
 }
 ],

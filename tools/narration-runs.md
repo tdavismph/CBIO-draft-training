@@ -24,6 +24,12 @@ Credits read at 20:20 UTC, after every run above except the last three had been 
 
 Final reading at the end of narration and clips: 357,876 of 610,000 used; 252,124 remain.
 
+## Runs on 25 December 2026 (sound repair)
+
+Flow `XihIvqlgG2xwvPSymUhd`, speech node `dodC8Zb0GeaBtq1YzbQf`, session `t5xRxs87NDuujPWvVI97`: the narration of the second question on 16 CHW slides (`s10-q2`, `s11-q2` or `s12-q2` in m01-c1, m04-c1, m06-c1, m07-c1 to c3, m13-c1, m13-c2, m14-c1 to c3, m15-c1 to c3, m16-c1, m18-c1). One take each, all fetched. Do not start it again. Credits used before: 364,358 of 610,000. After: 365,893 (1,535 for this run). 244,107 remain.
+
+The same day all 668 passage slides were cut again from the takes listed above (`narr_passage.py index`, then `fetch` with the saved status of every speech and transcript session in the table, and of Module 5: speech session `XeqhcpeuukwYRNqavOK9`, transcript session `eM6h6usexewAWZNX8Obp`). This read the old runs and started none.
+
 ## Picture runs already paid for (25 December 2026)
 
 Flow `ez7UQ6wgWH4PVGHPQgaC`: the 79 opening scenes of the lessons (`content-src/scenes.json`, `tools/build_scenes.py`). Started once on 25 December 2026. Do not start it again. Sessions: `O3fwXP16cY1UYQYfsckj`, `LimtjmIvu73lBzWqzOnf`, `qwxDA8iWfRZ3iCXYVm6c`, `ggkkInzHdVN4PUjQIbKc`. Estimate before the run: about 5,000 credits for all 79 at medium quality, 1280 by 720. The run finished on 25 December: all 79 pictures were made, collected and placed (4,972 credits). To collect the pictures, read the status of the four sessions into a file and run `python3 tools/build_scenes.py fetch <file>` and then `python3 tools/build_scenes.py place`.

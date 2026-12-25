@@ -102,6 +102,8 @@ MCQ[14.6]: The grandmother says: I give him water, as we always did. What do you
 - {road} Say nothing
 ! Thank her and explain. A baby needs only breast milk for six months. When she feels respected, she can become your helper.
 MCQ[14.6]: How many new things do you ask a family to try at one visit?
+N: Second question. How many new things do you ask a family to try at one visit? Tap one answer.
+N: The first answer is: five things. The second answer is: one small thing.
 + {sun} One small thing
 - {group} Five things
 ! One small thing. Then you ask about it at the next visit.

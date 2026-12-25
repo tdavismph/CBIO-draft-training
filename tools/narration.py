@@ -4,8 +4,8 @@
   python3 tools/narration.py todo <lesson> [--json]   print the text to narrate for each slide that has no audio file yet
   python3 tools/narration.py fetch <lesson> <status.json> [...]
                                                       read saved ElevenLabs run-status results, match each finished take to its
-                                                      slide by its text, download it, re-encode it (mono, 24 kHz, 32 kbps MP3)
-                                                      to docs/audio/en/<lesson>/<slide>.mp3 and record it in the manifest
+                                                      slide by its text, download it, bring it to the course loudness, re-encode it
+                                                      (mono, 24 kHz, 32 kbps MP3) to docs/audio/en/<lesson>/<slide>.mp3 and record it in the manifest
   python3 tools/narration.py report                   list lessons with and without audio
 
 One audio file per slide. One take per slide. The manifest (docs/audio/en/manifest.json) holds the script text and date for each file.
@@ -32,9 +32,60 @@ def norm(t):
     return re.sub(r"[^a-z0-9]+", "", t.lower())
 
 
+# Every recording is brought to one loudness before it is saved, because the voice service returns takes at very
+# different levels (measured on 25 December 2026: from -42 to -20 LUFS). -18 LUFS is a common level for mono speech.
+TARGET_LUFS, PEAK_LIMIT, TOLERANCE = -18.0, 0.84, 1.0   # the limit is about -1.5 dB below full scale
+
+
+def loudness(path):
+    """Integrated loudness of an audio file in LUFS (EBU R 128), or None if it is silent or too short to measure."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True)
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+    v = float(m[-1]) if m else None
+    return None if v is None or v <= -69 else v
+
+
+def encode(src, out, t0=None, t1=None):
+    """Save src (or the part of it from t0 to t1 seconds) as the course's audio format: mono, 24 kHz, 32 kbps MP3, at
+    TARGET_LUFS. Returns the loudness of the saved sound, or None if the sound is silent (nothing is saved then)."""
+    tmp1, tmp2 = out + ".a.wav", out + ".b.wav"
+    try:
+        pre = []
+        if t0 is not None:
+            d = t1 - t0
+            # atrim and asetpts first, so that the fades count time from the start of the cut and not from the start of the take
+            pre = ["atrim=start=%.3f:end=%.3f" % (t0, t1), "asetpts=PTS-STARTPTS", "afade=t=in:d=0.03", "afade=t=out:st=%.3f:d=0.05" % max(0, d - 0.05)]
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src] + (["-af", ",".join(pre)] if pre else []) + ["-ac", "1", "-ar", "24000", "-c:a", "pcm_f32le", tmp1], check=True)
+        lu = loudness(tmp1)
+        if lu is None:
+            return None
+        gain, got = TARGET_LUFS - lu, None
+        for _ in range(3):  # the limiter takes a little loudness away where it acts, so measure and correct
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp1, "-af", "volume=%.2fdB,alimiter=limit=%.3f:attack=5:release=50:level=false" % (gain, PEAK_LIMIT), "-c:a", "pcm_f32le", tmp2], check=True)
+            got = loudness(tmp2)
+            if got is None or abs(got - TARGET_LUFS) <= 0.3:
+                break
+            gain += TARGET_LUFS - got
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp2, "-ac", "1", "-ar", "24000", "-c:a", "libmp3lame", "-b:a", "32k", out], check=True)
+        return got
+    finally:
+        for f in (tmp1, tmp2):
+            if os.path.exists(f):
+                os.remove(f)
+
+
 def slides(lid):
+    """Every script of a lesson with the name of its file: the narration of each slide (s05), and the narration that
+    introduces an exercise where the exercise has its own (s10-q2 is the second exercise on slide 10)."""
     L = json.load(open(os.path.join(LES, lid + ".json"), encoding="utf8"))
-    return [(s["id"], say(s["nar"])) for s in L["slides"] if s.get("nar")]
+    out = []
+    for s in L["slides"]:
+        if s.get("nar"):
+            out.append((s["id"], say(s["nar"])))
+        for k, a in enumerate(s.get("acts", []), 1):
+            if a.get("nar"):
+                out.append(("%s-q%d" % (s["id"], k), say(a["nar"])))
+    return out
 
 
 def manifest():
@@ -99,9 +150,12 @@ def fetch(lid, files):
         if r.returncode != 0 or os.path.getsize(tmp) < 2000:
             print("DOWNLOAD FAILED", lid, sid)
             continue
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-ac", "1", "-ar", "24000", "-b:a", "32k", out], check=True)
+        lu = encode(tmp, out)
+        if lu is None:
+            print("SILENT TAKE, not saved", lid, sid)
+            continue
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip() or 0)
-        man["files"]["%s/%s.mp3" % (lid, sid)] = {"text": t, "characters": len(t), "seconds": round(dur, 1), "date": datetime.date.today().isoformat(), "take": 1}
+        man["files"]["%s/%s.mp3" % (lid, sid)] = {"text": t, "characters": len(t), "seconds": round(dur, 1), "date": datetime.date.today().isoformat(), "take": 1, "lufs": round(lu, 1)}
         done += 1
         print("saved %s/%s.mp3  %.0f s  %d KB" % (lid, sid, dur, os.path.getsize(out) // 1024))
     json.dump(man, open(MAN, "w", encoding="utf8"), ensure_ascii=False, indent=1)

@@ -1043,6 +1043,11 @@ The first answer is: she teaches the families near her home. The second answer i
 
 **Exercise 2. Multiple choice (competency 1.4).** What is a community birthing center?
 
+**Narration for exercise 2:**
+
+Second question. What is a community birthing center? Tap one answer.
+The first answer is: a meeting of volunteers. The second answer is: a safe place near home to give birth, with trained staff. The third answer is: a list of every home.
+
 - **Correct:** A safe place near home to give birth, with trained staff
 - Wrong: A meeting of volunteers
 - Wrong: A list of every home

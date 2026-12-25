@@ -277,6 +277,7 @@
 ],
 "q": "A family tells you something private. Who may you tell?",
 "why": "Keep what you hear to yourself. Share it only with your supervisor, when the work needs it.",
+"nar": "Second question. A family tells you something private. Who may you tell? Tap one answer.\nThe first answer is: only your supervisor, for the work. The second answer is: the neighbors. The third answer is: everyone at the market.",
 "opts": [
 {
 "t": "Only your supervisor, for the work",
@@ -293,6 +294,11 @@
 "ok": false,
 "icon": "group"
 }
+],
+"fixed": [
+0,
+1,
+2
 ]
 }
 ],

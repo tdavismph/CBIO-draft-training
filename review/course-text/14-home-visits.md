@@ -888,6 +888,11 @@ The first answer is: tell her that her ways are wrong. The second answer is: say
 
 **Exercise 2. Multiple choice (competency 14.6).** How many new things do you ask a family to try at one visit?
 
+**Narration for exercise 2:**
+
+Second question. How many new things do you ask a family to try at one visit? Tap one answer.
+The first answer is: five things. The second answer is: one small thing.
+
 - **Correct:** One small thing
 - Wrong: Five things
 
@@ -1160,6 +1165,11 @@ The first answer is: agree, and leave. The second answer is: write it down, and 
 
 **Exercise 2. Multiple choice (competency 14.5).** Do you give medicine to a sick child?
 
+**Narration for exercise 2:**
+
+Second question. Do you give medicine to a sick child? Tap one answer.
+The first answer is: no. You help the family get to the health facility. The second answer is: yes, always.
+
 - **Correct:** No. You help the family get to the health facility
 - Wrong: Yes, always
 
@@ -1409,6 +1419,11 @@ The first answer is: a visit at nine months that is due this week. The second an
 *Explanation:* Fits are a danger sign. Go now. Next, find out about the child you sent to the health facility.
 
 **Exercise 2. Multiple choice (competency 14.3).** Which homes are easy to leave for another day, but often need you most?
+
+**Narration for exercise 2:**
+
+Second question. Which homes are easy to leave for another day, but often need you most? Tap one answer.
+The first answer is: the homes next to yours. The second answer is: the homes that are far away.
 
 - **Correct:** The homes that are far away
 - Wrong: The homes next to yours

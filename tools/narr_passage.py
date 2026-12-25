@@ -12,6 +12,9 @@ not a check that the voice read what was written.
                                                          match each take to its passage, align the transcript with the script,
                                                          cut at the slide boundaries, save docs/audio/en/<lesson>/<slide>.mp3,
                                                          and record each file in the manifest
+  python3 tools/narr_passage.py index                    rebuild the list of passages from the manifest, to cut takes again:
+                                                         delete the slide files of those passages, then run fetch with the
+                                                         saved status of the old speech and transcription runs (no credits)
 """
 import json, os, re, sys, hashlib, subprocess, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -56,6 +59,18 @@ def prep(lids):
     json.dump(idx, open(IDX, "w", encoding="utf8"), ensure_ascii=False, indent=1)
     print("%d passages, %d characters (about %d credits)" % (len(items), tot, tot // 2))
     print(json.dumps(items))
+
+
+def index_from_manifest():
+    """Rebuild .narr/passages/index.json from the manifest, so that takes already paid for can be cut again (fetch)."""
+    os.makedirs(PDIR, exist_ok=True)
+    man, idx = N.manifest(), {}
+    for key, e in sorted(man["files"].items()):
+        if e.get("passage"):
+            lid, f = key.split("/")
+            idx.setdefault(e["passage"], {"lesson": lid, "pieces": []})["pieces"].append({"slide": f[:-4], "text": e["text"]})
+    json.dump(idx, open(IDX, "w", encoding="utf8"), ensure_ascii=False, indent=1)
+    print("%d passages, %d slides in the index" % (len(idx), sum(len(v["pieces"]) for v in idx.values())))
 
 
 def sent(files):
@@ -108,7 +123,7 @@ def fetch(files):
             print("no transcript yet for %s" % name); continue
         W = t.get("words") or []
         if t.get("words_truncated") or len(W) < t.get("word_count", 0):
-            W = json.loads(urllib.request.urlopen(t["words_download_url"]).read().decode("utf8"))
+            W = json.loads(subprocess.run(["curl", "-sS", "-L", "--fail", t["words_download_url"]], capture_output=True, check=True).stdout.decode("utf8"))
             W = W.get("words", W) if isinstance(W, dict) else W
         W = [w for w in W if w.get("type", "word") == "word" and tok(w["text"])]
         heard = [tok(w["text"])[0] for w in W]
@@ -148,10 +163,17 @@ def fetch(files):
                 t0 = max((W[a - 1]["end"] + W[a]["start"]) / 2, W[a]["start"] - 0.2)
             t1 = total if b == len(W) else min((W[b - 1]["end"] + W[b]["start"]) / 2, W[b - 1]["end"] + 0.5)
             out = os.path.join(N.AUD, lid, p["slide"] + ".mp3"); d = t1 - t0
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ss", "%.3f" % t0, "-to", "%.3f" % t1,
-                            "-af", "afade=t=in:d=0.03,afade=t=out:st=%.3f:d=0.05" % max(0, d - 0.05), "-ac", "1", "-ar", "24000", "-b:a", "32k", out], check=True)
+            # Until 25 December 2026 this cut was made with "-ss" and "-to" after the input and a fade-out timed from the start
+            # of the cut. ffmpeg timed that fade from the start of the whole take, so every slide after the first in a passage
+            # was silent from the moment the take had run for as long as that slide lasts (528 of 668 files). N.encode cuts
+            # first and fades after, and brings each slide to the course loudness.
+            lu = N.encode(src, out, t0, t1)
+            if lu is None:
+                print("SILENT after cutting, not saved: %s %s" % (lid, p["slide"])); continue
             dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip() or 0)
-            man["files"]["%s/%s.mp3" % (lid, p["slide"])] = {"text": p["text"], "characters": len(p["text"]), "seconds": round(dur, 1), "date": datetime.date.today().isoformat(), "take": 1, "passage": name}
+            prev = man["files"].get("%s/%s.mp3" % (lid, p["slide"]), {})
+            man["files"]["%s/%s.mp3" % (lid, p["slide"])] = {"text": p["text"], "characters": len(p["text"]), "seconds": round(dur, 1), "date": prev.get("date") or datetime.date.today().isoformat(), "take": 1, "passage": name, "lufs": round(lu, 1)}
+            if prev.get("date"): man["files"]["%s/%s.mp3" % (lid, p["slide"])]["cut_again"] = datetime.date.today().isoformat()
             if gap is not None: man["files"]["%s/%s.mp3" % (lid, p["slide"])]["pause_at_cut"] = round(gap, 2)
             saved += 1
     json.dump(man, open(N.MAN, "w", encoding="utf8"), ensure_ascii=False, indent=1)
@@ -169,4 +191,5 @@ if __name__ == "__main__":
     if a and a[0] == "prep": prep(a[1:])
     elif a and a[0] == "sent": sent(a[1:])
     elif a and a[0] == "fetch": fetch(a[1:])
+    elif a and a[0] == "index": index_from_manifest()
     else: print(__doc__)

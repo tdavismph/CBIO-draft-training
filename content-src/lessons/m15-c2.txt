@@ -109,6 +109,8 @@ MCQ[15.12]: Your meeting is running late. Which step must you still do before th
 - {sun} A second song
 ! Each volunteer practises. In two weeks she must teach it alone.
 MCQ[15.7]: What is step two?
+N: Second question. What is step two? Tap one answer.
+N: The first answer is: the story. The second answer is: who is here, and what happened?
 + {register} Who is here, and what happened?
 - {flipchart} The story
 ! Mark who came. Ask about pregnancies, births and deaths, and about the last lesson.

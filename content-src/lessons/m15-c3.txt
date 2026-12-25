@@ -106,6 +106,8 @@ MCQ[15.13]: A volunteer tells you she did not reach three of her neighbors. What
 - {register} Write that you reached them all
 ! Thank her, and ask which and why. Now you can help her reach them.
 MCQ[15.13]: When you go with a volunteer, who leads the lesson?
+N: Second question. When you go with a volunteer, who leads the lesson? Tap one answer.
+N: The first answer is: you. The second answer is: the volunteer.
 + {volunteer} The volunteer
 - {guide} You
 ! She leads. You sit to one side, watch, and help her afterward.

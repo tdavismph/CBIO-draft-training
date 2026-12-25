@@ -990,6 +990,11 @@ The first answer is: your supervisor. The second answer is: a neighbor. The thir
 
 **Exercise 2. Multiple choice (competency 4.6).** A family will not let you visit. Who in the community can help you?
 
+**Narration for exercise 2:**
+
+Second question. A family will not let you visit. Who in the community can help you? Tap one answer.
+The first answer is: the children of the family. The second answer is: a person passing on the road. The third answer is: the health committee.
+
 - **Correct:** The health committee
 - Wrong: The children of the family
 - Wrong: A person passing on the road

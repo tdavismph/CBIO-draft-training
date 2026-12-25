@@ -974,6 +974,11 @@ The first answer is: stop visiting the far homes. The second answer is: write th
 
 **Exercise 2. Multiple choice (competency 18.7).** How many things do you choose to do differently in a month?
 
+**Narration for exercise 2:**
+
+Second question. How many things do you choose to do differently in a month? Tap one answer.
+The first answer is: one thing. The second answer is: ten things.
+
 - **Correct:** One thing
 - Wrong: Ten things
 

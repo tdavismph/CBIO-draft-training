@@ -45,7 +45,7 @@ Recorded narration: **79 of 79 lessons**.
 - Without recorded audio (the text is shown, and a button reads it with the device's own voice): none.
 <!-- narration:end -->
 
-Narration followed the order in the brief: Level 1, every CHW lesson, Level 2 in module order, then Level 3. The recordings run to about 15.7 hours in 1,026 files. When narration and the clips were finished, 357,876 of the account's 610,000 ElevenLabs credits had been used and 252,124 remained, so the limit of 50,000 was not reached.
+Narration followed the order in the brief: Level 1, every CHW lesson, Level 2 in module order, then Level 3. The recordings run to about 15.8 hours in 1,042 files (1,026 slides and, since 25 December, 16 questions in CHW lessons that have their own recording). When narration and the clips were finished, 357,876 of the account's 610,000 ElevenLabs credits had been used and 252,124 remained, so the limit of 50,000 was not reached.
 
 No person has listened to the recorded voice, since the build environment cannot play audio. From Module 5 on, manager lessons were recorded in passages of two to five slides and cut into one file per slide in the pause between slides (`DECISIONS.md`, entry 37). The cut points come from word timings supplied by the speech service. The length of the pause at each cut is recorded in the manifest (`pause_at_cut`), so the shortest can be listened to first. No recording has been checked against its script by ear or by an independent transcript.
 
@@ -65,6 +65,18 @@ Asked for by the project lead after the first draft was delivered. Each item has
 | Diagrams redesigned, and built up in time with the voice | player | `qa/check_buildup.mjs` (232 diagrams) |
 | A drawn opening scene on the first slide of every lesson (79), and five counselling pictures from the Register in two CHW lessons | `docs/img/scenes/`, `docs/img/cp/`; `content-src/scenes.json` | Each picture looked at on a sheet of small copies, not at full size |
 | All the words of the course written out for review, one file for each module | `review/course-text/` (made by `tools/export_text.py`) | Generated from the built lessons |
+
+## Sound repaired on 25 December 2026
+
+The project lead reported that the narrator skipped the second question on a slide and that the volume fell from slide to slide. Entries 56 to 58 of `DECISIONS.md` give the detail.
+
+| Fault found | What was done | Checked how |
+|---|---|---|
+| In 16 CHW slides with two questions, the voice read only the first | Each second question has its own narration and recording (`<slide>-q2.mp3`), played when the first question is finished and by its Listen button | `qa/check_qnarr.mjs` in headless Chrome (16 of 16); `qa/check_items.py` now fails a CHW question with no narration |
+| 528 of the 668 recordings cut from passages (manager lessons, Modules 5 to 20, and the values lesson) were silent, wholly or from part way | All 668 were cut again from the same takes with the cutting command corrected. No credits were used | Every file measured: none silent, none falls silent before its end; each new file has the length of the old one to within 0.03 seconds |
+| Takes came back from the voice service at levels from -42 to -20 LUFS, and shots within a clip from -37 to -21 | Every recording, and each shot of the eight clips, was brought to about -18 LUFS with a peak limiter. New recordings are levelled when fetched | `python3 tools/narr_loudness.py --check`: 1,042 files between -18.7 and -18.2 LUFS |
+
+Still true: no person has listened to the sound. These checks measure level and silence. They do not tell whether the voice read the right words or how it sounds.
 
 ## What was not built
 

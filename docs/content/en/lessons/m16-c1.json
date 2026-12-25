@@ -236,6 +236,7 @@
 ],
 "q": "What do you do about the birth attendant in your village?",
 "why": "Work with her. Families trust her, and when she says \"go\", they go.",
+"nar": "Second question. What do you do about the birth attendant in your village? Tap one answer.\nThe first answer is: tell her to stop. The second answer is: work with her, and ask her to bring women to the health center.",
 "opts": [
 {
 "t": "Work with her, and ask her to bring women to the health center",
@@ -247,6 +248,10 @@
 "ok": false,
 "icon": "talk"
 }
+],
+"fixed": [
+1,
+0
 ]
 }
 ],

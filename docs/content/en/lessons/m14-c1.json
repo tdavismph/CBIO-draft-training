@@ -236,6 +236,7 @@
 ],
 "q": "How many new things do you ask a family to try at one visit?",
 "why": "One small thing. Then you ask about it at the next visit.",
+"nar": "Second question. How many new things do you ask a family to try at one visit? Tap one answer.\nThe first answer is: five things. The second answer is: one small thing.",
 "opts": [
 {
 "t": "One small thing",
@@ -247,6 +248,10 @@
 "ok": false,
 "icon": "group"
 }
+],
+"fixed": [
+1,
+0
 ]
 }
 ],

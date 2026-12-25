@@ -234,6 +234,7 @@
 ],
 "q": "A cousin is staying with the family for two weeks. Do you write the cousin in the count?",
 "why": "We count the people who live in the home. A person who is only visiting is not counted. If the visitor is sick, we still help.",
+"nar": "Second question. A cousin is staying with the family for two weeks. Do you write the cousin in the count? Tap one answer.\nThe first answer is: yes, everyone in the house today. The second answer is: no, the cousin is a visitor.",
 "opts": [
 {
 "t": "No, the cousin is a visitor",
@@ -245,6 +246,10 @@
 "ok": false,
 "icon": "book"
 }
+],
+"fixed": [
+1,
+0
 ]
 }
 ],

@@ -235,6 +235,7 @@
 ],
 "q": "Which homes are easy to leave for another day, but often need you most?",
 "why": "Do not choose by which homes are near. Choose by who needs you most.",
+"nar": "Second question. Which homes are easy to leave for another day, but often need you most? Tap one answer.\nThe first answer is: the homes next to yours. The second answer is: the homes that are far away.",
 "opts": [
 {
 "t": "The homes that are far away",
@@ -246,6 +247,10 @@
 "ok": false,
 "icon": "houses"
 }
+],
+"fixed": [
+1,
+0
 ]
 }
 ],

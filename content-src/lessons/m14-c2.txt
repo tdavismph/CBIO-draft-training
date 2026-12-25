@@ -123,6 +123,8 @@ MCQ[14.5]: You find a danger sign. The family says: we will go tomorrow. What do
 - {register} Write it down, and go to your next visit
 ! Tomorrow may be too late. Find out what is stopping them, and help.
 MCQ[14.5]: Do you give medicine to a sick child?
+N: Second question. Do you give medicine to a sick child? Tap one answer.
+N: The first answer is: no. You help the family get to the health facility. The second answer is: yes, always.
 + {clinic} No. You help the family get to the health facility
 - {person} Yes, always
 ! You find the danger and help the family to go. The health facility gives the care.

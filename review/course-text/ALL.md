@@ -1045,6 +1045,11 @@ The first answer is: she teaches the families near her home. The second answer i
 
 **Exercise 2. Multiple choice (competency 1.4).** What is a community birthing center?
 
+**Narration for exercise 2:**
+
+Second question. What is a community birthing center? Tap one answer.
+The first answer is: a meeting of volunteers. The second answer is: a safe place near home to give birth, with trained staff. The third answer is: a list of every home.
+
 - **Correct:** A safe place near home to give birth, with trained staff
 - Wrong: A meeting of volunteers
 - Wrong: A list of every home
@@ -3649,6 +3654,11 @@ The first answer is: your supervisor. The second answer is: a neighbor. The thir
 *Explanation:* You give your report to your supervisor. Your supervisor shares it with the manager.
 
 **Exercise 2. Multiple choice (competency 4.6).** A family will not let you visit. Who in the community can help you?
+
+**Narration for exercise 2:**
+
+Second question. A family will not let you visit. Who in the community can help you? Tap one answer.
+The first answer is: the children of the family. The second answer is: a person passing on the road. The third answer is: the health committee.
 
 - **Correct:** The health committee
 - Wrong: The children of the family
@@ -6546,6 +6556,11 @@ The first answer is: tell them they must let you in. The second answer is: wait 
 
 **Exercise 2. Multiple choice (competency 6.1).** A family tells you something private. Who may you tell?
 
+**Narration for exercise 2:**
+
+Second question. A family tells you something private. Who may you tell? Tap one answer.
+The first answer is: only your supervisor, for the work. The second answer is: the neighbors. The third answer is: everyone at the market.
+
 - **Correct:** Only your supervisor, for the work
 - Wrong: The neighbors
 - Wrong: Everyone at the market
@@ -8215,6 +8230,11 @@ The first answer is: one family. The second answer is: two families. The third a
 
 **Exercise 2. Multiple choice (competency 7.2).** What do you do before a number is put on a house?
 
+**Narration for exercise 2:**
+
+Second question. What do you do before a number is put on a house? Tap one answer.
+The first answer is: write a report. The second answer is: ask the family. The third answer is: nothing.
+
 - **Correct:** Ask the family
 - Wrong: Write a report
 - Wrong: Nothing
@@ -8464,6 +8484,11 @@ The first answer is: ask about events she remembers, to find the date. The secon
 *Explanation:* Ask if the baby was born before or after things everyone remembers. Never guess from the size of the child.
 
 **Exercise 2. Multiple choice (competency 7.6).** A cousin is staying with the family for two weeks. Do you write the cousin in the count?
+
+**Narration for exercise 2:**
+
+Second question. A cousin is staying with the family for two weeks. Do you write the cousin in the count? Tap one answer.
+The first answer is: yes, everyone in the house today. The second answer is: no, the cousin is a visitor.
 
 - **Correct:** No, the cousin is a visitor
 - Wrong: Yes, everyone in the house today
@@ -8715,6 +8740,11 @@ The first answer is: yes, to finish faster. The second answer is: no, as the fam
 *Explanation:* Tap what the family really said. For a family that says no, nothing about them is recorded.
 
 **Exercise 2. Multiple choice (competency 7.7).** When do you check your answers?
+
+**Narration for exercise 2:**
+
+Second question. When do you check your answers? Tap one answer.
+The first answer is: at the end of the month. The second answer is: never. The third answer is: before you save, while you are still at the door.
 
 - **Correct:** Before you save, while you are still at the door
 - Wrong: At the end of the month
@@ -15710,6 +15740,11 @@ The first answer is: nothing. The second answer is: a birth and a death. The thi
 
 **Exercise 2. Multiple choice (competency 13.2).** Who often hears first about a new baby?
 
+**Narration for exercise 2:**
+
+Second question. Who often hears first about a new baby? Tap one answer.
+The first answer is: your volunteers, who live close to the families. The second answer is: the big hospital in the city.
+
 - **Correct:** Your volunteers, who live close to the families
 - Wrong: The big hospital in the city
 
@@ -15958,6 +15993,11 @@ The first answer is: on the day of the death. The second answer is: at the buria
 *Explanation:* We wait. The family needs time first.
 
 **Exercise 2. Multiple choice (competency 13.8).** A mother has died. Her new baby is alive. What do you do?
+
+**Narration for exercise 2:**
+
+Second question. A mother has died. Her new baby is alive. What do you do? Tap one answer.
+The first answer is: wait for the monthly meeting. The second answer is: tell your supervisor the same day.
 
 - **Correct:** Tell your supervisor the same day
 - Wrong: Wait for the monthly meeting
@@ -16956,6 +16996,11 @@ The first answer is: tell her that her ways are wrong. The second answer is: say
 
 **Exercise 2. Multiple choice (competency 14.6).** How many new things do you ask a family to try at one visit?
 
+**Narration for exercise 2:**
+
+Second question. How many new things do you ask a family to try at one visit? Tap one answer.
+The first answer is: five things. The second answer is: one small thing.
+
 - **Correct:** One small thing
 - Wrong: Five things
 
@@ -17228,6 +17273,11 @@ The first answer is: agree, and leave. The second answer is: write it down, and 
 
 **Exercise 2. Multiple choice (competency 14.5).** Do you give medicine to a sick child?
 
+**Narration for exercise 2:**
+
+Second question. Do you give medicine to a sick child? Tap one answer.
+The first answer is: no. You help the family get to the health facility. The second answer is: yes, always.
+
 - **Correct:** No. You help the family get to the health facility
 - Wrong: Yes, always
 
@@ -17477,6 +17527,11 @@ The first answer is: a visit at nine months that is due this week. The second an
 *Explanation:* Fits are a danger sign. Go now. Next, find out about the child you sent to the health facility.
 
 **Exercise 2. Multiple choice (competency 14.3).** Which homes are easy to leave for another day, but often need you most?
+
+**Narration for exercise 2:**
+
+Second question. Which homes are easy to leave for another day, but often need you most? Tap one answer.
+The first answer is: the homes next to yours. The second answer is: the homes that are far away.
 
 - **Correct:** The homes that are far away
 - Wrong: The homes next to yours
@@ -20597,6 +20652,11 @@ The first answer is: wait until next month. The second answer is: write it down 
 
 **Exercise 2. Multiple choice (competency 15.1).** How often does a Care Group meet?
 
+**Narration for exercise 2:**
+
+Second question. How often does a Care Group meet? Tap one answer.
+The first answer is: every two weeks. The second answer is: once a year.
+
 - **Correct:** Every two weeks
 - Wrong: Once a year
 
@@ -20841,6 +20901,11 @@ The first answer is: a second song. The second answer is: a long talk from you. 
 
 **Exercise 2. Multiple choice (competency 15.7).** What is step two?
 
+**Narration for exercise 2:**
+
+Second question. What is step two? Tap one answer.
+The first answer is: the story. The second answer is: who is here, and what happened?
+
 - **Correct:** Who is here, and what happened?
 - Wrong: The story
 
@@ -21080,6 +21145,11 @@ The first answer is: you have failed. The second answer is: write that you reach
 *Explanation:* Thank her, and ask which and why. Now you can help her reach them.
 
 **Exercise 2. Multiple choice (competency 15.13).** When you go with a volunteer, who leads the lesson?
+
+**Narration for exercise 2:**
+
+Second question. When you go with a volunteer, who leads the lesson? Tap one answer.
+The first answer is: you. The second answer is: the volunteer.
 
 - **Correct:** The volunteer
 - Wrong: You
@@ -23259,6 +23329,11 @@ The first answer is: rest, and I will come back next week. The second answer is:
 
 **Exercise 2. Multiple choice (competency 16.6).** What do you do about the birth attendant in your village?
 
+**Narration for exercise 2:**
+
+Second question. What do you do about the birth attendant in your village? Tap one answer.
+The first answer is: tell her to stop. The second answer is: work with her, and ask her to bring women to the health center.
+
 - **Correct:** Work with her, and ask her to bring women to the health center
 - Wrong: Tell her to stop
 
@@ -25266,6 +25341,11 @@ The first answer is: stop visiting the far homes. The second answer is: write th
 *Explanation:* Go to the far homes first. Tell your supervisor, so that she can help with the distance.
 
 **Exercise 2. Multiple choice (competency 18.7).** How many things do you choose to do differently in a month?
+
+**Narration for exercise 2:**
+
+Second question. How many things do you choose to do differently in a month? Tap one answer.
+The first answer is: one thing. The second answer is: ten things.
 
 - **Correct:** One thing
 - Wrong: Ten things

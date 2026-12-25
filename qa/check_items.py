@@ -55,6 +55,21 @@ def main():
                         cover[c] += 1
                 if not keyed(a):
                     probs.append(where + ": no keyed answer or explanation: " + a["q"][:50])
+            # CHW lessons: where the voice reads the answers ("The first answer is: ..."), it must read the words on the screen
+            if L.get("kind") == "chw" and s.get("sec") != "check":
+                flat = lambda x: re.sub(r"[^a-z0-9]+", " ", x.lower()).strip()
+                first = True
+                for a in s.get("acts", []):
+                    if a["type"] != "mcq":
+                        continue
+                    nar = flat(a.get("nar") or (s.get("nar", "") if first else ""))
+                    if "answer is" in nar:
+                        for o in a["opts"]:
+                            if flat(o["t"]) not in nar:
+                                probs.append(where + ": the narration reads the answers, but not this answer as the screen shows it: " + o["t"][:60])
+                    elif not first:
+                        probs.append(where + ": a question after the first on this slide has no narration of its own (N: inside the exercise): " + a["q"][:50])
+                    first = False
     for f in sorted(glob.glob(os.path.join(ROOT, "docs/content/en/tests/*.json"))):
         Tt = json.load(open(f, encoding="utf8"))
         for a in Tt["items"]:

@@ -231,6 +231,7 @@
 ],
 "q": "When you go with a volunteer, who leads the lesson?",
 "why": "She leads. You sit to one side, watch, and help her afterward.",
+"nar": "Second question. When you go with a volunteer, who leads the lesson? Tap one answer.\nThe first answer is: you. The second answer is: the volunteer.",
 "opts": [
 {
 "t": "The volunteer",
@@ -242,6 +243,10 @@
 "ok": false,
 "icon": "guide"
 }
+],
+"fixed": [
+1,
+0
 ]
 }
 ],

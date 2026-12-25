@@ -116,6 +116,8 @@ MCQ[14.4]: You have three things to do. Whom do you see first?
 - {clinic} A child you sent to the health facility three days ago
 ! Fits are a danger sign. Go now. Next, find out about the child you sent to the health facility.
 MCQ[14.3]: Which homes are easy to leave for another day, but often need you most?
+N: Second question. Which homes are easy to leave for another day, but often need you most? Tap one answer.
+N: The first answer is: the homes next to yours. The second answer is: the homes that are far away.
 + {road} The homes that are far away
 - {houses} The homes next to yours
 ! Do not choose by which homes are near. Choose by who needs you most.

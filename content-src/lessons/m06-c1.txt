@@ -119,6 +119,8 @@ MCQ[6.8]: A family says they do not want a visit today. What do you do?
 - {house} Wait at the door until they agree
 ! It is their right to say no. Thank them and ask about another day. Tell your supervisor.
 MCQ[6.1]: A family tells you something private. Who may you tell?
+N: Second question. A family tells you something private. Who may you tell? Tap one answer.
+N: The first answer is: only your supervisor, for the work. The second answer is: the neighbors. The third answer is: everyone at the market.
 + {nurse} Only your supervisor, for the work
 - {houses} The neighbors
 - {group} Everyone at the market

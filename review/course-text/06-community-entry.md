@@ -1552,6 +1552,11 @@ The first answer is: tell them they must let you in. The second answer is: wait 
 
 **Exercise 2. Multiple choice (competency 6.1).** A family tells you something private. Who may you tell?
 
+**Narration for exercise 2:**
+
+Second question. A family tells you something private. Who may you tell? Tap one answer.
+The first answer is: only your supervisor, for the work. The second answer is: the neighbors. The third answer is: everyone at the market.
+
 - **Correct:** Only your supervisor, for the work
 - Wrong: The neighbors
 - Wrong: Everyone at the market

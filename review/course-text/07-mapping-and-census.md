@@ -1566,6 +1566,11 @@ The first answer is: one family. The second answer is: two families. The third a
 
 **Exercise 2. Multiple choice (competency 7.2).** What do you do before a number is put on a house?
 
+**Narration for exercise 2:**
+
+Second question. What do you do before a number is put on a house? Tap one answer.
+The first answer is: write a report. The second answer is: ask the family. The third answer is: nothing.
+
 - **Correct:** Ask the family
 - Wrong: Write a report
 - Wrong: Nothing
@@ -1815,6 +1820,11 @@ The first answer is: ask about events she remembers, to find the date. The secon
 *Explanation:* Ask if the baby was born before or after things everyone remembers. Never guess from the size of the child.
 
 **Exercise 2. Multiple choice (competency 7.6).** A cousin is staying with the family for two weeks. Do you write the cousin in the count?
+
+**Narration for exercise 2:**
+
+Second question. A cousin is staying with the family for two weeks. Do you write the cousin in the count? Tap one answer.
+The first answer is: yes, everyone in the house today. The second answer is: no, the cousin is a visitor.
 
 - **Correct:** No, the cousin is a visitor
 - Wrong: Yes, everyone in the house today
@@ -2066,6 +2076,11 @@ The first answer is: yes, to finish faster. The second answer is: no, as the fam
 *Explanation:* Tap what the family really said. For a family that says no, nothing about them is recorded.
 
 **Exercise 2. Multiple choice (competency 7.7).** When do you check your answers?
+
+**Narration for exercise 2:**
+
+Second question. When do you check your answers? Tap one answer.
+The first answer is: at the end of the month. The second answer is: never. The third answer is: before you save, while you are still at the door.
 
 - **Correct:** Before you save, while you are still at the door
 - Wrong: At the end of the month

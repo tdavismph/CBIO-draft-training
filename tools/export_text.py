@@ -18,6 +18,8 @@ ROLE = {"M": "manager", "N": "nurse or supervisor", "C": "CHW"}
 def act(a, n):
     o = ["**Exercise %d. %s%s.** %s" % (n, KIND.get(a["type"], a["type"]), (" (competency %s)" % ", ".join(a["comp"])) if a.get("comp") else "", a["q"]), ""]
     t = a["type"]
+    if a.get("nar"):  # the narration that introduces this exercise (its own recording)
+        o += ["**Narration for exercise %d:**" % n, ""] + [p for p in a["nar"].split("\n") if p.strip()] + [""]
     if t == "mcq":
         o += ["- %s%s" % ("**Correct:** " if x["ok"] else "Wrong: ", x["t"]) for x in a["opts"]]
     elif t == "blank":

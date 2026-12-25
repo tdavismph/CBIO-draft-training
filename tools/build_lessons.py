@@ -44,6 +44,14 @@ def parse_activity(kind, comp, head, lines, where):
     expl = [l[1:].strip() for l in body if l.startswith("!")]
     a["why"] = " ".join(expl)
     body = [l for l in body if not l.startswith("!")]
+    # N: lines inside an exercise are the narration that introduces that exercise. It is recorded as its own file
+    # (<slide>-q<number of the exercise>.mp3) and played when the learner reaches the exercise.
+    qnar = [l[2:].strip() for l in body if l.startswith("N:")]
+    if qnar:
+        if kind != "MCQ":
+            raise SrcError("%s: narration inside an exercise (N:) is only for MCQ: %s" % (where, head))
+        a["nar"] = "\n".join(qnar)
+        body = [l for l in body if not l.startswith("N:")]
     if kind == "MCQ":
         a["opts"] = []
         for l in body:
@@ -201,6 +209,25 @@ def parse_activity(kind, comp, head, lines, where):
     return a
 
 
+def read_order(nar, opts):
+    """The order in which a narration reads the answers ("The first answer is: ... The second answer is: ..."), as a list
+    of option numbers, or None when the narration does not read every answer once. An answer whose words differ a
+    little from the narration is still matched to the passage closest to it."""
+    import difflib
+    t = re.sub(r"[^a-z0-9]+", " ", nar.lower()).strip()
+    segs = [s.strip() for s in re.split(r"\bthe (?:first|second|third|fourth|fifth) answer is\b", t)[1:]]
+    if len(segs) != len(opts):
+        return None
+    texts = [re.sub(r"[^a-z0-9]+", " ", o["t"].lower()).strip() for o in opts]
+    order = []
+    for sg in segs:
+        best = sorted(((difflib.SequenceMatcher(None, sg, x, autojunk=False).ratio(), i) for i, x in enumerate(texts) if i not in order), reverse=True)
+        if not best or best[0][0] < 0.5 or (len(best) > 1 and best[0][0] - best[1][0] < 0.1):
+            return None
+        order.append(best[0][1])
+    return order
+
+
 def parse_lesson(path):
     lid = os.path.basename(path)[:-4]
     raw = open(path, encoding="utf8").read().split("\n")
@@ -320,14 +347,25 @@ def parse_lesson(path):
         return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
     for sl in L["slides"]:
         nar = _n(sl.get("nar", ""))
-        if "answer is" not in nar:
-            continue
+        first = True
         for a_ in sl.get("acts", []):
             if a_.get("type") != "mcq":
+                continue
+            if a_.get("nar"):  # the exercise has its own narration: the order is the order in which that narration reads the answers
+                order = read_order(a_["nar"], a_["opts"])
+                if order:
+                    a_["fixed"] = order
+                continue
+            if "answer is" not in nar:
                 continue
             pos = [nar.find(_n(o_["t"])) for o_ in a_["opts"]]
             if all(p_ >= 0 for p_ in pos) and len(set(pos)) == len(pos):
                 a_["fixed"] = sorted(range(len(pos)), key=lambda k: pos[k])
+            elif first:  # an answer was reworded after the narration was written: keep the order the voice reads (qa/check_items.py reports it)
+                order = read_order(sl.get("nar", ""), a_["opts"])
+                if order:
+                    a_["fixed"] = order
+            first = False
     seen = set()
     for sl in L["slides"]:
         for a_ in sl.get("acts", []):

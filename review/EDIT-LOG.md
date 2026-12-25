@@ -22,4 +22,5 @@ None.
 
 | Date | Tabs changed | Applied | Waiting | Suggestions open | Recordings removed | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | Modules 1, 4, 6, 7, 13, 14, 15, 16 and 18 (by Claude) | 0 | 0 | 0 | 0 | Claude added 16 passages headed "Narration for exercise 2" to these tabs, one for each CHW slide with a second question (decision 56). The course already has the same words, so the daily check will find them unchanged (`doc_locate.py` score 1.00). The stored `rev` of these tabs was left as it was, so that edits made by people before this are still read. |
 | 2026-12-25 | Modules 4 and 5 (by Claude) | 0 | 0 | 0 | 0 | Set up. The only changes in the document were the dollar figures of the three budget exercises, written by Claude to match the course (decision 52). |

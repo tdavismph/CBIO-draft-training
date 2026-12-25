@@ -106,6 +106,8 @@ MCQ[13.3]: A baby cried, and then died a few minutes later. What do you record?
 - {baby} That the baby was born dead
 ! He cried, so he was born alive. Record a birth and a death.
 MCQ[13.2]: Who often hears first about a new baby?
+N: Second question. Who often hears first about a new baby? Tap one answer.
+N: The first answer is: your volunteers, who live close to the families. The second answer is: the big hospital in the city.
 + {volunteer} Your volunteers, who live close to the families
 - {clinic} The big hospital in the city
 ! Volunteers live among the families. Ask them to tell you the same day.

@@ -1242,6 +1242,11 @@ The first answer is: nothing. The second answer is: a birth and a death. The thi
 
 **Exercise 2. Multiple choice (competency 13.2).** Who often hears first about a new baby?
 
+**Narration for exercise 2:**
+
+Second question. Who often hears first about a new baby? Tap one answer.
+The first answer is: your volunteers, who live close to the families. The second answer is: the big hospital in the city.
+
 - **Correct:** Your volunteers, who live close to the families
 - Wrong: The big hospital in the city
 
@@ -1490,6 +1495,11 @@ The first answer is: on the day of the death. The second answer is: at the buria
 *Explanation:* We wait. The family needs time first.
 
 **Exercise 2. Multiple choice (competency 13.8).** A mother has died. Her new baby is alive. What do you do?
+
+**Narration for exercise 2:**
+
+Second question. A mother has died. Her new baby is alive. What do you do? Tap one answer.
+The first answer is: wait for the monthly meeting. The second answer is: tell your supervisor the same day.
 
 - **Correct:** Tell your supervisor the same day
 - Wrong: Wait for the monthly meeting

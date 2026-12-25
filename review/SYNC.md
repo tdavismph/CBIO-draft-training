@@ -53,6 +53,7 @@ editing stands. This file is the procedure for that session. Tom asked for it on
    | Line in the document | Where it lives |
    |---|---|
    | Words on the slide, narration, diagram or table text, exercises, answers, explanations, what-if cards, faith content | `content-src/lessons/<lesson id>.txt` (`*` points, `N:` narration, `V:` visual, exercise blocks) |
+   | "Narration for exercise 2" (CHW lessons: the voice that introduces a second question on a slide) | The `N:` lines inside that exercise in the lesson file. Its recording is `<slide>-q2.mp3` and is recorded again like a slide's. |
    | Picture description of an opening scene | `content-src/scenes.json` (the words are the picture's text description; the picture itself is not redrawn) |
    | Unit tests | `content-src/tests/` |
    | Glossary | `content-src/glossary.txt` |
@@ -64,6 +65,9 @@ editing stands. This file is the procedure for that session. Tom asked for it on
      `STYLE.md` (an em dash, a money amount outside a budget exercise, "Home Visit Register") or pushes a lesson over
      its reading level, keep their words and report the failed check in the log.
    - Words on a slide and the narration often say the same thing. Change only the line that was edited.
+   - In CHW lessons the voice reads each question and its answers. If an editor changes an answer but not the narration
+     that reads it, apply the change as written; `qa/check_items.py` then reports that the voice and the screen differ.
+     Put that report in the log under "Waiting for a decision", with the slide, so that the editor can change the narration too.
    - A change to which answer is correct, or to the accepted answers of a fill-in-the-blank item, is applied as written.
    - Do not apply, and list under "Waiting for a decision": a slide added, removed or moved (slide numbers and
      recordings follow the order of slides); a whole lesson or exercise added or removed; a changed identifier in
@@ -88,7 +92,8 @@ editing stands. This file is the procedure for that session. Tom asked for it on
       `generations_count: 1`; save the run status; `python3 tools/narration.py fetch <lesson> <status file>`.
       One take for each slide in a run. Never start the same run twice: a second start is charged again. If a run
       does not finish or a take is missing, leave that slide on the list for the next day.
-   d. `python3 tools/build_lessons.py`, then `python3 tools/narr_stale.py` (it must report 0 stale). Take each slide
+   d. `python3 tools/build_lessons.py`, then `python3 tools/narr_stale.py` (it must report 0 stale) and
+      `python3 tools/narr_loudness.py --check` (it must list nothing: no silent file, none off the course loudness). Take each slide
       that now has a recording off `review/rerecord-list.md`. Add a line to `tools/narration-runs.md` with the date,
       the flow and session ids, the slides, and the credits before and after.
    e. Until a slide is recorded again it shows its words and offers the device's own voice.

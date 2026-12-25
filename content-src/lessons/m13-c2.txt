@@ -115,6 +115,8 @@ MCQ[13.8]: When do we have the talk to learn what happened?
 - {group} At the burial
 ! We wait. The family needs time first.
 MCQ[13.8]: A mother has died. Her new baby is alive. What do you do?
+N: Second question. A mother has died. Her new baby is alive. What do you do? Tap one answer.
+N: The first answer is: wait for the monthly meeting. The second answer is: tell your supervisor the same day.
 + {phone} Tell your supervisor the same day
 - {calendar} Wait for the monthly meeting
 ! Tell your supervisor the same day. The baby needs extra help.

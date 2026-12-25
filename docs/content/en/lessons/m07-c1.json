@@ -227,6 +227,7 @@
 ],
 "q": "What do you do before a number is put on a house?",
 "why": "Always ask the family first, and tell them what the number is for.",
+"nar": "Second question. What do you do before a number is put on a house? Tap one answer.\nThe first answer is: write a report. The second answer is: ask the family. The third answer is: nothing.",
 "opts": [
 {
 "t": "Ask the family",
@@ -243,6 +244,11 @@
 "ok": false,
 "icon": "book"
 }
+],
+"fixed": [
+1,
+0,
+2
 ]
 }
 ],

@@ -109,6 +109,8 @@ MCQ[18.7]: Your late visits are all in the far part of your area. What do you ch
 - {register} Write that the visits were on time
 ! Go to the far homes first. Tell your supervisor, so that she can help with the distance.
 MCQ[18.7]: How many things do you choose to do differently in a month?
+N: Second question. How many things do you choose to do differently in a month? Tap one answer.
+N: The first answer is: one thing. The second answer is: ten things.
 + {sun} One thing
 - {group} Ten things
 ! One thing. Then look at your numbers again next month.
