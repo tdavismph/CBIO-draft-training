@@ -97,6 +97,7 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 | 56 | In CHW lessons the recorded voice now introduces every question on a teaching or practice slide. Sixteen slides had two questions, and the narration read only the first. Each second question now has its own narration, written as `N:` lines inside the exercise, and its own recording (`<slide>-q2.mp3`). The player plays it when the first question is finished, after the device voice has read that question's explanation, and again when the learner taps Listen. The answers of that question appear in the order the narration reads them. The review text shows it as "Narration for exercise 2", and the same lines were added to the shared review document. `qa/check_items.py` now fails a CHW question that has no narration, or whose narration reads other words than the screen shows; `qa/check_qnarr.mjs` checks in a browser that each recording starts. The questions of the check at the end of a CHW lesson are unchanged: they are drawn at random and read by the device voice (entry 22). |
 | 57 | Every recording is brought to one loudness, about -18 LUFS (mono), with a peak limiter, when it is saved (`narration.encode`). The 358 single-take files already in the course were levelled in place (decoded and saved again in the same format), and the narration of the eight site-visit clips was levelled shot by shot (`tools/clip_loudness.py`; the picture was not touched). `tools/narr_loudness.py --check` lists any file that is silent, falls silent before its end, or is more than 1 LU off, and the daily check runs it after recording. |
 | 58 | The 668 slide recordings cut from passages (manager lessons of Modules 5 to 20 and the values lesson) were cut again from the same 140 takes, at the same cut points, with the cutting command corrected. No credits were used: the takes and their word timings were read again from the earlier runs. |
+| 59 | The learner now says how her project keeps its records: on a phone or tablet in the CBIO-MCH-Register, or on paper. The question is on the start screen and in Settings, and the Register is the answer already chosen. A slide, or a question of a knowledge check, can be marked for one kind of project only (`only: register` or `only: paper` in the lesson file), and the learner sees the version for her project. The second version of a slide takes the same number and a letter (`s04r`, `s04p`), so no other slide or recording changes its number. Where a project uses the Register, the course teaches the step in its own slides and then links to the Register training for practice; the panel of Register lessons at the end of a lesson is shown only to those learners. First use, for the project lead to judge: the three CHW lessons of Module 7. m07-c1 (now "The map and the houses") has a Register version of 11 slides beside the paper version; m07-c3 (now "Recording the census") has a paper version of 12 slides beside the Register version; m07-c2 differs in one closing sentence. Each check has questions for both. The manager lessons of Module 7, which already describe both ways side by side, and all other modules are unchanged. |
 
 ## By module
 
@@ -290,21 +291,23 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 - The practice in the Register's example data was written from the user manual. The Register changes often, and the names of buttons may differ from those given here.
 - The advice to revisit a few households chosen at random is drawn from the manual's general guidance on spot checks in chapter 9. The manual does not describe this check for the census.
 
-**m07-c1 Drawing the map and numbering houses**
+**m07-c1 The map and the houses**
 
 - The lesson tells the CHW to walk every path "to its end". This wording was written for the course. The sources say every house must be on the map.
-- The three "what if" answers were written for this lesson.
+- The three "what if" answers were written for this lesson, in both versions. The sources do not say what to tell a family that asks why the place of its house is recorded; the answer follows what is said about house numbers.
+- Whether a project that uses the Register still puts a number on each house is not settled in the sources (see m07-l2, slide 8). The Register slides say that the supervisor will tell the CHW.
 
 **m07-c2 The census interview**
 
 - This lesson is written for a CHW who helps with the census or adds new households later. In the Register the first census is done by census pairs, who may or may not be CHWs. Each project decides who does it.
 - The words suggested for asking about a child who died were written for this course. Module 8 and Module 13 cover these questions.
 
-**m07-c3 Recording the census in the register on your phone**
+**m07-c3 Recording the census**
 
 - The names of buttons follow the user manual of 16 December 2026. The Register changes often, and the screen a CHW sees may differ. The supervisor should show the real screens.
 - The advice to charge the phone each night and to carry paper as a reserve was written for this course.
-- Projects that use paper forms, or another app, need a different version of this lesson. It has not been written.
+- The slides for projects that use paper were written on 25 December 2026 from other lessons of this course, not from a paper form in use. Keeping forms dry and safe, keeping a list of homes to go back to, giving finished forms to the supervisor, who may see the forms, and the three paper "what if" answers are this course's wording. A project should check them against its own form.
+- Projects that use another app need a different version of this lesson. It has not been written.
 
 **ut2 Unit test: starting up (budget, community entry, mapping and census)**
 
@@ -756,4 +759,4 @@ Taken without asking, as the brief directs, and recorded with reasons in DECISIO
 
 ## Count
 
-316 unverified statements are listed above, from 79 lessons and 7 unit tests.
+318 unverified statements are listed above, from 79 lessons and 7 unit tests.

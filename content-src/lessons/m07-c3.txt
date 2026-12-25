@@ -2,11 +2,14 @@ comps: 7.7
 source: CBIO+ MCH Register user manual (version 0.57, 16 December 2026), sections 3.1, 3.4, 7.1, 7.2 and 7.4: starting a new household, recording the location at the door, describing how to find the house, what was found at the door, the household's answer, the census form, saving, call-backs, the map, and adding a household later.
 source: CBIO-MCH-Register repository README: the Register works without a connection once it has been opened.
 source: Lesson m07-l4 of this course.
+source: For the slides shown to projects that use paper: lessons m07-l3 (what a form asks, the interview step by step), m07-l4 (counting paper forms, adding a household on paper), m07-c1 (house numbers) and m07-c2 (the census visit, refusals, visitors, dates of birth) of this course.
 unverified: The names of buttons follow the user manual of 16 December 2026. The Register changes often, and the screen a CHW sees may differ. The supervisor should show the real screens.
 unverified: The advice to charge the phone each night and to carry paper as a reserve was written for this course.
-unverified: Projects that use paper forms, or another app, need a different version of this lesson. It has not been written.
+unverified: The slides for projects that use paper were written on 25 December 2026 from other lessons of this course, not from a paper form in use. Keeping forms dry and safe, keeping a list of homes to go back to, giving finished forms to the supervisor, who may see the forms, and the three paper "what if" answers are this course's wording. A project should check them against its own form.
+unverified: Projects that use another app need a different version of this lesson. It has not been written.
 
 == intro | Welcome
+only: register
 V: icon | guide
 C: The census on your phone.
 N: Hello again. I am your guide.
@@ -16,7 +19,19 @@ If your project uses paper, your supervisor will show you the paper form. The st
 You do not need to remember every button today. Your supervisor will practise with you on a real phone.
 Tap Next when you are ready.
 
+== intro | Welcome
+id: s01p
+only: paper
+V: icon | guide
+C: The census on paper.
+N: Hello again. I am your guide.
+Last time, you learned how to do the census visit.
+Today you will learn how to record that visit on the paper form.
+Your supervisor will give you the forms and go through each line with you.
+Tap Next when you are ready.
+
 == try | Try it first
+only: register
 V: icon | question
 C: Where do you stand?
 N: First, try a question. It is fine to get it wrong.
@@ -27,7 +42,21 @@ MCQ[7.7]: Where should you stand when you record where a house is?
 - {road} On the road, far from the house
 ! Stand at the door. If you stand far away, the phone may mark the wrong house.
 
+== try | Try it first
+id: s02p
+only: paper
+V: icon | question
+C: When do you write?
+N: First, try a question. It is fine to get it wrong.
+When do you write the family's answers on the form? Tap one answer.
+The first answer is: in the evening, from what you remember. The second answer is: at the home, as the family answers.
+MCQ[7.7]: When do you write the family's answers on the form?
++ {house} At the home, as the family answers
+- {calendar} In the evening, from what you remember
+! Write each answer as the family gives it. In the evening you will not remember every home.
+
 == teach | What the Register does
+only: register
 V: icon | phone ; map
 C: The Register keeps every home in one place.
 N: The Register is an app on your phone or tablet.
@@ -35,7 +64,19 @@ It keeps a record of every home. It shows each home on a map. Later, it tells yo
 It works even when there is no signal. It sends your records when the signal comes back.
 Take care of the phone. Charge it every night. Keep it dry. It holds private things about families, so do not lend it to others.
 
+== teach | The paper form
+id: s03p
+only: paper
+V: icon | register ; family
+C: One form for each family.
+N: The census is written on a paper form. There is one form for each family.
+The form begins with where the house is: its number and the village.
+Then comes the name of the head of the family.
+Then the form lists the people who live in the home. Your project decides what to write about each one, such as the name and the date of birth.
+The forms hold private things about families. Keep them dry and safe. Do not show them to others.
+
 == teach | A new home: first steps
+only: register
 V: steps | Tap to start a new household ; Stand at the door ; Tap to record the location ; Write how to find the house
 C: Start. Stand at the door. Record.
 N: Here is how you record a home.
@@ -44,7 +85,20 @@ Two. Stand at the door of the house.
 Three. Tap the button to record the location. The phone marks the place where you stand.
 Four. Write a few words on how to find the house. For example: the blue door behind the mill. Then another worker can find it too.
 
+== teach | Start with the house
+id: s04p
+only: paper
+V: steps | Write the house number ; Write the village ; Write the head of the family ; Ask the questions
+C: The house number comes first.
+N: Here is how you begin a form.
+One. Look at the number of the house. It is on the map. In many projects it is also beside the door.
+Two. Write the house number and the name of the village at the top of the form.
+Three. Write the name of the head of the family.
+Four. Ask the questions, and write each answer as it is given.
+If two families live in the house, use one form for each family. They have the same house number, and each has its own letter.
+
 == teach | What did you find at the door?
+only: register
 V: icon | house ; question
 C: Tap what you found.
 N: Next, the Register asks what you found at the door. You tap one answer.
@@ -56,7 +110,20 @@ The family says no.
 Or the house is empty.
 Tap the true answer, every time. If nobody is home, the Register keeps the house on a list. The list is called Call-backs. It reminds you to come back.
 
+== teach | What did you find at the door?
+id: s05p
+only: paper
+V: icon | house ; question
+C: Write what you found.
+N: You will not always find an adult who can talk. Write what you found. Then nobody thinks the house was forgotten.
+Nobody is home. Note the house, and come back at another time.
+Only children are home. Do not ask them the questions. Come back when an adult is home.
+The house is empty. It stays on the map, marked as empty.
+The family says no. Write nothing about the family. Tell your supervisor.
+Keep a list of the homes you must go back to.
+
 == practice | Check what you heard
+only: register
 V: icon | question
 C: Nobody home. What do you tap?
 N: Here is a question.
@@ -68,7 +135,22 @@ MCQ[7.7]: Nobody is home. What do you do on the phone?
 - {register} Fill in the form with what you think is true
 ! Tap that nobody is home, and save. The Register puts the house on your Call-backs list, so you do not forget it.
 
+== practice | Check what you heard
+id: s06p
+only: paper
+V: icon | question
+C: Nobody home. What do you write?
+N: Here is a question.
+You come to a house. Nobody is home. What do you do with the form? Tap one answer.
+The first answer is: note that nobody was home, and come back. The second answer is: leave the house off your list. The third answer is: fill in the form with what you think is true.
+MCQ[7.7]: Nobody is home. What do you do with the form?
++ {calendar} Note that nobody was home, and come back
+- {sun} Leave the house off your list
+- {register} Fill in the form with what you think is true
+! Note the house and come back at another time. Never write answers that the family did not give.
+
 == teach | The family's answer
+only: register
 V: icon | handshake ; phone
 C: Yes. Census only. Or no.
 N: When an adult can talk, you say why you came. Then you ask if the family agrees.
@@ -78,7 +160,19 @@ Census only. You fill in the form, and the family gets no visits after.
 No. You record nothing about the family.
 Tap what the family really said. Never tap yes for a family that said no.
 
+== teach | The family's answer
+id: s07p
+only: paper
+V: icon | handshake ; register
+C: Yes. Count us only. Or no.
+N: When an adult can talk, you say why you came. Then you ask if the family agrees.
+The family may say yes. Then you fill in the form.
+The family may say: you may count us, but do not visit us after. Then you fill in the form, and you write on it that the family does not want visits.
+Or the family may say no. Then you write nothing about the family.
+Write what the family really said. Never fill in a form for a family that said no.
+
 == teach | The form
+only: register
 V: icon | register ; family
 C: The home. The mothers and babies. Births and deaths.
 N: Now the form opens. It is short.
@@ -88,7 +182,20 @@ Third, births and deaths in the last five years.
 Last, ask the mother if she agrees to give a phone number. She may say no. If she gives one, read it back to her.
 Then tap Save.
 
+== teach | Filling in the form
+id: s08p
+only: paper
+V: icon | register ; family
+C: One line at a time.
+N: Now fill in the form, one line at a time.
+Write the people who live in the home. Do not write people who are only visiting.
+For each child, ask to see the health card. Copy the date of birth from the card.
+Write if any woman in the home is pregnant.
+Then ask about births and deaths in the last few years. Ask gently, and give the mother time.
+Your supervisor will show you each line of your project's form.
+
 == teach | Check, save, and look at the map
+only: register
 V: icon | check ; map
 C: Check before you save.
 N: Before you tap Save, look at the screen once more. Is every answer filled in? Is the date of birth right?
@@ -97,7 +204,19 @@ After you save, the house is on your map. You can tap the house on the map to se
 At the end of the day, look at your Call-backs list. These are the homes you must go back to.
 If you make a mistake after saving, tell your supervisor the same day.
 
+== teach | Check before you leave
+id: s09p
+only: paper
+V: icon | check ; house
+C: Check before you leave.
+N: Before you leave the home, look at the form once more. Is every line filled in? Do the ages fit the dates of birth?
+It is easy to ask again while you are still at the door. It is hard to come back.
+At the end of the day, look at your list of homes to go back to.
+Give your finished forms to your supervisor. Later, the team counts the forms together, so that everyone sees what the census found.
+If you find a mistake after you leave, tell your supervisor the same day.
+
 == practice | Check what you heard
+only: register
 V: icon | question
 C: The family said no.
 N: Here are two questions.
@@ -116,7 +235,29 @@ N: The first answer is: at the end of the month. The second answer is: never. Th
 - {listen} Never
 ! Check before you save. The family is still there, so you can ask again.
 
+== practice | Check what you heard
+id: s10p
+only: paper
+V: icon | question
+C: The family said no.
+N: Here are two questions.
+A family says no to the census. What do you write? Tap one answer.
+The first answer is: the answers a neighbor gives you. The second answer is: nothing about the family. The third answer is: what you can see from the door.
+MCQ[7.7]: A family says no to the census. What do you write?
++ {book} Nothing about the family
+- {talk} The answers a neighbor gives you
+- {house} What you can see from the door
+! Write nothing about a family that says no. Say thank you, leave, and tell your supervisor.
+MCQ[7.7]: When do you check the form?
+N: Second question. When do you check the form? Tap one answer.
+N: The first answer is: at the end of the month. The second answer is: never. The third answer is: before you leave the home.
++ {house} Before you leave the home
+- {calendar} At the end of the month
+- {listen} Never
+! Check before you leave. The family is still there, so you can ask again.
+
 == whatif | What if?
+only: register
 V: icon | warning
 C: Three things that can happen.
 N: Here are three things that can happen. Tap each one to hear what to do.
@@ -124,48 +265,112 @@ W: What if there is no signal? || Keep working. The Register saves your records 
 W: What if the battery is low? || Charge the phone every night. If it stops in the field, write the answers on paper and enter them later the same day. Tell your supervisor.
 W: What if you marked the wrong house on the map? || Tell your supervisor the same day. A wrong place sends the next worker to the wrong door.
 
+== whatif | What if?
+id: s11p
+only: paper
+V: icon | warning
+C: Three things that can happen.
+N: Here are three things that can happen. Tap each one to hear what to do.
+W: What if you find a new house after the census? || Tell your supervisor. A new family record is filled in, and the supervisor adds the house to the map.
+W: What if a form gets wet or is lost? || Tell your supervisor the same day. Do not fill in a new form from memory. Go back to the home and ask again.
+W: What if you wrote a wrong answer? || If you are still at the home, ask again and correct it. If you have left, tell your supervisor the same day.
+
 == check | Check what you know
 draw: 4
 V: icon | check
 C: Four questions. Tap your answers.
 N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 MCQ[7.7]: What is the first thing you record for a new home?
+only: register
 + {map} Where the house is, standing at the door
 - {money} What the family earns
 - {baby} The weight of the baby
 ! Stand at the door and record the location. Then write how to find the house.
 MCQ[7.7]: Why do you write a few words on how to find the house?
+only: register
 + {road} So that another worker can find it
 - {book} For no reason
 - {money} To sell the house
 ! A new worker, or your supervisor, must be able to find the home.
 MCQ[7.7]: What is the Call-backs list?
+only: register
 + {calendar} The homes you must go back to
 - {phone} A list of phone calls
 - {money} A list of payments
 ! Homes where nobody could talk are kept on the Call-backs list until you return.
 MCQ[7.7]: Who do you add one by one on the form?
+only: register
 + {pregnant} Each pregnant woman and each child under two
 - {group} Every person in the village
 - {book} Nobody
 ! The form counts the people in the home. You add each pregnant woman and each child under two.
 MCQ[7.7]: The mother does not want to give a phone number. What do you do?
+only: register
 + {handshake} Accept her answer
 - {warning} Tell her she must
 - {houses} Ask the neighbor for it
 ! She may say no. Never take her number from someone else.
 MCQ[7.7]: Does the Register work when there is no signal?
+only: register
 + {person} Yes. It sends the records later
 - {sun} No. You must stop work
 ! It saves your records on the phone and sends them when the signal returns.
 MCQ[7.7]: May you lend the phone to a friend?
+only: register
 + {listen} No. It holds private things about families
 - {book} Yes, if the friend asks nicely
 ! The phone holds what families told you in private. Keep it safe.
+MCQ[7.7]: What do you write first on the form?
+only: paper
++ {house} The house number and the village
+- {money} What the family earns
+- {baby} The weight of the baby
+! The form begins with where the house is: its number and the village.
+MCQ[7.7]: Two families live in one house. How many forms do you fill in?
+only: paper
++ {houses} Two, one for each family
+- {house} One for the house
+- {book} None
+! Each family has its own form, with the same house number and its own letter.
+MCQ[7.7]: Only children are home. What do you do?
+only: paper
++ {calendar} Come back when an adult is home
+- {baby} Ask the oldest child the questions
+- {register} Fill in the form with what you think is true
+! Do not ask children the questions. Come back when an adult is home.
+MCQ[7.7]: A family says: count us, but do not visit us after. What do you do?
+only: paper
++ {register} Fill in the form, and write that they do not want visits
+- {warning} Tell them they must accept visits
+- {book} Write nothing
+! Do the census, and write down that the family does not want visits.
+MCQ[7.7]: Who may see the forms you have filled in?
+only: paper
++ {nurse} Your supervisor and the health team
+- {group} Anyone in the village
+- {talk} Your friends
+! The forms hold what families told you in private. Keep them safe.
+MCQ[7.7]: You find a mistake on a form after you have left the home. What do you do?
+only: paper
++ {nurse} Tell your supervisor the same day
+- {sun} Leave it as it is
+- {book} Throw the form away
+! Tell your supervisor the same day, so that it can be corrected.
 
 == jobaid | Well done
+only: register
 V: icon | book
 C: You finished the lesson.
 N: Well done. You have finished this lesson.
 Remember three things. Stand at the door when you record the house. Tap what you really found and what the family really said. Check before you save.
 Your supervisor will practise with you on a real phone, with example homes.
+
+== jobaid | Well done
+id: s13p
+only: paper
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. Write the house number first. Write what you really found and what the family really said. Check the form before you leave.
+Your supervisor will practise with you on real forms.
+

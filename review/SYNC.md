@@ -73,6 +73,9 @@ editing stands. This file is the procedure for that session. Tom asked for it on
      recordings follow the order of slides); a whole lesson or exercise added or removed; a changed identifier in
      square brackets or a changed bold label; anything the session cannot place with confidence.
    - Leave `unverified:` and `source:` lines as they are unless the edit is to those words.
+   - A slide or exercise under the line "Shown only where the project uses the CBIO-MCH-Register" (or "... uses paper
+     records") is one of two versions of the same step (identifiers such as `s04` and `s04r`, or `s04` and `s04p`).
+     Change only the version that was edited. Do not carry an edit across to the other version.
 6. **Build and check.** `python3 tools/build_lessons.py`, `python3 qa/check_text.py`, `python3 qa/check_items.py`,
    `python3 qa/check_links.py`, and `node qa/check_budget.mjs` if a budget exercise changed. Run each changed lesson
    from start to finish: `qa/serve.sh node qa/run_lessons.mjs <lesson ids>` (and `qa/serve.sh node qa/run_tests.mjs` if

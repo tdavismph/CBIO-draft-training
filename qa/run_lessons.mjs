@@ -3,10 +3,11 @@
 //   node qa/run_lessons.mjs m01-l1 m01-c1          complete the named lessons
 //   node qa/run_lessons.mjs --all                  every built lesson
 //   node qa/run_lessons.mjs --wrong m01-l1         also answer the first check wrongly, to test retries and the red reveal
+//   MODE=paper node qa/run_lessons.mjs m07-c1      as a learner whose project uses paper (the default is the Register)
 // Needs Playwright and Chrome. Results are printed and appended to qa/lesson-run-log.json.
 import { chromium } from 'playwright';
 import fs from 'fs';
-const BASEURL = process.env.COURSE_URL || 'http://localhost:8765/';
+const BASEURL = process.env.COURSE_URL || 'http://localhost:8765/', MODE = process.env.MODE === 'paper' ? 'paper' : 'register';
 const args = process.argv.slice(2), wrong = args.includes('--wrong'), all = args.includes('--all');
 const course = JSON.parse(fs.readFileSync('docs/content/en/course.json', 'utf8'));
 let ids = args.filter(a => !a.startsWith('--'));
@@ -52,9 +53,9 @@ for (const id of ids) {
   page.on('console', m => { if (m.type() === 'error' && !/favicon|\.mp3|404/.test(m.text())) errs.push(m.text()); });
   page.on('pageerror', e => errs.push('PAGEERROR ' + e.message));
   await page.goto(BASEURL + 'index.html'); await page.waitForSelector('.roles button');
-  await page.evaluate(r => { localStorage.setItem('cbio-course-v1', JSON.stringify({ role: r, opts: { ba: true, pdi: true, cg: true, cbc: true }, name: 'Test Learner', lessons: {}, tests: {}, sup: {}, set: { subs: true } })); }, role);
+  await page.evaluate(([r, m]) => { localStorage.setItem('cbio-course-v1', JSON.stringify({ role: r, opts: { ba: true, pdi: true, cg: true, cbc: true }, name: 'Test Learner', lessons: {}, tests: {}, sup: {}, set: { subs: true, reg: m !== 'paper' } })); }, [role, MODE]);
   await page.goto(BASEURL + 'index.html#/lesson/' + id + '/0'); await page.reload(); await page.waitForSelector('#nx');
-  const main = L.slides.filter(s => s.sec !== 'faith'); let ok = true, note = '', firstCheck = true;
+  const main = L.slides.filter(s => s.sec !== 'faith' && (!s.only || s.only === MODE)); let ok = true, note = '', firstCheck = true;
   for (let i = 0; i < main.length; i++) {
     const s = main[i]; await page.waitForFunction(t => document.querySelector('main h2') && document.querySelector('main h2').textContent === t, s.title, { timeout: 5000 }).catch(() => { ok = false; note += ` slide ${s.id} title not shown;`; });
     if (s.nar) { const sub = await page.$('#subs'); if (!sub) { ok = false; note += ` slide ${s.id} no subtitles;`; } }
@@ -72,8 +73,8 @@ for (const id of ids) {
   const st = await page.evaluate(() => JSON.parse(localStorage.getItem('cbio-course-v1')));
   const rec = st.lessons[id] || {}; if (!rec.passed && !/^m20-/.test(id)) { ok = false; note += ` not marked passed (best ${rec.best});`; }
   if (errs.length) { ok = false; note += ' console: ' + errs.slice(0, 3).join(' | '); }
-  log.push({ id, ok, slides: main.length, activities: acts.length, best: rec.best ?? null, note: note.trim(), date: new Date().toISOString().slice(0, 10) });
-  console.log((ok ? 'PASS ' : 'FAIL ') + id + ` (${main.length} slides, ${acts.length} activities, check ${rec.best ?? '-'}%) ` + note);
+  log.push({ id: id + (MODE === 'paper' ? ' (paper)' : ''), ok, slides: main.length, activities: acts.length, best: rec.best ?? null, note: note.trim(), date: new Date().toISOString().slice(0, 10) });
+  console.log((ok ? 'PASS ' : 'FAIL ') + id + (MODE === 'paper' ? ' (paper)' : '') + ` (${main.length} slides, ${acts.length} activities, check ${rec.best ?? '-'}%) ` + note);
   await ctx.close();
 }
 await browser.close();

@@ -6,6 +6,7 @@
 ],
 "q": "Why do we draw a map?",
 "why": "If a house is not on the map, nobody will visit it.",
+"only": "paper",
 "opts": [
 {
 "t": "So that no house is missed",
@@ -93,6 +94,7 @@
 ],
 "q": "Why does each house get a number?",
 "why": "The number is the home's address for our health work. It is not for taxes or for the police.",
+"only": "paper",
 "opts": [
 {
 "t": "So that workers can find the home again",
@@ -151,6 +153,7 @@
 ],
 "q": "A family says no to a number on their house. What do you do?",
 "why": "Do not mark the house. It still has its number on the map. Tell your supervisor.",
+"only": "paper",
 "opts": [
 {
 "t": "Do not mark the house, and tell your supervisor",
@@ -180,6 +183,7 @@
 ],
 "q": "Two families in house twelve. What are their numbers?",
 "why": "Same house number, and a letter for each family.",
+"only": "paper",
 "opts": [
 {
 "t": "Twelve A and twelve B",
@@ -195,6 +199,126 @@
 "t": "Only one gets a number",
 "ok": false,
 "icon": "sun"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "Why must every house be on the map?",
+"why": "If a house is not on the map, nobody will visit it.",
+"only": "register",
+"opts": [
+{
+"t": "So that no house is missed",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "So that the map can be sold",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "For no reason",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.1"
+],
+"q": "What does the Register do when a house is recorded outside our area?",
+"why": "The Register warns the team. Then the team can check where our area ends.",
+"only": "register",
+"opts": [
+{
+"t": "It gives a warning",
+"ok": true,
+"icon": "warning"
+},
+{
+"t": "It removes the house",
+"ok": false,
+"icon": "book"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Besides its place on the map, what helps a worker to find a house?",
+"why": "The team writes a few words, such as: the blue door behind the mill.",
+"only": "register",
+"opts": [
+{
+"t": "A few words on how to find it",
+"ok": true,
+"icon": "talk"
+},
+{
+"t": "What the family earns",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "The age of the baby",
+"ok": false,
+"icon": "baby"
+}
+],
+"lesson": "m07-c1",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.2"
+],
+"q": "Two families live in one building. How do we learn that they are two families?",
+"why": "The phone marks one building. Only a question at the door tells us how many families live there.",
+"only": "register",
+"opts": [
+{
+"t": "We ask at the door who cooks and eats together",
+"ok": true,
+"icon": "family"
+},
+{
+"t": "The phone tells us",
+"ok": false,
+"icon": "phone"
+},
+{
+"t": "We look from the road",
+"ok": false,
+"icon": "road"
 }
 ],
 "lesson": "m07-c1",
@@ -407,6 +531,7 @@
 ],
 "q": "What is the first thing you record for a new home?",
 "why": "Stand at the door and record the location. Then write how to find the house.",
+"only": "register",
 "opts": [
 {
 "t": "Where the house is, standing at the door",
@@ -436,6 +561,7 @@
 ],
 "q": "Why do you write a few words on how to find the house?",
 "why": "A new worker, or your supervisor, must be able to find the home.",
+"only": "register",
 "opts": [
 {
 "t": "So that another worker can find it",
@@ -465,6 +591,7 @@
 ],
 "q": "What is the Call-backs list?",
 "why": "Homes where nobody could talk are kept on the Call-backs list until you return.",
+"only": "register",
 "opts": [
 {
 "t": "The homes you must go back to",
@@ -494,6 +621,7 @@
 ],
 "q": "Who do you add one by one on the form?",
 "why": "The form counts the people in the home. You add each pregnant woman and each child under two.",
+"only": "register",
 "opts": [
 {
 "t": "Each pregnant woman and each child under two",
@@ -523,6 +651,7 @@
 ],
 "q": "The mother does not want to give a phone number. What do you do?",
 "why": "She may say no. Never take her number from someone else.",
+"only": "register",
 "opts": [
 {
 "t": "Accept her answer",
@@ -552,6 +681,7 @@
 ],
 "q": "Does the Register work when there is no signal?",
 "why": "It saves your records on the phone and sends them when the signal returns.",
+"only": "register",
 "opts": [
 {
 "t": "Yes. It sends the records later",
@@ -576,6 +706,7 @@
 ],
 "q": "May you lend the phone to a friend?",
 "why": "The phone holds what families told you in private. Keep it safe.",
+"only": "register",
 "opts": [
 {
 "t": "No. It holds private things about families",
@@ -584,6 +715,186 @@
 },
 {
 "t": "Yes, if the friend asks nicely",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "What do you write first on the form?",
+"why": "The form begins with where the house is: its number and the village.",
+"only": "paper",
+"opts": [
+{
+"t": "The house number and the village",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "What the family earns",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "The weight of the baby",
+"ok": false,
+"icon": "baby"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Two families live in one house. How many forms do you fill in?",
+"why": "Each family has its own form, with the same house number and its own letter.",
+"only": "paper",
+"opts": [
+{
+"t": "Two, one for each family",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "One for the house",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "None",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Only children are home. What do you do?",
+"why": "Do not ask children the questions. Come back when an adult is home.",
+"only": "paper",
+"opts": [
+{
+"t": "Come back when an adult is home",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Ask the oldest child the questions",
+"ok": false,
+"icon": "baby"
+},
+{
+"t": "Fill in the form with what you think is true",
+"ok": false,
+"icon": "register"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "A family says: count us, but do not visit us after. What do you do?",
+"why": "Do the census, and write down that the family does not want visits.",
+"only": "paper",
+"opts": [
+{
+"t": "Fill in the form, and write that they do not want visits",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Tell them they must accept visits",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Write nothing",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Who may see the forms you have filled in?",
+"why": "The forms hold what families told you in private. Keep them safe.",
+"only": "paper",
+"opts": [
+{
+"t": "Your supervisor and the health team",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Anyone in the village",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "Your friends",
+"ok": false,
+"icon": "talk"
+}
+],
+"lesson": "m07-c3",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "You find a mistake on a form after you have left the home. What do you do?",
+"why": "Tell your supervisor the same day, so that it can be corrected.",
+"only": "paper",
+"opts": [
+{
+"t": "Tell your supervisor the same day",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Leave it as it is",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Throw the form away",
 "ok": false,
 "icon": "book"
 }

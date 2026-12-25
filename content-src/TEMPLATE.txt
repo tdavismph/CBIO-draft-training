@@ -79,5 +79,15 @@ N: Text shown only after the learner presses "See Faith content".
 //   + {bed} A safe place near home to give birth, with trained staff
 // The answers appear on screen in the order the narration reads them, and the narration must use the words on the screen
 // (qa/check_items.py reports a difference).
+//
+// Register or paper. The learner says on the start screen how her project keeps its records (the CBIO-MCH-Register unless
+// she chooses paper). Where the two ways are taught differently, write the slide twice, one after the other:
+//   == teach | What goes on the map          == teach | How the map is made
+//   only: paper                              id: s04r
+//   ...                                      only: register
+//                                            ...
+// The first keeps its number (s04). The second takes the same number and a letter (r for the Register, p for paper), so the
+// slides after it and their recordings keep their numbers. "only:" on a line inside an exercise does the same for one
+// question of a knowledge check. Each kind of learner must have at least as many check questions as the check draws.
 // Visuals (V:): icon | name ; steps | a ; b ; c ; cycle | a ; b ; c ; cascade | a ; b ; c ; bars | label=number ; label=number | unit ;
 //               compare | Left title: a, b || Right title: c, d ; formula | text ; scene | name

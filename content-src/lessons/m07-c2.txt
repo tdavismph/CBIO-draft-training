@@ -162,9 +162,20 @@ MCQ[7.6]: Someone says there is no baby in the next house. Do you skip it?
 ! We go to every home. A woman may be pregnant and not have told anyone yet.
 
 == jobaid | Well done
+only: register
 V: icon | book
 C: You finished the lesson.
 N: Well done. You have finished this lesson.
 Remember three things. We go to every home. We ask if the family agrees before any question. And we copy the date of birth from the health card.
 Your team can practise the census visit together. Ask your supervisor.
 In your next lesson, you will learn how to record the census on your phone or tablet.
+
+== jobaid | Well done
+id: s13p
+only: paper
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. We go to every home. We ask if the family agrees before any question. And we copy the date of birth from the health card.
+Your team can practise the census visit together. Ask your supervisor.
+In your next lesson, you will learn how to record the census on the paper form.

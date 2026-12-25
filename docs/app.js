@@ -346,7 +346,7 @@ function runQuiz(host, items, o, onEnd) {
 }
 
 /* ---------- settings: voice speed, voice start, words, light or dark, text size, language. Kept in this browser only. ---------- */
-const SETDEF = { rate: 1, auto: true, theme: 'light', size: 1, subs: true, lang: 'en', build: true };
+const SETDEF = { rate: 1, auto: true, theme: 'light', size: 1, subs: true, lang: 'en', build: true, reg: true };
 // the voice starts by itself only in CHW lessons, which are led by the voice, unless the learner chooses otherwise
 const SET = k => (ST.set == null || ST.set[k] == null) ? (k === 'auto' ? ST.role === 'C' : SETDEF[k]) : ST.set[k];
 const darkMQ = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
@@ -369,6 +369,7 @@ function settingsPanel() {
 <label class="tog"><input type="checkbox" id="sauto" ${SET('auto') ? 'checked' : ''}> <span>${T('setAuto')}</span></label><p class="small muted" style="margin:-6px 0 12px 32px">${T('setAutoNote')}</p>
 <label class="tog"><input type="checkbox" id="ssubs" ${SET('subs') ? 'checked' : ''}> <span>${T('setSubs')}</span></label>
 <label class="tog"><input type="checkbox" id="sbuild" ${SET('build') ? 'checked' : ''}> <span>${T('setBuild')}</span></label></div>
+<div class="card"><h3>${T('regQ')}</h3><p class="small muted" style="margin:0 0 8px">${T('regQNote')}</p>${pick('setReg', [[true, 'regYes'], [false, 'regNo']], SET('reg') !== false)}</div>
 <div class="card"><h3>${T('setLook')}</h3><p style="margin:0 0 4px"><b>${T('setTheme')}</b></p>${pick('setTheme', [['light', 'setLight'], ['dark', 'setDark'], ['auto', 'setAutoTheme']], SET('theme'))}
 <p style="margin:14px 0 4px"><b>${T('setSize')}</b></p>${pick('setSize', [[1, 'setSize1'], [1.15, 'setSize2'], [1.3, 'setSize3']], SET('size'))}</div>
 <div class="card"><h3><label for="slang">${T('setLang')}</label></h3><select id="slang"><option value="en" selected>English</option></select><p class="small muted">${T('setLangNote')}</p></div>
@@ -382,6 +383,7 @@ function settingsPanel() {
   $('#sauto', d).onchange = e => put('auto', e.target.checked);
   $('#ssubs', d).onchange = e => put('subs', e.target.checked);
   $('#sbuild', d).onchange = e => put('build', e.target.checked);
+  $$('input[name="setReg"]', d).forEach(x => x.onchange = () => put('reg', x.value === 'true'));
   $$('input[name="setTheme"]', d).forEach(x => x.onchange = () => put('theme', x.value));
   $$('input[name="setSize"]', d).forEach(x => x.onchange = () => put('size', +x.value));
   $('#slang', d).onchange = e => put('lang', e.target.value);
@@ -410,11 +412,11 @@ function shell(inner, o = {}) {
 /* ---------- start screen: role and optional modules ---------- */
 function viewSetup() {
   let role = ST.role, opts = Object.assign({}, ST.opts);
-  shell(`<h2>${T('setupTitle')}</h2><p>${T('setupIntro')}</p><div class="roles grid three">${['M', 'N', 'C'].map(r => `<button data-r="${r}">${icon({ M: 'clipboard', N: 'nurse', C: 'chw' }[r], 90)}<b>${T('role' + r)}</b>${T('role' + r + 'd')}</button>`).join('')}</div><div id="optbox" class="panel" style="margin-top:16px" hidden><h3>${T('optTitle')}</h3><p class="small muted">${T('optIntro')}</p><div id="opts"></div></div><p><label class="small" for="nm">${T('nameLabel')}</label><br><input id="nm" style="font:17px system-ui;padding:8px;border:1.5px solid var(--line);border-radius:8px;width:min(100%,24em)" value="${esc(ST.name)}"></p><p class="small muted">${T('privacy')}</p><button class="btn" id="go" disabled>${T('start')}</button>`, { bare: !ST.role });
-  const drawOpts = () => { $('#optbox').hidden = !role; if (!role) return; const keys = role === 'C' ? ['cg', 'cbc'] : role === 'N' ? ['ba', 'cg', 'cbc'] : ['ba', 'pdi', 'cg', 'cbc']; $('#opts').innerHTML = keys.map(k => `<label class="opt"><input type="checkbox" data-k="${k}" ${opts[k] ? 'checked' : ''}><span>${T('opt_' + k)}</span></label>`).join(''); $$('#opts input').forEach(c => c.onchange = () => { opts[c.dataset.k] = c.checked; }); };
+  shell(`<h2>${T('setupTitle')}</h2><p>${T('setupIntro')}</p><div class="roles grid three">${['M', 'N', 'C'].map(r => `<button data-r="${r}">${icon({ M: 'clipboard', N: 'nurse', C: 'chw' }[r], 90)}<b>${T('role' + r)}</b>${T('role' + r + 'd')}</button>`).join('')}</div><div id="optbox" class="panel" style="margin-top:16px" hidden><h3>${T('optTitle')}</h3><p class="small muted">${T('optIntro')}</p><div id="opts"></div></div><div id="regbox" class="panel" style="margin-top:16px" hidden><h3>${T('regQ')}</h3><p class="small muted">${T('regQNote')}</p><div class="seg" role="radiogroup" aria-label="${T('regQ')}"><label><input type="radio" name="regq" value="1" ${SET('reg') !== false ? 'checked' : ''}><span>${T('regYes')}</span></label><label><input type="radio" name="regq" value="0" ${SET('reg') === false ? 'checked' : ''}><span>${T('regNo')}</span></label></div></div><p><label class="small" for="nm">${T('nameLabel')}</label><br><input id="nm" style="font:17px system-ui;padding:8px;border:1.5px solid var(--line);border-radius:8px;width:min(100%,24em)" value="${esc(ST.name)}"></p><p class="small muted">${T('privacy')}</p><button class="btn" id="go" disabled>${T('start')}</button>`, { bare: !ST.role });
+  const drawOpts = () => { $('#optbox').hidden = !role; $('#regbox').hidden = !role; if (!role) return; const keys = role === 'C' ? ['cg', 'cbc'] : role === 'N' ? ['ba', 'cg', 'cbc'] : ['ba', 'pdi', 'cg', 'cbc']; $('#opts').innerHTML = keys.map(k => `<label class="opt"><input type="checkbox" data-k="${k}" ${opts[k] ? 'checked' : ''}><span>${T('opt_' + k)}</span></label>`).join(''); $$('#opts input').forEach(c => c.onchange = () => { opts[c.dataset.k] = c.checked; }); };
   const pick = () => { $$('.roles button').forEach(b => b.classList.toggle('sel', b.dataset.r === role)); $('#go').disabled = !role; drawOpts(); };
   $$('.roles button').forEach(b => b.onclick = () => { role = b.dataset.r; pick(); });
-  $('#go').onclick = () => { ST.role = role; ST.opts = opts; ST.name = $('#nm').value.trim(); save(); location.hash = '#/'; route(); };
+  $('#go').onclick = () => { ST.role = role; ST.opts = opts; ST.set = Object.assign({}, ST.set, { reg: !$('input[name="regq"][value="0"]').checked }); ST.name = $('#nm').value.trim(); save(); location.hash = '#/'; route(); };
   pick();
 }
 
@@ -454,7 +456,7 @@ async function offline() {
 async function viewLesson(id, at) {
   let L; try { L = await getJSON('lessons/' + id + '.json'); } catch (e) { shell(`<p>${T('loadFail')}</p><a href="#/">${T('backHome')}</a>`); return; }
   const meta = id === 'values' ? C.values : C.modules.flatMap(m => m.lessons).find(l => l.id === id) || {}, hasAud = sid => (meta.audio || []).includes(sid);
-  const main = L.slides.filter(s => s.sec !== 'faith'), faith = L.slides.filter(s => s.sec === 'faith'), st = LS(id), chw = L.kind === 'chw';
+  const main = L.slides.filter(s => s.sec !== 'faith' && forMode(s)), faith = L.slides.filter(s => s.sec === 'faith'), st = LS(id), chw = L.kind === 'chw';
   let i = Math.min(at != null ? at : (st.slide || 0), main.length - 1), audio = null;
   document.body.classList.toggle('chw', chw);
   const stopAudio = () => { if (audio) { audio.pause(); audio = null; } hush(); stopClip(); };
@@ -523,7 +525,10 @@ async function viewLesson(id, at) {
 }
 
 /* ---------- unit tests and final assessment ---------- */
-const forRole = a => !a.paths || a.paths.includes(ST.role);
+// How the learner's project keeps its records: in the CBIO-MCH-Register (the default) or on paper. A slide or an exercise
+// marked only:'register' or only:'paper' is shown to learners of that kind only.
+const MODE = () => SET('reg') === false ? 'paper' : 'register', forMode = x => !x.only || x.only === MODE();
+const forRole = a => (!a.paths || a.paths.includes(ST.role)) && forMode(a);
 async function viewTest(tid) {
   let Tst; try { Tst = await getJSON('tests/' + tid + '.json'); } catch (e) { shell(`<h2>${esc((C.tests[tid] || {}).title || tid)}</h2><p>${T('notBuilt')}</p><a href="#/">${T('backHome')}</a>`); return; }
   const items = Tst.items.filter(forRole), rec = (ST.tests[tid] = ST.tests[tid] || {});
@@ -623,7 +628,7 @@ function regDone() { try { const j = JSON.parse(localStorage.getItem((C.register
 const regRow = (R, id, done, extra) => { const l = R.lessons.find(x => x.id === id) || { title: '', mins: 0 }; return `<li><span class="no">${esc(id)}</span><span class="t">${esc(l.title)}${extra || ''}</span><span class="small muted">${T('minutes', l.mins)}</span>${done[id] ? `<span class="pill ok">&#10003; ${T('regDone')}</span>` : ''}</li>`; };
 const regVideo = R => !R.video ? '' : `<div class="card"><h3>${esc(R.video.title || T('regVideoTitle'))}</h3>${R.video.drive ? `<div class="clipscreen"><iframe src="https://drive.google.com/file/d/${encodeURIComponent(R.video.drive)}/preview" title="${esc(R.video.title || T('regVideoTitle'))}" allow="autoplay; fullscreen" allowfullscreen style="width:100%;height:100%;border:0"></iframe></div><p class="small muted">${T('regVideoNote')} <a href="https://drive.google.com/file/d/${encodeURIComponent(R.video.drive)}/view" target="_blank" rel="noopener">${T('regVideoOpen')}</a></p>` : R.video.youtube ? `<div class="clipscreen"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(R.video.youtube)}" title="${esc(R.video.title || T('regVideoTitle'))}" allowfullscreen style="width:100%;height:100%;border:0"></iframe></div>` : `<div class="clipscreen"><video src="${esc(R.video.src)}" controls playsinline style="width:100%;height:100%"></video></div>`}</div>`;
 function regPanel(lid) {
-  const R = C.register, ids = R && R.map && R.map[lid]; if (!ids) return null; const done = regDone(), box = el('div', 'panel reg');
+  const R = C.register, ids = R && R.map && R.map[lid]; if (!ids || MODE() !== 'register') return null; const done = regDone(), box = el('div', 'panel reg');
   box.innerHTML = `<h3>${T('regPanelTitle')}</h3><p class="small">${T('regPanelText')}</p><ul class="regl">${ids.map(id => regRow(R, id, done)).join('')}</ul><div class="row"><a class="btn linkbtn" href="${R.training}" target="_blank" rel="noopener">${T('regOpenTraining')}</a><a href="#/register">${T(R.video ? 'regWatch' : 'regNav')}</a></div>`;
   return box;
 }

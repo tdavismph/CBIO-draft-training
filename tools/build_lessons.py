@@ -23,6 +23,9 @@ BUDGET_KEYS = {"pop", "years", "hhPerCHV", "commPerCoord", "womenPerCGV", "cgvPe
 BUDGET_FIGURES = {"pop", "years", "hhPerCHV", "commPerCoord", "womenPerCGV", "cgvPerGroup", "groupsPerProm", "visits", "chwPerSup", "careGroupsOn", "kpc", "vitalEvents", "ba", "vhc"}
 # kinds that the learner marks for herself, or that have more than one right answer: not used in knowledge checks or tests
 NOT_IN_CHECK = {"flip", "poll", "budget"}
+# How a project keeps its records. The learner chooses on the start screen (the Register unless she says otherwise).
+# A slide or an exercise marked "only: register" or "only: paper" is shown to learners of that kind only.
+MODES = ("register", "paper")
 
 
 try:
@@ -46,6 +49,13 @@ def parse_activity(kind, comp, head, lines, where):
     body = [l for l in body if not l.startswith("!")]
     # N: lines inside an exercise are the narration that introduces that exercise. It is recorded as its own file
     # (<slide>-q<number of the exercise>.mp3) and played when the learner reaches the exercise.
+    # "only: register" or "only: paper" inside an exercise: it is shown only to learners whose project records that way
+    for l in [l for l in body if l.startswith("only:")]:
+        v = l.split(":", 1)[1].strip()
+        if v not in MODES:
+            raise SrcError("%s: 'only:' must be one of %s: %s" % (where, ", ".join(MODES), head))
+        a["only"] = v
+    body = [l for l in body if not l.startswith("only:")]
     qnar = [l[2:].strip() for l in body if l.startswith("N:")]
     if qnar:
         if kind != "MCQ":
@@ -327,6 +337,21 @@ def parse_lesson(path):
         elif s.startswith("draw:"):
             flush()
             slide["draw"] = int(s.split(":")[1])
+        elif s.startswith("only:"):
+            flush()
+            v = s.split(":", 1)[1].strip()
+            if v not in MODES:
+                raise SrcError("%s %s: 'only:' must be one of %s" % (lid, slide["id"], ", ".join(MODES)))
+            slide["only"] = v
+        elif s.startswith("id:"):
+            # A slide written as the other version of the slide before it takes that slide's number and a letter (s04r, s04p).
+            # It does not use up a number, so the slides after it, and their recordings, keep theirs.
+            flush()
+            v = s.split(":", 1)[1].strip()
+            if not re.match(r"^s\d\d[a-z]$", v) or slide["points"] or slide["acts"] or "nar" in slide:
+                raise SrcError("%s: 'id:' must come straight after the slide header and look like s04r: %s" % (lid, v))
+            slide["id"] = v
+            n -= 1
         elif mode in ("N", "C"):
             buf.append(s)
         elif s:
@@ -366,6 +391,15 @@ def parse_lesson(path):
                 if order:
                     a_["fixed"] = order
             first = False
+    ids_ = [sl["id"] for sl in L["slides"]]
+    if len(set(ids_)) != len(ids_):
+        raise SrcError("%s: two slides have the same identifier" % lid)
+    for sl in L["slides"]:
+        if sl["sec"] == "check" and sl.get("acts"):
+            for md in MODES:
+                have = sum(1 for a_ in sl["acts"] if a_.get("only") in (None, md))
+                if have < sl.get("draw", 4):
+                    raise SrcError("%s %s: only %d questions for learners who use %s, and the check draws %d" % (lid, sl["id"], have, md, sl.get("draw", 4)))
     seen = set()
     for sl in L["slides"]:
         for a_ in sl.get("acts", []):
@@ -479,7 +513,7 @@ def main():
         else:
             mod, title, paths, kind = 1, "Optional lesson: the values behind CBIO+", "MN", "std"
         L.update({"module": mod, "title": L.get("title", title), "paths": list(paths), "kind": kind})
-        words = sum(len(strip_text(s.get("nar", "")).split()) for s in L["slides"])
+        words = sum(len(strip_text(s.get("nar", "")).split()) for s in L["slides"] if s.get("only") != "paper")
         L["words"] = words
         built[lid] = L
         if not only or lid in only:
@@ -533,7 +567,7 @@ def main():
             b = built.get(lid)
             e = {"id": lid, "title": lt, "paths": list(lp), "kind": kind, "built": bool(b)}
             if b:
-                e["slides"] = len(b["slides"])
+                e["slides"] = sum(1 for s_ in b["slides"] if s_.get("only") != "paper")
                 e["words"] = b["words"]
                 ad = os.path.join(audio_dir, lid)
                 e["audio"] = sorted(x[:-4] for x in os.listdir(ad) if x.endswith(".mp3")) if os.path.isdir(ad) else []

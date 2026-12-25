@@ -113,11 +113,14 @@ def todo(lid, as_json=False):
 def takes(data, found):
     """Collect (text, url, generation id) for each finished take in a run-status result."""
     links = {x.get("generation_id"): x.get("download_url") for x in data.get("generation_links", [])}
+    # "media" gives the whole script of a take; "generations" cuts it at 200 characters, which cannot tell apart two
+    # slides that differ only near the end (the two versions of a slide, for the Register and for paper)
+    whole = {m.get("generation_id"): m.get("prompt") for m in data.get("media", []) if m.get("prompt")}
     for g in data.get("generations", []):
         if g.get("status") == "completed" and g.get("modality") == "audio" and g.get("prompt"):
             url = links.get(g["id"]) or g.get("content_url")
             if url:
-                found.append((g["prompt"], url, g["id"]))
+                found.append((whole.get(g["id"]) or g["prompt"], url, g["id"]))
 
 
 def fetch(lid, files):

@@ -14,8 +14,12 @@ const browser = await chromium.launch({ executablePath: process.env.CHROME || '/
 const flat = t => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const rows = []; let fails = 0, checked = 0;
 for (const id of ids) {
-  const L = JSON.parse(fs.readFileSync(`docs/content/en/lessons/${id}.json`, 'utf8')), main = L.slides.filter(s => s.sec !== 'faith');
+  const L = JSON.parse(fs.readFileSync(`docs/content/en/lessons/${id}.json`, 'utf8'));
+  // a lesson with slides for one kind of project only is checked as each kind of learner sees it
+  for (const mode of (L.slides.some(s => s.only) ? ['register', 'paper'] : ['register'])) {
+  const main = L.slides.filter(s => s.sec !== 'faith' && (!s.only || s.only === mode));
   for (let i = 0; i < main.length; i++) {
+    if (mode === 'paper' && !main[i].only) continue;   // already checked as a Register learner
     const s = main[i]; if (s.sec === 'check' || (s.acts || []).length < 2) continue;
     for (let k = 1; k < s.acts.length; k++) {
       checked++; const a = s.acts[k], file = `audio/en/${id}/${s.id}-q${k + 1}.mp3`, probs = [];
@@ -24,7 +28,7 @@ for (const id of ids) {
       const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, hasTouch: true }), page = await ctx.newPage();
       await page.addInitScript(() => { window.__played = []; const p = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { window.__played.push(this.src); return p.call(this); }; });
       await page.goto(BASEURL + 'index.html'); await page.waitForSelector('.roles button');
-      await page.evaluate(() => localStorage.setItem('cbio-course-v1', JSON.stringify({ role: 'C', opts: {}, name: 'Test Learner', lessons: {}, tests: {}, sup: {}, set: { subs: true } })));
+      await page.evaluate(m => localStorage.setItem('cbio-course-v1', JSON.stringify({ role: 'C', opts: {}, name: 'Test Learner', lessons: {}, tests: {}, sup: {}, set: { subs: true, reg: m !== 'paper' } })), mode);
       await page.goto(BASEURL + 'index.html#/lesson/' + id + '/' + i); await page.reload(); await page.waitForSelector('#acts .act');
       const boxes = await page.$$('#acts .act');
       // the order on screen must be the order the narration reads
@@ -44,6 +48,7 @@ for (const id of ids) {
       rows.push(`| ${id} | ${s.id} | ${k + 1} | ${a.q} | ${probs.length ? 'FAIL: ' + probs.join('; ') : 'pass'} |`);
       console.log((probs.length ? 'FAIL ' : 'PASS ') + id + ' ' + s.id + ' question ' + (k + 1) + (probs.length ? ': ' + probs.join('; ') : ''));
     }
+  }
   }
 }
 await browser.close();

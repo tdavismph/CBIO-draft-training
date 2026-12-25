@@ -6,18 +6,21 @@
 "sources": [
 "CBIO+ MCH Register user manual (version 0.57, 16 December 2026), sections 3.1, 3.4, 7.1, 7.2 and 7.4: starting a new household, recording the location at the door, describing how to find the house, what was found at the door, the household's answer, the census form, saving, call-backs, the map, and adding a household later.",
 "CBIO-MCH-Register repository README: the Register works without a connection once it has been opened.",
-"Lesson m07-l4 of this course."
+"Lesson m07-l4 of this course.",
+"For the slides shown to projects that use paper: lessons m07-l3 (what a form asks, the interview step by step), m07-l4 (counting paper forms, adding a household on paper), m07-c1 (house numbers) and m07-c2 (the census visit, refusals, visitors, dates of birth) of this course."
 ],
 "unverified": [
 "The names of buttons follow the user manual of 16 December 2026. The Register changes often, and the screen a CHW sees may differ. The supervisor should show the real screens.",
 "The advice to charge the phone each night and to carry paper as a reserve was written for this course.",
-"Projects that use paper forms, or another app, need a different version of this lesson. It has not been written."
+"The slides for projects that use paper were written on 25 December 2026 from other lessons of this course, not from a paper form in use. Keeping forms dry and safe, keeping a list of homes to go back to, giving finished forms to the supervisor, who may see the forms, and the three paper \"what if\" answers are this course's wording. A project should check them against its own form.",
+"Projects that use another app need a different version of this lesson. It has not been written."
 ],
 "slides": [
 {
 "id": "s01",
 "sec": "intro",
 "title": "Welcome",
+"only": "register",
 "visual": {
 "type": "pic",
 "args": [
@@ -27,6 +30,20 @@
 },
 "cap": "The census on your phone.",
 "nar": "Hello again. I am your guide.\nLast time, you learned how to do the census visit.\nToday you will learn how to record that visit on a phone or tablet. We use an app called the Register.\nIf your project uses paper, your supervisor will show you the paper form. The steps at the door are the same.\nYou do not need to remember every button today. Your supervisor will practise with you on a real phone.\nTap Next when you are ready."
+},
+{
+"id": "s01p",
+"sec": "intro",
+"title": "Welcome",
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "The census on paper.",
+"nar": "Hello again. I am your guide.\nLast time, you learned how to do the census visit.\nToday you will learn how to record that visit on the paper form.\nYour supervisor will give you the forms and go through each line with you.\nTap Next when you are ready."
 },
 {
 "id": "s02",
@@ -58,6 +75,7 @@
 ]
 }
 ],
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -68,9 +86,50 @@
 "nar": "First, try a question. It is fine to get it wrong.\nThe phone can record where a house is. Where should you stand when you record it? Tap one answer.\nThe first answer is: at the door of the house. The second answer is: on the road, far from the house."
 },
 {
+"id": "s02p",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "When do you write the family's answers on the form?",
+"why": "Write each answer as the family gives it. In the evening you will not remember every home.",
+"opts": [
+{
+"t": "At the home, as the family answers",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "In the evening, from what you remember",
+"ok": false,
+"icon": "calendar"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "When do you write?",
+"nar": "First, try a question. It is fine to get it wrong.\nWhen do you write the family's answers on the form? Tap one answer.\nThe first answer is: in the evening, from what you remember. The second answer is: at the home, as the family answers."
+},
+{
 "id": "s03",
 "sec": "teach",
 "title": "What the Register does",
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -81,9 +140,24 @@
 "nar": "The Register is an app on your phone or tablet.\nIt keeps a record of every home. It shows each home on a map. Later, it tells you which mother or child needs a visit.\nIt works even when there is no signal. It sends your records when the signal comes back.\nTake care of the phone. Charge it every night. Keep it dry. It holds private things about families, so do not lend it to others."
 },
 {
+"id": "s03p",
+"sec": "teach",
+"title": "The paper form",
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"register ; family"
+]
+},
+"cap": "One form for each family.",
+"nar": "The census is written on a paper form. There is one form for each family.\nThe form begins with where the house is: its number and the village.\nThen comes the name of the head of the family.\nThen the form lists the people who live in the home. Your project decides what to write about each one, such as the name and the date of birth.\nThe forms hold private things about families. Keep them dry and safe. Do not show them to others."
+},
+{
 "id": "s04",
 "sec": "teach",
 "title": "A new home: first steps",
+"only": "register",
 "visual": {
 "type": "steps",
 "args": [
@@ -94,9 +168,24 @@
 "nar": "Here is how you record a home.\nOne. Tap the button to start a new household.\nTwo. Stand at the door of the house.\nThree. Tap the button to record the location. The phone marks the place where you stand.\nFour. Write a few words on how to find the house. For example: the blue door behind the mill. Then another worker can find it too."
 },
 {
+"id": "s04p",
+"sec": "teach",
+"title": "Start with the house",
+"only": "paper",
+"visual": {
+"type": "steps",
+"args": [
+"Write the house number ; Write the village ; Write the head of the family ; Ask the questions"
+]
+},
+"cap": "The house number comes first.",
+"nar": "Here is how you begin a form.\nOne. Look at the number of the house. It is on the map. In many projects it is also beside the door.\nTwo. Write the house number and the name of the village at the top of the form.\nThree. Write the name of the head of the family.\nFour. Ask the questions, and write each answer as it is given.\nIf two families live in the house, use one form for each family. They have the same house number, and each has its own letter."
+},
+{
 "id": "s05",
 "sec": "teach",
 "title": "What did you find at the door?",
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -105,6 +194,20 @@
 },
 "cap": "Tap what you found.",
 "nar": "Next, the Register asks what you found at the door. You tap one answer.\nAn adult is home and can talk.\nAn adult is home, but cannot talk now.\nOnly children are home.\nNobody is home.\nThe family says no.\nOr the house is empty.\nTap the true answer, every time. If nobody is home, the Register keeps the house on a list. The list is called Call-backs. It reminds you to come back."
+},
+{
+"id": "s05p",
+"sec": "teach",
+"title": "What did you find at the door?",
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"house ; question"
+]
+},
+"cap": "Write what you found.",
+"nar": "You will not always find an adult who can talk. Write what you found. Then nobody thinks the house was forgotten.\nNobody is home. Note the house, and come back at another time.\nOnly children are home. Do not ask them the questions. Come back when an adult is home.\nThe house is empty. It stays on the map, marked as empty.\nThe family says no. Write nothing about the family. Tell your supervisor.\nKeep a list of the homes you must go back to."
 },
 {
 "id": "s06",
@@ -142,6 +245,7 @@
 ]
 }
 ],
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -152,9 +256,56 @@
 "nar": "Here is a question.\nYou come to a house. Nobody is home. What do you do on the phone? Tap one answer.\nThe first answer is: tap that nobody is home, and save. The second answer is: do not record anything. The third answer is: fill in the form with what you think is true."
 },
 {
+"id": "s06p",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Nobody is home. What do you do with the form?",
+"why": "Note the house and come back at another time. Never write answers that the family did not give.",
+"opts": [
+{
+"t": "Note that nobody was home, and come back",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Leave the house off your list",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Fill in the form with what you think is true",
+"ok": false,
+"icon": "register"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+}
+],
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "Nobody home. What do you write?",
+"nar": "Here is a question.\nYou come to a house. Nobody is home. What do you do with the form? Tap one answer.\nThe first answer is: note that nobody was home, and come back. The second answer is: leave the house off your list. The third answer is: fill in the form with what you think is true."
+},
+{
 "id": "s07",
 "sec": "teach",
 "title": "The family's answer",
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -165,9 +316,24 @@
 "nar": "When an adult can talk, you say why you came. Then you ask if the family agrees.\nThe Register has three answers.\nYes. You fill in the form, and a worker may visit later.\nCensus only. You fill in the form, and the family gets no visits after.\nNo. You record nothing about the family.\nTap what the family really said. Never tap yes for a family that said no."
 },
 {
+"id": "s07p",
+"sec": "teach",
+"title": "The family's answer",
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"handshake ; register"
+]
+},
+"cap": "Yes. Count us only. Or no.",
+"nar": "When an adult can talk, you say why you came. Then you ask if the family agrees.\nThe family may say yes. Then you fill in the form.\nThe family may say: you may count us, but do not visit us after. Then you fill in the form, and you write on it that the family does not want visits.\nOr the family may say no. Then you write nothing about the family.\nWrite what the family really said. Never fill in a form for a family that said no."
+},
+{
 "id": "s08",
 "sec": "teach",
 "title": "The form",
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -178,9 +344,24 @@
 "nar": "Now the form opens. It is short.\nFirst, the home. The village. The head of the family. How many people live here. How many women are between fifteen and forty-nine years old. And if the health facility is more than one hour away.\nSecond, the people we will visit. Tap to add each pregnant woman. Tap to add each child under two years. The Register asks a few questions about each one.\nThird, births and deaths in the last five years.\nLast, ask the mother if she agrees to give a phone number. She may say no. If she gives one, read it back to her.\nThen tap Save."
 },
 {
+"id": "s08p",
+"sec": "teach",
+"title": "Filling in the form",
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"register ; family"
+]
+},
+"cap": "One line at a time.",
+"nar": "Now fill in the form, one line at a time.\nWrite the people who live in the home. Do not write people who are only visiting.\nFor each child, ask to see the health card. Copy the date of birth from the card.\nWrite if any woman in the home is pregnant.\nThen ask about births and deaths in the last few years. Ask gently, and give the mother time.\nYour supervisor will show you each line of your project's form."
+},
+{
 "id": "s09",
 "sec": "teach",
 "title": "Check, save, and look at the map",
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -189,6 +370,20 @@
 },
 "cap": "Check before you save.",
 "nar": "Before you tap Save, look at the screen once more. Is every answer filled in? Is the date of birth right?\nIt is easy to fix a mistake while you are still at the door.\nAfter you save, the house is on your map. You can tap the house on the map to see whose it is.\nAt the end of the day, look at your Call-backs list. These are the homes you must go back to.\nIf you make a mistake after saving, tell your supervisor the same day."
+},
+{
+"id": "s09p",
+"sec": "teach",
+"title": "Check before you leave",
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"check ; house"
+]
+},
+"cap": "Check before you leave.",
+"nar": "Before you leave the home, look at the form once more. Is every line filled in? Do the ages fit the dates of birth?\nIt is easy to ask again while you are still at the door. It is hard to come back.\nAt the end of the day, look at your list of homes to go back to.\nGive your finished forms to your supervisor. Later, the team counts the forms together, so that everyone sees what the census found.\nIf you find a mistake after you leave, tell your supervisor the same day."
 },
 {
 "id": "s10",
@@ -257,6 +452,7 @@
 ]
 }
 ],
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -265,6 +461,83 @@
 },
 "cap": "The family said no.",
 "nar": "Here are two questions.\nA family says no to the census. What do you tap? Tap one answer.\nThe first answer is: yes, to finish faster. The second answer is: no, as the family said. The third answer is: census only."
+},
+{
+"id": "s10p",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "A family says no to the census. What do you write?",
+"why": "Write nothing about a family that says no. Say thank you, leave, and tell your supervisor.",
+"opts": [
+{
+"t": "Nothing about the family",
+"ok": true,
+"icon": "book"
+},
+{
+"t": "The answers a neighbor gives you",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "What you can see from the door",
+"ok": false,
+"icon": "house"
+}
+],
+"fixed": [
+1,
+0,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "When do you check the form?",
+"why": "Check before you leave. The family is still there, so you can ask again.",
+"nar": "Second question. When do you check the form? Tap one answer.\nThe first answer is: at the end of the month. The second answer is: never. The third answer is: before you leave the home.",
+"opts": [
+{
+"t": "Before you leave the home",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "At the end of the month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Never",
+"ok": false,
+"icon": "listen"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+}
+],
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "The family said no.",
+"nar": "Here are two questions.\nA family says no to the census. What do you write? Tap one answer.\nThe first answer is: the answers a neighbor gives you. The second answer is: nothing about the family. The third answer is: what you can see from the door."
 },
 {
 "id": "s11",
@@ -284,6 +557,35 @@
 "a": "Tell your supervisor the same day. A wrong place sends the next worker to the wrong door."
 }
 ],
+"only": "register",
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three things that can happen.",
+"nar": "Here are three things that can happen. Tap each one to hear what to do."
+},
+{
+"id": "s11p",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if you find a new house after the census?",
+"a": "Tell your supervisor. A new family record is filled in, and the supervisor adds the house to the map."
+},
+{
+"q": "What if a form gets wet or is lost?",
+"a": "Tell your supervisor the same day. Do not fill in a new form from memory. Go back to the home and ask again."
+},
+{
+"q": "What if you wrote a wrong answer?",
+"a": "If you are still at the home, ask again and correct it. If you have left, tell your supervisor the same day."
+}
+],
+"only": "paper",
 "visual": {
 "type": "icon",
 "args": [
@@ -305,6 +607,7 @@
 ],
 "q": "What is the first thing you record for a new home?",
 "why": "Stand at the door and record the location. Then write how to find the house.",
+"only": "register",
 "opts": [
 {
 "t": "Where the house is, standing at the door",
@@ -330,6 +633,7 @@
 ],
 "q": "Why do you write a few words on how to find the house?",
 "why": "A new worker, or your supervisor, must be able to find the home.",
+"only": "register",
 "opts": [
 {
 "t": "So that another worker can find it",
@@ -355,6 +659,7 @@
 ],
 "q": "What is the Call-backs list?",
 "why": "Homes where nobody could talk are kept on the Call-backs list until you return.",
+"only": "register",
 "opts": [
 {
 "t": "The homes you must go back to",
@@ -380,6 +685,7 @@
 ],
 "q": "Who do you add one by one on the form?",
 "why": "The form counts the people in the home. You add each pregnant woman and each child under two.",
+"only": "register",
 "opts": [
 {
 "t": "Each pregnant woman and each child under two",
@@ -405,6 +711,7 @@
 ],
 "q": "The mother does not want to give a phone number. What do you do?",
 "why": "She may say no. Never take her number from someone else.",
+"only": "register",
 "opts": [
 {
 "t": "Accept her answer",
@@ -430,6 +737,7 @@
 ],
 "q": "Does the Register work when there is no signal?",
 "why": "It saves your records on the phone and sends them when the signal returns.",
+"only": "register",
 "opts": [
 {
 "t": "Yes. It sends the records later",
@@ -450,6 +758,7 @@
 ],
 "q": "May you lend the phone to a friend?",
 "why": "The phone holds what families told you in private. Keep it safe.",
+"only": "register",
 "opts": [
 {
 "t": "No. It holds private things about families",
@@ -458,6 +767,162 @@
 },
 {
 "t": "Yes, if the friend asks nicely",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "What do you write first on the form?",
+"why": "The form begins with where the house is: its number and the village.",
+"only": "paper",
+"opts": [
+{
+"t": "The house number and the village",
+"ok": true,
+"icon": "house"
+},
+{
+"t": "What the family earns",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "The weight of the baby",
+"ok": false,
+"icon": "baby"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Two families live in one house. How many forms do you fill in?",
+"why": "Each family has its own form, with the same house number and its own letter.",
+"only": "paper",
+"opts": [
+{
+"t": "Two, one for each family",
+"ok": true,
+"icon": "houses"
+},
+{
+"t": "One for the house",
+"ok": false,
+"icon": "house"
+},
+{
+"t": "None",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Only children are home. What do you do?",
+"why": "Do not ask children the questions. Come back when an adult is home.",
+"only": "paper",
+"opts": [
+{
+"t": "Come back when an adult is home",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Ask the oldest child the questions",
+"ok": false,
+"icon": "baby"
+},
+{
+"t": "Fill in the form with what you think is true",
+"ok": false,
+"icon": "register"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "A family says: count us, but do not visit us after. What do you do?",
+"why": "Do the census, and write down that the family does not want visits.",
+"only": "paper",
+"opts": [
+{
+"t": "Fill in the form, and write that they do not want visits",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "Tell them they must accept visits",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Write nothing",
+"ok": false,
+"icon": "book"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "Who may see the forms you have filled in?",
+"why": "The forms hold what families told you in private. Keep them safe.",
+"only": "paper",
+"opts": [
+{
+"t": "Your supervisor and the health team",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Anyone in the village",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "Your friends",
+"ok": false,
+"icon": "talk"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"7.7"
+],
+"q": "You find a mistake on a form after you have left the home. What do you do?",
+"why": "Tell your supervisor the same day, so that it can be corrected.",
+"only": "paper",
+"opts": [
+{
+"t": "Tell your supervisor the same day",
+"ok": true,
+"icon": "nurse"
+},
+{
+"t": "Leave it as it is",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Throw the form away",
 "ok": false,
 "icon": "book"
 }
@@ -478,6 +943,7 @@
 "id": "s13",
 "sec": "jobaid",
 "title": "Well done",
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -486,10 +952,24 @@
 },
 "cap": "You finished the lesson.",
 "nar": "Well done. You have finished this lesson.\nRemember three things. Stand at the door when you record the house. Tap what you really found and what the family really said. Check before you save.\nYour supervisor will practise with you on a real phone, with example homes."
+},
+{
+"id": "s13p",
+"sec": "jobaid",
+"title": "Well done",
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. Write the house number first. Write what you really found and what the family really said. Check the form before you leave.\nYour supervisor will practise with you on real forms."
 }
 ],
 "module": 7,
-"title": "Recording the census in the register on your phone",
+"title": "Recording the census",
 "paths": [
 "C"
 ],

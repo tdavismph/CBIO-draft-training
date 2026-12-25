@@ -479,6 +479,7 @@
 "id": "s13",
 "sec": "jobaid",
 "title": "Well done",
+"only": "register",
 "visual": {
 "type": "icon",
 "args": [
@@ -487,6 +488,20 @@
 },
 "cap": "You finished the lesson.",
 "nar": "Well done. You have finished this lesson.\nRemember three things. We go to every home. We ask if the family agrees before any question. And we copy the date of birth from the health card.\nYour team can practise the census visit together. Ask your supervisor.\nIn your next lesson, you will learn how to record the census on your phone or tablet."
+},
+{
+"id": "s13p",
+"sec": "jobaid",
+"title": "Well done",
+"only": "paper",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. We go to every home. We ask if the family agrees before any question. And we copy the date of birth from the health card.\nYour team can practise the census visit together. Ask your supervisor.\nIn your next lesson, you will learn how to record the census on the paper form."
 }
 ],
 "module": 7,

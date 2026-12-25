@@ -1425,11 +1425,13 @@ Answer five questions. You need four correct to pass. If you try again, you will
 The job aid for Module 7 has the steps at the door on a tablet, the planning table, the daily checks and the ways a census is kept up to date.
 You have finished the lessons of Module 7. Next comes unit test 2, which covers Modules 5 to 7. After that, Module 8 uses the census to work out a starting death rate.
 
-## Lesson: Drawing the map and numbering houses [m07-c1]
+## Lesson: The map and the houses [m07-c1]
 
 *For: CHW.*
 
 ### Slide 1. Introduction: Welcome [m07-c1 s01]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** The map and the house numbers.
 
@@ -1443,7 +1445,23 @@ Today you will learn two things. How we draw a map of the community. And how we 
 You know your community better than anyone from outside. That is why your help is needed.
 Tap Next when you are ready.
 
+### Slide 1r. Introduction: Welcome [m07-c1 s01r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** The map and the houses.
+
+**Narration:**
+
+Hello again. I am your guide.
+Last time, you learned how to enter a home with respect.
+Today you will learn two things. How the map of the community is made on a phone or tablet. And how each house is found again.
+You know your community better than anyone from outside. That is why your help is needed.
+Tap Next when you are ready.
+
 ### Slide 2. Try it first: Try it first [m07-c1 s02]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** Which house is easy to miss?
 
@@ -1460,7 +1478,28 @@ The first answer is: the house beside the market. The second answer is: the hous
 
 *Explanation:* The house far from the others is easy to miss. The family there may need us most. We must find every house.
 
+### Slide 2r. Try it first: Try it first [m07-c1 s02r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** Which house is easy to miss?
+
+**Narration:**
+
+First, try a question. It is fine to get it wrong.
+A team is putting every house of a village on the map. Which house is most easy to miss? Tap one answer.
+The first answer is: the house beside the market. The second answer is: the house at the end of a small path, far from the others.
+
+**Exercise 1. Multiple choice (competency 7.1).** A team is putting every house on the map. Which house is most easy to miss?
+
+- **Correct:** The house at the end of a small path, far from the others
+- Wrong: The house beside the market
+
+*Explanation:* The house far from the others is easy to miss. The family there may need us most. We must find every house.
+
 ### Slide 3. Lesson: Why we draw a map [m07-c1 s03]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** The map shows every house.
 
@@ -1472,7 +1511,24 @@ One. So that no house is missed. If a house is not on the map, nobody will visit
 Two. So that each worker knows which houses are hers.
 Three. So that anyone can find a house. A new worker, or your supervisor, can use the map to find the way.
 
+### Slide 3r. Lesson: Why we need a map [m07-c1 s03r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** The map shows every house.
+
+**Narration:**
+
+A map is a picture of the community, as a bird would see it from the sky.
+In your project the map is on the phone or tablet, in an app called the Register.
+We need a map for three reasons.
+One. So that no house is missed. If a house is not on the map, nobody will visit it.
+Two. So that each worker knows which houses are hers.
+Three. So that anyone can find a house. A new worker, or your supervisor, can use the map to find the way.
+
 ### Slide 4. Lesson: What goes on the map [m07-c1 s04]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** Houses, paths, and places everyone knows.
 
@@ -1484,6 +1540,23 @@ Every house. Draw the empty houses too, and mark them as empty.
 The roads and the footpaths. The rivers, and the places to cross them.
 The places everyone knows: the health facility, the school, the church or mosque, the market, the water point.
 The map does not need to be beautiful. It needs to be complete.
+
+### Slide 4r. Lesson: How the map is made [m07-c1 s04r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** Stand at the door. Record the place.
+
+**Diagram (steps):** The supervisor marks the edge of our area ; The team stands at each door ; The team records the place ; The house appears on the map
+
+**Narration:**
+
+How is the map made?
+First, your supervisor marks the edge of our area on the map. This is the line that shows where our work begins and ends.
+The map already shows buildings and roads.
+Then the census team goes to every house. At each house, the team stands at the door and records the place. The house then appears on the map.
+The team can add the places everyone knows, such as the health facility, the school, the water point and the meeting place.
+The Register helps to check the work. It warns when a house is recorded outside our area. It lists buildings in our area that have no record, so that the team can go back and look.
 
 ### Slide 5. Lesson: How you help [m07-c1 s05]
 
@@ -1497,6 +1570,8 @@ You tell them which houses are empty, and where a new house has been built.
 You greet the families and tell them what the team is doing. The leaders have already agreed to the work. When families see you, they are not afraid.
 
 ### Slide 6. Practice: Check what you heard [m07-c1 s06]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** An empty house. Draw it?
 
@@ -1513,7 +1588,28 @@ The first answer is: yes, draw it and mark it as empty. The second answer is: no
 
 *Explanation:* Draw it and mark it as empty. Then everyone knows it was not forgotten. A family may move in later.
 
+### Slide 6r. Practice: Check what you heard [m07-c1 s06r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** An empty house. Record it?
+
+**Narration:**
+
+Here is a question.
+You pass a house where nobody lives now. What does the team do? Tap one answer.
+The first answer is: record the house, and mark it as empty. The second answer is: pass by, and record nothing.
+
+**Exercise 1. Multiple choice (competency 7.1).** You pass a house where nobody lives now. What does the team do?
+
+- **Correct:** Record the house, and mark it as empty
+- Wrong: Pass by, and record nothing
+
+*Explanation:* Record it and mark it as empty. Then everyone knows it was not forgotten. A family may move in later.
+
 ### Slide 7. Lesson: A number for every house [m07-c1 s07]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** Each house gets its own number.
 
@@ -1523,7 +1619,22 @@ Most houses in a village have no address. So we give each house a number.
 The number is on the map. The same number is on the family's record. In many projects it is also painted beside the door, or put on a small plate.
 The numbers follow an order. Your supervisor will show you where to begin and which way to go. Follow the same order every time. Then no house is given two numbers, and none is left without one.
 
+### Slide 7r. Lesson: How each house is found again [m07-c1 s07r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** A place on the map, and a few words.
+
+**Narration:**
+
+Most houses in a village have no address. So how do we find a house again?
+In the Register, each house has its place on the map. The team also writes a few words on how to find it. For example: the blue door behind the mill.
+A worker can tap a house on the map to see whose it is and how to reach it.
+Some projects also put a number on each house. Your supervisor will tell you if your project does this.
+
 ### Slide 8. Lesson: Ask before you mark a house [m07-c1 s08]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** Always ask first.
 
@@ -1534,7 +1645,22 @@ Tell them what the number is for. It helps health workers find the home. Every h
 Ask where they would like it. Beside the door is a good place.
 If the family says no, do not mark the house. The house still has its number on the map. Tell your supervisor.
 
+### Slide 8r. Lesson: Ask before you mark a house [m07-c1 s08r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** Always ask first.
+
+**Narration:**
+
+If your project puts a number on each house, we ask the family first.
+Tell them what the number is for. It helps health workers find the home. Every house is getting one. It is not for taxes. It is not for the police.
+Ask where they would like it. Beside the door is a good place.
+If the family says no, do not mark the house. Tell your supervisor.
+
 ### Slide 9. Lesson: One house, two families [m07-c1 s09]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** Who eats from the same pot?
 
@@ -1546,7 +1672,24 @@ People who eat from the same pot are one family for our work.
 If two families in one house cook for themselves, they are two families. They have the same house number, and each has its own letter. For example, twelve A and twelve B.
 Each family gets its own record. Then no mother and no child is left out.
 
+### Slide 9r. Lesson: One house, two families [m07-c1 s09r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** Who eats from the same pot?
+
+**Narration:**
+
+Sometimes two families live in one house.
+How do we know if they are one family or two? We ask one question. Who cooks and eats together?
+People who eat from the same pot are one family for our work.
+If two families in one house cook for themselves, they are two families.
+The phone cannot know this. It marks one building. Only your question at the door tells us how many families live there.
+Each family gets its own record. Then no mother and no child is left out.
+
 ### Slide 10. Practice: Check what you heard [m07-c1 s10]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** Two brothers, two cooking fires.
 
@@ -1577,7 +1720,42 @@ The first answer is: write a report. The second answer is: ask the family. The t
 
 *Explanation:* Always ask the family first, and tell them what the number is for.
 
+### Slide 10r. Practice: Check what you heard [m07-c1 s10r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** Two sisters, two cooking fires.
+
+**Narration:**
+
+Here are two questions.
+Two sisters live in one house with their husbands and children. Each sister cooks for her own family. How many families do we record? Tap one answer.
+The first answer is: one family. The second answer is: two families. The third answer is: no families.
+
+**Exercise 1. Multiple choice (competency 7.2).** Two sisters live in one house. Each sister cooks for her own family. How many families do we record?
+
+- **Correct:** Two families
+- Wrong: One family
+- Wrong: No families
+
+*Explanation:* They do not eat from the same pot. So they are two families, and each family gets its own record.
+
+**Exercise 2. Multiple choice (competency 7.1).** The map shows a building in our area with no record. What does the team do?
+
+**Narration for exercise 2:**
+
+Second question. The map shows a building in our area with no record. What does the team do? Tap one answer.
+The first answer is: nothing. The second answer is: take the building off the map. The third answer is: go back and see if a home was missed.
+
+- **Correct:** Go back and see if a home was missed
+- Wrong: Take the building off the map
+- Wrong: Nothing
+
+*Explanation:* Go back and look. The building may be a home that was missed. It may be a store, or it may be empty.
+
 ### Slide 11. What if?: What if? [m07-c1 s11]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** Three things that can happen.
 
@@ -1597,6 +1775,28 @@ Tell your supervisor. The house is added to the map and gets a number. Then the 
 
 Tell your supervisor. Ask the family if it may be painted again.
 
+### Slide 11r. What if?: What if? [m07-c1 s11r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** Three things that can happen.
+
+**Narration:**
+
+Here are three things that can happen. Tap each one to hear what to do.
+
+**What if:** What if a family asks why you record where their house is?
+
+Tell them kindly. It helps health workers find the home again. Every house is recorded. It is not for taxes. It is not for the police.
+
+**What if:** What if you find a new house that has no record?
+
+Tell your supervisor. The home is recorded in the Register. Then the family can be visited.
+
+**What if:** What if a house is in the wrong place on the map?
+
+Tell your supervisor the same day. A wrong place sends the next worker to the wrong door.
+
 ### Slide 12. Knowledge check: Check what you know [m07-c1 s12]
 
 **Words on the slide:** Four questions. Tap your answers.
@@ -1606,6 +1806,8 @@ Tell your supervisor. Ask the family if it may be painted again.
 Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
 
 **Exercise 1. Multiple choice (competency 7.1).** Why do we draw a map?
+
+*Shown only where the project uses paper records.*
 
 - **Correct:** So that no house is missed
 - Wrong: To sell it
@@ -1631,6 +1833,8 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 **Exercise 4. Multiple choice (competency 7.2).** Why does each house get a number?
 
+*Shown only where the project uses paper records.*
+
 - **Correct:** So that workers can find the home again
 - Wrong: For taxes
 - Wrong: For the police
@@ -1647,6 +1851,8 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 **Exercise 6. Multiple choice (competency 7.2).** A family says no to a number on their house. What do you do?
 
+*Shown only where the project uses paper records.*
+
 - **Correct:** Do not mark the house, and tell your supervisor
 - Wrong: Mark it at night
 - Wrong: Leave the family out of the work
@@ -1655,13 +1861,57 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 **Exercise 7. Multiple choice (competency 7.2).** Two families in house twelve. What are their numbers?
 
+*Shown only where the project uses paper records.*
+
 - **Correct:** Twelve A and twelve B
 - Wrong: Twelve and thirteen
 - Wrong: Only one gets a number
 
 *Explanation:* Same house number, and a letter for each family.
 
+**Exercise 8. Multiple choice (competency 7.1).** Why must every house be on the map?
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+- **Correct:** So that no house is missed
+- Wrong: So that the map can be sold
+- Wrong: For no reason
+
+*Explanation:* If a house is not on the map, nobody will visit it.
+
+**Exercise 9. Multiple choice (competency 7.1).** What does the Register do when a house is recorded outside our area?
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+- **Correct:** It gives a warning
+- Wrong: It removes the house
+- Wrong: Nothing
+
+*Explanation:* The Register warns the team. Then the team can check where our area ends.
+
+**Exercise 10. Multiple choice (competency 7.2).** Besides its place on the map, what helps a worker to find a house?
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+- **Correct:** A few words on how to find it
+- Wrong: What the family earns
+- Wrong: The age of the baby
+
+*Explanation:* The team writes a few words, such as: the blue door behind the mill.
+
+**Exercise 11. Multiple choice (competency 7.2).** Two families live in one building. How do we learn that they are two families?
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+- **Correct:** We ask at the door who cooks and eats together
+- Wrong: The phone tells us
+- Wrong: We look from the road
+
+*Explanation:* The phone marks one building. Only a question at the door tells us how many families live there.
+
 ### Slide 13. Job aid: Well done [m07-c1 s13]
+
+*Shown only where the project uses paper records.*
 
 **Words on the slide:** You finished the lesson.
 
@@ -1669,6 +1919,18 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 Well done. You have finished this lesson.
 Remember three things. The map shows every house. Every house gets a number, and we ask the family first. People who eat from the same pot are one family.
+In your next lesson, you will learn how to do the census visit.
+
+### Slide 13r. Job aid: Well done [m07-c1 s13r]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
+
+**Words on the slide:** You finished the lesson.
+
+**Narration:**
+
+Well done. You have finished this lesson.
+Remember three things. The map shows every house. Each house is recorded at its door. People who eat from the same pot are one family.
 In your next lesson, you will learn how to do the census visit.
 
 ## Lesson: The census interview [m07-c2]
@@ -1916,6 +2178,8 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 ### Slide 13. Job aid: Well done [m07-c2 s13]
 
+*Shown only where the project uses the CBIO-MCH-Register.*
+
 **Words on the slide:** You finished the lesson.
 
 **Narration:**
@@ -1925,11 +2189,26 @@ Remember three things. We go to every home. We ask if the family agrees before a
 Your team can practise the census visit together. Ask your supervisor.
 In your next lesson, you will learn how to record the census on your phone or tablet.
 
-## Lesson: Recording the census in the register on your phone [m07-c3]
+### Slide 13p. Job aid: Well done [m07-c2 s13p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** You finished the lesson.
+
+**Narration:**
+
+Well done. You have finished this lesson.
+Remember three things. We go to every home. We ask if the family agrees before any question. And we copy the date of birth from the health card.
+Your team can practise the census visit together. Ask your supervisor.
+In your next lesson, you will learn how to record the census on the paper form.
+
+## Lesson: Recording the census [m07-c3]
 
 *For: CHW.*
 
 ### Slide 1. Introduction: Welcome [m07-c3 s01]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** The census on your phone.
 
@@ -1944,7 +2223,23 @@ If your project uses paper, your supervisor will show you the paper form. The st
 You do not need to remember every button today. Your supervisor will practise with you on a real phone.
 Tap Next when you are ready.
 
+### Slide 1p. Introduction: Welcome [m07-c3 s01p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** The census on paper.
+
+**Narration:**
+
+Hello again. I am your guide.
+Last time, you learned how to do the census visit.
+Today you will learn how to record that visit on the paper form.
+Your supervisor will give you the forms and go through each line with you.
+Tap Next when you are ready.
+
 ### Slide 2. Try it first: Try it first [m07-c3 s02]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** Where do you stand?
 
@@ -1961,7 +2256,28 @@ The first answer is: at the door of the house. The second answer is: on the road
 
 *Explanation:* Stand at the door. If you stand far away, the phone may mark the wrong house.
 
+### Slide 2p. Try it first: Try it first [m07-c3 s02p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** When do you write?
+
+**Narration:**
+
+First, try a question. It is fine to get it wrong.
+When do you write the family's answers on the form? Tap one answer.
+The first answer is: in the evening, from what you remember. The second answer is: at the home, as the family answers.
+
+**Exercise 1. Multiple choice (competency 7.7).** When do you write the family's answers on the form?
+
+- **Correct:** At the home, as the family answers
+- Wrong: In the evening, from what you remember
+
+*Explanation:* Write each answer as the family gives it. In the evening you will not remember every home.
+
 ### Slide 3. Lesson: What the Register does [m07-c3 s03]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** The Register keeps every home in one place.
 
@@ -1972,7 +2288,23 @@ It keeps a record of every home. It shows each home on a map. Later, it tells yo
 It works even when there is no signal. It sends your records when the signal comes back.
 Take care of the phone. Charge it every night. Keep it dry. It holds private things about families, so do not lend it to others.
 
+### Slide 3p. Lesson: The paper form [m07-c3 s03p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** One form for each family.
+
+**Narration:**
+
+The census is written on a paper form. There is one form for each family.
+The form begins with where the house is: its number and the village.
+Then comes the name of the head of the family.
+Then the form lists the people who live in the home. Your project decides what to write about each one, such as the name and the date of birth.
+The forms hold private things about families. Keep them dry and safe. Do not show them to others.
+
 ### Slide 4. Lesson: A new home: first steps [m07-c3 s04]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** Start. Stand at the door. Record.
 
@@ -1986,7 +2318,26 @@ Two. Stand at the door of the house.
 Three. Tap the button to record the location. The phone marks the place where you stand.
 Four. Write a few words on how to find the house. For example: the blue door behind the mill. Then another worker can find it too.
 
+### Slide 4p. Lesson: Start with the house [m07-c3 s04p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** The house number comes first.
+
+**Diagram (steps):** Write the house number ; Write the village ; Write the head of the family ; Ask the questions
+
+**Narration:**
+
+Here is how you begin a form.
+One. Look at the number of the house. It is on the map. In many projects it is also beside the door.
+Two. Write the house number and the name of the village at the top of the form.
+Three. Write the name of the head of the family.
+Four. Ask the questions, and write each answer as it is given.
+If two families live in the house, use one form for each family. They have the same house number, and each has its own letter.
+
 ### Slide 5. Lesson: What did you find at the door? [m07-c3 s05]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** Tap what you found.
 
@@ -2001,7 +2352,24 @@ The family says no.
 Or the house is empty.
 Tap the true answer, every time. If nobody is home, the Register keeps the house on a list. The list is called Call-backs. It reminds you to come back.
 
+### Slide 5p. Lesson: What did you find at the door? [m07-c3 s05p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** Write what you found.
+
+**Narration:**
+
+You will not always find an adult who can talk. Write what you found. Then nobody thinks the house was forgotten.
+Nobody is home. Note the house, and come back at another time.
+Only children are home. Do not ask them the questions. Come back when an adult is home.
+The house is empty. It stays on the map, marked as empty.
+The family says no. Write nothing about the family. Tell your supervisor.
+Keep a list of the homes you must go back to.
+
 ### Slide 6. Practice: Check what you heard [m07-c3 s06]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** Nobody home. What do you tap?
 
@@ -2019,7 +2387,29 @@ The first answer is: tap that nobody is home, and save. The second answer is: do
 
 *Explanation:* Tap that nobody is home, and save. The Register puts the house on your Call-backs list, so you do not forget it.
 
+### Slide 6p. Practice: Check what you heard [m07-c3 s06p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** Nobody home. What do you write?
+
+**Narration:**
+
+Here is a question.
+You come to a house. Nobody is home. What do you do with the form? Tap one answer.
+The first answer is: note that nobody was home, and come back. The second answer is: leave the house off your list. The third answer is: fill in the form with what you think is true.
+
+**Exercise 1. Multiple choice (competency 7.7).** Nobody is home. What do you do with the form?
+
+- **Correct:** Note that nobody was home, and come back
+- Wrong: Leave the house off your list
+- Wrong: Fill in the form with what you think is true
+
+*Explanation:* Note the house and come back at another time. Never write answers that the family did not give.
+
 ### Slide 7. Lesson: The family's answer [m07-c3 s07]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** Yes. Census only. Or no.
 
@@ -2032,7 +2422,23 @@ Census only. You fill in the form, and the family gets no visits after.
 No. You record nothing about the family.
 Tap what the family really said. Never tap yes for a family that said no.
 
+### Slide 7p. Lesson: The family's answer [m07-c3 s07p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** Yes. Count us only. Or no.
+
+**Narration:**
+
+When an adult can talk, you say why you came. Then you ask if the family agrees.
+The family may say yes. Then you fill in the form.
+The family may say: you may count us, but do not visit us after. Then you fill in the form, and you write on it that the family does not want visits.
+Or the family may say no. Then you write nothing about the family.
+Write what the family really said. Never fill in a form for a family that said no.
+
 ### Slide 8. Lesson: The form [m07-c3 s08]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** The home. The mothers and babies. Births and deaths.
 
@@ -2045,7 +2451,24 @@ Third, births and deaths in the last five years.
 Last, ask the mother if she agrees to give a phone number. She may say no. If she gives one, read it back to her.
 Then tap Save.
 
+### Slide 8p. Lesson: Filling in the form [m07-c3 s08p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** One line at a time.
+
+**Narration:**
+
+Now fill in the form, one line at a time.
+Write the people who live in the home. Do not write people who are only visiting.
+For each child, ask to see the health card. Copy the date of birth from the card.
+Write if any woman in the home is pregnant.
+Then ask about births and deaths in the last few years. Ask gently, and give the mother time.
+Your supervisor will show you each line of your project's form.
+
 ### Slide 9. Lesson: Check, save, and look at the map [m07-c3 s09]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** Check before you save.
 
@@ -2057,7 +2480,23 @@ After you save, the house is on your map. You can tap the house on the map to se
 At the end of the day, look at your Call-backs list. These are the homes you must go back to.
 If you make a mistake after saving, tell your supervisor the same day.
 
+### Slide 9p. Lesson: Check before you leave [m07-c3 s09p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** Check before you leave.
+
+**Narration:**
+
+Before you leave the home, look at the form once more. Is every line filled in? Do the ages fit the dates of birth?
+It is easy to ask again while you are still at the door. It is hard to come back.
+At the end of the day, look at your list of homes to go back to.
+Give your finished forms to your supervisor. Later, the team counts the forms together, so that everyone sees what the census found.
+If you find a mistake after you leave, tell your supervisor the same day.
+
 ### Slide 10. Practice: Check what you heard [m07-c3 s10]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** The family said no.
 
@@ -2088,7 +2527,42 @@ The first answer is: at the end of the month. The second answer is: never. The t
 
 *Explanation:* Check before you save. The family is still there, so you can ask again.
 
+### Slide 10p. Practice: Check what you heard [m07-c3 s10p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** The family said no.
+
+**Narration:**
+
+Here are two questions.
+A family says no to the census. What do you write? Tap one answer.
+The first answer is: the answers a neighbor gives you. The second answer is: nothing about the family. The third answer is: what you can see from the door.
+
+**Exercise 1. Multiple choice (competency 7.7).** A family says no to the census. What do you write?
+
+- **Correct:** Nothing about the family
+- Wrong: The answers a neighbor gives you
+- Wrong: What you can see from the door
+
+*Explanation:* Write nothing about a family that says no. Say thank you, leave, and tell your supervisor.
+
+**Exercise 2. Multiple choice (competency 7.7).** When do you check the form?
+
+**Narration for exercise 2:**
+
+Second question. When do you check the form? Tap one answer.
+The first answer is: at the end of the month. The second answer is: never. The third answer is: before you leave the home.
+
+- **Correct:** Before you leave the home
+- Wrong: At the end of the month
+- Wrong: Never
+
+*Explanation:* Check before you leave. The family is still there, so you can ask again.
+
 ### Slide 11. What if?: What if? [m07-c3 s11]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** Three things that can happen.
 
@@ -2108,6 +2582,28 @@ Charge the phone every night. If it stops in the field, write the answers on pap
 
 Tell your supervisor the same day. A wrong place sends the next worker to the wrong door.
 
+### Slide 11p. What if?: What if? [m07-c3 s11p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** Three things that can happen.
+
+**Narration:**
+
+Here are three things that can happen. Tap each one to hear what to do.
+
+**What if:** What if you find a new house after the census?
+
+Tell your supervisor. A new family record is filled in, and the supervisor adds the house to the map.
+
+**What if:** What if a form gets wet or is lost?
+
+Tell your supervisor the same day. Do not fill in a new form from memory. Go back to the home and ask again.
+
+**What if:** What if you wrote a wrong answer?
+
+If you are still at the home, ask again and correct it. If you have left, tell your supervisor the same day.
+
 ### Slide 12. Knowledge check: Check what you know [m07-c3 s12]
 
 **Words on the slide:** Four questions. Tap your answers.
@@ -2118,6 +2614,8 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 **Exercise 1. Multiple choice (competency 7.7).** What is the first thing you record for a new home?
 
+*Shown only where the project uses the CBIO-MCH-Register.*
+
 - **Correct:** Where the house is, standing at the door
 - Wrong: What the family earns
 - Wrong: The weight of the baby
@@ -2125,6 +2623,8 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 *Explanation:* Stand at the door and record the location. Then write how to find the house.
 
 **Exercise 2. Multiple choice (competency 7.7).** Why do you write a few words on how to find the house?
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 - **Correct:** So that another worker can find it
 - Wrong: For no reason
@@ -2134,6 +2634,8 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 **Exercise 3. Multiple choice (competency 7.7).** What is the Call-backs list?
 
+*Shown only where the project uses the CBIO-MCH-Register.*
+
 - **Correct:** The homes you must go back to
 - Wrong: A list of phone calls
 - Wrong: A list of payments
@@ -2141,6 +2643,8 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 *Explanation:* Homes where nobody could talk are kept on the Call-backs list until you return.
 
 **Exercise 4. Multiple choice (competency 7.7).** Who do you add one by one on the form?
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 - **Correct:** Each pregnant woman and each child under two
 - Wrong: Every person in the village
@@ -2150,6 +2654,8 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 **Exercise 5. Multiple choice (competency 7.7).** The mother does not want to give a phone number. What do you do?
 
+*Shown only where the project uses the CBIO-MCH-Register.*
+
 - **Correct:** Accept her answer
 - Wrong: Tell her she must
 - Wrong: Ask the neighbor for it
@@ -2158,6 +2664,8 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 **Exercise 6. Multiple choice (competency 7.7).** Does the Register work when there is no signal?
 
+*Shown only where the project uses the CBIO-MCH-Register.*
+
 - **Correct:** Yes. It sends the records later
 - Wrong: No. You must stop work
 
@@ -2165,12 +2673,76 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 
 **Exercise 7. Multiple choice (competency 7.7).** May you lend the phone to a friend?
 
+*Shown only where the project uses the CBIO-MCH-Register.*
+
 - **Correct:** No. It holds private things about families
 - Wrong: Yes, if the friend asks nicely
 
 *Explanation:* The phone holds what families told you in private. Keep it safe.
 
+**Exercise 8. Multiple choice (competency 7.7).** What do you write first on the form?
+
+*Shown only where the project uses paper records.*
+
+- **Correct:** The house number and the village
+- Wrong: What the family earns
+- Wrong: The weight of the baby
+
+*Explanation:* The form begins with where the house is: its number and the village.
+
+**Exercise 9. Multiple choice (competency 7.7).** Two families live in one house. How many forms do you fill in?
+
+*Shown only where the project uses paper records.*
+
+- **Correct:** Two, one for each family
+- Wrong: One for the house
+- Wrong: None
+
+*Explanation:* Each family has its own form, with the same house number and its own letter.
+
+**Exercise 10. Multiple choice (competency 7.7).** Only children are home. What do you do?
+
+*Shown only where the project uses paper records.*
+
+- **Correct:** Come back when an adult is home
+- Wrong: Ask the oldest child the questions
+- Wrong: Fill in the form with what you think is true
+
+*Explanation:* Do not ask children the questions. Come back when an adult is home.
+
+**Exercise 11. Multiple choice (competency 7.7).** A family says: count us, but do not visit us after. What do you do?
+
+*Shown only where the project uses paper records.*
+
+- **Correct:** Fill in the form, and write that they do not want visits
+- Wrong: Tell them they must accept visits
+- Wrong: Write nothing
+
+*Explanation:* Do the census, and write down that the family does not want visits.
+
+**Exercise 12. Multiple choice (competency 7.7).** Who may see the forms you have filled in?
+
+*Shown only where the project uses paper records.*
+
+- **Correct:** Your supervisor and the health team
+- Wrong: Anyone in the village
+- Wrong: Your friends
+
+*Explanation:* The forms hold what families told you in private. Keep them safe.
+
+**Exercise 13. Multiple choice (competency 7.7).** You find a mistake on a form after you have left the home. What do you do?
+
+*Shown only where the project uses paper records.*
+
+- **Correct:** Tell your supervisor the same day
+- Wrong: Leave it as it is
+- Wrong: Throw the form away
+
+*Explanation:* Tell your supervisor the same day, so that it can be corrected.
+
 ### Slide 13. Job aid: Well done [m07-c3 s13]
+
+*Shown only where the project uses the CBIO-MCH-Register.*
 
 **Words on the slide:** You finished the lesson.
 
@@ -2179,6 +2751,18 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 Well done. You have finished this lesson.
 Remember three things. Stand at the door when you record the house. Tap what you really found and what the family really said. Check before you save.
 Your supervisor will practise with you on a real phone, with example homes.
+
+### Slide 13p. Job aid: Well done [m07-c3 s13p]
+
+*Shown only where the project uses paper records.*
+
+**Words on the slide:** You finished the lesson.
+
+**Narration:**
+
+Well done. You have finished this lesson.
+Remember three things. Write the house number first. Write what you really found and what the family really said. Check the form before you leave.
+Your supervisor will practise with you on real forms.
 
 ## Unit test: Unit test: starting up (budget, community entry, mapping and census) [ut2]
 

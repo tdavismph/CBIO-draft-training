@@ -13,11 +13,14 @@ OUT = os.path.join(ROOT, "review/course-text")
 SEC = {"intro": "Introduction", "try": "Try it first", "teach": "Lesson", "practice": "Practice", "whatif": "What if?", "check": "Knowledge check", "jobaid": "Job aid", "faith": "Faith content (optional, not scored)"}
 KIND = {"mcq": "Multiple choice", "blank": "Fill in the blank", "match": "Matching pairs", "order": "Put in order", "sort": "Sort into groups", "calc": "Calculation", "scen": "Branching scenario", "assign": "Assignment", "flip": "Flip cards", "poll": "Self-check", "budget": "Budget sliders"}
 ROLE = {"M": "manager", "N": "nurse or supervisor", "C": "CHW"}
+ONLY = {"register": "Shown only where the project uses the CBIO-MCH-Register.", "paper": "Shown only where the project uses paper records."}
 
 
 def act(a, n):
     o = ["**Exercise %d. %s%s.** %s" % (n, KIND.get(a["type"], a["type"]), (" (competency %s)" % ", ".join(a["comp"])) if a.get("comp") else "", a["q"]), ""]
     t = a["type"]
+    if a.get("only"):
+        o += ["*%s*" % ONLY[a["only"]], ""]
     if a.get("nar"):  # the narration that introduces this exercise (its own recording)
         o += ["**Narration for exercise %d:**" % n, ""] + [p for p in a["nar"].split("\n") if p.strip()] + [""]
     if t == "mcq":
@@ -60,6 +63,8 @@ def lesson(lid, title, paths):
     o = ["## Lesson: %s [%s]" % (title, lid), "", "*For: %s.*" % ", ".join(ROLE[p] for p in paths), ""]
     for s in L["slides"]:
         o += ["### Slide %s. %s: %s [%s %s]" % (s["id"][1:].lstrip("0"), SEC.get(s["sec"], s["sec"]), s["title"], lid, s["id"]), ""]
+        if s.get("only"):
+            o += ["*%s*" % ONLY[s["only"]], ""]
         if s.get("cap"):
             o += ["**Words on the slide:** " + s["cap"], ""]
         if s.get("points"):
