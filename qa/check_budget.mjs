@@ -26,7 +26,8 @@ if (fs.existsSync(calc)) {
   console.log(`calculator comparison: ${plans.length} plans, ${bad} different`);
 } else { out.push('- No copy of the Budget Calculator on this machine, so the comparison was skipped.'); console.log('calculator comparison skipped'); }
 // the exercises
-const ok = (a, set) => { const m = B.model(set), idx = m.total / B.model({}).total * 100, broken = (a.limits || []).filter(l => !({ '<=': m[l.k] <= l.v + 1e-9, '>=': m[l.k] >= l.v - 1e-9, '=': Math.abs(m[l.k] - l.v) < 1e-9 })[l.op]); return { idx, pass: Math.abs(idx - a.target) <= a.tol + 1e-9 && !broken.length, broken }; };
+// a.unit 'year' or 'total': the target is in dollars for one year or for the whole project. No unit: a number where the example project is 100.
+const ok = (a, set) => { const m = B.model(set), idx = a.unit === 'year' ? m.total / m.years : a.unit === 'total' ? m.total : m.total / B.model({}).total * 100, broken = (a.limits || []).filter(l => !({ '<=': m[l.k] <= l.v + 1e-9, '>=': m[l.k] >= l.v - 1e-9, '=': Math.abs(m[l.k] - l.v) < 1e-9 })[l.op]); return { idx, pass: Math.abs(idx - a.target) <= a.tol + 1e-9 && !broken.length, broken }; };
 let n = 0; const dir = path.join(ROOT, 'docs/content/en/lessons');
 out.push('', '| Lesson | Target | Start | Model plan | One slider alone |', '|---|---|---|---|---|');
 for (const f of fs.readdirSync(dir).sort()) {
@@ -34,10 +35,11 @@ for (const f of fs.readdirSync(dir).sort()) {
   for (const s of L.slides) for (const a of (s.acts || [])) if (a.type === 'budget') {
     n++; const start = ok(a, a.start), model = ok(a, Object.assign({}, a.start, a.model)); const solo = [];
     for (const c of a.controls) { if (c.toggle) { const r = ok(a, Object.assign({}, a.start, { [c.k]: a.start[c.k] ? 0 : 1 })); if (r.pass) solo.push(c.k); } else for (let v = c.min; v <= c.max + 1e-9; v += c.step) { if (ok(a, Object.assign({}, a.start, { [c.k]: v })).pass) { solo.push(c.k + '=' + v); break; } } }
-    const probs = []; if (start.pass) probs.push('the starting plan already passes'); if (!model.pass) probs.push('the model plan does not pass (index ' + model.idx.toFixed(1) + ', broken: ' + model.broken.map(l => l.k).join(' ') + ')');
+    const probs = []; if (start.pass) probs.push('the starting plan already passes'); if (!model.pass) probs.push('the model plan does not pass (cost ' + model.idx.toFixed(1) + ', broken: ' + model.broken.map(l => l.k).join(' ') + ')');
     for (const k of Object.keys(a.model)) if (!a.controls.find(c => c.k === k)) probs.push('the model plan changes ' + k + ', which has no control');
     if (probs.length) { fail++; console.log('PROBLEM', L.id, s.id, probs.join('; ')); }
-    out.push(`| ${L.id} ${s.id} | ${a.target} within ${a.tol} | ${start.idx.toFixed(1)} | ${model.idx.toFixed(1)}${model.pass ? '' : ' FAILS'} | ${solo.join(', ') || 'none'} |`);
+    const sh = x => a.unit ? '$' + Math.round(x).toLocaleString('en-US') : x.toFixed(1), un = a.unit === 'year' ? ' a year' : a.unit === 'total' ? ' in all' : ' (example project = 100)';
+    out.push(`| ${L.id} ${s.id} | ${sh(a.target)}${un}, within ${sh(a.tol)} | ${sh(start.idx)} | ${sh(model.idx)}${model.pass ? '' : ' FAILS'} | ${solo.join(', ') || 'none'} |`);
   }
 }
 out.push('', `Budget exercises: ${n}. Failures: ${fail}.`);

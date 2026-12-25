@@ -160,7 +160,7 @@ def parse_activity(kind, comp, head, lines, where):
         if not a["fields"]:
             raise SrcError("%s: BLANK needs at least one sentence" % where)
     elif kind == "BUDGET":
-        # target: 80 ~ 3 | start: pop=36000 | slider: key min max step | toggle: key | limit: key <= 15 :: text | model: key=value ...
+        # target: 80 ~ 3 | unit: year or total (cost shown in dollars; without it, as a number where the example project is 100) | start: pop=36000 | slider: key min max step | toggle: key | limit: key <= 15 :: text | model: key=value ...
         kv = lambda t: {x.split("=")[0]: float(x.split("=")[1]) for x in t.split()}
         a.update({"start": {}, "controls": [], "limits": [], "model": {}})
         for l in body:
@@ -170,6 +170,10 @@ def parse_activity(kind, comp, head, lines, where):
                 if k == "target":
                     t, _, tol = v.partition("~")
                     a["target"], a["tol"] = float(t), float(tol or 3)
+                elif k == "unit":
+                    if v not in ("year", "total"):
+                        raise ValueError
+                    a["unit"] = v
                 elif k == "start":
                     a["start"] = kv(v)
                 elif k == "model":

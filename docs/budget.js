@@ -1,8 +1,9 @@
 /* Budget model for the "budget slider" exercises.
    The steps and the example prices are those of the MCH part of the CBIO+ Budget Calculator
    (tdavismph/CBIOtools, budget-calculator/index.html, function modelMCHN, as it stood on 14 December 2026).
-   The exercises never show a price or a sum of money. They show the cost of a plan as a number
-   where the example project (30,000 people, three years) is 100.
+   An exercise shows the cost of a plan in US dollars at these example prices, for one year or for the
+   whole project (the exercise's "unit"). Without a unit it shows a number where the example project
+   (30,000 people, three years) is 100.
    qa/check_budget.mjs compares this file with the calculator itself. */
 (function (root) {
   var DEFAULTS = { m_years: 3, m_pop: 30000, m_perHH: 5, m_hhPerComm: 100, m_hhPerCHV: 100, m_commPerCoord: 7, m_cbr: 30, m_womenPerCGV: 9, m_cgvPerGroup: 10, m_groupsPerProm: 2, m_careGroups: 1, m_homeVisits: 1, m_vitalEvents: 1, m_cbc: 0, m_nFacilities: 2, m_tba: 1, m_vhc: 1, m_ba: 1, m_meaningful: 1, m_cgvTablets: 0, m_kpc: 1, m_dissem: 1, m_chvStipend: 25, m_promStipend: 25, m_fieldSal: 5100, m_projLead: 4930, m_nurseSal: 5100, m_nursesPerFac: 2, m_tablet: 120, m_cgvTablet: 15, m_meaningfulUser: 180, m_meaningfulUsers: 0, m_anthroKit: 115, m_heightBoards: 0, m_heightBoard: 15, m_chvKit: 50, m_dayLabor: 10, m_mapGuide: 10, m_paintCan: 15, m_chvTrain: 25, m_cgvTrain: 15, m_baCost: 1000, m_entry: 47, m_vhcCost: 120, m_recognition: 8, m_refresher: 8, m_sms: 1800, m_router: 30, m_dataBundle: 5, m_dbHost: 25, m_laptop: 500, m_transport: 3600, m_office: 1581, m_kpcRound: 1300, m_audit: 3000, m_dissemCost: 300, m_tbaInc: 1.5, m_facilityDeliv: 80, m_solar: 20000, m_borehole: 8000, m_birthSpace: 500, m_clinEquip: 6000, m_cbcSupplies: 2400, m_taVisit: 3200, m_evalQA: 3500, m_contPct: 4, m_govInkind: 0 };

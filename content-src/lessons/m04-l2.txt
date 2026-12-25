@@ -11,7 +11,7 @@ unverified: "About four households in ten have a pregnant woman or a child under
 unverified: The estimate of visits per month (enrolled women, times eleven visits, divided by about 30 months from the second trimester to the child's second birthday) was worked out for this lesson from the visit schedule. No source gives a CHW workload figure. For review.
 unverified: The two arrangements, "the CHW leads the Care Group" and "a separate promoter leads the Care Group", are taken from the example work plan and the Budget Calculator. No source compares them.
 unverified: The mountain scenario and its model answer apply the 2005 manual's factors and the 2014 Care Group criteria to an invented case.
-unverified: The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost as a number where the example project is 100, and no money. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source.
+unverified: The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost in US dollars at those example prices, rounded to the nearest hundred, because the project lead asked for dollar figures on 25 December 2026. The amounts are examples, not the cost of a real project, and they change when the calculator's example prices change. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source.
 
 == intro | Welcome and recap
 V: icon | guide
@@ -210,8 +210,9 @@ MCQ[4.4]: One community has only 40 households and 4 volunteers. How can it have
 - Run a Care Group of its own with the 4 volunteers, meeting in the community itself
 - Leave the community out of Care Groups, and reach its families by CHW home visits alone
 ! A Care Group needs 6 to 16 volunteers. Volunteers from two or three small communities close together can form one group.
-BUDGET[4.3]: The district asks you to serve 36,000 people. Your funds match the example structure for 30,000 people, which is shown here as a cost of 100. The CHWs in this district work part-time, and each can make no more than 20 scheduled home visits a month. Move the ratios until the cost is back to about 100. Keep every limit.
-target: 100 ~ 3
+BUDGET[4.3]: The district asks you to serve 36,000 people. Your funds are $130,000 a year, which pays for the example structure for 30,000 people. The CHWs in this district work part-time, and each can make no more than 20 scheduled home visits a month. Move the ratios until the cost is back to about $130,000 a year. Keep every limit.
+target: 130000 ~ 4000
+unit: year
 start: pop=36000
 slider: hhPerCHV 60 200 10
 slider: commPerCoord 5 12 1

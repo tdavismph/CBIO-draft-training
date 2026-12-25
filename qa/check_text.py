@@ -12,7 +12,7 @@ import json, os, re, sys, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGET = {"std": 9.0, "data": 9.0, "chw": 5.5}
 MONEY = re.compile(r"[$€£]|\bUSD\b|\bdollars?\b|\bshillings?\b|\bcedis?\b|\bKES\b|\bGHS\b", re.I)
-ALLOW_MONEY = set()  # no lesson may state amounts of money, Module 5 included
+ALLOW_MONEY = set()  # no lesson may state amounts of money, Module 5 included. The one exception is a budget slider exercise (see below)
 
 
 def syllables(w):
@@ -67,8 +67,11 @@ def main():
             probs.append("em dash or en dash")
         if re.search(r"home visit register", txt, re.I):
             probs.append("mentions the Home Visit Register")
-        if lid not in ALLOW_MONEY and MONEY.search(txt):
-            probs.append("mentions money: " + MONEY.search(txt).group(0))
+        # budget slider exercises show dollar amounts (decision 52). Everything else in a lesson may not.
+        L2 = dict(L, slides=[dict(sl, acts=[x for x in (sl.get("acts") or []) if x.get("type") != "budget"]) for sl in L["slides"]], unverified=[u for u in (L.get("unverified") or []) if "budget slider" not in str(u)])
+        txt2 = "\n".join(all_strings(L2))
+        if lid not in ALLOW_MONEY and MONEY.search(txt2):
+            probs.append("mentions money: " + MONEY.search(txt2).group(0))
         if not L.get("sources"):
             probs.append("no source notes")
         bad += bool(probs)
@@ -79,6 +82,11 @@ def main():
         if not os.path.exists(f):
             continue
         txt = open(f, encoding="utf8").read()
+        if f.endswith("course.json"):
+            # the note under a budget slider exercise says that its amounts are in US dollars (decision 52)
+            cj = json.loads(txt)
+            cj.get("ui", {}).pop("budNoteMoney", None)
+            txt = json.dumps(cj, ensure_ascii=False)
         txt = re.sub(r"<style.*?</style>|<[^>]+>", " ", txt, flags=re.S)
         probs = []
         if "\u2014" in txt or "\u2013" in txt:

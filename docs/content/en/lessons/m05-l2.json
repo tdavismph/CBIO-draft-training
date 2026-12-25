@@ -15,8 +15,8 @@
 "Every figure in this lesson depends on the calculator's example prices of 14 December 2026. If the calculator changes, the keyed answers on shares and percentage changes will no longer match the live tool. The course links to its own stored copy for this reason. The answers on staff numbers depend only on the formulas.",
 "The \"fit to funding\" scenario and its preferred answer (a smaller area, with ratios kept inside their limits) apply Module 4's guidance. No source prescribes how to cut a CBIO+ budget.",
 "In the small pilot scenario the calculator's promoter line is read as the one supervisor who supports all eight Care Groups. This follows the settings of the sample budget for 2,400 households. The sample does not explain the choice.",
-"The lesson gives no amounts of money. Learners read amounts in the calculator and report only counts and percentages.",
-"The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost as a number where the example project is 100, and no money. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source."
+"Outside the budget slider exercise, the lesson gives no amounts of money. Learners read amounts in the calculator and report only counts and percentages.",
+"The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost in US dollars at those example prices, rounded to the nearest hundred, because the project lead asked for dollar figures on 25 December 2026. The amounts are examples, not the cost of a real project, and they change when the calculator's example prices change. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source."
 ],
 "slides": [
 {
@@ -475,8 +475,8 @@
 "comp": [
 "5.4"
 ],
-"q": "Fit the example project to the funding. The funder can pay about four fifths of the plan, which is shown here as a target of 80. The CHWs work part-time, and each can make no more than 20 scheduled home visits a month. Find a plan that meets the target and keeps every quality limit.",
-"why": "More than one plan works. A smaller area of 24,000 people, with 12 enrolled women for each volunteer, costs about 81. The full area of 30,000 people can also reach about 80, with 140 households for each CHW, 9 communities for each coordinator, 15 women for each volunteer and 4 Care Groups for each promoter. That plan leaves every worker at or near a limit. Two years would cost still less, and it is too short for the method. Without the surveys and the registration, the project could not show its results.",
+"q": "Fit the example project to the funding. The example plan costs about $389,300 for three years. The funder can pay about four fifths of that, $311,000. The CHWs work part-time, and each can make no more than 20 scheduled home visits a month. Find a plan that meets the target and keeps every quality limit.",
+"why": "More than one plan works. A smaller area of 24,000 people, with 12 enrolled women for each volunteer, costs about $315,400. The full area of 30,000 people can also come to about $310,500, with 140 households for each CHW, 9 communities for each coordinator, 15 women for each volunteer and 4 Care Groups for each promoter. That plan leaves every worker at or near a limit. Two years would cost still less, and it is too short for the method. Without the surveys and the registration, the project could not show its results.",
 "start": {},
 "controls": [
 {
@@ -566,8 +566,9 @@
 "pop": 24000.0,
 "womenPerCGV": 12.0
 },
-"target": 80.0,
-"tol": 3.0
+"target": 311000.0,
+"tol": 12000.0,
+"unit": "total"
 }
 ],
 "visual": {

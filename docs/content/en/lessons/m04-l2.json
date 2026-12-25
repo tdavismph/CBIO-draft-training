@@ -19,7 +19,7 @@
 "The estimate of visits per month (enrolled women, times eleven visits, divided by about 30 months from the second trimester to the child's second birthday) was worked out for this lesson from the visit schedule. No source gives a CHW workload figure. For review.",
 "The two arrangements, \"the CHW leads the Care Group\" and \"a separate promoter leads the Care Group\", are taken from the example work plan and the Budget Calculator. No source compares them.",
 "The mountain scenario and its model answer apply the 2005 manual's factors and the 2014 Care Group criteria to an invented case.",
-"The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost as a number where the example project is 100, and no money. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source."
+"The budget slider exercise works out cost with the steps and example prices of the CBIO+ Budget Calculator as it stood on 14 December 2026 (docs/budget.js; qa/check_budget.mjs compares the two). It shows cost in US dollars at those example prices, rounded to the nearest hundred, because the project lead asked for dollar figures on 25 December 2026. The amounts are examples, not the cost of a real project, and they change when the calculator's example prices change. The limit of 20 scheduled visits a month for a part-time CHW is a condition set for the exercise. It is not a standard from any source."
 ],
 "slides": [
 {
@@ -498,7 +498,7 @@
 "comp": [
 "4.3"
 ],
-"q": "The district asks you to serve 36,000 people. Your funds match the example structure for 30,000 people, which is shown here as a cost of 100. The CHWs in this district work part-time, and each can make no more than 20 scheduled home visits a month. Move the ratios until the cost is back to about 100. Keep every limit.",
+"q": "The district asks you to serve 36,000 people. Your funds are $130,000 a year, which pays for the example structure for 30,000 people. The CHWs in this district work part-time, and each can make no more than 20 scheduled home visits a month. Move the ratios until the cost is back to about $130,000 a year. Keep every limit.",
 "why": "No single ratio does it. One plan that works has 130 households for each CHW, 8 communities for each supervisor and 12 enrolled women for each volunteer. Giving each CHW 200 households lowers the cost by about as much, but each CHW would then owe about 28 visits a month. Volunteers are not paid, so changing their ratio moves the cost only a little. If no plan inside the limits fits the funds, begin with a smaller area.",
 "start": {
 "pop": 36000.0
@@ -566,8 +566,9 @@
 "commPerCoord": 8.0,
 "womenPerCGV": 12.0
 },
-"target": 100.0,
-"tol": 3.0
+"target": 130000.0,
+"tol": 4000.0,
+"unit": "year"
 },
 {
 "type": "flip",

@@ -678,9 +678,9 @@ The same thirty thousand people can need very different structures. Read the cas
 
 *Explanation:* A Care Group needs 6 to 16 volunteers. Volunteers from two or three small communities close together can form one group.
 
-**Exercise 4. Budget sliders (competency 4.3).** The district asks you to serve 36,000 people. Your funds match the example structure for 30,000 people, which is shown here as a cost of 100. The CHWs in this district work part-time, and each can make no more than 20 scheduled home visits a month. Move the ratios until the cost is back to about 100. Keep every limit.
+**Exercise 4. Budget sliders (competency 4.3).** The district asks you to serve 36,000 people. Your funds are $130,000 a year, which pays for the example structure for 30,000 people. The CHWs in this district work part-time, and each can make no more than 20 scheduled home visits a month. Move the ratios until the cost is back to about $130,000 a year. Keep every limit.
 
-- Target: 100, give or take 3. Limits: No volunteer serves more than 15 enrolled women; Every Care Group has 6 to 16 volunteers; Each supervisor supports no more than 10 CHWs and promoters; Each CHW makes no more than 20 scheduled visits a month
+- Target: $130,000 a year, give or take $4,000. Limits: No volunteer serves more than 15 enrolled women; Every Care Group has 6 to 16 volunteers; Each supervisor supports no more than 10 CHWs and promoters; Each CHW makes no more than 20 scheduled visits a month
 
 *Explanation:* No single ratio does it. One plan that works has 130 households for each CHW, 8 communities for each supervisor and 12 enrolled women for each volunteer. Giving each CHW 200 households lowers the cost by about as much, but each CHW would then owe about 28 visits a month. Volunteers are not paid, so changing their ratio moves the cost only a little. If no plan inside the limits fits the funds, begin with a smaller area.
 

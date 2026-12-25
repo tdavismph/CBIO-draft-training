@@ -3338,9 +3338,9 @@ The same thirty thousand people can need very different structures. Read the cas
 
 *Explanation:* A Care Group needs 6 to 16 volunteers. Volunteers from two or three small communities close together can form one group.
 
-**Exercise 4. Budget sliders (competency 4.3).** The district asks you to serve 36,000 people. Your funds match the example structure for 30,000 people, which is shown here as a cost of 100. The CHWs in this district work part-time, and each can make no more than 20 scheduled home visits a month. Move the ratios until the cost is back to about 100. Keep every limit.
+**Exercise 4. Budget sliders (competency 4.3).** The district asks you to serve 36,000 people. Your funds are $130,000 a year, which pays for the example structure for 30,000 people. The CHWs in this district work part-time, and each can make no more than 20 scheduled home visits a month. Move the ratios until the cost is back to about $130,000 a year. Keep every limit.
 
-- Target: 100, give or take 3. Limits: No volunteer serves more than 15 enrolled women; Every Care Group has 6 to 16 volunteers; Each supervisor supports no more than 10 CHWs and promoters; Each CHW makes no more than 20 scheduled visits a month
+- Target: $130,000 a year, give or take $4,000. Limits: No volunteer serves more than 15 enrolled women; Every Care Group has 6 to 16 volunteers; Each supervisor supports no more than 10 CHWs and promoters; Each CHW makes no more than 20 scheduled visits a month
 
 *Explanation:* No single ratio does it. One plan that works has 130 households for each CHW, 8 communities for each supervisor and 12 enrolled women for each volunteer. Giving each CHW 200 households lowers the cost by about as much, but each CHW would then owe about 28 visits a month. Volunteers are not paid, so changing their ratio moves the cost only a little. If no plan inside the limits fits the funds, begin with a smaller area.
 
@@ -4116,9 +4116,9 @@ Work out the staff for this area by hand, as the calculator would. Round up at e
 
 *Explanation:* Set-up costs come once and fall mostly in the first year. Pay, supervision, meetings and refresher training return every year.
 
-**Exercise 3. Budget sliders (competency 5.1).** See which ratios move the cost. Your funder agrees to five years for the example project of 30,000 people. Three years cost 100. Five years, with nothing else changed, cost about 158. The funder can pay 148. The CHWs work part-time, and each can make no more than 20 scheduled home visits a month. Change the ratios to bring the cost to about 148.
+**Exercise 3. Budget sliders (competency 5.1).** See which ratios move the cost. Your funder agrees to five years for the example project of 30,000 people. Three years cost about $389,300. Five years, with nothing else changed, cost about $613,800. The funder can pay $577,000. The CHWs work part-time, and each can make no more than 20 scheduled home visits a month. Change the ratios to bring the cost of the five years to about $577,000.
 
-- Target: 148, give or take 3. Limits: No volunteer serves more than 15 enrolled women; Each supervisor supports no more than 10 CHWs and promoters; Each CHW makes no more than 20 scheduled visits a month
+- Target: $577,000 for the whole project, give or take $12,000. Limits: No volunteer serves more than 15 enrolled women; Each supervisor supports no more than 10 CHWs and promoters; Each CHW makes no more than 20 scheduled visits a month
 
 *Explanation:* The ratios for paid people move the cost most. One more community for each coordinator is enough here, and so are 30 more households for each CHW. Raising the enrolled women for each volunteer from 9 to 15 is not enough by itself, because volunteers are not paid. Notice also that five years cost less than five thirds of three years. The set-up costs come only once.
 
@@ -4514,11 +4514,11 @@ Two questions about reading the calculator's results.
 
 *Explanation:* The calculator will accept the figure. It does not know your terrain. Work out the visits each month, as in Module 4, and make sure each woman still receives all of her visits.
 
-**Exercise 3. Budget sliders (competency 5.4).** Fit the example project to the funding. The funder can pay about four fifths of the plan, which is shown here as a target of 80. The CHWs work part-time, and each can make no more than 20 scheduled home visits a month. Find a plan that meets the target and keeps every quality limit.
+**Exercise 3. Budget sliders (competency 5.4).** Fit the example project to the funding. The example plan costs about $389,300 for three years. The funder can pay about four fifths of that, $311,000. The CHWs work part-time, and each can make no more than 20 scheduled home visits a month. Find a plan that meets the target and keeps every quality limit.
 
-- Target: 80, give or take 3. Limits: No volunteer serves more than 15 enrolled women; Each supervisor supports no more than 10 CHWs and promoters; Each CHW makes no more than 20 scheduled visits a month; The project runs for at least the three years first planned; The surveys stay in the plan; The census and the registration of births and deaths stay in the plan
+- Target: $311,000 for the whole project, give or take $12,000. Limits: No volunteer serves more than 15 enrolled women; Each supervisor supports no more than 10 CHWs and promoters; Each CHW makes no more than 20 scheduled visits a month; The project runs for at least the three years first planned; The surveys stay in the plan; The census and the registration of births and deaths stay in the plan
 
-*Explanation:* More than one plan works. A smaller area of 24,000 people, with 12 enrolled women for each volunteer, costs about 81. The full area of 30,000 people can also reach about 80, with 140 households for each CHW, 9 communities for each coordinator, 15 women for each volunteer and 4 Care Groups for each promoter. That plan leaves every worker at or near a limit. Two years would cost still less, and it is too short for the method. Without the surveys and the registration, the project could not show its results.
+*Explanation:* More than one plan works. A smaller area of 24,000 people, with 12 enrolled women for each volunteer, costs about $315,400. The full area of 30,000 people can also come to about $310,500, with 140 households for each CHW, 9 communities for each coordinator, 15 women for each volunteer and 4 Care Groups for each promoter. That plan leaves every worker at or near a limit. Two years would cost still less, and it is too short for the method. Without the surveys and the registration, the project could not show its results.
 
 ### Slide 11. What if?: What if? [m05-l2 s11]
 

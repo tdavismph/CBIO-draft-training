@@ -185,7 +185,7 @@ body.chw .spk{display:block;margin:4px 0 10px;font-size:calc(20px*var(--fs,1));p
 .budc .tog{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-weight:600}.budc .tog input{width:22px;height:22px;accent-color:var(--blue)}
 .budr{border:1.5px solid var(--line);border-radius:12px;padding:12px;background:var(--blueSoft)}
 .budsum{position:sticky;top:52px;z-index:3;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:6px 12px;margin:0 0 14px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
-.budsum .idx{font:800 calc(34px*var(--fs,1)) system-ui;color:var(--amber)}.budsum .idx.hit{color:var(--green)}
+.budsum .idx{font:800 calc(34px*var(--fs,1)) system-ui;color:var(--amber)}.budsum .idx.hit{color:var(--green)}.budsum .alt:empty{display:none}
 .budr .bbar{position:relative;height:26px;background:var(--bg);border:1px solid var(--line);border-radius:6px;margin:2px 0 6px;overflow:hidden}
 .budr .bbar .bsegs{display:flex;height:100%}.budr .bbar .bsegs i{display:block;height:100%}
 .budr .bbar .mark{position:absolute;top:0;bottom:0;width:0;border-left:3px dashed var(--ink)}

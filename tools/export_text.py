@@ -44,7 +44,10 @@ def act(a, n):
     elif t == "poll":
         o += ["- %s: %s" % (l, a["tips"][i]) for i, l in enumerate(a["levels"])]
     elif t == "budget":
-        o += ["- Target: %g, give or take %g. Limits: %s" % (a["target"], a["tol"], "; ".join(l["t"] for l in a["limits"]))]
+        if a.get("unit"):
+            o += ["- Target: ${:,.0f}{}, give or take ${:,.0f}. Limits: {}".format(a["target"], " a year" if a["unit"] == "year" else " for the whole project", a["tol"], "; ".join(l["t"] for l in a["limits"]))]
+        else:
+            o += ["- Target: %g, give or take %g. Limits: %s" % (a["target"], a["tol"], "; ".join(l["t"] for l in a["limits"]))]
     if a.get("why"):
         o += ["", "*Explanation:* " + a["why"]]
     return o + [""]
