@@ -23,3 +23,7 @@ Flow `rsK3zhAs7x5B3Tw8JH7m`: stills and narration for the eight site-visit clips
 Credits read at 20:20 UTC, after every run above except the last three had been charged: 286,125 of 610,000 used. The last three runs cost about 71,700. About 252,000 remain, well above the 50,000 at which narration must stop.
 
 Final reading at the end of narration and clips: 357,876 of 610,000 used; 252,124 remain.
+
+## Picture runs already paid for (25 December 2026)
+
+Flow `ez7UQ6wgWH4PVGHPQgaC`: the 79 opening scenes of the lessons (`content-src/scenes.json`, `tools/build_scenes.py`). Started once on 25 December 2026. Do not start it again. Sessions: `O3fwXP16cY1UYQYfsckj`, `LimtjmIvu73lBzWqzOnf`, `qwxDA8iWfRZ3iCXYVm6c`, `ggkkInzHdVN4PUjQIbKc`. Estimate before the run: about 5,000 credits for all 79 at medium quality, 1280 by 720. To collect the pictures, read the status of the four sessions into a file and run `python3 tools/build_scenes.py fetch <file>` and then `python3 tools/build_scenes.py place`.
