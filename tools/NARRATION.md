@@ -19,8 +19,28 @@ Cost: about half a credit for each character. `python3 tools/narration.py report
 
 Every recording is brought to one loudness (about -18 LUFS, mono) with a peak limiter when it is fetched (`narration.encode`).
 The voice service returns takes at very different levels: before levelling, single takes ran from -42 to -20 LUFS.
-`python3 tools/narr_loudness.py --check` measures every file and lists any that is silent, falls silent before its end, or is
-more than 1 LU off. Run it after any recording and before a release. `python3 tools/narr_loudness.py` levels files that are off.
+`python3 tools/narr_loudness.py --check` measures every file and lists any that is silent, falls silent before its end, is
+more than 1 LU off, or in which the voice fades. Run it after any recording and before a release. `python3 tools/narr_loudness.py`
+levels files that are off and evens out files in which the voice fades.
+
+One loudness for a whole file does not mend a voice that fades within it. In a long take the voice often starts loud and is
+15 to 20 dB quieter by the end: after the levelling of 25 December, the level of the speech still moved by more than 6 dB
+within 312 of 1,084 files. `narration.encode` now follows the level of the speech over about six seconds at a time and turns
+the quiet stretches up (`narration.even`), wherever the level moves by more than 6 dB. Changes of less than 2 dB are left
+alone, so the stress on words and sentences stays as the voice gave it. This step needs `numpy`.
+
+## The spoken name
+
+The voice reads "C-B-I-O" letter by letter and slowly: 0.75 to 3.5 seconds, 2.1 at the median. The project lead chose a
+treatment by ear on 26 December 2026 (DECISIONS.md), and `tools/narr_name.py` applies it. It makes no new speech and uses
+no credits: the pauses between the letters are cut, and the name is played faster at the same pitch, to a little over one
+second. `narration.encode` does this for every recording whose script holds the name, when it is given the script
+(`text=`), as `narration.py fetch` and `narr_passage.py fetch` give it. The manifest records the length of the name
+before and after (`name_secs`).
+
+The name is found by lining the recording up with its script, offline. This needs `pip install pocketsphinx` and `numpy`.
+Without them the recording is saved as the voice gave it. After any recording run `python3 tools/narr_name.py --check`,
+which lists recordings that hold the name and were not treated; `python3 tools/narr_name.py` treats them.
 
 ## Questions with their own recording (CHW lessons)
 
@@ -30,7 +50,7 @@ exercise) and its own file, `<slide>-q<number>.mp3` (for example `s10-q2.mp3`). 
 
 ## Notes
 
-- The text sent to the voice writes "CBIO" as "C-B-I-O" and "CBIO+" as "C-B-I-O plus" (DECISIONS.md, entry 20). The manifest holds the text as sent.
+- The text sent to the voice writes "CBIO" as "C-B-I-O" and "CBIO+" as "C-B-I-O plus" (DECISIONS.md, entry 20). The manifest holds the text as sent. The name is then shortened in the recording (see "The spoken name" above).
 - A slide whose narration is changed after recording keeps its old audio until the file is deleted and the slide is narrated again. `tools/narration.py report` does not detect this. Compare the manifest text with the lesson before a release.
 - Knowledge-check questions and "what if" answers are not part of the recorded narration. In CHW lessons the device voice reads them (DECISIONS.md, entry 22).
 - A French version would use `docs/audio/fr/` with the same file names.

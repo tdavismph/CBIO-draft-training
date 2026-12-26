@@ -167,7 +167,8 @@ def fetch(files):
             # of the cut. ffmpeg timed that fade from the start of the whole take, so every slide after the first in a passage
             # was silent from the moment the take had run for as long as that slide lasts (528 of 668 files). N.encode cuts
             # first and fades after, and brings each slide to the course loudness.
-            lu = N.encode(src, out, t0, t1)
+            lu = N.encode(src, out, t0, t1, text=p["text"])
+            name = N.LAST.get("name")
             if lu is None:
                 print("SILENT after cutting, not saved: %s %s" % (lid, p["slide"])); continue
             dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip() or 0)
@@ -175,6 +176,7 @@ def fetch(files):
             man["files"]["%s/%s.mp3" % (lid, p["slide"])] = {"text": p["text"], "characters": len(p["text"]), "seconds": round(dur, 1), "date": prev.get("date") or datetime.date.today().isoformat(), "take": 1, "passage": name, "lufs": round(lu, 1)}
             if prev.get("date"): man["files"]["%s/%s.mp3" % (lid, p["slide"])]["cut_again"] = datetime.date.today().isoformat()
             if gap is not None: man["files"]["%s/%s.mp3" % (lid, p["slide"])]["pause_at_cut"] = round(gap, 2)
+            if name: man["files"]["%s/%s.mp3" % (lid, p["slide"])]["name_secs"] = name
             saved += 1
     json.dump(man, open(N.MAN, "w", encoding="utf8"), ensure_ascii=False, indent=1)
     gaps.sort()
