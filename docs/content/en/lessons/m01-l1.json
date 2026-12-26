@@ -35,7 +35,7 @@
 "Esther walks along a red path that passes every house in the village. At each door a family waves to her. Joyce walks a few steps behind."
 ]
 },
-"nar": "Hello, and welcome to the CBIO+ course. I am your guide. I will be with you in every lesson.\nThis is the first lesson, so there is no earlier lesson to recall. In later lessons I will start with a short reminder of the lesson before.\nCBIO stands for Census-Based, Impact-Oriented. It is a way of running a health program together with a community. CBIO+ is CBIO with two additions, which you will meet in the next lesson.\nIn this lesson you will learn what the two halves of the name mean. You will learn about two kinds of priorities, and about the steps a CBIO program follows. You will also learn why a CBIO program visits every home.\nMost examples in this course come from maternal and child health. The same ideas apply to other health problems, and we will say so when it matters.\nEach lesson follows the same order. First you try a problem. Then comes the teaching, then practice, and then a short knowledge check. Let us begin."
+"nar": "Hello, and welcome to the CBIO+ course. I am your guide. I will be with you in every lesson.\nThis is the first lesson, so there is no earlier lesson to recall. In later lessons I will start with a short reminder of the lesson before.\nCBIO stands for Census-Based, Impact-Oriented. It is a way of running a health program together with a community. CBIO+ is CBIO with two additions, which you will learn about in the next lesson.\nIn this lesson you will learn what the two halves of the name mean. You will learn about two kinds of priorities, and about the steps a CBIO program follows. You will also learn why a CBIO program visits every home.\nMost examples in this course come from maternal and child health. The same ideas apply to other health problems that can be addressed with CBIO+ like hypertension and diabetes, and we will say so when it matters.\nEach lesson follows the same order. First you try a problem. Then comes the teaching, then practice, and then a short knowledge check. Let us begin."
 },
 {
 "id": "s02",
@@ -90,7 +90,7 @@
 "args": [
 "Census-based: Every household is listed, Every household takes part, The program knows who is missed",
 "",
-"Impact-oriented: Health is measured in a defined population, The program checks whether health improved, In high-mortality areas it counts deaths"
+"Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving, In high-mortality areas it counts deaths or estimates other impact like DALYs"
 ]
 },
 "nar": "The name has two halves. Take them one at a time.\n\"Census-based\" means that the program involves every household in its area. A census is a visit to every household to list the people who live there. Dr. Henry Perry, who helped develop CBIO in Bolivia, explains why he keeps this word. A program can call itself \"community-based\" and still leave some households out. \"Census\" means every household and every person is included.\n\"Impact-oriented\" means that the program measures health in a defined population. A defined population is all the people living inside agreed boundaries. The program then checks whether the health of those people has improved. Impact means a change in health itself, such as fewer deaths. It is different from counting the services a program delivered.\nIn places where many young children and mothers die, a CBIO program asks one question above the others. Are fewer people dying in the groups at highest risk?\nSo the name is a short description of the method. Know every household. Measure whether health got better."
@@ -568,5 +568,5 @@
 "N"
 ],
 "kind": "std",
-"words": 1900
+"words": 1911
 }

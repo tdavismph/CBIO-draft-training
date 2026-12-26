@@ -77,7 +77,7 @@ C: Volunteers teach their neighbors.
 N: A Care Group is a group of volunteers. Most are mothers. Their neighbors chose them.
 The volunteers are called Care Group Volunteers. They are not paid.
 The group meets with a worker like you. In the meeting, they learn one lesson. For example, they learn why a baby needs only breast milk for the first six months.
-Then each volunteer goes home. She visits the homes near her. She has about 8 to 15 homes. She teaches each family the same lesson.
+Then each volunteer goes home. She visits the homes near her and meets with the caregivers in those homes in a group meeting, the Neighbor Group meeting (also called a Neighbor Circle meeting in some projects). She has about 8 to 15 homes. She promotes healthy behaviors with each family following the same lesson that she was taught by the Care Group Promoter.
 So one meeting reaches many homes. The volunteers also tell you when a woman is pregnant, when a baby is born, and when someone dies.
 
 == teach | A birthing center close to home
@@ -96,10 +96,10 @@ N: Here are two questions about the three parts.
 First question. What does a Care Group Volunteer do? Tap one answer.
 The first answer is: she teaches the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses.
 MCQ[1.4]: What does a Care Group Volunteer do?
-+ {volunteer} She teaches the families near her home
++ {volunteer} She promotes healthy behaviors with the families near her home
 - {clinic} She works in the hospital
 - {house} She builds houses
-! A Care Group Volunteer learns a lesson in her group. Then she teaches it to the families near her, about 8 to 15 homes.
+! A Care Group Volunteer learns a lesson in her group. Then she promotes healthy behaviors based on that lesson to the families near her, about 8 to 15 homes.
 
 MCQ[1.4]: What is a community birthing center?
 N: Second question. What is a community birthing center? Tap one answer.

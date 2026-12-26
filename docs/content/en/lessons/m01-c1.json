@@ -174,7 +174,7 @@
 ]
 },
 "cap": "Volunteers teach their neighbors.",
-"nar": "A Care Group is a group of volunteers. Most are mothers. Their neighbors chose them.\nThe volunteers are called Care Group Volunteers. They are not paid.\nThe group meets with a worker like you. In the meeting, they learn one lesson. For example, they learn why a baby needs only breast milk for the first six months.\nThen each volunteer goes home. She visits the homes near her. She has about 8 to 15 homes. She teaches each family the same lesson.\nSo one meeting reaches many homes. The volunteers also tell you when a woman is pregnant, when a baby is born, and when someone dies."
+"nar": "A Care Group is a group of volunteers. Most are mothers. Their neighbors chose them.\nThe volunteers are called Care Group Volunteers. They are not paid.\nThe group meets with a worker like you. In the meeting, they learn one lesson. For example, they learn why a baby needs only breast milk for the first six months.\nThen each volunteer goes home. She visits the homes near her and meets with the caregivers in those homes in a group meeting, the Neighbor Group meeting (also called a Neighbor Circle meeting in some projects). She has about 8 to 15 homes. She promotes healthy behaviors with each family following the same lesson that she was taught by the Care Group Promoter.\nSo one meeting reaches many homes. The volunteers also tell you when a woman is pregnant, when a baby is born, and when someone dies."
 },
 {
 "id": "s09",
@@ -200,10 +200,10 @@
 "1.4"
 ],
 "q": "What does a Care Group Volunteer do?",
-"why": "A Care Group Volunteer learns a lesson in her group. Then she teaches it to the families near her, about 8 to 15 homes.",
+"why": "A Care Group Volunteer learns a lesson in her group. Then she promotes healthy behaviors based on that lesson to the families near her, about 8 to 15 homes.",
 "opts": [
 {
-"t": "She teaches the families near her home",
+"t": "She promotes healthy behaviors with the families near her home",
 "ok": true,
 "icon": "volunteer"
 },
@@ -470,5 +470,5 @@
 "C"
 ],
 "kind": "chw",
-"words": 937
+"words": 975
 }

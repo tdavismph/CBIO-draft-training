@@ -22,9 +22,9 @@
 
 Hello, and welcome to the CBIO+ course. I am your guide. I will be with you in every lesson.
 This is the first lesson, so there is no earlier lesson to recall. In later lessons I will start with a short reminder of the lesson before.
-CBIO stands for Census-Based, Impact-Oriented. It is a way of running a health program together with a community. CBIO+ is CBIO with two additions, which you will meet in the next lesson.
+CBIO stands for Census-Based, Impact-Oriented. It is a way of running a health program together with a community. CBIO+ is CBIO with two additions, which you will learn about in the next lesson.
 In this lesson you will learn what the two halves of the name mean. You will learn about two kinds of priorities, and about the steps a CBIO program follows. You will also learn why a CBIO program visits every home.
-Most examples in this course come from maternal and child health. The same ideas apply to other health problems, and we will say so when it matters.
+Most examples in this course come from maternal and child health. The same ideas apply to other health problems that can be addressed with CBIO+ like hypertension and diabetes, and we will say so when it matters.
 Each lesson follows the same order. First you try a problem. Then comes the teaching, then practice, and then a short knowledge check. Let us begin.
 
 ### Slide 2. Try it first: Try it first [m01-l1 s02]
@@ -50,7 +50,7 @@ A clinic keeps good records. Last year it vaccinated 400 children. The nurse in 
 - Census-based: every household takes part
 - Impact-oriented: the program measures whether health improved
 
-**Diagram (compare):** Census-based: Every household is listed, Every household takes part, The program knows who is missed | Impact-oriented: Health is measured in a defined population, The program checks whether health improved, In high-mortality areas it counts deaths
+**Diagram (compare):** Census-based: Every household is listed, Every household takes part, The program knows who is missed | Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving, In high-mortality areas it counts deaths or estimates other impact like DALYs
 
 **Narration:**
 
@@ -1008,7 +1008,7 @@ Your project may use all three parts. It may use only some of them. Your supervi
 A Care Group is a group of volunteers. Most are mothers. Their neighbors chose them.
 The volunteers are called Care Group Volunteers. They are not paid.
 The group meets with a worker like you. In the meeting, they learn one lesson. For example, they learn why a baby needs only breast milk for the first six months.
-Then each volunteer goes home. She visits the homes near her. She has about 8 to 15 homes. She teaches each family the same lesson.
+Then each volunteer goes home. She visits the homes near her and meets with the caregivers in those homes in a group meeting, the Neighbor Group meeting (also called a Neighbor Circle meeting in some projects). She has about 8 to 15 homes. She promotes healthy behaviors with each family following the same lesson that she was taught by the Care Group Promoter.
 So one meeting reaches many homes. The volunteers also tell you when a woman is pregnant, when a baby is born, and when someone dies.
 
 ### Slide 9. Lesson: A birthing center close to home [m01-c1 s09]
@@ -1035,11 +1035,11 @@ The first answer is: she teaches the families near her home. The second answer i
 
 **Exercise 1. Multiple choice (competency 1.4).** What does a Care Group Volunteer do?
 
-- **Correct:** She teaches the families near her home
+- **Correct:** She promotes healthy behaviors with the families near her home
 - Wrong: She works in the hospital
 - Wrong: She builds houses
 
-*Explanation:* A Care Group Volunteer learns a lesson in her group. Then she teaches it to the families near her, about 8 to 15 homes.
+*Explanation:* A Care Group Volunteer learns a lesson in her group. Then she promotes healthy behaviors based on that lesson to the families near her, about 8 to 15 homes.
 
 **Exercise 2. Multiple choice (competency 1.4).** What is a community birthing center?
 

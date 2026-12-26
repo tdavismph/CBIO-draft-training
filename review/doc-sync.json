@@ -5,7 +5,7 @@
   "url": "https://claude.ai/artifact/Lw5ZXF6uN9PiEoQDXU8uNy",
   "name": "CBIO+ course: full text for review"
  },
- "last_check": "2026-12-25 (set up; no daily check has run yet)",
+ "last_check": "2026-12-26 06:30 UTC (first daily check; every tab read from its stored revision)",
  "comments_after_seq": 0,
  "tabs": [
   {
@@ -13,14 +13,14 @@
    "name": "How to use this document",
    "tab": "99e7d1f2-6c2d",
    "node": "4fdef800-cee9",
-   "rev": 6,
-   "note": "The daily check writes under the heading 'Where editing stands' here (heading block mv647d823j6.2161, fixed explanation mv647d823j6.2182, status paragraph first written as mv647d823j6.2396). Replace only the status text that follows the explanation, up to the next heading. Edits by people to this tab are reported, not applied."
+   "rev": 18,
+   "note": "The daily check writes under the heading 'Where editing stands' here (heading block mv647d823j6.2161, fixed explanation mv647d823j6.2182). The status text written on 26 December 2026 is three blocks: paragraph mv647d823j6.2745, bullet list mv647d823j6.2879 and paragraph mv647d823j6.4413. Replace only the status text that follows the explanation, up to the next heading ('How each tab is set out', mv647d823j6.346): read the tab first, because the block ids change with each write. Edits by people to this tab are reported, not applied."
   },
   {
    "text": "01-what-cbio-is",
    "tab": "7ac4da50-44d1",
    "node": "c6252ed7-922d",
-   "rev": 1
+   "rev": 248
   },
   {
    "text": "02-the-evidence",
@@ -38,7 +38,7 @@
    "text": "04-staffing",
    "tab": "88eaf6bd-5a7d",
    "node": "4956ad12-e940",
-   "rev": 4
+   "rev": 5
   },
   {
    "text": "05-budgeting",
@@ -50,13 +50,13 @@
    "text": "06-community-entry",
    "tab": "359ccecd-e2b3",
    "node": "c446ca5c-7f28",
-   "rev": 1
+   "rev": 2
   },
   {
    "text": "07-mapping-and-census",
    "tab": "92937453-618c",
    "node": "4e833e01-533e",
-   "rev": 1
+   "rev": 4
   },
   {
    "text": "08-baseline-mortality",
@@ -92,25 +92,25 @@
    "text": "13-vital-events",
    "tab": "a5e9dc36-2dea",
    "node": "17ddaf99-5774",
-   "rev": 1
+   "rev": 2
   },
   {
    "text": "14-home-visits",
    "tab": "4a9db5f0-5b87",
    "node": "20d1cc22-2a79",
-   "rev": 1
+   "rev": 2
   },
   {
    "text": "15-care-groups",
    "tab": "7f6e9b4f-b0b4",
    "node": "094e867f-c45a",
-   "rev": 1
+   "rev": 2
   },
   {
    "text": "16-birthing-centers",
    "tab": "99b0d1cb-c4b4",
    "node": "b4dda42b-6db4",
-   "rev": 1
+   "rev": 2
   },
   {
    "text": "17-supervision",
@@ -122,7 +122,7 @@
    "text": "18-data-review",
    "tab": "db90cbea-25d1",
    "node": "459bc63a-27f2",
-   "rev": 1
+   "rev": 2
   },
   {
    "text": "19-sustainability",

@@ -5,7 +5,11 @@ Run by `qa/check_items.py`.
 - Items checked: 1373
 - Competencies in the framework: 142
 - Competencies with at least one item: 142
-- Items with a problem: 0
+- Items with a problem: 1
+
+## Problems
+
+- m01-c1 s10: the narration reads the answers, but not this answer as the screen shows it: She promotes healthy behaviors with the families near her ho
 
 ## Competencies with no item yet
 

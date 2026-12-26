@@ -32,6 +32,10 @@ The same day all 668 passage slides were cut again from the takes listed above (
 
 Same flow, speech node `6ANtGN2TDNhlN7Elqrpi`, session `sZNzeORueuRb51N06eie`: the 26 new slides and questions of the Register and paper versions of m07-c1, m07-c2 and m07-c3 (decision 59). One take each, all fetched. The status of this session listed links for 20 takes only; the other six were read by their generation ids. Do not start it again. 4,216 credits; about 370,100 of 610,000 used after it, about 239,900 remain.
 
+## Runs of the daily check (slides recorded again after an edit in the review document)
+
+26 December 2026. Flow `uVhD0yMMX8cwcVDMoijH`. Speech node `XsDvL7la9gpg3yeGvCYc`, session `Kq34l56GAmEbXxd5Fp25`: m01-l1 s01. Speech node `giQU1KoX1nHOEPASGrap`, session `BBkDr6JcWfK1h6MgV7QY`: m01-c1 s08. Model `eleven_multilingual_v2`, voice `dInDfi2rwzYkrgMV18kn`, one take each, both fetched. Started once. Do not start it again. Credits used before: 370,111 of 610,000 (239,889 remained). After: 371,037 (926 for this run). 238,963 remain. Nobody listened to these two recordings before they went into the course.
+
 ## Picture runs already paid for (25 December 2026)
 
 Flow `ez7UQ6wgWH4PVGHPQgaC`: the 79 opening scenes of the lessons (`content-src/scenes.json`, `tools/build_scenes.py`). Started once on 25 December 2026. Do not start it again. Sessions: `O3fwXP16cY1UYQYfsckj`, `LimtjmIvu73lBzWqzOnf`, `qwxDA8iWfRZ3iCXYVm6c`, `ggkkInzHdVN4PUjQIbKc`. Estimate before the run: about 5,000 credits for all 79 at medium quality, 1280 by 720. The run finished on 25 December: all 79 pictures were made, collected and placed (4,972 credits). To collect the pictures, read the status of the four sessions into a file and run `python3 tools/build_scenes.py fetch <file>` and then `python3 tools/build_scenes.py place`.
