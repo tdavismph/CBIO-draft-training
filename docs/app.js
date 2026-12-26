@@ -389,7 +389,8 @@ function settingsPanel() {
   $('#slang', d).onchange = e => put('lang', e.target.value);
   d.stop = stopSmp; return d;
 }
-function viewSettings() { shell(''); const p = settingsPanel(); $('#view').appendChild(p); const stop = () => { p.stop(); window.removeEventListener('hashchange', stop); }; window.addEventListener('hashchange', stop); }
+let PREV = '#/';   // the page the learner was on before opening Settings
+function viewSettings() { shell(''); const p = settingsPanel(); $('#view').appendChild(p); const bk = el('p', ''); bk.innerHTML = `<a class="btn" style="display:inline-block;text-decoration:none" href="${PREV}">${T('setBack')}</a>`; $('#view').appendChild(bk); const stop = () => { p.stop(); window.removeEventListener('hashchange', stop); }; window.addEventListener('hashchange', stop); }
 function openSettings() {
   if ($('dialog.setdlg')) return; const dlg = el('dialog', 'setdlg'), p = settingsPanel(), row = el('div', 'row', `<button class="btn">${T('setDone')}</button>`);
   dlg.appendChild(p); dlg.appendChild(row); document.body.appendChild(dlg); $('button', row).onclick = () => dlg.close();
@@ -405,7 +406,7 @@ const progBox = cls => { if (!ST.role || !C) return ''; const all = allMyLessons
 const logoImg = (n, cls) => `<span class="logo ${cls || ''}"><img src="${LOGOS[n].f}.png" width="${LOGOS[n].w}" height="${LOGOS[n].h}" alt="${T(LOGOS[n].k)}"></span>`;
 function shell(inner, o = {}) {
   hush(); stopClip(); CUR = null; SETHOOK = null; document.body.classList.toggle('chw', ST.role === 'C');
-  app().innerHTML = `${progBox('fix')}<div class="draft"><div class="wrap">${T('draftBanner')}</div></div><header class="top"><div class="wrap">${logoImg(0)}<h1>${T('appTitle')}</h1>${logoImg(1)}</div>${ST.role && !o.bare ? `<div class="wrap small" style="margin-top:8px"><a href="#/">${T('home')}</a><a href="#/materials">${T('materials')}</a><a href="#/glossary">${T('glossary')}</a><a href="#/clips">${T('clipsNav')}</a>${C.register ? `<a href="#/register">${T('regNav')}</a>` : ''}<a href="#/practice">${T('practiceNav')}</a><a href="#/cert">${T('certificate')}</a><a href="#/setup">${T('changeRole')}</a><a href="#/settings">${T('settings')}</a></div>` : `<div class="wrap small" style="margin-top:8px"><a href="#/settings">${T('settings')}</a></div>`}</header><main><div class="wrap" id="view">${inner}</div></main>`;
+  app().innerHTML = `${progBox('fix')}<div class="draft"><div class="wrap">${T('draftBanner')}</div></div><header class="top"><div class="wrap">${logoImg(0)}<h1>${T('appTitle')}</h1>${logoImg(1)}</div>${ST.role && !o.bare ? `<div class="wrap small" style="margin-top:8px"><a href="#/">${T('home')}</a><a href="#/materials">${T('materials')}</a><a href="#/glossary">${T('glossary')}</a><a href="#/clips">${T('clipsNav')}</a>${C.register ? `<a href="#/register">${T('regNav')}</a>` : ''}<a href="#/practice">${T('practiceNav')}</a><a href="#/cert">${T('certificate')}</a><a href="#/setup">${T('changeRole')}</a><a href="#/settings">${T('settings')}</a></div>` : `<div class="wrap small" style="margin-top:8px"><a href="#/setup">${T('startNav')}</a><a href="#/settings">${T('settings')}</a></div>`}</header><main><div class="wrap" id="view">${inner}</div></main>`;
   window.scrollTo(0, 0);
 }
 
@@ -646,6 +647,7 @@ async function route() {
   const h = location.hash.replace(/^#\/?/, '').split('/');
   if (!C) { try { C = await getJSON('course.json'); UI = C.ui || {}; C.ui = C.ui || {}; document.title = T('appTitle'); } catch (e) { app().textContent = 'The course could not be loaded.'; return; } }
   applySettings();
+  if (h[0] !== 'settings') PREV = location.hash || '#/';
   if (h[0] === 'settings') return viewSettings();
   if (!ST.role || h[0] === 'setup') return viewSetup();
   if (h[0] === 'lesson' && h[1]) return viewLesson(h[1], h[2] != null ? +h[2] : null);

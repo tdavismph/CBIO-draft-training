@@ -3090,6 +3090,8 @@
 "budVisits": "Scheduled home visits for one CHW each month",
 "budPerSup": "CHWs and promoters for one supervisor",
 "settings": "Settings",
+"startNav": "Start page",
+"setBack": "Back to the course",
 "setVoice": "The voice",
 "setRate": "Speed of the voice",
 "setSlower": "Slower",
@@ -6498,5 +6500,5 @@
 ]
 }
 },
-"version": "2d5c4eff03"
+"version": "56b3a55c21"
 }
