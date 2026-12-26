@@ -640,12 +640,12 @@ Try this first. Two programs work in similar districts. Read what each one repor
 - The community-oriented kind is the weakest
 - CBIO strengthens it
 
-**Diagram (compare):** Disease-oriented: One disease or condition, Planned from the top, Example: an immunization campaign | Services-oriented: Basic services for those who need them, Clinics and health workers, Example: primary health care | Community-oriented: Works with the community on its own health, The weakest of the three, CBIO belongs here
+**Diagram (compare):** Disease-oriented: One purpose: a chosen disease, condition or service; Planned from the top; Examples: a tuberculosis program, a vaccination campaign | Services-oriented: Basic services for those who need them, Clinics and health workers, Example: primary health care | Community-oriented: Works with the community on its own health, The weakest of the three, CBIO belongs here
 
 **Narration:**
 
 Dr. Perry learned from Dr. John Wyon that there are three kinds of public health work.
-The first is disease-oriented. It aims to control one disease or condition. Immunization campaigns and programs against tuberculosis or HIV are examples. This kind of work is usually planned from the top and paid for by donors, and the community has a small part in it.
+The first is disease-oriented. It has one purpose: to control a chosen disease or condition, or to deliver one chosen service. Programs against tuberculosis or HIV are examples. So are vaccination campaigns and family planning programs. A vaccination campaign may protect against several diseases, but it is still one service, with its targets set from the top. This kind of work is usually planned from the top and paid for by donors, and the community has a small part in it.
 The second is services-oriented. It aims to get basic services to the people who need them. Primary health care is an example. Community health workers are an important part of it.
 The third is community-oriented. It aims to work with communities to help them improve their own health. CBIO is one form of this.
 Dr. Wyon compared the three to the legs of a stool. A stool needs all three legs. If one is weak, the stool is weak. Dr. Perry says that across the world the disease-oriented leg is strong, the services leg is weaker, and the community-oriented leg is very weak.

@@ -100,11 +100,10 @@
 "kind": "std",
 "built": true,
 "slides": 13,
-"words": 1663,
+"words": 1698,
 "audio": [
 "s01",
 "s02",
-"s03",
 "s04",
 "s05",
 "s06",
@@ -6500,5 +6499,5 @@
 ]
 }
 },
-"version": "56b3a55c21"
+"version": "1f670b59d0"
 }

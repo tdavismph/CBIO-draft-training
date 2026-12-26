@@ -14,6 +14,8 @@ Written by the daily check described in `review/SYNC.md`. Newest check first.
 - Changes applied to the course in the second check: 22 changed passages (34 changes of wording), all in m01-l1. Changes made afterwards at Tom Davis's request: 9 passages (10 changes of wording). Waiting for a decision: 0. Open suggestions: 0. New comments: 0.
 - Slides recorded again on 26 December: 2 at the first check, 7 at the second (m01-l1 s03, s04, s05, s07, s09, s10 and s12), and 2 after the corrections (m01-c1 s10, and m01-l1 s05 for the second time). Slides waiting to be recorded again: 0. ElevenLabs credits that remain: 187,939 of 610,000.
 
+- Later on 26 December, at about 22:05 UTC, Claude changed one more passage in the Module 1 tab at Tom Davis's request, and the course with it: [m01-l3 s03], the diagram line and the narration on the disease-oriented kind of public health work (document revisions 2602 and 2603; decision 67). The recording of that slide was removed and the slide is on `review/rerecord-list.md`. The stored revision of the Module 1 tab was left at 1148, because the tab also holds changes by a person that no check has read yet (revisions 1149 to 2601, in m01-l2 and the start of m01-l3). The next check will read those, and will find that the course already has the words of [m01-l3 s03].
+
 ## Waiting for a decision
 
 None. The point from the first check is closed: on 26 December Tom Davis asked Claude to change the narration of [m01-c1 s10], and it now reads the first answer as the screen shows it, "she promotes healthy behaviors with the families near her home". `qa/check_items.py` reports 0 problems.
@@ -28,6 +30,15 @@ Two lines elsewhere in Module 1 still use wording that the edits to m01-l1 repla
 None.
 
 ## Changes applied, by check
+
+### 26 December 2026, about 22:05 UTC: one change Tom Davis asked for in another session
+
+| Slide | Kind of line | Was | Now |
+|---|---|---|---|
+| [m01-l3 s03] | Diagram (compare), first column | One disease or condition, Planned from the top, Example: an immunization campaign | One purpose: a chosen disease, condition or service; Planned from the top; Examples: a tuberculosis program, a vaccination campaign |
+| [m01-l3 s03] | Narration | It aims to control one disease or condition. Immunization campaigns and programs against tuberculosis or HIV are examples. | It has one purpose: to control a chosen disease or condition, or to deliver one chosen service. Programs against tuberculosis or HIV are examples. So are vaccination campaigns and family planning programs. A vaccination campaign may protect against several diseases, but it is still one service, with its targets set from the top. |
+
+Made in the document and in the course together. The first column of the diagram now separates its three points with semicolons, because the first point holds a comma. The same change was made in the CMD course (tdavismph/CBIO-CMD-Draft-Training).
 
 ### 26 December 2026, changes Tom Davis asked for after the second check (about 16:55 UTC)
 
