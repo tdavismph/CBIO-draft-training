@@ -19,6 +19,15 @@ editing stands. This file is the procedure for that session. Tom asked for it on
 - It asks no questions. Where a change cannot be applied safely, it is listed under "Waiting for a decision" in
   `review/EDIT-LOG.md` with its place in the document, and the course is left as it is for that passage.
 
+## Lines shared with the CMD course
+
+The CMD course (tdavismph/CBIO-CMD-Draft-Training) was adapted from this one, and about a third of its lines are still
+the same as, or close to, the lines of the same lesson here. Its own review document marks those lines, and its
+reviewers read them here. A change applied to this course by the daily check is carried into the CMD course by that
+course's check (`tools/mch_carry.py` and `review/SYNC.md` in its repository), which compares the two courses. This
+check does nothing for the CMD course and does not change its repository or its document. Tom Davis asked for this
+arrangement on 26 December 2026.
+
 ## Files
 
 | File | What it holds |
