@@ -50,7 +50,7 @@ A clinic keeps good records. Last year it vaccinated 400 children. The nurse in 
 - Census-based: every household is listed and reached
 - Impact-oriented: the program measures whether health improved
 
-**Diagram (compare):** Census-based: Every household is listed, Every household is reached, The program knows who is missed | Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving. In high-mortality areas it counts deaths or estimates other impact like disability-adjusted life years averted (called DALYs) which combine years of life lost due to premature death and years lived with disability.
+**Diagram (compare):** Census-based: Every household is listed, Every household is reached, The program knows who is missed | Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving, In high-mortality areas it counts deaths or estimates other impact like disability-adjusted life years averted (called DALYs) which combine years of life lost due to premature death and years lived with disability.
 
 **Narration:**
 
@@ -93,7 +93,7 @@ To diagnose a community, a program has to measure its health. Dr. Perry lists se
 The first is mortality, which means deaths. Where many children under five and many mothers die, this is the most important measure. In places where deaths are already rare, it is less useful.
 The second is the nutrition of young children. A child who is undernourished is more likely to die, and may develop less well later.
 The third is disability, which programs have often neglected.
-He adds another that he now thinks belong at the start: service coverage , especially how many children are immunized, and how many couples use family planning.
+He adds another that he now thinks belongs at the start: service coverage, especially how many children are immunized, and how many couples use family planning.
 A program records these at the beginning. This first measurement is called the baseline. Later measurements are compared with it.
 A project focused on a different health problem would choose different measures. A project on high blood pressure, for example, would measure how many adults have it under control and the decrease in average systolic blood pressure, the top number. The principle is the same: decide what you will measure, and measure it for the whole defined population.
 
@@ -123,7 +123,7 @@ The program's own priorities are a mix of both lists. Dr. Perry says that where 
 - Trust comes first
 - The diagnosis is repeated after some years
 
-**Diagram (cycle):** Build trust ; Find both kinds of priorities ; Focus on the highest priorities ; Count the resources ; Write the plan ; Carry out and monitor ; Repeat the diagnosis
+**Diagram (cycle):** Build trust ; Find both kinds of priorities ; Focus on the highest priorities ; Identify the resources ; Write the plan ; Carry out and monitor ; Repeat the diagnosis
 
 **Narration:**
 
@@ -159,7 +159,7 @@ It also gives the program something most health services do not have. A clinic k
 
 - Builds trust in both directions
 - Brings teaching and services to the home
-- Finds every pregnancy, birth and death
+- Identifies and records every pregnancy, birth and death
 
 **Narration:**
 
@@ -243,13 +243,13 @@ This is the knowledge check for the lesson. You will see five questions. You pas
 
 **Exercise 1. Fill in the blank (competency 1.1).** What does "census-based" mean in CBIO?
 
--  ______ household in the program area is listed and takes part.  (Answer: **every**; also accepted: each, all)
+-  ______ household in the program area is listed and reached.  (Answer: **every**; also accepted: each, all)
 
 *Explanation:* Census-based means the program involves every household in its area, not only those who come for services and not only a sample.
 
 **Exercise 2. Matching pairs (competency 1.1).** Match each term to its meaning in CBIO.
 
-- Census-based  =  Every household in the program area is listed and takes part
+- Census-based  =  Every household in the program area is listed and reached
 - Impact-oriented  =  The program checks whether the health of its population has improved
 - Epidemiological priorities  =  The most frequent, serious, preventable or treatable conditions in the local population
 - Community priorities  =  The problems that community members themselves name
@@ -313,9 +313,9 @@ This is the knowledge check for the lesson. You will see five questions. You pas
 - **Correct:** They replace the need for a health facility
 - Wrong: They build trust between staff and families
 - Wrong: They bring teaching and services to the home
-- Wrong: They find every pregnancy, birth and death
+- Wrong: They identify and record every pregnancy, birth and death
 
-*Explanation:* Home visits build trust, deliver teaching and services, and find vital events. They work alongside health facilities and do not replace them.
+*Explanation:* Home visits build trust, deliver teaching and services, and identify and record vital events. They work alongside health facilities and do not replace them.
 
 ### Slide 15. Job aid: Job aid [m01-l1 s15]
 
@@ -1031,7 +1031,7 @@ If your project has a birthing center, part of your work is to help each pregnan
 
 Here are two questions about the three parts.
 First question. What does a Care Group Volunteer do? Tap one answer.
-The first answer is: she teaches the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses.
+The first answer is: she promotes healthy behaviors with the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses.
 
 **Exercise 1. Multiple choice (competency 1.4).** What does a Care Group Volunteer do?
 

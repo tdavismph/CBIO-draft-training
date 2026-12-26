@@ -183,7 +183,7 @@
 "fields": [
 {
 "pre": "",
-"post": "household in the program area is listed and takes part.",
+"post": "household in the program area is listed and reached.",
 "ans": [
 "every",
 "each",
@@ -208,7 +208,7 @@
 "pairs": [
 [
 "Census-based",
-"Every household in the program area is listed and takes part"
+"Every household in the program area is listed and reached"
 ],
 [
 "Impact-oriented",
@@ -417,7 +417,7 @@
 "1.5"
 ],
 "q": "Which of these is NOT one of the three things routine home visits do in this lesson?",
-"why": "Home visits build trust, deliver teaching and services, and find vital events. They work alongside health facilities and do not replace them.",
+"why": "Home visits build trust, deliver teaching and services, and identify and record vital events. They work alongside health facilities and do not replace them.",
 "opts": [
 {
 "t": "They replace the need for a health facility",
@@ -432,7 +432,7 @@
 "ok": false
 },
 {
-"t": "They find every pregnancy, birth and death",
+"t": "They identify and record every pregnancy, birth and death",
 "ok": false
 }
 ],

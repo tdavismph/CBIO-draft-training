@@ -32,7 +32,7 @@ MCQ[1.1]: The clinic vaccinated 400 children last year. To know what share of al
 ! The clinic knows who came. It does not know who did not come. Only a list of every household and every child in the area can show who was missed. Making that list is the "census" in census-based.
 
 == teach | Two halves of one name
-V: compare | Census-based: Every household is listed, Every household is reached, The program knows who is missed || Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving. In high-mortality areas it counts deaths or estimates other impact like disability-adjusted life years averted (called DALYs) which combine years of life lost due to premature death and years lived with disability.
+V: compare | Census-based: Every household is listed, Every household is reached, The program knows who is missed || Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving, In high-mortality areas it counts deaths or estimates other impact like disability-adjusted life years averted (called DALYs) which combine years of life lost due to premature death and years lived with disability.
 * Census-based: every household is listed and reached
 * Impact-oriented: the program measures whether health improved
 N: The name has two halves. Take them one at a time.
@@ -62,7 +62,7 @@ N: To diagnose a community, a program has to measure its health. Dr. Perry lists
 The first is mortality, which means deaths. Where many children under five and many mothers die, this is the most important measure. In places where deaths are already rare, it is less useful.
 The second is the nutrition of young children. A child who is undernourished is more likely to die, and may develop less well later.
 The third is disability, which programs have often neglected.
-He adds another that he now thinks belong at the start: service coverage , especially how many children are immunized, and how many couples use family planning.
+He adds another that he now thinks belongs at the start: service coverage, especially how many children are immunized, and how many couples use family planning.
 A program records these at the beginning. This first measurement is called the baseline. Later measurements are compared with it.
 A project focused on a different health problem would choose different measures. A project on high blood pressure, for example, would measure how many adults have it under control and the decrease in average systolic blood pressure, the top number. The principle is the same: decide what you will measure, and measure it for the whole defined population.
 
@@ -78,7 +78,7 @@ The two lists are often different. A community may put water first while the dat
 The program's own priorities are a mix of both lists. Dr. Perry says that where many people die, deaths that can readily be prevented or treated come first. Serious illness and disability come next, and child undernutrition where it is common.
 
 == teach | The CBIO cycle
-V: cycle | Build trust ; Find both kinds of priorities ; Focus on the highest priorities ; Count the resources ; Write the plan ; Carry out and monitor ; Repeat the diagnosis
+V: cycle | Build trust ; Find both kinds of priorities ; Focus on the highest priorities ; Identify the resources ; Write the plan ; Carry out and monitor ; Repeat the diagnosis
 * Seven steps that repeat
 * Trust comes first
 * The diagnosis is repeated after some years
@@ -107,7 +107,7 @@ It also gives the program something most health services do not have. A clinic k
 V: scene | visit
 * Builds trust in both directions
 * Brings teaching and services to the home
-* Finds every pregnancy, birth and death
+* Identifies and records every pregnancy, birth and death
 N: CBIO programs visit every home on a schedule. They do not wait for families to come. This is called routine home visitation.
 When Dr. Perry and his colleagues began this in Bolivia in the early 1980s, many people thought it was impractical, because it needs so many workers. Over forty years its value has been shown again and again, and there are ways to do it without great expense.
 Home visits do three things.
@@ -161,11 +161,11 @@ W: What if leaders say that visiting every home is too much work? || The work is
 draw: 5
 N: This is the knowledge check for the lesson. You will see five questions. You pass with 80 percent or more of the points. If you do not pass, you can try again, and some of the questions will be different.
 BLANK[1.1]: What does "census-based" mean in CBIO?
-? ___ household in the program area is listed and takes part. = every / each / all
+? ___ household in the program area is listed and reached. = every / each / all
 ! Census-based means the program involves every household in its area, not only those who come for services and not only a sample.
 
 MATCH[1.1]: Match each term to its meaning in CBIO.
-Census-based => Every household in the program area is listed and takes part
+Census-based => Every household in the program area is listed and reached
 Impact-oriented => The program checks whether the health of its population has improved
 Epidemiological priorities => The most frequent, serious, preventable or treatable conditions in the local population
 Community priorities => The problems that community members themselves name
@@ -215,8 +215,8 @@ MCQ[1.5]: Which of these is NOT one of the three things routine home visits do i
 + They replace the need for a health facility
 - They build trust between staff and families
 - They bring teaching and services to the home
-- They find every pregnancy, birth and death
-! Home visits build trust, deliver teaching and services, and find vital events. They work alongside health facilities and do not replace them.
+- They identify and record every pregnancy, birth and death
+! Home visits build trust, deliver teaching and services, and identify and record vital events. They work alongside health facilities and do not replace them.
 
 == jobaid | Job aid
 V: icon | book

@@ -94,7 +94,7 @@ V: icon | question
 C: What is a Care Group?
 N: Here are two questions about the three parts.
 First question. What does a Care Group Volunteer do? Tap one answer.
-The first answer is: she teaches the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses.
+The first answer is: she promotes healthy behaviors with the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses.
 MCQ[1.4]: What does a Care Group Volunteer do?
 + {volunteer} She promotes healthy behaviors with the families near her home
 - {clinic} She works in the hospital

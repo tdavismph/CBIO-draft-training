@@ -5,23 +5,52 @@ Written by the daily check described in `review/SYNC.md`. Newest check first.
 ## Where editing stands
 
 - Last check: 26 December 2026, 16:40 UTC (17:40 at UTC+1). It was the second check of the day and was started by hand. It read all 24 tabs from their stored revisions.
-- Tab changed since the last check: Module 1 only (revision 248 to 1138). All the changes are in the manager lesson "What CBIO is" [m01-l1], from Slide 3 to the knowledge check on Slide 14.
-- Most recent change in the tab (revision 1138): Slide 7, "The CBIO cycle" [m01-l1 s07], in the narration, which begins "The work of a CBIO program follows a cycle." The last word typed there is "Identify", in "Four. Identify the resources available." Link: https://claude.ai/artifact/Lw5ZXF6uN9PiEoQDXU8uNy#7ac4da50-44d1
+- After the check, at about 16:55 UTC, Claude made nine changes in the Module 1 tab that Tom Davis asked for in the same session (revisions 1139 to 1148), and the same changes in the course. They are listed below under "26 December 2026, changes Tom Davis asked for after the second check". These are not an editor's place in the text.
+- Tab changed by a person since the first check: Module 1 only. All the changes are in the manager lesson "What CBIO is" [m01-l1], from Slide 3 to the knowledge check on Slide 14.
+- Most recent change by a person (revision 1138): Slide 7, "The CBIO cycle" [m01-l1 s07], in the narration, which begins "The work of a CBIO program follows a cycle." The last word typed there is "Identify", in "Four. Identify the resources available." Link: https://claude.ai/artifact/Lw5ZXF6uN9PiEoQDXU8uNy#7ac4da50-44d1
 - Furthest point reached in this round of editing: the knowledge check of the same lesson [m01-l1 s14]. Exercise 8 was changed (revisions 1126 and 1129) and the question of Exercise 9 was touched and left with the same words (revision 1119). After that the editor went back to Slide 7. The next lesson, "What CBIO+ adds: Care Groups and community birthing centers" [m01-l2], holds no edit yet.
 - Point furthest along in the course edited so far: [m01-c1 s10], near the end of Module 1, edited before the first check. No tab after Module 1 holds an edit by a person.
-- The tools give no name for the person who made a change, no time of day, and no order between tabs. The ids of the typed text show that one editing session made all the changes read in this check.
-- Changes applied to the course in this check: 22 changed passages (34 changes of wording), all in m01-l1. Three more blocks had changed in the document and have the same words as the course, so nothing was done for them. Waiting for a decision: 1, from the first check. Open suggestions: 0. New comments: 0.
-- Slides recorded again in this check: 7 (m01-l1 s03, s04, s05, s07, s09, s10 and s12). Slides waiting to be recorded again: 0. ElevenLabs credits that remain: 188,647 of 610,000.
+- The tools give no name for the person who made a change, no time of day, and no order between tabs. The ids of the typed text show that one editing session made all the changes read in the second check.
+- Changes applied to the course in the second check: 22 changed passages (34 changes of wording), all in m01-l1. Changes made afterwards at Tom Davis's request: 9 passages (10 changes of wording). Waiting for a decision: 0. Open suggestions: 0. New comments: 0.
+- Slides recorded again on 26 December: 2 at the first check, 7 at the second (m01-l1 s03, s04, s05, s07, s09, s10 and s12), and 2 after the corrections (m01-c1 s10, and m01-l1 s05 for the second time). Slides waiting to be recorded again: 0. ElevenLabs credits that remain: 187,939 of 610,000.
 
 ## Waiting for a decision
 
-1. **[m01-c1 s10], exercise 1: the voice and the screen now differ** (found 26 December 2026). The editor changed the correct answer to "She promotes healthy behaviors with the families near her home". The change was applied as written. The narration of the slide was not edited and still reads the answers as "The first answer is: she teaches the families near her home." `qa/check_items.py` reports: "m01-c1 s10: the narration reads the answers, but not this answer as the screen shows it". To make the voice match, change that sentence of the narration in the Module 1 tab. The next check will then apply it and record the slide again.
+None. The point from the first check is closed: on 26 December Tom Davis asked Claude to change the narration of [m01-c1 s10], and it now reads the first answer as the screen shows it, "she promotes healthy behaviors with the families near her home". `qa/check_items.py` reports 0 problems.
+
+Two lines elsewhere in Module 1 still use wording that the edits to m01-l1 replaced. They are in lessons that no editor has reached yet and were left as they are:
+
+- [m01-l2 s01], narration (the recap of the first lesson): "Census-based means every household takes part." A change here needs a new recording of that slide.
+- [m01-l3 s10], Exercise 2, flip card: "Every household in the program area is listed and takes part".
 
 ## Comments to read
 
 None.
 
 ## Changes applied, by check
+
+### 26 December 2026, changes Tom Davis asked for after the second check (about 16:55 UTC)
+
+Tom Davis read the report of the second check and asked Claude, in the same session, to make these changes. Claude made each one in the Module 1 tab of the document (revisions 1139 to 1148) and in the course. Where new words were needed, they are Claude's, taken from the words the editor had used on the same slide or in the same lesson. The daily check itself still never edits a module tab.
+
+| Lesson and slide | Kind of line | Was | Now | Why |
+|---|---|---|---|---|
+| m01-c1 s10 | Narration | "The first answer is: she teaches the families near her home." | "The first answer is: she promotes healthy behaviors with the families near her home." | The voice now reads the answer as the screen shows it. |
+| m01-l1 s03 | Diagram (compare) | "The program checks if and how health is improving. In high-mortality areas it counts deaths or estimates ..." | "The program checks if and how health is improving, In high-mortality areas it counts deaths or estimates ..." | The full stop was a typing error. The right-hand column has three points again. |
+| m01-l1 s05 | Narration | "another that he now thinks belong at the start: service coverage , especially" | "another that he now thinks belongs at the start: service coverage, especially" | Both were typing errors. |
+| m01-l1 s07 | Diagram (cycle) | "Count the resources" | "Identify the resources" | To match the narration of s07 and the exercise on s11. |
+| m01-l1 s09 | Words on the slide | "Finds every pregnancy, birth and death" | "Identifies and records every pregnancy, birth and death" | To match the narration of s09 ("identify and record vital events"). |
+| m01-l1 s14 | Exercise 1 (fill in the blank) | "___ household in the program area is listed and takes part." | "___ household in the program area is listed and reached." | To match slide 3 ("is listed and reached"). |
+| m01-l1 s14 | Exercise 2 (match), meaning of "Census-based" | "Every household in the program area is listed and takes part" | "Every household in the program area is listed and reached" | The same. |
+| m01-l1 s14 | Exercise 9, wrong answer | "They find every pregnancy, birth and death" | "They identify and record every pregnancy, birth and death" | To match the narration of s09. |
+| m01-l1 s14 | Exercise 9, explanation | "and find vital events." | "and identify and record vital events." | The same. |
+| Module 1 job aid (`content-src/print/jobaid-m01.md`; not in the review document) | Three lines | "is listed and takes part", "Count the resources available", "Visits find every pregnancy, birth and death" | "is listed and reached", "Identify the resources available", "Visits identify and record every pregnancy, birth and death" | To match the lesson. |
+
+Not changed: the second line on m01-l1 s03, "Impact-oriented: the program measures whether health improved". The narration of that slide still says the program "checks whether the health of those people has improved", so the two agree.
+
+Checks after these changes: build passed (80 lessons). `qa/check_text.py`: 0 files with a problem (m01-l1 6.0 against 9.0, m01-c1 2.7 against 5.5). `qa/check_items.py`: 0 problems. `qa/check_links.py`: 0 missing of 1,430. Lessons m01-l1 and m01-c1 were run from start to finish in a browser and passed. Slides 3 and 7 of m01-l1 were looked at in a browser: the diagram on slide 3 shows three points on the right, and the cycle on slide 7 shows "Identify the resources". Every block of the tab that changed after revision 1138 was read back and has the same words as the course.
+
+Recordings: m01-c1 s10 and m01-l1 s05 were recorded again (model `eleven_multilingual_v2`, voice `dInDfi2rwzYkrgMV18kn`, one take each, 708 credits; 188,647 credits before, 187,939 after). Slide m01-l1 s05 had been recorded at the second check 20 minutes earlier, so that take (564 credits) was replaced. `narr_stale.py` reports 0 stale. `narr_loudness.py --check` lists nothing (1,084 recordings). Nobody listened to these two recordings before they went into the course.
 
 ### 26 December 2026, second check (16:40 UTC)
 
@@ -77,7 +106,7 @@ Another session at work. While this check ran, another Claude session pushed a c
 - That session also added the new lesson and the new slide to the Module 15 tab of the document (now revision 3). This check had read the tab at revision 2, and the stored revision stays 2. The next check will read those additions and compare them with the course.
 - `DECISIONS.md` now has two rows numbered 60: the first daily check, and the new lesson m15-c4. Both were left as they are, because other files refer to "decision 60" for the new lesson. The row for this check is 61.
 
-Notes for the editors. No check failed on these points, and nothing was changed because of them:
+Notes for the editors, as written at the second check. No check failed on these points, and nothing was changed because of them at the time. The notes on the diagram of s03, the narration of s05 and the lines "not edited" on s07, s14 and s09 were dealt with afterwards (see the section above). The other notes still stand.
 
 - m01-l1 s03, diagram. The comma after "improving" became a full stop. Commas separate the points of a diagram, so the right-hand column now has two points where it had three, and the second point is 41 words long. It was applied as written. To keep three points, put the comma back.
 - m01-l1 s05, narration. The text has a space before a comma ("service coverage , especially") and reads "He adds another that he now thinks belong at the start". Both were kept as typed. The space shows in the subtitle. On the same slide the words on the slide read "Service coverage, especially Immunization and family planning", with a capital I.
@@ -117,6 +146,7 @@ Notes for the editors. No check failed on these points, and nothing was changed 
 
 | Date | Tabs changed | Applied | Waiting | Suggestions open | Recordings removed | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-26 (after the second check, about 16:55 UTC) | Module 1 (by Claude, at Tom Davis's request, revision 1138 to 1148) | 9 passages (10 changes of wording), made in the document and the course together | 0 | 0 | 2 (both recorded again) | Not a check. The narration of m01-c1 s10 was brought into line with the screen; two typing errors on m01-l1 s03 and s05 were corrected; unedited lines on m01-l1 s07, s09 and s14 and in the Module 1 job aid were aligned with the edited ones. Checks: build, text, items (0 problems) and links passed; both lessons ran and passed. 708 credits used, 187,939 remain. |
 | 2026-12-26 (second check, 16:40 UTC, started by hand) | Module 1 (by a person, revision 248 to 1138) | 22 passages (34 changes of wording) | 1 (from the first check) | 0 | 7 (all recorded again) | Applied on m01-l1 s03 to s14. Three changed blocks had the same words as the course. Checks: build, text and links passed; items reports only the difference on m01-c1 s10 from the first check; the lesson ran and passed. 3,466 credits used, 188,647 remain. 46,850 credits were used outside the daily check between the two checks of the day; 2,930 of them are the recording of m15-c4, and about 43,920 have no record in the repository. Rebuilt on top of the commit that added lesson m15-c4, which another session pushed while this check ran. |
 | 2026-12-26 | Module 15 (by Claude) | 0 | 0 | 0 | 0 | Claude added the new lesson m15-c4 ("Preparing new volunteers: Lessons A and B") before the unit test, and slide 3a of m15-l4 after slide 3, to the Module 15 tab (decision 60). The course has the same words. Each addition has a paragraph in bold, "Added on 26 December 2026", which explains it and is not course text. |
 | 2026-12-26 (first check, 06:30 UTC) | Module 1 (by a person). Modules 4, 6, 7, 13, 14, 15, 16 and 18 hold only Claude's additions of 25 December | 5 passages (6 changes of wording) | 1 | 0 | 2 (both recorded again) | First daily check. Applied on m01-l1 s01 and s03 and m01-c1 s08 and s10. Waiting: on m01-c1 s10 the voice still reads the old first answer. Checks: build, text and links passed; items reports that one difference; both lessons ran and passed. 926 credits used, 238,963 remain. |

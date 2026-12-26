@@ -4,7 +4,7 @@
 
 | Words | Meaning |
 |---|---|
-| **Census-based** | Every household in the program area is listed and takes part. |
+| **Census-based** | Every household in the program area is listed and reached. |
 | **Impact-oriented** | The program measures the health of that whole population and checks whether it improved. Where many children and mothers die, it counts deaths. |
 | **CBIO+** | CBIO with two additions: Care Groups and community birthing centers. |
 
@@ -22,7 +22,7 @@ The program's priorities combine both lists. Where many people die, deaths that 
 1. Build a relationship of trust between the program and the community.
 2. Find the epidemiological priorities and the community's priorities (the community diagnosis).
 3. Focus on the highest priority problems.
-4. Count the resources available: money, staff, and what the community can give.
+4. Identify the resources available: money, staff, and what the community can give.
 5. Write a detailed implementation plan.
 6. Carry out the plan and monitor, including births and deaths.
 7. Repeat the community diagnosis after some years. Then start again.
@@ -31,7 +31,7 @@ The program's priorities combine both lists. Where many people die, deaths that 
 
 - Visits build trust between staff and families.
 - Visits bring teaching and services to the home.
-- Visits find every pregnancy, birth and death.
+- Visits identify and record every pregnancy, birth and death.
 
 ---
 

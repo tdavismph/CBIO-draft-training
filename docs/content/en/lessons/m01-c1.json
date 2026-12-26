@@ -263,7 +263,7 @@
 ]
 },
 "cap": "What is a Care Group?",
-"nar": "Here are two questions about the three parts.\nFirst question. What does a Care Group Volunteer do? Tap one answer.\nThe first answer is: she teaches the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses."
+"nar": "Here are two questions about the three parts.\nFirst question. What does a Care Group Volunteer do? Tap one answer.\nThe first answer is: she promotes healthy behaviors with the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses."
 },
 {
 "id": "s11",
@@ -470,5 +470,5 @@
 "C"
 ],
 "kind": "chw",
-"words": 975
+"words": 978
 }

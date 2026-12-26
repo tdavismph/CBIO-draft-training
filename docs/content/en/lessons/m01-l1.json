@@ -90,7 +90,7 @@
 "args": [
 "Census-based: Every household is listed, Every household is reached, The program knows who is missed",
 "",
-"Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving. In high-mortality areas it counts deaths or estimates other impact like disability-adjusted life years averted (called DALYs) which combine years of life lost due to premature death and years lived with disability."
+"Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving, In high-mortality areas it counts deaths or estimates other impact like disability-adjusted life years averted (called DALYs) which combine years of life lost due to premature death and years lived with disability."
 ]
 },
 "nar": "The name has two halves. Take them one at a time.\n\"Census-based\" means that the program involves every household in its area. A census is a visit to every household to list the people who live there. Dr. Henry Perry, who helped develop CBIO in Bolivia, explains why he keeps this word. A program can call itself \"community-based\" and still leave some households out. \"Census\" means every household and every person is included.\n\"Impact-oriented\" means that the program measures health in a defined population. A defined population is all the people living inside agreed boundaries. The program then checks whether the health of those people has improved. Impact means a change in health itself, such as fewer deaths. It is different from counting the services a program delivered.\nIn places where many young children and mothers die, a CBIO program asks one question above the others. Are fewer people dying in the groups at highest risk?\nSo the name is a short description of the method. Know every household. Measure whether health is getting better."
@@ -128,7 +128,7 @@
 "scale ; chart"
 ]
 },
-"nar": "To diagnose a community, a program has to measure its health. Dr. Perry lists several measures.\nThe first is mortality, which means deaths. Where many children under five and many mothers die, this is the most important measure. In places where deaths are already rare, it is less useful.\nThe second is the nutrition of young children. A child who is undernourished is more likely to die, and may develop less well later.\nThe third is disability, which programs have often neglected.\nHe adds another that he now thinks belong at the start: service coverage , especially how many children are immunized, and how many couples use family planning.\nA program records these at the beginning. This first measurement is called the baseline. Later measurements are compared with it.\nA project focused on a different health problem would choose different measures. A project on high blood pressure, for example, would measure how many adults have it under control and the decrease in average systolic blood pressure, the top number. The principle is the same: decide what you will measure, and measure it for the whole defined population."
+"nar": "To diagnose a community, a program has to measure its health. Dr. Perry lists several measures.\nThe first is mortality, which means deaths. Where many children under five and many mothers die, this is the most important measure. In places where deaths are already rare, it is less useful.\nThe second is the nutrition of young children. A child who is undernourished is more likely to die, and may develop less well later.\nThe third is disability, which programs have often neglected.\nHe adds another that he now thinks belongs at the start: service coverage, especially how many children are immunized, and how many couples use family planning.\nA program records these at the beginning. This first measurement is called the baseline. Later measurements are compared with it.\nA project focused on a different health problem would choose different measures. A project on high blood pressure, for example, would measure how many adults have it under control and the decrease in average systolic blood pressure, the top number. The principle is the same: decide what you will measure, and measure it for the whole defined population."
 },
 {
 "id": "s06",
@@ -161,7 +161,7 @@
 "visual": {
 "type": "cycle",
 "args": [
-"Build trust ; Find both kinds of priorities ; Focus on the highest priorities ; Count the resources ; Write the plan ; Carry out and monitor ; Repeat the diagnosis"
+"Build trust ; Find both kinds of priorities ; Focus on the highest priorities ; Identify the resources ; Write the plan ; Carry out and monitor ; Repeat the diagnosis"
 ]
 },
 "nar": "The work of a CBIO program follows a cycle. A cycle is a set of steps that repeats. Here are the steps in order.\nOne. Build a relationship of trust between the program and the community.\nTwo. Find the epidemiological priorities and the community's priorities. This is the community diagnosis.\nThree. Focus on the highest priority problems.\nFour. Identify the resources available. Resources are money, staff, and what the community itself can give, above all its people.\nFive. Write a plan. Dr. Perry calls it a detailed implementation plan.\nSix. Carry out the plan, and monitor. To monitor is to keep checking what is happening, including births and deaths.\nSeven. After some years, repeat the community diagnosis. Dr. Perry gives five to seven years. Then the cycle starts again, because the community's health problems will have changed, and their priorities may have changed, as well.\nNotice what comes first. Trust comes before the census and before any service. The rest of the cycle depends on it. Module 6 of this course is about how to build it."
@@ -191,7 +191,7 @@
 "points": [
 "Builds trust in both directions",
 "Brings teaching and services to the home",
-"Finds every pregnancy, birth and death"
+"Identifies and records every pregnancy, birth and death"
 ],
 "visual": {
 "type": "scene",
@@ -330,7 +330,7 @@
 "fields": [
 {
 "pre": "",
-"post": "household in the program area is listed and takes part.",
+"post": "household in the program area is listed and reached.",
 "ans": [
 "every",
 "each",
@@ -350,7 +350,7 @@
 "pairs": [
 [
 "Census-based",
-"Every household in the program area is listed and takes part"
+"Every household in the program area is listed and reached"
 ],
 [
 "Impact-oriented",
@@ -524,7 +524,7 @@
 "1.5"
 ],
 "q": "Which of these is NOT one of the three things routine home visits do in this lesson?",
-"why": "Home visits build trust, deliver teaching and services, and find vital events. They work alongside health facilities and do not replace them.",
+"why": "Home visits build trust, deliver teaching and services, and identify and record vital events. They work alongside health facilities and do not replace them.",
 "opts": [
 {
 "t": "They replace the need for a health facility",
@@ -539,7 +539,7 @@
 "ok": false
 },
 {
-"t": "They find every pregnancy, birth and death",
+"t": "They identify and record every pregnancy, birth and death",
 "ok": false
 }
 ]
@@ -568,5 +568,5 @@
 "N"
 ],
 "kind": "std",
-"words": 1969
+"words": 1968
 }

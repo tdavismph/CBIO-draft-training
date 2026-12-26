@@ -46,14 +46,6 @@
    "take": 1,
    "lufs": -18.3
   },
-  "m01-l1/s05.mp3": {
-   "text": "To diagnose a community, a program has to measure its health. Dr. Perry lists several measures.\nThe first is mortality, which means deaths. Where many children under five and many mothers die, this is the most important measure. In places where deaths are already rare, it is less useful.\nThe second is the nutrition of young children. A child who is undernourished is more likely to die, and may develop less well later.\nThe third is disability, which programs have often neglected.\nHe adds another that he now thinks belong at the start: service coverage , especially how many children are immunized, and how many couples use family planning.\nA program records these at the beginning. This first measurement is called the baseline. Later measurements are compared with it.\nA project focused on a different health problem would choose different measures. A project on high blood pressure, for example, would measure how many adults have it under control and the decrease in average systolic blood pressure, the top number. The principle is the same: decide what you will measure, and measure it for the whole defined population.",
-   "characters": 1129,
-   "seconds": 97.3,
-   "date": "2026-12-26",
-   "take": 1,
-   "lufs": -18.0
-  },
   "m01-l1/s08.mp3": {
    "text": "To measure the health of a population, a program must first say exactly who is in it. Dr. Perry describes four tasks.\nFirst, define the boundaries of the area. Second, make a map that shows who lives where. Third, find out who the residents are. This is the census. Fourth, find out who is at high risk. People at high risk are those more likely to die or fall seriously ill, such as pregnant women, newborn babies and undernourished children.\nThis is a lot of work. Dr. Perry says plainly that no program can do it alone. It can be done only together with the community.\nIt also gives the program something most health services do not have. A clinic knows the people who walk in. A C-B-I-O program knows every household, including the ones that never come. Later modules teach each task: the map, household numbers and the census in Module 7, and high-risk households in Module 14.",
    "characters": 882,
@@ -357,14 +349,6 @@
    "date": "2026-12-24",
    "take": 1,
    "lufs": -18.3
-  },
-  "m01-c1/s10.mp3": {
-   "text": "Here are two questions about the three parts.\nFirst question. What does a Care Group Volunteer do? Tap one answer.\nThe first answer is: she teaches the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses.",
-   "characters": 264,
-   "seconds": 24.5,
-   "date": "2026-12-24",
-   "take": 1,
-   "lufs": -18.4
   },
   "m01-c1/s09.mp3": {
    "text": "The third part is a birthing center close to the community.\nIn many places the hospital is far away. So women give birth at home. If something goes wrong, help is too far.\nA community birthing center is a safe place nearby. Trained staff help the woman give birth. If there is danger, they send her on to a hospital quickly.\nThe woman is treated with respect. In the birthing centers of Guatemala, the traditional birth attendant comes with her. She stays with the woman during the birth.\nIf your project has a birthing center, part of your work is to help each pregnant woman plan to go there.",
@@ -10538,6 +10522,22 @@
    "text": "In the C-B-I-O plus flip charts for mother and child health, two introductory lessons come before Lesson 1. They are for Care Group Volunteers only, and the CHW teaches them. Volunteers have no separate training course. These two lessons and the regular meetings are their training.\nLesson A is called Your Work as a Care Group Volunteer. It covers three things. She learns a lesson, teaches it to her neighbor group and visits each household once a month. At every visit she asks, measures the child's arm, promotes and refers. She keeps what she hears private, does not diagnose or give medicine, and reports to the CHW.\nLesson B is called How to Teach a Lesson and Help a Family Change. It covers the steps of a group lesson, the steps of a home visit, and the rule to ask before telling and to agree on one small step.\nAs a supervisor, check that every new volunteer has had both lessons before she teaches. CHWs study the two lessons in their own lesson, Preparing new volunteers.",
    "characters": 985,
    "seconds": 85.1,
+   "date": "2026-12-26",
+   "take": 1,
+   "lufs": -18.0
+  },
+  "m01-c1/s10.mp3": {
+   "text": "Here are two questions about the three parts.\nFirst question. What does a Care Group Volunteer do? Tap one answer.\nThe first answer is: she promotes healthy behaviors with the families near her home. The second answer is: she works in the hospital. The third answer is: she builds houses.",
+   "characters": 288,
+   "seconds": 24.2,
+   "date": "2026-12-26",
+   "take": 1,
+   "lufs": -18.1
+  },
+  "m01-l1/s05.mp3": {
+   "text": "To diagnose a community, a program has to measure its health. Dr. Perry lists several measures.\nThe first is mortality, which means deaths. Where many children under five and many mothers die, this is the most important measure. In places where deaths are already rare, it is less useful.\nThe second is the nutrition of young children. A child who is undernourished is more likely to die, and may develop less well later.\nThe third is disability, which programs have often neglected.\nHe adds another that he now thinks belongs at the start: service coverage, especially how many children are immunized, and how many couples use family planning.\nA program records these at the beginning. This first measurement is called the baseline. Later measurements are compared with it.\nA project focused on a different health problem would choose different measures. A project on high blood pressure, for example, would measure how many adults have it under control and the decrease in average systolic blood pressure, the top number. The principle is the same: decide what you will measure, and measure it for the whole defined population.",
+   "characters": 1129,
+   "seconds": 100.1,
    "date": "2026-12-26",
    "take": 1,
    "lufs": -18.0
