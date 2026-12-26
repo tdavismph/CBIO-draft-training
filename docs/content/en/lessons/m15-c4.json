@@ -1,0 +1,525 @@
+{
+"id": "m15-c4",
+"comps": [
+"15.14"
+],
+"sources": [
+"CBIO+ MCH Care Group Flipcharts (draft of December 2026, github.com/tdavismph/cbio-mch-flipcharts), Lesson A \"Your Work as a Care Group Volunteer\" and Lesson B \"How to Teach a Lesson and Help a Family Change\".",
+"Lessons m15-c2 and m15-c3 of this course (the steps of a Care Group lesson, going with volunteers)."
+],
+"unverified": [
+"The flipcharts are a draft that has had no clinical review and no pre-test. This lesson follows their text as it stood on 26 December 2026 and must be read against them again when they change.",
+"The colors of the arm tape (green, yellow, red) must be confirmed for the project. The flipchart says the same.",
+"The flipcharts do not say at which meetings Lessons A and B are taught, only that they come before Lesson 1 and that practice with the tape is at the second Care Group meeting. This lesson says only \"before Lesson 1\"."
+],
+"slides": [
+{
+"id": "s01",
+"sec": "intro",
+"title": "Welcome",
+"visual": {
+"type": "icon",
+"args": [
+"guide"
+]
+},
+"cap": "Two first lessons for new volunteers.",
+"nar": "Hello again. I am your guide.\nYour new volunteers have no training course before they start. Their training is two first lessons, and then the meetings with you twice a month.\nThe two first lessons are called Lesson A and Lesson B. You teach them, with the flipchart on the tablet.\nToday you will learn what is in each one.\nTap Next when you are ready."
+},
+{
+"id": "s02",
+"sec": "try",
+"title": "Try it first",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A new volunteer is afraid that she will not know an answer. What do you tell her?",
+"why": "She will not work alone. You meet her twice a month, and you go with her on one of her first visits.",
+"opts": [
+{
+"t": "You will not work alone. Say, I do not know, but I will ask",
+"ok": true,
+"icon": "handshake"
+},
+{
+"t": "Then you cannot be a volunteer",
+"ok": false,
+"icon": "warning"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "\"I am not a nurse.\"",
+"nar": "First, try a question. It is fine to get it wrong.\nA new volunteer is afraid. She says: I am not a nurse. What if they ask me something I do not know? What do you tell her? Tap one answer.\nThe first answer is: then you cannot be a volunteer. The second answer is: you will not work alone. Say, I do not know, but I will ask."
+},
+{
+"id": "s03",
+"sec": "teach",
+"title": "Two lessons come first",
+"visual": {
+"type": "steps",
+"args": [
+"Lesson A: her work as a volunteer ; Lesson B: how to teach, and how to help a family change ; Then Lesson 1, and one new lesson each month"
+]
+},
+"cap": "Lesson A. Lesson B. Then Lesson 1.",
+"nar": "Before your volunteers teach any lesson to their neighbors, they learn two lessons with you.\nLesson A is about her work as a volunteer.\nLesson B is about how to teach a lesson, and how to help a family change.\nThese two lessons are only for volunteers. They are not taught to the neighbor groups.\nEach one is a Care Group meeting like the ones you lead. It has a game, a story, pictures, an activity and a promise."
+},
+{
+"id": "s04",
+"sec": "teach",
+"title": "Lesson A: learn, then share",
+"visual": {
+"type": "icon",
+"args": [
+"group ; houses"
+]
+},
+"cap": "Learn. Teach. Visit. Do it at home first.",
+"nar": "Lesson A tells the volunteer what her work is.\nShe comes to the Care Group twice a month. Each month she learns one new lesson.\nEach month she teaches that lesson once to her neighbor group. And she visits each of her homes once.\nHer list shows her which home to visit, and when. In the Register it is called the Due list.\nShe does each new thing in her own home first. Neighbors follow what they see her do."
+},
+{
+"id": "s05",
+"sec": "teach",
+"title": "Lesson A: at every visit",
+"visual": {
+"type": "steps",
+"args": [
+"Ask ; Measure ; Promote ; Refer"
+]
+},
+"cap": "Ask. Measure. Promote. Refer.",
+"nar": "Lesson A gives her four words for every visit. Ask. Measure. Promote. Refer.\nAsk, and listen to the whole answer.\nMeasure the child's upper arm with the colored tape. Green means the child is well fed. Yellow or red means the child must be seen. She tells you, and she refers the child.\nPromote. This means she shares the messages that fit this family.\nRefer. If she finds a danger sign, she stops the lesson. She helps the family to leave for the health facility at once, by day or by night. Then she calls you."
+},
+{
+"id": "s06",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A volunteer finds a danger sign at a visit. What does she do first?",
+"why": "With a danger sign, she refers first. She shares the messages on another day.",
+"opts": [
+{
+"t": "Help the family to leave for the health facility",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Finish the lesson",
+"ok": false,
+"icon": "book"
+},
+{
+"t": "Come back the next day",
+"ok": false,
+"icon": "calendar"
+}
+],
+"fixed": [
+1,
+2,
+0
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "Where does a volunteer do each new thing first?",
+"why": "She does it in her own home first. Neighbors follow what they see her do.",
+"nar": "Second question. Where does a volunteer do each new thing first? Tap one answer.\nThe first answer is: in her own home. The second answer is: in the last home on her list.",
+"opts": [
+{
+"t": "In her own home",
+"ok": true,
+"icon": "mother"
+},
+{
+"t": "In the last home on her list",
+"ok": false,
+"icon": "houses"
+}
+],
+"fixed": [
+0,
+1
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A danger sign. What comes first?",
+"nar": "Here are two questions.\nA volunteer finds a danger sign at a visit. What does she do first? Tap one answer.\nThe first answer is: finish the lesson. The second answer is: come back the next day. The third answer is: help the family to leave for the health facility."
+},
+{
+"id": "s07",
+"sec": "teach",
+"title": "Lesson A: keep trust, and report",
+"visual": {
+"type": "icon",
+"args": [
+"listen ; register"
+]
+},
+"cap": "Private. No medicine. Report to you.",
+"nar": "Lesson A ends with three rules.\nOne. What she hears in a home stays private. She shares it only with you and with the health worker who needs to know.\nTwo. She does not say what sickness a person has. She does not give medicine.\nThree. She reports to you at every meeting. She tells you about births, deaths, sick children, referrals, and families who have moved.\nIn this lesson, each volunteer finds the first home on her list. She practises what she will say at the door."
+},
+{
+"id": "s08",
+"sec": "teach",
+"title": "Lesson B: ask before you tell",
+"visual": {
+"type": "icon",
+"args": [
+"talk ; listen"
+]
+},
+"cap": "Ask before you tell.",
+"nar": "Lesson B begins with a story of two visits.\nOn the first visit, the volunteer tells a new mother everything at once. You must do this. You must do that. The mother looks at the floor. Nothing changes.\nOn the second visit, the volunteer sits down and asks: how are the nights? She listens. She praises what the mother does well. She shows one picture. The family chooses one small step.\nThe rule of Lesson B is: ask before you tell."
+},
+{
+"id": "s09",
+"sec": "teach",
+"title": "Lesson B: the steps of a lesson and of a visit",
+"visual": {
+"type": "steps",
+"args": [
+"Game, and who is here ; Story and pictures ; Do it together ; What is hard? ; Practise and promise"
+]
+},
+"cap": "The same steps you use.",
+"nar": "Lesson B shows the volunteer the steps of a group lesson. They are the steps you use in your own meeting.\nA game. Who is here, and what happened to last month's promises. The story and its questions. The pictures and their messages. Doing it together. What is hard. Practice in pairs. And a promise.\nLesson B also shows the steps of a home visit.\nGreet the family. Invite the husband and the mother-in-law to sit in. Ask what the family does now. Praise what they do well. Show one page. Agree on one small step. At the next visit, ask about that step."
+},
+{
+"id": "s10",
+"sec": "practice",
+"title": "Check what you heard",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A mother did not keep her promise from the last visit. What does the volunteer do?",
+"why": "She asks what made it hard. She does not blame.",
+"opts": [
+{
+"t": "Ask what made it hard",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Tell her she has failed",
+"ok": false,
+"icon": "warning"
+},
+{
+"t": "Stop visiting her",
+"ok": false,
+"icon": "road"
+}
+],
+"fixed": [
+0,
+1,
+2
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "How many steps does a family agree to at one visit?",
+"why": "One step that the family chooses is worth more than ten that the volunteer chooses.",
+"nar": "Second question. How many steps does a family agree to at one visit? Tap one answer.\nThe first answer is: ten steps. The second answer is: one small step.",
+"opts": [
+{
+"t": "One small step",
+"ok": true,
+"icon": "heart"
+},
+{
+"t": "Ten steps",
+"ok": false,
+"icon": "book"
+}
+],
+"fixed": [
+1,
+0
+]
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"question"
+]
+},
+"cap": "A promise that was not kept.",
+"nar": "Here are two questions.\nA mother did not keep her promise from the last visit. What does the volunteer do? Tap one answer.\nThe first answer is: ask what made it hard. The second answer is: tell her she has failed. The third answer is: stop visiting her."
+},
+{
+"id": "s11",
+"sec": "whatif",
+"title": "What if?",
+"whatif": [
+{
+"q": "What if she says: I do not read well?",
+"a": "The pictures show the messages. She practises each lesson with a partner, and she asks you for help."
+},
+{
+"q": "What if she says: people will ask me for medicine?",
+"a": "She can say: I do not give medicine. I will help you to reach the person who does."
+},
+{
+"q": "What if her husband does not want her to visit other homes?",
+"a": "Invite him to a meeting, so that he can ask you his questions. The husband of another volunteer may talk with him."
+}
+],
+"visual": {
+"type": "icon",
+"args": [
+"warning"
+]
+},
+"cap": "Three worries of new volunteers.",
+"nar": "New volunteers have worries. Here are three. Tap each one to hear what to say."
+},
+{
+"id": "s12",
+"sec": "check",
+"title": "Check what you know",
+"acts": [
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "Who are Lesson A and Lesson B for?",
+"why": "They are only for volunteers. They are not taught to the neighbor groups.",
+"opts": [
+{
+"t": "Your Care Group Volunteers",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The neighbor groups",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "The staff of the health facility",
+"ok": false,
+"icon": "clinic"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "What is Lesson A about?",
+"why": "Lesson A is about her work: learn, then share; ask, measure, promote, refer; keep trust, and report.",
+"opts": [
+{
+"t": "Her work as a volunteer",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "How to count money",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "How to dig a well",
+"ok": false,
+"icon": "water"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "What is the rule of Lesson B?",
+"why": "Ask before you tell. Then agree on one small step.",
+"opts": [
+{
+"t": "Ask before you tell",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Tell everything at one visit",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Leave quickly",
+"ok": false,
+"icon": "road"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A volunteer measures a child's arm. The tape shows red. What does she do?",
+"why": "Yellow or red means the child must be seen. She tells you, and she refers the child.",
+"opts": [
+{
+"t": "Tell you, and refer the child",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Wait one month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "Who may hear what a family told the volunteer?",
+"why": "What she hears in a home stays private.",
+"opts": [
+{
+"t": "You, and the health worker who needs to know",
+"ok": true,
+"icon": "chw"
+},
+{
+"t": "Her neighbors",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Everyone at the market",
+"ok": false,
+"icon": "group"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "What does a volunteer tell you at every meeting?",
+"why": "She reports to you at every meeting, so that you can follow up.",
+"opts": [
+{
+"t": "Births, deaths, sick children, referrals and families who moved",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "What her neighbors earn",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "How often does a volunteer visit each of her homes?",
+"why": "Each month she teaches the lesson once to her group, and she visits each home once.",
+"opts": [
+{
+"t": "Once each month",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Every day",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Once each year",
+"ok": false,
+"icon": "book"
+}
+]
+}
+],
+"draw": 4,
+"visual": {
+"type": "icon",
+"args": [
+"check"
+]
+},
+"cap": "Four questions. Tap your answers.",
+"nar": "Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions."
+},
+{
+"id": "s13",
+"sec": "jobaid",
+"title": "Well done",
+"visual": {
+"type": "icon",
+"args": [
+"book"
+]
+},
+"cap": "You finished the lesson.",
+"nar": "Well done. You have finished this lesson.\nRemember three things. New volunteers learn Lesson A and Lesson B with you before Lesson 1. Lesson A is her work: ask, measure, promote, refer. Lesson B is how to teach: ask before you tell, and agree on one small step.\nOpen the two flipcharts on the tablet, and read them before you teach."
+}
+],
+"module": 15,
+"title": "Preparing new volunteers: Lessons A and B",
+"paths": [
+"C"
+],
+"kind": "chw",
+"words": 865
+}

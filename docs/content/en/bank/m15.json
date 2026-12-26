@@ -506,6 +506,209 @@
 {
 "type": "mcq",
 "comp": [
+"15.14"
+],
+"q": "Who are Lesson A and Lesson B for?",
+"why": "They are only for volunteers. They are not taught to the neighbor groups.",
+"opts": [
+{
+"t": "Your Care Group Volunteers",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "The neighbor groups",
+"ok": false,
+"icon": "group"
+},
+{
+"t": "The staff of the health facility",
+"ok": false,
+"icon": "clinic"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "What is Lesson A about?",
+"why": "Lesson A is about her work: learn, then share; ask, measure, promote, refer; keep trust, and report.",
+"opts": [
+{
+"t": "Her work as a volunteer",
+"ok": true,
+"icon": "volunteer"
+},
+{
+"t": "How to count money",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "How to dig a well",
+"ok": false,
+"icon": "water"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "What is the rule of Lesson B?",
+"why": "Ask before you tell. Then agree on one small step.",
+"opts": [
+{
+"t": "Ask before you tell",
+"ok": true,
+"icon": "listen"
+},
+{
+"t": "Tell everything at one visit",
+"ok": false,
+"icon": "talk"
+},
+{
+"t": "Leave quickly",
+"ok": false,
+"icon": "road"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "A volunteer measures a child's arm. The tape shows red. What does she do?",
+"why": "Yellow or red means the child must be seen. She tells you, and she refers the child.",
+"opts": [
+{
+"t": "Tell you, and refer the child",
+"ok": true,
+"icon": "clinic"
+},
+{
+"t": "Wait one month",
+"ok": false,
+"icon": "calendar"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "Who may hear what a family told the volunteer?",
+"why": "What she hears in a home stays private.",
+"opts": [
+{
+"t": "You, and the health worker who needs to know",
+"ok": true,
+"icon": "chw"
+},
+{
+"t": "Her neighbors",
+"ok": false,
+"icon": "houses"
+},
+{
+"t": "Everyone at the market",
+"ok": false,
+"icon": "group"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "What does a volunteer tell you at every meeting?",
+"why": "She reports to you at every meeting, so that you can follow up.",
+"opts": [
+{
+"t": "Births, deaths, sick children, referrals and families who moved",
+"ok": true,
+"icon": "register"
+},
+{
+"t": "What her neighbors earn",
+"ok": false,
+"icon": "money"
+},
+{
+"t": "Nothing",
+"ok": false,
+"icon": "sun"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
+"15.14"
+],
+"q": "How often does a volunteer visit each of her homes?",
+"why": "Each month she teaches the lesson once to her group, and she visits each home once.",
+"opts": [
+{
+"t": "Once each month",
+"ok": true,
+"icon": "calendar"
+},
+{
+"t": "Every day",
+"ok": false,
+"icon": "sun"
+},
+{
+"t": "Once each year",
+"ok": false,
+"icon": "book"
+}
+],
+"lesson": "m15-c4",
+"paths": [
+"C"
+]
+},
+{
+"type": "mcq",
+"comp": [
 "15.1"
 ],
 "q": "What is a Care Group?",

@@ -4,6 +4,7 @@
 "15.7"
 ],
 "sources": [
+"CBIO+ MCH Care Group Flipcharts (draft of December 2026, github.com/tdavismph/cbio-mch-flipcharts), Lessons A and B, for slide 3a.",
 "Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 8 with Handouts 2, 4 and 5 (modules and lessons; the eight parts of a lesson and the time for each; the flip chart; what differs between a Care Group meeting and a neighbor group meeting) and Lesson 10 (the schedule of meetings at each level). Lesson 4 (formative research) as listed in its contents.",
 "CBIO Lecture Transcripts, Lecture 10, 16:25 to 20:35 (Ann Carubo, Kenya: practical lessons; volunteers see that each has done what was taught) and 35:37 (Henry Perry: volunteers meet every two weeks and learn from one another's successes and failures).",
 "Lessons m11-l4 (bridges and activities) and m14-l1 (the steps of a home visit) of this course."
@@ -111,6 +112,23 @@
 ]
 ],
 "nar": "The content of a Care Group program is arranged in modules. A module is a set of lessons on one theme: pregnancy and birth, the newborn, feeding, diarrhea and hygiene, illness and danger signs.\nThe manual describes programs with four to six modules, each with several lessons. One lesson is taught at each meeting. With a meeting every two weeks, a program of twenty-two lessons takes about forty-four weeks, and in practice longer. Allow for holidays, planting and harvest.\nBefore each new module, staff are trained in it. The manual suggests several days, about every three months, for groups of no more than twenty-five.\nWhich lessons? They come from your priorities, set in Module 9, and from the behaviors that go with them. A Care Group curriculum is not a general course in health. It is the short list of behaviors most likely to prevent deaths where you work.\nAnd each lesson should be built on what actually stops families, which you learned to study in Module 11. If mothers do not wash hands because they forget, the lesson is about a handwashing place by the cooking stones. It is not a lecture on germs.\nThe lesson is carried by a flip chart: large pictures, with a story. A lesson plan for the CHW goes with it."
+},
+{
+"id": "s03a",
+"sec": "teach",
+"title": "Two lessons for volunteers come first: A and B",
+"points": [
+"Volunteers have no separate training course",
+"The CHW teaches Lessons A and B before Lesson 1",
+"They are not taught to neighbor groups"
+],
+"visual": {
+"type": "steps",
+"args": [
+"Lesson A: the volunteer's work ; Lesson B: how to teach a lesson and help a family change ; Lesson 1 and the monthly lessons"
+]
+},
+"nar": "In the CBIO plus flip charts for mother and child health, two introductory lessons come before Lesson 1. They are for Care Group Volunteers only, and the CHW teaches them. Volunteers have no separate training course. These two lessons and the regular meetings are their training.\nLesson A is called Your Work as a Care Group Volunteer. It covers three things. She learns a lesson, teaches it to her neighbor group and visits each household once a month. At every visit she asks, measures the child's arm, promotes and refers. She keeps what she hears private, does not diagnose or give medicine, and reports to the CHW.\nLesson B is called How to Teach a Lesson and Help a Family Change. It covers the steps of a group lesson, the steps of a home visit, and the rule to ask before telling and to agree on one small step.\nAs a supervisor, check that every new volunteer has had both lessons before she teaches. CHWs study the two lessons in their own lesson, Preparing new volunteers."
 },
 {
 "id": "s04",
@@ -705,5 +723,5 @@
 "N"
 ],
 "kind": "std",
-"words": 1214
+"words": 1390
 }

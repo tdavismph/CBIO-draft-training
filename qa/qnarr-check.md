@@ -2,7 +2,7 @@
 
 Run by `qa/check_qnarr.mjs` in headless Chrome. It answers the first question on each slide that has more than one, and checks that the next question's own recording exists and starts by itself, that its answers are on screen in the order and the words the narration reads, and that Listen plays the same recording. It does not listen to the sound.
 
-Questions after the first on a slide: 18. Failed: 0.
+Questions after the first on a slide: 20. Failed: 0.
 
 | Lesson | Slide | Question | Text | Result |
 |---|---|---|---|---|
@@ -22,5 +22,7 @@ Questions after the first on a slide: 18. Failed: 0.
 | m15-c1 | s10 | 2 | How often does a Care Group meet? | pass |
 | m15-c2 | s10 | 2 | What is step two? | pass |
 | m15-c3 | s10 | 2 | When you go with a volunteer, who leads the lesson? | pass |
+| m15-c4 | s06 | 2 | Where does a volunteer do each new thing first? | pass |
+| m15-c4 | s10 | 2 | How many steps does a family agree to at one visit? | pass |
 | m16-c1 | s10 | 2 | What do you do about the birth attendant in your village? | pass |
 | m18-c1 | s10 | 2 | How many things do you choose to do differently in a month? | pass |

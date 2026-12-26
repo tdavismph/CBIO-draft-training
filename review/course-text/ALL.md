@@ -19423,6 +19423,23 @@ Which lessons? They come from your priorities, set in Module 9, and from the beh
 And each lesson should be built on what actually stops families, which you learned to study in Module 11. If mothers do not wash hands because they forget, the lesson is about a handwashing place by the cooking stones. It is not a lecture on germs.
 The lesson is carried by a flip chart: large pictures, with a story. A lesson plan for the CHW goes with it.
 
+### Slide 3a. Lesson: Two lessons for volunteers come first: A and B [m15-l4 s03a]
+
+**Words on the slide:**
+
+- Volunteers have no separate training course
+- The CHW teaches Lessons A and B before Lesson 1
+- They are not taught to neighbor groups
+
+**Diagram (steps):** Lesson A: the volunteer's work ; Lesson B: how to teach a lesson and help a family change ; Lesson 1 and the monthly lessons
+
+**Narration:**
+
+In the CBIO plus flip charts for mother and child health, two introductory lessons come before Lesson 1. They are for Care Group Volunteers only, and the CHW teaches them. Volunteers have no separate training course. These two lessons and the regular meetings are their training.
+Lesson A is called Your Work as a Care Group Volunteer. It covers three things. She learns a lesson, teaches it to her neighbor group and visits each household once a month. At every visit she asks, measures the child's arm, promotes and refers. She keeps what she hears private, does not diagnose or give medicine, and reports to the CHW.
+Lesson B is called How to Teach a Lesson and Help a Family Change. It covers the steps of a group lesson, the steps of a home visit, and the rule to ask before telling and to agree on one small step.
+As a supervisor, check that every new volunteer has had both lessons before she teaches. CHWs study the two lessons in their own lesson, Preparing new volunteers.
+
 ### Slide 4. Lesson: The eight parts: opening [m15-l4 s04]
 
 **Words on the slide:**
@@ -21826,6 +21843,269 @@ Now check what you know. There are four questions. Tap Listen to hear each quest
 Well done. You have finished the lessons on Care Groups.
 Remember four things. When a volunteer is absent, ask, and then visit. Go with your volunteers. Praise first, then one thing to try. And take an honest report at every meeting.
 Your supervisor will watch you lead a Care Group lesson, and will help you in the same way.
+
+## Lesson: Preparing new volunteers: Lessons A and B [m15-c4]
+
+*For: CHW.*
+
+### Slide 1. Introduction: Welcome [m15-c4 s01]
+
+**Words on the slide:** Two first lessons for new volunteers.
+
+**Narration:**
+
+Hello again. I am your guide.
+Your new volunteers have no training course before they start. Their training is two first lessons, and then the meetings with you twice a month.
+The two first lessons are called Lesson A and Lesson B. You teach them, with the flipchart on the tablet.
+Today you will learn what is in each one.
+Tap Next when you are ready.
+
+### Slide 2. Try it first: Try it first [m15-c4 s02]
+
+**Words on the slide:** "I am not a nurse."
+
+**Narration:**
+
+First, try a question. It is fine to get it wrong.
+A new volunteer is afraid. She says: I am not a nurse. What if they ask me something I do not know? What do you tell her? Tap one answer.
+The first answer is: then you cannot be a volunteer. The second answer is: you will not work alone. Say, I do not know, but I will ask.
+
+**Exercise 1. Multiple choice (competency 15.14).** A new volunteer is afraid that she will not know an answer. What do you tell her?
+
+- **Correct:** You will not work alone. Say, I do not know, but I will ask
+- Wrong: Then you cannot be a volunteer
+
+*Explanation:* She will not work alone. You meet her twice a month, and you go with her on one of her first visits.
+
+### Slide 3. Lesson: Two lessons come first [m15-c4 s03]
+
+**Words on the slide:** Lesson A. Lesson B. Then Lesson 1.
+
+**Diagram (steps):** Lesson A: her work as a volunteer ; Lesson B: how to teach, and how to help a family change ; Then Lesson 1, and one new lesson each month
+
+**Narration:**
+
+Before your volunteers teach any lesson to their neighbors, they learn two lessons with you.
+Lesson A is about her work as a volunteer.
+Lesson B is about how to teach a lesson, and how to help a family change.
+These two lessons are only for volunteers. They are not taught to the neighbor groups.
+Each one is a Care Group meeting like the ones you lead. It has a game, a story, pictures, an activity and a promise.
+
+### Slide 4. Lesson: Lesson A: learn, then share [m15-c4 s04]
+
+**Words on the slide:** Learn. Teach. Visit. Do it at home first.
+
+**Narration:**
+
+Lesson A tells the volunteer what her work is.
+She comes to the Care Group twice a month. Each month she learns one new lesson.
+Each month she teaches that lesson once to her neighbor group. And she visits each of her homes once.
+Her list shows her which home to visit, and when. In the Register it is called the Due list.
+She does each new thing in her own home first. Neighbors follow what they see her do.
+
+### Slide 5. Lesson: Lesson A: at every visit [m15-c4 s05]
+
+**Words on the slide:** Ask. Measure. Promote. Refer.
+
+**Diagram (steps):** Ask ; Measure ; Promote ; Refer
+
+**Narration:**
+
+Lesson A gives her four words for every visit. Ask. Measure. Promote. Refer.
+Ask, and listen to the whole answer.
+Measure the child's upper arm with the colored tape. Green means the child is well fed. Yellow or red means the child must be seen. She tells you, and she refers the child.
+Promote. This means she shares the messages that fit this family.
+Refer. If she finds a danger sign, she stops the lesson. She helps the family to leave for the health facility at once, by day or by night. Then she calls you.
+
+### Slide 6. Practice: Check what you heard [m15-c4 s06]
+
+**Words on the slide:** A danger sign. What comes first?
+
+**Narration:**
+
+Here are two questions.
+A volunteer finds a danger sign at a visit. What does she do first? Tap one answer.
+The first answer is: finish the lesson. The second answer is: come back the next day. The third answer is: help the family to leave for the health facility.
+
+**Exercise 1. Multiple choice (competency 15.14).** A volunteer finds a danger sign at a visit. What does she do first?
+
+- **Correct:** Help the family to leave for the health facility
+- Wrong: Finish the lesson
+- Wrong: Come back the next day
+
+*Explanation:* With a danger sign, she refers first. She shares the messages on another day.
+
+**Exercise 2. Multiple choice (competency 15.14).** Where does a volunteer do each new thing first?
+
+**Narration for exercise 2:**
+
+Second question. Where does a volunteer do each new thing first? Tap one answer.
+The first answer is: in her own home. The second answer is: in the last home on her list.
+
+- **Correct:** In her own home
+- Wrong: In the last home on her list
+
+*Explanation:* She does it in her own home first. Neighbors follow what they see her do.
+
+### Slide 7. Lesson: Lesson A: keep trust, and report [m15-c4 s07]
+
+**Words on the slide:** Private. No medicine. Report to you.
+
+**Narration:**
+
+Lesson A ends with three rules.
+One. What she hears in a home stays private. She shares it only with you and with the health worker who needs to know.
+Two. She does not say what sickness a person has. She does not give medicine.
+Three. She reports to you at every meeting. She tells you about births, deaths, sick children, referrals, and families who have moved.
+In this lesson, each volunteer finds the first home on her list. She practises what she will say at the door.
+
+### Slide 8. Lesson: Lesson B: ask before you tell [m15-c4 s08]
+
+**Words on the slide:** Ask before you tell.
+
+**Narration:**
+
+Lesson B begins with a story of two visits.
+On the first visit, the volunteer tells a new mother everything at once. You must do this. You must do that. The mother looks at the floor. Nothing changes.
+On the second visit, the volunteer sits down and asks: how are the nights? She listens. She praises what the mother does well. She shows one picture. The family chooses one small step.
+The rule of Lesson B is: ask before you tell.
+
+### Slide 9. Lesson: Lesson B: the steps of a lesson and of a visit [m15-c4 s09]
+
+**Words on the slide:** The same steps you use.
+
+**Diagram (steps):** Game, and who is here ; Story and pictures ; Do it together ; What is hard? ; Practise and promise
+
+**Narration:**
+
+Lesson B shows the volunteer the steps of a group lesson. They are the steps you use in your own meeting.
+A game. Who is here, and what happened to last month's promises. The story and its questions. The pictures and their messages. Doing it together. What is hard. Practice in pairs. And a promise.
+Lesson B also shows the steps of a home visit.
+Greet the family. Invite the husband and the mother-in-law to sit in. Ask what the family does now. Praise what they do well. Show one page. Agree on one small step. At the next visit, ask about that step.
+
+### Slide 10. Practice: Check what you heard [m15-c4 s10]
+
+**Words on the slide:** A promise that was not kept.
+
+**Narration:**
+
+Here are two questions.
+A mother did not keep her promise from the last visit. What does the volunteer do? Tap one answer.
+The first answer is: ask what made it hard. The second answer is: tell her she has failed. The third answer is: stop visiting her.
+
+**Exercise 1. Multiple choice (competency 15.14).** A mother did not keep her promise from the last visit. What does the volunteer do?
+
+- **Correct:** Ask what made it hard
+- Wrong: Tell her she has failed
+- Wrong: Stop visiting her
+
+*Explanation:* She asks what made it hard. She does not blame.
+
+**Exercise 2. Multiple choice (competency 15.14).** How many steps does a family agree to at one visit?
+
+**Narration for exercise 2:**
+
+Second question. How many steps does a family agree to at one visit? Tap one answer.
+The first answer is: ten steps. The second answer is: one small step.
+
+- **Correct:** One small step
+- Wrong: Ten steps
+
+*Explanation:* One step that the family chooses is worth more than ten that the volunteer chooses.
+
+### Slide 11. What if?: What if? [m15-c4 s11]
+
+**Words on the slide:** Three worries of new volunteers.
+
+**Narration:**
+
+New volunteers have worries. Here are three. Tap each one to hear what to say.
+
+**What if:** What if she says: I do not read well?
+
+The pictures show the messages. She practises each lesson with a partner, and she asks you for help.
+
+**What if:** What if she says: people will ask me for medicine?
+
+She can say: I do not give medicine. I will help you to reach the person who does.
+
+**What if:** What if her husband does not want her to visit other homes?
+
+Invite him to a meeting, so that he can ask you his questions. The husband of another volunteer may talk with him.
+
+### Slide 12. Knowledge check: Check what you know [m15-c4 s12]
+
+**Words on the slide:** Four questions. Tap your answers.
+
+**Narration:**
+
+Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+
+**Exercise 1. Multiple choice (competency 15.14).** Who are Lesson A and Lesson B for?
+
+- **Correct:** Your Care Group Volunteers
+- Wrong: The neighbor groups
+- Wrong: The staff of the health facility
+
+*Explanation:* They are only for volunteers. They are not taught to the neighbor groups.
+
+**Exercise 2. Multiple choice (competency 15.14).** What is Lesson A about?
+
+- **Correct:** Her work as a volunteer
+- Wrong: How to count money
+- Wrong: How to dig a well
+
+*Explanation:* Lesson A is about her work: learn, then share; ask, measure, promote, refer; keep trust, and report.
+
+**Exercise 3. Multiple choice (competency 15.14).** What is the rule of Lesson B?
+
+- **Correct:** Ask before you tell
+- Wrong: Tell everything at one visit
+- Wrong: Leave quickly
+
+*Explanation:* Ask before you tell. Then agree on one small step.
+
+**Exercise 4. Multiple choice (competency 15.14).** A volunteer measures a child's arm. The tape shows red. What does she do?
+
+- **Correct:** Tell you, and refer the child
+- Wrong: Wait one month
+- Wrong: Nothing
+
+*Explanation:* Yellow or red means the child must be seen. She tells you, and she refers the child.
+
+**Exercise 5. Multiple choice (competency 15.14).** Who may hear what a family told the volunteer?
+
+- **Correct:** You, and the health worker who needs to know
+- Wrong: Her neighbors
+- Wrong: Everyone at the market
+
+*Explanation:* What she hears in a home stays private.
+
+**Exercise 6. Multiple choice (competency 15.14).** What does a volunteer tell you at every meeting?
+
+- **Correct:** Births, deaths, sick children, referrals and families who moved
+- Wrong: What her neighbors earn
+- Wrong: Nothing
+
+*Explanation:* She reports to you at every meeting, so that you can follow up.
+
+**Exercise 7. Multiple choice (competency 15.14).** How often does a volunteer visit each of her homes?
+
+- **Correct:** Once each month
+- Wrong: Every day
+- Wrong: Once each year
+
+*Explanation:* Each month she teaches the lesson once to her group, and she visits each home once.
+
+### Slide 13. Job aid: Well done [m15-c4 s13]
+
+**Words on the slide:** You finished the lesson.
+
+**Narration:**
+
+Well done. You have finished this lesson.
+Remember three things. New volunteers learn Lesson A and Lesson B with you before Lesson 1. Lesson A is her work: ask, measure, promote, refer. Lesson B is how to teach: ask before you tell, and agree on one small step.
+Open the two flipcharts on the tablet, and read them before you teach.
 
 ## Unit test: Unit test: Care Groups [ut6]
 

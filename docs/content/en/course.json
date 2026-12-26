@@ -1809,12 +1809,13 @@
 ],
 "kind": "std",
 "built": true,
-"slides": 12,
-"words": 1214,
+"slides": 13,
+"words": 1390,
 "audio": [
 "s01",
 "s02",
 "s03",
+"s03a",
 "s04",
 "s05",
 "s06",
@@ -2008,6 +2009,35 @@
 "s04",
 "s05",
 "s06",
+"s07",
+"s08",
+"s09",
+"s10",
+"s10-q2",
+"s11",
+"s12",
+"s13"
+],
+"bankModule": 15
+},
+{
+"id": "m15-c4",
+"title": "Preparing new volunteers: Lessons A and B",
+"paths": [
+"C"
+],
+"kind": "chw",
+"built": true,
+"slides": 13,
+"words": 865,
+"audio": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s06-q2",
 "s07",
 "s08",
 "s09",
@@ -2859,7 +2889,7 @@
 "optIntro": "These modules are optional. Tick the ones your project uses. The rest of the course does not depend on them.",
 "opt_ba": "Barrier Analysis (4 lessons)",
 "opt_pdi": "Positive Deviance Inquiry (1 lesson)",
-"opt_cg": "Care Groups (8 lessons, 3 for CHWs)",
+"opt_cg": "Care Groups (8 lessons, 4 for CHWs)",
 "opt_cbc": "Community birthing centers (5 lessons, 1 for CHWs)",
 "nameLabel": "Your name, as it should appear on a certificate (optional, kept on this device only)",
 "start": "Start the course",
@@ -6460,8 +6490,13 @@
 "5.3",
 "5.10",
 "2.6d"
+],
+"m15-c4": [
+"2.1",
+"2.6",
+"2.6c"
 ]
 }
 },
-"version": "b1cd102992"
+"version": "6bc9bbe187"
 }

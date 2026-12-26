@@ -36,6 +36,10 @@ Same flow, speech node `6ANtGN2TDNhlN7Elqrpi`, session `sZNzeORueuRb51N06eie`: t
 
 26 December 2026. Flow `uVhD0yMMX8cwcVDMoijH`. Speech node `XsDvL7la9gpg3yeGvCYc`, session `Kq34l56GAmEbXxd5Fp25`: m01-l1 s01. Speech node `giQU1KoX1nHOEPASGrap`, session `BBkDr6JcWfK1h6MgV7QY`: m01-c1 s08. Model `eleven_multilingual_v2`, voice `dInDfi2rwzYkrgMV18kn`, one take each, both fetched. Started once. Do not start it again. Credits used before: 370,111 of 610,000 (239,889 remained). After: 371,037 (926 for this run). 238,963 remain. Nobody listened to these two recordings before they went into the course.
 
+## Run on 26 December 2026
+
+Flow `XihIvqlgG2xwvPSymUhd`, speech node `4Ud6GPCUk8aVoDSKAVl0`, session `gSpvqNnrhSCNkYp3dxN4`: the 15 scripts of the new lesson m15-c4 and slide 3a of m15-l4 (decision 60). One take each, all fetched. Do not start it again. 2,930 credits; about 373,000 of 610,000 used after it, about 237,000 remain.
+
 ## Picture runs already paid for (25 December 2026)
 
 Flow `ez7UQ6wgWH4PVGHPQgaC`: the 79 opening scenes of the lessons (`content-src/scenes.json`, `tools/build_scenes.py`). Started once on 25 December 2026. Do not start it again. Sessions: `O3fwXP16cY1UYQYfsckj`, `LimtjmIvu73lBzWqzOnf`, `qwxDA8iWfRZ3iCXYVm6c`, `ggkkInzHdVN4PUjQIbKc`. Estimate before the run: about 5,000 credits for all 79 at medium quality, 1280 by 720. The run finished on 25 December: all 79 pictures were made, collected and placed (4,972 credits). To collect the pictures, read the status of the four sessions into a file and run `python3 tools/build_scenes.py fetch <file>` and then `python3 tools/build_scenes.py place`.

@@ -1,0 +1,170 @@
+comps: 15.14
+source: CBIO+ MCH Care Group Flipcharts (draft of December 2026, github.com/tdavismph/cbio-mch-flipcharts), Lesson A "Your Work as a Care Group Volunteer" and Lesson B "How to Teach a Lesson and Help a Family Change".
+source: Lessons m15-c2 and m15-c3 of this course (the steps of a Care Group lesson, going with volunteers).
+unverified: The flipcharts are a draft that has had no clinical review and no pre-test. This lesson follows their text as it stood on 26 December 2026 and must be read against them again when they change.
+unverified: The colors of the arm tape (green, yellow, red) must be confirmed for the project. The flipchart says the same.
+unverified: The flipcharts do not say at which meetings Lessons A and B are taught, only that they come before Lesson 1 and that practice with the tape is at the second Care Group meeting. This lesson says only "before Lesson 1".
+
+== intro | Welcome
+V: icon | guide
+C: Two first lessons for new volunteers.
+N: Hello again. I am your guide.
+Your new volunteers have no training course before they start. Their training is two first lessons, and then the meetings with you twice a month.
+The two first lessons are called Lesson A and Lesson B. You teach them, with the flipchart on the tablet.
+Today you will learn what is in each one.
+Tap Next when you are ready.
+
+== try | Try it first
+V: icon | question
+C: "I am not a nurse."
+N: First, try a question. It is fine to get it wrong.
+A new volunteer is afraid. She says: I am not a nurse. What if they ask me something I do not know? What do you tell her? Tap one answer.
+The first answer is: then you cannot be a volunteer. The second answer is: you will not work alone. Say, I do not know, but I will ask.
+MCQ[15.14]: A new volunteer is afraid that she will not know an answer. What do you tell her?
++ {handshake} You will not work alone. Say, I do not know, but I will ask
+- {warning} Then you cannot be a volunteer
+! She will not work alone. You meet her twice a month, and you go with her on one of her first visits.
+
+== teach | Two lessons come first
+V: steps | Lesson A: her work as a volunteer ; Lesson B: how to teach, and how to help a family change ; Then Lesson 1, and one new lesson each month
+C: Lesson A. Lesson B. Then Lesson 1.
+N: Before your volunteers teach any lesson to their neighbors, they learn two lessons with you.
+Lesson A is about her work as a volunteer.
+Lesson B is about how to teach a lesson, and how to help a family change.
+These two lessons are only for volunteers. They are not taught to the neighbor groups.
+Each one is a Care Group meeting like the ones you lead. It has a game, a story, pictures, an activity and a promise.
+
+== teach | Lesson A: learn, then share
+V: icon | group ; houses
+C: Learn. Teach. Visit. Do it at home first.
+N: Lesson A tells the volunteer what her work is.
+She comes to the Care Group twice a month. Each month she learns one new lesson.
+Each month she teaches that lesson once to her neighbor group. And she visits each of her homes once.
+Her list shows her which home to visit, and when. In the Register it is called the Due list.
+She does each new thing in her own home first. Neighbors follow what they see her do.
+
+== teach | Lesson A: at every visit
+V: steps | Ask ; Measure ; Promote ; Refer
+C: Ask. Measure. Promote. Refer.
+N: Lesson A gives her four words for every visit. Ask. Measure. Promote. Refer.
+Ask, and listen to the whole answer.
+Measure the child's upper arm with the colored tape. Green means the child is well fed. Yellow or red means the child must be seen. She tells you, and she refers the child.
+Promote. This means she shares the messages that fit this family.
+Refer. If she finds a danger sign, she stops the lesson. She helps the family to leave for the health facility at once, by day or by night. Then she calls you.
+
+== practice | Check what you heard
+V: icon | question
+C: A danger sign. What comes first?
+N: Here are two questions.
+A volunteer finds a danger sign at a visit. What does she do first? Tap one answer.
+The first answer is: finish the lesson. The second answer is: come back the next day. The third answer is: help the family to leave for the health facility.
+MCQ[15.14]: A volunteer finds a danger sign at a visit. What does she do first?
++ {clinic} Help the family to leave for the health facility
+- {book} Finish the lesson
+- {calendar} Come back the next day
+! With a danger sign, she refers first. She shares the messages on another day.
+MCQ[15.14]: Where does a volunteer do each new thing first?
+N: Second question. Where does a volunteer do each new thing first? Tap one answer.
+N: The first answer is: in her own home. The second answer is: in the last home on her list.
++ {mother} In her own home
+- {houses} In the last home on her list
+! She does it in her own home first. Neighbors follow what they see her do.
+
+== teach | Lesson A: keep trust, and report
+V: icon | listen ; register
+C: Private. No medicine. Report to you.
+N: Lesson A ends with three rules.
+One. What she hears in a home stays private. She shares it only with you and with the health worker who needs to know.
+Two. She does not say what sickness a person has. She does not give medicine.
+Three. She reports to you at every meeting. She tells you about births, deaths, sick children, referrals, and families who have moved.
+In this lesson, each volunteer finds the first home on her list. She practises what she will say at the door.
+
+== teach | Lesson B: ask before you tell
+V: icon | talk ; listen
+C: Ask before you tell.
+N: Lesson B begins with a story of two visits.
+On the first visit, the volunteer tells a new mother everything at once. You must do this. You must do that. The mother looks at the floor. Nothing changes.
+On the second visit, the volunteer sits down and asks: how are the nights? She listens. She praises what the mother does well. She shows one picture. The family chooses one small step.
+The rule of Lesson B is: ask before you tell.
+
+== teach | Lesson B: the steps of a lesson and of a visit
+V: steps | Game, and who is here ; Story and pictures ; Do it together ; What is hard? ; Practise and promise
+C: The same steps you use.
+N: Lesson B shows the volunteer the steps of a group lesson. They are the steps you use in your own meeting.
+A game. Who is here, and what happened to last month's promises. The story and its questions. The pictures and their messages. Doing it together. What is hard. Practice in pairs. And a promise.
+Lesson B also shows the steps of a home visit.
+Greet the family. Invite the husband and the mother-in-law to sit in. Ask what the family does now. Praise what they do well. Show one page. Agree on one small step. At the next visit, ask about that step.
+
+== practice | Check what you heard
+V: icon | question
+C: A promise that was not kept.
+N: Here are two questions.
+A mother did not keep her promise from the last visit. What does the volunteer do? Tap one answer.
+The first answer is: ask what made it hard. The second answer is: tell her she has failed. The third answer is: stop visiting her.
+MCQ[15.14]: A mother did not keep her promise from the last visit. What does the volunteer do?
++ {listen} Ask what made it hard
+- {warning} Tell her she has failed
+- {road} Stop visiting her
+! She asks what made it hard. She does not blame.
+MCQ[15.14]: How many steps does a family agree to at one visit?
+N: Second question. How many steps does a family agree to at one visit? Tap one answer.
+N: The first answer is: ten steps. The second answer is: one small step.
++ {heart} One small step
+- {book} Ten steps
+! One step that the family chooses is worth more than ten that the volunteer chooses.
+
+== whatif | What if?
+V: icon | warning
+C: Three worries of new volunteers.
+N: New volunteers have worries. Here are three. Tap each one to hear what to say.
+W: What if she says: I do not read well? || The pictures show the messages. She practises each lesson with a partner, and she asks you for help.
+W: What if she says: people will ask me for medicine? || She can say: I do not give medicine. I will help you to reach the person who does.
+W: What if her husband does not want her to visit other homes? || Invite him to a meeting, so that he can ask you his questions. The husband of another volunteer may talk with him.
+
+== check | Check what you know
+draw: 4
+V: icon | check
+C: Four questions. Tap your answers.
+N: Now check what you know. There are four questions. Tap Listen to hear each question. Then tap your answer. If you try again, you may hear different questions.
+MCQ[15.14]: Who are Lesson A and Lesson B for?
++ {volunteer} Your Care Group Volunteers
+- {group} The neighbor groups
+- {clinic} The staff of the health facility
+! They are only for volunteers. They are not taught to the neighbor groups.
+MCQ[15.14]: What is Lesson A about?
++ {volunteer} Her work as a volunteer
+- {money} How to count money
+- {water} How to dig a well
+! Lesson A is about her work: learn, then share; ask, measure, promote, refer; keep trust, and report.
+MCQ[15.14]: What is the rule of Lesson B?
++ {listen} Ask before you tell
+- {talk} Tell everything at one visit
+- {road} Leave quickly
+! Ask before you tell. Then agree on one small step.
+MCQ[15.14]: A volunteer measures a child's arm. The tape shows red. What does she do?
++ {clinic} Tell you, and refer the child
+- {calendar} Wait one month
+- {sun} Nothing
+! Yellow or red means the child must be seen. She tells you, and she refers the child.
+MCQ[15.14]: Who may hear what a family told the volunteer?
++ {chw} You, and the health worker who needs to know
+- {houses} Her neighbors
+- {group} Everyone at the market
+! What she hears in a home stays private.
+MCQ[15.14]: What does a volunteer tell you at every meeting?
++ {register} Births, deaths, sick children, referrals and families who moved
+- {money} What her neighbors earn
+- {sun} Nothing
+! She reports to you at every meeting, so that you can follow up.
+MCQ[15.14]: How often does a volunteer visit each of her homes?
++ {calendar} Once each month
+- {sun} Every day
+- {book} Once each year
+! Each month she teaches the lesson once to her group, and she visits each home once.
+
+== jobaid | Well done
+V: icon | book
+C: You finished the lesson.
+N: Well done. You have finished this lesson.
+Remember three things. New volunteers learn Lesson A and Lesson B with you before Lesson 1. Lesson A is her work: ask, measure, promote, refer. Lesson B is how to teach: ask before you tell, and agree on one small step.
+Open the two flipcharts on the tablet, and read them before you teach.

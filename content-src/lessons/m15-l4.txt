@@ -1,4 +1,5 @@
 comps: 15.7
+source: CBIO+ MCH Care Group Flipcharts (draft of December 2026, github.com/tdavismph/cbio-mch-flipcharts), Lessons A and B, for slide 3a.
 source: Care Groups: A Training Manual for Program Design and Implementation (TOPS, 2014), Lesson 8 with Handouts 2, 4 and 5 (modules and lessons; the eight parts of a lesson and the time for each; the flip chart; what differs between a Care Group meeting and a neighbor group meeting) and Lesson 10 (the schedule of meetings at each level). Lesson 4 (formative research) as listed in its contents.
 source: CBIO Lecture Transcripts, Lecture 10, 16:25 to 20:35 (Ann Carubo, Kenya: practical lessons; volunteers see that each has done what was taught) and 35:37 (Henry Perry: volunteers meet every two weeks and learn from one another's successes and failures).
 source: Lessons m11-l4 (bridges and activities) and m14-l1 (the steps of a home visit) of this course.
@@ -44,6 +45,17 @@ Before each new module, staff are trained in it. The manual suggests several day
 Which lessons? They come from your priorities, set in Module 9, and from the behaviors that go with them. A Care Group curriculum is not a general course in health. It is the short list of behaviors most likely to prevent deaths where you work.
 And each lesson should be built on what actually stops families, which you learned to study in Module 11. If mothers do not wash hands because they forget, the lesson is about a handwashing place by the cooking stones. It is not a lecture on germs.
 The lesson is carried by a flip chart: large pictures, with a story. A lesson plan for the CHW goes with it.
+
+== teach | Two lessons for volunteers come first: A and B
+id: s03a
+V: steps | Lesson A: the volunteer's work ; Lesson B: how to teach a lesson and help a family change ; Lesson 1 and the monthly lessons
+* Volunteers have no separate training course
+* The CHW teaches Lessons A and B before Lesson 1
+* They are not taught to neighbor groups
+N: In the CBIO plus flip charts for mother and child health, two introductory lessons come before Lesson 1. They are for Care Group Volunteers only, and the CHW teaches them. Volunteers have no separate training course. These two lessons and the regular meetings are their training.
+Lesson A is called Your Work as a Care Group Volunteer. It covers three things. She learns a lesson, teaches it to her neighbor group and visits each household once a month. At every visit she asks, measures the child's arm, promotes and refers. She keeps what she hears private, does not diagnose or give medicine, and reports to the CHW.
+Lesson B is called How to Teach a Lesson and Help a Family Change. It covers the steps of a group lesson, the steps of a home visit, and the rule to ask before telling and to agree on one small step.
+As a supervisor, check that every new volunteer has had both lessons before she teaches. CHWs study the two lessons in their own lesson, Preparing new volunteers.
 
 == teach | The eight parts: opening
 V: steps | 1. Lesson objectives (5 minutes) ; 2. Game or song (5 minutes) ; 3. Attendance, vital events and troubleshooting (5 minutes)

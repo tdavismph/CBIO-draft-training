@@ -101,6 +101,7 @@ LESSONS = [
     ("m15-c1", 15, "What a Care Group is and your part in it", "C", "chw"),
     ("m15-c2", 15, "Leading a Care Group lesson", "C", "chw"),
     ("m15-c3", 15, "Supporting your Care Group Volunteers", "C", "chw"),
+    ("m15-c4", 15, "Preparing new volunteers: Lessons A and B", "C", "chw"),
     ("m16-l1", 16, "Maternal and newborn deaths and their local causes", "MN", "std"),
     ("m16-l2", 16, "Respectful maternity care", "MN", "std"),
     ("m16-l3", 16, "Assessing the local situation", "MN", "std"),

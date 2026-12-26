@@ -324,6 +324,7 @@ Thin source: as for Module 11.
 | 15.11 | Name the conditions that help Care Groups continue after a project | K | M N | Quiz | TOPS 2014, Lesson 16; Cornish et al. 2019 |
 | 15.12 | Lead a Care Group lesson to standard | S | C | Supervisor checklist (QIVC); role play kit 5 | TOPS 2014, Lessons 8 and 12 |
 | 15.13 | Support volunteers: follow up absences, visit with them, and collect their reports | D | C | Spoken scenario | TOPS 2014, Lessons 11 and 14 |
+| 15.14 | Prepare new Care Group Volunteers with the two introductory lessons: Lesson A (her work) and Lesson B (how to teach a lesson and help a family change) | D | C | Spoken scenario | CBIO+ MCH Care Group Flipcharts (draft, December 2026), Lessons A and B |
 
 Manager and nurse paths: 15.1 to 15.11. CHW path: 15.1, 15.7, 15.12, 15.13.
 
