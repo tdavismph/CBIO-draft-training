@@ -82,18 +82,18 @@
 "sec": "teach",
 "title": "Two halves of one name",
 "points": [
-"Census-based: every household takes part",
+"Census-based: every household is listed and reached",
 "Impact-oriented: the program measures whether health improved"
 ],
 "visual": {
 "type": "compare",
 "args": [
-"Census-based: Every household is listed, Every household takes part, The program knows who is missed",
+"Census-based: Every household is listed, Every household is reached, The program knows who is missed",
 "",
-"Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving, In high-mortality areas it counts deaths or estimates other impact like DALYs"
+"Impact-oriented: Health is measured in a defined population, The program checks if and how health is improving. In high-mortality areas it counts deaths or estimates other impact like disability-adjusted life years averted (called DALYs) which combine years of life lost due to premature death and years lived with disability."
 ]
 },
-"nar": "The name has two halves. Take them one at a time.\n\"Census-based\" means that the program involves every household in its area. A census is a visit to every household to list the people who live there. Dr. Henry Perry, who helped develop CBIO in Bolivia, explains why he keeps this word. A program can call itself \"community-based\" and still leave some households out. \"Census\" means every household and every person is included.\n\"Impact-oriented\" means that the program measures health in a defined population. A defined population is all the people living inside agreed boundaries. The program then checks whether the health of those people has improved. Impact means a change in health itself, such as fewer deaths. It is different from counting the services a program delivered.\nIn places where many young children and mothers die, a CBIO program asks one question above the others. Are fewer people dying in the groups at highest risk?\nSo the name is a short description of the method. Know every household. Measure whether health got better."
+"nar": "The name has two halves. Take them one at a time.\n\"Census-based\" means that the program involves every household in its area. A census is a visit to every household to list the people who live there. Dr. Henry Perry, who helped develop CBIO in Bolivia, explains why he keeps this word. A program can call itself \"community-based\" and still leave some households out. \"Census\" means every household and every person is included.\n\"Impact-oriented\" means that the program measures health in a defined population. A defined population is all the people living inside agreed boundaries. The program then checks whether the health of those people has improved. Impact means a change in health itself, such as fewer deaths. It is different from counting the services a program delivered.\nIn places where many young children and mothers die, a CBIO program asks one question above the others. Are fewer people dying in the groups at highest risk?\nSo the name is a short description of the method. Know every household. Measure whether health is getting better."
 },
 {
 "id": "s04",
@@ -110,7 +110,7 @@
 "Examine: the community diagnosis ; Treat: the program plan ; Examine again: has health improved?"
 ]
 },
-"nar": "What is a CBIO program trying to achieve? Dr. Perry names three overall goals.\nThe first is a long-term partnership of trust between the health program and the community. A partnership means the two work together, and each has a say. This is hard for programs paid for from outside, because their funding is often short and aimed at one disease.\nThe second goal is better health for the whole community. A community here can be a village of 500 people. It can also be a much larger population.\nThe third goal is evidence. The program must be able to show, with good information, whether health has improved or has not improved.\nDr. Perry compares this work to a doctor treating a patient. In CBIO the patient is the community. A good doctor examines the patient and makes a diagnosis before choosing a treatment. A CBIO program does the same. It makes a community diagnosis, which is a summary of the community's health problems, built from its own data and its people's views. Then it chooses what to do. The treatment can change over time, as the patient's condition changes."
+"nar": "What is a CBIO program trying to achieve? Dr. Perry names three overall goals.\nThe first is a long-term partnership of trust between the health program and the community. A partnership means the two work together, and each is taken into account in the program design. This is sometimes hard for programs paid for from outside, because their funding is often short and aimed at one disease.\nThe second goal is better health for the whole community. A community here can be a village of 500 people. It can also be a much larger population.\nThe third goal is evidence. The program must be able to show, with good information, whether health has improved or has not improved.\nDr. Perry compares this work to a doctor treating a patient. In CBIO the patient is the community. A good doctor examines the patient and makes a diagnosis before choosing a treatment. A CBIO program does the same. It makes a community diagnosis, which is a summary of the community's health problems, built from its own data and its people's views. Then it chooses what to do. The treatment can change over time, as the patient's condition changes."
 },
 {
 "id": "s05",
@@ -120,7 +120,7 @@
 "Deaths, above all of children and mothers",
 "Nutrition of young children",
 "Disability",
-"Immunization and family planning"
+"Service coverage, especially Immunization and family planning"
 ],
 "visual": {
 "type": "icon",
@@ -128,7 +128,7 @@
 "scale ; chart"
 ]
 },
-"nar": "To diagnose a community, a program has to measure its health. Dr. Perry lists several measures.\nThe first is mortality, which means deaths. Where many children under five and many mothers die, this is the most important measure. In places where deaths are already rare, it is less useful.\nThe second is the nutrition of young children. A child who is undernourished is more likely to die, and may develop less well later.\nThe third is disability, which programs have often neglected.\nHe adds two more that he now thinks belong at the start: how many children are immunized, and how many couples use family planning.\nA program records these at the beginning. This first measurement is called the baseline. Later measurements are compared with it.\nA project on a different health problem would choose different measures. A project on high blood pressure, for example, would measure how many adults have it under control. The principle is the same: decide what you will measure, and measure it for the whole defined population."
+"nar": "To diagnose a community, a program has to measure its health. Dr. Perry lists several measures.\nThe first is mortality, which means deaths. Where many children under five and many mothers die, this is the most important measure. In places where deaths are already rare, it is less useful.\nThe second is the nutrition of young children. A child who is undernourished is more likely to die, and may develop less well later.\nThe third is disability, which programs have often neglected.\nHe adds another that he now thinks belong at the start: service coverage , especially how many children are immunized, and how many couples use family planning.\nA program records these at the beginning. This first measurement is called the baseline. Later measurements are compared with it.\nA project focused on a different health problem would choose different measures. A project on high blood pressure, for example, would measure how many adults have it under control and the decrease in average systolic blood pressure, the top number. The principle is the same: decide what you will measure, and measure it for the whole defined population."
 },
 {
 "id": "s06",
@@ -136,7 +136,7 @@
 "title": "Two kinds of priorities",
 "points": [
 "Community priorities: what people say matters most",
-"Epidemiological priorities: frequent, serious, preventable or treatable",
+"Epidemiological priorities: the most frequent, serious, preventable or treatable conditions",
 "A program plans for both"
 ],
 "visual": {
@@ -144,7 +144,7 @@
 "args": [
 "Community priorities: What community members say matters most, Found by asking them, May include needs outside health",
 "",
-"Epidemiological priorities: Most frequent, Serious, Readily preventable or treatable, Found from local data"
+"Epidemiological priorities: The most frequent, Serious, Readily preventable or treatable conditions, Found from local data"
 ]
 },
 "nar": "A program cannot do everything. It has to choose. CBIO uses two kinds of priorities to choose.\nCommunity priorities are the health problems that community members themselves say matter most. The program finds them by asking. It can ask at home visits, in a survey of some households, or in group discussions with mothers, young people or older men. Some programs ask people to vote.\nEpidemiological priorities are found from data. Epidemiology is the study of how often health problems occur in a population and why. Dr. John Wyon, whose work is behind CBIO, gave this definition. Epidemiological priorities are the most frequent, serious, readily preventable or treatable conditions in the local population. Each word matters. A condition is a priority when it is common, when it does real harm, and when something can be done about it.\nThe two lists are often different. A community may put water first while the data point to pneumonia. The lists can also differ from place to place, so national figures are not enough. A program needs local data.\nThe program's own priorities are a mix of both lists. Dr. Perry says that where many people die, deaths that can readily be prevented or treated come first. Serious illness and disability come next, and child undernutrition where it is common."
@@ -164,7 +164,7 @@
 "Build trust ; Find both kinds of priorities ; Focus on the highest priorities ; Count the resources ; Write the plan ; Carry out and monitor ; Repeat the diagnosis"
 ]
 },
-"nar": "The work of a CBIO program follows a cycle. A cycle is a set of steps that repeats. Here are the steps in order.\nOne. Build a relationship of trust between the program and the community.\nTwo. Find the epidemiological priorities and the community's priorities. This is the community diagnosis.\nThree. Focus on the highest priority problems.\nFour. Count the resources available. Resources are money, staff, and what the community itself can give, above all its people.\nFive. Write a plan. Dr. Perry calls it a detailed implementation plan.\nSix. Carry out the plan, and monitor. To monitor is to keep checking what is happening, including births and deaths.\nSeven. After some years, repeat the community diagnosis. Dr. Perry gives five to seven years. Then the cycle starts again, because the community's health problems will have changed.\nNotice what comes first. Trust comes before the census and before any service. The rest of the cycle depends on it. Module 6 of this course is about how to build it."
+"nar": "The work of a CBIO program follows a cycle. A cycle is a set of steps that repeats. Here are the steps in order.\nOne. Build a relationship of trust between the program and the community.\nTwo. Find the epidemiological priorities and the community's priorities. This is the community diagnosis.\nThree. Focus on the highest priority problems.\nFour. Identify the resources available. Resources are money, staff, and what the community itself can give, above all its people.\nFive. Write a plan. Dr. Perry calls it a detailed implementation plan.\nSix. Carry out the plan, and monitor. To monitor is to keep checking what is happening, including births and deaths.\nSeven. After some years, repeat the community diagnosis. Dr. Perry gives five to seven years. Then the cycle starts again, because the community's health problems will have changed, and their priorities may have changed, as well.\nNotice what comes first. Trust comes before the census and before any service. The rest of the cycle depends on it. Module 6 of this course is about how to build it."
 },
 {
 "id": "s08",
@@ -199,7 +199,7 @@
 "visit"
 ]
 },
-"nar": "CBIO programs visit every home on a schedule. They do not wait for families to come. This is called routine home visitation.\nWhen Dr. Perry and his colleagues began this in Bolivia in the early 1980s, many people thought it was laughable, because it needs so many workers. Over forty years its value has been shown again and again, and there are ways to do it without great expense.\nHome visits do three things.\nThey build trust. Staff come to know the families, and families come to know the staff. Each learns from the other.\nThey carry services to the home. A visitor can teach healthy practices and the warning signs of serious illness. In some programs visitors also immunize children, check their growth, offer family planning and find sick children.\nThey find vital events. Vital events are pregnancies, births and deaths. A worker who goes from home to home can record every one. Dr. Perry explains why this matters. To measure deaths with a survey of only some households, you need a very large number of households. A program that is in contact with every household can simply record each death as it happens. Pregnancies are recorded too, so that the program learns how each one ended."
+"nar": "CBIO programs visit every home on a schedule. They do not wait for families to come. This is called routine home visitation.\nWhen Dr. Perry and his colleagues began this in Bolivia in the early 1980s, many people thought it was impractical, because it needs so many workers. Over forty years its value has been shown again and again, and there are ways to do it without great expense.\nHome visits do three things.\nFirst, they build trust. Staff come to know the families, and families come to know the staff. Each learns from the other.\nSecond, they carry services to the home. A visitor can teach healthy practices and the warning signs of serious illness. In some programs visitors also immunize children in the home, check their growth, offer family planning and find sick children.\nThird, they identify and record vital events. Vital events are pregnancies, births and deaths. A worker who goes from home to home can record every one. Dr. Perry explains why this matters. To measure deaths with a survey of only some households, you need a very large number of households. A program that is in contact with every household can simply record each death as it happens. Pregnancies are recorded too, so that the program learns how each one ended, and can encourage pregnant women to seek antenatal care early on."
 },
 {
 "id": "s10",
@@ -208,7 +208,7 @@
 "points": [
 "Staff can see whether their work is making a difference",
 "Communities get accurate information about their own health",
-"The method can take on new health problems"
+"Over time,  new health problems can be taken on"
 ],
 "visual": {
 "type": "icon",
@@ -216,7 +216,7 @@
 "chw ; family"
 ]
 },
-"nar": "Dr. Perry gives several reasons why he believes in this approach. Three are useful to remember.\nFirst, it helps local staff. Local data give them a way to decide how to spend their time. The data also let them see whether they are making progress.\nSecond, it helps the community. With some technical support from the program, a community gets accurate information about its own health. It can use that information to plan.\nThird, the method can take on new problems. As the priorities of a community change, the same steps apply. Dr. Perry points to high blood pressure in communities where it has become a priority and where deaths of mothers and children are no longer as common as they were.\nHe also gives a warning that applies to the whole course. Putting ideas into practice is always harder than it sounds. Every setting is different, and a program has to adapt. The principles are what stay the same: every household, measured results, local priorities and partnership."
+"nar": "Dr. Perry gives several reasons why he believes in this approach. Three are the most useful to remember.\nFirst, it helps local staff. Local data give them a way to decide how to spend their time and resources. The data also let them see whether they are making progress.\nSecond, it helps the community. With some technical support from the program, a community gets accurate information about its own health. It can use that information to plan.\nThird, new problems can be taken on over time. As the priorities of a community change, the same steps apply. Dr. Perry points to high blood pressure in communities where it has become a priority and where deaths of mothers and children are no longer as common as they were.\nHe also gives a warning that applies to the whole course. Putting ideas into practice is always harder than it sounds. Every setting is different, and a program has to adapt. The principles are what stay the same: reach every household, measure results, address local priorities and ensure partnership."
 },
 {
 "id": "s11",
@@ -234,7 +234,7 @@
 "Build a relationship of trust between the program and the community",
 "Find the epidemiological priorities and the community's priorities",
 "Focus on the highest priority problems",
-"Count the resources available",
+"Identify the resources available",
 "Write a detailed implementation plan",
 "Carry out the plan and monitor",
 "Repeat the community diagnosis after some years"
@@ -273,7 +273,7 @@
 0
 ],
 [
-"The death register shows that pneumonia caused the most child deaths last year.",
+"The vital events register shows that pneumonia caused the most child deaths last year.",
 1
 ],
 [
@@ -281,13 +281,13 @@
 1
 ],
 [
-"Records show that many newborn deaths happen in the first week of life.",
+"Records show that many child deaths happen in the first week of life.",
 1
 ]
 ]
 }
 ],
-"nar": "Here is a second practice. Each statement describes a priority. Decide whether it is a community priority or an epidemiological priority. Drag each one to its group, or tap the statement and then tap the group."
+"nar": "Here is a second practice exercise. Each statement describes a priority. Decide whether it is a community priority or an epidemiological priority. Drag each one to its group, or tap the statement and then tap the group."
 },
 {
 "id": "s13",
@@ -300,11 +300,11 @@
 },
 {
 "q": "What if national figures already tell us the main causes of death?",
-"a": "National figures are a useful start. Priorities can differ from place to place, so a CBIO program uses local data to decide. What is true for the country may not be true for your area."
+"a": "National figures are a useful start. Priorities can differ from place to place, so a CBIO program uses local data to decide. What is true for the country as a whole may not be true for your area."
 },
 {
 "q": "What if leaders say that visiting every home is too much work?",
-"a": "The work is real, and no program can do it alone. It is done with the community, and Module 4 shows how volunteers share it. Explain what visiting every home makes possible: no family is left out, and every pregnancy, birth and death is known."
+"a": "The work is real, and no program can do it alone. It is done with the community, and Module 4 shows how volunteers can help share the load. Explain what visiting every home makes possible: no family is left out, and every pregnancy, birth and death is known."
 }
 ],
 "visual": {
@@ -428,7 +428,7 @@
 "1.3"
 ],
 "q": "Why does a CBIO program collect local data when national health figures already exist?",
-"why": "What is true for a country may not be true for one program area, so priorities are set from local data.",
+"why": "What is true for a country as a whole may not be true for one program area, so priorities are set from local data.",
 "opts": [
 {
 "t": "Epidemiological priorities can differ from one place to another",
@@ -472,7 +472,7 @@
 "1.2"
 ],
 "q": "In the CBIO cycle, what happens after the program has been carried out and monitored for some years?",
-"why": "Health problems change, so the diagnosis is repeated. Lecture 01 gives five to seven years.",
+"why": "Health problems change, so the diagnosis is repeated, often every five to seven years.",
 "opts": [
 {
 "t": "The community diagnosis is repeated and the cycle starts again",
@@ -483,7 +483,7 @@
 "ok": false
 },
 {
-"t": "The census is thrown away and a survey replaces it",
+"t": "The census is no longer used and a survey replaces it",
 "ok": false
 },
 {
@@ -501,11 +501,11 @@
 "why": "Deaths are rare events, so a sample must be very large. A program in contact with every household can register each death directly.",
 "opts": [
 {
-"t": "A survey needs a very large sample to measure deaths, while home visits can record every death as it happens",
+"t": "A survey needs a very large sample to measure death rates, while home visits can record every death as it happens",
 "ok": true
 },
 {
-"t": "Families refuse to answer a survey team's questions about deaths, but they will always tell a home visitor",
+"t": "Families may refuse to answer a survey team's questions about deaths, but they will always tell a home visitor",
 "ok": false
 },
 {
@@ -568,5 +568,5 @@
 "N"
 ],
 "kind": "std",
-"words": 1911
+"words": 1969
 }

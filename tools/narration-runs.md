@@ -36,6 +36,8 @@ Same flow, speech node `6ANtGN2TDNhlN7Elqrpi`, session `sZNzeORueuRb51N06eie`: t
 
 26 December 2026. Flow `uVhD0yMMX8cwcVDMoijH`. Speech node `XsDvL7la9gpg3yeGvCYc`, session `Kq34l56GAmEbXxd5Fp25`: m01-l1 s01. Speech node `giQU1KoX1nHOEPASGrap`, session `BBkDr6JcWfK1h6MgV7QY`: m01-c1 s08. Model `eleven_multilingual_v2`, voice `dInDfi2rwzYkrgMV18kn`, one take each, both fetched. Started once. Do not start it again. Credits used before: 370,111 of 610,000 (239,889 remained). After: 371,037 (926 for this run). 238,963 remain. Nobody listened to these two recordings before they went into the course.
 
+26 December 2026, second check. Flow `1mE6WTCT0y1MxoVimTMt`. Text list `7eySkZhIeywtYKdOLSl1`, speech node `Qk07eTdjplhtZ1U6KU1F`, session `1uS9EGpSuFimD08Tnupc`: m01-l1 s03, s04, s05, s07, s09, s10 and s12 (7 scripts, 6,931 characters). Model `eleven_multilingual_v2`, voice `dInDfi2rwzYkrgMV18kn`, one take each, all 7 fetched. Started once. Do not start it again. Credits used before: 417,887 of 610,000 (192,113 remained). After: 421,353 (3,466 for this run). 188,647 remain. Between the first check of the day (371,037 used) and this one, 46,850 credits were used by something other than the daily check. The run of 26 December for m15-c4 (2,930 credits, below) accounts for part. About 43,920 credits have no run in this file. Nobody listened to these seven recordings before they went into the course.
+
 ## Run on 26 December 2026
 
 Flow `XihIvqlgG2xwvPSymUhd`, speech node `4Ud6GPCUk8aVoDSKAVl0`, session `gSpvqNnrhSCNkYp3dxN4`: the 15 scripts of the new lesson m15-c4 and slide 3a of m15-l4 (decision 60). One take each, all fetched. Do not start it again. 2,930 credits; about 373,000 of 610,000 used after it, about 237,000 remain.

@@ -42,7 +42,7 @@
 "kind": "std",
 "built": true,
 "slides": 15,
-"words": 1911,
+"words": 1969,
 "audio": [
 "s01",
 "s02",
@@ -6498,5 +6498,5 @@
 ]
 }
 },
-"version": "6bc9bbe187"
+"version": "5a3418be30"
 }
