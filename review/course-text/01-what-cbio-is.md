@@ -390,26 +390,26 @@ A project may use the foundation with both additions, with one, or with neither.
 
 Here is how a Care Group works.
 Community members, mostly mothers, serve as Care Group Volunteers. In this course we shorten that to CGV. A volunteer is chosen by the mothers she will serve or by community leaders.
-Between 6 and 16 volunteers form one Care Group. Dr. Perry describes a usual group as about 10 women. They meet regularly, about every two weeks, with a paid worker. In this course that worker is usually the community health worker, or CHW. Some programs call this worker a promoter.
-At each meeting the group learns one lesson. The lessons are about healthy practices at home, such as giving a baby only breast milk for the first six months, and washing hands. They also teach families when to use health services: why immunization matters, and how to recognize danger signs such as fast breathing in a child with pneumonia.
-After the meeting, each volunteer visits the households near her own home and teaches them the same lesson. This course teaches about 8 to 15 households for each volunteer. Fifteen is the upper limit, because a volunteer with more households cannot visit them all well.
-The households one volunteer visits are close to her, so she knows the families, and they know her.
+Between 6 and 16 volunteers form one Care Group. Tom Davis is a co-pioneer of the Care Group approach, the President of CBIO Initiatives for Global Health, and the lead designer of this training. He describes a usual Care Group as one with about 10-12 women. They meet regularly, about every two weeks, with a paid worker. In this course that worker is usually the community health worker, or CHW. Some programs call this worker a Care Group Promoter.
+At each meeting the group learns one lesson. The lessons are about healthy practices at home, such as giving a baby only breast milk for the first six months, and washing hands at proper times. They also teach families when to use health services: why immunization matters, and how to recognize danger signs such as fast breathing in a child with pneumonia.
+After the meeting, each volunteer meets with the parents in the households near her own home in a group meeting, a home visit, or both, and teaches them the same lesson. Each volunteer is assigned about 8 to 15 households. Fifteen is the upper limit, because a volunteer with more households cannot visit them all well during the maximum of 8 hours a week that they work.
+The households one volunteer visits are close to her, usually no more than a 20 minute walk, so she knows the families, and they know her.
 
 ### Slide 5. Lesson: The Care Group cascade [m01-l2 s05]
 
 **Words on the slide:**
 
 - One lesson passes down to every home
-- Volunteers visit those who do not come to meetings
+- Volunteers visit those who do not come to group meetings
 - Volunteers report pregnancies, births and deaths
 
 **Diagram (cascade):** Program staff write the lesson ; Supervisors ; CHWs or promoters ; Care Group Volunteers ; Every household
 
 **Narration:**
 
-Dr. Perry calls this a cascade. A cascade passes something down from level to level. Program staff prepare the lesson. They teach it to supervisors. Supervisors teach the CHWs or promoters. Each of them teaches several Care Groups. Each volunteer then teaches her households. In this way a small paid team can reach thousands of homes with the same lesson in two weeks.
-Dr. Tom Davis, who helped spread the approach, makes a point about fairness. Many programs call people to a meeting or to the clinic. The poorest mothers often do not come. They may have many children, no money for transport, or a husband who does not let them go. A Care Group Volunteer goes to them. Like CBIO, Care Groups start from a list of every household to be served, so no one is left behind.
-Volunteers do a second job. When they visit, they learn of any new pregnancy, birth or death in their households. They report these at the next Care Group meeting. Dr. Perry describes this as a simple way to have up-to-date information on vital events, even where volunteers cannot read or write, because they report by word of mouth.
+Dr. Perry and Mr. Davis call this a cascade. A cascade passes something down from level to level. Program staff prepare the lesson. They teach it to supervisors. Supervisors teach the CHWs or promoters. Each of them teaches several Care Groups. Each volunteer then teaches her households. In this way a small paid team can reach thousands of homes with the same lesson in two weeks.
+Tom Davis, who helped spread the approach, makes a point about fairness. Many programs call people to a meeting or to the clinic. The poorest mothers often do not come. They may have many children, no money for transport, or a husband who does not let them go. A Care Group Volunteer goes to them. Like CBIO, Care Groups start from a list of every household to be served, so no one is left behind.
+Volunteers do a second job. When they visit, they learn of any birth or death in their households, and new pregnancies in the households they visit or other households in the same area. They report these at the next Care Group meeting. This is a simple way to have up-to-date information on vital events, even where volunteers cannot read or write, because they can report by word of mouth. Volunteers in programs that use tablets can also register these vital events electronically.
 
 ### Slide 6. Lesson: Volunteers, time and pay [m01-l2 s06]
 
@@ -418,15 +418,15 @@ Volunteers do a second job. When they visit, they learn of any new pregnancy, bi
 - A few hours a week is a fair request of a volunteer
 - Much more than that should be paid work
 
-**Diagram (compare):** Care Group Volunteer: Not paid, About three to four hours a week, About 8 to 15 nearby households, Teaches and reports | CHW: Usually paid, A regular job, Trains and supports volunteers, Visits homes and keeps records
+**Diagram (compare):** Care Group Volunteer: Not paid, About four to six hours a week, About 8 to 15 nearby households, Teaches and reports | CHW: Usually paid, A regular job, Trains and supports volunteers, Visits homes and keeps records
 
 **Narration:**
 
-Care Group Volunteers are not paid. Is that fair? Dr. Perry addresses the question directly.
-He says a Care Group Volunteer generally works only three to four hours a week. The program feels this is a reasonable amount to ask of a volunteer. He adds that if the work grows to eight hours or more a week, it is right to pay for it. He also notes that this is a debated matter, and that relying on volunteers can become unjust if programs ask too much.
+Care Group Volunteers are not paid. Is that fair? Dr. Perry and Mr. Davis address the question directly.
+They say a Care Group Volunteer generally works only four to six hours a week. The program feels this is a reasonable amount to ask of a volunteer. If the work grows to more than eight hours a week, it is right to pay for it. They also note that this is a debated matter, and that relying on volunteers can become unjust if programs ask too much.
 This is why the number of households matters. A volunteer with about 8 to 15 households near her home can do her visits in a few hours. A volunteer given 40 households has been given a job without a wage.
-Volunteers gain other things. Many speakers in the CBIO lectures describe women who became respected in their communities through this work. Module 15 covers what keeps volunteers motivated.
-One more term. Dr. Perry sometimes calls Care Groups used without the rest of the method "CBIO-lite". They can be started quickly, without the full census, and they keep several CBIO principles: every household is listed and visited, and births and deaths are reported.
+Volunteers gain other things. Many CBIO practitioners describe women who became respected in their communities through this work. Module 15 covers what keeps volunteers motivated.
+One more term. Dr. Perry sometimes calls Care Groups used without the rest of the method "CBIO-lite". They can be started quickly, without the full census, and they keep several CBIO principles: every household is listed and visited, births and deaths are reported, and impact is assessed.
 
 ### Slide 7. Lesson: Why a birthing center [m01-l2 s07]
 
@@ -439,9 +439,9 @@ One more term. Dr. Perry sometimes calls Care Groups used without the rest of th
 **Narration:**
 
 Now the third part.
-In many rural areas there is no good place nearby to give birth. The hospital is hours away over bad roads. Transport costs money the family may not have. Women may also stay away because they were treated without respect, or because staff do not speak their language or allow their customs. So most women give birth at home.
+In many rural areas there is no good place nearby to give birth. The hospital is hours away over bad roads. Transport costs money the family may not have. Women may also stay away because they were treated without respect, or because staff do not speak their language or allow their customs. So many women in areas like this may give birth at home.
 Most births go well. When one goes wrong, for example with heavy bleeding, minutes matter and help is far away.
-Curamericas met this situation in the rural highlands of Guatemala, among the Maya people. Dr. Perry says the program found very high numbers of deaths of mothers there, which had not been widely recognized. There was no workable option for a woman to give birth in a health facility. The program and the communities answered by building local birthing centers. In Guatemala they are called casas maternas.
+Curamericas Global (which became Impact Global Health Alliance) met this situation in the rural highlands of Guatemala, among the Maya people. The program found very high numbers of deaths of mothers there, which had not been widely recognized. There was no workable option for a woman to give birth in a health facility. The program and the communities answered by building local birthing centers. In Guatemala they are called casas maternas.
 A community birthing center is not the same as a maternity waiting home. A waiting home stands beside a hospital. A woman from a remote place travels there before her due date and waits. A community birthing center is in or near her own community. She goes there when labor begins.
 
 ### Slide 8. Lesson: What makes a community birthing center [m01-l2 s08]
@@ -455,11 +455,11 @@ A community birthing center is not the same as a maternity waiting home. A waiti
 
 **Narration:**
 
-Ira Stollak, who worked with the Guatemala program, wrote a description of the community birthing center. Four features stand out.
-First, it is close and always open. As a guide, the most distant community should be no more than about 30 minutes away by vehicle. The center attends births 24 hours a day, every day.
-Second, it has trained staff and a link to a hospital. Staff attend normal births. They recognize a complication, steady the woman, and send her on to a referral hospital. A complication is a problem in pregnancy or birth that puts the mother or baby in danger.
+Mr. Ira Stollak, who worked with the Guatemala program, wrote a description of the community birthing center. Four features stand out.
+First, it is close and always open. As a guide, the most distant community in a given project area should be no more than about 30 minutes away from the center by vehicle. The center attends births 24 hours a day, every day.
+Second, it has trained staff and a link to a hospital. Staff attend normal births. They recognize a complication, stabilize the woman, and send her on to a referral hospital. A complication is a problem in pregnancy or birth that puts the mother or baby in danger.
 Third, care is respectful and fits the woman's culture. She is cared for in her own language. In Guatemala she chooses the position in which she gives birth, and her family can prepare traditional food. Her traditional birth attendant, called a comadrona in Guatemala, comes with her and takes part in the birth beside the trained staff. A traditional birth attendant is a community member who helps women give birth and has no formal clinical training. In Guatemala these attendants became strong supporters of the centers.
-Fourth, the community is a partner. The communities help design, build and manage the center. Stollak reports a case in Mexico where a center was built without this partnership, and few women used it.
+Fourth, the community is a partner. The communities help design, build and manage the center. Mr. Stollak reports a case in Mexico where a center was built without this partnership, and few women used it.
 In one study area in Guatemala, 70 percent of women in partner communities gave birth in a health facility, against 30 percent in nearby communities that were not partners.
 
 ### Slide 9. Lesson: How the three parts work together [m01-l2 s09]
@@ -491,10 +491,10 @@ Now practise. Put each task with the part of CBIO+ that does it. Drag each task 
 **Exercise 1. Sort into groups (competency 1.4).** Which part of CBIO+ does each task belong to?
 
 - **CBIO foundation:** Listing every household in a census; Keeping registers of pregnancies, births and deaths; Making the community diagnosis
-- **Care Groups:** Volunteers meeting to learn one lesson; A volunteer teaching about 8 to 15 nearby households
+- **Care Groups:** Volunteers meeting to learn one lesson; A volunteer promotes behaviors in about 8 to 15 nearby households
 - **Community birthing center:** Trained staff attending a birth, day or night; Sending a woman with a complication on to a hospital; Welcoming the traditional birth attendant at the birth
 
-*Explanation:* The foundation finds and follows every household and measures health. Care Groups carry lessons into every home through volunteers. The birthing center gives skilled, respectful care at birth and refers complications.
+*Explanation:* The foundation finds and follows every household and measures health. Care Groups promote healthy behaviors in every home through volunteers. The birthing center gives skilled, respectful care at birth and refers complications.
 
 ### Slide 11. What if?: What if? [m01-l2 s11]
 
@@ -508,7 +508,7 @@ Then do not plan one. The birthing center is an optional part. Where a Ministry 
 
 **What if:** What if volunteers are asked to do more and more tasks?
 
-Count the hours. Dr. Perry's guide is three to four hours a week for a volunteer. If the work is reaching eight hours or more a week, it is no longer volunteer work, and the program should pay for it or reduce the tasks.
+Count the hours. The guide is four to six hours a week for a volunteer. If the work is reaching more than eight hours a week, it is no longer volunteer work, and the program should pay for it or reduce the tasks.
 
 **What if:** What if we start Care Groups before doing a full census?
 
@@ -524,19 +524,18 @@ This is the knowledge check. You will see five questions. You pass with 80 perce
 
 - **Correct:** Care Groups and community birthing centers
 - Wrong: A second census and a national survey
-- Wrong: Hospitals and ambulances
+- Wrong: Adding hospitals and ambulances
 - Wrong: Paid volunteers and school health clubs
 
 *Explanation:* Dr. Perry defines CBIO+ as CBIO with two parts added: Care Groups and local birthing centers.
 
 **Exercise 2. Matching pairs (competency 1.4).** Match each part of CBIO+ to what it does.
 
-- Care Group  =  Volunteers learn one lesson with a paid worker, then teach it to their neighbors at home
-- Community birthing center  =  A place close to home to give birth with trained staff, with quick referral if there is danger
+- Care Group  =  Volunteers learn one lesson with a paid worker, then promote healthy behaviors with their neighbors at home
+- Community birthing center  =  A place close to home to give birth with trained staff, with quick referral if there is danger. Traditional birth attendants are welcome.
 - CBIO foundation  =  Lists every household, keeps the registers and follows each family with home visits
-- Traditional birth attendant  =  Comes with the woman and takes part in the birth beside the trained staff
 
-*Explanation:* The foundation finds and follows every household. Care Groups carry lessons into every home. The birthing center gives skilled care at birth, with the traditional birth attendant welcome beside the staff.
+*Explanation:* The foundation finds and follows every household. Care Groups promote healthy behaviors in every home. The birthing center gives skilled care at birth, with the traditional birth attendant welcome beside the staff.
 
 **Exercise 3. Fill in the blank (competency 1.4).** About how many households does this course teach for one Care Group Volunteer?
 
@@ -546,23 +545,23 @@ This is the knowledge check. You will see five questions. You pass with 80 perce
 
 **Exercise 4. Multiple choice (competency 1.4).** Besides teaching, what second job do Care Group Volunteers do?
 
-- **Correct:** They report pregnancies, births and deaths in their households
-- Wrong: They give injections to the children in their households
-- Wrong: They collect fees for the program from their households
+- **Correct:** They report births and deaths in their households, and new pregnancies in and around the households they serve
+- Wrong: They give injections to the children in their households and assure children are attending school
+- Wrong: They collect fees for the program from their households and work at the clinic
 - Wrong: They attend the births that take place in their households
 
 *Explanation:* Volunteers learn of vital events when they visit and report them at the next Care Group meeting.
 
-**Exercise 5. Fill in the blank (competency 1.4).** According to Dr. Perry, about how much time does a Care Group Volunteer generally give?
+**Exercise 5. Fill in the blank (competency 1.4).** According to the Care Group training materials, about how much time does a Care Group Volunteer generally give?
 
-- About three to ______ hours a week.  (Answer: **4**)
+- About four to ______ hours a week.  (Answer: **6**)
 
-*Explanation:* He says three to four hours a week is a reasonable request of a volunteer, and that work of eight hours or more a week should be paid.
+*Explanation:* About four to six hours a week is a reasonable request of a volunteer, and work of more than eight hours a week should be paid.
 
 **Exercise 6. Multiple choice (competency 1.4).** In the Guatemala birthing centers, what is the role of the traditional birth attendant?
 
 - **Correct:** She comes with the woman and takes part in the birth beside the trained staff
-- Wrong: She is asked to stay away from the center, so that the trained staff can work
+- Wrong: She is asked to stay away from the center, so that the trained staff can do their work unhindered
 - Wrong: She runs the center alone at night, when the trained staff have gone home
 - Wrong: She attends the birth at home, and reports it to the center afterwards
 
@@ -572,10 +571,10 @@ This is the knowledge check. You will see five questions. You pass with 80 perce
 
 - **Correct:** The CBIO foundation, through the register and the CHW's visits
 - Wrong: The community birthing center, through its night staff
-- Wrong: The Care Group, through its next lesson
+- Wrong: The Care Group, through a quarterly questionnaire
 - Wrong: The district hospital, through its records office
 
-*Explanation:* Registers and routine home visits belong to the CBIO foundation. The Care Group found the pregnancy, and the birthing center will attend the birth.
+*Explanation:* Registers and routine home visits belong to the CBIO foundation. The Care Group Volunteer identifies the pregnancy, and the birthing center will attend the birth.
 
 **Exercise 8. Multiple choice (competency 1.4).** A birthing center was built in one region without involving the communities, and few women used it. Which feature of a community birthing center was missing?
 
@@ -584,7 +583,7 @@ This is the knowledge check. You will see five questions. You pass with 80 perce
 - Wrong: Fees that are high enough to pay for the staff and the supplies
 - Wrong: A rule that traditional customs are not followed at the center
 
-*Explanation:* Stollak describes community engagement as essential. Building a center does not, by itself, bring women to it.
+*Explanation:* Mr. Stollak describes community engagement as essential. Building a center does not, by itself, bring women to it.
 
 ### Slide 13. Job aid: Job aid [m01-l2 s13]
 
@@ -625,7 +624,7 @@ Try this first. Two programs work in similar districts. Read what each one repor
 
 - **Correct:** Program B, because it counts deaths in the whole population and can compare years
 - Wrong: Program A, because treating many children always means fewer deaths
-- Wrong: Program A, because vaccination coverage is the same thing as deaths prevented
+- Wrong: Program A, because vaccination is one of the most life-saving interventions available
 - Wrong: Neither, because deaths can only be measured by a national survey
 
 *Explanation:* Services and coverage are needed, but they do not show what happened to the children who were missed. Program B knows every household and counts every death, so it can see whether fewer children are dying.

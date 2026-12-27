@@ -27,7 +27,7 @@ N: Try this first. Two programs work in similar districts. Read what each one re
 MCQ[1.7]: Program A reports: "Our health workers treated 2,400 sick children and 85 percent of children are fully vaccinated." Program B reports: "We know every household. 36 children under five died last year, against 54 the year before, and we reviewed each death." Which report tells you more about whether lives were saved?
 + Program B, because it counts deaths in the whole population and can compare years
 - Program A, because treating many children always means fewer deaths
-- Program A, because vaccination coverage is the same thing as deaths prevented
+- Program A, because vaccination is one of the most life-saving interventions available
 - Neither, because deaths can only be measured by a national survey
 ! Services and coverage are needed, but they do not show what happened to the children who were missed. Program B knows every household and counts every death, so it can see whether fewer children are dying.
 

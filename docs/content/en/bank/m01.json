@@ -459,7 +459,7 @@
 "ok": false
 },
 {
-"t": "Hospitals and ambulances",
+"t": "Adding hospitals and ambulances",
 "ok": false
 },
 {
@@ -479,23 +479,19 @@
 "1.4"
 ],
 "q": "Match each part of CBIO+ to what it does.",
-"why": "The foundation finds and follows every household. Care Groups carry lessons into every home. The birthing center gives skilled care at birth, with the traditional birth attendant welcome beside the staff.",
+"why": "The foundation finds and follows every household. Care Groups promote healthy behaviors in every home. The birthing center gives skilled care at birth, with the traditional birth attendant welcome beside the staff.",
 "pairs": [
 [
 "Care Group",
-"Volunteers learn one lesson with a paid worker, then teach it to their neighbors at home"
+"Volunteers learn one lesson with a paid worker, then promote healthy behaviors with their neighbors at home"
 ],
 [
 "Community birthing center",
-"A place close to home to give birth with trained staff, with quick referral if there is danger"
+"A place close to home to give birth with trained staff, with quick referral if there is danger. Traditional birth attendants are welcome."
 ],
 [
 "CBIO foundation",
 "Lists every household, keeps the registers and follows each family with home visits"
-],
-[
-"Traditional birth attendant",
-"Comes with the woman and takes part in the birth beside the trained staff"
 ]
 ],
 "lesson": "m01-l2",
@@ -536,15 +532,15 @@
 "why": "Volunteers learn of vital events when they visit and report them at the next Care Group meeting.",
 "opts": [
 {
-"t": "They report pregnancies, births and deaths in their households",
+"t": "They report births and deaths in their households, and new pregnancies in and around the households they serve",
 "ok": true
 },
 {
-"t": "They give injections to the children in their households",
+"t": "They give injections to the children in their households and assure children are attending school",
 "ok": false
 },
 {
-"t": "They collect fees for the program from their households",
+"t": "They collect fees for the program from their households and work at the clinic",
 "ok": false
 },
 {
@@ -563,14 +559,14 @@
 "comp": [
 "1.4"
 ],
-"q": "According to Dr. Perry, about how much time does a Care Group Volunteer generally give?",
-"why": "He says three to four hours a week is a reasonable request of a volunteer, and that work of eight hours or more a week should be paid.",
+"q": "According to the Care Group training materials, about how much time does a Care Group Volunteer generally give?",
+"why": "About four to six hours a week is a reasonable request of a volunteer, and work of more than eight hours a week should be paid.",
 "fields": [
 {
-"pre": "About three to",
+"pre": "About four to",
 "post": "hours a week.",
 "ans": [
-"4"
+"6"
 ],
 "why": ""
 }
@@ -594,7 +590,7 @@
 "ok": true
 },
 {
-"t": "She is asked to stay away from the center, so that the trained staff can work",
+"t": "She is asked to stay away from the center, so that the trained staff can do their work unhindered",
 "ok": false
 },
 {
@@ -618,7 +614,7 @@
 "1.4"
 ],
 "q": "A volunteer reports that a neighbor is pregnant. Which part of CBIO+ records this and follows it up with home visits?",
-"why": "Registers and routine home visits belong to the CBIO foundation. The Care Group found the pregnancy, and the birthing center will attend the birth.",
+"why": "Registers and routine home visits belong to the CBIO foundation. The Care Group Volunteer identifies the pregnancy, and the birthing center will attend the birth.",
 "opts": [
 {
 "t": "The CBIO foundation, through the register and the CHW's visits",
@@ -629,7 +625,7 @@
 "ok": false
 },
 {
-"t": "The Care Group, through its next lesson",
+"t": "The Care Group, through a quarterly questionnaire",
 "ok": false
 },
 {
@@ -649,7 +645,7 @@
 "1.4"
 ],
 "q": "A birthing center was built in one region without involving the communities, and few women used it. Which feature of a community birthing center was missing?",
-"why": "Stollak describes community engagement as essential. Building a center does not, by itself, bring women to it.",
+"why": "Mr. Stollak describes community engagement as essential. Building a center does not, by itself, bring women to it.",
 "opts": [
 {
 "t": "Partnership with the community in designing and managing the center",

@@ -5,7 +5,7 @@
   "url": "https://claude.ai/artifact/Lw5ZXF6uN9PiEoQDXU8uNy",
   "name": "CBIO+ course: full text for review"
  },
- "last_check": "2026-12-26 16:40 UTC (second check of the day, started by hand). After it, on the same day, Claude changed nine passages (ten changes of wording) of the Module 1 tab at Tom Davis's request (revisions 1139 to 1148) and made the same changes in the course; the stored revision of that tab is the one after those changes.",
+ "last_check": "2026-12-27 08:05 UTC (daily check, started by the schedule). It read all 24 tabs. The Module 1 tab was read at revision 2603; the check then wrote six corrections and alignments of step 5a to it (revisions 2604 to 2609), and the stored revision is the one after those writes. No person changed the tab between the read and the writes.",
  "comments_after_seq": 0,
  "tabs": [
   {
@@ -13,14 +13,14 @@
    "name": "How to use this document",
    "tab": "99e7d1f2-6c2d",
    "node": "4fdef800-cee9",
-   "rev": 21,
-   "note": "The daily check writes under the heading 'Where editing stands' here (heading block mv647d823j6.2161, fixed explanation mv647d823j6.2182). The status text, last written on 26 December 2026 after the second check, is three blocks: paragraph mv647d823j6.2745, bullet list mv647d823j6.4495 and paragraph mv647d823j6.4413 (the last one names review/EDIT-LOG.md and was left as it was). Replace only the status text that follows the explanation, up to the next heading ('How each tab is set out', mv647d823j6.346): read the tab first, because the block ids change with each write. Edits by people to this tab are reported, not applied."
+   "rev": 22,
+   "note": "The daily check writes under the heading 'Where editing stands' here (heading block mv647d823j6.2161, fixed explanation mv647d823j6.2182). The status text, last written on 27 December 2026, is three blocks: paragraph mv647d823j6.2745, bullet list mv647d823j6.9574 and paragraph mv647d823j6.4413 (the last one names review/EDIT-LOG.md and was left as it was). Replace only the status text that follows the explanation, up to the next heading ('How each tab is set out', mv647d823j6.346): read the tab first, because the block ids change with each write. Edits by people to this tab are reported, not applied."
   },
   {
    "text": "01-what-cbio-is",
    "tab": "7ac4da50-44d1",
    "node": "c6252ed7-922d",
-   "rev": 1148
+   "rev": 2609
   },
   {
    "text": "02-the-evidence",
@@ -104,7 +104,7 @@
    "text": "15-care-groups",
    "tab": "7f6e9b4f-b0b4",
    "node": "094e867f-c45a",
-   "rev": 2
+   "rev": 3
   },
   {
    "text": "16-birthing-centers",

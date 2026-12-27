@@ -40,7 +40,7 @@ The program's priorities combine both lists. Where many people die, deaths that 
 | Part | What it is | What it adds |
 |---|---|---|
 | **CBIO foundation** | Trust, map, census, routine home visits, registers of pregnancies, births and deaths, community diagnosis | The program knows every household and can measure its results |
-| **Care Groups** | Groups of 6 to 16 volunteers who learn one lesson, then teach it to about 8 to 15 nearby households each (15 is the limit) | Every home hears each lesson; volunteers report pregnancies, births and deaths |
+| **Care Groups** | Groups of 6 to 16 volunteers who learn one lesson, then promote healthy behaviors with about 8 to 15 nearby households each (15 is the limit) | Every home hears each lesson; volunteers report pregnancies, births and deaths |
 | **Community birthing center** | A place close to home, open day and night, with trained staff, respectful care, the traditional birth attendant welcome, and quick referral | Skilled care at birth where the hospital is too far |
 
 A project may use the foundation with both additions, with one, or with neither.

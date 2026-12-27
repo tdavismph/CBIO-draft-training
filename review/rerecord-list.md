@@ -5,6 +5,7 @@ recording was removed. It is taken off when the check has recorded it again.
 
 | Lesson | Slide | Listed on | Why |
 |---|---|---|---|
-| m01-l3 | s03 | 2026-12-26 | Narration changed at Tom Davis's request after the second check (the disease-oriented kind of work described by its single purpose; decision 67). To be recorded at the next check. |
 
-Last recorded on 26 December 2026: m01-l1 s03, s04, s05, s07, s09, s10 and s12 at the second check, then m01-c1 s10 and m01-l1 s05 after the corrections Tom Davis asked for (see `tools/narration-runs.md`).
+No slide is waiting.
+
+Last recorded on 27 December 2026, at the daily check: m01-l2 s04, s05, s06, s07 and s08, and m01-l3 s03, which had been listed on 26 December (see `tools/narration-runs.md`).

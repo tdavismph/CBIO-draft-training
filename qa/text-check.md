@@ -6,7 +6,7 @@ Run by `qa/check_text.py`. Reading level is the Flesch-Kincaid grade of the narr
 |---|---|---|---|---|---|
 | m01-c1 | chw | 976 | 2.7 | 5.5 | ok |
 | m01-l1 | std | 1961 | 6.0 | 9.0 | ok |
-| m01-l2 | std | 1750 | 6.0 | 9.0 | ok |
+| m01-l2 | std | 1855 | 6.3 | 9.0 | ok |
 | m01-l3 | std | 1690 | 5.9 | 9.0 | ok |
 | m02-l1 | std | 1719 | 6.2 | 9.0 | ok |
 | m02-l2 | std | 1835 | 5.8 | 9.0 | ok |

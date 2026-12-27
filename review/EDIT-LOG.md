@@ -4,32 +4,128 @@ Written by the daily check described in `review/SYNC.md`. Newest check first.
 
 ## Where editing stands
 
-- Last check: 26 December 2026, 16:40 UTC (17:40 at UTC+1). It was the second check of the day and was started by hand. It read all 24 tabs from their stored revisions.
-- After the check, at about 16:55 UTC, Claude made nine changes in the Module 1 tab that Tom Davis asked for in the same session (revisions 1139 to 1148), and the same changes in the course. They are listed below under "26 December 2026, changes Tom Davis asked for after the second check". These are not an editor's place in the text.
-- Tab changed by a person since the first check: Module 1 only. All the changes are in the manager lesson "What CBIO is" [m01-l1], from Slide 3 to the knowledge check on Slide 14.
-- Most recent change by a person (revision 1138): Slide 7, "The CBIO cycle" [m01-l1 s07], in the narration, which begins "The work of a CBIO program follows a cycle." The last word typed there is "Identify", in "Four. Identify the resources available." Link: https://claude.ai/artifact/Lw5ZXF6uN9PiEoQDXU8uNy#7ac4da50-44d1
-- Furthest point reached in this round of editing: the knowledge check of the same lesson [m01-l1 s14]. Exercise 8 was changed (revisions 1126 and 1129) and the question of Exercise 9 was touched and left with the same words (revision 1119). After that the editor went back to Slide 7. The next lesson, "What CBIO+ adds: Care Groups and community birthing centers" [m01-l2], holds no edit yet.
-- Point furthest along in the course edited so far: [m01-c1 s10], near the end of Module 1, edited before the first check. No tab after Module 1 holds an edit by a person.
-- The tools give no name for the person who made a change, no time of day, and no order between tabs. The ids of the typed text show that one editing session made all the changes read in the second check.
-- Changes applied to the course in the second check: 22 changed passages (34 changes of wording), all in m01-l1. Changes made afterwards at Tom Davis's request: 9 passages (10 changes of wording). Waiting for a decision: 0. Open suggestions: 0. New comments: 0.
-- Slides recorded again on 26 December: 2 at the first check, 7 at the second (m01-l1 s03, s04, s05, s07, s09, s10 and s12), and 2 after the corrections (m01-c1 s10, and m01-l1 s05 for the second time). Slides waiting to be recorded again: 0. ElevenLabs credits that remain: 187,939 of 610,000.
-
-- Later on 26 December, at about 22:05 UTC, Claude changed one more passage in the Module 1 tab at Tom Davis's request, and the course with it: [m01-l3 s03], the diagram line and the narration on the disease-oriented kind of public health work (document revisions 2602 and 2603; decision 67). The recording of that slide was removed and the slide is on `review/rerecord-list.md`. The stored revision of the Module 1 tab was left at 1148, because the tab also holds changes by a person that no check has read yet (revisions 1149 to 2601, in m01-l2 and the start of m01-l3). The next check will read those, and will find that the course already has the words of [m01-l3 s03].
+- Last check: 27 December 2026, 08:05 UTC (09:05 at UTC+1), started by the schedule. It read all 24 tabs from the revisions stored on 26 December.
+- Tabs changed since the last check: Module 1, by a person (revisions 1149 to 2601). Module 15 moved from revision 2 to 3, but it holds only the lesson [m15-c4] and the slide [m15-l4 s03a] that Claude added on 26 December. They were compared with the course and have the same words.
+- Most recent change by a person (revision 2601): Slide 2, "Try it first" [m01-l3 s02], Exercise 1, the third answer, which now reads "Program A, because vaccination is one of the most life-saving interventions available". It is the only edit in that lesson so far. The ids of the typed text show that it was typed in a different editing session from the other changes. Link: https://claude.ai/artifact/Lw5ZXF6uN9PiEoQDXU8uNy#7ac4da50-44d1
+- The rest of this round of editing (revisions 1149 to 2536): the manager lesson "What CBIO+ adds: Care Groups and community birthing centers" [m01-l2], from Slide 4 to the knowledge check on Slide 12, in slide order. The last change there is the explanation of Exercise 7 on [m01-l2 s12] ("The Care Group Volunteer identifies the pregnancy"). Slides 1, 2, 3, 9 and 13 of that lesson hold no edit.
+- Point furthest along in the course edited so far: [m01-c1 s10], near the end of Module 1, edited before the first check of 26 December. No tab after Module 1 holds an edit by a person.
+- The tools give no name for the person who made a change, no time of day, and no order between tabs.
+- Changes applied to the course: 24 changed passages (43 changes of wording), 23 in m01-l2 and 1 in m01-l3. One more changed block (a wrong answer of Exercise 4 on [m01-l2 s12]) has the same words as the course. The two blocks of [m01-l3 s03] that Claude changed on 26 December (revisions 2602 and 2603) have the same words as the course.
+- Corrected by the check itself (step 5a): four doubled spaces, on [m01-l2 s04], [m01-l2 s06] (two) and [m01-l2 s12] Exercise 5. Aligned by the check itself: the explanation of Exercise 2 and the explanation of Exercise 8 on [m01-l2 s12], and one line of the Module 1 job aid. Each is listed below under "Corrected or aligned by the check". The six writes to the Module 1 tab are revisions 2604 to 2609.
+- Waiting for a decision: 1 (the sentence "Most births might well." on [m01-l2 s07]). Open suggestions: 0. New comments: 0.
+- Slides recorded again in this check: 6 ([m01-l2 s04], s05, s06, s07 and s08, and [m01-l3 s03], which had waited since 26 December). Slides waiting to be recorded again: 0. ElevenLabs credits: 187,939 before the check, 183,936 after it (4,003 used), of 610,000.
 
 ## Waiting for a decision
 
-None. The point from the first check is closed: on 26 December Tom Davis asked Claude to change the narration of [m01-c1 s10], and it now reads the first answer as the screen shows it, "she promotes healthy behaviors with the families near her home". `qa/check_items.py` reports 0 problems.
+- [m01-l2 s07], narration, in the Module 1 tab. The document has "So many women in areas like this may give birth at home. Most births might well. When one goes wrong". The course had "Most births go well." The editor's change put "might" in place of "go". A word seems to be missing, and more than one reading is possible ("Most births might go well", or "Most births go well" as before). It is not one of the typing errors that step 5a lets the check correct. The document was left as typed. The course and the new recording of the slide keep "Most births go well." All the other changes to that narration were applied. When the sentence is settled in the tab, the next check will apply it and record the slide again.
 
-Two lines elsewhere in Module 1 still use wording that the edits to m01-l1 replaced. They are in lessons that no editor has reached yet and were left as they are:
+## Lines still in the older wording
 
-- [m01-l2 s01], narration (the recap of the first lesson): "Census-based means every household takes part." A change here needs a new recording of that slide.
-- [m01-l3 s10], Exercise 2, flip card: "Every household in the program area is listed and takes part".
+These lines were not changed by an editor and were not aligned by the check.
+
+In the same lesson, left because the narration of the same slide says "teach" and the check does not change narration that no editor changed:
+
+- [m01-l2 s03], diagram (cascade): "Plus Care Groups: volunteers teach their neighbors". Narration of the same slide: "and then teach it to their neighbors at home". The edited Exercise 2 on [m01-l2 s12] now says "then promote healthy behaviors with their neighbors at home".
+- [m01-l2 s04], words on the slide: "Each volunteer teaches about 8 to 15 nearby households". The edited sorting exercise on [m01-l2 s10] now says "A volunteer promotes behaviors in about 8 to 15 nearby households". The narration of s04, which the editor changed, still says that she "teaches them the same lesson".
+- [m01-l2 s05], words on the slide: "Volunteers report pregnancies, births and deaths". The edited narration and Exercise 4 now say births and deaths in their households, and new pregnancies in and around the households they serve. The slide's short line was left as it is, because it does not contradict them.
+
+In other lessons (the check does not align a line in another lesson):
+
+- "three to four hours a week" or "three or four hours a week", which the editor changed to "four to six hours a week" throughout m01-l2: [m04-l1 s02] Exercise 1, explanation; [m04-l1 s06] narration; [m04-l1 s14] branching scenario; [m04-l2 s12] diagram and narration; [m04-l2 s14] flip card; [m15-l1 s06] narration; [m15-l3 s03] words on the slide and narration; [m15-l3 s05] narration; [m15-l3 s11] Exercise 1, the correct answer ("About three to four hours a week"); [m15-l5 s05] table ("About 3 to 4 hours a week") and narration; [m15-c1 s04] narration; the job aids of Module 4 and Module 15. A learner now meets "four to six" in Module 1 and "three to four" in Modules 4 and 15, and the knowledge check of m15-l3 keys the older figure.
+- "eight hours or more", which the editor changed to "more than eight hours": [m04-l1 s02] Exercise 1, explanation; [m04-l1 s06] narration; [m04-l1 s15] what-if card; [m04-l1 s16] Exercise 5, explanation; [m04-l2 s14] flip card; [m15-l3 s03] narration; [m15-l3 s05] narration; [m15-l3 s11] Exercise 1, explanation; unit test ut1, Exercise 18, explanation; the Module 4 job aid.
+- "Dr. Tom Davis", which the editor changed to "Tom Davis" and "Mr. Davis" in m01-l2: [m01-l3 s05], narration.
+- The glossary entry "Care Group": "then teach it to their neighbors at home". Also [m15-l1 s11] Exercise 2, explanation: "The volunteers teach their neighbors."
+- From earlier checks: [m01-l2 s01], narration (the recap of the first lesson): "Census-based means every household takes part." [m01-l3 s10], Exercise 2, flip card: "Every household in the program area is listed and takes part".
 
 ## Comments to read
 
 None.
 
 ## Changes applied, by check
+
+### 27 December 2026, daily check (08:05 UTC)
+
+The narration of a slide counts as one passage, and each row below is one change of wording inside it. The doubled spaces that the check corrected are not shown in the right-hand column.
+
+| Lesson and slide | Kind of line | Course had | Document has (applied) |
+|---|---|---|---|
+| m01-l2 s04 | Narration | "Dr. Perry describes a usual group as about 10 women." | "Tom Davis is a co-pioneer of the Care Group approach, the President of CBIO Initiatives for Global Health, and the lead designer of this training. He describes a usual Care Group as one with about 10-12 women." |
+| m01-l2 s04 | Narration | "Some programs call this worker a promoter." | "Some programs call this worker a Care Group Promoter." |
+| m01-l2 s04 | Narration | "and washing hands." | "and washing hands at proper times." |
+| m01-l2 s04 | Narration | "each volunteer visits the households near her own home and teaches them the same lesson." | "each volunteer meets with the parents in the households near her own home in a group meeting, a home visit, or both, and teaches them the same lesson." |
+| m01-l2 s04 | Narration | "This course teaches about 8 to 15 households for each volunteer." | "Each volunteer is assigned about 8 to 15 households." |
+| m01-l2 s04 | Narration | "cannot visit them all well." | "cannot visit them all well during the maximum of 8 hours a week that they work." |
+| m01-l2 s04 | Narration | "are close to her, so she knows the families" | "are close to her, usually no more than a 20 minute walk, so she knows the families" |
+| m01-l2 s05 | Words on the slide | "Volunteers visit those who do not come to meetings" | "Volunteers visit those who do not come to group meetings" |
+| m01-l2 s05 | Narration | "Dr. Perry calls this a cascade." | "Dr. Perry and Mr. Davis call this a cascade." |
+| m01-l2 s05 | Narration | "Dr. Tom Davis, who helped spread the approach" | "Tom Davis, who helped spread the approach" |
+| m01-l2 s05 | Narration | "they learn of any new pregnancy, birth or death in their households." | "they learn of any birth or death in their households, and new pregnancies in the households they visit or other households in the same area." |
+| m01-l2 s05 | Narration | "Dr. Perry describes this as a simple way to have up-to-date information on vital events, even where volunteers cannot read or write, because they report by word of mouth." | "This is a simple way to have up-to-date information on vital events, even where volunteers cannot read or write, because they can report by word of mouth. Volunteers in programs that use tablets can also register these vital events electronically." |
+| m01-l2 s06 | Diagram (compare) | "About three to four hours a week" | "About four to six hours a week" |
+| m01-l2 s06 | Narration | "Dr. Perry addresses the question directly. He says" | "Dr. Perry and Mr. Davis address the question directly. They say" |
+| m01-l2 s06 | Narration | "generally works only three to four hours a week" | "generally works only four to six hours a week" |
+| m01-l2 s06 | Narration | "He adds that if the work grows to eight hours or more a week" | "If the work grows to more than eight hours a week" |
+| m01-l2 s06 | Narration | "He also notes that" | "They also note that" |
+| m01-l2 s06 | Narration | "Many speakers in the CBIO lectures describe women" | "Many CBIO practitioners describe women" |
+| m01-l2 s06 | Narration | "every household is listed and visited, and births and deaths are reported." | "every household is listed and visited, births and deaths are reported, and impact is assessed." |
+| m01-l2 s07 | Narration | "So most women give birth at home." | "So many women in areas like this may give birth at home." |
+| m01-l2 s07 | Narration | "Curamericas met this situation" | "Curamericas Global (which became Impact Global Health Alliance) met this situation" |
+| m01-l2 s07 | Narration | "Dr. Perry says the program found" | "The program found" |
+| m01-l2 s08 | Narration | "Ira Stollak, who worked with the Guatemala program" | "Mr. Ira Stollak, who worked with the Guatemala program" |
+| m01-l2 s08 | Narration | "the most distant community should be no more than about 30 minutes away by vehicle" | "the most distant community in a given project area should be no more than about 30 minutes away from the center by vehicle" |
+| m01-l2 s08 | Narration | "steady the woman" | "stabilize the woman" |
+| m01-l2 s08 | Narration | "Stollak reports a case in Mexico" | "Mr. Stollak reports a case in Mexico" |
+| m01-l2 s10 | Exercise 1 (sort), Care Groups | "A volunteer teaching about 8 to 15 nearby households" | "A volunteer promotes behaviors in about 8 to 15 nearby households" |
+| m01-l2 s10 | Exercise 1, explanation | "Care Groups carry lessons into every home through volunteers." | "Care Groups promote healthy behaviors in every home through volunteers." |
+| m01-l2 s11 | What if (more and more tasks) | "Dr. Perry's guide is three to four hours a week for a volunteer. If the work is reaching eight hours or more a week" | "The guide is four to six hours a week for a volunteer. If the work is reaching more than eight hours a week" |
+| m01-l2 s12 | Exercise 1, wrong answer | "Hospitals and ambulances" | "Adding hospitals and ambulances" |
+| m01-l2 s12 | Exercise 2 (match), Care Group | "then teach it to their neighbors at home" | "then promote healthy behaviors with their neighbors at home" |
+| m01-l2 s12 | Exercise 2 (match), Community birthing center | "with quick referral if there is danger" | "with quick referral if there is danger. Traditional birth attendants are welcome." |
+| m01-l2 s12 | Exercise 2 (match), fourth pair | "Traditional birth attendant = Comes with the woman and takes part in the birth beside the trained staff" | The pair was deleted. The exercise now has three pairs. |
+| m01-l2 s12 | Exercise 4, correct answer | "They report pregnancies, births and deaths in their households" | "They report births and deaths in their households, and new pregnancies in and around the households they serve" |
+| m01-l2 s12 | Exercise 4, wrong answer | "They give injections to the children in their households" | "They give injections to the children in their households and assure children are attending school" |
+| m01-l2 s12 | Exercise 4, wrong answer | "They collect fees for the program from their households" | "They collect fees for the program from their households and work at the clinic" |
+| m01-l2 s12 | Exercise 5 (fill in the blank), question | "According to Dr. Perry, about how much time" | "According to the Care Group training materials, about how much time" |
+| m01-l2 s12 | Exercise 5, sentence and accepted answer | "About three to ___ hours a week." Answer: 4 | "About four to ___ hours a week." Answer: 6 |
+| m01-l2 s12 | Exercise 5, explanation | "He says three to four hours a week is a reasonable request of a volunteer, and that work of eight hours or more a week should be paid." | "About four to six hours a week is a reasonable request of a volunteer, and work of more than eight hours a week should be paid." |
+| m01-l2 s12 | Exercise 6, wrong answer | "so that the trained staff can work" | "so that the trained staff can do their work unhindered" |
+| m01-l2 s12 | Exercise 7, wrong answer | "The Care Group, through its next lesson" | "The Care Group, through a quarterly questionnaire" |
+| m01-l2 s12 | Exercise 7, explanation | "The Care Group found the pregnancy" | "The Care Group Volunteer identifies the pregnancy" |
+| m01-l3 s02 | Exercise 1, wrong answer | "Program A, because vaccination coverage is the same thing as deaths prevented" | "Program A, because vaccination is one of the most life-saving interventions available" |
+
+Not applied (see "Waiting for a decision"): on m01-l2 s07 the document has "Most births might well." and the course keeps "Most births go well."
+
+Changed in the document and the same as the course, so nothing was done: the fourth answer of Exercise 4 on m01-l2 s12 ("They attend the births that take place in their households"), and the diagram and narration of m01-l3 s03 that Claude changed on 26 December.
+
+Corrected or aligned by the check (step 5a), in the Module 1 tab and in the course together:
+
+| Slide | Kind of line | Was | Now | Why |
+|---|---|---|---|---|
+| m01-l2 s04 | Narration | "of this training.  He describes" (two spaces) | "of this training. He describes" | Doubled space in a passage the editor changed. |
+| m01-l2 s06 | Narration | "Many CBIO practitioners  describe" (two spaces) | "Many CBIO practitioners describe" | The same. |
+| m01-l2 s06 | Narration | "is listed and visited,  births and deaths" (two spaces) | "is listed and visited, births and deaths" | The same. |
+| m01-l2 s12 | Exercise 5, explanation | "of a volunteer, and  work of more than" (two spaces) | "of a volunteer, and work of more than" | The same. |
+| m01-l2 s12 | Exercise 2 (match), explanation | "Care Groups carry lessons into every home." | "Care Groups promote healthy behaviors in every home." | Alignment. The editor changed the same sentence in the explanation on m01-l2 s10 ("Care Groups promote healthy behaviors in every home through volunteers"). |
+| m01-l2 s12 | Exercise 8, explanation | "Stollak describes community engagement as essential." | "Mr. Stollak describes community engagement as essential." | Alignment. The editor changed "Ira Stollak" to "Mr. Ira Stollak" and "Stollak reports" to "Mr. Stollak reports" in the narration of m01-l2 s08. |
+| Module 1 job aid (`content-src/print/jobaid-m01.md`; not in the review document) | Table "The three parts of CBIO+", Care Groups | "then teach it to about 8 to 15 nearby households each" | "then promote healthy behaviors with about 8 to 15 nearby households each" | Alignment. The editor changed the meaning of "Care Group" in Exercise 2 on m01-l2 s12 from "then teach it to their neighbors at home" to "then promote healthy behaviors with their neighbors at home". |
+
+To undo a correction or an alignment in the lesson, change the words back in the Module 1 tab. The next check will apply that as an edit. The job aid is not in the document.
+
+Writes to the Module 1 tab: six replacements of quoted words (revisions 2604 to 2609), none refused. The tab was read again from revision 2603. The five blocks that changed are the ones the check wrote, and each has the same words as the course. No person changed the tab in between, so the stored revision is 2609.
+
+Checks after these changes: build passed (80 lessons). `qa/check_text.py`: 0 files with a problem (reading level of m01-l2 is 6.3 against a limit of 9.0, of m01-l3 5.9 against 9.0; no em dash, no money amount). `qa/check_items.py`: 0 problems (1,385 items). `qa/check_links.py`: 0 missing of 1,429. `qa/check_blanks.mjs` (run because a fill-in-the-blank answer changed): 117 blanks, 0 problems. Lessons m01-l2 and m01-l3 were run from start to finish in a browser, before the recording and after it, and passed each time (m01-l2: 13 slides, 10 activities; m01-l3: 13 slides, 15 activities). No budget exercise and no test changed, so `check_budget.mjs` and `run_tests.mjs` were not run.
+
+Recordings: the recordings of m01-l2 s04, s05, s06, s07 and s08 were removed, and those five slides and m01-l3 s03 (listed on 26 December) were recorded again in the same check (model `eleven_multilingual_v2`, voice `dInDfi2rwzYkrgMV18kn`, one take each, started once, 4,003 credits; 187,939 credits before, 183,936 after). The tool that adds a speech step answered with an error both times. The flow was read after each error before anything else was done, and it holds one speech step for each list. `narr_stale.py` reports 0 stale. `narr_loudness.py --check` lists nothing (1,084 recordings, none silent, none off the course loudness). `narr_name.py --check`: 0 recordings with the name untreated. Nobody listened to these six recordings before they went into the course.
+
+Notes for the editors. No check failed on these points, and nothing was changed because of them:
+
+- m01-l2 s04, narration. "about 10-12 women" and "a 20 minute walk" were kept as typed. Nobody has checked how the voice reads "10-12".
+- m01-l2 s12, Exercise 2. The meaning of "Community birthing center" now ends with a full stop ("Traditional birth attendants are welcome."). The other two meanings have none. It was kept as typed.
+- m01-l2 s12, Exercise 4. "assure children are attending school" was kept as typed.
+- Six list items in the tab now end with a space (Exercise 2, Exercise 4 and Exercise 6 on m01-l2 s12, and Exercise 1 on m01-l3 s02). A space at the end of a line does not show in the course and is not one of the errors the check corrects, so the tab was left as it is.
+- Sources. The lesson's `source:` lines still give Lecture 04 for "three to four hours a week", and Exercise 5 now names "the Care Group training materials" for "four to six". The lesson lists the 2014 Care Groups manual as a source, but only for the number of households and the size of a group. The new statements (four to six hours, a walk of no more than 20 minutes, a maximum of 8 hours a week, tablets, "impact is assessed" as a principle kept by "CBIO-lite", "Curamericas Global (which became Impact Global Health Alliance)") were not checked against a source. `source:` and `unverified:` lines were left as they are.
+- Terms. "Care Group Promoter" (m01-l2 s04) has no glossary entry.
+- `STYLE.md` fixes "about 8 to 15 households per Care Group Volunteer" and does not fix the hours a volunteer works. The older figure is still in Modules 4 and 15 (see "Lines still in the older wording").
 
 ### 26 December 2026, about 22:05 UTC: one change Tom Davis asked for in another session
 
@@ -157,6 +253,7 @@ Notes for the editors. No check failed on these points, and nothing was changed 
 
 | Date | Tabs changed | Applied | Waiting | Suggestions open | Recordings removed | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-27 (08:05 UTC) | Module 1 (by a person, revision 1148 to 2601; Claude's two changes of 26 December are 2602 and 2603). Module 15 holds only Claude's additions of 26 December (revision 3) | 24 passages (43 changes of wording) | 1 | 0 | 5 (all recorded again, with m01-l3 s03 from the list) | Applied on m01-l2 s04 to s08 and s10 to s12, and on m01-l3 s02. The check itself corrected four doubled spaces and aligned two explanations on m01-l2 s12 and one line of the Module 1 job aid (step 5a; document revisions 2604 to 2609). Waiting: "Most births might well." on m01-l2 s07. Checks: build, text, items (0 problems), links and blanks passed; both lessons ran and passed. 4,003 credits used, 183,936 remain. |
 | 2026-12-26 (after the second check, about 16:55 UTC) | Module 1 (by Claude, at Tom Davis's request, revision 1138 to 1148) | 9 passages (10 changes of wording), made in the document and the course together | 0 | 0 | 2 (both recorded again) | Not a check. The narration of m01-c1 s10 was brought into line with the screen; two typing errors on m01-l1 s03 and s05 were corrected; unedited lines on m01-l1 s07, s09 and s14 and in the Module 1 job aid were aligned with the edited ones. Checks: build, text, items (0 problems) and links passed; both lessons ran and passed. 708 credits used, 187,939 remain. |
 | 2026-12-26 (second check, 16:40 UTC, started by hand) | Module 1 (by a person, revision 248 to 1138) | 22 passages (34 changes of wording) | 1 (from the first check) | 0 | 7 (all recorded again) | Applied on m01-l1 s03 to s14. Three changed blocks had the same words as the course. Checks: build, text and links passed; items reports only the difference on m01-c1 s10 from the first check; the lesson ran and passed. 3,466 credits used, 188,647 remain. 46,850 credits were used outside the daily check between the two checks of the day; 2,930 of them are the recording of m15-c4, and about 43,920 have no record in the repository. Rebuilt on top of the commit that added lesson m15-c4, which another session pushed while this check ran. |
 | 2026-12-26 | Module 15 (by Claude) | 0 | 0 | 0 | 0 | Claude added the new lesson m15-c4 ("Preparing new volunteers: Lessons A and B") before the unit test, and slide 3a of m15-l4 after slide 3, to the Module 15 tab (decision 60). The course has the same words. Each addition has a paragraph in bold, "Added on 26 December 2026", which explains it and is not course text. |
