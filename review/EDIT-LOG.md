@@ -4,8 +4,8 @@ Written by the daily check described in `review/SYNC.md`. Newest check first.
 
 ## Where editing stands
 
-- Last check: 28 December 2026, 08:05 UTC (09:05 at UTC+1), started by the schedule. It read all 24 tabs from the revisions stored on 27 December.
-- Tabs changed since the last check: none. Every tab stands at its stored revision (Module 1 at 2609, the guide tab at 22 before this check wrote to it). No comment was added. No suggestion is open.
+- Last check: 29 December 2026, 08:05 UTC (09:05 at UTC+1), started by the schedule. It read all 24 tabs from the revisions stored on 28 December.
+- Tabs changed since the last check: none. Every tab stands at its stored revision (Module 1 at 2609, the guide tab at 23 before this check wrote to it). No comment was added. No suggestion is open. The check of 28 December found no change either.
 - Where editing stopped: the most recent change by a person is still the one found on 27 December (revision 2601 of the Module 1 tab). It is on Slide 2, "Try it first" [m01-l3 s02], Exercise 1, the third answer, which reads "Program A, because vaccination is one of the most life-saving interventions available". It is the only edit in that lesson so far. Link: https://claude.ai/artifact/Lw5ZXF6uN9PiEoQDXU8uNy#7ac4da50-44d1
 - The round of editing before that (revisions 1149 to 2536): the manager lesson "What CBIO+ adds: Care Groups and community birthing centers" [m01-l2], from Slide 4 to the knowledge check on Slide 12, in slide order. Slides 1, 2, 3, 9 and 13 of that lesson hold no edit.
 - Point furthest along in the course edited so far: [m01-c1 s10], near the end of Module 1, edited before the first check of 26 December. No tab after Module 1 holds an edit by a person.
@@ -13,7 +13,7 @@ Written by the daily check described in `review/SYNC.md`. Newest check first.
 - Changes applied to the course at this check: 0.
 - Corrected or aligned by the check itself (step 5a) at this check: nothing. The corrections and alignments of 27 December stand and are listed under that check below.
 - Waiting for a decision: 1, carried over from 27 December (the sentence "Most births might well." on [m01-l2 s07]). The tab still has it as typed. Open suggestions: 0. New comments: 0.
-- Slides recorded again in this check: 0. Slides waiting to be recorded again: 0. ElevenLabs credits: 183,936 remain of 610,000, the same before and after this check.
+- Slides recorded again in this check: 0. Slides waiting to be recorded again: 0. ElevenLabs credits: 183,936 remain of 610,000 (426,064 used), the same before and after this check.
 
 ## Waiting for a decision
 
@@ -42,6 +42,16 @@ In other lessons (the check does not align a line in another lesson):
 None.
 
 ## Changes applied, by check
+
+### 29 December 2026, daily check (08:05 UTC)
+
+Nothing changed in the document since the check of 28 December, which had also found no change. Each of the 24 tabs was read from its stored revision, and each answered with the same revision and no changed block. The list of comments on the whole document is empty. No change was placed, applied, corrected or aligned. No write was made to a module tab. The status text in the guide tab was brought up to date (revision 23 to 25).
+
+Carried over: the one passage under "Waiting for a decision" ([m01-l2 s07]), and the lines under "Lines still in the older wording". Both sections are as the check of 27 December left them.
+
+Checks: the lesson sources did not change, so the lessons were not built or run again. `tools/narr_stale.py` reports 0 stale of 1,084 recorded slides. `tools/export_text.py` was run, and `review/course-text/` came out the same as the stored copy. `tools/narr_loudness.py --check` was not run, because no recording changed.
+
+Recordings: `review/rerecord-list.md` holds no slide, so nothing was recorded and no ElevenLabs run was started. The credits were read once: 426,064 used of 610,000, so 183,936 remain, the same as after the checks of 27 and 28 December.
 
 ### 28 December 2026, daily check (08:05 UTC)
 
