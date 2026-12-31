@@ -5,7 +5,7 @@
   "url": "https://claude.ai/artifact/Lw5ZXF6uN9PiEoQDXU8uNy",
   "name": "CBIO+ course: full text for review"
  },
- "last_check": "2026-12-30 08:05 UTC (daily check, started by the schedule). It read all 24 tabs. No tab had changed: each answered with its stored revision and no changed block. The list of comments is empty. Nothing was applied, corrected, aligned or recorded. The only write was the status text in the guide tab (revision 25 to 29).",
+ "last_check": "2026-12-31 08:05 UTC (daily check, started by the schedule). It read all 24 tabs. No tab had changed: each answered with its stored revision and no changed block. The list of comments is empty. Nothing was applied, corrected, aligned or recorded. The only write was the status text in the guide tab (revision 29 to 33).",
  "comments_after_seq": 0,
  "tabs": [
   {
@@ -13,8 +13,8 @@
    "name": "How to use this document",
    "tab": "99e7d1f2-6c2d",
    "node": "4fdef800-cee9",
-   "rev": 29,
-   "note": "The daily check writes under the heading 'Where editing stands' here (heading block mv647d823j6.2161, fixed explanation mv647d823j6.2182). The status text, last written on 30 December 2026, is three blocks: paragraph mv647d823j6.2745, bullet list mv647d823j6.14331 and paragraph mv647d823j6.4413 (the last one names review/EDIT-LOG.md and was left as it was). Replace only the status text that follows the explanation, up to the next heading ('How each tab is set out', mv647d823j6.346): read the tab first, because the block ids change with each write. Edits by people to this tab are reported, not applied."
+   "rev": 33,
+   "note": "The daily check writes under the heading 'Where editing stands' here (heading block mv647d823j6.2161, fixed explanation mv647d823j6.2182). The status text, last written on 31 December 2026, is three blocks: paragraph mv647d823j6.2745, bullet list mv647d823j6.14331 and paragraph mv647d823j6.4413 (the last one names review/EDIT-LOG.md and was left as it was). Replace only the status text that follows the explanation, up to the next heading ('How each tab is set out', mv647d823j6.346): read the tab first, because the block ids change with each write. Edits by people to this tab are reported, not applied."
   },
   {
    "text": "01-what-cbio-is",
